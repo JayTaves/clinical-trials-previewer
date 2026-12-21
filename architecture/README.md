@@ -52,7 +52,7 @@ flowchart LR
 
 | | Today (PoC) | Production |
 |---|---|---|
-| Scope | Small-cell lung cancer: 1,217 studies | All of ClinicalTrials.gov: ~616,000 studies |
+| Scope | Small-cell lung cancer: 1,217 studies | All of ClinicalTrials.gov: 617,096 studies on 2026-12-21, 479,617 of them first posted in 2013 or later |
 | Full records / AI-enriched | 250 / 25 | All / all in scope (see open questions) |
 | Updates | Fetched by hand | ~1,000 records change per weekday, ~200 of them new |
 | Freshness | When someone runs `fetch` | Within one working day |
@@ -166,13 +166,14 @@ SNS alarms: a failed execution, a non-empty DLQ, a dataset older than 48 hours, 
 
 ## 10. Cost estimate (per month, rough)
 
-Model costs come from Run 1: $6.31 for 25 studies on Claude Opus 5.5 at **Anthropic list prices**, about $0.25 a study. Eligibility was 74% of it. **Bedrock sets its own Claude prices**, so treat these as a guide.
+Model costs come from Run 1: $6.31 for 25 studies on Claude Opus 5.5 at **Anthropic list prices**, about $0.25 a study. Study counts are the ClinicalTrials.gov API's `totalCount` on 2026-12-21 (all studies, and `AREA[StudyFirstPostDate]RANGE[2013-01-01,MAX]`). Eligibility was 74% of it. **Bedrock sets its own Claude prices**, so treat these as a guide.
 
 | Item | Assumption | Estimate |
 |---|---|---|
 | Daily enrichment, upper bound | 1,000 studies × all tasks × 22 weekdays | ~$5,500 |
 | Daily enrichment, expected | ~200 new studies + ~20% of updated ones change text (to measure) | ~$2,000 |
-| One-time backfill (616k) | On-demand / batch at half price | ~$154k / ~$77k |
+| One-time backfill, whole registry (617k) | On-demand / batch at half price | ~$156k / ~$78k |
+| One-time backfill, studies first posted 2013 or later (480k) | On-demand / batch at half price | ~$121k / ~$61k |
 | S3 | ~50 GB with history | ~$2 |
 | CloudFront | Low traffic, mostly within the free allowance | $0–20 |
 | Lambda, Step Functions, SQS, SNS | Small daily runs | < $5 |

@@ -8,7 +8,7 @@ I created an LLM tagging and summarization pipeline that will enrich current cli
 
 ### Scope of data
 
-I picked Small-Cell Lung Cancer as a subset to focus on for this project. Out of 617,096 clinical trials in total there were 1,217 in the SCLC subset. Of those I processed 25 through my representative LLM pipeline. Based on the cost to process this subset I anticipate that processing the full set of data would cost [about $156,000 on demand, or about $78,000 with batch pricing](architecture/README.md#10-cost-estimate-per-month-rough) and processing only recent data (479,617 studies first posted in 2013 or later) would be [about $121,000 on demand, or about $61,000 with batch pricing](architecture/README.md#10-cost-estimate-per-month-rough). Daily processing based on current volume would cost about $90 a weekday, and at most about $250 if every updated study's text changed
+I picked Small-Cell Lung Cancer as a subset to focus on for this project. Out of 617,096 clinical trials in total there were 1,217 in the SCLC subset. Of those I processed 25 through my representative LLM pipeline. Based on the cost to process this subset I anticipate that processing the full set of data would cost [about $156,000 on demand, or about $78,000 with batch pricing](architecture/README.md#10-cost-estimate-per-month-rough) and processing only recent data (479,617 studies first posted in 2013 or later) would be [about $121,000 on demand, or about $61,000 with batch pricing](architecture/README.md#10-cost-estimate-per-month-rough). Daily processing based on current volume would cost [about $90 a weekday](architecture/README.md#10-cost-estimate-per-month-rough), and at most about $250 if every updated study's text changed.
 
 I'm sure there are many good test subsets, but SCLC seemed to have rich data and importantly had enough medical and scientific jargon that I as a reviewer benefitted from the tags and the summaries so I could get a sense of how helpful they were. 
 
@@ -39,7 +39,7 @@ brew install uv node
 
 ```bash
 uv run python -m pipeline build
-cd web && npm install && npm run dev
+(cd web && npm install && npm run dev)
 ```
 
 The raw records (`data/raw/ctgov/`) and the AI results (`data/llm-cache/`) are committed, so `build` needs no network and no API key. It writes `data/processed/` and copies it into `web/public/data/`.
@@ -48,7 +48,7 @@ The raw records (`data/raw/ctgov/`) and the AI results (`data/llm-cache/`) are c
 
 ```bash
 uv run pytest
-cd web && npm test
+(cd web && npm test)
 ```
 
 **Deploy:** pushing to `main` runs the tests, builds the data and the site, and deploys to GitHub Pages (`.github/workflows/pages.yml`). In the repository's Pages settings, Source must be set to "GitHub Actions".
