@@ -48,9 +48,11 @@ describe("IndexPage", () => {
   const index = readJson("index.json");
   const aggregates = readJson("aggregates.json");
   const concepts = readJson("concepts.json");
+  const terms = readJson("terms.json");
   beforeEach(() => {
     vi.stubGlobal("fetch", vi.fn(async (url: string) => {
-      const body = url.endsWith("index.json") ? index : url.endsWith("concepts.json") ? concepts : aggregates;
+      const body = url.endsWith("index.json") ? index : url.endsWith("concepts.json") ? concepts
+        : url.endsWith("terms.json") ? terms : aggregates;
       return new Response(JSON.stringify(body), { headers: { "content-type": "application/json" } });
     }));
   });
@@ -79,6 +81,36 @@ describe("IndexPage", () => {
     expect(await screen.findByRole("button", { name: /Brain metastases/ })).toHaveAttribute("aria-pressed", "true");
     await userEvent.click(screen.getByRole("button", { name: /Brain metastases/ }));
     expect(screen.getByText(`Showing ${index.studies.length} of ${index.studies.length}`)).toBeInTheDocument();
+  });
+
+  it("filters by a drug term from the URL and labels it", async () => {
+    const carbo = terms.terms.find((t: { label: string; kind: string }) => t.kind === "drug" && t.label.toLowerCase() === "carboplatin");
+    renderIndex(`?term=${encodeURIComponent(carbo.key)}`);
+    const n = index.studies.filter((r: { terms: string[] }) => r.terms.includes(carbo.key)).length;
+    expect(n).toBe(carbo.study_count);
+    expect(await screen.findByText(`Showing ${n} of ${index.studies.length}`)).toBeInTheDocument();
+    expect(await screen.findByRole("button", { name: /^carboplatin/i })).toHaveAttribute("aria-pressed", "true");
+  });
+
+  it("filters by sponsor and shows the sponsor's name", async () => {
+    renderIndex("?sponsor=swog+cancer+research+network");
+    const n = index.studies.filter((r: { sponsor_key: string | null }) => r.sponsor_key === "swog cancer research network").length;
+    expect(n).toBeGreaterThan(0);
+    expect(await screen.findByText(`Showing ${n} of ${index.studies.length}`)).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /SWOG Cancer Research Network/ })).toHaveAttribute("aria-pressed", "true");
+  });
+
+  it("removing a chip clears its param", async () => {
+    renderIndex("?sponsor=swog+cancer+research+network&phase=Phase+3");
+    await userEvent.click(await screen.findByRole("button", { name: /SWOG Cancer Research Network/ }));
+    expect(screen.getByTestId("location").textContent).toBe("?phase=Phase+3");
+  });
+
+  it("shows an unknown term key as-is with the empty state", async () => {
+    renderIndex("?term=kw%3Anot-a-real-keyword");
+    expect(await screen.findByText("No studies match these filters.")).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /kw:not-a-real-keyword/ })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Reset filters" })).toBeInTheDocument();
   });
 
   it("marks enriched rows", async () => {

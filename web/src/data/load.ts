@@ -1,4 +1,4 @@
-import type { Aggregates, ConceptsFile, IndexFile, ProcessedStudy, Taxonomy } from "./types";
+import type { Aggregates, ConceptsFile, IndexFile, ProcessedStudy, Taxonomy, TermsFile } from "./types";
 
 /** URL of a data file, relative to the site's base path (works on GitHub Pages and in dev). */
 export function dataUrl(path: string): string {
@@ -38,6 +38,7 @@ export const loadIndex = (fetchFn: typeof fetch = fetch) => required<IndexFile>(
 export const loadAggregates = (fetchFn: typeof fetch = fetch) => required<Aggregates>("aggregates.json", fetchFn);
 export const loadTaxonomy = (fetchFn: typeof fetch = fetch) => required<Taxonomy>("taxonomy.json", fetchFn);
 export const loadConcepts = (fetchFn: typeof fetch = fetch) => required<ConceptsFile>("concepts.json", fetchFn);
+export const loadTerms = (fetchFn: typeof fetch = fetch) => required<TermsFile>("terms.json", fetchFn);
 
 /** The processed record for a cached study, or null when the study isn't in the cached sample. */
 export const loadStudy = (nct: string, fetchFn: typeof fetch = fetch) =>

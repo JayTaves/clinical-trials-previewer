@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { FilterChips, type FilterOption } from "../components/FilterChips";
-import { loadAggregates, loadConcepts, loadIndex } from "../data/load";
+import { loadAggregates, loadConcepts, loadIndex, loadTerms } from "../data/load";
 import type { Aggregates, ConceptSummary, IndexFile, IndexRow } from "../data/types";
 
 function options(rows: IndexRow[], key: "phase_label" | "status_group", order: string[]): FilterOption[] {
@@ -20,6 +20,7 @@ export function IndexPage() {
   const [index, setIndex] = useState<IndexFile | null>(null);
   const [aggregates, setAggregates] = useState<Aggregates | null>(null);
   const [concepts, setConcepts] = useState<Map<string, ConceptSummary>>(new Map());
+  const [termLabels, setTermLabels] = useState<Map<string, string>>(new Map());
   const [error, setError] = useState<string | null>(null);
   const [params, setParams] = useSearchParams();
 
@@ -34,6 +35,9 @@ export function IndexPage() {
     loadConcepts()
       .then((f) => setConcepts(new Map(f.concepts.map((c) => [c.id, c]))))
       .catch(() => undefined); // only labels the concept filter
+    loadTerms()
+      .then((f) => setTermLabels(new Map(f.terms.map((t) => [t.key, t.label]))))
+      .catch(() => undefined); // only labels the topic and drug filters
   }, []);
 
   const phases = params.getAll("phase");
@@ -41,15 +45,18 @@ export function IndexPage() {
   const aiOnly = params.get("ai") === "1";
   const q = params.get("q") ?? "";
   const conceptIds = params.getAll("concept");
+  const termKeys = params.getAll("term");
+  const sponsor = params.get("sponsor");
 
   const rows = useMemo(() => {
     if (!index) return [];
     return index.studies
       .filter((r) => (!phases.length || phases.includes(r.phase_label)) && (!statuses.length || statuses.includes(r.status_group)))
       .filter((r) => (!aiOnly || r.enriched) && matches(r, q))
-      .filter((r) => conceptIds.every((c) => r.concepts.includes(c)))
+      .filter((r) => conceptIds.every((c) => r.concepts.includes(c)) && termKeys.every((t) => r.terms.includes(t)))
+      .filter((r) => !sponsor || r.sponsor_key === sponsor)
       .sort((a, b) => Number(b.enriched) - Number(a.enriched) || (b.start ?? "").localeCompare(a.start ?? ""));
-  }, [index, phases.join("|"), statuses.join("|"), aiOnly, q, conceptIds.join("|")]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [index, phases.join("|"), statuses.join("|"), aiOnly, q, conceptIds.join("|"), termKeys.join("|"), sponsor]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const update = (fn: (p: URLSearchParams) => void) => {
     const next = new URLSearchParams(params);
@@ -68,6 +75,12 @@ export function IndexPage() {
   if (!index || !aggregates) return <p role="status">Loading studies…</p>;
 
   const enrichedCount = index.studies.filter((r) => r.enriched).length;
+  const sponsorName = sponsor ? index.studies.find((r) => r.sponsor_key === sponsor)?.sponsor ?? sponsor : null;
+  const chips: { key: string; value: string; label: string; kind: string }[] = [
+    ...conceptIds.map((id) => ({ key: "concept", value: id, label: concepts.get(id)?.label ?? id, kind: "Eligibility mentions" })),
+    ...termKeys.map((k) => ({ key: "term", value: k, label: termLabels.get(k) ?? k, kind: k.startsWith("drug:") ? "Drug" : "Topic" })),
+    ...(sponsor ? [{ key: "sponsor", value: sponsor, label: sponsorName ?? sponsor, kind: "Sponsor" }] : []),
+  ];
   return (
     <div className="index">
       <h1>Small cell lung cancer trials</h1>
@@ -92,14 +105,14 @@ export function IndexPage() {
           <input type="checkbox" checked={aiOnly} onChange={() => update((p) => (aiOnly ? p.delete("ai") : p.set("ai", "1")))} />
           Only studies with AI summaries
         </label>
-        {conceptIds.length > 0 && (
+        {chips.length > 0 && (
           <fieldset className="filter">
-            <legend>Eligibility mentions</legend>
+            <legend>Filtered by</legend>
             <ul className="chips">
-              {conceptIds.map((id) => (
-                <li key={id}>
-                  <button type="button" className="chip chip-toggle" aria-pressed="true" onClick={() => toggle("concept", id)}>
-                    {concepts.get(id)?.label ?? id} <span aria-hidden="true">×</span>
+              {chips.map((c) => (
+                <li key={`${c.key}-${c.value}`}>
+                  <button type="button" className="chip chip-toggle" aria-pressed="true" onClick={() => toggle(c.key, c.value)}>
+                    {c.label} <span className="muted small">· {c.kind}</span> <span aria-hidden="true">×</span>
                     <span className="visually-hidden"> (remove filter)</span>
                   </button>
                 </li>
