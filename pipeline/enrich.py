@@ -14,13 +14,14 @@ from pipeline.llm import DEFAULT_MODEL, PRICES, LlmRunner, TaskResult
 from pipeline.models import Study
 from pipeline.normalize import normalize
 from pipeline.tags import load_taxonomy
-from pipeline.tasks import eligibility, summary, tagging
+from pipeline.tasks import eligibility, eligibility_v3, summary, tagging
 
 SAMPLE_FILE = Path("pipeline/config/enrich_sample.txt")
 STUDIES_DIR = Path("data/raw/ctgov/studies")
 CACHE_DIR = Path("data/llm-cache")
 # Expected output tokens per call, including ~300 thinking (see the cost estimate).
-EXPECTED_OUTPUT = {"summary": 450, "judge": 500, "eligibility": 1800, "tagging": 700}
+# Eligibility is per study from Run 1 (~5,000 tokens with quotes); v3 drops the quotes, about a quarter of it.
+EXPECTED_OUTPUT = {"summary": 450, "judge": 500, "eligibility": 3800, "tagging": 700}
 
 
 def read_sample_ids(path: Path = SAMPLE_FILE) -> list[str]:
@@ -44,7 +45,7 @@ def input_chars(study: Study) -> dict[str, int]:
     return {
         "summary": len((prompts / f"{summary.SUMMARY_VERSION}.md").read_text()) + len(record),
         "judge": len((prompts / f"{summary.JUDGE_VERSION}.md").read_text()) + len(record) + 200,
-        "eligibility": len((prompts / f"{eligibility.ELIGIBILITY_VERSION}.md").read_text())
+        "eligibility": len((prompts / f"{eligibility_v3.ELIGIBILITY_V3_VERSION}.md").read_text())
         + len(eligibility.eligibility_input(study, lines)),
         "tagging": len((prompts / f"{tagging.TAGGING_VERSION}.md").read_text())
         + len(tagging.taxonomy_prompt(taxonomy)) + len(tagging.tagging_input(study)),
@@ -66,11 +67,10 @@ def estimate(chars_per_study: list[dict[str, int]], model: str) -> dict[str, flo
 def run_enrich(ids: list[str], runner: LlmRunner, max_cost: float = 10.0, workers: int = 4) -> list[TaskResult]:
     studies = [load_study(nct) for nct in ids]
     taxonomy = load_taxonomy()
-    jobs = []
-    for s in studies:
-        jobs.append(lambda s=s: list(summary.run_summary(runner, s)))
-        jobs.append(lambda s=s: [eligibility.run_eligibility(runner, s)])
-        jobs.append(lambda s=s: [tagging.run_tagging(runner, s, taxonomy)])
+    def jobs_for(s):
+        return [lambda s=s: list(summary.run_summary(runner, s)),
+                lambda s=s: [eligibility_v3.run_eligibility_v3(runner, s)],
+                lambda s=s: [tagging.run_tagging(runner, s, taxonomy)]]
 
     results: list[TaskResult] = []
     spent = 0.0
@@ -82,8 +82,7 @@ def run_enrich(ids: list[str], runner: LlmRunner, max_cost: float = 10.0, worker
             return []
         return job()
 
-    with ThreadPoolExecutor(max_workers=workers) as pool:
-        futures = [pool.submit(guarded, job) for job in jobs]
+    def collect(futures):
         for future in as_completed(futures):
             for r in future.result():
                 if r is None:
@@ -97,6 +96,13 @@ def run_enrich(ids: list[str], runner: LlmRunner, max_cost: float = 10.0, worker
                     if spent > max_cost and not stop.is_set():
                         stop.set()
                         print(f"Stopping: spent ${spent:.2f} > --max-cost ${max_cost:.2f}", file=sys.stderr)
+
+    # Each task's system prompt is cached by the API once a call with it has finished, so the first study runs
+    # alone; the rest then read those prompts from the cache instead of paying for them in full.
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        if studies:
+            collect([pool.submit(guarded, job) for job in jobs_for(studies[0])])
+        collect([pool.submit(guarded, job) for s in studies[1:] for job in jobs_for(s)])
     return results
 
 

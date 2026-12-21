@@ -238,7 +238,9 @@ class TimeWindow(Model):
     text: str = Field(description="The time phrase as written.")
 
 
-class CriterionV2(Model):
+class CriterionV3(Model):
+    """A criterion that points at its line instead of quoting it: the build fills in the line's text."""
+
     line: int = Field(description="Number of the line this comes from.")
     section: Literal["inclusion", "exclusion"] = Field(description="Where the registry lists it (decided by the model for unsectioned lines).")
     effect: Literal["required", "excluded"] = Field(
@@ -256,6 +258,9 @@ class CriterionV2(Model):
         default=None, description="Criteria sharing a number are alternatives: meeting any one of them is enough."
     )
     drugs: list[str] = Field(default_factory=list, description="Specific drugs named, by generic name.")
+
+
+class CriterionV2(CriterionV3):
     source_text: str = Field(description="Exact words from the line, copied character for character.")
 
 

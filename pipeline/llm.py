@@ -30,17 +30,33 @@ PRICES: dict[str, tuple[float, float]] = {
     "claude-haiku-5-5": (0.10, 0.50),
 }
 
+# Prompt caching, as multiples of the input price: a 5-minute cache write, and a cache read.
+CACHE_WRITE = 1.25
+CACHE_READ: dict[str, float] = {"claude-opus-5-5": 0.05, "claude-sonnet-5-5": 0.05, "claude-haiku-5-5": 0.10}
+
 Check = Callable[[Any], list[str]]
 
 
 @dataclass
+class PartialRepair:
+    """A cheaper repair: a prompt covering only what failed, and how to merge the answer into the previous one."""
+    prompt: str
+    merge: Callable[[Any], Any]
+
+
+Repair = Callable[[Any, list[str]], "PartialRepair | None"]
+
+
+@dataclass
 class Usage:
-    input_tokens: int = 0
+    input_tokens: int = 0  # uncached input only; the API reports cached tokens separately
     output_tokens: int = 0
+    cache_creation_input_tokens: int = 0
+    cache_read_input_tokens: int = 0
 
     def add(self, usage: Any) -> None:
-        self.input_tokens += int(getattr(usage, "input_tokens", 0) or 0)
-        self.output_tokens += int(getattr(usage, "output_tokens", 0) or 0)
+        for name in ("input_tokens", "output_tokens", "cache_creation_input_tokens", "cache_read_input_tokens"):
+            setattr(self, name, getattr(self, name) + int(getattr(usage, name, 0) or 0))
 
 
 @dataclass
@@ -56,6 +72,7 @@ class TaskResult:
     usage: Usage = field(default_factory=Usage)
     cost_usd: float = 0.0
     cached: bool = False
+    repair_errors: list[list[str]] = field(default_factory=list)
 
 
 def input_hash(system: str, user: str, prompt_version: str, model: str, schema: type[BaseModel]) -> str:
@@ -69,7 +86,9 @@ def input_hash(system: str, user: str, prompt_version: str, model: str, schema: 
 
 def cost(model: str, usage: Usage) -> float:
     price_in, price_out = PRICES.get(model, PRICES[DEFAULT_MODEL])
-    return (usage.input_tokens * price_in + usage.output_tokens * price_out) / 1_000_000
+    read = CACHE_READ.get(model, 0.10)
+    return (usage.input_tokens * price_in + usage.cache_creation_input_tokens * price_in * CACHE_WRITE
+            + usage.cache_read_input_tokens * price_in * read + usage.output_tokens * price_out) / 1_000_000
 
 
 def _repair_prompt(user: str, previous: BaseModel, errors: list[str]) -> str:
@@ -122,6 +141,7 @@ class LlmRunner:
             usage=Usage(**data.get("usage", {})),
             cost_usd=data.get("cost_usd", 0.0),
             cached=True,
+            repair_errors=data.get("repair_errors", []),
         )
 
     def _save(self, result: TaskResult) -> None:
@@ -134,7 +154,10 @@ class LlmRunner:
             "errors": result.errors,
             "flags": result.flags,
             "repairs": result.repairs,
-            "usage": {"input_tokens": result.usage.input_tokens, "output_tokens": result.usage.output_tokens},
+            "usage": {"input_tokens": result.usage.input_tokens, "output_tokens": result.usage.output_tokens,
+                      "cache_creation_input_tokens": result.usage.cache_creation_input_tokens,
+                      "cache_read_input_tokens": result.usage.cache_read_input_tokens},
+            "repair_errors": result.repair_errors,
             "cost_usd": round(result.cost_usd, 6),
         }
         path.write_text(json.dumps(data, indent=2, ensure_ascii=False, sort_keys=True) + "\n")
@@ -150,6 +173,7 @@ class LlmRunner:
         validate: Check,
         flag: Check | None = None,
         max_tokens: int | None = None,
+        repair: Repair | None = None,
     ) -> TaskResult:
         model = self.model_for(task)
         digest = input_hash(system, user, prompt_version, model, schema)
@@ -165,6 +189,10 @@ class LlmRunner:
         status: ValidationStatus = "failed"
         prompt = user
         attempts = 0
+        merge: Callable[[Any], Any] | None = None
+        repair_errors: list[list[str]] = []
+        # The system prompt is the same for every study of a task, so it is cached; the study text is not.
+        system_blocks = [{"type": "text", "text": system, "cache_control": {"type": "ephemeral"}}]
 
         for attempts in range(self.max_repairs + 1):
             # Streamed: long structured outputs (eligibility) exceed the SDK's non-streaming time limit.
@@ -175,7 +203,7 @@ class LlmRunner:
                 fallbacks="default",
                 output_config={"effort": self.effort},
                 output_format=schema,
-                system=system,
+                system=system_blocks,
                 messages=[{"role": "user", "content": prompt}],
             ) as stream:
                 response = stream.get_final_message()
@@ -187,12 +215,14 @@ class LlmRunner:
             if response.stop_reason == "max_tokens" or response.parsed_output is None:
                 errors = [f"no complete structured output (stop_reason={response.stop_reason})"]
                 continue  # nothing to repair from; retry the original prompt
-            output = response.parsed_output
+            output = merge(response.parsed_output) if merge else response.parsed_output
             errors = validate(output)
             if not errors:
                 status = "passed"
                 break
-            prompt = _repair_prompt(user, output, errors)
+            repair_errors.append(errors)
+            partial = repair(output, errors) if repair else None
+            prompt, merge = (partial.prompt, partial.merge) if partial else (_repair_prompt(user, output, errors), None)
 
         flags = (flag(output) if flag else []) if status == "passed" and output is not None else []
         if flags:
@@ -215,6 +245,7 @@ class LlmRunner:
             repairs=attempts,
             usage=usage,
             cost_usd=cost(model, usage),
+            repair_errors=repair_errors,
         )
         self._save(result)
         return result

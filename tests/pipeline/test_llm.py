@@ -3,7 +3,7 @@ import json
 import pytest
 from pydantic import BaseModel
 
-from pipeline.llm import PRICES, LlmRunner, input_hash
+from pipeline.llm import PRICES, LlmRunner, PartialRepair, input_hash
 from tests.pipeline.fakes import FakeAnthropic, response
 
 
@@ -31,7 +31,7 @@ def test_request_shape(tmp_path):
     assert call["fallbacks"] == "default"
     assert call["output_config"] == {"effort": "low"}
     assert call["output_format"] is Out
-    assert call["system"] == "sys"
+    assert call["system"] == [{"type": "text", "text": "sys", "cache_control": {"type": "ephemeral"}}]
     assert call["messages"] == [{"role": "user", "content": "Question about NCT1"}]
     assert result.status == "passed" and result.output == Out(answer="ok")
 
@@ -104,3 +104,40 @@ def test_cost_from_usage(tmp_path):
     runner, _ = _runner(tmp_path, [response(Out(answer="ok"), input_tokens=1000, output_tokens=500)])
     assert _run(runner).cost_usd == pytest.approx(0.014)
     assert PRICES["claude-opus-5-5"] == (4.0, 20.0)
+
+
+def test_cost_prices_cache_writes_and_reads(tmp_path):
+    runner, _ = _runner(tmp_path, [response(Out(answer="ok"), input_tokens=100, output_tokens=500,
+                                            cache_creation_input_tokens=1000, cache_read_input_tokens=2000)])
+    result = _run(runner)
+    # 100 x $4 + 1,000 x $5 (write, 1.25x) + 2,000 x $0.20 (read, 5%) + 500 x $20, per million
+    assert result.cost_usd == pytest.approx(0.0158)
+    saved = json.loads((tmp_path / "demo" / "NCT1.json").read_text())["usage"]
+    assert saved == {"input_tokens": 100, "output_tokens": 500, "cache_creation_input_tokens": 1000, "cache_read_input_tokens": 2000}
+
+
+def test_old_cache_files_without_cache_fields_still_load(tmp_path):
+    runner, _ = _runner(tmp_path, [response(Out(answer="ok"))])
+    _run(runner)
+    path = tmp_path / "demo" / "NCT1.json"
+    data = json.loads(path.read_text()); data["usage"] = {"input_tokens": 1, "output_tokens": 2}
+    path.write_text(json.dumps(data))
+    assert runner.cached("demo", "NCT1", Out).usage.cache_read_input_tokens == 0
+
+
+def test_partial_repair_sends_only_the_failing_part_and_merges(tmp_path):
+    runner, fake = _runner(tmp_path, [response(Out(answer="bad part")), response(Out(answer="fixed part"))])
+    hook = lambda out, errors: PartialRepair(prompt="fix only the part", merge=lambda new: Out(answer=new.answer + " merged"))
+    result = runner.run(task="demo", nct_id="NCT1", prompt_version="v1", system="sys", user="u", schema=Out,
+                        validate=lambda o: [] if o.answer.endswith("merged") else ["part is bad"], repair=hook)
+    assert fake.calls[1]["messages"][-1]["content"] == "fix only the part"
+    assert result.status == "passed" and result.output == Out(answer="fixed part merged") and result.repairs == 1
+    saved = json.loads((tmp_path / "demo" / "NCT1.json").read_text())
+    assert saved["repair_errors"] == [["part is bad"]]
+
+
+def test_partial_repair_can_decline_and_fall_back_to_a_full_repair(tmp_path):
+    runner, fake = _runner(tmp_path, [response(Out(answer="bad")), response(Out(answer="good"))])
+    result = runner.run(task="demo", nct_id="NCT1", prompt_version="v1", system="sys", user="Question", schema=Out,
+                        validate=lambda o: [] if o.answer == "good" else ["must be good"], repair=lambda o, e: None)
+    assert "Question" in fake.calls[1]["messages"][-1]["content"] and result.status == "passed"

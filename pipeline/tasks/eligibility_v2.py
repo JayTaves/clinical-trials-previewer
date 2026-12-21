@@ -23,7 +23,7 @@ class EligibilityV2Out(Model):
     fit_issues: list[FitIssue] = Field(default_factory=list)
 
 
-def check_eligibility_v2(out: EligibilityV2Out, lines: list[CriterionLine]) -> list[str]:
+def check_eligibility_v2(out: EligibilityV2Out, lines: list[CriterionLine], quotes: bool = True) -> list[str]:
     errors: list[str] = []
     by_index = {l.index: l for l in lines}
     covered: set[int] = {n.line for n in out.non_criteria}
@@ -34,10 +34,10 @@ def check_eligibility_v2(out: EligibilityV2Out, lines: list[CriterionLine]) -> l
     for c in out.criteria:
         line = by_index.get(c.line)
         if line is None:
-            errors.append(f"criterion '{c.source_text[:60]}' cites line {c.line}, which does not exist")
+            errors.append(f"criterion '{c.concept[:60]}' cites line {c.line}, which does not exist")
             continue
         covered.add(c.line)
-        if not _squash(c.source_text) or _squash(c.source_text) not in _squash(line.text):
+        if quotes and (not _squash(c.source_text) or _squash(c.source_text) not in _squash(line.text)):
             errors.append(f"source_text '{c.source_text}' is not an exact quote from line {c.line}: '{line.text}'")
         if line.section != "unsectioned" and c.section != line.section:
             errors.append(f"criterion from line {c.line} must have section '{line.section}', not '{c.section}'")

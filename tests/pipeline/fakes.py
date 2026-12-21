@@ -6,12 +6,15 @@ from contextlib import contextmanager
 from types import SimpleNamespace
 
 
-def response(parsed=None, stop_reason="end_turn", input_tokens=1000, output_tokens=500, model="claude-opus-5-5"):
+def response(parsed=None, stop_reason="end_turn", input_tokens=1000, output_tokens=500, model="claude-opus-5-5",
+             cache_creation_input_tokens=0, cache_read_input_tokens=0):
     return SimpleNamespace(
         parsed_output=parsed,
         stop_reason=stop_reason,
         model=model,
-        usage=SimpleNamespace(input_tokens=input_tokens, output_tokens=output_tokens),
+        usage=SimpleNamespace(input_tokens=input_tokens, output_tokens=output_tokens,
+                              cache_creation_input_tokens=cache_creation_input_tokens,
+                              cache_read_input_tokens=cache_read_input_tokens),
         content=[],
     )
 

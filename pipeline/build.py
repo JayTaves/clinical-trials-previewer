@@ -68,11 +68,17 @@ def load_enrichment(nct: str, taxonomy: Taxonomy, cache: Path = CACHE, study: St
             judge_faithful=judge["output"]["faithful"] if judge else None,
             judge_notes=(judge["output"]["notes"] or None) if judge else None,
         )
-    v2 = _cached("eligibility_v2", nct, cache)
+    split = split_criteria(study.eligibility.criteria_text) if study else []
+    text_of = {l.index: l.text for l in split}
+    v3 = _cached("eligibility_v3", nct, cache) if study else None  # v3 names lines, so it needs the study's text
+    v2 = v3 or _cached("eligibility_v2", nct, cache)
     if (e := v2 or _cached("eligibility", nct, cache)) is not None:
-        shown = ([from_v2(CriterionV2(**c)) for c in e["output"]["criteria"]] if v2
-                 else [from_v1(Criterion(**c)) for c in e["output"]["criteria"]])
-        split = split_criteria(study.eligibility.criteria_text) if study else []
+        if v3:
+            shown = [from_v2(CriterionV2(**c, source_text=text_of.get(c["line"], ""))) for c in e["output"]["criteria"]]
+        elif v2:
+            shown = [from_v2(CriterionV2(**c)) for c in e["output"]["criteria"]]
+        else:
+            shown = [from_v1(Criterion(**c)) for c in e["output"]["criteria"]]
         cohort_of = {l.index: l.cohort for l in split if l.cohort}
         enrichment.eligibility = AiEligibility(
             version="v2" if v2 else "v1",
