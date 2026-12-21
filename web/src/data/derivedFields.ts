@@ -24,6 +24,41 @@ export const DERIVED_FIELDS: DerivedField[] = [
     field: "concepts.json: study_count",
     how: "How many AI-enriched studies have at least one criterion linked to the concept.",
   },
+  {
+    key: "DisplayCriterion.cohorts",
+    field: "enrichment.eligibility.criteria[].cohorts",
+    how: 'The cohorts a criterion\'s lines fall under, read from headings such as "Inclusion Criteria (Cohort A)". Criteria a multi-cohort trial repeats word for word under each cohort are merged into one, keeping every source line.',
+  },
+  {
+    key: "AiEligibility.cohort_count",
+    field: "enrichment.eligibility.cohort_count",
+    how: "How many distinct cohorts the criteria headings name; 0 when there are none.",
+  },
+  {
+    key: "Term.other_count",
+    field: "terms[].other_count",
+    how: "How many other studies in this sample share the topic or drug.",
+  },
+  {
+    key: "TermSummary.study_count",
+    field: "terms.json: study_count",
+    how: "How many studies in this sample have the topic or drug.",
+  },
+  {
+    key: "IndexRow.terms",
+    field: "terms (study list)",
+    how: "Every topic and drug key a study has: condition MeSH terms, AI tags, registry keywords (merged into a MeSH term or tag when the wording matches) and drugs, keyed by RxNorm ID, else NCI Thesaurus code, else name. Used to filter the study list.",
+  },
+  {
+    key: "IndexRow.sponsor_key",
+    field: "sponsor_key (study list)",
+    how: "The lead sponsor's name, lowercased with spaces squashed, so the same sponsor spelled slightly differently filters together.",
+  },
+  {
+    key: "ProcessedStudy.sponsor_study_count",
+    field: "sponsor_study_count",
+    how: "How many studies in this sample have the same lead sponsor, this one included.",
+  },
   { key: "Study.url", field: "url", how: "Built from the NCT ID: the official record on ClinicalTrials.gov." },
   {
     key: "PhaseInfo.label",

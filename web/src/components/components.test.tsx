@@ -113,7 +113,7 @@ describe("Eligibility", () => {
   });
 
   it("groups by effect, so an inclusion 'No X' reads as X under Who can't join", () => {
-    const base = { line: 0, type: "comorbidity", concept_ids: [], qualifiers: [], operator: null, value: null, unit: null,
+    const base = { lines: [0], cohorts: [], type: "comorbidity", concept_ids: [], qualifiers: [], operator: null, value: null, unit: null,
       time_window: null, applies_to: "all", any_of_group: null, drugs: [], source_text: "No brain metastases" } as const;
     const p = processed("NCT06211036");
     const ai = { ...p.enrichment!.eligibility!, criteria: [{ ...base, section: "inclusion", effect: "excluded", concept: "brain metastases" } as const] };
@@ -124,7 +124,7 @@ describe("Eligibility", () => {
   });
 
   it("shows qualifiers, limits, time windows and subgroups in one line", () => {
-    const c = { line: 0, section: "exclusion", effect: "excluded", type: "comorbidity", concept: "brain metastases", concept_ids: [],
+    const c = { lines: [0], cohorts: [], section: "exclusion", effect: "excluded", type: "comorbidity", concept: "brain metastases", concept_ids: [],
       qualifiers: ["untreated"], operator: null, value: null, unit: null, time_window: "within 28 days", applies_to: "all",
       any_of_group: null, drugs: [], source_text: "x" } as const;
     expect(condition(c)).toBe("Untreated brain metastases (within 28 days)");
