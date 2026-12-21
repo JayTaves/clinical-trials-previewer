@@ -1,0 +1,444 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "fit issue: no_good_fit: Participants who received 1 cycle of chemotherapy (without i",
+    "fit issue: missing_info: Participants with adequately treated and stable brain metast",
+    "fit issue: missing_info: except for certain low-risk cancers"
+  ],
+  "input_hash": "9d6cbbe7bf59f7c076de93da74db1a466c3bfbb1e5d5f2c024ff621aeb894dc9",
+  "output": {
+    "criteria": [
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "small cell lung cancer",
+        "drugs": [],
+        "effect": "required",
+        "line": 0,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Histologically or cytologically confirmed extensive-stage small cell lung cancer (ES-SCLC).",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "extensive-stage disease",
+        "drugs": [],
+        "effect": "required",
+        "line": 0,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "extensive-stage small cell lung cancer (ES-SCLC)",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "other",
+        "concept": "systemic therapy for extensive-stage disease",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 1,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "For Phase 2 (except the Part B doublet cohort) and Phase 3: no prior systemic therapy for ES-SCLC.",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "prior_treated_patients",
+        "concept": "chemotherapy for limited-stage disease",
+        "drugs": [],
+        "effect": "required",
+        "line": 2,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Treatment-free for at least 6 months since last chemo/radiotherapy, among those treated (with curative intent) with prior chemo/radiotherapy for limited-stage SCLC",
+        "time_window": {
+          "amount": 6.0,
+          "anchor": "not_stated",
+          "relation": "at_least",
+          "text": "for at least 6 months since last chemo/radiotherapy",
+          "unit": "months"
+        },
+        "type": "washout",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "prior_treated_patients",
+        "concept": "radiotherapy for limited-stage disease",
+        "drugs": [],
+        "effect": "required",
+        "line": 2,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Treatment-free for at least 6 months since last chemo/radiotherapy, among those treated (with curative intent) with prior chemo/radiotherapy for limited-stage SCLC",
+        "time_window": {
+          "amount": 6.0,
+          "anchor": "not_stated",
+          "relation": "at_least",
+          "text": "for at least 6 months since last chemo/radiotherapy",
+          "unit": "months"
+        },
+        "type": "washout",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "measurable disease",
+        "drugs": [],
+        "effect": "required",
+        "line": 3,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Have at least one measurable lesion as the targeted lesion based on RECIST V1.1.",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "ECOG performance status",
+        "drugs": [],
+        "effect": "required",
+        "line": 4,
+        "operator": "<=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Eastern Cooperative Oncology Group performance status of 0 or 1.",
+        "time_window": null,
+        "type": "performance_status",
+        "unit": "points",
+        "value": 1.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "adequate organ function",
+        "drugs": [],
+        "effect": "required",
+        "line": 5,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Adequate organ function",
+        "time_window": null,
+        "type": "organ_function",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "central nervous system lesions",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 6,
+        "operator": null,
+        "qualifiers": [
+          "active"
+        ],
+        "section": "exclusion",
+        "source_text": "Active central nervous system (CNS) lesions, including brainstem, meningeal, or spinal cord metastases/compression.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "spinal cord compression",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 6,
+        "operator": null,
+        "qualifiers": [
+          "active"
+        ],
+        "section": "exclusion",
+        "source_text": "Active central nervous system (CNS) lesions, including brainstem, meningeal, or spinal cord metastases/compression.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "leptomeningeal disease",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 7,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Leptomeningeal disease",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "risk of hemorrhage",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 8,
+        "operator": null,
+        "qualifiers": [
+          "clinically_significant"
+        ],
+        "section": "exclusion",
+        "source_text": "Clinically significant risk of hemorrhage or fistula",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "risk of fistula",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 8,
+        "operator": null,
+        "qualifiers": [
+          "clinically_significant"
+        ],
+        "section": "exclusion",
+        "source_text": "Clinically significant risk of hemorrhage or fistula",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "major blood vessel invasion",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 8,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "radiographic evidence of major blood vessel invasion/infiltration",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "tumor invasion of critical organs",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 8,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "tumor invasion of critical organs.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "other malignancy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 9,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "History of another malignancy within 2 years, except for certain low-risk cancers.",
+        "time_window": {
+          "amount": 2.0,
+          "anchor": "not_stated",
+          "relation": "within",
+          "text": "within 2 years",
+          "unit": "years"
+        },
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "autoimmune disease",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 10,
+        "operator": null,
+        "qualifiers": [
+          "active",
+          "requiring_treatment"
+        ],
+        "section": "exclusion",
+        "source_text": "Active autoimmune diseases requiring systemic treatment within the past 2 years",
+        "time_window": {
+          "amount": 2.0,
+          "anchor": "not_stated",
+          "relation": "within",
+          "text": "within the past 2 years",
+          "unit": "years"
+        },
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "non-infectious interstitial lung disease",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 11,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Evidence of non-infectious/drug-induced interstitial lung disease (ILD)",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "drug-induced interstitial lung disease",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 11,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Evidence of non-infectious/drug-induced interstitial lung disease (ILD)",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "pneumonitis",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 11,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Evidence of non-infectious/drug-induced interstitial lung disease (ILD) or pneumonitis",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "severe pulmonary condition",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 11,
+        "operator": null,
+        "qualifiers": [
+          "severe"
+        ],
+        "section": "exclusion",
+        "source_text": "certain severe pulmonary conditions.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "significant comorbidities",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 12,
+        "operator": null,
+        "qualifiers": [
+          "uncontrolled",
+          "clinically_significant"
+        ],
+        "section": "exclusion",
+        "source_text": "Uncontrolled significant comorbidities within 6 months before study treatment",
+        "time_window": {
+          "amount": 6.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 6 months before study treatment",
+          "unit": "months"
+        },
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      }
+    ],
+    "fit_issues": [
+      {
+        "issue": "no_good_fit",
+        "item": "Participants who received 1 cycle of chemotherapy (without immunotherapy) for management of life-threatening ES-SCLC are eligible if all other criteria are met.",
+        "note": "There is no field for the one-cycle chemotherapy exception, and the cohort-specific rule can only be recorded as applies_to other."
+      },
+      {
+        "issue": "missing_info",
+        "item": "Participants with adequately treated and stable brain metastases, or certain untreated asymptomatic brain metastases, may be eligible.",
+        "note": "The conditions under which brain metastases are allowed are only summarized, so no specific requirement can be recorded."
+      },
+      {
+        "issue": "missing_info",
+        "item": "except for certain low-risk cancers",
+        "note": "The excepted low-risk cancers are not listed, and there is no field for exceptions."
+      }
+    ],
+    "non_criteria": []
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T22:16:57+00:00",
+    "input_hash": "9d6cbbe7bf59f7c076de93da74db1a466c3bfbb1e5d5f2c024ff621aeb894dc9",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "eligibility_v2",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

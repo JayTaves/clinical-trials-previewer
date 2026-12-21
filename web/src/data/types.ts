@@ -302,6 +302,10 @@ export interface IndexRow {
   enrollment_bucket: string | null;
   enrollment_count: number | null;
   enrollment_type: ("ACTUAL" | "ESTIMATED") | null;
+  /**
+   * In the small cell lung cancer set that the overview counts cover.
+   */
+  in_universe: boolean;
   nct_id: string;
   phase_label: string;
   phase_rank: number | null;
@@ -386,6 +390,10 @@ export interface ProcessedStudy {
    * Size bucket relative to all SCLC studies.
    */
   enrollment_bucket: string | null;
+  /**
+   * In the small cell lung cancer set that the overview counts cover.
+   */
+  in_universe: boolean;
   related: Related[];
   /**
    * Cached studies with the same lead sponsor, this one included.

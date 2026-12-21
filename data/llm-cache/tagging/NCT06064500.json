@@ -1,22 +1,15 @@
 {
-  "cost_usd": 0.032504,
+  "cost_usd": 0.0,
   "errors": [],
   "flags": [
-    "1 new tag(s) proposed",
-    "1 fit issue(s) reported"
+    "1 new tag(s) proposed"
   ],
-  "input_hash": "cad4126f73f8971edc2687d4dbe74fba15c4c04c5d8c3e54b5f780389173efa3",
+  "input_hash": "2d94810276c68b5b3f562b0a57438da829c59bc099aad1fca9280eaf9436905a",
   "output": {
-    "fit_issues": [
-      {
-        "issue": "ambiguous",
-        "item": "Symptomatic central nervous system (CNS) metastases",
-        "note": "Only symptomatic CNS metastases are excluded; asymptomatic ones may be allowed but this is not explicitly stated, so brain_metastases was not assigned."
-      }
-    ],
+    "fit_issues": [],
     "proposals": [
       {
-        "evidence_text": "Expanded Access Protocol",
+        "evidence_text": "Study type: EXPANDED_ACCESS",
         "label": "Expanded access",
         "parent_id": null,
         "type": "design"
@@ -36,29 +29,25 @@
         "tag_id": "t_cell_engager"
       },
       {
-        "evidence_text": "Tarlatamab (AMG 757)",
-        "tag_id": "dll3"
+        "evidence_text": "Single-arm",
+        "tag_id": "single_arm"
       },
       {
         "evidence_text": "Histologically or cytologically confirmed SCLC",
         "tag_id": "sclc_focused"
-      },
-      {
-        "evidence_text": "Single-arm",
-        "tag_id": "single_arm"
       }
     ]
   },
   "provenance": {
-    "generated_at": "2026-12-21T19:06:59+00:00",
-    "input_hash": "cad4126f73f8971edc2687d4dbe74fba15c4c04c5d8c3e54b5f780389173efa3",
-    "model": "claude-opus-5-5",
-    "prompt_version": "tagging_v1+taxonomy1",
+    "generated_at": "2026-12-21T22:35:54+00:00",
+    "input_hash": "2d94810276c68b5b3f562b0a57438da829c59bc099aad1fca9280eaf9436905a",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
     "validation_status": "flagged"
   },
   "repairs": 0,
   "usage": {
-    "input_tokens": 6156,
-    "output_tokens": 394
+    "input_tokens": 0,
+    "output_tokens": 0
   }
 }

@@ -1,31 +1,26 @@
 {
-  "cost_usd": 0.044868,
+  "cost_usd": 0.0,
   "errors": [],
   "flags": [
-    "2 fit issue(s) reported"
+    "1 fit issue(s) reported"
   ],
-  "input_hash": "f6f019c0008fab4579de1cfacc37753393a8ecd99e75bdf69980118d2e66b928",
+  "input_hash": "c1fe73b84a887b247fc5c8ec10733d7024272fa711097323e62b33b3493ec509",
   "output": {
     "fit_issues": [
       {
         "issue": "ambiguous",
-        "item": "Symptomatic cerebral or meningeal metastasis",
-        "note": "Only symptomatic brain metastases are excluded, implying asymptomatic ones are allowed, but this is not explicitly stated."
-      },
-      {
-        "issue": "ambiguous",
-        "item": "After Response to Chemotherapy",
-        "note": "Randomization occurs after response to initial chemotherapy, resembling maintenance, but patients are enrolled as previously untreated and continue chemotherapy."
+        "item": "Extensive-Disease Small-Cell Lung Cancer After Response to Chemotherapy",
+        "note": "Randomization happens after response to pre-randomization chemotherapy, which resembles maintenance, but the record does not say bevacizumab continues alone after chemotherapy, so maintenance was not assigned."
       }
     ],
     "proposals": [],
     "tags": [
       {
-        "evidence_text": "Extensive-Disease Small-Cell Lung Cancer",
+        "evidence_text": "Extended disease as defined by Veteran's Administration Lung Cancer Group (VALG)",
         "tag_id": "extensive_stage"
       },
       {
-        "evidence_text": "previously untreated SCLC patients",
+        "evidence_text": "for previously untreated SCLC patients",
         "tag_id": "first_line"
       },
       {
@@ -37,7 +32,7 @@
         "tag_id": "other_chemotherapy"
       },
       {
-        "evidence_text": "Bevacizumab is a humanized monoclonal antibody which binds to VEGF",
+        "evidence_text": "Bevacizumab is a humanized monoclonal antibody which binds to VEGF (Vascular Endothelial Growth Factor)",
         "tag_id": "anti_angiogenic"
       },
       {
@@ -49,29 +44,25 @@
         "tag_id": "randomized_controlled"
       },
       {
-        "evidence_text": "Non-Small-Cell Lung Cancer or mixed cancer (small-cell / non-small-cell)",
+        "evidence_text": "Small-Cell Lung Cancer histologically or cytologically proved",
         "tag_id": "sclc_focused"
       },
       {
         "evidence_text": "Performance Status (PS)≤ 2",
         "tag_id": "poor_performance_status"
-      },
-      {
-        "evidence_text": "Symptomatic cerebral or meningeal metastasis",
-        "tag_id": "brain_metastases"
       }
     ]
   },
   "provenance": {
-    "generated_at": "2026-12-21T19:04:08+00:00",
-    "input_hash": "f6f019c0008fab4579de1cfacc37753393a8ecd99e75bdf69980118d2e66b928",
-    "model": "claude-opus-5-5",
-    "prompt_version": "tagging_v1+taxonomy1",
+    "generated_at": "2026-12-21T22:35:54+00:00",
+    "input_hash": "c1fe73b84a887b247fc5c8ec10733d7024272fa711097323e62b33b3493ec509",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
     "validation_status": "flagged"
   },
   "repairs": 0,
   "usage": {
-    "input_tokens": 7957,
-    "output_tokens": 652
+    "input_tokens": 0,
+    "output_tokens": 0
   }
 }

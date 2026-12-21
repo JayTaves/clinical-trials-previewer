@@ -1,0 +1,73 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "1 new tag(s) proposed",
+    "2 fit issue(s) reported"
+  ],
+  "input_hash": "882c898cad2c3b425aac7fb6f074908e08199de5ae95712a183d8050f0e9fa82",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "multiple_fit",
+        "item": "patients with SCLC with any level of DLL3 expression",
+        "note": "Only cohort 2 requires DLL3 positivity while SCLC patients enroll at any DLL3 level, so biomarker_selected was left off and dll3 covers the DLL3 eligibility."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Small-Cell Lung Cancer (SCLC) and Other Poorly Differentiated Neuroendocrine Carcinomas (NECs)",
+        "note": "No scope tag covers SCLC plus other neuroendocrine carcinomas; extrapulmonary_neuroendocrine was used since sclc_focused and multi_tumor do not fit."
+      }
+    ],
+    "proposals": [
+      {
+        "evidence_text": "Patient must have accepted to perform pre-treatment, on-treatment, and end-of-treatment tumor and blood biopsies",
+        "label": "Mandatory research biopsies (translational)",
+        "parent_id": null,
+        "type": "design"
+      }
+    ],
+    "tags": [
+      {
+        "evidence_text": "Tarlatamab (AMG 757)",
+        "tag_id": "t_cell_engager"
+      },
+      {
+        "evidence_text": "Tumors from Cohort 2 must be DLL3 positive defined as DLL3 ≥1% or H-score ≥1 by IHC",
+        "tag_id": "dll3"
+      },
+      {
+        "evidence_text": "Other Poorly Differentiated Neuroendocrine Carcinomas (NECs)",
+        "tag_id": "neuroendocrine"
+      },
+      {
+        "evidence_text": "other poorly differentiated NECs whatever the primary",
+        "tag_id": "extrapulmonary_neuroendocrine"
+      },
+      {
+        "evidence_text": "must have been treated with at least 1 line of prior therapy, including a platinum-based regimen",
+        "tag_id": "relapsed_refractory"
+      },
+      {
+        "evidence_text": "open-label, single arm, multicenter, phase 2 platform study",
+        "tag_id": "single_arm"
+      },
+      {
+        "evidence_text": "Patients must have an ECOG performance status ≤2 at the time of screening",
+        "tag_id": "poor_performance_status"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T22:35:55+00:00",
+    "input_hash": "882c898cad2c3b425aac7fb6f074908e08199de5ae95712a183d8050f0e9fa82",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "2 fit issue(s) reported"
+  ],
+  "input_hash": "2ecb1a9d91cefab8c80728416c9d8c732a2c7d77151fb7d4dc0e5002ee812558",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "prospectively collect blood samples from patients with small cell lung cancer",
+        "note": "A biospecimen collection study for biomarker research fits diagnostic_imaging only loosely; no tag covers translational sample banking."
+      },
+      {
+        "issue": "ambiguous",
+        "item": "Arms: Tarlatamab; Other Systemic Therapies",
+        "note": "No treatment is assigned; t_cell_engager reflects the tarlatamab cohort being observed, not a tested intervention."
+      }
+    ],
+    "proposals": [],
+    "tags": [
+      {
+        "evidence_text": "better characterize SCLC treatment in the real-world setting",
+        "tag_id": "real_world_registry"
+      },
+      {
+        "evidence_text": "Pathologically documented small cell lung cancer",
+        "tag_id": "sclc_focused"
+      },
+      {
+        "evidence_text": "identification of predictive biomarkers for treatment-related toxicities",
+        "tag_id": "diagnostic_imaging"
+      },
+      {
+        "evidence_text": "patients receiving tarlatamab or other T cell-engaging therapies",
+        "tag_id": "t_cell_engager"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T22:35:55+00:00",
+    "input_hash": "2ecb1a9d91cefab8c80728416c9d8c732a2c7d77151fb7d4dc0e5002ee812558",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

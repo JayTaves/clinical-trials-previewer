@@ -31,7 +31,10 @@ export function DataProcessing() {
         {aggregates ? ` (${aggregates.universe_count.toLocaleString("en-US")} studies)` : ""}. Counts on the overview
         use all of them. Full records are cached for a sample
         {aggregates ? ` of ${aggregates.cached_count}` : ""}, drawn at random within each phase and status so that rare
-        combinations are included. Any other study ID is fetched live from ClinicalTrials.gov when you open it.
+        combinations are included. A few studies were added by hand on top of that sample, among them studies of
+        other cancers that test a treatment also studied in small cell lung cancer. Those are labelled “Not small cell
+        lung cancer” and left out of the overview counts. Any other study ID is fetched live from ClinicalTrials.gov
+        when you open it.
       </p>
 
       <h2>Privacy</h2>

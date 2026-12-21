@@ -1,65 +1,60 @@
 {
-  "cost_usd": 0.046112,
+  "cost_usd": 0.0,
   "errors": [],
   "flags": [
     "1 new tag(s) proposed",
-    "2 fit issue(s) reported"
+    "1 fit issue(s) reported"
   ],
-  "input_hash": "6a8b6805797c4420b6abf6db47f2bc666bacd6f61308a7edf4f5dc30b4691524",
+  "input_hash": "d04f4fc7a868c06517dcd6a7364aab49c872fdbe1bdba69a3fe04aa0f0c81544",
   "output": {
     "fit_issues": [
       {
         "issue": "ambiguous",
-        "item": "Arms: THERABREAST (D1); THERALUNG (D2); THERABREAST-2 (D3)",
-        "note": "Design is listed as single group, but the trial has three separate non-randomized sub-cohorts, so single_arm is only approximate."
-      },
-      {
-        "issue": "no_good_fit",
-        "item": "Radiotracer targeting somatostatin receptor 2 (SSTR2) ([⁶⁸Ga]Ga-DOTATATE)",
-        "note": "The tracer measures SSTR2 expression but does not select patients by it, and the theranostic radioligand therapy module is not yet defined, so neither biomarker_selected nor other_radiation applies."
+        "item": "participants will receive either a diagnostic agent or a theranostic agent",
+        "note": "Only diagnostic radiotracer cohorts are open; the theranostic (radioligand) module is planned but not described, so other_radiation was not assigned."
       }
     ],
     "proposals": [
       {
-        "evidence_text": "Adaptive Platform Study With Independent Diagnostic and Therapeutic Modules",
-        "label": "Platform trial",
+        "evidence_text": "Radiotracer targeting somatostatin receptor 2 (SSTR2)",
+        "label": "SSTR2 (somatostatin receptor) target",
         "parent_id": null,
-        "type": "design"
+        "type": "biomarker"
       }
     ],
     "tags": [
+      {
+        "evidence_text": "the main objective is to determine the proportion of patients who demonstrate target expression in the brain lesion following a single dose of diagnostic agent",
+        "tag_id": "diagnostic_imaging"
+      },
       {
         "evidence_text": "Solid Tumors With Active Brain Metastases",
         "tag_id": "brain_metastases"
       },
       {
-        "evidence_text": "as assessed by positron emission tomography/computed tomography (PET/CT)",
-        "tag_id": "diagnostic_imaging"
-      },
-      {
-        "evidence_text": "Solid Tumors; HER2-positive Breast Cancer; Triple Negative Breast Cancer (TNBC); Small Cell Lung Cancer ( SCLC )",
+        "evidence_text": "Conditions: Solid Tumors",
         "tag_id": "multi_tumor"
-      },
-      {
-        "evidence_text": "Eastern Cooperative Oncology Group performance status (ECOG PS) ≤ 2.",
-        "tag_id": "poor_performance_status"
       },
       {
         "evidence_text": "model: SINGLE_GROUP",
         "tag_id": "single_arm"
+      },
+      {
+        "evidence_text": "Eastern Cooperative Oncology Group performance status (ECOG PS) ≤ 2.",
+        "tag_id": "poor_performance_status"
       }
     ]
   },
   "provenance": {
-    "generated_at": "2026-12-21T19:03:36+00:00",
-    "input_hash": "6a8b6805797c4420b6abf6db47f2bc666bacd6f61308a7edf4f5dc30b4691524",
-    "model": "claude-opus-5-5",
-    "prompt_version": "tagging_v1+taxonomy1",
+    "generated_at": "2026-12-21T22:35:55+00:00",
+    "input_hash": "d04f4fc7a868c06517dcd6a7364aab49c872fdbe1bdba69a3fe04aa0f0c81544",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
     "validation_status": "flagged"
   },
   "repairs": 0,
   "usage": {
-    "input_tokens": 8578,
-    "output_tokens": 590
+    "input_tokens": 0,
+    "output_tokens": 0
   }
 }

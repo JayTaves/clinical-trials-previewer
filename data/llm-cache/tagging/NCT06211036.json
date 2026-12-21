@@ -1,31 +1,26 @@
 {
-  "cost_usd": 0.041204,
+  "cost_usd": 0.0,
   "errors": [],
   "flags": [
-    "2 fit issue(s) reported"
+    "1 fit issue(s) reported"
   ],
-  "input_hash": "66fb13c354e2cc2c0b6fe7d48947557a7e0e1b3f5f77b8b62c4c07c2970d6724",
+  "input_hash": "9b8552a98c5cac6b9e8d345b9ae8cda04f3fa5a8e978154411defa5dbadfe1fe",
   "output": {
     "fit_issues": [
       {
-        "issue": "ambiguous",
-        "item": "Following Platinum, Etoposide and Durvalumab",
-        "note": "Platinum-etoposide is a prior-treatment eligibility requirement, not a study intervention, so platinum_etoposide was not assigned."
-      },
-      {
-        "issue": "ambiguous",
-        "item": "Tarlatamab in Combination With Durvalumab",
-        "note": "Two immunotherapy classes combined; unclear whether this counts as different treatment types for combination_regimen, so it was not assigned."
+        "issue": "multiple_fit",
+        "item": "Completed 3-4 cycles of platinum-etoposide chemotherapy with concurrent durvalumab as first-line treatment",
+        "note": "Study treatment follows first-line induction without progression, so it fits both first_line and maintenance; both assigned."
       }
     ],
     "proposals": [],
     "tags": [
       {
-        "evidence_text": "Extensive-Stage Small-Cell Lung Cancer",
+        "evidence_text": "Histologically or cytologically documented extensive-stage disease",
         "tag_id": "extensive_stage"
       },
       {
-        "evidence_text": "First-Line Extensive-Stage Small-Cell Lung Cancer",
+        "evidence_text": "Durvalumab Alone in First-Line Extensive-Stage Small-Cell Lung Cancer (ES-SCLC)",
         "tag_id": "first_line"
       },
       {
@@ -41,16 +36,16 @@
         "tag_id": "checkpoint_inhibitor"
       },
       {
-        "evidence_text": "delta-like ligand 3 (DLL3)",
-        "tag_id": "dll3"
+        "evidence_text": "Tarlatamab in Combination With Durvalumab",
+        "tag_id": "combination_regimen"
       },
       {
-        "evidence_text": "Small-Cell Lung Cancer",
-        "tag_id": "sclc_focused"
-      },
-      {
-        "evidence_text": "allocation: RANDOMIZED",
+        "evidence_text": "Open-label, Multicenter, Randomized Study",
         "tag_id": "randomized_controlled"
+      },
+      {
+        "evidence_text": "Conditions: Extensive-Stage Small-Cell Lung Cancer; Small-Cell Lung Cancer",
+        "tag_id": "sclc_focused"
       },
       {
         "evidence_text": "Participants with treated brain metastases are eligible as per protocol.",
@@ -59,15 +54,15 @@
     ]
   },
   "provenance": {
-    "generated_at": "2026-12-21T19:05:00+00:00",
-    "input_hash": "66fb13c354e2cc2c0b6fe7d48947557a7e0e1b3f5f77b8b62c4c07c2970d6724",
-    "model": "claude-opus-5-5",
-    "prompt_version": "tagging_v1+taxonomy1",
+    "generated_at": "2026-12-21T22:35:54+00:00",
+    "input_hash": "9b8552a98c5cac6b9e8d345b9ae8cda04f3fa5a8e978154411defa5dbadfe1fe",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
     "validation_status": "flagged"
   },
   "repairs": 0,
   "usage": {
-    "input_tokens": 7546,
-    "output_tokens": 551
+    "input_tokens": 0,
+    "output_tokens": 0
   }
 }

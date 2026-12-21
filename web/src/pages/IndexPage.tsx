@@ -48,6 +48,7 @@ export function IndexPage() {
   const conceptIds = params.getAll("concept");
   const termKeys = params.getAll("term");
   const sponsor = params.get("sponsor");
+  const sets = params.getAll("set");
 
   const rows = useMemo(() => {
     if (!index) return [];
@@ -56,8 +57,10 @@ export function IndexPage() {
       .filter((r) => (!aiOnly || r.enriched) && matches(r, q))
       .filter((r) => conceptIds.every((c) => r.concepts.includes(c)) && termKeys.every((t) => r.terms.includes(t)))
       .filter((r) => !sponsor || r.sponsor_key === sponsor)
-      .sort((a, b) => Number(b.enriched) - Number(a.enriched) || (b.start ?? "").localeCompare(a.start ?? ""));
-  }, [index, phases.join("|"), statuses.join("|"), aiOnly, q, conceptIds.join("|"), termKeys.join("|"), sponsor]); // eslint-disable-line react-hooks/exhaustive-deps
+      .filter((r) => !sets.length || sets.includes(r.in_universe ? "sclc" : "other"))
+      .sort((a, b) => Number(b.enriched) - Number(a.enriched) || Number(b.in_universe) - Number(a.in_universe)
+        || (b.start ?? "").localeCompare(a.start ?? ""));
+  }, [index, phases.join("|"), statuses.join("|"), aiOnly, q, conceptIds.join("|"), termKeys.join("|"), sponsor, sets.join("|")]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const update = (fn: (p: URLSearchParams) => void) => {
     const next = new URLSearchParams(params);
@@ -76,6 +79,11 @@ export function IndexPage() {
   if (!index || !aggregates) return <p role="status">Loading studies…</p>;
 
   const enrichedCount = index.studies.filter((r) => r.enriched).length;
+  const otherCount = index.studies.filter((r) => !r.in_universe).length;
+  const setOptions: FilterOption[] = [
+    { value: "sclc", label: "Small cell lung cancer", count: index.studies.length - otherCount },
+    { value: "other", label: "Other cancers", count: otherCount },
+  ];
   const sponsorName = sponsor ? index.studies.find((r) => r.sponsor_key === sponsor)?.sponsor ?? sponsor : null;
   const chips: { key: string; value: string; label: string; kind: string }[] = [
     ...conceptIds.map((id) => ({ key: "concept", value: id, label: concepts.get(id)?.label ?? id, kind: "Eligibility mentions" })),
@@ -87,7 +95,8 @@ export function IndexPage() {
       <h1>Small cell lung cancer trials</h1>
       <p className="lead">
         ClinicalTrials.gov lists {aggregates.universe_count.toLocaleString("en-US")} studies of small cell lung cancer.
-        This site includes {index.studies.length} of them, picked to cover every phase and status, and{" "}
+        This site includes {index.studies.length - otherCount} of them, picked to cover every phase and status
+        {otherCount > 0 && <>, plus {otherCount} studies of other cancers that test a treatment also studied in small cell lung cancer</>}.{" "}
         {enrichedCount} have an AI-written plain-language summary and structured eligibility.
       </p>
 
@@ -102,6 +111,7 @@ export function IndexPage() {
         </label>
         <FilterChips legend="Phase" options={options(index.studies, "phase_label", aggregates.phase_order)} selected={phases} onToggle={(v) => toggle("phase", v)} />
         <FilterChips legend="Status" options={options(index.studies, "status_group", aggregates.status_order)} selected={statuses} onToggle={(v) => toggle("status", v)} />
+        {otherCount > 0 && <FilterChips legend="Cancer" options={setOptions} selected={sets} onToggle={(v) => toggle("set", v)} />}
         <label className="checkbox">
           <input type="checkbox" checked={aiOnly} onChange={() => update((p) => (aiOnly ? p.delete("ai") : p.set("ai", "1")))} />
           Only studies with AI summaries
@@ -151,6 +161,7 @@ export function IndexPage() {
                 {r.enrollment_count !== null && <> · {r.enrollment_count.toLocaleString("en-US")} participants{r.enrollment_type === "ESTIMATED" ? " (estimated)" : ""}</>}
                 {r.start && <> · {r.start.slice(0, 4)}</>}
                 {r.sponsor && <> · {r.sponsor}</>}
+                {!r.in_universe && <> · <span className="badge">Not small cell lung cancer</span></>}
               </p>
             </li>
           ))}

@@ -1,0 +1,30 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "364a2860b5c9b1e1cde15b9a6e180a7da123e0a7f1c63dd1f1c7626aa3ad3e18",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "missing_info",
+        "item": "Interventions: drug: Tarlatamab; drug: AMG 404",
+        "note": "The record does not describe what either drug is or how it works, so both are named only as experimental drugs."
+      }
+    ],
+    "summary": "Is the experimental drug tarlatamab, given together with another experimental drug (AMG 404), safe, and what dose should be used, for people with small cell lung cancer?"
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T22:16:58+00:00",
+    "input_hash": "364a2860b5c9b1e1cde15b9a6e180a7da123e0a7f1c63dd1f1c7626aa3ad3e18",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "summary_v1",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

@@ -1,15 +1,15 @@
 {
-  "cost_usd": 0.086308,
+  "cost_usd": 0.0,
   "errors": [],
   "flags": [
     "1 new tag(s) proposed"
   ],
-  "input_hash": "29b3d99e434457ef43b26998c8c668a510f39be965fb959c37252961e436da92",
+  "input_hash": "d8937ca51f4455c6f769e7050529c06a0df4de8f097f66f81e56235b57ceaa4a",
   "output": {
     "fit_issues": [],
     "proposals": [
       {
-        "evidence_text": "(ES-SCLC) Patients With Liver Metastases",
+        "evidence_text": "At least one liver metastasis measuring 1 cm.",
         "label": "Liver metastases",
         "parent_id": null,
         "type": "setting"
@@ -17,7 +17,7 @@
     ],
     "tags": [
       {
-        "evidence_text": "Extensive Stage Small Cell Lung Cancer (ES-SCLC)",
+        "evidence_text": "Histologically or cytologically confirmed ES-SCLC",
         "tag_id": "extensive_stage"
       },
       {
@@ -29,11 +29,11 @@
         "tag_id": "platinum_etoposide"
       },
       {
-        "evidence_text": "drug: Atezolizumab",
+        "evidence_text": "combined with a type of immunotherapy called atezolizumab",
         "tag_id": "checkpoint_inhibitor"
       },
       {
-        "evidence_text": "radiation: Stereotactic Body Radiation Therapy (SBRT)",
+        "evidence_text": "radiation treatment directed at liver metastases",
         "tag_id": "other_radiation"
       },
       {
@@ -41,29 +41,29 @@
         "tag_id": "combination_regimen"
       },
       {
-        "evidence_text": "Patients with a history of treated, asymptomatic CNS metastases are eligible",
-        "tag_id": "brain_metastases"
+        "evidence_text": "model: SINGLE_GROUP",
+        "tag_id": "single_arm"
       },
       {
         "evidence_text": "Conditions: Small-cell Lung Cancer",
         "tag_id": "sclc_focused"
       },
       {
-        "evidence_text": "model: SINGLE_GROUP",
-        "tag_id": "single_arm"
+        "evidence_text": "Patients with a history of treated, asymptomatic CNS metastases are eligible",
+        "tag_id": "brain_metastases"
       }
     ]
   },
   "provenance": {
-    "generated_at": "2026-12-21T19:01:17+00:00",
-    "input_hash": "29b3d99e434457ef43b26998c8c668a510f39be965fb959c37252961e436da92",
-    "model": "claude-opus-5-5",
-    "prompt_version": "tagging_v1+taxonomy1",
+    "generated_at": "2026-12-21T22:35:54+00:00",
+    "input_hash": "d8937ca51f4455c6f769e7050529c06a0df4de8f097f66f81e56235b57ceaa4a",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
     "validation_status": "flagged"
   },
-  "repairs": 1,
+  "repairs": 0,
   "usage": {
-    "input_tokens": 16747,
-    "output_tokens": 966
+    "input_tokens": 0,
+    "output_tokens": 0
   }
 }

@@ -1,0 +1,64 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "2bd0f969ae84e5a668ca890b2b1569876e000b5acf983f64236e476a4ad31980",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "multiple_fit",
+        "item": "Surgically Resectable Recurrent High-grade Glioma",
+        "note": "early_stage_surgery is defined for early-stage disease, but here surgery is part of treatment for recurrent glioma, so it fits only through the 'surgery as part of treatment' clause."
+      }
+    ],
+    "proposals": [],
+    "tags": [
+      {
+        "evidence_text": "Tarlatamab Treatment Before and After Surgery",
+        "tag_id": "t_cell_engager"
+      },
+      {
+        "evidence_text": "surgically resectable recurrent DLL3-positive high-grade glioma",
+        "tag_id": "dll3"
+      },
+      {
+        "evidence_text": "Histologically confirmed diagnosis of DLL3 positive high-grade glioma (HGG).",
+        "tag_id": "biomarker_selected"
+      },
+      {
+        "evidence_text": "Surgically Resectable Recurrent High-grade Glioma",
+        "tag_id": "cns_tumors"
+      },
+      {
+        "evidence_text": "histologically confirmed recurrent high-grade glioma",
+        "tag_id": "relapsed_refractory"
+      },
+      {
+        "evidence_text": "followed by planned surgical resection after a washout period",
+        "tag_id": "early_stage_surgery"
+      },
+      {
+        "evidence_text": "a Window of Opportunity Study",
+        "tag_id": "window_of_opportunity"
+      },
+      {
+        "evidence_text": "This is a single-arm, window-of-opportunity clinical study",
+        "tag_id": "single_arm"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T22:35:55+00:00",
+    "input_hash": "2bd0f969ae84e5a668ca890b2b1569876e000b5acf983f64236e476a4ad31980",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

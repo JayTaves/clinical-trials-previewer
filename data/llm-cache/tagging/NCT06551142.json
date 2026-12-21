@@ -1,0 +1,73 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "2 fit issue(s) reported"
+  ],
+  "input_hash": "603eb1b70bc27b3c03b477d01c4a8359053694a2a4038d4b13dae218d27610ae",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "missing_info",
+        "item": "Prior treatment with orlotamab, enoblituzumab, I-Dxd, or other B7-H3 targeted agents.",
+        "note": "The record implies but never states that Ris-Rez is a B7-H3-targeted antibody-drug conjugate, so b7h3 and antibody_drug_conjugate were left for the code step."
+      },
+      {
+        "issue": "multiple_fit",
+        "item": "drug: Cisplatin; drug: Carboplatin",
+        "note": "Platinum given without etoposide fits neither platinum_etoposide nor the examples under other_chemotherapy cleanly; other_chemotherapy was used."
+      }
+    ],
+    "proposals": [],
+    "tags": [
+      {
+        "evidence_text": "Participants With Advanced Solid Tumors",
+        "tag_id": "multi_tumor"
+      },
+      {
+        "evidence_text": "Phase 1a- Dose escalation- Monotherapy",
+        "tag_id": "first_in_human"
+      },
+      {
+        "evidence_text": "participants must have progressed on or become intolerant to all available SOC therapies",
+        "tag_id": "relapsed_refractory"
+      },
+      {
+        "evidence_text": "administered alone and in combination with other medicines like carboplatin, cisplatin, atezolizumab",
+        "tag_id": "combination_regimen"
+      },
+      {
+        "evidence_text": "drug: Cisplatin; drug: Carboplatin",
+        "tag_id": "other_chemotherapy"
+      },
+      {
+        "evidence_text": "biological: Atezolizumab; biological: Pembrolizumab; biological: Durvalumab",
+        "tag_id": "checkpoint_inhibitor"
+      },
+      {
+        "evidence_text": "biological: Bevacizumab",
+        "tag_id": "anti_angiogenic"
+      },
+      {
+        "evidence_text": "biological: Tarlatamab",
+        "tag_id": "t_cell_engager"
+      },
+      {
+        "evidence_text": "biological: Cetuximab",
+        "tag_id": "other_targeted"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T22:35:54+00:00",
+    "input_hash": "603eb1b70bc27b3c03b477d01c4a8359053694a2a4038d4b13dae218d27610ae",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

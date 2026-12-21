@@ -1,0 +1,68 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "267d8241c26480d5a051144dc9d804eff2502ffcd4e242c8488324f057575569",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "no_good_fit",
+        "item": "Histologically confirmed prostate cancer. Any histologic subtype of prostate cancer is allowed.",
+        "note": "The trial enrolls DLL3-positive prostate cancer of any histology, not only neuroendocrine, and no scope tag covers a single non-lung cancer type."
+      }
+    ],
+    "proposals": [],
+    "tags": [
+      {
+        "evidence_text": "Phase 2 Study of Tarlatamab",
+        "tag_id": "t_cell_engager"
+      },
+      {
+        "evidence_text": "Delta-like Protein 3 (DLL3) Positive Metastatic Prostate Cancer",
+        "tag_id": "dll3"
+      },
+      {
+        "evidence_text": "DLL3 positive disease as defined by archival or fresh tumor biopsy with positive DLL3 expression using a CLIA certified assay",
+        "tag_id": "biomarker_selected"
+      },
+      {
+        "evidence_text": "Progression on at least one line of therapy in the metastatic setting",
+        "tag_id": "relapsed_refractory"
+      },
+      {
+        "evidence_text": "model: SINGLE_GROUP",
+        "tag_id": "single_arm"
+      },
+      {
+        "evidence_text": "Participants with brain metastases are eligible provided definitive treatment completed at least two weeks prior to C1D1",
+        "tag_id": "brain_metastases"
+      },
+      {
+        "evidence_text": "ECOG status of ≤ 2",
+        "tag_id": "poor_performance_status"
+      },
+      {
+        "evidence_text": "de novo small cell NEPC",
+        "tag_id": "neuroendocrine"
+      },
+      {
+        "evidence_text": "Participants with de novo small cell NEPC are required to have received prior platinum-based chemotherapy",
+        "tag_id": "extrapulmonary_neuroendocrine"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T22:35:55+00:00",
+    "input_hash": "267d8241c26480d5a051144dc9d804eff2502ffcd4e242c8488324f057575569",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

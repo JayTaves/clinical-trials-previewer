@@ -1,25 +1,32 @@
 {
-  "cost_usd": 0.04354,
+  "cost_usd": 0.0,
   "errors": [],
   "flags": [
-    "2 fit issue(s) reported"
+    "1 fit issue(s) reported"
   ],
-  "input_hash": "de0d03c87c76d244e19a49eae94b8894cd00ece540a6786fbd32f1b71b595167",
+  "input_hash": "d845643aaa18cd63153aefa2f42ec864a433962f66b2e31c87b14ba395c02cba",
   "output": {
     "fit_issues": [
       {
-        "issue": "ambiguous",
+        "issue": "no_good_fit",
         "item": "Patient must have had a response to first-line therapy and no evidence of progression",
-        "note": "PCI after response to first-line therapy is consolidative, but it is not systemic maintenance therapy, so the maintenance tag fits only loosely."
-      },
-      {
-        "issue": "ambiguous",
-        "item": "Patient must not have a history of brain metastases",
-        "note": "The trial is about preventing brain metastases but excludes patients who already have them, so the brain_metastases tag was not assigned."
+        "note": "PCI is given as consolidation after first-line response, but the maintenance tag describes systemic treatment after first treatment, so neither first_line nor maintenance was assigned."
       }
     ],
     "proposals": [],
     "tags": [
+      {
+        "evidence_text": "Prophylactic Cranial Irradiation (PCI)",
+        "tag_id": "brain_radiation"
+      },
+      {
+        "evidence_text": "MRI Brain Surveillance Alone",
+        "tag_id": "diagnostic_imaging"
+      },
+      {
+        "evidence_text": "A Randomized Phase III Trial in Small-Cell Lung Cancer",
+        "tag_id": "randomized_controlled"
+      },
       {
         "evidence_text": "Limited Stage Lung Small Cell Carcinoma",
         "tag_id": "limited_stage"
@@ -29,41 +36,25 @@
         "tag_id": "extensive_stage"
       },
       {
-        "evidence_text": "Prophylactic Cranial Irradiation",
-        "tag_id": "brain_radiation"
-      },
-      {
-        "evidence_text": "MRI Brain Surveillance Alone",
-        "tag_id": "diagnostic_imaging"
-      },
-      {
         "evidence_text": "Patient must have a histologically confirmed diagnosis of small-cell lung cancer (SCLC)",
         "tag_id": "sclc_focused"
       },
       {
-        "evidence_text": "A Randomized Phase III Trial in Small-Cell Lung Cancer",
-        "tag_id": "randomized_controlled"
-      },
-      {
         "evidence_text": "Patient must have Zubrod performance status of 0-2",
         "tag_id": "poor_performance_status"
-      },
-      {
-        "evidence_text": "Patient must have had a response to first-line therapy and no evidence of progression",
-        "tag_id": "maintenance"
       }
     ]
   },
   "provenance": {
-    "generated_at": "2026-12-21T19:05:29+00:00",
-    "input_hash": "de0d03c87c76d244e19a49eae94b8894cd00ece540a6786fbd32f1b71b595167",
-    "model": "claude-opus-5-5",
-    "prompt_version": "tagging_v1+taxonomy1",
+    "generated_at": "2026-12-21T22:35:54+00:00",
+    "input_hash": "d845643aaa18cd63153aefa2f42ec864a433962f66b2e31c87b14ba395c02cba",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
     "validation_status": "flagged"
   },
   "repairs": 0,
   "usage": {
-    "input_tokens": 8105,
-    "output_tokens": 556
+    "input_tokens": 0,
+    "output_tokens": 0
   }
 }

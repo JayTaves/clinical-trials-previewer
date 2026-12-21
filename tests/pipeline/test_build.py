@@ -40,3 +40,19 @@ def test_treatment_implied_topic_rows_say_so(tmp_path):
     enrichment = load_enrichment("NCT1", TAX, _cache(tmp_path, []), study)
     rows = _with_evidence([Term(key="tag:dll3", label="DLL3 target", kind="tag", sources=["tag"])], enrichment)
     assert (rows[0].sources, rows[0].evidence) == (["treatment"], "Tarlatamab")
+
+
+def test_cached_ids_add_hand_picked_studies_after_the_sample(tmp_path):
+    from pipeline.build import cached_ids
+
+    (tmp_path / "manifest.json").write_text(json.dumps({"cached_ids": ["NCT2", "NCT1"]}))
+    assert cached_ids(tmp_path) == ["NCT2", "NCT1"]
+    (tmp_path / "added.json").write_text(json.dumps({"note": "n", "ids": ["NCT1", "NCT3"]}))
+    assert cached_ids(tmp_path) == ["NCT2", "NCT1", "NCT3"]
+
+
+def test_index_row_carries_whether_the_study_is_in_the_universe():
+    from pipeline.build import index_row
+
+    assert index_row(_study(), None, None).in_universe is True
+    assert index_row(_study(), None, None, in_universe=False).in_universe is False

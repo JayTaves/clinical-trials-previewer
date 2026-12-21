@@ -1,0 +1,290 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000722655",
+          "term": "AMG 757"
+        },
+        {
+          "id": "C000613593",
+          "term": "durvalumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Tarlatamab in combination with durvalumab. 1 cycle = 28 days.",
+          "interventionNames": [
+            "Drug: Tarlatamab",
+            "Drug: Durvalumab"
+          ],
+          "label": "Arm A: Tarlatamab in Combination with Durvalumab",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Durvalumab only. 1 cycle = 28 days.",
+          "interventionNames": [
+            "Drug: Durvalumab"
+          ],
+          "label": "Arm B: Durvalumab",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm A: Tarlatamab in Combination with Durvalumab"
+          ],
+          "description": "Tarlatamab Intravenous (IV): Cycle 1 Step Dose: Day 1- 1 mg; Day 8- 10 mg; Day 15- 10 mg of a 28-day cycle, then Cycle 2 and Subsequent Cycles: Day 1- 10 mg and Day 15- 10 mg every 28-day cycle up to 12 months from cycle 1 day 1 unless other treatment discontinuation or rechallenge criteria are met.",
+          "name": "Tarlatamab",
+          "otherNames": [
+            "AMG 757",
+            "IMDELLTRA"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A: Tarlatamab in Combination with Durvalumab",
+            "Arm B: Durvalumab"
+          ],
+          "description": "Durvalumab 1500 mg IV: Every 4 weeks until disease progression, unacceptable toxicity, or a maximum of 24 months from cycle 1 day 1, unless other treatment discontinuation criteria are met.",
+          "name": "Durvalumab",
+          "otherNames": [
+            "MEDI4736",
+            "IMFINZI®"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Limited Stage Small-Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Tarlatamab",
+        "Durvalumab",
+        "Consolidation",
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {},
+    "descriptionModule": {
+      "briefSummary": "Eligible participants with limited stage-small cell lung cancer (LS-SCLC) will be enrolled after completion of chemotherapy and radiation. Participants will be randomized to either tarlatamab in combination with durvalumab or durvalumab alone as consolidation therapy. Treatment may continue for up to 2 years or until disease progression, unacceptable side effects or withdrawal of consent.\n\nTarlatamab is a targeted cancer treatment. It works by acting as a matchmaker between the immune system's T-cells and the cancer cells, forcing them to come together so the T-cells can attack the cancer.\n\nImage testing will be done standardly during treatment. These tests show whether the cancer has progressed and if further treatment may be needed.\n\nThe purpose of this trial is to evaluate how well the treatment works (how long before your cancer comes back and how long you live).",
+      "detailedDescription": "The purpose of this trial is to evaluate the clinical efficacy of tarlatamab in combination with durvalumab as consolidation therapy for LS-SCLC after completion of chemotherapy and radiation compared to durvalumab alone. Tarlatamab has demonstrated significant clinical activity against SCLC in the extensive stage setting and demonstrated improved overall survival compared to second line chemotherapy. The durability of response and PFS rates are encouraging that this therapy has the ability to achieve more long-term disease control than traditional treatments like chemotherapy and Programmed Cell Death-Ligand 1 (PD-L1) immunotherapy alone. Furthermore, the combination of tarlatamab with PD-L1 therapy in the maintenance setting for extensive-stage disease demonstrated safety and preliminary encouraging efficacy in the earlier first-line extensive stage disease setting. Given the high risk of recurrence and death for LS-SCLC, adding tarlatamab to PD-L1 immunotherapy may be an effective strategy to improve the risk of recurrence and death in this earlier disease setting.\n\nTarlatamab is a bi-specific T-cell engager that targets delta-like ligand 3 (DLL3) and Cluster of Differentiation 3 (CD3) and was developed with the intent to treat small cell lung cancer due to the high level of expression of DLL3 on the cell surface. The anti-tumor activity of tarlatamab requires simultaneous binding to both target cells and T cells.\n\nRECIST 1.1 criteria will be used for disease response. This will be measured by the investigators as well as a Blinded Independent Central Review (BICR).\n\nArchived tumor tissue will be requested at baseline for future research. Research peripheral blood samples will be obtained to measure the level of tarlatamab and for future research.\n\nPatient-reported outcomes will also be performed."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Open-label, randomized (1:1) to either tarlatamab in combination with durvalumab as consolidation therapy for LS-SCLC after completion of chemotherapy and radiation compared to durvalumab alone.",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 430,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "* Patient must have histologically or cytologically confirmed Small Cell Lung Cancer (SCLC).\n* SCLC must be diagnosed as Limited-Stage-SCLC (LS-SCLC) (Stage I-III, disease can be encompassed within a radical radiation portal per investigator assessment) and treated with 3 to 4 cycles of chemotherapy and radiation therapy. Three cycles of chemotherapy will be acceptable if the planned radiation therapy course is completed concurrently with chemotherapy.\n\n  * Patient must not be eligible for surgical resection or have had prior surgical resection for the current diagnosis of LS-SCLC.\n  * Small cell carcinoma may not be transformed from previous diagnosis of non-small cell lung cancer (e.g., Epidermal Growth Factor Receptor (EGFR)-mutant non-small cell lung cancer (NSCLC) with SCLC transformation). Mixed histology (aka combined small cell) histology tumors are permitted if the majority component is small cell histology.\n  * Chemotherapy must consist of a platinum agent (carboplatin or cisplatin) and etoposide.\n  * Definitive radiation may include daily treatment ≥ 60 gray (Gy) or twice-daily treatments 45 Gy or other biologically equivalent regimens initiated no later than Cycle 2 Day 21 of chemotherapy and given concurrently with chemotherapy.\n  * For early LS-SCLC (e.g., T1-2, N0, M0) without lymph node involvement, treatment with stereotactic ablative radiotherapy (SABR/SBRT) and chemotherapy is allowed.\n  * Prophylactic cranial radiation (PCI) is permitted but not required. If PCI is administered, 7-day wash-out period is required before start of study treatment.\n\n    * PCI consists of whole brain radiation therapy delivered in the absence of brain metastases. Hippocampal-sparing whole brain plans are considered PCI.\n  * Patient must be able to be randomized and have planned cycle 1 day 1 treatment within 42 days of the last dose of thoracic radiation therapy or end of last cycle of chemotherapy, whichever was given most recently.\n* Completed chemotherapy and radiation with no evidence of progression of disease per Response Evaluation Criteria for Solid Tumors (RECIST) v1.1 (i.e., achieved complete response, partial response, or stable disease), including no evidence of metastatic disease on brain MRI, after treatment but prior to randomization.\n* Patient must be ≥ 18 years of age.\n* Patient must have body weight \\>30 kg.\n* Patient must have an Eastern Cooperative Oncology Group (ECOG) performance status of 0-1.\n* Patient must have the ability to understand and willingness to sign a written informed consent document. Patients with impaired decision-making capacity (IDMC) who have a legally authorized representative (LAR) or caregiver and/or family member available will also be considered eligible.\n* Patient must be willing to provide archived tumor tissue (if available) for research.\n* Patient must have adequate organ function and marrow function as defined below, obtained ≤ 14 days prior to randomization (Echocardiogram (ECHO)/Multi-Gated Acquisition (MUGA) ≤ 28 days).\n\n  * Absolute Neutrophil Count (ANC) ≥ 1500/microliter (mcL)\n  * Hemoglobin ≥ 8.0 g/dL\n  * Platelets ˃100,000/mcL\n  * Prothrombin time (PT)/international normalized ratio (INR) ≤ 1.5x upper limit normal (ULN) except for patients on stable dose anticoagulation for 6 weeks prior to randomization.\n  * Activated partial thromboplastin Time (aPTT) ≤ 1.5x ULN except for patients on stable dose anticoagulation for 6 weeks prior to randomization.\n  * Serum Creatinine ≤ 2x ULN\n  * Creatinine clearance (CrCl) ≥ 30 mL/min\n  * ALT (Alanine Aminotransferase) and AST (Aspartate Aminotransferase) ≤ 2.5x ULN\n  * Total Bilirubin ≤ 1.5x ULN or ≤ 2x ULN for patients with documented Gilbert's disease\n  * No evidence of human immunodeficiency virus (HIV) within 6 months of randomization.\n  * Hepatitis B virus (HBV) and Hepatitis C virus (HCV) negative within 6 months of randomization.\n  * Pulmonary Function: No oxygen supplementation\n  * Electrocardiogram (ECG) with no findings of acute/subacute ischemia and/or clinically significant arrythmia\n  * Cardiac Function: Cardiac ejection fraction ≥ 50% and no large or symptomatic pericardial effusion requiring intervention\n* Patient must not be pregnant or breast-feeding due to the potential harm to an unborn fetus and possible risk for adverse events in nursing infants with the treatment regimens being used.\n* Patient must not expect to conceive, or father children by using an accepted and highly effective method(s) of contraception or by abstaining from sexual intercourse for the duration of their participation in the study, and for 90 days after the last dose of study drug(s). Also, patient must not expect to breastfeed, donate eggs, or donate sperm during study or for 90 days after the last dose of study drug(s).\n* Patient with a prior or concurrent malignancy whose natural history or treatment does not have the potential to interfere with the safety or efficacy assessment of the investigational regimen are eligible for this trial.\n* Patient must not have had major surgery within 28 days, or minor surgery within 10 days, before randomization.\n* Patient must not have a history of clinically significant interstitial lung disease or active pneumonitis requiring steroid treatment. Patients with grade 1 radiation pneumonitis or fibrosis are permitted to enroll.\n* Patient with known history or current symptoms of cardiac disease, or history of treatment with cardiotoxic agents, must have a clinical risk assessment of cardiac function using the New York Heart Association (NYHA) Functional Classification (NYHA Classification). To be eligible for this trial, patient must be class IIB or better.\n* Patients with history of autoimmune disorders are eligible to enroll only if no disease flares and not requiring any systemic immunosuppressive agents in the past 5 years. Topical or inhaled steroids are permitted. The following are not exclusionary: vitiligo, asthma, endocrine disorders that required only hormone replacement, psoriasis or other skin disorders that do not require systemic treatment, celiac disease controlled by diet alone.\n* Patients with active primary immunodeficiency are not permitted to enroll.\n* Prior history of severe or life-threatening events (Common Terminology Criteria for Adverse Events (CTCAE) V6.0 grade ≥ 3) from any immune-related therapy.\n* Patients with any condition requiring chronic oral corticosteroids is eligible if steroid dose is ≤ 10 mg/day prednisone equivalent. Physiologic replacement doses for adrenal insufficiency are permitted even if dose exceeds 10 mg/day. Inhaled corticosteroids and local steroid injections are permitted. All other uses of steroids must be tapered to ≤ 10 mg/day before randomization.\n* Patients must not have a history of allogeneic solid organ, allogeneic bone marrow or stem cell transplantation.\n* Human immunodeficiency virus (HIV)-infected patients on effective anti-retroviral therapy with undetectable viral load within for 6 months of before randomization are eligible for this trial.\n* Patient must not have received any live vaccine within 28 days prior to randomization.\n* Patients with a known allergy to any of the study medications, their analogues, or excipients in the various formulations of any agent are not eligible.\n* Any prior therapy with a selective inhibitor of the DLL3 pathway is not permitted.\n* Any prior therapy with immune-mediated therapy including anti-CTLA-4, anti-PD-1, or anti PD-L1 is not permitted.\n* Receiving another anti-cancer therapy is not permitted except for hormonal therapy for breast or prostate cancer, topical therapies for cutaneous malignancies, or superficial treatments for non-muscle invasive bladder cancers.\n* Patients with any serious medical or psychiatric illness that could, in the investigator's opinion, potentially interfere with the completion of the treatment according to the protocol are not eligible.\n* Patients may not participate in any other therapeutic clinical trials, including those with other investigational agents not included in this trial during treatment on this study without prior approval from PrECOG.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "PrE0512",
+      "briefTitle": "Tarlatamab and Durvalumab vs. Durvalumab Alone for Limited-Stage-Small Cell Lung Cancer",
+      "nctId": "NCT07637513",
+      "officialTitle": "Phase III Trial of Consolidation Tarlatamab + Durvalumab vs. Durvalumab Alone for Limited-Stage-Small Cell Lung Cancer (LS-SCLC)",
+      "orgStudyIdInfo": {
+        "id": "PrE0512"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "PrECOG, LLC."
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "Amgen",
+          "id": "Amgen 20240331",
+          "type": "OTHER"
+        },
+        {
+          "domain": "AstraZeneca",
+          "id": "AstraZeneca ESR-25-23114",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "description": "Data is proprietary",
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "The dual primary endpoints are PFS by Blinded Independent Central Review (BICR) and OS. OS is defined as time from randomization until death due to any cause.",
+          "measure": "This phase III study has dual primary endpoints of progression-free survival (PFS) and overall survival (OS).",
+          "timeFrame": "From randomization until death due to any cause, assessed up to 131 months."
+        },
+        {
+          "description": "The dual primary endpoints are PFS by Blinded Independent Central Review (BICR) and OS. PFS is defined as the time from randomization until the first documentation of radiologic disease progression or death due to any cause, whichever occurs first, in the absence of subsequent anticancer therapy. For participants with post-baseline imaging assessments, PFS will be censored at the last evaluable post-baseline tumor assessment prior to subsequent anticancer therapy or the earlier of the following, where applicable: (a) the last evaluable post-baseline tumor assessment prior to or on subsequent anticancer therapy, or (b) the last post-baseline assessment that precedes two or more consecutive missing/not evaluable assessments followed by disease progression or death. For participants with no post-baseline imaging assessments, PFS will be censored at the date of randomization.",
+          "measure": "This phase III study has dual primary endpoints of progression-free survival (PFS) and overall survival (OS).",
+          "timeFrame": "From randomization until the first documentation of radiologic disease progression or death due to any cause, whichever occurs first, assessed up to 131 months."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Toxicity will be determined using the CTCAE V6.0. Toxicity will be assessed by summaries by CTCAE grade. Participants will be followed for adverse events for 90 (+5) days after their last dose of study medication. However, if a participant experiences an adverse event \\>90 (+5) days after their last dose of study medication that is felt to be, in the opinion of the investigator, possibly, probably or definitely related to study therapy, the adverse event should be reported.",
+          "measure": "Secondary endpoints include safety/tolerability.",
+          "timeFrame": "From treatment start to 90 (+5) days after their last dose of study medication."
+        },
+        {
+          "description": "Secondary objectives include to evaluate the difference in investigator-assessed PFS per RECIST 1.1 with tarlatamab + durvalumab as compared to durvalumab alone.",
+          "measure": "Secondary endpoints include investigator-assessed PFS.",
+          "timeFrame": "From randomization until the first documentation of investigator-assessed radiologic disease progression or death due to any cause, whichever occurs first, assessed up to 131 months."
+        },
+        {
+          "description": "3 and 5-year PFS is defined as the Kaplan-Meier-estimated probabilities of being alive and progression-free at 3 years and 5 years.",
+          "measure": "Secondary endpoints 3 and 5-year PFS rate",
+          "timeFrame": "From randomization to 3 and 5 years after randomization."
+        },
+        {
+          "description": "3 and 5-year OS is defined as the Kaplan-Meier-estimated probabilities of being alive at 3 years and 5 years.",
+          "measure": "Secondary endpoints include 3 and 5-year OS rate.",
+          "timeFrame": "From randomization to 3 and 5 years after randomization."
+        },
+        {
+          "description": "The BICR will conduct 2 assessments of tumor response using RECIST 1.1: one for the overall systemic disease (based on non-target and new lesions) and one solely for the evaluation of CNS endpoints (based on brain metastases only).",
+          "measure": "Secondary endpoints include cumulative incidence Central Nervous System (CNS) metastases.",
+          "timeFrame": "From randomization until last follow-up, assessed up to 131 months."
+        },
+        {
+          "description": "Tarlatamab pharmacokinetic (PK) analysis may be performed on Arm A (Tarlatamab and Durvalumab). One 3.5 mL red top serum separation tube at each time point, collect within 60 minutes prior to start of tarlatamab infusion. Analysis may be performed to characterize the PKs of tarlatamab by measurement of serum concentrations of tarlatamab. PK analysis set will include all treated participants with at least 1 evaluable post baseline PK sample. PK analyses will be primarily descriptive, with concentrations summarized by visit using descriptive statistics and summary plots. Missing samples will not be imputed, and samples with significant timing or handling deviations may be excluded from analysis as appropriate.",
+          "measure": "To evaluate the pharmacokinetics (PK) of tarlatamab in combination with durvalumab.",
+          "timeFrame": "One 3.5 mL red top serum separation tube at each time point below, collect within 60 minutes prior to start of tarlatamab infusion.Cycle 2, Day 1Cycle 3, Day1Cycle 4, Day 1Cycle 5, Day 1"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Amgen"
+        },
+        {
+          "class": "INDUSTRY",
+          "name": "AstraZeneca"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "PrECOG, LLC."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2039-02",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-12-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-24",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2038-08",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2027-08",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2026-11",
+      "studyFirstPostDateStruct": {
+        "date": "2026-06-09",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-05-19",
+      "studyFirstSubmitQcDate": "2026-06-04"
+    }
+  }
+}

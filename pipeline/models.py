@@ -376,6 +376,7 @@ class ProcessedStudy(Model):
     related: list[Related] = Field(default_factory=list)
     enrollment_bucket: str | None = derived("Size bucket relative to all SCLC studies.")
     sponsor_study_count: int = derived("Cached studies with the same lead sponsor, this one included.", default=0)
+    in_universe: bool = derived("In the small cell lung cancer set that the overview counts cover.", default=True)
 
 
 class IndexRow(Model):
@@ -399,6 +400,7 @@ class IndexRow(Model):
     tags: list[str]
     concepts: list[str] = derived("Concept-list ids linked from the study's eligibility criteria.", default_factory=list)
     enriched: bool
+    in_universe: bool = derived("In the small cell lung cancer set that the overview counts cover.", default=True)
 
 
 class IndexFile(Model):

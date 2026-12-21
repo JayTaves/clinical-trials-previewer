@@ -99,8 +99,18 @@ def load_enrichment(nct: str, taxonomy: Taxonomy, cache: Path = CACHE, study: St
     return enrichment
 
 
-def index_row(study: Study, enrichment: Enrichment | None, bucket: str | None, terms: list[str] | None = None) -> IndexRow:
+def cached_ids(raw: Path) -> list[str]:
+    """The stratified sample from the manifest, then any studies added by hand in ``added.json``."""
+    ids = json.loads((raw / "manifest.json").read_text())["cached_ids"]
+    added = raw / "added.json"
+    extra = json.loads(added.read_text())["ids"] if added.exists() else []
+    return list(dict.fromkeys([*ids, *extra]))
+
+
+def index_row(study: Study, enrichment: Enrichment | None, bucket: str | None, terms: list[str] | None = None,
+              in_universe: bool = True) -> IndexRow:
     return IndexRow(
+        in_universe=in_universe,
         nct_id=study.nct_id,
         title=study.brief_title,
         summary=enrichment.summary.text if enrichment and enrichment.summary else None,
@@ -142,7 +152,8 @@ def run_build(raw: Path = RAW, cache: Path = CACHE, out: Path = OUT, web: Path |
     manifest = json.loads((raw / "manifest.json").read_text())
     universe = json.loads((raw / "universe.json").read_text())["studies"]
     taxonomy = load_taxonomy()
-    studies = [normalize(json.loads((raw / "studies" / f"{nct}.json").read_text())) for nct in manifest["cached_ids"]]
+    studies = [normalize(json.loads((raw / "studies" / f"{nct}.json").read_text())) for nct in cached_ids(raw)]
+    universe_ids = {r["protocolSection"]["identificationModule"]["nctId"] for r in universe}
     enrichments = {s.nct_id: load_enrichment(s.nct_id, taxonomy, cache, s) for s in studies}
     tags = {n: [t.id for t in e.tags.tags] for n, e in enrichments.items() if e and e.tags}
     criteria = {n: e.eligibility.criteria for n, e in enrichments.items() if e and e.eligibility}
@@ -170,9 +181,10 @@ def run_build(raw: Path = RAW, cache: Path = CACHE, out: Path = OUT, web: Path |
             study=s, enrichment=e, terms=terms,
             related=related(s, studies, tags, criteria, tag_labels=tag_labels, drugs=drugs, aliases=aliases),
             enrollment_bucket=bucket, sponsor_study_count=sponsors[skey] if skey else 0,
+            in_universe=s.nct_id in universe_ids,
         )
         (out / "studies" / f"{s.nct_id}.json").write_text(processed.model_dump_json(indent=1) + "\n")
-        rows.append(index_row(s, e, bucket, [t.key for t in terms]))
+        rows.append(index_row(s, e, bucket, [t.key for t in terms], in_universe=s.nct_id in universe_ids))
         for t in terms:
             summaries.setdefault(t.key, TermSummary(key=t.key, label=t.label, kind=t.kind, study_count=len(counts[t.key])))
 

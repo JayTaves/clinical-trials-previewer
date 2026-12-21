@@ -32,6 +32,7 @@ function asProcessed(study: Study, aggregates: Aggregates | null): ProcessedStud
   return {
     study, enrichment: null, terms: [], related: [], enrollment_bucket: bucketFor(study.enrollment.count, aggregates),
     sponsor_study_count: 0,
+    in_universe: study.condition_mesh.some((m) => m.term === "Small Cell Lung Carcinoma"),
   };
 }
 
@@ -142,6 +143,13 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
         <p className="notice" role="note">
           This study isn't in this site's cached sample, so it's shown live from ClinicalTrials.gov. AI summaries,
           structured eligibility, tags and related studies are only available for cached studies.
+        </p>
+      )}
+      {!live && !processed.in_universe && (
+        <p className="notice" role="note">
+          <strong>Not a small cell lung cancer study.</strong> Its conditions don't include small cell lung cancer;
+          it's here because it tests a treatment that is also studied in small cell lung cancer. Counts on the overview
+          and the study-size comparison cover small cell lung cancer studies only.
         </p>
       )}
       {study.status.stale && (

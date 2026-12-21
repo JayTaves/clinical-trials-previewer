@@ -1,60 +1,52 @@
 {
-  "cost_usd": 0.035836,
+  "cost_usd": 0.0,
   "errors": [],
-  "flags": [
-    "1 fit issue(s) reported"
-  ],
-  "input_hash": "6abfff8cafe8934bbd18d1a7f54cf2a99ff62b221bf62fdd948597bbe3a26497",
+  "flags": [],
+  "input_hash": "570d54bd70adb8848c8d9bf69c7ad525cca105c6aab6a7a1a00fa53ef2979dcb",
   "output": {
-    "fit_issues": [
-      {
-        "issue": "ambiguous",
-        "item": "Trilaciclib (G1T28) 240 mg/m² + Topotecan 1.5 mg/m²",
-        "note": "Trilaciclib is a CDK4/6 inhibitor used for myeloprotection; tagged as supportive care rather than other_targeted, and combination_regimen not assigned since it is chemo plus a supportive agent."
-      }
-    ],
+    "fit_issues": [],
     "proposals": [],
     "tags": [
       {
-        "evidence_text": "Extensive Stage Small Cell Lung Cancer (ES-SCLC)",
+        "evidence_text": "ES-SCLC with confirmed diagnosis of SCLC by histology or cytology",
         "tag_id": "extensive_stage"
       },
       {
-        "evidence_text": "Progression during or after prior first or second line chemotherapy",
+        "evidence_text": "Progression during or after prior first or second line chemotherapy.",
         "tag_id": "relapsed_refractory"
       },
       {
-        "evidence_text": "Topotecan 1.5 mg/m²",
+        "evidence_text": "drug: Topotecan",
         "tag_id": "other_chemotherapy"
       },
       {
-        "evidence_text": "decrease the incidence of chemotherapy-induced myelosuppression",
+        "evidence_text": "a treatment to decrease the incidence of chemotherapy-induced myelosuppression",
         "tag_id": "supportive_care"
       },
       {
-        "evidence_text": "ES-SCLC with confirmed diagnosis of SCLC by histology or cytology",
-        "tag_id": "sclc_focused"
-      },
-      {
-        "evidence_text": "A Randomized, Double-Blind, Placebo-Controlled Study",
+        "evidence_text": "multicenter, randomized, double-blind, placebo-controlled study",
         "tag_id": "randomized_controlled"
       },
       {
         "evidence_text": "Placebo + Topotecan 1.5 mg/m²",
         "tag_id": "placebo_controlled"
+      },
+      {
+        "evidence_text": "Conditions: Extensive-stage Small-cell Lung Cancer",
+        "tag_id": "sclc_focused"
       }
     ]
   },
   "provenance": {
-    "generated_at": "2026-12-21T19:05:59+00:00",
-    "input_hash": "6abfff8cafe8934bbd18d1a7f54cf2a99ff62b221bf62fdd948597bbe3a26497",
-    "model": "claude-opus-5-5",
-    "prompt_version": "tagging_v1+taxonomy1",
-    "validation_status": "flagged"
+    "generated_at": "2026-12-21T22:35:54+00:00",
+    "input_hash": "570d54bd70adb8848c8d9bf69c7ad525cca105c6aab6a7a1a00fa53ef2979dcb",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
+    "validation_status": "passed"
   },
   "repairs": 0,
   "usage": {
-    "input_tokens": 6529,
-    "output_tokens": 486
+    "input_tokens": 0,
+    "output_tokens": 0
   }
 }

@@ -1,0 +1,1646 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "fit issue: ambiguous: a. Those who have an active infection requiring parenteral a",
+    "fit issue: no_good_fit: Subjects who received conventional chemotherapy are eligible"
+  ],
+  "input_hash": "90ef0cf832ba6620e405174f2ba881a1d33cea5640bdc7e41a34a43ed14078dd",
+  "output": {
+    "criteria": [
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "written informed consent",
+        "drugs": [],
+        "effect": "required",
+        "line": 0,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Written informed consent.",
+        "time_window": null,
+        "type": "consent",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "platinum-based chemotherapy",
+        "drugs": [],
+        "effect": "required",
+        "line": 1,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Failed prior platinum-based chemotherapy",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": 1,
+        "applies_to": "all",
+        "concept": "extrapulmonary small cell carcinoma",
+        "drugs": [],
+        "effect": "required",
+        "line": 2,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Histologically proven extrapulmonary small cell carcinoma or neuroendocrine carcinoma from gastrointestinal tract, genitourinary tract, gynecologic origin, and head and neck or unknown primary.",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": 1,
+        "applies_to": "all",
+        "concept": "extrapulmonary neuroendocrine carcinoma",
+        "drugs": [],
+        "effect": "required",
+        "line": 2,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Histologically proven extrapulmonary small cell carcinoma or neuroendocrine carcinoma from gastrointestinal tract, genitourinary tract, gynecologic origin, and head and neck or unknown primary.",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": 2,
+        "applies_to": "other",
+        "concept": "predominant small cell carcinoma component",
+        "drugs": [],
+        "effect": "required",
+        "line": 2,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "When mixed histology (ex, adenocarcinoma, squamous cell carcinoma or transitional carcinoma) is found, small cell carcinoma or neuroendocrine carcinoma should be the predominant part.",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": 2,
+        "applies_to": "other",
+        "concept": "predominant neuroendocrine carcinoma component",
+        "drugs": [],
+        "effect": "required",
+        "line": 2,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "When mixed histology (ex, adenocarcinoma, squamous cell carcinoma or transitional carcinoma) is found, small cell carcinoma or neuroendocrine carcinoma should be the predominant part.",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "measurable disease per RECIST 1.1",
+        "drugs": [],
+        "effect": "required",
+        "line": 3,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Measurable lesions by RECIST 1.1 within 28 days prior to the first dose of tarlatamab.",
+        "time_window": {
+          "amount": 28.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 28 days prior to the first dose of tarlatamab",
+          "unit": "days"
+        },
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "ECOG performance status",
+        "drugs": [],
+        "effect": "required",
+        "line": 4,
+        "operator": "<=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "ECOG Performance Status (PS) of 0 or 1.",
+        "time_window": null,
+        "type": "performance_status",
+        "unit": "points",
+        "value": 1.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "age",
+        "drugs": [],
+        "effect": "required",
+        "line": 5,
+        "operator": ">=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Age greater or equal to 18 years old.",
+        "time_window": null,
+        "type": "age",
+        "unit": "years",
+        "value": 18.0
+      },
+      {
+        "any_of_group": 3,
+        "applies_to": "all",
+        "concept": "archived tumor tissue sample",
+        "drugs": [],
+        "effect": "required",
+        "line": 6,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Subjects willing to provide archived tumor tissue samples (formalin fixed, paraffin embedded [FFPE] sample)",
+        "time_window": null,
+        "type": "required_test",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": 3,
+        "applies_to": "all",
+        "concept": "pretreatment tumor biopsy",
+        "drugs": [],
+        "effect": "required",
+        "line": 6,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "willing to undergo pretreatment tumor biopsy.",
+        "time_window": null,
+        "type": "required_test",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "people_with_brain_metastases",
+        "concept": "definitive therapy for brain metastases",
+        "drugs": [],
+        "effect": "required",
+        "line": 8,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Definitive therapy was completed at least 2 weeks prior to the first dose of tarlatamab.",
+        "time_window": {
+          "amount": 2.0,
+          "anchor": "first_dose",
+          "relation": "at_least",
+          "text": "at least 2 weeks prior to the first dose of tarlatamab",
+          "unit": "weeks"
+        },
+        "type": "washout",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "people_with_brain_metastases",
+        "concept": "radiographic central nervous system progression",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 9,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "There is no evidence of radiographic central nervous system (CNS) progression following definitive therapy and by the time of study screening.",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "people_with_brain_metastases",
+        "concept": "central nervous system disease",
+        "drugs": [],
+        "effect": "required",
+        "line": 10,
+        "operator": null,
+        "qualifiers": [
+          "asymptomatic"
+        ],
+        "section": "inclusion",
+        "source_text": "Any CNS disease is asymptomatic for at least 7 days (unless symptoms are deemed irreversible by the investigator)",
+        "time_window": {
+          "amount": 7.0,
+          "anchor": "not_stated",
+          "relation": "at_least",
+          "text": "for at least 7 days",
+          "unit": "days"
+        },
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "people_with_brain_metastases",
+        "concept": "steroids",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 10,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "the patient is off steroids for at least 7 days (physiologic doses of steroids are permitted)",
+        "time_window": {
+          "amount": 7.0,
+          "anchor": "not_stated",
+          "relation": "within",
+          "text": "off steroids for at least 7 days",
+          "unit": "days"
+        },
+        "type": "concurrent_medication",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "people_with_brain_metastases",
+        "concept": "anti-epileptic drug dose change",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 10,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "the subject is off or on stable doses of anti-epileptic drugs for malignant CNS disease for at least 7 days.",
+        "time_window": {
+          "amount": 7.0,
+          "anchor": "not_stated",
+          "relation": "within",
+          "text": "for at least 7 days",
+          "unit": "days"
+        },
+        "type": "concurrent_medication",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "absolute neutrophil count",
+        "drugs": [],
+        "effect": "required",
+        "line": 13,
+        "operator": ">=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "absolute neutrophil count ≥ 1.5 x 109/L",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "x10^9/L",
+        "value": 1.5
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "platelet count",
+        "drugs": [],
+        "effect": "required",
+        "line": 14,
+        "operator": ">=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "platelet count ≥ 100 x 109/L",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "x10^9/L",
+        "value": 100.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "hemoglobin",
+        "drugs": [],
+        "effect": "required",
+        "line": 15,
+        "operator": ">",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "hemoglobin > 9 g/dL (90 g/L)",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "g/dL",
+        "value": 9.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "prothrombin time",
+        "drugs": [],
+        "effect": "required",
+        "line": 17,
+        "operator": "<=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "(1) prothrombin time (PT)/international normalized ratio (INR) and partial thromboplastin time (PTT) or activated partial thromboplastin time (APTT) ≤ 1.5 x institutional upper limit of normal (ULN).",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "x ULN",
+        "value": 1.5
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "international normalized ratio",
+        "drugs": [],
+        "effect": "required",
+        "line": 17,
+        "operator": "<=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "(1) prothrombin time (PT)/international normalized ratio (INR) and partial thromboplastin time (PTT) or activated partial thromboplastin time (APTT) ≤ 1.5 x institutional upper limit of normal (ULN).",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "x ULN",
+        "value": 1.5
+      },
+      {
+        "any_of_group": 4,
+        "applies_to": "all",
+        "concept": "partial thromboplastin time",
+        "drugs": [],
+        "effect": "required",
+        "line": 17,
+        "operator": "<=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "(1) prothrombin time (PT)/international normalized ratio (INR) and partial thromboplastin time (PTT) or activated partial thromboplastin time (APTT) ≤ 1.5 x institutional upper limit of normal (ULN).",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "x ULN",
+        "value": 1.5
+      },
+      {
+        "any_of_group": 4,
+        "applies_to": "all",
+        "concept": "activated partial thromboplastin time",
+        "drugs": [],
+        "effect": "required",
+        "line": 17,
+        "operator": "<=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "(1) prothrombin time (PT)/international normalized ratio (INR) and partial thromboplastin time (PTT) or activated partial thromboplastin time (APTT) ≤ 1.5 x institutional upper limit of normal (ULN).",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "x ULN",
+        "value": 1.5
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "estimated glomerular filtration rate",
+        "drugs": [],
+        "effect": "required",
+        "line": 19,
+        "operator": ">",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "estimated glomerular filtration rate (eGFR) based on Modification of Diet in Renal Disease (MDRD) calculation > 30 mL/min/1.73 m2.",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "mL/min/1.73m2",
+        "value": 30.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "aspartate aminotransferase",
+        "drugs": [],
+        "effect": "required",
+        "line": 21,
+        "operator": "<",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "aspartate aminotransferase (AST), alanine aminotransferase (ALT), and alkaline phosphatase (ALP) < 3 x ULN",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "x ULN",
+        "value": 3.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "alanine aminotransferase",
+        "drugs": [],
+        "effect": "required",
+        "line": 21,
+        "operator": "<",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "aspartate aminotransferase (AST), alanine aminotransferase (ALT), and alkaline phosphatase (ALP) < 3 x ULN",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "x ULN",
+        "value": 3.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "alkaline phosphatase",
+        "drugs": [],
+        "effect": "required",
+        "line": 21,
+        "operator": "<",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "aspartate aminotransferase (AST), alanine aminotransferase (ALT), and alkaline phosphatase (ALP) < 3 x ULN",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "x ULN",
+        "value": 3.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "other",
+        "concept": "aspartate aminotransferase",
+        "drugs": [],
+        "effect": "required",
+        "line": 21,
+        "operator": "<",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "(or < 5 x ULN for subjects with liver involvement)",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "x ULN",
+        "value": 5.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "other",
+        "concept": "alanine aminotransferase",
+        "drugs": [],
+        "effect": "required",
+        "line": 21,
+        "operator": "<",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "(or < 5 x ULN for subjects with liver involvement)",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "x ULN",
+        "value": 5.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "other",
+        "concept": "alkaline phosphatase",
+        "drugs": [],
+        "effect": "required",
+        "line": 21,
+        "operator": "<",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "(or < 5 x ULN for subjects with liver involvement)",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "x ULN",
+        "value": 5.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "total bilirubin",
+        "drugs": [],
+        "effect": "required",
+        "line": 22,
+        "operator": "<",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "total bilirubin < 1.5 x ULN",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "x ULN",
+        "value": 1.5
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "other",
+        "concept": "total bilirubin",
+        "drugs": [],
+        "effect": "required",
+        "line": 22,
+        "operator": "<",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "(or < 2 x ULN for subjects with liver metastases)",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "x ULN",
+        "value": 2.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "pleural effusion",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 24,
+        "operator": null,
+        "qualifiers": [
+          "clinically_significant"
+        ],
+        "section": "inclusion",
+        "source_text": "no clinically significant pleural effusion",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "oxygen saturation on room air",
+        "drugs": [],
+        "effect": "required",
+        "line": 25,
+        "operator": ">",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "baseline oxygen saturation > 90% on room air",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "%",
+        "value": 90.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "cardiac ejection fraction",
+        "drugs": [],
+        "effect": "required",
+        "line": 26,
+        "operator": ">=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "cardiac ejection fraction ≥ 50%",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "%",
+        "value": 50.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "pericardial effusion",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 26,
+        "operator": null,
+        "qualifiers": [
+          "clinically_significant"
+        ],
+        "section": "inclusion",
+        "source_text": "no clinically significant pericardial effusion as determined by an echocardiogram (ECHO)",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "electrocardiogram abnormality",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 26,
+        "operator": null,
+        "qualifiers": [
+          "clinically_significant"
+        ],
+        "section": "inclusion",
+        "source_text": "no clinically significant electrocardiogram (ECG) findings",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "brain metastases",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 27,
+        "operator": null,
+        "qualifiers": [
+          "uncontrolled"
+        ],
+        "section": "exclusion",
+        "source_text": "Uncontrolled brain metastasis and leptomeningeal disease.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "leptomeningeal disease",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 27,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Uncontrolled brain metastasis and leptomeningeal disease.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "interstitial lung disease",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 28,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Has evidence of interstitial lung disease",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "non-infectious pneumonitis",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 28,
+        "operator": null,
+        "qualifiers": [
+          "active"
+        ],
+        "section": "exclusion",
+        "source_text": "active, non-infectious pneumonitis.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "DLL3-targeting agent",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 29,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Prior exposure to DLL3 targeting agent.",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "pneumonitis on immuno-oncology treatment",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 30,
+        "operator": ">=",
+        "qualifiers": [
+          "recurrent"
+        ],
+        "section": "exclusion",
+        "source_text": "Subjects who experienced recurrent pneumonitis (grade 2 or higher)",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": "grade",
+        "value": 2.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "immune-mediated adverse event on immuno-oncology treatment",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 30,
+        "operator": null,
+        "qualifiers": [
+          "severe"
+        ],
+        "section": "exclusion",
+        "source_text": "severe, life-threatening immune-mediated adverse events or infusion-related reactions including those that lead to permanent discontinuation while on treatment with immuno-oncology agents.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "infusion-related reaction on immuno-oncology treatment",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 30,
+        "operator": null,
+        "qualifiers": [
+          "severe"
+        ],
+        "section": "exclusion",
+        "source_text": "severe, life-threatening immune-mediated adverse events or infusion-related reactions including those that lead to permanent discontinuation while on treatment with immuno-oncology agents.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "unresolved toxicity from prior anti-tumor therapy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 31,
+        "operator": ">",
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Unresolved toxicity from prior anti-tumor therapy, defined as not having resolved to Common Terminology Criteria for Adverse Events (CTCAE) version 5.0 grade 1",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": "grade",
+        "value": 1.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "other malignancy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 32,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "History of other malignancy within the past 2 years",
+        "time_window": {
+          "amount": 2.0,
+          "anchor": "not_stated",
+          "relation": "within",
+          "text": "within the past 2 years",
+          "unit": "years"
+        },
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "myocardial infarction",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 39,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Myocardial infarction and/or symptomatic congestive heart failure (New York Heart Association > class II) within 12 months of first dose of tarlatamab.",
+        "time_window": {
+          "amount": 12.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 12 months of first dose of tarlatamab",
+          "unit": "months"
+        },
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "congestive heart failure (New York Heart Association class)",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 39,
+        "operator": ">",
+        "qualifiers": [
+          "symptomatic"
+        ],
+        "section": "exclusion",
+        "source_text": "Myocardial infarction and/or symptomatic congestive heart failure (New York Heart Association > class II) within 12 months of first dose of tarlatamab.",
+        "time_window": {
+          "amount": 12.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 12 months of first dose of tarlatamab",
+          "unit": "months"
+        },
+        "type": "comorbidity",
+        "unit": "points",
+        "value": 2.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "arterial thrombosis",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 40,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "History of arterial thrombosis (e.g., stroke or transient ischemic attack) within 12 months of first dose of tarlatamab.",
+        "time_window": {
+          "amount": 12.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 12 months of first dose of tarlatamab",
+          "unit": "months"
+        },
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "infection requiring antimicrobials",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 41,
+        "operator": null,
+        "qualifiers": [
+          "requiring_treatment"
+        ],
+        "section": "exclusion",
+        "source_text": "Presence of fungal, bacterial, viral, or other infection requiring oral or IV antimicrobials for management within 7 days of first dose of tarlatamab",
+        "time_window": {
+          "amount": 7.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 7 days of first dose of tarlatamab",
+          "unit": "days"
+        },
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "infection requiring parenteral antibiotics",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 42,
+        "operator": null,
+        "qualifiers": [
+          "active",
+          "requiring_treatment"
+        ],
+        "section": "exclusion",
+        "source_text": "Those who have an active infection requiring parenteral antibiotic treatment",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "hypophysitis",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 43,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "History of hypophysitis or pituitary dysfunction.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "pituitary dysfunction",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 43,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "History of hypophysitis or pituitary dysfunction.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "hepatitis C infection",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 45,
+        "operator": null,
+        "qualifiers": [
+          "active"
+        ],
+        "section": "exclusion",
+        "source_text": "Active hepatitis C infection (subjects with detectable hepatitis C antibody [HCV Ab] and HCV RNA viral load above the limit of quantification)",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "hepatitis B infection",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 47,
+        "operator": null,
+        "qualifiers": [
+          "active"
+        ],
+        "section": "exclusion",
+        "source_text": "Active hepatitis B infection (presence of hepatitis B surface antigen [HBsAg] and hepatitis B virus [HBV] DNA viral load above the limit of quantification [HBV DNA positive])",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "people_with_hbv_or_hcv",
+        "concept": "monitoring for HBV reactivation",
+        "drugs": [],
+        "effect": "required",
+        "line": 48,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "with a requirement for regular monitoring for reactivation for the duration of treatment on the study",
+        "time_window": null,
+        "type": "required_test",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "people_with_hbv_or_hcv",
+        "concept": "monitoring for HBV reactivation",
+        "drugs": [],
+        "effect": "required",
+        "line": 49,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "with a requirement for regular monitoring for reactivation for the duration of treatment on the study",
+        "time_window": null,
+        "type": "required_test",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "major surgery",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 50,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Major surgery within 28 days of first dose tarlatamab.",
+        "time_window": {
+          "amount": 28.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 28 days of first dose tarlatamab",
+          "unit": "days"
+        },
+        "type": "washout",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "tarlatamab",
+        "drugs": [
+          "tarlatamab"
+        ],
+        "effect": "excluded",
+        "line": 51,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Subject received prior therapy with tarlatamab.",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "anticancer therapy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 52,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Prior anti-cancer therapy within 30 days prior to first dose of tarlatamab.",
+        "time_window": {
+          "amount": 30.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 30 days prior to first dose of tarlatamab",
+          "unit": "days"
+        },
+        "type": "washout",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "other",
+        "concept": "conventional chemotherapy",
+        "drugs": [],
+        "effect": "required",
+        "line": 54,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Subjects who received conventional chemotherapy are eligible if at least 14 days have elapsed",
+        "time_window": {
+          "amount": 14.0,
+          "anchor": "not_stated",
+          "relation": "at_least",
+          "text": "at least 14 days have elapsed",
+          "unit": "days"
+        },
+        "type": "washout",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "other",
+        "concept": "treatment-related toxicity",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 54,
+        "operator": ">",
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "if all treatment-related toxicity has been resolved to grade ≤ 1.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": "grade",
+        "value": 1.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "prior_treated_patients",
+        "concept": "palliative radiotherapy",
+        "drugs": [],
+        "effect": "required",
+        "line": 55,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Prior palliative radiotherapy must have been completed at least 7 days before the first dose of tarlatamab.",
+        "time_window": {
+          "amount": 7.0,
+          "anchor": "first_dose",
+          "relation": "at_least",
+          "text": "at least 7 days before the first dose of tarlatamab",
+          "unit": "days"
+        },
+        "type": "washout",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "immunodeficiency",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 56,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Subjects has a diagnosis of immunodeficiency (e.g., positive/non-negative test for human immunodeficiency virus)",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "people_with_hiv",
+        "concept": "antiviral therapy",
+        "drugs": [],
+        "effect": "required",
+        "line": 56,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "except subjects on antiviral therapy and undetectable viral load are permitted",
+        "time_window": null,
+        "type": "concurrent_medication",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "people_with_hiv",
+        "concept": "undetectable viral load",
+        "drugs": [],
+        "effect": "required",
+        "line": 56,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "except subjects on antiviral therapy and undetectable viral load are permitted",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "systemic steroids",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 56,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "subject is receiving systemic steroid therapy or any other form of immunosuppressive therapy within 7 days prior to the first dose of tarlatamab.",
+        "time_window": {
+          "amount": 7.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 7 days prior to the first dose of tarlatamab",
+          "unit": "days"
+        },
+        "type": "concurrent_medication",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "immunosuppressive therapy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 56,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "subject is receiving systemic steroid therapy or any other form of immunosuppressive therapy within 7 days prior to the first dose of tarlatamab.",
+        "time_window": {
+          "amount": 7.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 7 days prior to the first dose of tarlatamab",
+          "unit": "days"
+        },
+        "type": "concurrent_medication",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "live vaccine",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 58,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "live and live-attenuated vaccines are prohibited within 28 days prior to the first dose of tarlatamab and for the duration of the study.",
+        "time_window": {
+          "amount": 28.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 28 days prior to the first dose of tarlatamab",
+          "unit": "days"
+        },
+        "type": "concurrent_medication",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "live-attenuated vaccine",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 58,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "live and live-attenuated vaccines are prohibited within 28 days prior to the first dose of tarlatamab and for the duration of the study.",
+        "time_window": {
+          "amount": 28.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 28 days prior to the first dose of tarlatamab",
+          "unit": "days"
+        },
+        "type": "concurrent_medication",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "live vaccine",
+        "drugs": [
+          "tarlatamab"
+        ],
+        "effect": "excluded",
+        "line": 60,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "live and live-attenuated vaccines can be used when at least 60 days (5 x half-life of tarlatamab) have passed after the last dose of tarlatamab.",
+        "time_window": {
+          "amount": 60.0,
+          "anchor": "end_of_study_treatment",
+          "relation": "until",
+          "text": "at least 60 days (5 x half-life of tarlatamab) have passed after the last dose of tarlatamab",
+          "unit": "days"
+        },
+        "type": "concurrent_medication",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "live-attenuated vaccine",
+        "drugs": [
+          "tarlatamab"
+        ],
+        "effect": "excluded",
+        "line": 60,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "live and live-attenuated vaccines can be used when at least 60 days (5 x half-life of tarlatamab) have passed after the last dose of tarlatamab.",
+        "time_window": {
+          "amount": 60.0,
+          "anchor": "end_of_study_treatment",
+          "relation": "until",
+          "text": "at least 60 days (5 x half-life of tarlatamab) have passed after the last dose of tarlatamab",
+          "unit": "days"
+        },
+        "type": "concurrent_medication",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": 5,
+        "applies_to": "all",
+        "concept": "contraception",
+        "drugs": [
+          "tarlatamab"
+        ],
+        "effect": "required",
+        "line": 61,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Subjects unwilling to use contraception or practice abstinence during treatment and for an additional 60 days after the last dose of tarlatamab.",
+        "time_window": {
+          "amount": 60.0,
+          "anchor": "end_of_study_treatment",
+          "relation": "until",
+          "text": "for an additional 60 days after the last dose of tarlatamab",
+          "unit": "days"
+        },
+        "type": "pregnancy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": 5,
+        "applies_to": "all",
+        "concept": "sexual abstinence",
+        "drugs": [
+          "tarlatamab"
+        ],
+        "effect": "required",
+        "line": 61,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Subjects unwilling to use contraception or practice abstinence during treatment and for an additional 60 days after the last dose of tarlatamab.",
+        "time_window": {
+          "amount": 60.0,
+          "anchor": "end_of_study_treatment",
+          "relation": "until",
+          "text": "for an additional 60 days after the last dose of tarlatamab",
+          "unit": "days"
+        },
+        "type": "pregnancy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "women",
+        "concept": "breastfeeding",
+        "drugs": [
+          "tarlatamab"
+        ],
+        "effect": "excluded",
+        "line": 62,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Female subjects who are breastfeeding or who plan to breastfeed while on study through 60 days after the last dose of tarlatamab.",
+        "time_window": {
+          "amount": 60.0,
+          "anchor": "end_of_study_treatment",
+          "relation": "until",
+          "text": "through 60 days after the last dose of tarlatamab",
+          "unit": "days"
+        },
+        "type": "pregnancy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "men",
+        "concept": "sperm donation",
+        "drugs": [
+          "tarlatamab"
+        ],
+        "effect": "excluded",
+        "line": 63,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Male subjects unwilling to abstain from donating sperm during treatment and for an additional 60 days after the last dose of tarlatamab.",
+        "time_window": {
+          "amount": 60.0,
+          "anchor": "end_of_study_treatment",
+          "relation": "until",
+          "text": "for an additional 60 days after the last dose of tarlatamab",
+          "unit": "days"
+        },
+        "type": "pregnancy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "women",
+        "concept": "planned pregnancy",
+        "drugs": [
+          "tarlatamab"
+        ],
+        "effect": "excluded",
+        "line": 64,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Female subjects planning to become pregnant while on study through 60 days after the last dose of tarlatamab.",
+        "time_window": {
+          "amount": 60.0,
+          "anchor": "end_of_study_treatment",
+          "relation": "until",
+          "text": "through 60 days after the last dose of tarlatamab",
+          "unit": "days"
+        },
+        "type": "pregnancy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "women_of_childbearing_potential",
+        "concept": "positive pregnancy test",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 65,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Female subjects of childbearing potential with a positive pregnancy test assessed at screening and/or day 1 by a highly sensitive urine or serum pregnancy test.",
+        "time_window": null,
+        "type": "pregnancy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "hypersensitivity to study treatment",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 66,
+        "operator": null,
+        "qualifiers": [
+          "known"
+        ],
+        "section": "exclusion",
+        "source_text": "Subject has known sensitivity to any of the products or components to be administered during dosing.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "availability for study visits",
+        "drugs": [],
+        "effect": "required",
+        "line": 67,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Subject likely to not be available to complete all protocol-required study visits or procedures, and/or to comply with all required study procedures (e.g., Clinical Outcome Assessments) to the best of the subject and investigator's knowledge.",
+        "time_window": null,
+        "type": "administrative",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "compliance with study procedures",
+        "drugs": [],
+        "effect": "required",
+        "line": 67,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Subject likely to not be available to complete all protocol-required study visits or procedures, and/or to comply with all required study procedures (e.g., Clinical Outcome Assessments) to the best of the subject and investigator's knowledge.",
+        "time_window": null,
+        "type": "administrative",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "disorder posing a risk to participant safety",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 68,
+        "operator": null,
+        "qualifiers": [
+          "clinically_significant"
+        ],
+        "section": "exclusion",
+        "source_text": "History or evidence of any other clinically significant disorder, condition or disease (with the exception of those outlined above) that, in the opinion of the investigator would pose a risk to subject safety or interfere with the study evaluation, procedures, or completion.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      }
+    ],
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "a. Those who have an active infection requiring parenteral antibiotic treatment: simple urinary tract infection and uncomplicated bacterial pharyngitis are permitted if responding to active treatment.",
+        "note": "The line is labelled as an exception to the infection exclusion but reads as a further exclusion, so it was kept as an exclusion of active infection needing parenteral antibiotics."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Subjects who received conventional chemotherapy are eligible if at least 14 days have elapsed",
+        "note": "A minimum gap since prior chemotherapy has no clear effect direction; it was recorded as a required washout with an at_least window."
+      }
+    ],
+    "non_criteria": [
+      {
+        "kind": "heading",
+        "line": 7
+      },
+      {
+        "kind": "heading",
+        "line": 11
+      },
+      {
+        "kind": "heading",
+        "line": 12
+      },
+      {
+        "kind": "heading",
+        "line": 16
+      },
+      {
+        "kind": "heading",
+        "line": 18
+      },
+      {
+        "kind": "heading",
+        "line": 20
+      },
+      {
+        "kind": "heading",
+        "line": 23
+      },
+      {
+        "kind": "heading",
+        "line": 44
+      },
+      {
+        "kind": "heading",
+        "line": 53
+      },
+      {
+        "kind": "heading",
+        "line": 57
+      },
+      {
+        "kind": "note",
+        "line": 33
+      },
+      {
+        "kind": "note",
+        "line": 34
+      },
+      {
+        "kind": "note",
+        "line": 35
+      },
+      {
+        "kind": "note",
+        "line": 36
+      },
+      {
+        "kind": "note",
+        "line": 37
+      },
+      {
+        "kind": "note",
+        "line": 38
+      },
+      {
+        "kind": "note",
+        "line": 46
+      },
+      {
+        "kind": "note",
+        "line": 59
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T22:16:57+00:00",
+    "input_hash": "90ef0cf832ba6620e405174f2ba881a1d33cea5640bdc7e41a34a43ed14078dd",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "eligibility_v2",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}
