@@ -253,3 +253,18 @@ table.derived th, table.derived td { text-align: left; vertical-align: top; padd
 .switch button { border: 0; background: var(--surface); color: var(--muted); padding: 0.2rem 0.75rem; font-size: 0.85rem; cursor: pointer; }
 .switch button[aria-pressed="true"] { background: var(--accent); color: #fff; font-weight: 600; }
 .summary-card .prose { margin-top: 0.5rem; }
+
+/* Topics table */
+.heading-row { display: flex; align-items: center; gap: 0.4rem; margin-top: 1rem; }
+.heading-row h2, .heading-row h3 { margin-bottom: 0.25rem; }
+.heading-row h2 { margin-top: 1rem; }
+table.topics { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+table.topics th, table.topics td { text-align: left; vertical-align: top; padding: 0.35rem 0.5rem; border-bottom: 1px solid var(--line); }
+table.topics thead th { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+table.topics tbody th { font-weight: 600; }
+table.topics td.evidence { color: var(--muted); }
+@media (max-width: 40rem) {
+  table.topics thead { display: none; }
+  table.topics tr { display: grid; padding: 0.4rem 0; border-bottom: 1px solid var(--line); }
+  table.topics th, table.topics td { border: 0; padding: 0.1rem 0; }
+}

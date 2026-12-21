@@ -4,7 +4,9 @@ import { AiSummary } from "../components/AiSummary";
 import { Eligibility, type ConceptMap } from "../components/Eligibility";
 import { RelatedPopover } from "../components/RelatedPopover";
 import { StudySidebar } from "../components/StudySidebar";
-import { TermChips } from "../components/TermChips";
+import { HelpTip } from "../components/HelpTip";
+import { InterventionList } from "../components/InterventionList";
+import { TopicsTable } from "../components/TopicsTable";
 import { fetchLive } from "../data/live";
 import { loadAggregates, loadConcepts, loadStudy } from "../data/load";
 import type { Aggregates, EnrollmentBucket, ProcessedStudy, Study } from "../data/types";
@@ -158,32 +160,21 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
 
       <section aria-labelledby="treat-h">
         <h2 id="treat-h">What's being studied</h2>
-        <ul className="interventions">
-          {study.interventions.map((i) => (
-            <li key={`${i.type}-${i.name}`}>
-              <span className="criterion-type">{humanize(i.type)}</span> {i.name}
-              {i.other_names.length > 0 && <span className="muted small"> (also {i.other_names.join(", ")})</span>}
-            </li>
-          ))}
-        </ul>
+        <InterventionList interventions={study.interventions} terms={terms} />
         {!live && (
           <>
-            <h3>Topics</h3>
-            <p className="muted small">MeSH terms from the registry, and AI-assigned tags. A number means other cached studies share it.</p>
-            <TermChips terms={terms} related={related} />
+            <div className="heading-row">
+              <h3>Topics</h3>
+              <HelpTip label="topics">
+                <p>
+                  Condition terms the registry assigns from MeSH (the National Library of Medicine's vocabulary), tags
+                  an AI assigned from this site's tag list, and keywords the sponsor listed. The evidence column shows
+                  what each rests on; the last column links to other studies in this sample with the same topic.
+                </p>
+              </HelpTip>
+            </div>
+            <TopicsTable terms={terms} />
           </>
-        )}
-        {enrichment?.tags && enrichment.tags.tags.length > 0 && (
-          <details>
-            <summary>Why these AI tags?</summary>
-            <ul className="small">
-              {enrichment.tags.tags.map((t) => (
-                <li key={t.id}>
-                  <strong>{t.label}</strong>: <q>{t.evidence_text}</q>
-                </li>
-              ))}
-            </ul>
-          </details>
         )}
       </section>
 

@@ -13,6 +13,9 @@ import { PhaseTrack } from "./PhaseTrack";
 import { RelatedPopover } from "./RelatedPopover";
 import { SizeBuckets } from "./SizeBuckets";
 import { StatusTimeline } from "./StatusTimeline";
+import { InterventionList } from "./InterventionList";
+import { TopicsTable } from "./TopicsTable";
+import type { Term } from "../data/types";
 
 const withRouter = (ui: React.ReactElement) => render(<MemoryRouter>{ui}</MemoryRouter>);
 
@@ -283,5 +286,62 @@ describe("StudySidebar", () => {
     render(<MemoryRouter><StudySidebar processed={p} buckets={[]} today={today} /></MemoryRouter>);
     expect(screen.queryByText(/studies in this sample/)).not.toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "Who runs it" })).toBeInTheDocument();
+  });
+});
+
+describe("TopicsTable", () => {
+  const term = (over: Partial<Term>): Term => ({
+    key: "mesh:D1", label: "Brain Neoplasms", kind: "condition", sources: ["mesh"], evidence: null, intervention: null, other_count: 0, ...over,
+  });
+  const rows = (c: HTMLElement) => [...c.querySelectorAll("tbody tr")];
+
+  it("puts the tag quote in italics and names other sources", () => {
+    const { container } = withRouter(<TopicsTable terms={[
+      term({ key: "tag:x", label: "Extensive-stage disease", kind: "tag", sources: ["tag"], evidence: "extensive stage SCLC" }),
+      term({}),
+      term({ key: "kw:pci", label: "PCI", kind: "keyword", sources: ["keyword"] }),
+    ]} />);
+    const [mesh, tag, kw] = rows(container);
+    expect(mesh).toHaveTextContent("Registry MeSH term");
+    expect(tag.querySelector("em")).toHaveTextContent("extensive stage SCLC");
+    expect(kw).toHaveTextContent("Keyword listed by the sponsor");
+  });
+
+  it("lists every source of a merged row", () => {
+    const { container } = withRouter(<TopicsTable terms={[term({ sources: ["mesh", "keyword"] })]} />);
+    expect(rows(container)[0]).toHaveTextContent(/Registry MeSH term.*Keyword listed by the sponsor/);
+  });
+
+  it("links other studies to the filtered list, or says none", () => {
+    withRouter(<TopicsTable terms={[term({ other_count: 3 }), term({ key: "kw:a", label: "A", kind: "keyword", sources: ["keyword"] })]} />);
+    expect(screen.getByRole("link", { name: "3 other studies" }).getAttribute("href")).toBe("/?term=mesh%3AD1");
+    expect(screen.getByText("None in this sample")).toBeInTheDocument();
+  });
+
+  it('collapses more than 10 topics behind "Show all N topics"', () => {
+    const many = Array.from({ length: 12 }, (_, i) => term({ key: `kw:${i}`, label: `Keyword ${String(i).padStart(2, "0")}`, kind: "keyword", sources: ["keyword"] }));
+    const { container } = withRouter(<TopicsTable terms={many} />);
+    expect(screen.getByText("Show all 12 topics")).toBeInTheDocument();
+    expect(container.querySelector("details")).not.toHaveAttribute("open");
+    expect(rows(container)).toHaveLength(12);
+  });
+
+  it("leaves drugs out", () => {
+    const { container } = withRouter(<TopicsTable terms={[term({ key: "drug:rxcui:1", label: "carboplatin", kind: "drug", sources: [], intervention: "carboplatin" })]} />);
+    expect(rows(container)).toHaveLength(0);
+  });
+});
+
+describe("InterventionList", () => {
+  it("links drug interventions to other studies", () => {
+    const interventions = [
+      { type: "DRUG", name: "Carboplatin", other_names: [] },
+      { type: "RADIATION", name: "PCI", other_names: [] },
+    ];
+    const terms: Term[] = [{ key: "drug:rxcui:40048", label: "Carboplatin", kind: "drug", sources: [], evidence: null, intervention: "Carboplatin", other_count: 19 }];
+    withRouter(<InterventionList interventions={interventions} terms={terms} />);
+    expect(screen.getByRole("link", { name: "19 other studies" }).getAttribute("href")).toBe("/?term=drug%3Arxcui%3A40048");
+    expect(screen.getByText("PCI")).toBeInTheDocument();
+    expect(screen.getAllByRole("link")).toHaveLength(1);
   });
 });

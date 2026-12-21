@@ -1,0 +1,80 @@
+import { Link } from "react-router-dom";
+import { listUrl } from "../data/keys";
+import type { Term } from "../data/types";
+import { plural } from "../lib/format";
+import { AiLabel } from "./AiLabel";
+
+const SHOWN = 10;
+const ORDER: Record<string, number> = { condition: 0, tag: 1, keyword: 2 };
+
+function Evidence({ t }: { t: Term }) {
+  const notes = [
+    ...(t.sources.includes("mesh") ? ["Registry MeSH term"] : []),
+    ...(t.sources.includes("keyword") ? ["Keyword listed by the sponsor"] : []),
+  ];
+  return (
+    <em>
+      {t.evidence && <>“{t.evidence}”</>}
+      {t.evidence && notes.length > 0 && " · "}
+      {notes.join(" · ")}
+    </em>
+  );
+}
+
+function Row({ t }: { t: Term }) {
+  return (
+    <tr>
+      <th scope="row">
+        {t.label} {t.sources.includes("tag") && <AiLabel text="AI tag" />}
+      </th>
+      <td className="evidence">
+        <Evidence t={t} />
+      </td>
+      <td>
+        {t.other_count > 0 ? (
+          <Link to={listUrl("term", t.key)}>{plural(t.other_count, "other study", "other studies")}</Link>
+        ) : (
+          <span className="muted">None in this sample</span>
+        )}
+      </td>
+    </tr>
+  );
+}
+
+function Table({ rows }: { rows: Term[] }) {
+  return (
+    <table className="topics">
+      <thead>
+        <tr>
+          <th scope="col">Topic</th>
+          <th scope="col">Evidence</th>
+          <th scope="col">Other studies</th>
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map((t) => (
+          <Row key={t.key} t={t} />
+        ))}
+      </tbody>
+    </table>
+  );
+}
+
+/** Registry MeSH terms, AI tags and registry keywords, with what each rests on and a link to studies sharing it. */
+export function TopicsTable({ terms }: { terms: Term[] }) {
+  const rows = terms
+    .filter((t) => t.kind !== "drug")
+    .sort((a, b) => (ORDER[a.kind] ?? 9) - (ORDER[b.kind] ?? 9) || a.label.localeCompare(b.label));
+  if (!rows.length) return <p className="muted">No topics beyond small cell lung cancer itself.</p>;
+  return (
+    <>
+      <Table rows={rows.slice(0, SHOWN)} />
+      {rows.length > SHOWN && (
+        <details>
+          <summary>Show all {rows.length} topics</summary>
+          <Table rows={rows.slice(SHOWN)} />
+        </details>
+      )}
+    </>
+  );
+}
