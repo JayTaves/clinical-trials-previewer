@@ -26,7 +26,7 @@ describe("StudyView", () => {
     );
     const ids = screen.getByRole("region", { name: "Other IDs" });
     expect(within(ids).getByRole("link", { name: /NCI-2019-05338/ }).getAttribute("href")).toContain("cancer.gov");
-    expect(within(ids).getByRole("link", { name: /U10CA180888/ }).getAttribute("href")).toContain("reporter.nih.gov");
+    expect(within(ids).queryByRole("link", { name: /U10CA180888/ })).toBeNull();
     expect(within(ids).queryByRole("link", { name: /S1827/ })).toBeNull();
   });
 

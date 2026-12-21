@@ -13,6 +13,5 @@ export function idLink(s: SecondaryId): string | null {
     return `https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=${q}`;
   if (s.type === "EUDRACT_NUMBER" || EUDRACT.test(id)) return `https://www.clinicaltrialsregister.eu/ctr-search/search?query=${q}`;
   if (CTRP.test(id)) return `https://www.cancer.gov/research/participate/clinical-trials-search/v?id=${q}`;
-  if (s.type === "NIH") return `https://reporter.nih.gov/search/results?query=${q}`;
   return null;
 }

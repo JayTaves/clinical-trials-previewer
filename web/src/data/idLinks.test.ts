@@ -22,8 +22,8 @@ describe("idLink", () => {
     );
   });
 
-  it("links NIH grants to RePORTER", () => {
-    expect(idLink(id("P30CA068485", "NIH"))).toBe("https://reporter.nih.gov/search/results?query=P30CA068485");
+  it("leaves NIH grant numbers unlinked: RePORTER has no URL that opens a grant by its number", () => {
+    expect(idLink(id("P30CA068485", "NIH"))).toBeNull();
   });
 
   it("leaves sponsor and IRB codes unlinked", () => {
