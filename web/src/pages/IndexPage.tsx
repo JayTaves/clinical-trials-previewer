@@ -14,10 +14,10 @@ function options(rows: IndexRow[], key: "status_group", order: string[]): Filter
   return order.filter((v) => counts.has(v)).map((v) => ({ value: v, label: v, count: counts.get(v)! }));
 }
 
-/** Free text: every typed word appears in the study's ID, title, summary, sponsor, or its topic, drug and requirement names. */
+/** Free text: every typed word appears in the study's ID, title, summary, sponsor, or its topic, drug and requirement names (with synonyms such as ECOG). */
 function matches(row: IndexRow, q: string, termLabels: Map<string, string>, concepts: Map<string, ConceptSummary>): boolean {
   if (!q) return true;
-  const names = [...row.terms.map((k) => termLabels.get(k) ?? ""), ...row.concepts.map((c) => concepts.get(c)?.label ?? "")];
+  const names = [...row.terms.map((k) => termLabels.get(k) ?? ""), ...row.concepts.flatMap((c) => [concepts.get(c)?.label ?? "", ...(concepts.get(c)?.synonyms ?? [])])];
   const hay = `${row.nct_id} ${row.title} ${row.summary ?? ""} ${row.sponsor ?? ""} ${names.join(" ")}`.toLowerCase();
   return q.toLowerCase().split(/\s+/).every((w) => hay.includes(w));
 }

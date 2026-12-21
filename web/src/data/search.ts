@@ -26,7 +26,8 @@ const OPS: Record<string, string> = { ">=": "≥", "<=": "≤", ">": ">", "<": "
 const TYPED_OPS: Record<string, string> = { "≤": "<=", "=<": "<=", "≥": ">=", "=>": ">=" };
 const PHASE_LABEL: Record<string, string> = { early1: "Early Phase 1", none: "No phase" };
 
-export const limitKey = (l: IndexLimit) => `${l.concept_id}~${l.operator}~${l.value}`;
+/** `concept~operator~value~unit`: limits that differ only in unit (mg/dL vs × ULN) stay apart. */
+export const limitKey = (l: IndexLimit) => `${l.concept_id}~${l.operator}~${l.value}~${l.unit ?? ""}`;
 
 export function limitLabel(l: IndexLimit, concepts: Map<string, ConceptSummary>): string {
   const name = concepts.get(l.concept_id)?.label ?? l.concept_id;

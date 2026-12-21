@@ -143,14 +143,21 @@ describe("IndexPage", () => {
     await screen.findByText(/^Showing/);
     const box = screen.getByRole("combobox", { name: /Search/ });
     await userEvent.type(box, "ecog <= 1{Enter}");
-    const key = "performance_status~<=~1";
-    const n = index.studies.filter((r: { limits: { concept_id: string; operator: string; value: number }[] }) =>
-      r.limits.some((l) => `${l.concept_id}~${l.operator}~${l.value}` === key)).length;
+    const key = "performance_status~<=~1~points";
+    const n = index.studies.filter((r: { limits: { concept_id: string; operator: string; value: number; unit: string | null }[] }) =>
+      r.limits.some((l) => `${l.concept_id}~${l.operator}~${l.value}~${l.unit ?? ""}` === key)).length;
     expect(n).toBeGreaterThan(0);
     expect(screen.getByText(`Showing ${n} of ${index.studies.length}`)).toBeInTheDocument();
     expect(new URLSearchParams(screen.getByTestId("location").textContent!).get("limit")).toBe(key);
     expect(box).toHaveValue("");
     expect(screen.getByRole("button", { name: /Performance status ≤ 1 points.*Eligibility limit/ })).toBeInTheDocument();
+  });
+
+  it("free text matches requirement synonyms such as ECOG", async () => {
+    renderIndex("?q=ecog");
+    const withPs = index.studies.filter((r: { concepts: string[] }) => r.concepts.includes("performance_status")).length;
+    const shown = Number((await screen.findByText(/^Showing \d+ of/)).textContent!.match(/\d+/)![0]);
+    expect(shown).toBeGreaterThanOrEqual(withPs);
   });
 
   it("chip kinds sit in a chip-kind span", async () => {
