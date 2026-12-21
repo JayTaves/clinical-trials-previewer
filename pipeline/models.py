@@ -218,12 +218,13 @@ Qualifier = Literal[
 ]
 AppliesTo = Literal[
     "all", "women_of_childbearing_potential", "men_with_partners_of_childbearing_potential",
-    "people_with_hiv", "people_with_hbv_or_hcv", "people_with_brain_metastases", "prior_treated_patients", "other",
+    "men", "women", "people_with_hiv", "people_with_hbv_or_hcv", "people_with_brain_metastases",
+    "limited_stage", "extensive_stage", "prior_treated_patients", "other",
 ]
 TimeUnit = Literal["days", "weeks", "months", "years"]
 TimeAnchor = Literal[
     "enrollment", "randomization", "first_dose", "screening", "diagnosis", "last_prior_treatment",
-    "end_of_study_treatment", "other",
+    "end_of_study_treatment", "not_stated", "other",
 ]
 
 

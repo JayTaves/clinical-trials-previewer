@@ -62,3 +62,12 @@ def test_mixed_effect_group_is_rejected():
     out = good()
     out.criteria[1].effect = "excluded"
     assert any("mixes required and excluded" in e for e in check_eligibility_v2(out, LINES))
+
+
+def test_grades_subgroups_and_unstated_anchors_are_accepted():
+    from pipeline.models import TimeWindow
+    out = good()
+    out.criteria[2].operator, out.criteria[2].value, out.criteria[2].unit = ">=", 2, "grade"
+    out.criteria[2].applies_to = "limited_stage"
+    out.criteria[3].time_window = TimeWindow(relation="within", amount=5, unit="years", anchor="not_stated", text="within 5 years")
+    assert check_eligibility_v2(out, LINES) == []
