@@ -47,8 +47,8 @@ export function IndexPage() {
       .catch(() => undefined); // labels the topic and drug filters and feeds search suggestions
   }, []);
 
-  const phaseParam = params.get("phase");
-  const phase = phaseParam && (PHASE_CHOICES as readonly string[]).includes(phaseParam) ? phaseParam : "any";
+  // Unknown values (such as round 1's "Phase 3") are ignored, so old links show every phase.
+  const phases = params.getAll("phase").filter((v) => v !== "any" && (PHASE_CHOICES as readonly string[]).includes(v));
   const statuses = params.getAll("status");
   const aiOnly = params.get("ai") === "1";
   const q = params.get("q") ?? "";
@@ -72,7 +72,10 @@ export function IndexPage() {
         || (b.start ?? "").localeCompare(a.start ?? ""));
   }, [index, statuses.join("|"), aiOnly, q, conceptIds.join("|"), termKeys.join("|"), limitKeys.join("|"), sponsor, sets.join("|"), termLabels, concepts]); // eslint-disable-line react-hooks/exhaustive-deps
   const vocab = useMemo(() => (index ? buildVocabulary(index.studies, concepts, terms) : []), [index, concepts, terms]);
-  const rows = useMemo(() => unphased.filter((r) => phaseMatches(r, phase)), [unphased, phase]);
+  const rows = useMemo(
+    () => (phases.length ? unphased.filter((r) => phases.some((c) => phaseMatches(r, c))) : unphased),
+    [unphased, phases.join("|")], // eslint-disable-line react-hooks/exhaustive-deps
+  );
   const phaseCounts = useMemo(
     () => Object.fromEntries(PHASE_CHOICES.map((c) => [c, unphased.filter((r) => phaseMatches(r, c)).length])),
     [unphased],
@@ -90,11 +93,11 @@ export function IndexPage() {
       for (const v of values.includes(value) ? values.filter((x) => x !== value) : [...values, value]) p.append(key, v);
     });
   const reset = () => setParams(new URLSearchParams(), { replace: true });
-  // A picked suggestion becomes a filter and clears the text; phase and sponsor take one value, the rest add up.
+  // A picked suggestion becomes a filter and clears the text; sponsor takes one value, the rest add up.
   const pickSuggestion = (s: Suggestion) =>
     update((p) => {
       p.delete("q");
-      if (s.param === "phase" || s.param === "sponsor") p.set(s.param, s.value);
+      if (s.param === "sponsor") p.set(s.param, s.value);
       else if (!p.getAll(s.param).includes(s.value)) p.append(s.param, s.value);
     });
 
@@ -131,7 +134,12 @@ export function IndexPage() {
           vocab={vocab}
           onPick={pickSuggestion}
         />
-        <PhaseFilter counts={phaseCounts} value={phase} onChange={(v) => update((p) => (v === "any" ? p.delete("phase") : p.set("phase", v)))} />
+        <PhaseFilter
+          counts={phaseCounts}
+          selected={phases}
+          onToggle={(v) => toggle("phase", v)}
+          onClear={() => update((p) => p.delete("phase"))}
+        />
         <FilterChips legend="Status" options={options(index.studies, "status_group", aggregates.status_order)} selected={statuses} onToggle={(v) => toggle("status", v)} />
         {otherCount > 0 && <FilterChips legend="Cancer" options={setOptions} selected={sets} onToggle={(v) => toggle("set", v)} />}
         <label className="checkbox">

@@ -1,8 +1,7 @@
-import { useRef, type KeyboardEvent } from "react";
 import type { IndexRow } from "../data/types";
 import { plural } from "../lib/format";
 
-/** The study list's phase choices, in the order the squares show them; the URL holds one as `?phase=`. */
+/** The study list's phase choices, in the order the squares show them; the URL holds the selected ones as repeated `?phase=`. */
 export const PHASE_CHOICES = ["any", "early1", "1", "2", "3", "4", "none"] as const;
 
 const CODE: Record<string, string> = { early1: "EARLY_PHASE1", "1": "PHASE1", "2": "PHASE2", "3": "PHASE3", "4": "PHASE4" };
@@ -16,43 +15,31 @@ export function phaseMatches(row: IndexRow, choice: string): boolean {
   return row.phases.includes(CODE[choice] ?? "");
 }
 
-/** Phase squares as a single-choice radio group; arrow keys move between squares and select. */
-export function PhaseFilter({ counts, value, onChange }: {
+/**
+ * Phase squares as toggles: any combination can be on, and clicking a lit square turns it off. "Any" clears them
+ * and is lit when none is on.
+ */
+export function PhaseFilter({ counts, selected, onToggle, onClear }: {
   counts: Record<string, number>;
-  value: string;
-  onChange: (v: string) => void;
+  selected: string[];
+  onToggle: (v: string) => void;
+  onClear: () => void;
 }) {
-  const refs = useRef<(HTMLButtonElement | null)[]>([]);
-  const current = Math.max(0, PHASE_CHOICES.indexOf(value as (typeof PHASE_CHOICES)[number]));
-  const move = (e: KeyboardEvent, i: number) => {
-    const step = e.key === "ArrowRight" || e.key === "ArrowDown" ? 1 : e.key === "ArrowLeft" || e.key === "ArrowUp" ? -1 : 0;
-    const to = e.key === "Home" ? 0 : e.key === "End" ? PHASE_CHOICES.length - 1 : step ? (i + step + PHASE_CHOICES.length) % PHASE_CHOICES.length : -1;
-    if (to < 0) return;
-    e.preventDefault();
-    refs.current[to]?.focus();
-    onChange(PHASE_CHOICES[to]);
-  };
   return (
     <div className="filter">
       <span className="filter-legend" id="phase-filter-label">Phase</span>
-      <div className="phase-filter" role="radiogroup" aria-labelledby="phase-filter-label">
-        {PHASE_CHOICES.map((c, i) => {
-          const checked = i === current;
+      <div className="phase-filter" role="group" aria-labelledby="phase-filter-label">
+        {PHASE_CHOICES.map((c) => {
+          const on = c === "any" ? selected.length === 0 : selected.includes(c);
           const count = counts[c] ?? 0;
           return (
             <button
               key={c}
-              ref={(el) => {
-                refs.current[i] = el;
-              }}
               type="button"
-              role="radio"
-              aria-checked={checked}
+              aria-pressed={on}
               aria-label={`${NAME[c] ?? `Phase ${c}`}, ${plural(count, "study", "studies")}`}
-              tabIndex={checked ? 0 : -1}
               className={`phase-choice${c === "any" || c === "none" ? " wide" : ""}`}
-              onClick={() => onChange(c)}
-              onKeyDown={(e) => move(e, i)}
+              onClick={() => (c === "any" ? onClear() : onToggle(c))}
             >
               <span className="phase-choice-square" aria-hidden="true">{SHORT[c] ?? c}</span>
               <span className="phase-choice-count" aria-hidden="true">{count}</span>
