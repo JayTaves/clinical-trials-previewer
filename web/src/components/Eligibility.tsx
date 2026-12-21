@@ -6,8 +6,17 @@ const SECTIONS = [
   { key: "exclusion", title: "Who can't join" },
 ] as const;
 
-function condition(c: Criterion): string {
-  const parts = [c.concept];
+/**
+ * The extractor can say "no" three ways (section, negated, operator "absent") and uses them inconsistently;
+ * under "Who can't join" a negated concept is almost always already the excluding condition. So: show "No"
+ * only for inclusion criteria that require something to be absent. The quote below stays the ground truth.
+ */
+export function readsAsAbsent(c: Criterion): boolean {
+  return c.section === "inclusion" && (c.negated || c.operator === "absent");
+}
+
+export function condition(c: Criterion): string {
+  const parts = [readsAsAbsent(c) ? `No ${c.concept}` : c.concept];
   if (c.operator && c.operator !== "present" && c.operator !== "absent") {
     parts.push(`${c.operator} ${c.value ?? ""}${c.unit ? ` ${c.unit}` : ""}`.trim());
   }
@@ -29,10 +38,7 @@ function CriteriaList({ items }: { items: Criterion[] }) {
       {items.map((c, i) => (
         <li key={`${c.line}-${i}`}>
           <span className="criterion-type">{humanize(c.type)}</span>
-          <span className="criterion-concept">
-            {c.negated ? "Not: " : ""}
-            {condition(c)}
-          </span>
+          <span className="criterion-concept">{condition(c)}</span>
           <q className="criterion-source">{c.source_text}</q>
         </li>
       ))}

@@ -4,7 +4,7 @@ import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it } from "vitest";
 import { link, processed, rawFixture } from "../test/fixtures";
 import { AiSummary } from "./AiSummary";
-import { Eligibility } from "./Eligibility";
+import { condition, Eligibility } from "./Eligibility";
 import { Footer } from "./Footer";
 import { PhaseTrack } from "./PhaseTrack";
 import { RelatedPopover } from "./RelatedPopover";
@@ -110,6 +110,15 @@ describe("Eligibility", () => {
     const p = processed("NCT00132054"); // old NCI format
     render(<Eligibility study={p.study} ai={p.enrichment!.eligibility} />);
     expect(screen.getByRole("heading", { name: "Section not stated in the registry" })).toBeInTheDocument();
+  });
+
+  it("doesn't show double negatives", () => {
+    const base = { line: 0, type: "comorbidity", value: null, unit: null, time_window: null, source_text: "x" } as const;
+    // "No documented prior brain metastases" under exclusion: shown as the excluding condition, no "Not".
+    expect(condition({ ...base, section: "exclusion", concept: "prior brain metastases", operator: "absent", negated: true })).toBe("prior brain metastases");
+    // An inclusion criterion requiring absence reads "No ...".
+    expect(condition({ ...base, section: "inclusion", concept: "brain metastases", operator: "absent", negated: true })).toBe("No brain metastases");
+    expect(condition({ ...base, section: "inclusion", concept: "measurable disease", operator: "present", negated: false })).toBe("measurable disease");
   });
 
   it("falls back to the registry text without enrichment", () => {
