@@ -1,67 +1,37 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
 import type { AiSummary as AiSummaryData } from "../data/types";
 import { formatTimestamp } from "../lib/format";
 import { AiLabel } from "./AiLabel";
-import { HelpTip } from "./HelpTip";
 
-/** The AI's one-question summary, with a switch to the registry's own brief summary. */
+/** The AI's one-question summary, with one button that swaps in the registry's own brief summary. */
 export function AiSummary({ summary, registrySummary }: { summary: AiSummaryData | null | undefined; registrySummary: string | null }) {
-  const [view, setView] = useState<"ai" | "registry">(summary ? "ai" : "registry");
+  const [original, setOriginal] = useState(false);
+  if (!summary && !registrySummary) return null;
   if (!summary) {
     return (
-      <section className="ai-summary summary-card" aria-label="Summary">
+      <section className="ai-summary" aria-label="Summary">
         <p className="muted ai-none small">AI summary not available for this study.</p>
-        {registrySummary && <div className="prose">{registrySummary}</div>}
+        <div className="prose">{registrySummary}</div>
       </section>
     );
   }
   const p = summary.provenance;
+  const description = [
+    `Written by ${p.model} on ${formatTimestamp(p.generated_at)}.`,
+    summary.judge_faithful !== null ? `Faithfulness to the record: ${summary.judge_faithful} of 5.` : null,
+    summary.status === "passed" ? null : "Flagged for human review.",
+  ].filter(Boolean).join(" ");
   return (
-    <section className="ai-summary summary-card" aria-label="Summary">
+    <section className="ai-summary" aria-label="Summary">
       <div className="summary-head">
+        {!original && <AiLabel to="/data-processing?section=ai-summaries" description={description} />}
         {registrySummary && (
-          <div className="switch" role="group" aria-label="Which summary">
-            <button type="button" aria-pressed={view === "ai"} onClick={() => setView("ai")}>
-              AI summary
-            </button>
-            <button type="button" aria-pressed={view === "registry"} onClick={() => setView("registry")}>
-              Registry summary
-            </button>
-          </div>
-        )}
-        {view === "ai" && <AiLabel />}
-        {view === "ai" && (
-          <HelpTip label="this AI summary">
-            <dl className="kv">
-              <dt>Model</dt>
-              <dd>{p.model}</dd>
-              <dt>Generated</dt>
-              <dd>{formatTimestamp(p.generated_at)}</dd>
-              <dt>Checks</dt>
-              <dd>{summary.status === "passed" ? "Passed" : "Passed, flagged for human review"}</dd>
-              {summary.judge_faithful !== null && (
-                <>
-                  <dt>Faithfulness</dt>
-                  <dd>
-                    {summary.judge_faithful} of 5{summary.judge_notes ? `: ${summary.judge_notes}` : ""}
-                  </dd>
-                </>
-              )}
-            </dl>
-          </HelpTip>
+          <button type="button" className="link-button small" aria-pressed={original} onClick={() => setOriginal((o) => !o)}>
+            {original ? "View AI summary" : "View original"}
+          </button>
         )}
       </div>
-      {view === "ai" ? (
-        <>
-          <p className="ai-summary-text">{summary.text}</p>
-          <p className="small">
-            <Link to="/data-processing?section=ai-summaries">How AI summaries are made</Link>
-          </p>
-        </>
-      ) : (
-        <div className="prose">{registrySummary}</div>
-      )}
+      {original ? <div className="prose">{registrySummary}</div> : <p className="ai-summary-text">{summary.text}</p>}
     </section>
   );
 }

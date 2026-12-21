@@ -120,7 +120,10 @@ button:hover { border-color: var(--accent); }
 .notice { padding: 0.75rem 1rem; border: 1px solid var(--warn-line); background: var(--warn-soft); border-radius: var(--radius); }
 .message { max-width: 36rem; }
 
-.ai-summary { margin: 1.25rem 0; padding: 1rem 1.25rem; border-left: 4px solid var(--ai); background: var(--ai-soft); border-radius: 0 var(--radius) var(--radius) 0; }
+.ai-summary { margin: 1.25rem 0 1.5rem; }
+.ai-summary .prose { margin-top: 0.5rem; }
+a.ai-link { text-decoration: none; }
+a.ai-link:hover, a.ai-link:focus-visible { text-decoration: underline; }
 .ai-summary-text { font-size: 1.15rem; margin: 0.5rem 0; }
 .ai-none { margin: 1rem 0; }
 details { margin: 0.5rem 0; }
@@ -249,10 +252,7 @@ table.derived th, table.derived td { text-align: left; vertical-align: top; padd
 
 /* Summary card: AI or registry summary */
 .summary-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
-.switch { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
-.switch button { border: 0; background: var(--surface); color: var(--muted); padding: 0.2rem 0.75rem; font-size: 0.85rem; cursor: pointer; }
-.switch button[aria-pressed="true"] { background: var(--accent); color: #fff; font-weight: 600; }
-.summary-card .prose { margin-top: 0.5rem; }
+
 
 /* Topics table */
 .heading-row { display: flex; align-items: center; gap: 0.4rem; margin-top: 1rem; }
