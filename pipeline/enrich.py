@@ -1,0 +1,123 @@
+"""``python -m pipeline enrich``: run the three enrichment tasks (plus the judge) on the sample."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+import threading
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from pathlib import Path
+
+from pipeline.criteria import split_criteria
+from pipeline.llm import DEFAULT_MODEL, PRICES, LlmRunner, TaskResult
+from pipeline.models import Study
+from pipeline.normalize import normalize
+from pipeline.tags import load_taxonomy
+from pipeline.tasks import eligibility, summary, tagging
+
+SAMPLE_FILE = Path("pipeline/config/enrich_sample.txt")
+STUDIES_DIR = Path("data/raw/ctgov/studies")
+CACHE_DIR = Path("data/llm-cache")
+# Expected output tokens per call, including ~300 thinking (see the cost estimate).
+EXPECTED_OUTPUT = {"summary": 450, "judge": 500, "eligibility": 1800, "tagging": 700}
+
+
+def read_sample_ids(path: Path = SAMPLE_FILE) -> list[str]:
+    ids = []
+    for line in path.read_text().splitlines():
+        token = line.split("#", 1)[0].strip()
+        if token:
+            ids.append(token)
+    return ids
+
+
+def load_study(nct: str, studies_dir: Path = STUDIES_DIR) -> Study:
+    return normalize(json.loads((studies_dir / f"{nct}.json").read_text()))
+
+
+def input_chars(study: Study) -> dict[str, int]:
+    taxonomy = load_taxonomy()
+    record = summary.study_input(study)
+    lines = split_criteria(study.eligibility.criteria_text)
+    prompts = summary.PROMPTS
+    return {
+        "summary": len((prompts / f"{summary.SUMMARY_VERSION}.md").read_text()) + len(record),
+        "judge": len((prompts / f"{summary.JUDGE_VERSION}.md").read_text()) + len(record) + 200,
+        "eligibility": len((prompts / f"{eligibility.ELIGIBILITY_VERSION}.md").read_text())
+        + len(eligibility.eligibility_input(study, lines)),
+        "tagging": len((prompts / f"{tagging.TAGGING_VERSION}.md").read_text())
+        + len(tagging.taxonomy_prompt(taxonomy)) + len(tagging.tagging_input(study)),
+    }
+
+
+def estimate(chars_per_study: list[dict[str, int]], model: str) -> dict[str, float]:
+    """Rough token and cost estimate: ~4 characters per input token, fixed expected output per call."""
+    price_in, price_out = PRICES.get(model, PRICES[DEFAULT_MODEL])
+    tokens_in = sum(c // 4 for chars in chars_per_study for c in chars.values())
+    tokens_out = sum(EXPECTED_OUTPUT[t] for chars in chars_per_study for t in chars)
+    return {
+        "input_tokens": tokens_in,
+        "output_tokens": tokens_out,
+        "cost_usd": (tokens_in * price_in + tokens_out * price_out) / 1_000_000,
+    }
+
+
+def run_enrich(ids: list[str], runner: LlmRunner, max_cost: float = 10.0, workers: int = 4) -> list[TaskResult]:
+    studies = [load_study(nct) for nct in ids]
+    taxonomy = load_taxonomy()
+    jobs = []
+    for s in studies:
+        jobs.append(lambda s=s: list(summary.run_summary(runner, s)))
+        jobs.append(lambda s=s: [eligibility.run_eligibility(runner, s)])
+        jobs.append(lambda s=s: [tagging.run_tagging(runner, s, taxonomy)])
+
+    results: list[TaskResult] = []
+    spent = 0.0
+    lock = threading.Lock()
+    stop = threading.Event()
+
+    def guarded(job):
+        if stop.is_set():
+            return []
+        return job()
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        futures = [pool.submit(guarded, job) for job in jobs]
+        for future in as_completed(futures):
+            for r in future.result():
+                if r is None:
+                    continue
+                with lock:
+                    results.append(r)
+                    if not r.cached:
+                        spent += r.cost_usd
+                    print(f"{r.nct_id} {r.task:<11} {r.status:<8} ${r.cost_usd:.4f}"
+                          f"{' (cached)' if r.cached else ''}  total ${spent:.2f}", flush=True)
+                    if spent > max_cost and not stop.is_set():
+                        stop.set()
+                        print(f"Stopping: spent ${spent:.2f} > --max-cost ${max_cost:.2f}", file=sys.stderr)
+    return results
+
+
+def configure(parser: argparse.ArgumentParser) -> None:
+    parser.add_argument("--ids", type=Path, default=SAMPLE_FILE, help="file of NCT IDs, one per line")
+    parser.add_argument("--dry-run", action="store_true", help="print a token and cost estimate; make no calls")
+    parser.add_argument("--max-cost", type=float, default=10.0, help="stop scheduling new work above this spend (USD)")
+    parser.add_argument("--workers", type=int, default=4)
+
+
+def run(args: argparse.Namespace) -> int:
+    ids = read_sample_ids(args.ids)
+    if args.dry_run:
+        est = estimate([input_chars(load_study(nct)) for nct in ids], DEFAULT_MODEL)
+        print(f"{len(ids)} studies x 4 calls on {DEFAULT_MODEL}: ~{est['input_tokens']:,} input + "
+              f"~{est['output_tokens']:,} output tokens = ~${est['cost_usd']:.2f} (list prices, no repairs)")
+        return 0
+    import anthropic
+
+    runner = LlmRunner(anthropic.Anthropic(max_retries=4), cache_dir=CACHE_DIR)
+    results = run_enrich(ids, runner, max_cost=args.max_cost, workers=args.workers)
+    fresh = [r for r in results if not r.cached]
+    print(f"done: {len(results)} results ({len(fresh)} new), new spend ${sum(r.cost_usd for r in fresh):.2f}")
+    return 0

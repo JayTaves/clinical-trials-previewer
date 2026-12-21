@@ -1,0 +1,115 @@
+"""``python -m pipeline review``: a Markdown report on the latest enrichment results."""
+
+from __future__ import annotations
+
+import argparse
+import collections
+import json
+import re
+from datetime import date
+from pathlib import Path
+
+from pipeline.enrich import CACHE_DIR, SAMPLE_FILE, read_sample_ids
+
+TASKS = ("summary", "judge", "eligibility", "tagging")
+STATUSES = ("passed", "flagged", "failed", "refused")
+ESTIMATE_PER_STUDY = 0.111  # Opus 5.5 list prices, four calls (see the cost estimate)
+
+
+def load_results(ids: list[str], cache_dir: Path = CACHE_DIR) -> dict[str, dict[str, dict]]:
+    """{task: {nct: cached record}} for every cached result of the given studies."""
+    out: dict[str, dict[str, dict]] = {t: {} for t in TASKS}
+    for task in TASKS:
+        for nct in ids:
+            path = cache_dir / task / f"{nct}.json"
+            if path.exists():
+                out[task][nct] = json.loads(path.read_text())
+    return out
+
+
+def _norm(label: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9]+", " ", label.lower())).strip()
+
+
+def cluster_labels(labels: list[str]) -> list[tuple[str, int, list[str]]]:
+    groups: dict[str, list[str]] = collections.defaultdict(list)
+    for label in labels:
+        groups[_norm(label)].append(label)
+    return sorted(((k, len(v), v) for k, v in groups.items()), key=lambda x: (-x[1], x[0]))
+
+
+def render_review(results: dict[str, dict[str, dict]], ids: list[str]) -> str:
+    lines = [f"# Enrichment review, {date.today().isoformat()}", "", f"{len(ids)} studies in the sample.", ""]
+
+    lines += ["## Status by task", "", "| Task | Results | Passed | Flagged | Failed | Refused | Repaired |",
+              "|---|---|---|---|---|---|---|"]
+    for task in TASKS:
+        recs = results[task].values()
+        counts = collections.Counter(r["provenance"]["validation_status"] for r in recs)
+        repaired = sum(1 for r in recs if r.get("repairs", 0) > 0)
+        lines.append(f"| {task} | {len(recs)} | " + " | ".join(str(counts[s]) for s in STATUSES) + f" | {repaired} |")
+    lines.append("")
+
+    missing = [f"{nct}: missing {task}" for nct in ids for task in ("summary", "eligibility", "tagging")
+               if nct not in results[task]]
+    if missing:
+        lines += ["Missing results:", "", *[f"- {m}" for m in missing], ""]
+
+    total = sum(r.get("cost_usd", 0) for task in TASKS for r in results[task].values())
+    lines += ["## Cost", "", "| Task | Cost | Input tokens | Output tokens |", "|---|---|---|---|"]
+    for task in TASKS:
+        recs = list(results[task].values())
+        lines.append(f"| {task} | ${sum(r.get('cost_usd', 0) for r in recs):.4f} | "
+                     f"{sum(r['usage']['input_tokens'] for r in recs):,} | {sum(r['usage']['output_tokens'] for r in recs):,} |")
+    per_study = total / len(ids) if ids else 0
+    lines += ["", f"Total ${total:.4f} for {len(ids)} studies: ${per_study:.4f} per study, "
+              f"against an estimate of ${ESTIMATE_PER_STUDY:.3f} ({per_study / ESTIMATE_PER_STUDY:.1f}x).", ""]
+
+    judge_scores = collections.Counter(r["output"].get("faithful") for r in results["judge"].values() if r.get("output"))
+    if judge_scores:
+        lines += ["## Judge faithfulness", "", " · ".join(f"{k}/5: {v}" for k, v in sorted(judge_scores.items())), ""]
+
+    lines += ["## Flags and errors", ""]
+    for task in TASKS:
+        for nct, r in sorted(results[task].items()):
+            for msg in r.get("flags", []) + r.get("errors", []):
+                lines.append(f"- {task} {nct}: {msg}")
+    lines.append("")
+
+    fit = []
+    for task in TASKS:
+        for nct, r in sorted(results[task].items()):
+            for issue in (r.get("output") or {}).get("fit_issues", []):
+                fit.append((task, issue["issue"], nct, issue["item"], issue["note"]))
+    lines += ["## Fit issues", "", f"{len(fit)} reported.", ""]
+    by_kind = collections.Counter((t, k) for t, k, *_ in fit)
+    for (task, kind), n in by_kind.most_common():
+        lines.append(f"### {task}: {kind} ({n})")
+        lines += [f"- {nct}: \"{item[:100]}\": {note}" for t, k, nct, item, note in fit if (t, k) == (task, kind)]
+        lines.append("")
+
+    proposals = [(nct, p) for nct, r in results["tagging"].items() for p in (r.get("output") or {}).get("proposals", [])]
+    lines += ["## Proposed tags", "", f"{len(proposals)} proposals.", ""]
+    for key, n, variants in cluster_labels([p["label"] for _, p in proposals]):
+        studies = sorted({nct for nct, p in proposals if _norm(p["label"]) == key})
+        lines.append(f"- **{variants[0]}** x{n} ({', '.join(sorted(set(variants)))}) in {', '.join(studies)}")
+    lines.append("")
+
+    tag_counts = collections.Counter(t["tag_id"] for r in results["tagging"].values() for t in (r.get("output") or {}).get("tags", []))
+    lines += ["## Tags assigned", "", " · ".join(f"{k} {v}" for k, v in tag_counts.most_common()), ""]
+    return "\n".join(lines)
+
+
+def configure(parser: argparse.ArgumentParser) -> None:
+    parser.add_argument("--ids", type=Path, default=SAMPLE_FILE)
+    parser.add_argument("--out", type=Path, default=Path("reports"))
+
+
+def run(args: argparse.Namespace) -> int:
+    ids = read_sample_ids(args.ids)
+    report = render_review(load_results(ids), ids)
+    args.out.mkdir(parents=True, exist_ok=True)
+    path = args.out / f"review-{date.today().isoformat()}.md"
+    path.write_text(report)
+    print(f"wrote {path}")
+    return 0
