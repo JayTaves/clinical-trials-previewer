@@ -1,0 +1,900 @@
+# Canonical eligibility concepts: what a criterion is about, so criteria group across trials.
+# Seeded 2026-12-21 by grouping the 719 concept names in the 1,041 criteria Claude extracted from the
+# 25-study sample (done in a Claude Code session, not through the pipeline API). Draft: to be reviewed.
+# Qualifiers (treated, active, prior, within N months, grade) are not separate entries: they become
+# attributes of the criterion. Comments give how many run-1 criteria and studies use each entry.
+# status: active (the link step may assign it) | candidate (proposed, under review) | deprecated
+version: "1-draft"
+concepts:
+  # --- condition (16) ---------------------------------------------------
+  - id: small_cell_lung_cancer  # 32 criteria, 25 studies
+    label: "Small cell lung cancer"
+    types: [condition, disease_stage]
+    definition: "A fast-growing type of lung cancer made of small, round cancer cells."
+    synonyms: ["SCLC", "small cell lung carcinoma", "oat cell carcinoma"]
+  - id: breast_cancer  # 4 criteria, 1 studies
+    label: "Breast cancer"
+    types: [condition, disease_stage]
+    definition: "Cancer that starts in the breast tissue."
+    synonyms: ["BC", "triple-negative breast cancer", "TNBC"]
+  - id: extrapulmonary_small_cell_carcinoma  # 4 criteria, 4 studies
+    label: "Extrapulmonary small cell carcinoma"
+    types: [condition]
+    definition: "A small cell cancer that starts outside the lungs or whose origin is unknown."
+    synonyms: ["EPSCC", "small cell carcinoma of other origin"]
+  - id: mixed_histology  # 4 criteria, 4 studies
+    label: "Mixed small cell and non-small cell histology"
+    types: [condition]
+    definition: "A tumor that contains both small cell and non-small cell (or other) cancer cell types."
+    synonyms: ["combined small cell lung cancer", "combined SCLC"]
+  - id: her2_status  # 3 criteria, 1 studies
+    label: "HER2 status"
+    types: [condition, required_test]
+    definition: "Whether tumor cells carry high levels of the HER2 protein, which guides some treatments."
+    synonyms: ["HER2-positive", "HER2-negative", "ERBB2"]
+  - id: non_small_cell_lung_cancer  # 3 criteria, 2 studies
+    label: "Non-small cell lung cancer"
+    types: [condition, disease_stage]
+    definition: "The most common group of lung cancers, which grow more slowly than small cell lung cancer."
+    synonyms: ["NSCLC"]
+  - id: transformed_sclc  # 3 criteria, 2 studies
+    label: "Small cell transformation of non-small cell lung cancer"
+    types: [condition]
+    definition: "A non-small cell lung cancer that has changed into small cell lung cancer, often during targeted therapy."
+    synonyms: ["transformed SCLC", "histologic transformation"]
+  - id: large_cell_neuroendocrine_carcinoma  # 2 criteria, 2 studies
+    label: "Large cell neuroendocrine carcinoma"
+    types: [condition]
+    definition: "A fast-growing neuroendocrine lung cancer with larger cells than small cell lung cancer."
+    synonyms: ["LCNEC"]
+  - id: neuroendocrine_carcinoma  # 2 criteria, 1 studies
+    label: "Neuroendocrine carcinoma"
+    types: [condition]
+    definition: "A cancer arising from hormone-producing nerve-like cells; small cell cancer is one type."
+    synonyms: ["NEC", "high-grade neuroendocrine carcinoma"]
+  - id: prostate_cancer  # 2 criteria, 1 studies
+    label: "Prostate cancer"
+    types: [condition, disease_stage]
+    definition: "Cancer that starts in the prostate gland."
+    synonyms: ["mCRPC", "castration-resistant prostate cancer"]
+  - id: advanced_solid_tumor  # 1 criteria, 1 studies
+    label: "Advanced solid tumor"
+    types: [condition, disease_stage]
+    definition: "Any cancer forming a solid mass (not a blood cancer) that has grown or spread beyond early stages."
+    synonyms: ["advanced solid malignancy"]
+  - id: carcinoid_tumor  # 1 criteria, 1 studies
+    label: "Carcinoid tumor"
+    types: [condition]
+    definition: "A usually slow-growing neuroendocrine tumor, either typical or atypical."
+    synonyms: ["typical carcinoid", "atypical carcinoid", "lung neuroendocrine tumor"]
+  - id: dll3_expression  # 1 criteria, 1 studies
+    label: "DLL3 expression"
+    types: [condition, required_test]
+    definition: "Whether tumor cells carry the DLL3 protein, the target of some newer small cell lung cancer drugs."
+    synonyms: ["DLL3-positive", "delta-like ligand 3"]
+  - id: egfr_mutation  # 1 criteria, 1 studies
+    label: "EGFR mutation"
+    types: [condition]
+    definition: "A change in the EGFR gene that drives some lung cancers and can be targeted by specific drugs."
+    synonyms: ["EGFR-mutant", "epidermal growth factor receptor mutation"]
+  - id: histologic_confirmation  # 1 criteria, 1 studies
+    label: "Diagnosis confirmed by biopsy"
+    types: [condition, required_test]
+    definition: "The cancer diagnosis was confirmed by examining tissue or cells under a microscope."
+    synonyms: ["histological confirmation", "cytological confirmation", "pathologic confirmation"]
+  - id: urothelial_carcinoma  # 1 criteria, 1 studies
+    label: "Urothelial carcinoma"
+    types: [condition]
+    definition: "Cancer of the lining of the bladder, ureters, urethra or kidney pelvis."
+    synonyms: ["bladder cancer", "transitional cell carcinoma"]
+  # --- disease_stage (11) -----------------------------------------------
+  - id: measurable_disease  # 21 criteria, 15 studies
+    label: "Measurable disease"
+    types: [disease_stage]
+    definition: "At least one tumor that can be measured reliably on scans."
+    synonyms: ["RECIST measurable lesion", "measurable lesion", "RECIST 1.1 measurable disease", "evaluable disease"]
+  - id: extensive_stage  # 16 criteria, 15 studies
+    label: "Extensive stage"
+    types: [disease_stage]
+    definition: "Small cell lung cancer that has spread too widely to be treated within one radiation field, usually beyond one side of the chest."
+    synonyms: ["ES", "extensive disease", "ED", "ES-SCLC"]
+  - id: metastatic_disease  # 8 criteria, 6 studies
+    label: "Metastatic disease"
+    types: [disease_stage]
+    definition: "Cancer that has spread from where it started to distant parts of the body."
+    synonyms: ["stage IV", "M1", "distant metastases"]
+  - id: limited_stage  # 6 criteria, 5 studies
+    label: "Limited stage"
+    types: [disease_stage]
+    definition: "Small cell lung cancer confined to one side of the chest that can be treated in one radiation field."
+    synonyms: ["LS-SCLC", "LS", "limited disease", "LD"]
+  - id: locally_advanced_disease  # 5 criteria, 4 studies
+    label: "Locally advanced disease"
+    types: [disease_stage]
+    definition: "Cancer that has grown into nearby tissues or lymph nodes but has not spread to distant organs."
+    synonyms: ["stage III", "locally advanced unresectable"]
+  - id: radiation_field_feasibility  # 3 criteria, 3 studies
+    label: "Disease fits in a radiation field"
+    types: [disease_stage]
+    definition: "Whether all known tumor can be safely covered by a single tolerable radiation treatment plan."
+    synonyms: ["encompassable in a radiation field", "definitive radiotherapy candidate"]
+  - id: curative_treatment_option  # 2 criteria, 2 studies
+    label: "Amenable to curative treatment"
+    types: [disease_stage]
+    definition: "Whether the cancer can still be treated with the aim of cure, such as surgery or definitive radiation."
+    synonyms: ["curable disease", "not amenable to curative therapy"]
+  - id: liver_metastases  # 2 criteria, 1 studies
+    label: "Liver metastases"
+    types: [disease_stage, comorbidity]
+    definition: "Cancer that has spread to the liver."
+    synonyms: ["hepatic metastases", "liver lesions"]
+  - id: number_of_metastases  # 1 criteria, 1 studies
+    label: "Number of metastases"
+    types: [disease_stage]
+    definition: "How many separate spots the cancer has spread to."
+    synonyms: ["oligometastatic disease", "metastasis count"]
+  - id: tumor_invasion_of_major_structures  # 1 criteria, 1 studies
+    label: "Tumor invading major vessels or airways"
+    types: [disease_stage]
+    definition: "The tumor has grown into large blood vessels or the main airways, which can raise bleeding risk."
+    synonyms: ["great vessel invasion", "central airway invasion"]
+  - id: unresectable_disease  # 1 criteria, 1 studies
+    label: "Unresectable disease"
+    types: [disease_stage]
+    definition: "Cancer that cannot be removed completely by surgery."
+    synonyms: ["inoperable", "not resectable"]
+  # --- treatment_response (2) ------------------------------------------
+  - id: disease_progression  # 17 criteria, 14 studies
+    label: "Progression or relapse"
+    types: [treatment_response, disease_stage]
+    definition: "The cancer has grown, spread, or come back after treatment."
+    synonyms: ["progressive disease", "PD", "relapse", "radiographic progression", "Recurrent or relapsed disease", "recurrence", "relapsed disease"]
+  - id: treatment_response  # 8 criteria, 7 studies
+    label: "Response to treatment"
+    types: [treatment_response, disease_stage]
+    definition: "How the cancer responded to earlier treatment, such as shrinking (partial or complete response) or staying stable."
+    synonyms: ["complete response", "partial response", "stable disease", "CR", "PR", "SD", "objective response"]
+  # --- comorbidity (53) -------------------------------------------------
+  - id: brain_metastases  # 38 criteria, 21 studies
+    label: "Brain metastases"
+    types: [comorbidity, disease_stage]
+    definition: "Cancer that has spread to the brain."
+    synonyms: ["CNS metastases", "cerebral metastases", "intracranial metastases", "brainstem metastases", "brain mets", "BM"]
+  - id: second_primary_cancer  # 30 criteria, 17 studies
+    label: "Other cancer"
+    types: [comorbidity]
+    definition: "A different cancer, current or past, besides the one being studied."
+    synonyms: ["other malignancy", "second primary malignancy", "concurrent malignancy", "prior malignancy", "carcinoma in situ", "non-melanoma skin cancer", "basal cell carcinoma", "squamous cell carcinoma", "DCIS"]
+  - id: serious_medical_condition  # 22 criteria, 14 studies
+    label: "Other serious or uncontrolled illness"
+    types: [comorbidity, other]
+    definition: "Any other serious or poorly controlled health problem that would make taking part in the study unsafe."
+    synonyms: ["uncontrolled intercurrent illness", "significant comorbidity", "serious systemic disease", "investigator judgment of medical risk"]
+  - id: hepatitis_b  # 19 criteria, 10 studies
+    label: "Hepatitis B"
+    types: [comorbidity, required_test]
+    definition: "A liver infection caused by the hepatitis B virus."
+    synonyms: ["HBV", "HBsAg", "hepatitis B surface antigen", "HBcAb", "anti-HBc", "hepatitis B core antibody", "HBV DNA"]
+  - id: toxicity_from_prior_therapy  # 19 criteria, 12 studies
+    label: "Unresolved side effects from prior treatment"
+    types: [comorbidity, prior_therapy, other]
+    definition: "Side effects from earlier cancer treatment that have not yet gone away."
+    synonyms: ["unresolved toxicity", "persistent toxicity", "residual adverse events", "immune-related adverse events", "irAEs", "CTCAE grade", "recovered from prior therapy", "residual toxicity", "unresolved adverse events"]
+  - id: active_infection  # 18 criteria, 13 studies
+    label: "Active infection"
+    types: [comorbidity]
+    definition: "A current infection, such as one needing antibiotics or causing fever."
+    synonyms: ["infection requiring IV antibiotics", "systemic infection", "fever", "sepsis"]
+  - id: allergy_to_study_drug  # 18 criteria, 9 studies
+    label: "Allergy to study drug"
+    types: [comorbidity]
+    definition: "A known allergy or bad reaction to a study drug or its ingredients."
+    synonyms: ["hypersensitivity to study drug", "excipient allergy", "monoclonal antibody hypersensitivity", "CHO cell product hypersensitivity", "contraindication to study drug"]
+  - id: hiv  # 17 criteria, 10 studies
+    label: "HIV"
+    types: [comorbidity, condition]
+    definition: "Infection with the human immunodeficiency virus, which weakens the immune system."
+    synonyms: ["human immunodeficiency virus", "AIDS", "acquired immunodeficiency syndrome"]
+  - id: leptomeningeal_disease  # 17 criteria, 14 studies
+    label: "Leptomeningeal disease"
+    types: [comorbidity, disease_stage]
+    definition: "Cancer that has spread to the thin membranes and fluid surrounding the brain and spinal cord."
+    synonyms: ["leptomeningeal carcinomatosis", "meningeal metastases", "leptomeningeal metastases", "LMD", "carcinomatous meningitis"]
+  - id: arrhythmia  # 14 criteria, 9 studies
+    label: "Arrhythmia or heart conduction problem"
+    types: [comorbidity]
+    definition: "An abnormal heart rhythm, or a problem with the electrical signals that control the heartbeat."
+    synonyms: ["cardiac arrhythmia", "ventricular arrhythmia", "atrial fibrillation", "ventricular tachycardia", "heart block", "AV block", "atrioventricular block", "bundle branch block", "LBBB", "conduction abnormality"]
+  - id: autoimmune_disease  # 14 criteria, 7 studies
+    label: "Autoimmune disease"
+    types: [comorbidity]
+    definition: "A condition in which the immune system attacks the body's own tissues."
+    synonyms: ["autoimmune disorder", "inflammatory disorder", "lupus", "rheumatoid arthritis", "psoriasis", "celiac disease", "vitiligo", "Hashimoto thyroiditis"]
+  - id: hepatitis_c  # 14 criteria, 10 studies
+    label: "Hepatitis C"
+    types: [comorbidity]
+    definition: "A liver infection caused by the hepatitis C virus."
+    synonyms: ["HCV", "HCV antibody", "HCV RNA"]
+  - id: coronary_artery_disease  # 11 criteria, 9 studies
+    label: "Coronary artery disease or angina"
+    types: [comorbidity]
+    definition: "Narrowing of the arteries that supply the heart, which can cause chest pain (angina)."
+    synonyms: ["angina", "unstable angina", "angina pectoris", "coronary heart disease", "coronary bypass", "CABG", "myocardial ischemia"]
+  - id: heart_failure  # 11 criteria, 11 studies
+    label: "Heart failure"
+    types: [comorbidity]
+    definition: "A condition in which the heart does not pump blood as well as it should."
+    synonyms: ["congestive heart failure", "CHF", "NYHA class", "cardiac failure"]
+  - id: myocardial_infarction  # 11 criteria, 11 studies
+    label: "Heart attack"
+    types: [comorbidity]
+    definition: "Damage to the heart muscle caused by a blocked blood supply."
+    synonyms: ["myocardial infarction", "MI", "transmural myocardial infarction"]
+  - id: interstitial_lung_disease  # 10 criteria, 8 studies
+    label: "Interstitial lung disease"
+    types: [comorbidity]
+    definition: "A group of conditions that cause scarring or inflammation of the lung tissue."
+    synonyms: ["ILD", "pulmonary fibrosis", "idiopathic pulmonary fibrosis", "interstitial pneumonitis"]
+  - id: psychiatric_illness  # 8 criteria, 6 studies
+    label: "Psychiatric illness"
+    types: [comorbidity]
+    definition: "A mental health condition."
+    synonyms: ["psychiatric disorder", "mental illness", "psychological condition"]
+  - id: pneumonitis  # 7 criteria, 7 studies
+    label: "Pneumonitis"
+    types: [comorbidity]
+    definition: "Inflammation of the lung tissue, often caused by drugs or radiation."
+    synonyms: ["non-infectious pneumonitis", "drug-induced pneumonitis", "radiation pneumonitis", "organizing pneumonia"]
+  - id: spinal_cord_compression  # 7 criteria, 6 studies
+    label: "Spinal cord compression"
+    types: [comorbidity, disease_stage]
+    definition: "Pressure on the spinal cord, often from a tumor, that can cause pain, weakness or paralysis."
+    synonyms: ["cord compression", "metastatic spinal cord compression", "MSCC"]
+  - id: gastrointestinal_disease  # 6 criteria, 5 studies
+    label: "Gastrointestinal disease"
+    types: [comorbidity]
+    definition: "A disease of the stomach or intestines, such as ulcers, bowel blockage or chronic diarrhea."
+    synonyms: ["GI disorder", "peptic ulcer", "inflammatory bowel disease", "chronic diarrhea", "ileus", "bowel obstruction"]
+  - id: gi_absorption_disorder  # 6 criteria, 4 studies
+    label: "Able to swallow and absorb pills"
+    types: [comorbidity, other]
+    definition: "A condition that stops a person from swallowing or absorbing medicines taken by mouth."
+    synonyms: ["malabsorption", "inability to swallow", "dysphagia", "vomiting", "Able to swallow oral medication", "oral intake"]
+  - id: hypertension  # 5 criteria, 4 studies
+    label: "High blood pressure"
+    types: [comorbidity]
+    definition: "Blood pressure that is higher than normal."
+    synonyms: ["hypertension", "systolic blood pressure", "diastolic blood pressure", "uncontrolled hypertension"]
+  - id: imaging_contraindication  # 5 criteria, 3 studies
+    label: "Cannot have the required scan"
+    types: [comorbidity, required_test]
+    definition: "A reason a person cannot safely have a scan, such as metal implants, claustrophobia or contrast dye allergy."
+    synonyms: ["MRI contraindication", "contrast allergy", "gadolinium contraindication", "claustrophobia", "implanted metal device"]
+  - id: lung_disease  # 5 criteria, 5 studies
+    label: "Serious lung disease or breathing problems"
+    types: [comorbidity]
+    definition: "A lung condition that seriously limits breathing, such as severe COPD or needing extra oxygen."
+    synonyms: ["pulmonary compromise", "COPD", "chronic obstructive pulmonary disease", "oxygen requirement", "dyspnea", "shortness of breath"]
+  - id: neurological_disorder  # 5 criteria, 3 studies
+    label: "Neurological disorder"
+    types: [comorbidity]
+    definition: "A disease of the brain, spinal cord or nerves."
+    synonyms: ["CNS disorder", "dementia", "brain injury", "paralysis", "aphasia"]
+  - id: organ_transplant  # 5 criteria, 5 studies
+    label: "Organ transplant"
+    types: [comorbidity, prior_therapy]
+    definition: "Having received an organ from a donor, such as a kidney or liver."
+    synonyms: ["solid organ transplant", "allogeneic transplant", "allogenic organ transplantation", "BMT", "allogeneic stem cell transplant", "cord blood transplant"]
+  - id: seizure_disorder  # 5 criteria, 3 studies
+    label: "Seizure disorder"
+    types: [comorbidity]
+    definition: "A condition that causes repeated seizures."
+    synonyms: ["epilepsy", "seizures"]
+  - id: stroke  # 5 criteria, 5 studies
+    label: "Stroke"
+    types: [comorbidity]
+    definition: "Brain damage caused by a blocked or burst blood vessel in the brain."
+    synonyms: ["cerebrovascular accident", "CVA", "transient ischemic attack", "TIA", "cerebral ischemia"]
+  - id: bleeding_risk  # 4 criteria, 3 studies
+    label: "Bleeding risk"
+    types: [comorbidity]
+    definition: "A condition or recent event that makes serious bleeding more likely."
+    synonyms: ["bleeding diathesis", "coagulopathy", "bleeding disorder", "hemorrhage", "hemoptysis", "coughing up blood"]
+  - id: diabetes  # 4 criteria, 4 studies
+    label: "Diabetes"
+    types: [comorbidity]
+    definition: "A condition that causes high blood sugar."
+    synonyms: ["diabetes mellitus", "type 1 diabetes", "type 2 diabetes"]
+  - id: effusion_or_ascites  # 4 criteria, 4 studies
+    label: "Pleural or pericardial effusion, or ascites"
+    types: [comorbidity, disease_stage]
+    definition: "Fluid building up around the lungs, around the heart, or in the belly."
+    synonyms: ["pleural effusion", "pericardial effusion", "ascites", "malignant effusion", "Malignant pleural effusion", "MPE"]
+  - id: substance_use_disorder  # 4 criteria, 2 studies
+    label: "Alcohol or drug abuse"
+    types: [comorbidity]
+    definition: "Harmful use of alcohol or other drugs."
+    synonyms: ["alcohol abuse", "substance abuse", "drug abuse"]
+  - id: cardiovascular_disease  # 3 criteria, 3 studies
+    label: "Cardiovascular disease"
+    types: [comorbidity]
+    definition: "A disease of the heart or blood vessels."
+    synonyms: ["heart disease", "cardiac disease", "CV disease"]
+  - id: hepatic_impairment  # 3 criteria, 3 studies
+    label: "Liver disease"
+    types: [comorbidity, organ_function]
+    definition: "Long-term liver damage, such as cirrhosis, that reduces how well the liver works."
+    synonyms: ["cirrhosis", "Child-Pugh class B", "Child-Pugh class C", "hepatic disease", "liver impairment"]
+  - id: immunodeficiency  # 3 criteria, 3 studies
+    label: "Immunodeficiency"
+    types: [comorbidity]
+    definition: "A weakened immune system, either inherited or caused by illness or medicines."
+    synonyms: ["immune deficiency", "immunocompromised", "primary immunodeficiency", "immunosuppressed"]
+  - id: bone_fracture  # 2 criteria, 2 studies
+    label: "Bone fracture or major injury"
+    types: [comorbidity]
+    definition: "A broken bone or other serious physical injury."
+    synonyms: ["fracture", "major trauma", "major injury"]
+  - id: covid_19  # 2 criteria, 1 studies
+    label: "COVID-19"
+    types: [comorbidity]
+    definition: "Infection with SARS-CoV-2, the coronavirus that causes COVID-19."
+    synonyms: ["SARS-CoV-2", "coronavirus disease 2019"]
+  - id: gi_perforation_fistula  # 2 criteria, 2 studies
+    label: "Fistula or gut perforation"
+    types: [comorbidity]
+    definition: "An abnormal passage between organs, or a hole in the wall of the stomach or intestines."
+    synonyms: ["fistula", "gastrointestinal perforation", "GI perforation", "abdominal abscess", "tracheoesophageal fistula"]
+  - id: mds_aml  # 2 criteria, 2 studies
+    label: "Myelodysplastic syndrome or acute myeloid leukemia"
+    types: [comorbidity]
+    definition: "Bone marrow cancers in which the marrow makes abnormal blood cells."
+    synonyms: ["MDS", "AML", "myelodysplastic syndrome", "acute myeloid leukemia", "acute leukaemia"]
+  - id: pericardial_disease  # 2 criteria, 2 studies
+    label: "Pericardial disease"
+    types: [comorbidity]
+    definition: "Disease of the sac around the heart, such as inflammation (pericarditis)."
+    synonyms: ["pericarditis"]
+  - id: qtc_prolongation  # 2 criteria, 2 studies
+    label: "QTc prolongation"
+    types: [comorbidity, lab_threshold]
+    definition: "A longer-than-normal heart rhythm interval on an ECG that can raise the risk of dangerous arrhythmias."
+    synonyms: ["QTc", "QTcF", "corrected QT interval", "long QT"]
+  - id: thromboembolism  # 2 criteria, 2 studies
+    label: "Blood clots"
+    types: [comorbidity]
+    definition: "A blood clot that blocks a vein or artery."
+    synonyms: ["thrombosis", "arterial thrombosis", "arterial thromboembolism", "venous thromboembolism", "deep vein thrombosis", "pulmonary embolism"]
+  - id: tuberculosis  # 2 criteria, 2 studies
+    label: "Tuberculosis"
+    types: [comorbidity]
+    definition: "A bacterial infection that usually affects the lungs."
+    synonyms: ["TB"]
+  - id: bone_marrow_suppression  # 1 criteria, 1 studies
+    label: "Bone marrow suppression"
+    types: [comorbidity]
+    definition: "Reduced ability of the bone marrow to make blood cells."
+    synonyms: ["myelosuppression", "marrow suppression"]
+  - id: bone_metastases  # 1 criteria, 1 studies
+    label: "Bone metastases"
+    types: [comorbidity, disease_stage]
+    definition: "Cancer that has spread to the bones."
+    synonyms: ["bone mets", "skeletal metastases", "osseous metastases"]
+  - id: corneal_disease  # 1 criteria, 1 studies
+    label: "Corneal disease"
+    types: [comorbidity]
+    definition: "Disease of the clear front surface of the eye."
+    synonyms: ["keratopathy", "keratitis"]
+  - id: cytomegalovirus  # 1 criteria, 1 studies
+    label: "Cytomegalovirus infection"
+    types: [comorbidity]
+    definition: "Infection with cytomegalovirus (CMV), a common herpes-family virus that can be serious in people with weak immune systems."
+    synonyms: ["CMV", "CMV-DNA"]
+  - id: epstein_barr_virus  # 1 criteria, 1 studies
+    label: "Epstein-Barr virus infection"
+    types: [comorbidity]
+    definition: "Infection with the Epstein-Barr virus (EBV), a common herpes-family virus."
+    synonyms: ["EBV", "EBV-DNA"]
+  - id: hypotension  # 1 criteria, 1 studies
+    label: "Low blood pressure or fainting"
+    types: [comorbidity]
+    definition: "Blood pressure low enough to cause dizziness or fainting."
+    synonyms: ["hypotension", "syncope"]
+  - id: musculoskeletal_disorder  # 1 criteria, 1 studies
+    label: "Musculoskeletal disorder"
+    types: [comorbidity]
+    definition: "A condition affecting the bones, muscles or joints."
+    synonyms: ["musculoskeletal disease"]
+  - id: superior_vena_cava_syndrome  # 1 criteria, 1 studies
+    label: "Superior vena cava syndrome"
+    types: [comorbidity]
+    definition: "Blockage of the large vein that carries blood from the head and arms to the heart, often by a tumor."
+    synonyms: ["SVC syndrome", "SVCS"]
+  - id: syphilis  # 1 criteria, 1 studies
+    label: "Syphilis"
+    types: [comorbidity]
+    definition: "A sexually transmitted bacterial infection caused by Treponema pallidum."
+    synonyms: ["Treponema pallidum", "TP antibody"]
+  - id: unhealed_wound  # 1 criteria, 1 studies
+    label: "Unhealed wound"
+    types: [comorbidity]
+    definition: "A wound that has not yet healed."
+    synonyms: ["non-healing wound", "wound dehiscence"]
+  # --- lab_threshold (20) -----------------------------------------------
+  - id: ast_alt  # 21 criteria, 10 studies
+    label: "Liver enzymes (AST/ALT)"
+    types: [lab_threshold, organ_function]
+    definition: "Blood levels of the liver enzymes AST and ALT, which rise when the liver is damaged."
+    synonyms: ["AST", "ALT", "SGOT", "SGPT", "transaminases", "aminotransferases", "aspartate aminotransferase", "alanine aminotransferase"]
+  - id: hemoglobin  # 17 criteria, 8 studies
+    label: "Hemoglobin"
+    types: [lab_threshold]
+    definition: "The amount of the oxygen-carrying protein in red blood cells, used to check for anemia."
+    synonyms: ["Hb", "Hgb", "haemoglobin"]
+  - id: bilirubin  # 16 criteria, 10 studies
+    label: "Bilirubin"
+    types: [lab_threshold, organ_function]
+    definition: "A yellow breakdown product of red blood cells measured in the blood to check liver function."
+    synonyms: ["total bilirubin", "serum bilirubin"]
+  - id: platelet_count  # 15 criteria, 10 studies
+    label: "Platelet count"
+    types: [lab_threshold]
+    definition: "The number of platelets, the blood cells that help blood clot."
+    synonyms: ["platelets", "PLT"]
+  - id: absolute_neutrophil_count  # 14 criteria, 9 studies
+    label: "Absolute neutrophil count"
+    types: [lab_threshold]
+    definition: "The number of neutrophils, infection-fighting white blood cells, in the blood."
+    synonyms: ["ANC", "neutrophil count", "absolute granulocyte count", "AGC"]
+  - id: creatinine  # 14 criteria, 9 studies
+    label: "Creatinine"
+    types: [lab_threshold, organ_function]
+    definition: "A waste product in the blood that rises when the kidneys are not working well."
+    synonyms: ["serum creatinine", "creatininemia"]
+  - id: creatinine_clearance  # 12 criteria, 8 studies
+    label: "Creatinine clearance"
+    types: [lab_threshold, organ_function]
+    definition: "An estimate of how well the kidneys filter blood, often calculated with the Cockcroft-Gault formula."
+    synonyms: ["CrCl", "Cockcroft-Gault creatinine clearance", "estimated creatinine clearance"]
+  - id: white_blood_cell_count  # 8 criteria, 3 studies
+    label: "White blood cell count"
+    types: [lab_threshold]
+    definition: "The total number of white blood cells, which fight infection, in the blood."
+    synonyms: ["WBC", "leukocytes", "leukocyte count"]
+  - id: inr_ptt  # 7 criteria, 4 studies
+    label: "Blood clotting tests (INR/aPTT)"
+    types: [lab_threshold]
+    definition: "Blood tests that measure how long blood takes to clot."
+    synonyms: ["INR", "international normalized ratio", "aPTT", "PTT", "activated partial thromboplastin time", "prothrombin time", "PT"]
+  - id: alkaline_phosphatase  # 6 criteria, 4 studies
+    label: "Alkaline phosphatase"
+    types: [lab_threshold, organ_function]
+    definition: "A blood enzyme that can rise with liver or bone problems."
+    synonyms: ["ALP", "alk phos"]
+  - id: cd4_count  # 4 criteria, 4 studies
+    label: "CD4 count"
+    types: [lab_threshold]
+    definition: "The number of CD4 immune cells in the blood, used to gauge immune health in people with HIV."
+    synonyms: ["CD4+ T-cell count", "CD4 cell count"]
+  - id: serum_calcium  # 4 criteria, 2 studies
+    label: "Blood calcium"
+    types: [lab_threshold, comorbidity]
+    definition: "The level of calcium in the blood; high levels can occur with cancer."
+    synonyms: ["calcium", "corrected calcium", "ionized calcium", "hypercalcemia", "High blood calcium", "hypercalcaemia"]
+  - id: albumin  # 3 criteria, 1 studies
+    label: "Albumin"
+    types: [lab_threshold]
+    definition: "The main protein in blood plasma, made by the liver and used as a marker of nutrition and liver health."
+    synonyms: ["serum albumin"]
+  - id: blood_glucose  # 2 criteria, 2 studies
+    label: "Blood glucose"
+    types: [lab_threshold]
+    definition: "The level of sugar in the blood."
+    synonyms: ["blood sugar", "plasma glucose", "fasting glucose"]
+  - id: blood_oxygen_level  # 2 criteria, 2 studies
+    label: "Blood oxygen level"
+    types: [lab_threshold, organ_function]
+    definition: "How much oxygen is in the blood, measured by pulse oximetry or an arterial blood test."
+    synonyms: ["oxygen saturation", "SpO2", "arterial oxygen pressure", "PaO2"]
+  - id: hiv_viral_load  # 1 criteria, 1 studies
+    label: "HIV viral load"
+    types: [lab_threshold]
+    definition: "The amount of HIV virus in the blood; undetectable means treatment is keeping it suppressed."
+    synonyms: ["HIV RNA", "undetectable viral load"]
+  - id: hormone_receptor_expression  # 1 criteria, 1 studies
+    label: "Hormone receptor expression"
+    types: [lab_threshold, required_test]
+    definition: "Whether tumor cells carry estrogen or progesterone receptors, measured on a tissue sample."
+    synonyms: ["ER", "PgR", "estrogen receptor", "progesterone receptor"]
+  - id: lymphocyte_count  # 1 criteria, 1 studies
+    label: "Lymphocyte count"
+    types: [lab_threshold]
+    definition: "The number of lymphocytes, a type of immune white blood cell, in the blood."
+    synonyms: ["absolute lymphocyte count", "ALC"]
+  - id: serum_sodium  # 1 criteria, 1 studies
+    label: "Blood sodium"
+    types: [lab_threshold]
+    definition: "The level of sodium in the blood; low levels are common in small cell lung cancer."
+    synonyms: ["sodium", "natremia", "hyponatremia"]
+  - id: testosterone  # 1 criteria, 1 studies
+    label: "Testosterone level"
+    types: [lab_threshold]
+    definition: "The blood level of the male hormone testosterone, for example a required castrate level."
+    synonyms: ["castrate testosterone", "serum testosterone"]
+  # --- organ_function (3) ----------------------------------------------
+  - id: adequate_organ_function  # 8 criteria, 8 studies
+    label: "Adequate organ function (general)"
+    types: [organ_function]
+    definition: "A general requirement that the bone marrow, liver, kidneys and other organs work well enough, without naming specific tests."
+    synonyms: ["adequate organ and marrow function", "adequate bone marrow and organ function"]
+  - id: cardiac_ejection_fraction  # 3 criteria, 2 studies
+    label: "Heart pumping function (ejection fraction)"
+    types: [organ_function, lab_threshold, comorbidity]
+    definition: "How much blood the heart's main chamber pumps out with each beat, measured by heart scan."
+    synonyms: ["LVEF", "left ventricular ejection fraction", "ejection fraction"]
+  - id: pulmonary_function  # 1 criteria, 1 studies
+    label: "Pulmonary function"
+    types: [organ_function, required_test]
+    definition: "How well the lungs move air, measured with breathing tests."
+    synonyms: ["FEV1", "DLCO", "spirometry", "PFTs"]
+  # --- performance_status (1) ------------------------------------------
+  - id: performance_status  # 30 criteria, 24 studies
+    label: "Performance status"
+    types: [performance_status]
+    definition: "A score of how well a person can carry out daily activities, used to judge fitness for treatment."
+    synonyms: ["ECOG", "ECOG performance status", "Karnofsky performance status", "KPS", "WHO performance status", "Zubrod performance status", "PS"]
+  # --- life_expectancy (1) ---------------------------------------------
+  - id: life_expectancy  # 12 criteria, 10 studies
+    label: "Life expectancy"
+    types: [life_expectancy]
+    definition: "How long the person is expected to live, as estimated by the doctor."
+    synonyms: ["expected survival"]
+  # --- prior_therapy (26) -----------------------------------------------
+  - id: systemic_anticancer_therapy  # 25 criteria, 16 studies
+    label: "Systemic anticancer therapy"
+    types: [prior_therapy, washout, concurrent_medication]
+    definition: "Any drug treatment for cancer that travels through the body, such as chemotherapy, immunotherapy, targeted or biologic therapy, counted by type or number of lines."
+    synonyms: ["prior anticancer therapy", "lines of therapy", "antitumor treatment", "biologic therapy"]
+  - id: surgery  # 24 criteria, 12 studies
+    label: "Surgery"
+    types: [prior_therapy, washout, comorbidity, other]
+    definition: "An operation to treat or diagnose a condition."
+    synonyms: ["major surgery", "surgical procedure"]
+  - id: platinum_chemotherapy  # 23 criteria, 14 studies
+    label: "Platinum-based chemotherapy"
+    types: [prior_therapy]
+    definition: "Chemotherapy that includes a platinum drug such as cisplatin or carboplatin."
+    synonyms: ["cisplatin", "carboplatin", "platinum doublet", "platinum-etoposide"]
+  - id: chemotherapy  # 20 criteria, 13 studies
+    label: "Chemotherapy"
+    types: [prior_therapy, washout, concurrent_medication]
+    definition: "Drugs that kill fast-growing cancer cells."
+    synonyms: ["cytotoxic chemotherapy", "docetaxel"]
+  - id: etoposide  # 11 criteria, 6 studies
+    label: "Etoposide"
+    types: [prior_therapy]
+    definition: "A chemotherapy drug usually paired with platinum as standard first treatment for small cell lung cancer."
+    synonyms: ["EP", "VP-16"]
+  - id: pd1_pdl1_inhibitor  # 9 criteria, 6 studies
+    label: "PD-1/PD-L1 inhibitor"
+    types: [prior_therapy]
+    definition: "An immunotherapy drug that blocks the PD-1 or PD-L1 proteins so the immune system can attack cancer."
+    synonyms: ["anti-PD-1", "anti-PD-L1", "atezolizumab", "durvalumab", "pembrolizumab"]
+  - id: brain_radiotherapy  # 8 criteria, 7 studies
+    label: "Brain radiotherapy"
+    types: [prior_therapy, washout]
+    definition: "Radiation treatment aimed at the brain, including preventive whole-brain treatment and focused beams."
+    synonyms: ["PCI", "prophylactic cranial irradiation", "WBRT", "whole brain radiotherapy", "SRS", "stereotactic radiosurgery"]
+  - id: thoracic_radiotherapy  # 7 criteria, 5 studies
+    label: "Thoracic radiotherapy"
+    types: [prior_therapy, washout]
+    definition: "Radiation treatment aimed at the chest."
+    synonyms: ["chest radiation", "TRT", "consolidative thoracic radiotherapy"]
+  - id: immunotherapy  # 6 criteria, 6 studies
+    label: "Immunotherapy"
+    types: [prior_therapy, concurrent_medication, washout]
+    definition: "Any treatment that uses or boosts the immune system to fight cancer."
+    synonyms: ["immune-oncology therapy", "immunostimulatory agents", "interferon", "interleukin-2"]
+  - id: checkpoint_inhibitor  # 4 criteria, 3 studies
+    label: "Immune checkpoint inhibitor"
+    types: [prior_therapy]
+    definition: "An immunotherapy drug that releases a brake on the immune system so it can attack cancer."
+    synonyms: ["ICI", "CPI", "immune checkpoint blockade"]
+  - id: dll3_targeted_therapy  # 4 criteria, 3 studies
+    label: "DLL3-targeted therapy"
+    types: [prior_therapy]
+    definition: "Treatment aimed at the DLL3 protein found on small cell lung cancer cells, such as T-cell engagers, antibody-drug conjugates or cell therapies."
+    synonyms: ["DLL3 T-cell engager", "rovalpituzumab tesirine", "Rova-T"]
+  - id: topoisomerase_inhibitor  # 3 criteria, 3 studies
+    label: "Topoisomerase I inhibitor"
+    types: [prior_therapy]
+    definition: "Chemotherapy drugs, such as topotecan and irinotecan, that block an enzyme cancer cells need to copy DNA."
+    synonyms: ["camptothecin", "irinotecan", "topo I inhibitor"]
+  - id: androgen_deprivation_therapy  # 2 criteria, 1 studies
+    label: "Androgen deprivation therapy"
+    types: [prior_therapy, concurrent_medication]
+    definition: "Treatment that lowers male hormones, by drugs or surgical removal of the testes, to control prostate cancer."
+    synonyms: ["ADT", "GnRH agonist", "surgical castration", "orchiectomy"]
+  - id: antiangiogenic_therapy  # 2 criteria, 2 studies
+    label: "Antiangiogenic therapy"
+    types: [prior_therapy, washout]
+    definition: "Drugs that block the growth of new blood vessels that tumors need."
+    synonyms: ["bevacizumab", "thalidomide", "anti-VEGF"]
+  - id: immune_related_adverse_event  # 2 criteria, 2 studies
+    label: "Severe immune-related side effect"
+    types: [prior_therapy, comorbidity]
+    definition: "A serious side effect caused by a past immunotherapy treatment that made the immune system attack healthy tissue."
+    synonyms: ["irAE", "immune-mediated adverse event"]
+  - id: liver_directed_therapy  # 2 criteria, 1 studies
+    label: "Liver-directed therapy"
+    types: [prior_therapy]
+    definition: "Treatment aimed only at the liver, such as ablation or targeted radiation."
+    synonyms: ["hepatic ablation", "radiofrequency ablation", "SIRT", "radioembolization"]
+  - id: parp_inhibitor  # 2 criteria, 2 studies
+    label: "PARP inhibitor"
+    types: [prior_therapy]
+    definition: "A targeted drug that blocks the PARP enzyme cancer cells use to repair DNA."
+    synonyms: ["olaparib", "talazoparib"]
+  - id: tarlatamab  # 2 criteria, 1 studies
+    label: "Tarlatamab"
+    types: [prior_therapy, administrative]
+    definition: "A DLL3-targeted drug that links immune T cells to small cell lung cancer cells."
+    synonyms: ["AMG 757", "Imdelltra"]
+  - id: androgen_receptor_pathway_inhibitor  # 1 criteria, 1 studies
+    label: "Androgen receptor pathway inhibitor"
+    types: [prior_therapy]
+    definition: "Prostate cancer drugs that block male hormone signaling or production."
+    synonyms: ["ARPI", "enzalutamide", "abiraterone"]
+  - id: anthracycline  # 1 criteria, 1 studies
+    label: "Anthracycline"
+    types: [prior_therapy]
+    definition: "A class of chemotherapy drugs, such as doxorubicin, that can harm the heart above a lifetime dose limit."
+    synonyms: ["doxorubicin", "daunorubicin", "epirubicin"]
+  - id: antibody_drug_conjugate  # 1 criteria, 1 studies
+    label: "Antibody-drug conjugate"
+    types: [prior_therapy]
+    definition: "An antibody linked to a chemotherapy payload that delivers the drug directly to cancer cells."
+    synonyms: ["ADC", "exatecan-derivative ADC", "trastuzumab deruxtecan"]
+  - id: b7h3_targeted_therapy  # 1 criteria, 1 studies
+    label: "B7-H3-targeted therapy"
+    types: [prior_therapy]
+    definition: "Treatment aimed at the B7-H3 protein on tumor cells."
+    synonyms: ["anti-B7-H3", "orlotamab", "enoblituzumab"]
+  - id: marimastat  # 1 criteria, 1 studies
+    label: "Marimastat"
+    types: [prior_therapy]
+    definition: "An experimental drug that blocks enzymes tumors use to spread."
+    synonyms: ["matrix metalloproteinase inhibitor"]
+  - id: standard_therapy_exhausted  # 1 criteria, 1 studies
+    label: "No remaining standard treatment"
+    types: [prior_therapy]
+    definition: "The patient has already tried, or cannot receive, the usual approved treatments for their cancer."
+    synonyms: ["refractory to standard therapy", "no standard treatment options"]
+  - id: topotecan  # 1 criteria, 1 studies
+    label: "Topotecan"
+    types: [prior_therapy]
+    definition: "A topoisomerase I chemotherapy drug used as a standard second treatment for small cell lung cancer."
+    synonyms: ["Hycamtin"]
+  - id: trilaciclib  # 1 criteria, 1 studies
+    label: "Trilaciclib"
+    types: [prior_therapy]
+    definition: "A drug given before chemotherapy to protect the bone marrow from damage."
+    synonyms: ["Cosela", "CDK4/6 inhibitor"]
+  # --- washout (10) -----------------------------------------------------
+  - id: radiotherapy  # 21 criteria, 12 studies
+    label: "Radiotherapy"
+    types: [washout, prior_therapy, concurrent_medication]
+    definition: "Treatment that uses high-energy radiation to kill cancer cells."
+    synonyms: ["radiation therapy", "RT", "irradiation"]
+  - id: investigational_drug  # 12 criteria, 10 studies
+    label: "Investigational drug"
+    types: [washout, concurrent_medication, prior_therapy]
+    definition: "A drug that is still being tested and is not approved for general use."
+    synonyms: ["investigational agent", "investigational product", "IP", "experimental drug"]
+  - id: live_vaccine  # 10 criteria, 6 studies
+    label: "Live vaccine"
+    types: [washout, concurrent_medication]
+    definition: "A vaccine made from a weakened but living germ."
+    synonyms: ["live attenuated vaccine", "live-virus vaccine", "FluMist"]
+  - id: chemotherapy_free_interval  # 6 criteria, 5 studies
+    label: "Chemotherapy-free interval"
+    types: [washout, treatment_response, disease_stage]
+    definition: "How long the cancer stayed away after the last chemotherapy; a short interval (resistant or refractory relapse) often changes which trials someone can join."
+    synonyms: ["CTFI", "treatment-free interval", "platinum-free interval", "Sensitivity of relapse to chemotherapy", "platinum-resistant relapse", "refractory relapse", "sensitive relapse"]
+  - id: blood_transfusion  # 5 criteria, 3 studies
+    label: "Blood transfusion"
+    types: [washout, concurrent_medication, other]
+    definition: "Receiving donated blood or blood products."
+    synonyms: ["red blood cell transfusion", "platelet transfusion", "blood products"]
+  - id: brain_surgery  # 4 criteria, 4 studies
+    label: "Brain surgery"
+    types: [washout, prior_therapy]
+    definition: "An operation on the brain, such as removing a brain tumor."
+    synonyms: ["neurosurgery", "neurosurgical resection", "craniotomy"]
+  - id: growth_factors  # 4 criteria, 2 studies
+    label: "Blood cell growth factors"
+    types: [washout, concurrent_medication]
+    definition: "Medicines that boost production of blood cells."
+    synonyms: ["G-CSF", "filgrastim", "epoetin alfa", "erythropoietin", "ESA"]
+  - id: trauma  # 4 criteria, 2 studies
+    label: "Significant injury"
+    types: [washout, comorbidity]
+    definition: "A recent serious physical injury."
+    synonyms: ["traumatic injury"]
+  - id: hormonal_therapy  # 2 criteria, 2 studies
+    label: "Hormonal therapy"
+    types: [washout, concurrent_medication]
+    definition: "Medicines that add, block or change hormones in the body."
+    synonyms: ["hormone therapy", "medroxyprogesterone"]
+  - id: non_live_vaccine  # 1 criteria, 1 studies
+    label: "Non-live vaccine"
+    types: [washout, concurrent_medication]
+    definition: "A vaccine that contains no living germ that can multiply, such as inactivated flu shots."
+    synonyms: ["inactivated vaccine", "non-replicating vaccine"]
+  # --- concurrent_medication (8) ---------------------------------------
+  - id: corticosteroids  # 19 criteria, 10 studies
+    label: "Corticosteroids"
+    types: [concurrent_medication, prior_therapy, washout]
+    definition: "Steroid medicines that reduce inflammation and swelling, such as prednisone or dexamethasone."
+    synonyms: ["steroids", "dexamethasone", "prednisone", "glucocorticoids"]
+  - id: anticoagulants  # 5 criteria, 5 studies
+    label: "Anticoagulants"
+    types: [concurrent_medication]
+    definition: "Blood thinners that slow blood clotting."
+    synonyms: ["blood thinners", "warfarin", "coumarin", "heparin", "thrombolytics"]
+  - id: immunosuppressants  # 5 criteria, 5 studies
+    label: "Immunosuppressive medication"
+    types: [concurrent_medication, washout]
+    definition: "Medicines that weaken the immune system."
+    synonyms: ["immunosuppressive therapy"]
+  - id: antiepileptic_drugs  # 4 criteria, 3 studies
+    label: "Antiepileptic drugs"
+    types: [concurrent_medication]
+    definition: "Medicines that prevent seizures; some speed up how the body clears other drugs."
+    synonyms: ["anticonvulsants", "enzyme-inducing antiepileptic drugs", "EIAED"]
+  - id: bone_modifying_agents  # 3 criteria, 3 studies
+    label: "Bone-strengthening drugs"
+    types: [concurrent_medication]
+    definition: "Medicines that protect bones from cancer damage."
+    synonyms: ["bisphosphonates", "denosumab", "pamidronate", "zoledronic acid"]
+  - id: antiplatelet_agents  # 2 criteria, 1 studies
+    label: "Antiplatelet agents"
+    types: [concurrent_medication]
+    definition: "Medicines such as aspirin or clopidogrel that stop blood platelets from clumping."
+    synonyms: ["aspirin", "clopidogrel", "dipyridamole", "ticlopidine"]
+  - id: pgp_bcrp_modulators  # 2 criteria, 1 studies
+    label: "P-gp or BCRP inhibitors/inducers"
+    types: [concurrent_medication]
+    definition: "Medicines that change how drug-transport proteins move other drugs in and out of cells, altering their levels."
+    synonyms: ["P-glycoprotein inhibitors", "P-gp inducers", "BCRP inhibitors"]
+  - id: antimicrobial_therapy  # 1 criteria, 1 studies
+    label: "Antimicrobial therapy"
+    types: [concurrent_medication]
+    definition: "Medicines that treat infections, such as antibiotics, antivirals or antifungals."
+    synonyms: ["antibiotics", "antifungals", "antivirals"]
+  # --- pregnancy (5) ---------------------------------------------------
+  - id: contraception  # 36 criteria, 17 studies
+    label: "Contraception"
+    types: [pregnancy]
+    definition: "Using birth control (or abstinence) to prevent pregnancy during and after the study."
+    synonyms: ["birth control", "highly effective contraception", "barrier method", "condom", "abstinence"]
+  - id: pregnancy  # 26 criteria, 17 studies
+    label: "Pregnancy"
+    types: [pregnancy]
+    definition: "Being pregnant, planning to become pregnant, or having a positive pregnancy test."
+    synonyms: ["pregnancy test", "pregnant"]
+  - id: breastfeeding  # 16 criteria, 14 studies
+    label: "Breastfeeding"
+    types: [pregnancy]
+    definition: "Feeding a baby with breast milk."
+    synonyms: ["lactation", "nursing"]
+  - id: reproductive_potential  # 9 criteria, 5 studies
+    label: "Reproductive potential"
+    types: [pregnancy]
+    definition: "Whether a person is able to become pregnant or father a child, for example not postmenopausal or surgically sterile."
+    synonyms: ["childbearing potential", "WOCBP", "postmenopausal", "surgical sterility", "non-childbearing potential"]
+  - id: gamete_donation  # 5 criteria, 4 studies
+    label: "Sperm or egg donation"
+    types: [pregnancy]
+    definition: "Donating sperm or eggs during or soon after study treatment."
+    synonyms: ["sperm donation", "egg donation", "oocyte donation"]
+  # --- required_test (5) -----------------------------------------------
+  - id: tissue_sample  # 9 criteria, 7 studies
+    label: "Tumor tissue sample"
+    types: [required_test]
+    definition: "A piece of tumor, archived or newly biopsied, that must be provided for testing."
+    synonyms: ["archival tissue", "fresh biopsy", "tumor biopsy", "FFPE block"]
+  - id: baseline_imaging  # 2 criteria, 2 studies
+    label: "Baseline imaging"
+    types: [required_test]
+    definition: "Scans such as CT or PET/CT done before treatment to see where the cancer is."
+    synonyms: ["screening CT", "PET/CT", "central radiology review"]
+  - id: biospecimen_collection  # 2 criteria, 2 studies
+    label: "Research blood or specimen collection"
+    types: [required_test, consent]
+    definition: "Giving extra blood or other samples for research or storage in a biobank."
+    synonyms: ["specimen banking", "biobanking", "research blood samples"]
+  - id: brain_imaging  # 1 criteria, 1 studies
+    label: "Brain imaging"
+    types: [required_test]
+    definition: "A brain MRI or CT scan to check for cancer in the brain."
+    synonyms: ["brain MRI", "head CT"]
+  - id: cognitive_function_testing  # 1 criteria, 1 studies
+    label: "Cognitive function testing"
+    types: [required_test, screening_instrument]
+    definition: "Tests of memory and thinking given during the study."
+    synonyms: ["neurocognitive testing", "neurocognitive assessment"]
+  # --- consent (1) -----------------------------------------------------
+  - id: informed_consent  # 22 criteria, 17 studies
+    label: "Informed consent"
+    types: [consent]
+    definition: "Agreeing in writing to take part after the study has been explained, including being able to understand it."
+    synonyms: ["ICF", "signed informed consent", "written informed consent"]
+  # --- administrative (6) ----------------------------------------------
+  - id: protocol_compliance  # 23 criteria, 12 studies
+    label: "Able to follow study rules"
+    types: [administrative, consent]
+    definition: "Being able and willing to follow the study schedule, visits and procedures."
+    synonyms: ["compliance", "adherence", "compliance with study procedures", "available for follow-up"]
+  - id: other_clinical_trial  # 14 criteria, 9 studies
+    label: "Other clinical trial participation"
+    types: [administrative, washout]
+    definition: "Taking part in another research study of a treatment."
+    synonyms: ["concurrent trial enrollment", "interventional study", "concurrent study enrollment", "another interventional study"]
+  - id: investigator_judgment  # 2 criteria, 2 studies
+    label: "Investigator judgment"
+    types: [administrative]
+    definition: "The study doctor's overall opinion on whether the person is suitable for the study."
+    synonyms: ["investigator discretion", "unsuitable per investigator"]
+  - id: legal_protection_status  # 2 criteria, 2 studies
+    label: "Legal protection or deprivation of liberty"
+    types: [administrative]
+    definition: "Being in custody or under a legal guardian, curator or other court protection."
+    synonyms: ["legal guardianship", "curatorship", "deprived of liberty", "prisoner"]
+  - id: health_insurance  # 1 criteria, 1 studies
+    label: "Health insurance"
+    types: [administrative]
+    definition: "Having valid health insurance coverage as required in some countries."
+    synonyms: ["social security affiliation", "insurance coverage"]
+  - id: prior_study_enrollment  # 1 criteria, 1 studies
+    label: "Previously enrolled in this study"
+    types: [administrative]
+    definition: "Having already been enrolled or treated in this same study."
+    synonyms: ["re-enrollment", "prior participation in this study"]
+  # --- age (1) ---------------------------------------------------------
+  - id: age  # 28 criteria, 20 studies
+    label: "Age"
+    types: [age]
+    definition: "The participant's age in years."
+  # --- sex (1) ---------------------------------------------------------
+  - id: sex  # 3 criteria, 3 studies
+    label: "Sex"
+    types: [sex]
+    definition: "The participant's sex (male, female, or both allowed)."
+    synonyms: ["gender"]
+  # --- other (5) -------------------------------------------------------
+  - id: weight_loss  # 4 criteria, 2 studies
+    label: "Weight loss"
+    types: [other, comorbidity]
+    definition: "Losing body weight, often unintentionally, over recent months."
+    synonyms: ["unintentional weight loss", "cachexia", "stable weight"]
+  - id: body_weight  # 2 criteria, 2 studies
+    label: "Body weight"
+    types: [other]
+    definition: "How much the person weighs."
+    synonyms: ["weight"]
+  - id: ability_to_lie_still  # 1 criteria, 1 studies
+    label: "Able to lie still for procedures"
+    types: [other]
+    definition: "Being able to lie flat and still for a long scan or treatment session."
+    synonyms: ["procedure tolerance"]
+  - id: body_mass_index  # 1 criteria, 1 studies
+    label: "Body mass index"
+    types: [other]
+    definition: "A measure of weight relative to height."
+    synonyms: ["BMI"]
+  - id: subcutaneous_injection_ability  # 1 criteria, 1 studies
+    label: "Able to receive injections under the skin"
+    types: [other]
+    definition: "Being able to have the study drug injected under the skin, for example in the belly."
+    synonyms: ["SC injection", "subcutaneous administration"]
