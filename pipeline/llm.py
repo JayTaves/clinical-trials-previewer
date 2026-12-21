@@ -1,6 +1,6 @@
 """Cached, validated Claude calls for the enrichment tasks.
 
-Every call uses structured outputs (a Pydantic schema), server-side refusal
+Every call is streamed and uses structured outputs (a Pydantic schema), server-side refusal
 fallbacks, and a repair loop: when a deterministic check fails, the request is
 re-sent once or twice as a fresh single-turn request containing the previous
 output and the specific errors. Results are cached per (task, study) keyed by an
@@ -167,7 +167,8 @@ class LlmRunner:
         attempts = 0
 
         for attempts in range(self.max_repairs + 1):
-            response = self.client.beta.messages.parse(
+            # Streamed: long structured outputs (eligibility) exceed the SDK's non-streaming time limit.
+            with self.client.beta.messages.stream(
                 model=model,
                 max_tokens=max_tokens or self.max_tokens,
                 betas=[FALLBACK_BETA],
@@ -176,7 +177,8 @@ class LlmRunner:
                 output_format=schema,
                 system=system,
                 messages=[{"role": "user", "content": prompt}],
-            )
+            ) as stream:
+                response = stream.get_final_message()
             usage.add(response.usage)
             served_by = getattr(response, "model", None) or model
             if response.stop_reason == "refusal":

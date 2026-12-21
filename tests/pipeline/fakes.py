@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from contextlib import contextmanager
 from types import SimpleNamespace
 
 
@@ -19,9 +20,14 @@ class FakeAnthropic:
     def __init__(self, responses):
         self._responses = list(responses)
         self.calls: list[dict] = []
-        self.beta = SimpleNamespace(messages=SimpleNamespace(parse=self._parse))
+        self.beta = SimpleNamespace(messages=SimpleNamespace(stream=self._stream))
 
-    def _parse(self, **kwargs):
+    @contextmanager
+    def _stream(self, **kwargs):
+        final = self._next(kwargs)
+        yield SimpleNamespace(get_final_message=lambda: final)
+
+    def _next(self, kwargs):
         self.calls.append(kwargs)
         if not self._responses:
             raise AssertionError("FakeAnthropic: no more canned responses")
