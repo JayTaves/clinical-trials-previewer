@@ -152,3 +152,22 @@ class Study(Model):
 def export_schema(path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(Study.model_json_schema(), indent=2, sort_keys=True) + "\n")
+
+
+# --- LLM enrichment --------------------------------------------------------
+
+ValidationStatus = Literal["passed", "flagged", "failed", "refused"]
+
+
+class FitIssue(Model):
+    item: str = Field(description="The text that didn't fit, quoted from the input.")
+    issue: Literal["no_good_fit", "multiple_fit", "ambiguous", "missing_info"]
+    note: str = Field(description="One sentence on why it didn't fit.")
+
+
+class Provenance(Model):
+    model: str = Field(description="Model that produced the output (the fallback model if one served it).")
+    prompt_version: str
+    input_hash: str = Field(description="sha256 of system prompt, user prompt, prompt version, model and schema.")
+    generated_at: str
+    validation_status: ValidationStatus
