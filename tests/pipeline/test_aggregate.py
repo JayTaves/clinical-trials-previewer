@@ -194,3 +194,14 @@ def test_index_row_limits():
     ])
     assert [l.model_dump() for l in limits] == [
         {"concept_id": "ecog_performance_status", "operator": "<=", "value": 1.0, "unit": "points"}]
+
+
+def test_concept_summaries_carry_synonyms_and_skip_deprecated():
+    from pipeline.build import concept_summaries
+    from pipeline.concepts import Concept, ConceptList
+    cl = ConceptList(version="t", concepts=[
+        Concept(id="performance_status", label="Performance status", types=["performance_status"], definition="d", synonyms=["ECOG"]),
+        Concept(id="old", label="Old", types=["other"], definition="d", status="deprecated"),
+    ])
+    out = concept_summaries(cl, {"performance_status": {"A", "B"}})
+    assert [(c.id, c.synonyms, c.study_count) for c in out] == [("performance_status", ["ECOG"], 2)]

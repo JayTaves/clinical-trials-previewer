@@ -16,7 +16,7 @@ import shutil
 from datetime import datetime, timezone
 from pathlib import Path
 
-from pipeline.concepts import load_concepts, load_variants
+from pipeline.concepts import ConceptList, load_concepts, load_variants
 from pipeline.criteria import split_criteria
 from pipeline.display import merge_duplicates, from_v1, from_v2, link_all
 from pipeline.drugs import load_drug_codes
@@ -106,6 +106,12 @@ def cached_ids(raw: Path) -> list[str]:
     added = raw / "added.json"
     extra = json.loads(added.read_text())["ids"] if added.exists() else []
     return list(dict.fromkeys([*ids, *extra]))
+
+
+def concept_summaries(concepts: ConceptList, used: dict[str, set[str]]) -> list[ConceptSummary]:
+    """The site's concept list: every concept not deprecated, with its synonyms and how many studies link to it."""
+    return [ConceptSummary(id=c.id, label=c.label, definition=c.definition, types=list(c.types), synonyms=list(c.synonyms),
+                           study_count=len(used.get(c.id, ()))) for c in concepts.concepts if c.status != "deprecated"]
 
 
 def index_limits(criteria: list[DisplayCriterion]) -> list[IndexLimit]:
@@ -214,9 +220,7 @@ def run_build(raw: Path = RAW, cache: Path = CACHE, out: Path = OUT, web: Path |
     for row in rows:
         for cid in row.concepts:
             used.setdefault(cid, set()).add(row.nct_id)
-    concepts_file = ConceptsFile(version=concepts.version, concepts=[
-        ConceptSummary(id=c.id, label=c.label, definition=c.definition, types=list(c.types), study_count=len(used.get(c.id, ())))
-        for c in concepts.concepts if c.status != "deprecated"])
+    concepts_file = ConceptsFile(version=concepts.version, concepts=concept_summaries(concepts, used))
     (out / "concepts.json").write_text(concepts_file.model_dump_json() + "\n")
     terms_file = TermsFile(terms=sorted(summaries.values(), key=lambda t: t.key))
     (out / "terms.json").write_text(terms_file.model_dump_json() + "\n")

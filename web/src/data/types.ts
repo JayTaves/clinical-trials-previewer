@@ -195,6 +195,10 @@ export interface ConceptSummary {
    * Enriched studies with at least one criterion linked to this concept.
    */
   study_count: number;
+  /**
+   * Other names for the concept, e.g. ECOG, ANC; search matches them.
+   */
+  synonyms: string[];
   types: string[];
 }
 /**

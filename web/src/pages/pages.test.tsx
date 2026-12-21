@@ -129,6 +129,48 @@ describe("IndexPage", () => {
     expect(screen.getByText(`Showing ${index.studies.length} of ${index.studies.length}`)).toBeInTheDocument();
   });
 
+  it("typing ecog suggests the concept and its limits", async () => {
+    renderIndex();
+    await screen.findByText(/^Showing/);
+    await userEvent.type(screen.getByRole("combobox", { name: /Search/ }), "ecog");
+    const options = within(screen.getByRole("listbox")).getAllByRole("option").map((o) => o.textContent ?? "");
+    expect(options.some((t) => /^Performance status.*Eligibility mentions/.test(t))).toBe(true);
+    expect(options.some((t) => /^Performance status ≤ 1 points.*Eligibility limit/.test(t))).toBe(true);
+  });
+
+  it("picking a limit adds an Eligibility limit chip and filters", async () => {
+    renderIndex();
+    await screen.findByText(/^Showing/);
+    const box = screen.getByRole("combobox", { name: /Search/ });
+    await userEvent.type(box, "ecog <= 1{Enter}");
+    const key = "performance_status~<=~1";
+    const n = index.studies.filter((r: { limits: { concept_id: string; operator: string; value: number }[] }) =>
+      r.limits.some((l) => `${l.concept_id}~${l.operator}~${l.value}` === key)).length;
+    expect(n).toBeGreaterThan(0);
+    expect(screen.getByText(`Showing ${n} of ${index.studies.length}`)).toBeInTheDocument();
+    expect(new URLSearchParams(screen.getByTestId("location").textContent!).get("limit")).toBe(key);
+    expect(box).toHaveValue("");
+    expect(screen.getByRole("button", { name: /Performance status ≤ 1 points.*Eligibility limit/ })).toBeInTheDocument();
+  });
+
+  it("a stale limit param shows the raw key and the empty state", async () => {
+    renderIndex("?limit=gone~%3C%3D~9");
+    expect(await screen.findByText("No studies match these filters.")).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /gone~<=~9/ })).toBeInTheDocument();
+  });
+
+  it("free text also matches tag and requirement names", async () => {
+    const terms = readJson("terms.json").terms as { key: string; label: string }[];
+    const row = index.studies.find((r: { terms: string[]; title: string; summary: string | null }) => r.terms.some((k) => {
+      const label = terms.find((t) => t.key === k && k.startsWith("tag:"))?.label;
+      return label && !`${r.title} ${r.summary ?? ""}`.toLowerCase().includes(label.toLowerCase());
+    }));
+    const tag = terms.find((t) => t.key.startsWith("tag:") && row.terms.includes(t.key) && !`${row.title} ${row.summary ?? ""}`.toLowerCase().includes(t.label.toLowerCase()))!;
+    renderIndex(`?q=${encodeURIComponent(tag.label)}`);
+    await screen.findByText(/^Showing/);
+    expect(screen.getByRole("link", { name: row.title })).toBeInTheDocument();
+  });
+
   it("splits small cell lung cancer studies from other cancers and labels the others", async () => {
     renderIndex("?set=other");
     const other = index.studies.filter((r: { in_universe: boolean }) => !r.in_universe).length;

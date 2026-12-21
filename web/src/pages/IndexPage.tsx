@@ -3,8 +3,10 @@ import { Link, useSearchParams } from "react-router-dom";
 import { AiLabel } from "../components/AiLabel";
 import { FilterChips, type FilterOption } from "../components/FilterChips";
 import { PHASE_CHOICES, PhaseFilter, phaseMatches } from "../components/PhaseFilter";
+import { SearchBox } from "../components/SearchBox";
+import { buildVocabulary, limitKey, type Suggestion } from "../data/search";
 import { loadAggregates, loadConcepts, loadIndex, loadTerms } from "../data/load";
-import type { Aggregates, ConceptSummary, IndexFile, IndexRow } from "../data/types";
+import type { Aggregates, ConceptSummary, IndexFile, IndexRow, TermSummary } from "../data/types";
 
 function options(rows: IndexRow[], key: "status_group", order: string[]): FilterOption[] {
   const counts = new Map<string, number>();
@@ -12,9 +14,11 @@ function options(rows: IndexRow[], key: "status_group", order: string[]): Filter
   return order.filter((v) => counts.has(v)).map((v) => ({ value: v, label: v, count: counts.get(v)! }));
 }
 
-function matches(row: IndexRow, q: string): boolean {
+/** Free text: every typed word appears in the study's ID, title, summary, sponsor, or its topic, drug and requirement names. */
+function matches(row: IndexRow, q: string, termLabels: Map<string, string>, concepts: Map<string, ConceptSummary>): boolean {
   if (!q) return true;
-  const hay = `${row.nct_id} ${row.title} ${row.summary ?? ""} ${row.sponsor ?? ""}`.toLowerCase();
+  const names = [...row.terms.map((k) => termLabels.get(k) ?? ""), ...row.concepts.map((c) => concepts.get(c)?.label ?? "")];
+  const hay = `${row.nct_id} ${row.title} ${row.summary ?? ""} ${row.sponsor ?? ""} ${names.join(" ")}`.toLowerCase();
   return q.toLowerCase().split(/\s+/).every((w) => hay.includes(w));
 }
 
@@ -22,7 +26,8 @@ export function IndexPage() {
   const [index, setIndex] = useState<IndexFile | null>(null);
   const [aggregates, setAggregates] = useState<Aggregates | null>(null);
   const [concepts, setConcepts] = useState<Map<string, ConceptSummary>>(new Map());
-  const [termLabels, setTermLabels] = useState<Map<string, string>>(new Map());
+  const [terms, setTerms] = useState<TermSummary[]>([]);
+  const termLabels = useMemo(() => new Map(terms.map((t) => [t.key, t.label])), [terms]);
   const [error, setError] = useState<string | null>(null);
   const [params, setParams] = useSearchParams();
 
@@ -38,8 +43,8 @@ export function IndexPage() {
       .then((f) => setConcepts(new Map(f.concepts.map((c) => [c.id, c]))))
       .catch(() => undefined); // only labels the concept filter
     loadTerms()
-      .then((f) => setTermLabels(new Map(f.terms.map((t) => [t.key, t.label]))))
-      .catch(() => undefined); // only labels the topic and drug filters
+      .then((f) => setTerms(f.terms))
+      .catch(() => undefined); // labels the topic and drug filters and feeds search suggestions
   }, []);
 
   const phaseParam = params.get("phase");
@@ -49,6 +54,7 @@ export function IndexPage() {
   const q = params.get("q") ?? "";
   const conceptIds = params.getAll("concept");
   const termKeys = params.getAll("term");
+  const limitKeys = params.getAll("limit");
   const sponsor = params.get("sponsor");
   const sets = params.getAll("set");
 
@@ -57,13 +63,15 @@ export function IndexPage() {
     if (!index) return [];
     return index.studies
       .filter((r) => !statuses.length || statuses.includes(r.status_group))
-      .filter((r) => (!aiOnly || r.enriched) && matches(r, q))
+      .filter((r) => (!aiOnly || r.enriched) && matches(r, q, termLabels, concepts))
+      .filter((r) => limitKeys.every((k) => r.limits.some((l) => limitKey(l) === k)))
       .filter((r) => conceptIds.every((c) => r.concepts.includes(c)) && termKeys.every((t) => r.terms.includes(t)))
       .filter((r) => !sponsor || r.sponsor_key === sponsor)
       .filter((r) => !sets.length || sets.includes(r.in_universe ? "sclc" : "other"))
       .sort((a, b) => Number(b.enriched) - Number(a.enriched) || Number(b.in_universe) - Number(a.in_universe)
         || (b.start ?? "").localeCompare(a.start ?? ""));
-  }, [index, statuses.join("|"), aiOnly, q, conceptIds.join("|"), termKeys.join("|"), sponsor, sets.join("|")]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [index, statuses.join("|"), aiOnly, q, conceptIds.join("|"), termKeys.join("|"), limitKeys.join("|"), sponsor, sets.join("|"), termLabels, concepts]); // eslint-disable-line react-hooks/exhaustive-deps
+  const vocab = useMemo(() => (index ? buildVocabulary(index.studies, concepts, terms) : []), [index, concepts, terms]);
   const rows = useMemo(() => unphased.filter((r) => phaseMatches(r, phase)), [unphased, phase]);
   const phaseCounts = useMemo(
     () => Object.fromEntries(PHASE_CHOICES.map((c) => [c, unphased.filter((r) => phaseMatches(r, c)).length])),
@@ -82,6 +90,13 @@ export function IndexPage() {
       for (const v of values.includes(value) ? values.filter((x) => x !== value) : [...values, value]) p.append(key, v);
     });
   const reset = () => setParams(new URLSearchParams(), { replace: true });
+  // A picked suggestion becomes a filter and clears the text; phase and sponsor take one value, the rest add up.
+  const pickSuggestion = (s: Suggestion) =>
+    update((p) => {
+      p.delete("q");
+      if (s.param === "phase" || s.param === "sponsor") p.set(s.param, s.value);
+      else if (!p.getAll(s.param).includes(s.value)) p.append(s.param, s.value);
+    });
 
   if (error) return <p role="alert">Couldn't load the study list: {error}</p>;
   if (!index || !aggregates) return <p role="status">Loading studies…</p>;
@@ -96,6 +111,7 @@ export function IndexPage() {
   const chips: { key: string; value: string; label: string; kind: string }[] = [
     ...conceptIds.map((id) => ({ key: "concept", value: id, label: concepts.get(id)?.label ?? id, kind: "Eligibility mentions" })),
     ...termKeys.map((k) => ({ key: "term", value: k, label: termLabels.get(k) ?? k, kind: k.startsWith("drug:") ? "Drug" : "Topic" })),
+    ...limitKeys.map((k) => ({ key: "limit", value: k, label: vocab.find((s) => s.param === "limit" && s.value === k)?.label ?? k, kind: "Eligibility limit" })),
     ...(sponsor ? [{ key: "sponsor", value: sponsor, label: sponsorName ?? sponsor, kind: "Sponsor" }] : []),
   ];
   return (
@@ -109,14 +125,12 @@ export function IndexPage() {
       </p>
 
       <form className="filters" role="search" onSubmit={(e) => e.preventDefault()}>
-        <label className="search">
-          Search titles, summaries, sponsors and IDs
-          <input
-            type="search"
-            value={q}
-            onChange={(e) => update((p) => (e.target.value ? p.set("q", e.target.value) : p.delete("q")))}
-          />
-        </label>
+        <SearchBox
+          value={q}
+          onChange={(v) => update((p) => (v ? p.set("q", v) : p.delete("q")))}
+          vocab={vocab}
+          onPick={pickSuggestion}
+        />
         <PhaseFilter counts={phaseCounts} value={phase} onChange={(v) => update((p) => (v === "any" ? p.delete("phase") : p.set("phase", v)))} />
         <FilterChips legend="Status" options={options(index.studies, "status_group", aggregates.status_order)} selected={statuses} onToggle={(v) => toggle("status", v)} />
         {otherCount > 0 && <FilterChips legend="Cancer" options={setOptions} selected={sets} onToggle={(v) => toggle("set", v)} />}

@@ -67,7 +67,7 @@ main { max-width: 64rem; margin: 0 auto; padding: 1.5rem; outline: none; }
 .site-footer { max-width: 64rem; margin: 2rem auto 0; padding: 1rem 1.5rem 2rem; border-top: 1px solid var(--line); font-size: 0.8rem; color: var(--muted); }
 
 input, button { font: inherit; }
-input[type="search"], .lookup input {
+input[type="search"], .search input, .lookup input {
   padding: 0.4rem 0.6rem; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--text);
 }
 button {
@@ -104,6 +104,15 @@ button:hover { border-color: var(--accent); }
 .filter { border: 0; padding: 0; margin: 0; }
 .filter legend, .filter-legend { display: block; font-size: 0.8rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 0.25rem; }
 .search { display: grid; gap: 0.25rem; font-size: 0.875rem; }
+.search { position: relative; }
+.search-head { display: flex; align-items: center; gap: 0.35rem; }
+.search input { width: 100%; }
+.suggestions { position: absolute; z-index: 6; top: 100%; left: 0; right: 0; margin: 0.25rem 0 0; padding: 0.25rem 0; list-style: none;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 6px 18px rgb(0 0 0 / 0.12); }
+.suggestion { padding: 0.35rem 0.75rem; cursor: pointer; }
+.suggestion:hover, .suggestion.active { background: var(--accent-soft); }
+.suggestion-label { font-weight: 600; }
+.suggestion-meta { color: var(--muted); }
 .checkbox { font-size: 0.9rem; display: flex; gap: 0.4rem; align-items: center; }
 .count { color: var(--muted); font-size: 0.9rem; }
 .empty { padding: 2rem; text-align: center; border: 1px dashed var(--line); border-radius: var(--radius); }

@@ -313,6 +313,7 @@ class ConceptSummary(Model):
     label: str
     definition: str
     types: list[str]
+    synonyms: list[str] = Field(default_factory=list, description="Other names for the concept, e.g. ECOG, ANC; search matches them.")
     study_count: int = derived("Enriched studies with at least one criterion linked to this concept.")
 
 

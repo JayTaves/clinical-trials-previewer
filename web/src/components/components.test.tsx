@@ -17,6 +17,9 @@ import { TopicsTable } from "./TopicsTable";
 import { RelatedColumns } from "./RelatedColumns";
 import type { DisplayCriterion, IndexRow, Term } from "../data/types";
 import { PHASE_CHOICES, PhaseFilter, phaseMatches } from "./PhaseFilter";
+import { SearchBox } from "./SearchBox";
+import type { Suggestion } from "../data/search";
+import { useState } from "react";
 
 const withRouter = (ui: React.ReactElement) => render(<MemoryRouter>{ui}</MemoryRouter>);
 
@@ -503,5 +506,54 @@ describe("PhaseFilter", () => {
     expect(screen.getByRole("radio", { name: /^Phase 3,/ })).toHaveFocus();
     await userEvent.keyboard("{ArrowLeft}{ArrowLeft}");
     expect(onChange).toHaveBeenLastCalledWith("1");
+  });
+});
+
+describe("SearchBox", () => {
+  const vocab: Suggestion[] = [
+    { kind: "concept", label: "Performance status", param: "concept", value: "performance_status", count: 24, aliases: ["performance status", "ecog"] },
+    { kind: "limit", label: "Performance status ≤ 1 points", param: "limit", value: "performance_status~<=~1", count: 30,
+      aliases: ["performance status ≤ 1 points", "performance status", "ecog"] },
+  ];
+  function Harness({ onPick }: { onPick: (s: Suggestion) => void }) {
+    const [q, setQ] = useState("");
+    return <SearchBox value={q} onChange={setQ} vocab={vocab} onPick={onPick} />;
+  }
+
+  it("is a combobox whose list opens as you type and shows kind and count", async () => {
+    render(<Harness onPick={() => undefined} />);
+    const box = screen.getByRole("combobox");
+    expect(box).toHaveAttribute("aria-expanded", "false");
+    await userEvent.type(box, "ecog");
+    expect(box).toHaveAttribute("aria-expanded", "true");
+    const list = screen.getByRole("listbox");
+    expect(box.getAttribute("aria-controls")).toBe(list.id);
+    const options = within(list).getAllByRole("option");
+    expect(options[0]).toHaveTextContent(/Performance status ≤ 1 points.*Eligibility limit.*30 studies/);
+  });
+
+  it("ArrowDown highlights, Enter picks, Escape closes", async () => {
+    const onPick = vi.fn();
+    render(<Harness onPick={onPick} />);
+    const box = screen.getByRole("combobox");
+    await userEvent.type(box, "ecog");
+    expect(box).not.toHaveAttribute("aria-activedescendant");
+    await userEvent.keyboard("{ArrowDown}");
+    const first = screen.getAllByRole("option")[0];
+    expect(box.getAttribute("aria-activedescendant")).toBe(first.id);
+    expect(first).toHaveAttribute("aria-selected", "true");
+    await userEvent.keyboard("{Enter}");
+    expect(onPick).toHaveBeenCalledWith(vocab[1]);
+    await userEvent.type(box, "e");
+    await userEvent.keyboard("{Escape}");
+    expect(box).toHaveAttribute("aria-expanded", "false");
+    expect(screen.queryByRole("listbox")).toBeNull();
+  });
+
+  it("Enter on a typed limit picks it without highlighting", async () => {
+    const onPick = vi.fn();
+    render(<Harness onPick={onPick} />);
+    await userEvent.type(screen.getByRole("combobox"), "ECOG <= 1{Enter}");
+    expect(onPick).toHaveBeenCalledWith(vocab[1]);
   });
 });
