@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import { DERIVED_FIELDS } from "../data/derivedFields";
 import { loadAggregates, loadTaxonomy } from "../data/load";
 import type { Aggregates, Taxonomy } from "../data/types";
@@ -13,6 +14,11 @@ export function DataProcessing() {
     loadTaxonomy().then(setTaxonomy).catch(() => undefined);
   }, []);
   const types = taxonomy ? [...new Set(taxonomy.tags.map((t) => t.type))] : [];
+  const [params] = useSearchParams();
+  const section = params.get("section");
+  useEffect(() => {
+    if (section) document.getElementById(section)?.scrollIntoView();
+  }, [section]);
 
   return (
     <article className="prose-page">
@@ -84,6 +90,17 @@ export function DataProcessing() {
         When a check fails, the model gets one or two chances to fix its answer; results that still fail aren't
         shown. Results the model marked as uncertain are shown but flagged for human review. AI output can be wrong:
         the official record is always linked.
+      </p>
+
+      <h2 id="ai-summaries">How AI summaries are made</h2>
+      <p>
+        Each summary is written by Claude from the registry's title, brief summary and detailed description, as one
+        question a patient might ask about the study. Code then checks it for length, overclaiming words and
+        unexplained jargon, and a second model call scores how faithful it is to the record, from 1 to 5. A summary
+        that fails a check is retried once with the specific problem; one that still fails isn't shown. On each study
+        page the summary's help tip gives the model, the date it was written and its faithfulness score, and a switch
+        shows the registry's own summary instead. The summary can still be wrong: the official record is the source of
+        truth.
       </p>
 
       <h2>Known gaps in the source data</h2>

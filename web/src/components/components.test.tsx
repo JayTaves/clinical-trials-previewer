@@ -139,17 +139,37 @@ describe("RelatedPopover", () => {
 });
 
 describe("AiSummary", () => {
-  it("labels the summary as AI-generated, with provenance", () => {
-    const summary = processed("NCT06211036").enrichment!.summary!;
-    render(<AiSummary summary={summary} />);
+  const summary = processed("NCT06211036").enrichment!.summary!;
+  const registry = "The registry's own brief summary.";
+
+  it("defaults to the AI summary when present", () => {
+    withRouter(<AiSummary summary={summary} registrySummary={registry} />);
+    expect(screen.getByRole("button", { name: "AI summary" })).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getByText(summary.text)).toBeInTheDocument();
     expect(screen.getByText("AI-generated")).toBeInTheDocument();
-    expect(screen.getByText("How this summary was made")).toBeInTheDocument();
-    expect(screen.getAllByText(summary.provenance.model).length).toBeGreaterThan(0);
+    expect(screen.queryByText(registry)).not.toBeInTheDocument();
   });
 
-  it("says when there is no summary", () => {
-    render(<AiSummary summary={null} />);
+  it("switches to the registry summary", async () => {
+    withRouter(<AiSummary summary={summary} registrySummary={registry} />);
+    await userEvent.click(screen.getByRole("button", { name: "Registry summary" }));
+    expect(screen.getByRole("button", { name: "Registry summary" })).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getByText(registry)).toBeInTheDocument();
+    expect(screen.queryByText(summary.text)).not.toBeInTheDocument();
+  });
+
+  it("shows only the registry summary when there is no AI summary", () => {
+    withRouter(<AiSummary summary={null} registrySummary={registry} />);
+    expect(screen.queryByRole("button", { name: "AI summary" })).not.toBeInTheDocument();
+    expect(screen.getByText(registry)).toBeInTheDocument();
     expect(screen.getByText("AI summary not available for this study.")).toBeInTheDocument();
+  });
+
+  it("links to the methods section and keeps provenance in a help tip", async () => {
+    withRouter(<AiSummary summary={summary} registrySummary={registry} />);
+    expect(screen.getByRole("link", { name: "How AI summaries are made" }).getAttribute("href")).toMatch(/\/data-processing\?section=ai-summaries$/);
+    await userEvent.click(screen.getByRole("button", { name: "About this AI summary" }));
+    expect(screen.getAllByText(summary.provenance.model).length).toBeGreaterThan(0);
   });
 });
 

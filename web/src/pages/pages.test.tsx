@@ -4,6 +4,7 @@ import { MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { axe } from "vitest-axe";
 import { processed, rawFixture, readJson } from "../test/fixtures";
+import { DataProcessing } from "./DataProcessing";
 import { IndexPage } from "./IndexPage";
 import { StudyView } from "./StudyPage";
 
@@ -130,5 +131,23 @@ describe("IndexPage", () => {
     const { container } = renderIndex("?ai=1");
     await screen.findAllByText("AI summary");
     expect(await axe(container)).toHaveNoViolations();
+  });
+});
+
+describe("DataProcessing", () => {
+  it("scrolls to the requested section", async () => {
+    const scroll = vi.fn();
+    Element.prototype.scrollIntoView = scroll;
+    vi.stubGlobal("fetch", vi.fn(async () => new Response("{}", { status: 404 })));
+    render(
+      <MemoryRouter initialEntries={["/data-processing?section=ai-summaries"]}>
+        <Routes>
+          <Route path="/data-processing" element={<DataProcessing />} />
+        </Routes>
+      </MemoryRouter>,
+    );
+    expect(await screen.findByRole("heading", { name: "How AI summaries are made" })).toBeInTheDocument();
+    expect(scroll).toHaveBeenCalledTimes(1);
+    vi.unstubAllGlobals();
   });
 });

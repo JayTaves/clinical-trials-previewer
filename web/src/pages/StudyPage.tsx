@@ -154,7 +154,7 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
       <div className="study-layout">
         <StudySidebar processed={processed} buckets={buckets} />
         <div className="study-main">
-      {!live && <AiSummary summary={enrichment?.summary} />}
+      <AiSummary summary={live ? null : enrichment?.summary} registrySummary={study.brief_summary} />
 
       <section aria-labelledby="treat-h">
         <h2 id="treat-h">What's being studied</h2>
@@ -187,16 +187,13 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
         )}
       </section>
 
-      {study.brief_summary && (
+      {study.detailed_description && (
         <section aria-labelledby="desc-h">
-          <h2 id="desc-h">Registry description</h2>
-          <div className="prose">{study.brief_summary}</div>
-          {study.detailed_description && (
-            <details>
-              <summary>Detailed description</summary>
-              <div className="prose">{study.detailed_description}</div>
-            </details>
-          )}
+          <h2 id="desc-h">Detailed description</h2>
+          <details>
+            <summary>Read the registry's detailed description</summary>
+            <div className="prose">{study.detailed_description}</div>
+          </details>
         </section>
       )}
 
