@@ -12,9 +12,11 @@ from pipeline.criteria import CriterionLine, split_criteria
 from pipeline.llm import LlmRunner, PartialRepair, TaskResult
 from pipeline.models import CriterionV3, FitIssue, Model, NonCriterion, Study
 from pipeline.tasks.eligibility import PROMPTS, eligibility_input
-from pipeline.tasks.eligibility_v2 import JOINED, check_eligibility_v2, eligibility_v2_flags
+from pipeline.tasks.eligibility_v2 import check_eligibility_v2, eligibility_v2_flags
 
 ELIGIBILITY_V3_VERSION = "eligibility_v3"
+# Bump when the checks change: results that passed older checks must not be reused. 2: joined concepts fail again.
+ELIGIBILITY_V3_CHECKS = 2
 LINE_REF = re.compile(r"\bline (\d+)\b")
 GROUP_REF = re.compile(r"\bany_of_group (\d+)\b")
 
@@ -26,14 +28,9 @@ class EligibilityV3Out(Model):
 
 
 def check_eligibility_v3(out: EligibilityV3Out, lines: list[CriterionLine]) -> list[str]:
-    # A concept with "or" in it is often one thing ("hypersensitivity to X or similar compounds"), so it is
-    # flagged for review instead of failing the answer and paying for a repair.
-    return check_eligibility_v2(out, lines, quotes=False, joined_is_error=False)  # type: ignore[arg-type]
-
-
-def eligibility_v3_flags(out: EligibilityV3Out, study: Study) -> list[str]:
-    joined = [f"concept '{c.concept}' (line {c.line}) possibly joins several things" for c in out.criteria if JOINED.search(c.concept)]
-    return eligibility_v2_flags(out, study) + joined  # type: ignore[arg-type]
+    # Joined concepts ("X or Y") fail: as a flag only, the model lumped lists into one concept that groups with
+    # nothing in other studies. The repair re-sends just the offending lines, so enforcing it is cheap.
+    return check_eligibility_v2(out, lines, quotes=False)  # type: ignore[arg-type]
 
 
 def _failing_lines(out: EligibilityV3Out, errors: list[str]) -> set[int] | None:
@@ -91,12 +88,12 @@ def run_eligibility_v3(runner: LlmRunner, study: Study) -> TaskResult | None:
     return runner.run(
         task="eligibility_v3",
         nct_id=study.nct_id,
-        prompt_version=ELIGIBILITY_V3_VERSION,
+        prompt_version=f"{ELIGIBILITY_V3_VERSION}+checks{ELIGIBILITY_V3_CHECKS}",
         system=(PROMPTS / f"{ELIGIBILITY_V3_VERSION}.md").read_text(),
         user=eligibility_input(study, lines),
         schema=EligibilityV3Out,
         validate=lambda o: check_eligibility_v3(o, lines),
-        flag=lambda o: eligibility_v3_flags(o, study),
+        flag=lambda o: eligibility_v2_flags(o, study),  # type: ignore[arg-type]
         max_tokens=32000,
         repair=partial_repair_v3(study, lines),
     )

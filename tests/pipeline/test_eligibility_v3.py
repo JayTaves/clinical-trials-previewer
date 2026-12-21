@@ -95,12 +95,24 @@ def test_build_shows_v3_criteria_with_their_line_text(tmp_path):
     assert brain.source_text == LINES[2].text
 
 
-def test_a_joined_concept_is_flagged_not_failed():
-    from pipeline.tasks.eligibility_v3 import eligibility_v3_flags
+def test_a_joined_concept_fails_and_is_repaired_line_by_line():
     out = good()
     out.criteria[2].concept = "ascites or pleural effusion"
-    assert check_eligibility_v3(out, LINES) == []
-    assert any("joins several things" in f and "line 2" in f for f in eligibility_v3_flags(out, study()))
+    errors = check_eligibility_v3(out, LINES)
+    assert any("joins several things" in e and "line 2" in e for e in errors)
+    assert "[2] (exclusion)" in partial_repair_v3(study(), LINES)(out, errors).prompt
+
+
+def test_the_cache_key_changes_when_the_checks_change():
+    from pipeline.tasks import eligibility_v3 as v3
+    seen = {}
+
+    class Stub:
+        def run(self, **kw):
+            seen.update(kw)
+
+    v3.run_eligibility_v3(Stub(), study())
+    assert seen["prompt_version"] == f"eligibility_v3+checks{v3.ELIGIBILITY_V3_CHECKS}" and v3.ELIGIBILITY_V3_CHECKS >= 2
 
 
 def test_only_the_core_fields_are_required_and_the_prompt_says_to_leave_out_the_rest():
@@ -116,3 +128,14 @@ def test_enrich_takes_a_model_and_cache_folder():
     parser = argparse.ArgumentParser(); enrich.configure(parser)
     args = parser.parse_args(["--model", "claude-sonnet-5-6", "--cache-dir", "/tmp/x"])
     assert args.model == "claude-sonnet-5-6" and str(args.cache_dir) == "/tmp/x"
+
+
+def test_tagging_and_the_judge_run_on_sonnet_unless_a_model_is_named():
+    import argparse
+    from pipeline import enrich
+    parser = argparse.ArgumentParser(); enrich.configure(parser)
+    runner = enrich.make_runner(None, parser.parse_args([]))
+    assert [runner.model_for(t) for t in ("summary", "eligibility_v3", "tagging", "judge")] == \
+        ["claude-opus-5-5", "claude-opus-5-5", "claude-sonnet-5-6", "claude-sonnet-5-6"]
+    runner = enrich.make_runner(None, parser.parse_args(["--model", "claude-sonnet-5-6"]))
+    assert {runner.model_for(t) for t in ("summary", "eligibility_v3", "tagging", "judge")} == {"claude-sonnet-5-6"}

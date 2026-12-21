@@ -24,6 +24,17 @@ CACHE_DIR = Path("data/llm-cache")
 EXPECTED_OUTPUT = {"summary": 450, "judge": 500, "eligibility": 3800, "tagging": 700}
 
 
+# Tagging and the judge give the same answers on Sonnet 5.6 (24 of 27 tags agreed on the cost test) at half the
+# price, and a different model judging Opus's summaries is the better check. Summaries and eligibility stay on Opus.
+TASK_MODELS = {"tagging": "claude-sonnet-5-6", "judge": "claude-sonnet-5-6"}
+
+
+def make_runner(client, args: argparse.Namespace) -> LlmRunner:
+    """--model given: every task on that model. Otherwise Opus, with TASK_MODELS for tagging and the judge."""
+    models = {} if args.model else dict(TASK_MODELS)
+    return LlmRunner(client, cache_dir=args.cache_dir, default_model=args.model or DEFAULT_MODEL, models=models)
+
+
 def read_sample_ids(path: Path = SAMPLE_FILE) -> list[str]:
     ids = []
     for line in path.read_text().splitlines():
@@ -112,20 +123,20 @@ def configure(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--dry-run", action="store_true", help="print a token and cost estimate; make no calls")
     parser.add_argument("--max-cost", type=float, default=10.0, help="stop scheduling new work above this spend (USD)")
     parser.add_argument("--workers", type=int, default=4)
-    parser.add_argument("--model", default=DEFAULT_MODEL, help="model for every task (default %(default)s)")
+    parser.add_argument("--model", default=None, help=f"model for every task (default: {DEFAULT_MODEL}, tagging and judge on Sonnet)")
     parser.add_argument("--cache-dir", type=Path, default=CACHE_DIR, help="where results are saved and reused")
 
 
 def run(args: argparse.Namespace) -> int:
     ids = read_sample_ids(args.ids)
     if args.dry_run:
-        est = estimate([input_chars(load_study(nct)) for nct in ids], args.model)
-        print(f"{len(ids)} studies x 4 calls on {args.model}: ~{est['input_tokens']:,} input + "
+        est = estimate([input_chars(load_study(nct)) for nct in ids], args.model or DEFAULT_MODEL)
+        print(f"{len(ids)} studies x 4 calls on {args.model or DEFAULT_MODEL}: ~{est['input_tokens']:,} input + "
               f"~{est['output_tokens']:,} output tokens = ~${est['cost_usd']:.2f} (list prices, no repairs)")
         return 0
     import anthropic
 
-    runner = LlmRunner(anthropic.Anthropic(max_retries=4), cache_dir=args.cache_dir, default_model=args.model)
+    runner = make_runner(anthropic.Anthropic(max_retries=4), args)
     results = run_enrich(ids, runner, max_cost=args.max_cost, workers=args.workers)
     fresh = [r for r in results if not r.cached]
     print(f"done: {len(results)} results ({len(fresh)} new), new spend ${sum(r.cost_usd for r in fresh):.2f}")
