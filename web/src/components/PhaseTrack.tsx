@@ -31,7 +31,7 @@ export function PhaseTrack({ phase }: { phase: PhaseInfo }) {
   const width = PHASE_STEPS.length * size + (PHASE_STEPS.length - 1) * gap;
   return (
     <figure className="phase-track">
-      <svg viewBox={`0 0 ${width} ${size + 18}`} role="img" aria-label={`${phase.label} of 4`} className="phase-svg">
+      <svg viewBox={`0 0 ${width} ${size}`} role="img" aria-label={`${phase.label} of 4`} className="phase-svg">
         {PHASE_STEPS.map((step, i) => {
           const on = active.has(step.key);
           const x = i * (size + gap);

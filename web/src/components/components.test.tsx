@@ -42,6 +42,7 @@ describe("PhaseTrack", () => {
   it("has no caption under the squares", () => {
     const { container } = render(<PhaseTrack phase={rawFixture("NCT06590857").phase} />);
     expect(container.querySelector("figcaption")).toBeNull();
+    expect(container.querySelector("svg")!.getAttribute("viewBox")!.split(" ")[3]).toBe("40"); // no room left for a caption
     expect(screen.getByRole("img", { name: "Phase 1/2 of 4" })).toBeInTheDocument();
   });
 
