@@ -166,15 +166,8 @@ details > summary { cursor: pointer; color: var(--accent); font-size: 0.9rem; }
 .estimated-note { color: var(--muted); font-weight: 400; }
 .stopped-note { color: var(--stop); font-size: 0.875rem; }
 
-.size-count { font-size: 1.1rem; font-weight: 600; }
-.size-kind { font-weight: 400; color: var(--muted); font-size: 0.9rem; }
-.size-buckets { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.3rem; margin: 0.5rem 0 0; padding: 0; }
-.size-bucket { display: grid; justify-items: center; align-content: start; gap: 0.15rem; padding: 0.35rem 0.15rem; border-radius: var(--radius); border: 1px solid transparent; font-size: 0.72rem; text-align: center; color: var(--muted); }
-.size-bucket.here { border-color: var(--accent); background: var(--accent-soft); color: var(--text); font-weight: 700; }
-.meeples { display: flex; flex-wrap: wrap; justify-content: center; min-height: 18px; }
 .meeple { fill: none; stroke: currentColor; stroke-width: 1.5; }
 .meeple.filled { fill: var(--accent); stroke: var(--accent); }
-.size-here { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--accent); }
 
 .interventions { list-style: none; padding: 0; display: grid; gap: 0.3rem; }
 .criteria { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
@@ -298,3 +291,9 @@ table.criteria-table .criterion-concepts { display: flex; flex-wrap: wrap; gap: 
 .study-sidebar .sidebar-head { flex-wrap: wrap; }
 .study-sidebar .helptip { display: contents; }
 .study-sidebar .helptip-pop { position: static; flex-basis: 100%; width: auto; margin: 0.25rem 0 0.5rem; box-shadow: none; }
+
+/* Size: one line per group, pawns then range; the study's row highlighted */
+.size-buckets { list-style: none; display: grid; gap: 0.2rem; margin: 0.4rem 0 0; padding: 0; }
+.size-bucket { display: flex; align-items: center; gap: 0.6rem; padding: 0.2rem 0.4rem; border-radius: var(--radius); border: 1px solid transparent; color: var(--muted); }
+.size-bucket.here { border-color: var(--accent); background: var(--accent-soft); color: var(--text); font-weight: 700; }
+.meeples { display: inline-flex; flex-wrap: nowrap; width: 5.5rem; }

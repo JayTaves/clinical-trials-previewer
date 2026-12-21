@@ -45,10 +45,6 @@ export function PhaseTrack({ phase }: { phase: PhaseInfo }) {
           );
         })}
       </svg>
-      <figcaption className="small">
-        {phase.label}
-        {active.has("EARLY_PHASE1") ? " (E1 = Early Phase 1)" : ""}
-      </figcaption>
     </figure>
   );
 }

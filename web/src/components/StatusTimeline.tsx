@@ -49,7 +49,7 @@ export function StatusTimeline({ study, today = new Date() }: { study: Study; to
       <ol className="vtimeline">
         {past.map(item)}
         <li className="timeline-today" aria-label={`Today, ${todayText}`}>
-          <span className="vt-label">Today</span> <span className="vt-date">{todayText}</span>
+          <span className="vt-label">Today</span>
         </li>
         {future.map(item)}
       </ol>

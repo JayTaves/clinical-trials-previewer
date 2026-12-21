@@ -35,6 +35,12 @@ describe("PhaseTrack", () => {
     expect(filled(container)).toEqual(["EARLY_PHASE1"]);
   });
 
+  it("has no caption under the squares", () => {
+    const { container } = render(<PhaseTrack phase={rawFixture("NCT06590857").phase} />);
+    expect(container.querySelector("figcaption")).toBeNull();
+    expect(screen.getByRole("img", { name: "Phase 1/2 of 4" })).toBeInTheDocument();
+  });
+
   it('shows "Not phased" with no squares for NA', () => {
     const { container } = render(<PhaseTrack phase={rawFixture("NCT07853703").phase} />);
     expect(screen.getByText("Not phased")).toBeInTheDocument();
@@ -66,6 +72,14 @@ describe("StatusTimeline", () => {
     expect(items(container)).toEqual(["Started", "Primary completion", "Today", "Study completion"]);
   });
 
+  it("the today marker reads Today only, keeping the date for screen readers", () => {
+    const s = study({ start: { value: "2024-01", type: "ACTUAL", precision: "month" } });
+    const { container } = render(<StatusTimeline study={s} today={today} />);
+    const marker = container.querySelector(".timeline-today")!;
+    expect(marker.textContent).toBe("Today");
+    expect(marker.getAttribute("aria-label")).toMatch(/^Today, .*2026/);
+  });
+
   it("shows no Today marker without dates", () => {
     const { container } = render(<StatusTimeline study={study({})} today={today} />);
     expect(container.querySelector(".timeline-today")).toBeNull();
@@ -93,24 +107,28 @@ describe("SizeBuckets", () => {
     { label: "Large (60–166)", min: 60, max: 166, count: 293 },
     { label: "Very large (167+)", min: 167, max: null, count: 293 },
   ];
+  const visible = (el: HTMLElement) => {
+    const clone = el.cloneNode(true) as HTMLElement;
+    clone.querySelectorAll(".visually-hidden").forEach((n) => n.remove());
+    return clone.textContent ?? "";
+  };
 
-  it('highlights the study\'s bucket with "This study"', () => {
-    render(<SizeBuckets enrollment={{ count: 40, type: "ACTUAL", missing: null }} bucket="Medium (29–59)" buckets={buckets} />);
-    const current = screen.getAllByRole("listitem").filter((li) => li.getAttribute("aria-current") === "true");
-    expect(current).toHaveLength(1);
-    expect(current[0]).toHaveTextContent("Medium (29–59)");
-    expect(current[0]).toHaveTextContent("This study");
-    expect(screen.getByText(/40 participants/)).toBeInTheDocument();
+  it("heads the box with the count, one row per bucket, ranges only", () => {
+    const { container } = render(<SizeBuckets enrollment={{ count: 563, type: "ACTUAL", missing: null }} bucket="Very large (167+)" buckets={buckets} />);
+    expect(screen.getByRole("heading", { level: 3, name: "563 participants" })).toBeInTheDocument();
+    expect(screen.getByText("Actual")).toBeInTheDocument();
+    const rows = screen.getAllByRole("listitem");
+    expect(rows.map((li) => li.querySelectorAll("svg.meeple").length)).toEqual([1, 2, 3, 4]);
+    expect(visible(container)).toContain("0–28");
+    expect(visible(container)).toContain("167+");
+    expect(visible(container)).not.toMatch(/Small|Medium|Large/);
+    expect(rows[0]).toHaveTextContent("Small");
+    expect(rows[3]).toHaveAttribute("aria-current", "true");
   });
 
-  it("shows 1 to 4 meeples", () => {
-    render(<SizeBuckets enrollment={{ count: 40, type: "ACTUAL", missing: null }} bucket="Medium (29–59)" buckets={buckets} />);
-    expect(screen.getAllByRole("listitem").map((li) => li.querySelectorAll("svg.meeple").length)).toEqual([1, 2, 3, 4]);
-  });
-
-  it('with no enrollment shows "Size not stated" and no highlight', () => {
+  it('with no enrollment the heading reads "Size not stated" and no row is current', () => {
     render(<SizeBuckets enrollment={{ count: null, type: null, missing: "not_reported" }} bucket={null} buckets={buckets} />);
-    expect(screen.getByText("Size not stated")).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 3, name: "Size not stated" })).toBeInTheDocument();
     expect(screen.getAllByRole("listitem").some((li) => li.getAttribute("aria-current") === "true")).toBe(false);
   });
 });
@@ -304,7 +322,9 @@ describe("StudySidebar", () => {
     const link = screen.getByRole("link", { name: /SWOG Cancer Research Network/ });
     expect(link.getAttribute("href")).toContain("?sponsor=swog+cancer+research+network");
     expect(screen.getByText(`${p.sponsor_study_count} studies in this sample`)).toBeInTheDocument();
-    for (const h of ["Phase", "Timeline", "Size", "Who runs it", "Design"]) expect(screen.getByRole("heading", { name: h })).toBeInTheDocument();
+    for (const h of ["Phase", "Timeline", "Who runs it", "Design"]) expect(screen.getByRole("heading", { name: h })).toBeInTheDocument();
+    expect(screen.queryByRole("heading", { name: "Size" })).toBeNull();
+    expect(screen.getByRole("heading", { name: /participants$/ })).toBeInTheDocument();
   });
 
   it("renders for a live study", () => {

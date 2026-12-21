@@ -47,17 +47,19 @@ export function StudySidebar({ processed, buckets, today }: { processed: Process
       <Item title="Timeline" help={<p>Key dates from the registry, in order. Dashed parts are estimated dates; the Today marker shows what is past and what is still to come.</p>}>
         <StatusTimeline study={study} today={today} />
       </Item>
-      <Item
-        title="Size"
-        help={
-          <p>
-            Participants, compared with all small cell lung cancer studies on ClinicalTrials.gov, split into four
-            equal-sized groups. An estimated count is the sponsor's target, not who has joined.
-          </p>
-        }
-      >
-        <SizeBuckets enrollment={study.enrollment} bucket={processed.enrollment_bucket} buckets={buckets} />
-      </Item>
+      <section className="sidebar-item" aria-label="Size">
+        <SizeBuckets
+          enrollment={study.enrollment}
+          bucket={processed.enrollment_bucket}
+          buckets={buckets}
+          help={
+            <p>
+              Participants, compared with all small cell lung cancer studies on ClinicalTrials.gov, split into four
+              equal-sized groups. An estimated count is the sponsor's target, not who has joined.
+            </p>
+          }
+        />
+      </section>
       <Item title="Who runs it" help={<p>The lead sponsor is responsible for the study. Collaborators help fund or run it.</p>}>
         {sponsor && key && processed.sponsor_study_count > 1 ? (
           <p>
