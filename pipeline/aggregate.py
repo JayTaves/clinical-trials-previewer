@@ -89,7 +89,7 @@ def related(
     top_n: int = 10,
     tag_labels: dict[str, str] | None = None,
 ) -> list[Related]:
-    """Up to ``top_n`` links per relation, with a plain-language reason for each."""
+    """Up to ``top_n`` links per relation (per term, for shared terms), each with a plain-language reason."""
     tag_labels = tag_labels or {}
     others = [s for s in studies if s.nct_id != me.nct_id]
     order = {"further_along": 0, "earlier_stage": 1, "other": 2}
@@ -101,19 +101,12 @@ def related(
         same.sort(key=lambda s: (order[direction(me, s)], s.nct_id))
         links += [_link(me, s, "same_sponsor", f"Same lead sponsor: {me.lead_sponsor.name}") for s in same[:top_n]]
 
-    my_keys = term_keys(me, tags.get(me.nct_id, []))
-    other_keys = {s.nct_id: set(term_keys(s, tags.get(s.nct_id, []))) for s in others}
-    frequency = collections.Counter(k for keys in other_keys.values() for k in keys)
-    candidates = []
-    for s in others:
-        shared = [k for k in my_keys if k in other_keys[s.nct_id]]
-        if shared:
-            rarest = min(shared, key=lambda k: (frequency[k], k))  # the most specific thing they share
-            candidates.append((len(shared), -frequency[rarest], s, rarest))
-    candidates.sort(key=lambda c: (-c[0], -c[1], order[direction(me, c[2])], c[2].nct_id))
-    for _, _, s, key in candidates[:top_n]:
+    # Per term: up to top_n other studies that share it, so each term chip on the page can list them.
+    for key in term_keys(me, tags.get(me.nct_id, [])):
+        sharing = [s for s in others if key in term_keys(s, tags.get(s.nct_id, []))]
+        sharing.sort(key=lambda s: (order[direction(me, s)], s.nct_id))
         label = _term_label(me, key, tag_labels)
-        links.append(_link(me, s, "shared_term", f"Both involve {label}", term=key))
+        links += [_link(me, s, "shared_term", f"Both involve {label}", term=key) for s in sharing[:top_n]]
 
     if me.nct_id in criteria:
         scored = []
