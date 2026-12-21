@@ -1,0 +1,219 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D044882",
+          "term": "Glucose Metabolism Disorders"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D003920",
+          "term": "Diabetes Mellitus"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants received approximately 20 pounds of fresh fruits and vegetables every two weeks for 12 weeks (six deliveries) plus AI-enabled SMS support addressing healthy eating, produce use and preparation, meal planning, shopping and budgeting, behavioral goal setting, and community resources.",
+          "interventionNames": [
+            "Behavioral: AI-Enabled Nutrition Support",
+            "Other: Fresh produce"
+          ],
+          "label": "Fresh Produce + AI-Enabled SMS Support",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants received approximately 20 pounds of fresh fruits and vegetables every two weeks for 12 weeks (six deliveries) plus printed recipes and educational materials addressing healthy eating, produce use and preparation, meal planning, shopping and budgeting, goal setting, and community resources.",
+          "interventionNames": [
+            "Behavioral: Printed Nutrition Support",
+            "Other: Fresh produce"
+          ],
+          "label": "Fresh Produce and Printed Nutrition Support",
+          "type": "OTHER"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Fresh Produce + AI-Enabled SMS Support"
+          ],
+          "description": "Participants received AI-enabled SMS support addressing healthy eating, produce use and preparation, meal planning, shopping and budgeting, behavioral goal setting, and community resources. The SMS support was designed to provide ongoing, accessible nutrition and diabetes self-management support throughout the intervention period.",
+          "name": "AI-Enabled Nutrition Support",
+          "type": "BEHAVIORAL"
+        },
+        {
+          "armGroupLabels": [
+            "Fresh Produce and Printed Nutrition Support"
+          ],
+          "description": "Participants received printed recipes and educational materials addressing healthy eating, produce use and preparation, meal planning, shopping and budgeting, goal setting, and community resources.",
+          "name": "Printed Nutrition Support",
+          "type": "BEHAVIORAL"
+        },
+        {
+          "armGroupLabels": [
+            "Fresh Produce + AI-Enabled SMS Support",
+            "Fresh Produce and Printed Nutrition Support"
+          ],
+          "description": "Approximately 20 pounds of fresh fruits and vegetables delivered every two weeks for 12 weeks, for a total of six deliveries.",
+          "name": "Fresh produce",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Diabete Mellitus"
+      ],
+      "keywords": [
+        "Rural Appalachia",
+        "Food as Medicine",
+        "Fresh Produce",
+        "Nutrition Support",
+        "Artificial Intelligence",
+        "Text Messaging",
+        "SMS",
+        "Diabetes Self-Management",
+        "Healthy Eating",
+        "Rural Health"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Oneida",
+          "country": "United States",
+          "facility": "Mountain People Health Council",
+          "geoPoint": {
+            "lat": 36.49813,
+            "lon": -84.51272
+          },
+          "state": "Tennessee",
+          "zip": "37741"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This pilot study evaluated a 12-week program for adults with type 2 diabetes and food insecurity living in rural Tennessee. Participants were randomly assigned to one of two groups. The program provided fresh fruits and vegetables delivered to participants' homes and nutrition support through text messages. The text messages provided information and support related to healthy eating, using and preparing fresh produce, meal planning, goal setting, and community resources. The study examined whether the program was feasible and acceptable to participants and explored changes in diabetes management, food security, eating behaviors, and health outcomes.",
+      "detailedDescription": "This pilot randomized controlled trial evaluated the feasibility, acceptability, and preliminary effects of an intervention integrating home-delivered fresh produce with AI-enabled SMS support among adults with type 2 diabetes, food insecurity, and elevated HbA1c living in rural Appalachia.\n\nParticipants were randomized to an intervention or waitlist control group. The intervention group received approximately 20 pounds of fresh fruits and vegetables every two weeks for 12 weeks, along with AI-enabled SMS support addressing healthy eating, produce use and preparation, meal planning, shopping and budgeting, behavioral goal setting, and community resources. The waitlist control group received the fresh-produce intervention after the initial study period.\n\nThe study assessed implementation outcomes, participant engagement, food security, dietary and diabetes self-management outcomes, psychosocial outcomes, and HbA1c."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "SUPPORTIVE_CARE"
+      },
+      "enrollmentInfo": {
+        "count": 40,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age 18 years or older\n* Diagnosis of type 2 diabetes for at least 6 months\n* HbA1c ≥9%\n* Food insecurity based on the 2-item Hunger Vital Sign\n* Residence in Scott County, Tennessee\n* Access to SMS text messaging or voice communication\n* Ability to use the study technology independently\n* Ability to provide informed consent in English\n\nExclusion Criteria:\n\n* Type 1 diabetes\n* End-stage renal disease or receipt of dialysis\n* Medical or other conditions that would prevent study participation\n* Clinical circumstances that could interfere with the intervention or outcome assessment",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "START",
+      "briefTitle": "A Study of Fresh Produce and AI-Enabled Nutrition Support in Adults With Diabetes in Rural Appalachia",
+      "nctId": "NCT07853703",
+      "officialTitle": "The START Project: A Study of Fresh Produce Delivery and Artificial Intelligence-Enabled Nutrition Support for Food-Insecure Adults With Diabetes in Rural Appalachia",
+      "orgStudyIdInfo": {
+        "id": "IRB #UTK-25-09091-XP"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "The University of Tennessee, Knoxville"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "description": "Individual participant data will not be publicly shared because the study involves a small, geographically specific rural population and sensitive health and social information, which may increase the risk of participant re-identification.",
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Feasibility of delivering the fresh-produce and AI-enabled SMS intervention, assessed using the Feasibility of Intervention Measure (FIM). Higher scores indicate greater perceived feasibility.",
+          "measure": "Intervention Feasibility",
+          "timeFrame": "12 weeks"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "The University of Tennessee, Knoxville"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2026-09-24",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-14",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-12",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2026-09-24",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2025-07-15",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-09",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-02",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-09-18",
+      "studyFirstSubmitQcDate": "2026-09-29"
+    }
+  }
+}
