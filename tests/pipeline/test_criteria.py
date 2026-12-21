@@ -6,7 +6,10 @@ from pipeline.criteria import clean_text, split_criteria
 
 FIXTURES = Path(__file__).resolve().parents[1] / "fixtures" / "normalized"
 MARKER = re.compile(r"^(\*|-|•|\d+[.)])$")
-HEADER = re.compile(r"^\W*(key\s+|main\s+|major\s+)?(inclusion|exclusion)\s+criteria\W*$", re.IGNORECASE)
+# A bare header is only header words; those (and a bare "Inclusion Criteria:" prefix before inline text) may be dropped.
+BARE_HEADER = r"\W*(the\s+)?((key|main|major|general)\s+)?(inclusion|exclusion)(\s+criteria)?\W*"
+HEADER = re.compile(rf"^{BARE_HEADER}$", re.IGNORECASE)
+HEADER_PREFIX = re.compile(rf"^{BARE_HEADER[:-3]}\s*:\s*(?=\S)", re.IGNORECASE)
 
 
 def _criteria(nct):
@@ -19,6 +22,7 @@ def _content_words(text):
     for line in clean_text(text).splitlines():
         if HEADER.match(line.strip()):
             continue
+        line = HEADER_PREFIX.sub("", line.strip())
         words += [w for w in line.split() if not MARKER.match(w)]
     return words
 
@@ -75,3 +79,45 @@ def test_clean_text_normalises_unicode_but_keeps_comparators():
     assert clean_text("HbA1c\u00a0≥ 9 %") == "HbA1c ≥ 9 %"
     assert clean_text("≤ 5 \u00b5g") == "≤ 5 \u03bcg"
     assert clean_text("a  \t b\r\nc  ") == "a b\nc"
+
+
+def test_header_variants():
+    text = "\n".join([
+        "The inclusion criteria:",
+        "* Adults",
+        "Exclusion",
+        "* Pregnancy",
+        "Inclusion Criteria at the time of initial registration:",
+        "* Untreated SCLC",
+        "INCLUSION CRITERIA: - Phase I",
+        "* ECOG 0-1",
+        "Exclusion Criteria (THERABREAST D1)",
+        "* Prior PD-1 therapy",
+        "Inclusion: Age 18 or over",
+    ])
+    got = [(l.section, l.text) for l in split_criteria(text)]
+    assert got == [
+        ("inclusion", "Adults"),
+        ("exclusion", "Pregnancy"),
+        ("inclusion", "Inclusion Criteria at the time of initial registration:"),  # qualifier kept as context
+        ("inclusion", "Untreated SCLC"),
+        ("inclusion", "- Phase I"),
+        ("inclusion", "ECOG 0-1"),
+        ("exclusion", "Exclusion Criteria (THERABREAST D1)"),
+        ("exclusion", "Prior PD-1 therapy"),
+        ("inclusion", "Age 18 or over"),
+    ]
+
+
+def test_bullets_and_prose_are_not_headers():
+    lines = split_criteria("Inclusion Criteria:\n* Inclusion in a prior trial is allowed\nExclusion of patients with brain metastases is at investigator discretion")
+    assert [(l.section, l.text) for l in lines] == [
+        ("inclusion", "Inclusion in a prior trial is allowed"),
+        ("inclusion", "Exclusion of patients with brain metastases is at investigator discretion"),
+    ]
+
+
+def test_old_nci_format_stays_unsectioned():
+    lines = split_criteria("DISEASE CHARACTERISTICS: Histologically proven SCLC\nPATIENT CHARACTERISTICS: Age: 18 and over")
+    assert {l.section for l in lines} == {"unsectioned"}
+    assert len(lines) == 2

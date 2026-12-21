@@ -15,10 +15,32 @@ from pydantic import BaseModel
 Section = Literal["inclusion", "exclusion", "unsectioned"]
 
 _HEADER = re.compile(
-    r"^[*_\s]*(?:(?:key|main|major|general)\s+)?(inclusion|exclusion)\s+criteria[*_\s]*:?[*_\s]*$",
+    r"^(?:\*\*|__)?\s*(?:the\s+)?(?:(?:key|main|major|general)\s+)?(?P<kind>inclusion|exclusion)(?:\s+criteria)?\b(?P<rest>.*)$",
     re.IGNORECASE,
 )
 _MARKER = re.compile(r"^(\s*)(?:[*\-•]|\d+[.)])\s+")
+_BARE_REST = re.compile(r"[*_:\s]*")                    # "Inclusion Criteria:", "**Exclusion**"
+_INLINE_REST = re.compile(r"\s*:\s*(?P<inline>.*\S)")  # "Inclusion: Age 18 or over"
+_QUALIFIED_REST = re.compile(                            # "(THERABREAST D1)", "at the time of registration:"
+    r"\s*\([^)]*\)[*_:\s]*|\s+(?:at|for|in|during)\b[^:]{0,80}:[*_\s]*", re.IGNORECASE
+)
+
+
+def _header(line: str) -> tuple[Section, str | None] | None:
+    """If ``line`` (not a bullet) is a section header, return its section and any text to keep as a line."""
+    match = _HEADER.match(line)
+    if not match:
+        return None
+    kind: Section = match.group("kind").lower()  # type: ignore[assignment]
+    rest = match.group("rest")
+    if _BARE_REST.fullmatch(rest):
+        return kind, None
+    if _QUALIFIED_REST.fullmatch(rest):
+        return kind, line  # keep the qualifier as context, e.g. "Inclusion Criteria for Part B:"
+    inline = _INLINE_REST.fullmatch(rest)
+    if inline:
+        return kind, inline.group("inline")
+    return None  # prose that merely starts with the word, e.g. "Exclusion of patients with ..."
 
 
 class CriterionLine(BaseModel):
@@ -50,13 +72,15 @@ def split_criteria(text: str | None) -> list[CriterionLine]:
     for raw in raw_lines:
         if not raw.strip():
             continue
-        header = _HEADER.match(raw.strip())
+        marker = _MARKER.match(raw)
+        header = None if marker else _header(clean_text(raw))
         if header:
-            section = header.group(1).lower()  # type: ignore[assignment]
+            section, keep = header
             stack.clear()
+            if keep:
+                lines.append(CriterionLine(section=section, index=len(lines), text=clean_text(keep)))
             continue
 
-        marker = _MARKER.match(raw)
         indent = len(marker.group(1).expandtabs(4)) if marker else 0
         body = raw[marker.end():] if marker else raw
         body = clean_text(body)

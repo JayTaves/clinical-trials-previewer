@@ -55,3 +55,13 @@ def test_strip_contacts_does_not_mutate_input():
     raw = _raw_with_contacts()
     strip_contacts(raw)
     assert raw["protocolSection"]["contactsLocationsModule"]["centralContacts"]
+
+
+def test_strip_contacts_redacts_emails_in_free_text():
+    raw = _raw_with_contacts()
+    raw["protocolSection"]["ipdSharingStatementModule"] = {"description": "Requests to data.office@example.org within 6 months."}
+    raw["protocolSection"]["referencesModule"] = {"references": [{"citation": "Smith J. Contact: j.smith@uni.example.ac.uk"}]}
+    cleaned = strip_contacts(raw)
+    text = json.dumps(cleaned)
+    assert "@" not in text
+    assert "Requests to [email removed] within 6 months." == cleaned["protocolSection"]["ipdSharingStatementModule"]["description"]
