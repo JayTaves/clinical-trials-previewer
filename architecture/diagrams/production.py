@@ -17,7 +17,7 @@ from diagrams.aws.network import CloudFront, Route53
 from diagrams.aws.security import WAF
 from diagrams.aws.storage import S3
 from diagrams.onprem.network import Internet
-from diagrams.onprem.vcs import Github
+from diagrams.onprem.vcs import Git
 
 OUT = Path(__file__).resolve().parents[1] / "production"
 
@@ -68,7 +68,7 @@ def build(show: bool = False) -> None:
         with Cluster("Review (people)", graph_attr=CLUSTER):
             review = S3("review reports")
             reviewer = User("Reviewer")
-            repo = Github("GitHub\ncode + config")
+            repo = Git("Git repo (GitHub today)\ncode + config")
             pipeline = Codepipeline("CodePipeline")
 
         with Cluster("3-5 Build, check, publish", graph_attr=CLUSTER):

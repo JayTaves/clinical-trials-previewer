@@ -40,7 +40,7 @@ flowchart LR
   PUB -->|current.json| SITE
   PUB -->|invalidate| CF
   SFN -.-> DLQ
-  REV --> RV[Reviewer] -->|PR| GH[GitHub repo]
+  REV --> RV[Reviewer] -->|PR| GH[Git repo<br/>GitHub today]
   GH --> CP[CodePipeline] --> SITE
   CP -.->|targeted re-run| SFN
   USER[Reader] --> R53
