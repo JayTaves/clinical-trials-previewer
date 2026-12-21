@@ -1,32 +1,27 @@
 {
-  "cost_usd": 0.049776,
+  "cost_usd": 0.0,
   "errors": [],
   "flags": [
-    "3 fit issue(s) reported"
+    "2 fit issue(s) reported"
   ],
-  "input_hash": "b0d5c10a1e92c2639641bd6755b8194ec286f0bc904c3bd1e45c02423b63138e",
+  "input_hash": "c0f36ffd8b530ccfc141602b62513d64540cc8b0680dbdc95bd1dade9d455a85",
   "output": {
     "fit_issues": [
       {
         "issue": "missing_info",
-        "item": "drug: Chemotherapy",
-        "note": "The chemotherapy regimen is not named, so platinum_etoposide cannot be confirmed although it is likely."
+        "item": "PF-08634404 is designed to target two pathways involved in cancer growth and survival.",
+        "note": "The record does not name the two pathways PF-08634404 targets, so no drug-class tag was assigned for it."
       },
       {
         "issue": "missing_info",
-        "item": "PF-08634404 is designed to target two pathways involved in cancer growth and survival.",
-        "note": "The targets of PF-08634404 are not stated, so its drug class tags (e.g., checkpoint or anti-angiogenic) cannot be assigned from the record."
-      },
-      {
-        "issue": "ambiguous",
-        "item": "The results will help determine the recommended dose and treatment regimen for future study.",
-        "note": "Phase 2 includes dose selection but is not clearly a dose-escalation or first-in-human study."
+        "item": "drug: Chemotherapy",
+        "note": "The chemotherapy backbone is not named, so platinum_etoposide was not assigned."
       }
     ],
     "proposals": [],
     "tags": [
       {
-        "evidence_text": "Histologically or cytologically confirmed extensive-stage small cell lung cancer (ES-SCLC).",
+        "evidence_text": "EXTENSIVE STAGE SMALL CELL LUNG CANCER",
         "tag_id": "extensive_stage"
       },
       {
@@ -34,19 +29,11 @@
         "tag_id": "first_line"
       },
       {
-        "evidence_text": "Participants with adequately treated and stable brain metastases, or certain untreated asymptomatic brain metastases, may be eligible.",
-        "tag_id": "brain_metastases"
-      },
-      {
-        "evidence_text": "drug: Tarlatamab",
+        "evidence_text": "PF-08634404 plus tarlatamab",
         "tag_id": "t_cell_engager"
       },
       {
-        "evidence_text": "tarlatamab, an approved immunotherapy that helps the body's immune system recognize and attack small cell lung cancer cells",
-        "tag_id": "dll3"
-      },
-      {
-        "evidence_text": "atezolizumab plus chemotherapy",
+        "evidence_text": "an approved treatment regimen consisting of atezolizumab plus chemotherapy",
         "tag_id": "checkpoint_inhibitor"
       },
       {
@@ -54,25 +41,33 @@
         "tag_id": "combination_regimen"
       },
       {
-        "evidence_text": "Conditions: Small Cell Lung Cancer (SCLC)",
+        "evidence_text": "allocation: RANDOMIZED",
+        "tag_id": "randomized_controlled"
+      },
+      {
+        "evidence_text": "The results will help determine the recommended dose and treatment regimen for future study.",
+        "tag_id": "first_in_human"
+      },
+      {
+        "evidence_text": "Histologically or cytologically confirmed extensive-stage small cell lung cancer (ES-SCLC).",
         "tag_id": "sclc_focused"
       },
       {
-        "evidence_text": "allocation: RANDOMIZED",
-        "tag_id": "randomized_controlled"
+        "evidence_text": "Participants with adequately treated and stable brain metastases, or certain untreated asymptomatic brain metastases, may be eligible.",
+        "tag_id": "brain_metastases"
       }
     ]
   },
   "provenance": {
-    "generated_at": "2026-12-21T19:03:57+00:00",
-    "input_hash": "b0d5c10a1e92c2639641bd6755b8194ec286f0bc904c3bd1e45c02423b63138e",
-    "model": "claude-opus-5-5",
-    "prompt_version": "tagging_v1+taxonomy1",
+    "generated_at": "2026-12-21T22:35:55+00:00",
+    "input_hash": "c0f36ffd8b530ccfc141602b62513d64540cc8b0680dbdc95bd1dade9d455a85",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
     "validation_status": "flagged"
   },
   "repairs": 0,
   "usage": {
-    "input_tokens": 6989,
-    "output_tokens": 1091
+    "input_tokens": 0,
+    "output_tokens": 0
   }
 }

@@ -328,6 +328,15 @@ describe("TopicsTable", () => {
     expect(kw).toHaveTextContent("Keyword listed by the sponsor");
   });
 
+  it("says a tag implied by a listed treatment follows from it, without the AI label", () => {
+    const { container } = withRouter(<TopicsTable terms={[
+      term({ key: "tag:dll3", label: "DLL3 target", kind: "tag", sources: ["treatment"], evidence: "Tarlatamab" }),
+    ]} />);
+    const [row] = rows(container);
+    expect(row).toHaveTextContent("From the listed treatment “Tarlatamab”");
+    expect(row).not.toHaveTextContent("AI tag");
+  });
+
   it("lists every source of a merged row", () => {
     const { container } = withRouter(<TopicsTable terms={[term({ sources: ["mesh", "keyword"] })]} />);
     expect(rows(container)[0]).toHaveTextContent(/Registry MeSH term.*Keyword listed by the sponsor/);

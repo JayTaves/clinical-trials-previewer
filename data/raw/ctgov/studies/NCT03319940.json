@@ -1,0 +1,789 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D011041",
+          "term": "Poisoning"
+        },
+        {
+          "id": "D064419",
+          "term": "Chemically-Induced Disorders"
+        },
+        {
+          "id": "D014947",
+          "term": "Wounds and Injuries"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D001733",
+          "term": "Bites and Stings"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C582435",
+          "term": "pembrolizumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Tarlatamab monotherapy",
+          "interventionNames": [
+            "Drug: Tarlatamab"
+          ],
+          "label": "Part A",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Tarlatamab with Pembrolizumab",
+          "interventionNames": [
+            "Drug: Tarlatamab",
+            "Drug: Pembrolizumab"
+          ],
+          "label": "Part C",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Tarlatamab with additional CRS mitigation strategies",
+          "interventionNames": [
+            "Drug: Tarlatamab",
+            "Drug: CRS Mitigation Strategies"
+          ],
+          "label": "Part D",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Tarlatamab administration with 24-hour monitoring",
+          "interventionNames": [
+            "Drug: Tarlatamab"
+          ],
+          "label": "Part E",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Tarlatamab administered in outpatient infusion centers with 8-hour monitoring\n\nOptional wearable digital device substudy (US sites only)",
+          "interventionNames": [
+            "Drug: Tarlatamab"
+          ],
+          "label": "Part F",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Tarlatamab additional dosing schedule\n\nOptional wearable digital device substudy (US sites only)",
+          "interventionNames": [
+            "Drug: Tarlatamab"
+          ],
+          "label": "Part G",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Part A",
+            "Part C",
+            "Part D",
+            "Part E",
+            "Part F",
+            "Part G"
+          ],
+          "description": "Tarlatamab is a Half-Life Extended (HLE) Bispecific T cell engager (BiTE®) targeting delta-like protein 3 (DLL3)",
+          "name": "Tarlatamab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Part C"
+          ],
+          "description": "Pembrolizumab is a potent humanized IgG4 monoclonal antibody (mAb) with high specificity of binding to the PD-1 receptor, thus inhibiting its interaction with PD-L1 and PD-L2",
+          "name": "Pembrolizumab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Part D"
+          ],
+          "description": "Participants will be treated with one of the CRS mitigation strategies.",
+          "name": "CRS Mitigation Strategies",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Carcinoma"
+      ],
+      "keywords": [
+        "Half-Life Extended (HLE) Bispecific T cell engager (BiTE®)",
+        "Delta-like protein 3 (DLL3)",
+        "Tarlatamab",
+        "Oncology",
+        "Immunology"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Duarte",
+          "country": "United States",
+          "facility": "City of Hope National Medical Center",
+          "geoPoint": {
+            "lat": 34.13945,
+            "lon": -117.97729
+          },
+          "state": "California",
+          "zip": "91010"
+        },
+        {
+          "city": "New Haven",
+          "country": "United States",
+          "facility": "Yale New Haven Hospital",
+          "geoPoint": {
+            "lat": 41.30815,
+            "lon": -72.92816
+          },
+          "state": "Connecticut",
+          "zip": "06510"
+        },
+        {
+          "city": "Tampa",
+          "country": "United States",
+          "facility": "Moffitt Cancer Center",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          },
+          "state": "Florida",
+          "zip": "33612"
+        },
+        {
+          "city": "Atlanta",
+          "country": "United States",
+          "facility": "Winship Cancer Institute",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          },
+          "state": "Georgia",
+          "zip": "30322"
+        },
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "University of Chicago",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "zip": "60637"
+        },
+        {
+          "city": "New Orleans",
+          "country": "United States",
+          "facility": "Ochsner Clinic Foundation",
+          "geoPoint": {
+            "lat": 29.95465,
+            "lon": -90.07507
+          },
+          "state": "Louisiana",
+          "zip": "70121"
+        },
+        {
+          "city": "Baltimore",
+          "country": "United States",
+          "facility": "John Hopkins Sidney Kimmel Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          },
+          "state": "Maryland",
+          "zip": "21287"
+        },
+        {
+          "city": "Detroit",
+          "country": "United States",
+          "facility": "Henry Ford Health System",
+          "geoPoint": {
+            "lat": 42.33143,
+            "lon": -83.04575
+          },
+          "state": "Michigan",
+          "zip": "48202"
+        },
+        {
+          "city": "St Louis",
+          "country": "United States",
+          "facility": "Washington University",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          },
+          "state": "Missouri",
+          "zip": "63110-1093"
+        },
+        {
+          "city": "New York",
+          "country": "United States",
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          },
+          "state": "New York",
+          "zip": "10021"
+        },
+        {
+          "city": "Cleveland",
+          "country": "United States",
+          "facility": "University Hospitals Cleveland Medical Center",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          },
+          "state": "Ohio",
+          "zip": "44106"
+        },
+        {
+          "city": "Columbus",
+          "country": "United States",
+          "facility": "The Ohio State University Wexner Medical Center - Thoracic Oncology Clinic",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          },
+          "state": "Ohio",
+          "zip": "43210"
+        },
+        {
+          "city": "Philadelphia",
+          "country": "United States",
+          "facility": "Fox Chase Cancer Center",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          },
+          "state": "Pennsylvania",
+          "zip": "19111"
+        },
+        {
+          "city": "Pittsburgh",
+          "country": "United States",
+          "facility": "University of Pittsburgh Medical Center Cancer Pavillion",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          },
+          "state": "Pennsylvania",
+          "zip": "15232"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Sarah Cannon Research Institute",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37203"
+        },
+        {
+          "city": "Camperdown",
+          "country": "Australia",
+          "facility": "Chris OBrien Lifehouse",
+          "geoPoint": {
+            "lat": -33.88965,
+            "lon": 151.17642
+          },
+          "state": "New South Wales",
+          "zip": "2050"
+        },
+        {
+          "city": "Graz",
+          "country": "Austria",
+          "facility": "Medizinische Universitaet Graz",
+          "geoPoint": {
+            "lat": 47.06733,
+            "lon": 15.44197
+          },
+          "zip": "8036"
+        },
+        {
+          "city": "Salzburg",
+          "country": "Austria",
+          "facility": "Landeskrankenhaus Salzburg",
+          "geoPoint": {
+            "lat": 47.79941,
+            "lon": 13.04399
+          },
+          "zip": "5020"
+        },
+        {
+          "city": "Villejuif",
+          "country": "France",
+          "facility": "Gustave Roussy",
+          "geoPoint": {
+            "lat": 48.7939,
+            "lon": 2.35992
+          },
+          "zip": "94805"
+        },
+        {
+          "city": "Würzburg",
+          "country": "Germany",
+          "facility": "Universitaetsklinikum Wuerzburg",
+          "geoPoint": {
+            "lat": 49.79391,
+            "lon": 9.95121
+          },
+          "zip": "97078"
+        },
+        {
+          "city": "Shatin, New Territories",
+          "country": "Hong Kong",
+          "facility": "Prince of Wales Hospital"
+        },
+        {
+          "city": "Kashiwa-shi",
+          "country": "Japan",
+          "facility": "National Cancer Center Hospital East",
+          "state": "Chiba",
+          "zip": "277-8577"
+        },
+        {
+          "city": "Chuo-ku",
+          "country": "Japan",
+          "facility": "National Cancer Center Hospital",
+          "state": "Tokyo",
+          "zip": "104-0045"
+        },
+        {
+          "city": "Wakayama",
+          "country": "Japan",
+          "facility": "Wakayama Medical University Hospital",
+          "geoPoint": {
+            "lat": 34.23333,
+            "lon": 135.16667
+          },
+          "state": "Wakayama",
+          "zip": "641-8510"
+        },
+        {
+          "city": "Amsterdam",
+          "country": "Netherlands",
+          "facility": "Nederlands Kanker Instituut Antoni van Leeuwenhoekziekenhuis",
+          "geoPoint": {
+            "lat": 52.37403,
+            "lon": 4.88969
+          },
+          "zip": "1066 CX"
+        },
+        {
+          "city": "Maastricht",
+          "country": "Netherlands",
+          "facility": "Maastricht Universitair Medisch Centrum",
+          "geoPoint": {
+            "lat": 50.84833,
+            "lon": 5.68889
+          },
+          "zip": "6229 HX"
+        },
+        {
+          "city": "Józefów",
+          "country": "Poland",
+          "facility": "Biokinetica SA",
+          "geoPoint": {
+            "lat": 52.13707,
+            "lon": 21.23589
+          },
+          "zip": "05-410"
+        },
+        {
+          "city": "Otwock",
+          "country": "Poland",
+          "facility": "Europejskie Centrum Zdrowia Otwock Szpital imienia Fryderyka Chopina",
+          "geoPoint": {
+            "lat": 52.10577,
+            "lon": 21.26129
+          },
+          "zip": "05-400"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital Universitari Vall d Hebron",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "state": "Catalonia",
+          "zip": "08035"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital Clinic i Provincial de Barcelona",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "state": "Catalonia",
+          "zip": "08036"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario Ramon y Cajal",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28034"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario 12 de Octubre",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28041"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario La Paz",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28046"
+        },
+        {
+          "city": "Lausanne",
+          "country": "Switzerland",
+          "facility": "Centre Hospitalier Universitaire Vaudois",
+          "geoPoint": {
+            "lat": 46.516,
+            "lon": 6.63282
+          },
+          "zip": "1011"
+        },
+        {
+          "city": "Sankt Gallen",
+          "country": "Switzerland",
+          "facility": "Kantonsspital St Gallen",
+          "geoPoint": {
+            "lat": 47.42391,
+            "lon": 9.37477
+          },
+          "zip": "9007"
+        },
+        {
+          "city": "Kaohsiung City",
+          "country": "Taiwan",
+          "facility": "Kaohsiung Medical University Chung-Ho Memorial Hospital",
+          "geoPoint": {
+            "lat": 22.61626,
+            "lon": 120.31333
+          },
+          "zip": "80756"
+        },
+        {
+          "city": "Taipei",
+          "country": "Taiwan",
+          "facility": "Tri-Service General Hospital",
+          "geoPoint": {
+            "lat": 25.05306,
+            "lon": 121.52639
+          },
+          "zip": "11490"
+        },
+        {
+          "city": "Taoyuan",
+          "country": "Taiwan",
+          "facility": "Linkou Chang Gung Memorial Hospital of Chang Gung Medical Foundation",
+          "geoPoint": {
+            "lat": 24.99368,
+            "lon": 121.29696
+          },
+          "zip": "33305"
+        },
+        {
+          "city": "Manchester",
+          "country": "United Kingdom",
+          "facility": "Christie Hospital",
+          "geoPoint": {
+            "lat": 53.48095,
+            "lon": -2.23743
+          },
+          "zip": "M20 4BX"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "A study to assess the safety, tolerability, and PK of tarlatamab in participants with SCLC",
+      "detailedDescription": "This is an open-label, ascending, multiple doses, phase 1 study evaluating tarlatamab monotherapy, in combination with anti-PD1 therapy and with additional cytokine release syndrome (CRS) mitigation strategies. Tarlatamab will be administered as a short term intravenous (IV) infusion in participants with SCLC. Tarlatamab is a Half-Life Extended (HLE) Bispecific T cell engager (BiTE®) targeting delta-like protein 3 (DLL3)"
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "This is an open-label, ascending, multiple doses, phase 1 study evaluating tarlatamab monotherapy, in combination with anti-PD1 therapy and with additional CRS mitigation strategies in participants with SCLC. The dose exploration phases of the study will estimate the maximum tolerated dose (MTD) or Recommended Phase 2 Dose (RP2D) of tarlatamab either as monotherapy or in combination with pembrolizumab. This will be followed by dose expansion phase to confirm RP2D and to obtain further safety and efficacy data.",
+        "maskingInfo": {
+          "masking": "NONE",
+          "maskingDescription": "The patient, investigator, investigative staff, medical monitor and care provider will not be masked for the study."
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 269,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Participant has provided informed consent prior to initiation of any study-specific activities/procedures\n* Age greater than or equal to 18 years old at the time of signing the informed consent\n* Histologically or cytologically confirmed SCLC. For parts A, C, D, E, F, and G: relapsed/refractory small cell lung cancer (R/R SCLC) who progressed or recurred following platinum-based regimen\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0-2\n* Participants with treated brain metastases are eligible provided they meet defined criteria\n* Adequate organ function as defined in protocol\n\nExclusion Criteria:\n\n* History of other malignancy within the past 2 years prior to first dose of tarlatamab with exceptions\n* Major surgery within 28 days of first dose tarlatamab\n* Untreated (includes new lesions or progression in previously treated lesions) or symptomatic brain metastases and leptomeningeal disease (regardless of symptomatic or not).\n* Prior anti-cancer therapy: at least 28 days must have elapsed between any prior anti-cancer therapy and first dose of tarlatamab with the following exceptions: participants who received conventional chemotherapy are eligible if at least 14 days have elapsed and if all treatment-related toxicity has been resolved to Grade less than or equal to 1; and prior palliative radiotherapy must have been completed at least 7 days before the first dose of tarlatamab\n* Participants who experienced severe, life-threatening or recurrent (Grade 2 or higher) immune-mediated AEs or infusion-related reactions including those that lead to permanent discontinuation while on treatment with immune-oncology agents\n* Has evidence of interstitial lung disease or active, non-infectious pneumonitis\n* Has a diagnosis of immunodeficiency or is receiving systemic steroid therapy or any other form of immunosuppressive therapy within 7 days prior to the first dose of tarlatamab\n* Part C only: history of solid organ transplantation or active autoimmune disease that has required systemic treatment within the past 2 years\n* Participant with symptoms and/or clinical signs and/or radiographic signs that indicate an acute and/or uncontrolled active systemic infection within 7 days prior to the first dose of investigational product administration",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Study Evaluating Safety, Tolerability and Pharmacokinetics (PK) of Tarlatamab in Adults With Small Cell Lung Cancer (SCLC)",
+      "nctId": "NCT03319940",
+      "officialTitle": "A Phase 1 Study Evaluating the Safety, Tolerability and Pharmacokinetics of Tarlatamab in Subjects With Small Cell Lung Cancer (DeLLphi-300)",
+      "orgStudyIdInfo": {
+        "id": "20160323"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Amgen"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "accessCriteria": "Qualified researchers may submit a request containing the research objectives, the Amgen product(s) and Amgen study/studies in scope, endpoints/outcomes of interest, statistical analysis plan, data requirements, publication plan, and qualifications of the researcher(s). In general, Amgen does not grant external requests for individual patient data for the purpose of re-evaluating safety and efficacy issues already addressed in the product labelling. Requests are reviewed by a committee of internal advisors. If not approved, a Data Sharing Independent Review Panel will arbitrate and make the final decision. Upon approval, information necessary to address the research question will be provided under the terms of a data sharing agreement. This may include anonymized individual patient data and/or available supporting documents, containing fragments of analysis code where provided in analysis specifications. Further details are available at the URL below.",
+      "description": "De-identified individual patient data for variables necessary to address the specific research question in an approved data sharing request.",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP",
+        "ICF",
+        "CSR"
+      ],
+      "ipdSharing": "YES",
+      "timeFrame": "Data sharing requests relating to this study will be considered beginning 18 months after the study has ended and either 1) the product and indication have been granted marketing authorization in both the US and Europe or 2) clinical development for the product and/or indication discontinues and the data will not be submitted to regulatory authorities. There is no end date for eligibility to submit a data sharing request for this study.",
+      "url": "https://www.amgen.com/datasharing"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of participants with dose limiting toxicities (DLT) for all indications",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "Number of participants with treatment-emergent adverse events (AEs) for all indications",
+          "timeFrame": "4 years"
+        },
+        {
+          "measure": "Number of participants with treatment-related AEs for all indications",
+          "timeFrame": "4 years"
+        },
+        {
+          "measure": "Number of participants with clinically significant changes in vital signs for all indications",
+          "timeFrame": "4 years"
+        },
+        {
+          "measure": "Number of participants with significant changes in electrocardiogram (ECG) for all indications",
+          "timeFrame": "4 years"
+        },
+        {
+          "measure": "Number of participants with significant changes in physical examinations for all indications",
+          "timeFrame": "4 years"
+        },
+        {
+          "measure": "Number of participants with significant changes in clinical laboratory tests for all indications",
+          "timeFrame": "4 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Maximum observed concentration (Cmax) following intravenous administration for all indications",
+          "timeFrame": "4 years"
+        },
+        {
+          "measure": "Minimum observed concentration (Cmin) following intravenous administration for all indications",
+          "timeFrame": "4 years"
+        },
+        {
+          "measure": "Area under the concentration-time curve (AUC) over the 2 week dosing interval for all indications",
+          "timeFrame": "4 years"
+        },
+        {
+          "measure": "Accumulation following multiple dosing for all indications",
+          "timeFrame": "4 years"
+        },
+        {
+          "measure": "Half-life (t1/2) following intravenous administration for all indications",
+          "timeFrame": "4 years"
+        },
+        {
+          "description": "Only for parts A, D, E, F, and G",
+          "measure": "Objective Response (OR) per modified Response Evaluation Criteria in Solid Tumors (RECIST) 1.1",
+          "timeFrame": "4 years"
+        },
+        {
+          "measure": "Duration of Response (DOR) for all indications",
+          "timeFrame": "4 years"
+        },
+        {
+          "measure": "Time to Response (TTR)",
+          "timeFrame": "4 years"
+        },
+        {
+          "measure": "9-month Progression-Free Survival (PFS) for all indications",
+          "timeFrame": "9 months"
+        },
+        {
+          "measure": "9-month Overall Survival (OS) for all indications",
+          "timeFrame": "9 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Owen DH, Giffin MJ, Bailis JM, Smit MD, Carbone DP, He K. DLL3: an emerging target in small cell lung cancer. J Hematol Oncol. 2019 Jun 18;12(1):61. doi: 10.1186/s13045-019-0745-2.",
+          "pmid": "31215500",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Dowlati A, Hummel HD, Champiat S, Olmedo ME, Boyer M, He K, Steeghs N, Izumi H, Johnson ML, Yoshida T, Bouchaab H, Borghaei H, Felip E, Jost PJ, Gadgeel S, Chen X, Yu Y, Martinez P, Parkes A, Paz-Ares L. Sustained Clinical Benefit and Intracranial Activity of Tarlatamab in Previously Treated Small Cell Lung Cancer: DeLLphi-300 Trial Update. J Clin Oncol. 2024 Oct 10;42(29):3392-3399. doi: 10.1200/JCO.24.00553. Epub 2024 Aug 29.",
+          "pmid": "39208379",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Paz-Ares L, Champiat S, Lai WV, Izumi H, Govindan R, Boyer M, Hummel HD, Borghaei H, Johnson ML, Steeghs N, Blackhall F, Dowlati A, Reguart N, Yoshida T, He K, Gadgeel SM, Felip E, Zhang Y, Pati A, Minocha M, Mukherjee S, Goldrick A, Nagorsen D, Hashemi Sadraei N, Owonikoko TK. Tarlatamab, a First-in-Class DLL3-Targeted Bispecific T-Cell Engager, in Recurrent Small-Cell Lung Cancer: An Open-Label, Phase I Study. J Clin Oncol. 2023 Jun 1;41(16):2893-2903. doi: 10.1200/JCO.22.02823. Epub 2023 Jan 23.",
+          "pmid": "36689692",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Chiang AC, Olmedo Garcia ME, Carlisle JW, Dowlati A, Reguart N, Felip E, Jost PJ, Steeghs N, Stec R, Gadgeel SM, Loong HH, Jiang W, Hamidi A, Parkes A, Paz-Ares L. Safety of tarlatamab with 6-8-h outpatient versus 48-h inpatient monitoring during cycle 1: DeLLphi-300 phase 1 substudy. ESMO Open. 2025 Apr;10(4):104538. doi: 10.1016/j.esmoop.2025.104538. Epub 2025 Apr 4.",
+          "pmid": "40187110",
+          "type": "BACKGROUND"
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "AmgenTrials clinical trials website",
+          "url": "http://www.amgentrials.com"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Amgen"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": true,
+        "nctId": "NCT06064500",
+        "statusForNctId": "APPROVED_FOR_MARKETING"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-04",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-02",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2017-12-26",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-11",
+      "studyFirstPostDateStruct": {
+        "date": "2017-10-24",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-10-05",
+      "studyFirstSubmitQcDate": "2017-10-19"
+    }
+  }
+}

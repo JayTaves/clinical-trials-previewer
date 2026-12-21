@@ -1,0 +1,694 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000613593",
+          "term": "durvalumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Multiple dose levels of YL201 will be explored in combination with tarlatamab administered intravenously (IV) at a fixed dose using one-step dosing.",
+          "interventionNames": [
+            "Drug: YL201",
+            "Drug: Tarlatamab"
+          ],
+          "label": "Dose Exploration (Part 1)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "YL201 will be administered at the selected maximum tolerated combination dose (MTCD) or recommended phase 2 dose (RP2D) in combination with tarlatamab administered IV at a fixed dose.",
+          "interventionNames": [
+            "Drug: YL201",
+            "Drug: Tarlatamab"
+          ],
+          "label": "Dose Expansion (Part 2)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "YL201 will be administered at MTCD or RP2D in combination with tarlatamab and an anti-PD-L1 (durvalumab) administered IV at a fixed dose.",
+          "interventionNames": [
+            "Drug: YL201",
+            "Drug: Tarlatamab",
+            "Drug: Durvalumab"
+          ],
+          "label": "Triplet Combination (Part 3)",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Dose Expansion (Part 2)",
+            "Dose Exploration (Part 1)",
+            "Triplet Combination (Part 3)"
+          ],
+          "description": "YL201 will be administered as an IV infusion.",
+          "name": "YL201",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Dose Expansion (Part 2)",
+            "Dose Exploration (Part 1)",
+            "Triplet Combination (Part 3)"
+          ],
+          "description": "Tarlatamab will be administered as an IV infusion.",
+          "name": "Tarlatamab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Triplet Combination (Part 3)"
+          ],
+          "description": "Durvalumab will be administered as an IV infusion.",
+          "name": "Durvalumab",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Small cell lung cancer",
+        "SCLC",
+        "Tarlatamab",
+        "YL201",
+        "Anti-PD-L1",
+        "Durvalumab"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Irvine",
+          "country": "United States",
+          "facility": "City of Hope Orange County Lennar Foundation Cancer Center",
+          "geoPoint": {
+            "lat": 33.66946,
+            "lon": -117.82311
+          },
+          "state": "California",
+          "zip": "92618"
+        },
+        {
+          "city": "New Haven",
+          "country": "United States",
+          "facility": "Yale New Haven Hospital",
+          "geoPoint": {
+            "lat": 41.30815,
+            "lon": -72.92816
+          },
+          "state": "Connecticut",
+          "zip": "06510"
+        },
+        {
+          "city": "Tampa",
+          "country": "United States",
+          "facility": "Moffitt Cancer Center",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          },
+          "state": "Florida",
+          "zip": "33612"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Dana Farber Cancer Institute",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02215"
+        },
+        {
+          "city": "St Louis",
+          "country": "United States",
+          "facility": "Siteman Cancer Center",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          },
+          "state": "Missouri",
+          "zip": "63110"
+        },
+        {
+          "city": "Fargo",
+          "country": "United States",
+          "facility": "Sanford Roger Maris Cancer Center",
+          "geoPoint": {
+            "lat": 46.87719,
+            "lon": -96.7898
+          },
+          "state": "North Dakota",
+          "zip": "58122"
+        },
+        {
+          "city": "Cleveland",
+          "country": "United States",
+          "facility": "Cleveland Clinic Foundation",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          },
+          "state": "Ohio",
+          "zip": "44195"
+        },
+        {
+          "city": "Sioux Falls",
+          "country": "United States",
+          "facility": "Sanford Oncology Clinic and Pharmacy",
+          "geoPoint": {
+            "lat": 43.54369,
+            "lon": -96.72796
+          },
+          "state": "South Dakota",
+          "zip": "54104"
+        },
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "University of Texas MD Anderson Cancer Center",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "zip": "77030"
+        },
+        {
+          "city": "Seattle",
+          "country": "United States",
+          "facility": "Swedish Medical Center",
+          "geoPoint": {
+            "lat": 47.60621,
+            "lon": -122.33207
+          },
+          "state": "Washington",
+          "zip": "98104"
+        },
+        {
+          "city": "Seattle",
+          "country": "United States",
+          "facility": "Fred Hutchinson Cancer Center",
+          "geoPoint": {
+            "lat": 47.60621,
+            "lon": -122.33207
+          },
+          "state": "Washington",
+          "zip": "98109"
+        },
+        {
+          "city": "Québec",
+          "country": "Canada",
+          "facility": "CHU de Quebec Hopital de l Enfant Jesus",
+          "geoPoint": {
+            "lat": 46.81228,
+            "lon": -71.21454
+          },
+          "state": "Quebec",
+          "zip": "G1J 1Z4"
+        },
+        {
+          "city": "Jinan",
+          "country": "China",
+          "facility": "Shandong Cancer Hospital",
+          "geoPoint": {
+            "lat": 36.66833,
+            "lon": 116.99722
+          },
+          "state": "Shandong",
+          "zip": "250117"
+        },
+        {
+          "city": "Chengdu",
+          "country": "China",
+          "facility": "West China Hospital of Sichuan University",
+          "geoPoint": {
+            "lat": 30.66667,
+            "lon": 104.06667
+          },
+          "state": "Sichuan",
+          "zip": "611135"
+        },
+        {
+          "city": "Fuzhou",
+          "country": "China",
+          "facility": "Fujian Cancer Hospital",
+          "geoPoint": {
+            "lat": 26.06139,
+            "lon": 119.30611
+          },
+          "zip": "350011"
+        },
+        {
+          "city": "Bordeaux",
+          "country": "France",
+          "facility": "Institut Bergonie",
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          },
+          "zip": "33000"
+        },
+        {
+          "city": "Lyon",
+          "country": "France",
+          "facility": "Centre Leon Berard",
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          },
+          "zip": "69373"
+        },
+        {
+          "city": "Toulouse",
+          "country": "France",
+          "facility": "Institut Universitaire du Cancer Toulouse Oncopole",
+          "geoPoint": {
+            "lat": 43.60426,
+            "lon": 1.44367
+          },
+          "zip": "31059"
+        },
+        {
+          "city": "Villejuif",
+          "country": "France",
+          "facility": "Gustave Roussy",
+          "geoPoint": {
+            "lat": 48.7939,
+            "lon": 2.35992
+          },
+          "zip": "94805"
+        },
+        {
+          "city": "Essen",
+          "country": "Germany",
+          "facility": "Universitaetsklinikum Essen",
+          "geoPoint": {
+            "lat": 51.45657,
+            "lon": 7.01228
+          },
+          "zip": "45147"
+        },
+        {
+          "city": "Athens",
+          "country": "Greece",
+          "facility": "Henry Dunant Hospital Center",
+          "geoPoint": {
+            "lat": 37.98376,
+            "lon": 23.72784
+          },
+          "zip": "11526"
+        },
+        {
+          "city": "Athens",
+          "country": "Greece",
+          "facility": "Alexandra Hospital",
+          "geoPoint": {
+            "lat": 37.98376,
+            "lon": 23.72784
+          },
+          "zip": "11528"
+        },
+        {
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "facility": "European Interbalkan Medical Center",
+          "geoPoint": {
+            "lat": 40.64072,
+            "lon": 22.93493
+          },
+          "zip": "57001"
+        },
+        {
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "facility": "Iatriko Diavalkaniko Thessalonikis",
+          "geoPoint": {
+            "lat": 40.64072,
+            "lon": 22.93493
+          },
+          "zip": "57001"
+        },
+        {
+          "city": "Budapest",
+          "country": "Hungary",
+          "facility": "Semmelweis Egyetem",
+          "geoPoint": {
+            "lat": 47.49835,
+            "lon": 19.04045
+          },
+          "zip": "1083"
+        },
+        {
+          "city": "Gyöngyös",
+          "country": "Hungary",
+          "facility": "Clinexpert Kft Bugat Pal Korhaz",
+          "geoPoint": {
+            "lat": 47.78257,
+            "lon": 19.928
+          },
+          "zip": "3200"
+        },
+        {
+          "city": "Candiolo to",
+          "country": "Italy",
+          "facility": "Istituto di Candiolo Fondazione del Piemonte per l Oncologia IRCCS",
+          "zip": "10060"
+        },
+        {
+          "city": "Meldola (FC)",
+          "country": "Italy",
+          "facility": "Istituto Romagnolo per lo Studio dei Tumori Dino Amadori",
+          "geoPoint": {
+            "lat": 44.12775,
+            "lon": 12.0626
+          },
+          "zip": "47014"
+        },
+        {
+          "city": "Milan",
+          "country": "Italy",
+          "facility": "Azienda Socio Sanitaria Territoriale Grande Ospedale Metropolitano Niguarda",
+          "geoPoint": {
+            "lat": 42.78235,
+            "lon": 12.59836
+          },
+          "zip": "20162"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Seoul National University Hospital",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "03080"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Severance Hospital Yonsei University Health System",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "03722"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Asan Medical Center",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "05505"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital Universitari Vall d Hebron",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "state": "Catalonia",
+          "zip": "08035"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital de la Santa Creu i Sant Pau",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "state": "Catalonia",
+          "zip": "08041"
+        },
+        {
+          "city": "Majadahonda",
+          "country": "Spain",
+          "facility": "Hospital Universitario Puerta de Hierro Majadahonda",
+          "geoPoint": {
+            "lat": 40.47353,
+            "lon": -3.87182
+          },
+          "state": "Madrid",
+          "zip": "28222"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario 12 de Octubre",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28041"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The primary objective of this study is to evaluate the safety and tolerability of tarlatamab in combination with YL201 with or without anti-PD-L1."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 29,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Participants ≥ 18 years of age (or legal adult age within country) at time of signing informed consent.\n* Participants with histologically or cytologically confirmed ES-SCLC.\n* For Parts 1 and 2, subjects must have ES-SCLC that has progressed or recurred following at least 1 prior line of platinum-based anti-cancer therapy received either for LS-SCLC or ES-SCLC.\n* For Part 3, subjects must have ES-SCLC and no prior systemic treatment for ES SCLC other than 1 cycle of platinum-based chemotherapy, and etoposide, and with or without PD-(L)1 inhibitor in the first-line setting.\n* At least 1 measurable lesion as defined by RECIST 1.1.\n* Participants must have adequate organ function (cardiac, pulmonary, kidney, bone marrow, and liver).\n\nExclusion Criteria:\n\n* Prior delta-like ligand 3 (DLL3) or B7 homolog 3 (B7-H3) targeted therapy.\n* Prior exposure to topoisomerase I inhibitors or antibody-drug conjugate (ADC) with topoisomerase I inhibitor payload.\n* Symptomatic central nervous system (CNS) metastases. Note: Participants with asymptomatic brain metastases are eligible as defined in the protocol.\n* History of (non-infectious) interstitial lung disease (ILD)/pneumonitis that required corticosteroids, current ILD/pneumonitis, or suspected ILD/pneumonitis that cannot be ruled out by imaging at screening.\n* Baseline requirement of supplemental oxygen.",
+      "healthyVolunteers": false,
+      "maximumAge": "99 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "(DeLLphi-310)",
+      "briefTitle": "Study of Tarlatamab in Combination With YL201 With or Without Anti-programmed Death Ligand 1 (PD-L1) in Participants With Extensive Stage (ES) Small Cell Lung Cancer (SCLC)",
+      "nctId": "NCT06898957",
+      "officialTitle": "A Phase 1b Study Evaluating the Safety, Tolerability, Pharmacokinetics, and Efficacy of Tarlatamab in Combination With YL201 With or Without Anti-PD-L1 in Subjects With Extensive Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "20240124"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Amgen"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "accessCriteria": "Qualified researchers may submit a request containing the research objectives, the Amgen product(s) and Amgen study/studies in scope, endpoints/outcomes of interest, statistical analysis plan, data requirements, publication plan, and qualifications of the researcher(s). In general, Amgen does not grant external requests for individual patient data for the purpose of re-evaluating safety and efficacy issues already addressed in the product labelling. Requests are reviewed by a committee of internal advisors. If not approved, a Data Sharing Independent Review Panel will arbitrate and make the final decision. Upon approval, information necessary to address the research question will be provided under the terms of a data sharing agreement. This may include anonymized individual patient data and/or available supporting documents, containing fragments of analysis code where provided in analysis specifications. Further details are available at the URL below.",
+      "description": "De-identified individual patient data for variables necessary to address the specific research question in an approved data sharing request .De-identified individual patient data for variables necessary to address the specific research question in an approved data sharing request.",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP",
+        "ICF",
+        "CSR"
+      ],
+      "ipdSharing": "YES",
+      "timeFrame": "Data sharing requests relating to this study will be considered beginning 18 months after the study has ended and either 1) the product and indication have been granted marketing authorization in both the US and Europe or 2) clinical development for the product and/or indication discontinues and the data will not be submitted to regulatory authorities. There is no end date for eligibility to submit a data sharing request for this study.",
+      "url": "http://www.amgen.com/datasharing"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Participants Experiencing Dose-limiting toxicities (DLTs)",
+          "timeFrame": "Up to Day 21"
+        },
+        {
+          "measure": "Number of Participants Experiencing Treatment-emergent Adverse Events (TEAEs)",
+          "timeFrame": "Up to 3.5 Years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Objective Response Rate (ORR) per Response Evaluation Criteria in Solid Tumors (RECIST) 1.1",
+          "timeFrame": "Up to 3.5 Years"
+        },
+        {
+          "measure": "Duration of Response (DOR) per RECIST 1.1",
+          "timeFrame": "Up to 3.5 Years"
+        },
+        {
+          "measure": "Time to Response (TTR) per RECIST 1.1",
+          "timeFrame": "Up to 3.5 Years"
+        },
+        {
+          "measure": "Disease Control Rate (DCR) per RECIST 1.1",
+          "timeFrame": "Up to 3.5 Years"
+        },
+        {
+          "measure": "Progression-free Survival (PFS) per RECIST 1.1",
+          "timeFrame": "Up to 3.5 Years"
+        },
+        {
+          "measure": "Time to Progression (TTP) per RECIST 1.1",
+          "timeFrame": "Up to 3.5 Years"
+        },
+        {
+          "measure": "Time to Subsequent Therapy",
+          "timeFrame": "Up to 3.5 Years"
+        },
+        {
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "Up to 3.5 Years"
+        },
+        {
+          "measure": "Maximum Serum Concentration (Cmax) of Tarlatamab",
+          "timeFrame": "Up to Week 36"
+        },
+        {
+          "measure": "Minimum Serum Concentration (Cmin) of Tarlatamab",
+          "timeFrame": "Up to Week 36"
+        },
+        {
+          "measure": "Area Under the Concentration-time Curve (AUC) Over the Dosing Interval for Tarlatamab",
+          "timeFrame": "Up to Week 36"
+        },
+        {
+          "measure": "Half-life (t1/2) of Tarlatamab",
+          "timeFrame": "Up to Week 36"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "AmgenTrials clinical trials website",
+          "url": "http://www.amgentrials.com"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "UNKNOWN",
+          "name": "MediLink"
+        }
+      ],
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Amgen"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2031-06-23",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-05-20",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-05-18",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2031-06-23",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2025-05-16",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-05",
+      "studyFirstPostDateStruct": {
+        "date": "2025-03-27",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-03-21",
+      "studyFirstSubmitQcDate": "2025-03-21"
+    }
+  }
+}

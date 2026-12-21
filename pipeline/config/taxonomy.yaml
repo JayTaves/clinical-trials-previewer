@@ -1,8 +1,11 @@
 # Curated, typed tag list for small cell lung cancer trials. Version "1" was drafted on 2026-12-21
 # from the MeSH terms, keywords and intervention types of the 250 cached records
 # (`uv run python -m pipeline.tags seed`). Reviewed by a person on 2026-12-21.
+# Version "2" (2026-12-21) adds scope tags for cancers outside the lung, promotes tag proposals from the
+# enrichment runs, and lists `drugs` for target and drug-class tags: a study whose listed treatments name one
+# of them gets the tag from its treatment list, whether or not the AI quoted evidence for it.
 # status: active (the model may assign it) | candidate (proposed, under review) | deprecated (kept so old outputs stay explainable)
-version: "1"
+version: "2"
 tags:
   # --- disease setting --------------------------------------------------------
   - {id: limited_stage, label: Limited-stage disease, type: setting, status: active,
@@ -20,6 +23,12 @@ tags:
   - {id: relapsed_refractory, label: Cancer that came back or didn't respond, type: setting, status: active,
      definition: "For people whose cancer returned or kept growing after earlier treatment (recurrent, relapsed or refractory).",
      synonyms: [recurrent, relapsed, refractory, second-line, previously treated]}
+  - {id: transformed_sclc, label: Transformed small cell lung cancer, type: setting, status: active,
+     definition: "Small cell lung cancer that developed from another lung cancer (usually EGFR-mutant adenocarcinoma) during treatment.",
+     synonyms: [transformed SCLC, histologic transformation, SCLC transformation]}
+  - {id: after_t_cell_engager, label: After a T-cell engager, type: setting, status: candidate,
+     definition: "For people whose cancer grew during or after treatment with a T-cell engager.",
+     synonyms: [after progression on tarlatamab]}
   - {id: platinum_sensitivity, label: Platinum-sensitive or -resistant, type: setting, status: active,
      definition: "Eligibility depends on how long the cancer stayed controlled after platinum chemotherapy.",
      synonyms: [platinum-sensitive, platinum-resistant, platinum-refractory]}
@@ -38,13 +47,19 @@ tags:
      synonyms: [topotecan, irinotecan, lurbinectedin, temozolomide, amrubicin]}
   - {id: checkpoint_inhibitor, label: Immunotherapy (checkpoint inhibitor), type: treatment, status: active,
      definition: "Antibodies that release the immune system's brakes: PD-1, PD-L1, CTLA-4, TIGIT and similar (e.g. atezolizumab, durvalumab, pembrolizumab, nivolumab).",
-     synonyms: [PD-1, PD-L1, CTLA-4, TIGIT, immune checkpoint inhibitor]}
+     synonyms: [PD-1, PD-L1, CTLA-4, TIGIT, immune checkpoint inhibitor],
+     drugs: [atezolizumab, durvalumab, pembrolizumab, nivolumab, ipilimumab, tremelimumab, toripalimab, dostarlimab,
+             ezabenlimab, serplulimab, tislelizumab, adebrelimab, benmelstobart, cemiplimab]}
   - {id: t_cell_engager, label: T-cell engager (bispecific), type: treatment, status: active,
      definition: "Bispecific antibodies that link immune T cells to cancer cells, e.g. DLL3-targeted tarlatamab (AMG 757).",
-     synonyms: [bispecific, BiTE, tarlatamab, AMG 757]}
+     synonyms: [bispecific, BiTE, tarlatamab, AMG 757],
+     drugs: [tarlatamab, AMG 757, obrixtamig, BI 764532, gocatamig, MK-6070, HPN328]}
   - {id: antibody_drug_conjugate, label: Antibody-drug conjugate, type: treatment, status: active,
      definition: "An antibody that carries a chemotherapy payload to cancer cells (ADC), e.g. rovalpituzumab tesirine, ifinatamab deruxtecan.",
-     synonyms: [ADC, rovalpituzumab tesirine, Rova-T, lorvotuzumab mertansine]}
+     synonyms: [ADC, rovalpituzumab tesirine, Rova-T, lorvotuzumab mertansine],
+     drugs: [rovalpituzumab tesirine, Rova-T, lorvotuzumab mertansine, ifinatamab deruxtecan, I-DXd, DS-7300,
+             sacituzumab govitecan, datopotamab deruxtecan, sacituzumab tirumotecan, risvutatug rezetecan, Ris-Rez,
+             YL201, ZL-1310, ABBV-706]}
   - {id: cell_therapy, label: Cell therapy, type: treatment, status: active,
      definition: "Engineered or expanded immune cells given as treatment, e.g. CAR-T, NK cells, cytokine-induced killer cells.",
      synonyms: [CAR-T, NK cells, CIK]}
@@ -87,7 +102,16 @@ tags:
   # --- biomarker --------------------------------------------------------------
   - {id: dll3, label: DLL3 target, type: biomarker, status: active,
      definition: "The treatment targets DLL3, a protein found on most SCLC cells, or eligibility depends on DLL3.",
-     synonyms: [DLL3, delta-like ligand 3]}
+     synonyms: [DLL3, delta-like ligand 3],
+     drugs: [tarlatamab, AMG 757, obrixtamig, BI 764532, gocatamig, MK-6070, HPN328, ZL-1310, rovalpituzumab tesirine, Rova-T]}
+  - {id: b7h3, label: B7-H3 target, type: biomarker, status: active,
+     definition: "The treatment targets B7-H3 (CD276), a protein found on many SCLC cells.",
+     synonyms: [B7-H3, CD276],
+     drugs: [ifinatamab deruxtecan, I-DXd, DS-7300, risvutatug rezetecan, Ris-Rez, YL201]}
+  - {id: trop2, label: TROP2 target, type: biomarker, status: active,
+     definition: "The treatment targets TROP2, a protein found on many cancer cells.",
+     synonyms: [TROP2, trophoblast cell-surface antigen 2],
+     drugs: [sacituzumab govitecan, datopotamab deruxtecan, sacituzumab tirumotecan]}
   - {id: biomarker_selected, label: Biomarker-selected, type: biomarker, status: active,
      definition: "Only people whose tumor or blood tests positive for a specific marker can join (e.g. SLFN11, MYC, a gene change).",
      synonyms: [biomarker-driven, molecularly selected, SLFN11]}
@@ -104,6 +128,9 @@ tags:
   - {id: caregivers_families, label: Caregivers and families, type: population, status: active,
      definition: "Caregivers or family members also take part.",
      synonyms: [caregiver, family]}
+  - {id: adolescents, label: Adolescents, type: population, status: candidate,
+     definition: "Teenagers can take part.",
+     synonyms: [adolescent, pediatric]}
   # --- scope ------------------------------------------------------------------
   - {id: sclc_focused, label: Small cell lung cancer only, type: scope, status: active,
      definition: "The study is only for small cell lung cancer.",
@@ -114,6 +141,12 @@ tags:
   - {id: multi_tumor, label: Many cancer types (basket), type: scope, status: active,
      definition: "Open to many solid tumor types, of which small cell lung cancer is one.",
      synonyms: [basket trial, solid tumors, advanced solid tumors]}
+  - {id: extrapulmonary_neuroendocrine, label: Neuroendocrine cancer outside the lung, type: scope, status: active,
+     definition: "Small cell or other high-grade neuroendocrine cancer that starts outside the lung, e.g. in the prostate, digestive system, cervix or an unknown site.",
+     synonyms: [extrapulmonary small cell, neuroendocrine prostate cancer, NEPC, gastroenteropancreatic neuroendocrine carcinoma, small cell cervical cancer]}
+  - {id: cns_tumors, label: Brain and nervous system tumors, type: scope, status: active,
+     definition: "Cancers that start in the brain or spinal cord, such as gliomas (not cancer that spread to the brain).",
+     synonyms: [glioma, glioblastoma, CNS tumor, brain tumor]}
   # --- design -----------------------------------------------------------------
   - {id: first_in_human, label: First in humans / dose finding, type: design, status: active,
      definition: "The first time a treatment is given to people, or a study to find the right dose (dose escalation).",
@@ -133,3 +166,15 @@ tags:
   - {id: quality_of_life, label: Quality of life focus, type: design, status: active,
      definition: "A main goal is measuring symptoms, well-being or quality of life.",
      synonyms: [quality of life, patient-reported outcomes, QoL]}
+  - {id: subcutaneous_dosing, label: Under-the-skin dosing, type: design, status: active,
+     definition: "Tests giving a drug as an injection under the skin (subcutaneous), alone or compared with an infusion into a vein.",
+     synonyms: [subcutaneous, SC administration]}
+  - {id: window_of_opportunity, label: Treatment before standard therapy, type: design, status: active,
+     definition: "A window-of-opportunity design: the study drug is given briefly before standard treatment or surgery to see its early effects.",
+     synonyms: [window of opportunity, window-of-opportunity, neoadjuvant window]}
+  - {id: hospital_at_home, label: Care at home, type: design, status: candidate,
+     definition: "Tests delivering treatment or monitoring at home instead of in hospital.",
+     synonyms: [hospital at home]}
+  - {id: research_samples, label: Research samples required, type: design, status: candidate,
+     definition: "Participants must give tumor biopsies or blood samples for research.",
+     synonyms: [mandatory biopsy, blood sample collection]}

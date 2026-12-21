@@ -1,0 +1,60 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "1 new tag(s) proposed",
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "fb6459e663dce38f82349e38ed35d0916c81dd4243d43e067dcb018c823a0263",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "no_good_fit",
+        "item": "Interventions: other: Hospital-at-Home/HAH",
+        "note": "The tested intervention is a hospital-at-home monitoring model; no treatment tag covers care-delivery settings, and tarlatamab is standard care rather than the tested intervention."
+      }
+    ],
+    "proposals": [
+      {
+        "evidence_text": "whether a Hospital-at-Home (HaH) program is a more efficient way to monitor people's health after receiving tarlatamab",
+        "label": "Care delivery / health services",
+        "parent_id": null,
+        "type": "design"
+      }
+    ],
+    "tags": [
+      {
+        "evidence_text": "Diagnosis of extensive stage small cell lung carcinoma (ES-SCLC)",
+        "tag_id": "extensive_stage"
+      },
+      {
+        "evidence_text": "Treatment plan of commercially available tarlatamab monotherapy as standard of care",
+        "tag_id": "t_cell_engager"
+      },
+      {
+        "evidence_text": "allocation: RANDOMIZED",
+        "tag_id": "randomized_controlled"
+      },
+      {
+        "evidence_text": "Primary caregiver as identified by patient enrolled on study",
+        "tag_id": "caregivers_families"
+      },
+      {
+        "evidence_text": "Conditions: Small-cell Lung Cancer; Small Cell Lung Carcinoma",
+        "tag_id": "sclc_focused"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T22:35:55+00:00",
+    "input_hash": "fb6459e663dce38f82349e38ed35d0916c81dd4243d43e067dcb018c823a0263",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

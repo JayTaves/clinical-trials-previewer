@@ -1,0 +1,724 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000613593",
+          "term": "durvalumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Multiple dose levels of ZL-1310 will be explored in combination with tarlatamab administered intravenously (IV).",
+          "interventionNames": [
+            "Drug: ZL-1310",
+            "Drug: Tarlatamab"
+          ],
+          "label": "Dose Exploration (Part 1)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "ZL-1310 will be administered IV at the selected maximum tolerated combination dose (MTCD) or recommended phase 2 dose (RP2D) in combination with tarlatamab administered IV.",
+          "interventionNames": [
+            "Drug: ZL-1310",
+            "Drug: Tarlatamab"
+          ],
+          "label": "Dose Expansion (Part 2)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "ZL-1310 will be administered at MTCD or RP2D in combination with tarlatamab and an anti-PD-L1 (durvalumab) each administered IV.",
+          "interventionNames": [
+            "Drug: ZL-1310",
+            "Drug: Tarlatamab",
+            "Drug: Durvalumab"
+          ],
+          "label": "Triplet Combination (Part 3)",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Dose Expansion (Part 2)",
+            "Dose Exploration (Part 1)",
+            "Triplet Combination (Part 3)"
+          ],
+          "description": "ZL-1310 will be administered as an IV infusion.",
+          "name": "ZL-1310",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Dose Expansion (Part 2)",
+            "Dose Exploration (Part 1)",
+            "Triplet Combination (Part 3)"
+          ],
+          "description": "Tarlatamab will be administered as an IV infusion.",
+          "name": "Tarlatamab",
+          "otherNames": [
+            "IMDELLTRA"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Triplet Combination (Part 3)"
+          ],
+          "description": "Durvalumab will be administered as an IV infusion.",
+          "name": "Durvalumab",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Tarlatamab",
+        "ZL-1310",
+        "Durvalumab",
+        "SCLC",
+        "Anti-PD-L1",
+        "Extensive Stage Small Cell Lung Cancer",
+        "Programmed death protein-1 (PD-1)",
+        "Programmed death ligand 1 (PD-L1)"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Goodyear",
+          "country": "United States",
+          "facility": "City of Hope Cancer Center Phoenix",
+          "geoPoint": {
+            "lat": 33.43532,
+            "lon": -112.35821
+          },
+          "state": "Arizona",
+          "status": "RECRUITING",
+          "zip": "85338"
+        },
+        {
+          "city": "Tampa",
+          "country": "United States",
+          "facility": "Moffitt Cancer Center",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          },
+          "state": "Florida",
+          "status": "RECRUITING",
+          "zip": "33612"
+        },
+        {
+          "city": "Zion",
+          "country": "United States",
+          "facility": "City of Hope Chicago",
+          "geoPoint": {
+            "lat": 42.44613,
+            "lon": -87.83285
+          },
+          "state": "Illinois",
+          "status": "RECRUITING",
+          "zip": "60099"
+        },
+        {
+          "city": "Saint Paul",
+          "country": "United States",
+          "facility": "Health Partners Cancer Center at Regions Hospital",
+          "geoPoint": {
+            "lat": 44.94441,
+            "lon": -93.09327
+          },
+          "state": "Minnesota",
+          "status": "RECRUITING",
+          "zip": "55101"
+        },
+        {
+          "city": "New York",
+          "country": "United States",
+          "facility": "New York University Cancer Institute",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          },
+          "state": "New York",
+          "status": "RECRUITING",
+          "zip": "10016"
+        },
+        {
+          "city": "Memphis",
+          "country": "United States",
+          "facility": "Baptist Cancer Center",
+          "geoPoint": {
+            "lat": 35.14953,
+            "lon": -90.04898
+          },
+          "state": "Tennessee",
+          "status": "RECRUITING",
+          "zip": "38120"
+        },
+        {
+          "city": "Fairfax",
+          "country": "United States",
+          "facility": "Next Virginia",
+          "geoPoint": {
+            "lat": 38.84622,
+            "lon": -77.30637
+          },
+          "state": "Virginia",
+          "status": "RECRUITING",
+          "zip": "22031"
+        },
+        {
+          "city": "Clayton",
+          "country": "Australia",
+          "facility": "Monash Medical Centre",
+          "geoPoint": {
+            "lat": -37.91667,
+            "lon": 145.11667
+          },
+          "state": "Victoria",
+          "status": "RECRUITING",
+          "zip": "3168"
+        },
+        {
+          "city": "Heidelberg",
+          "country": "Australia",
+          "facility": "Austin Health, Austin Hospital",
+          "geoPoint": {
+            "lat": -37.75,
+            "lon": 145.06667
+          },
+          "state": "Victoria",
+          "status": "RECRUITING",
+          "zip": "3084"
+        },
+        {
+          "city": "Melbourne",
+          "country": "Australia",
+          "facility": "The Alfred Hospital",
+          "geoPoint": {
+            "lat": -37.814,
+            "lon": 144.96332
+          },
+          "state": "Victoria",
+          "status": "RECRUITING",
+          "zip": "3004"
+        },
+        {
+          "city": "Brussels",
+          "country": "Belgium",
+          "facility": "Institut Jules Bordet",
+          "geoPoint": {
+            "lat": 50.85045,
+            "lon": 4.34878
+          },
+          "status": "RECRUITING",
+          "zip": "B-1070"
+        },
+        {
+          "city": "Ghent",
+          "country": "Belgium",
+          "facility": "Universitair Ziekenhuis Gent",
+          "geoPoint": {
+            "lat": 51.05,
+            "lon": 3.71667
+          },
+          "status": "RECRUITING",
+          "zip": "9000"
+        },
+        {
+          "city": "Wilrijk",
+          "country": "Belgium",
+          "facility": "Ziekenhuis aan de Stroom Augustinus",
+          "geoPoint": {
+            "lat": 51.16734,
+            "lon": 4.39513
+          },
+          "status": "RECRUITING",
+          "zip": "2610"
+        },
+        {
+          "city": "Bron",
+          "country": "France",
+          "facility": "Centre Hospitalier Universitaire de Lyon Hopital Louis Pradel",
+          "geoPoint": {
+            "lat": 45.73865,
+            "lon": 4.91303
+          },
+          "status": "RECRUITING",
+          "zip": "69677"
+        },
+        {
+          "city": "Marseille",
+          "country": "France",
+          "facility": "Hopital de la Timone",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          },
+          "status": "RECRUITING",
+          "zip": "13005"
+        },
+        {
+          "city": "Villejuif",
+          "country": "France",
+          "facility": "Gustave Roussy",
+          "geoPoint": {
+            "lat": 48.7939,
+            "lon": 2.35992
+          },
+          "status": "RECRUITING",
+          "zip": "94805"
+        },
+        {
+          "city": "Berlin",
+          "country": "Germany",
+          "facility": "Charite - Universitaetsmedizin Berlin, Campus Benjamin Franklin",
+          "geoPoint": {
+            "lat": 52.52437,
+            "lon": 13.41053
+          },
+          "status": "RECRUITING",
+          "zip": "10117"
+        },
+        {
+          "city": "Dresden",
+          "country": "Germany",
+          "facility": "Universitaetsklinikum Dresden",
+          "geoPoint": {
+            "lat": 51.05089,
+            "lon": 13.73832
+          },
+          "status": "RECRUITING",
+          "zip": "01307"
+        },
+        {
+          "city": "Würzburg",
+          "country": "Germany",
+          "facility": "Universitaetsklinikum Wuerzburg",
+          "geoPoint": {
+            "lat": 49.79391,
+            "lon": 9.95121
+          },
+          "status": "RECRUITING",
+          "zip": "97078"
+        },
+        {
+          "city": "Gdansk",
+          "country": "Poland",
+          "facility": "Uniwersyteckie Centrum Kliniczne",
+          "geoPoint": {
+            "lat": 54.35227,
+            "lon": 18.64912
+          },
+          "status": "RECRUITING",
+          "zip": "80-214"
+        },
+        {
+          "city": "Gliwice",
+          "country": "Poland",
+          "facility": "Narodowy Instytut Onkologii im Marii Sklodowskiej-Curie Panstwowy Instytut Badawczy",
+          "geoPoint": {
+            "lat": 50.29761,
+            "lon": 18.67658
+          },
+          "status": "RECRUITING",
+          "zip": "44-102"
+        },
+        {
+          "city": "Warsaw",
+          "country": "Poland",
+          "facility": "Narodowy Instytut Onkologii im Marii Sklodowskiej-Curie - Panstwowy Instytut Badawczy",
+          "geoPoint": {
+            "lat": 52.22977,
+            "lon": 21.01178
+          },
+          "status": "RECRUITING",
+          "zip": "02-781"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Severance Hospital Yonsei University Health System",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "status": "RECRUITING",
+          "zip": "03722"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Asan Medical Center",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "status": "RECRUITING",
+          "zip": "05505"
+        },
+        {
+          "city": "Málaga",
+          "country": "Spain",
+          "facility": "Hospital Clinico Universitario Virgen de la Victoria",
+          "geoPoint": {
+            "lat": 36.72016,
+            "lon": -4.42034
+          },
+          "state": "Andalusia",
+          "status": "RECRUITING",
+          "zip": "29010"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital Universitari Vall d Hebron",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "state": "Catalonia",
+          "status": "RECRUITING",
+          "zip": "08035"
+        },
+        {
+          "city": "Valencia",
+          "country": "Spain",
+          "facility": "Hospital Clinico Universitario de Valencia",
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          },
+          "state": "Valencia",
+          "status": "RECRUITING",
+          "zip": "46010"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario Ramon y Cajal",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "status": "RECRUITING",
+          "zip": "28034"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario 12 de Octubre",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "status": "RECRUITING",
+          "zip": "28041"
+        },
+        {
+          "city": "Baden",
+          "country": "Switzerland",
+          "facility": "Kantonsspital Baden",
+          "geoPoint": {
+            "lat": 47.47333,
+            "lon": 8.30592
+          },
+          "status": "RECRUITING",
+          "zip": "5404"
+        },
+        {
+          "city": "Fribourg",
+          "country": "Switzerland",
+          "facility": "Freiburg Spital",
+          "geoPoint": {
+            "lat": 46.80237,
+            "lon": 7.15128
+          },
+          "status": "RECRUITING",
+          "zip": "1708"
+        },
+        {
+          "city": "Sankt Gallen",
+          "country": "Switzerland",
+          "facility": "Kantonsspital Sankt Gallen",
+          "geoPoint": {
+            "lat": 47.42391,
+            "lon": 9.37477
+          },
+          "status": "RECRUITING",
+          "zip": "9007"
+        },
+        {
+          "city": "Adana",
+          "country": "Turkey (Türkiye)",
+          "facility": "Adana Sehir Egitim ve Arastirma Hastanesi",
+          "geoPoint": {
+            "lat": 36.98615,
+            "lon": 35.32531
+          },
+          "status": "RECRUITING",
+          "zip": "01370"
+        },
+        {
+          "city": "Ankara",
+          "country": "Turkey (Türkiye)",
+          "facility": "Hacettepe Universitesi Tip Fakultesi Hastanesi",
+          "geoPoint": {
+            "lat": 39.91987,
+            "lon": 32.85427
+          },
+          "status": "RECRUITING",
+          "zip": "06230"
+        },
+        {
+          "city": "Izmir",
+          "country": "Turkey (Türkiye)",
+          "facility": "Izmir Ekonomi Universitesi Medical Point Hastanesi",
+          "geoPoint": {
+            "lat": 38.41273,
+            "lon": 27.13838
+          },
+          "status": "RECRUITING",
+          "zip": "35575"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The primary objective of this trial is to evaluate the safety and tolerability of tarlatamab in combination with ZL-1310 with or without durvalumab and to determine the maximum tolerated combination dose (MTCD) and/or recommended phase 2 dose (RP2D) of ZL-1310 in combination with tarlatamab."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 160,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years (or ≥ legal age within the country if it is older than 18 years) at the time of signing the informed consent.\n* Participants with Histologically or cytologically confirmed SCLC:\n* For Part 1, participants must have SCLC that has progressed or recurred following at least 1 line of platinum-based anti-cancer therapy.\n* For Parts 1 and 2, participants must have progressed or recurred following at least 1 line of platinum-based therapy. No prior tarlatamab is allowed in Cohort 2-1.\n* For Part 3, participants must have extensive-stage SCLC (ES-SCLC) with no prior systemic treatment other than 1 cycle of platinum-based chemotherapy.\n\nNote: Participants with prior treatment for limited-stage SCLC (LS-SCLC) before diagnosis of ES SCLC are permitted.\n\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0-1.\n* At least 1 measurable lesion as defined per RECIST v1.1 within 21-day screening period, not previously irradiated.\n* Adequate organ function (hematological, coagulation, renal, hepatic, pulmonary, and cardiac function).\n\nExclusion Criteria:\n\n* Symptomatic CNS metastases. Participants with treated brain metastases are eligible provided they meet the criteria specified in the protocol.\n* History of interstitial lung disease (ILD)/pneumonitis.\n* Received thoracic radiation therapy within 90 days prior to first dose of trial intervention.\n* Prior therapy with any delta-like ligand 3 (DLL3)-directed therapy.\n* Prior exposure to topoisomerase I inhibitors or antibody-drug conjugate (ADC) with topoisomerase I inhibitor payload.\n* Receiving strong CYP3A4 or CPY2D6 inhibitors within 14 days or 5 half-lives (whichever is longer) before the first dose of trial treatment.\n* Enrollment in any tarlatamab clinical trial.",
+      "healthyVolunteers": false,
+      "maximumAge": "99 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "DeLLphi-313",
+      "briefTitle": "Study of Tarlatamab + ZL-1310 +/- Anti-programmed Death Ligand 1 (Anti-PD-L1) in Small Cell Lung Cancer (SCLC)",
+      "nctId": "NCT07531095",
+      "officialTitle": "A Phase 1b Study Evaluating the Safety, Tolerability, Pharmacokinetics, and Efficacy of Tarlatamab in Combination With ZL-1310 With or Without Anti-PD-L1 in Participants With Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "20250114"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Amgen"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2025-522888-15-00",
+          "type": "CTIS"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "accessCriteria": "Qualified researchers may submit a request containing the research objectives, the Amgen product(s) and Amgen trial/trials in scope, endpoints/outcomes of interest, statistical analysis plan, data requirements, publication plan, and qualifications of the researcher(s). In general, Amgen does not grant external requests for individual patient data for the purpose of re-evaluating safety and efficacy issues already addressed in the product labelling. Requests are reviewed by a committee of internal advisors. If not approved, a Data Sharing Independent Review Panel will arbitrate and make the final decision. Upon approval, information necessary to address the research question will be provided under the terms of a data sharing agreement. This may include anonymized individual patient data and/or available supporting documents, containing fragments of analysis code where provided in analysis specifications. Further details are available at the URL below.",
+      "description": "De-identified individual patient data for variables necessary to address the specific research question in an approved data sharing request.",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP",
+        "ICF",
+        "CSR"
+      ],
+      "ipdSharing": "YES",
+      "timeFrame": "Data sharing requests relating to this trial will be considered beginning 18 months after the trial has ended and either 1) the product and indication have been granted marketing authorization in both the US and Europe or 2) clinical development for the product and/or indication discontinues and the data will not be submitted to regulatory authorities. There is no end date for eligibility to submit a data sharing request for this trial.",
+      "url": "http://www.amgen.com/datasharing"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Participants Experiencing Treatment-emergent Adverse Events (TEAEs)",
+          "timeFrame": "Up to 3.5 years"
+        },
+        {
+          "measure": "Parts 1 and 3: Number of Participants Experiencing Dose-limiting Toxicities (DLTs)",
+          "timeFrame": "Up to Day 21"
+        },
+        {
+          "measure": "Number of Participants With Changes in Vital Signs",
+          "timeFrame": "Up to 3.5 years"
+        },
+        {
+          "measure": "Number of Participants With Changes in Electrocardiograms",
+          "timeFrame": "Up to 3.5 years"
+        },
+        {
+          "measure": "Number of Participants With Changes in Clinical Laboratory Tests",
+          "timeFrame": "Up to 3.5 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Objective Response Rate (ORR) per Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST v1.1)",
+          "timeFrame": "Up to 3.5 years"
+        },
+        {
+          "measure": "Duration of Response (DOR) per RECIST v1.1",
+          "timeFrame": "Up to 3.5 years"
+        },
+        {
+          "measure": "Time to Response (TTR) per RECIST v1.1",
+          "timeFrame": "Up to 3.5 years"
+        },
+        {
+          "measure": "Disease Control Rate (DCR) per RECIST v1.1",
+          "timeFrame": "Up to 3.5 years"
+        },
+        {
+          "measure": "Progression-free Survival (PFS) per RECIST v1.1",
+          "timeFrame": "Up to 3.5 years"
+        },
+        {
+          "measure": "Time to Progression (TTP) per RECIST v1.1",
+          "timeFrame": "Up to 3.5 years"
+        },
+        {
+          "measure": "Time to Subsequent Therapy",
+          "timeFrame": "Up to 3.5 years"
+        },
+        {
+          "measure": "Overall survival (OS)",
+          "timeFrame": "Up to 3.5 years"
+        },
+        {
+          "measure": "Serum Tarlatamab Concentrations",
+          "timeFrame": "Up to Week 36"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "AmgenTrials clinical trials website",
+          "url": "http://www.amgentrials.com"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Amgen"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2031-05-21",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-12-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-12-10",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2031-05-21",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-04-21",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-12",
+      "studyFirstPostDateStruct": {
+        "date": "2026-04-15",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-04-09",
+      "studyFirstSubmitQcDate": "2026-04-09"
+    }
+  }
+}

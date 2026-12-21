@@ -1,26 +1,21 @@
 {
-  "cost_usd": 0.054624,
+  "cost_usd": 0.0,
   "errors": [],
   "flags": [
-    "3 fit issue(s) reported"
+    "2 fit issue(s) reported"
   ],
-  "input_hash": "8ab3e84a7f9ebc46decca41048cb05d7a088db4f5c919b072be9f325268de558",
+  "input_hash": "bb6e79ddd6796e42bb0d6bd9ab12cdee651bb9b5218a74b801faeb91a4ad097e",
   "output": {
     "fit_issues": [
       {
         "issue": "ambiguous",
-        "item": "nanoparticle drug conjugate",
-        "note": "Polymer-drug conjugate, not antibody-based, so tagged as other chemotherapy rather than ADC."
-      },
-      {
-        "issue": "ambiguous",
-        "item": "metastatic castration-resistant prostate cancer",
-        "note": "Prostate cohort is mCRPC, not explicitly neuroendocrine prostate cancer; neuroendocrine tag may not apply."
+        "item": "SCLC patients with resistant or sensitive relapse",
+        "note": "Both platinum-resistant and -sensitive relapse are enrolled, so eligibility does not appear to depend on platinum sensitivity and platinum_sensitivity was not assigned."
       },
       {
         "issue": "multiple_fit",
-        "item": "Phase I - EP0057 (formerly CRLX101) + Olaparib; 2/Phase II",
-        "note": "Non-randomized sequential design with all receiving the same combination; single_arm not explicitly stated."
+        "item": "nanoparticle drug conjugate",
+        "note": "EP0057 is a polymer-drug conjugate, not an antibody, so it was tagged other_chemotherapy rather than antibody_drug_conjugate."
       }
     ],
     "proposals": [],
@@ -34,45 +29,41 @@
         "tag_id": "parp_ddr_inhibitor"
       },
       {
-        "evidence_text": "a Nanoparticle Camptothecin",
+        "evidence_text": "linked to a chemotherapy drug called camptothecin",
         "tag_id": "other_chemotherapy"
       },
       {
-        "evidence_text": "Relapsed/Refractory Small Cell Lung, Bladder and Prostate Cancers",
-        "tag_id": "multi_tumor"
+        "evidence_text": "EP0057 and olaparib together",
+        "tag_id": "combination_regimen"
       },
       {
         "evidence_text": "To test the safety and maximum dose of EP0057 and olaparib together.",
         "tag_id": "first_in_human"
       },
       {
+        "evidence_text": "Relapsed/Refractory Small Cell Lung, Bladder and Prostate Cancers",
+        "tag_id": "multi_tumor"
+      },
+      {
         "evidence_text": "Patients with treated brain metastases (surgery, whole or stereotactic brain radiation) are allowed",
         "tag_id": "brain_metastases"
       },
       {
-        "evidence_text": "ECOG performance status of 0, 1 or 2",
+        "evidence_text": "Eastern Cooperative Oncology Group (ECOG) Performance Status of 0, 1 or 2",
         "tag_id": "poor_performance_status"
-      },
-      {
-        "evidence_text": "SCLC patients with resistant or sensitive relapse",
-        "tag_id": "platinum_sensitivity"
-      },
-      {
-        "evidence_text": "metastatic castration-resistant prostate cancer",
-        "tag_id": "neuroendocrine"
       }
     ]
   },
   "provenance": {
-    "generated_at": "2026-12-21T19:00:18+00:00",
-    "input_hash": "8ab3e84a7f9ebc46decca41048cb05d7a088db4f5c919b072be9f325268de558",
-    "model": "claude-opus-5-5",
-    "prompt_version": "tagging_v1+taxonomy1",
+    "generated_at": "2026-12-21T22:35:54+00:00",
+    "input_hash": "bb6e79ddd6796e42bb0d6bd9ab12cdee651bb9b5218a74b801faeb91a4ad097e",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
     "validation_status": "flagged"
   },
   "repairs": 0,
   "usage": {
-    "input_tokens": 10256,
-    "output_tokens": 680
+    "input_tokens": 0,
+    "output_tokens": 0
   }
 }

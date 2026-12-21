@@ -330,7 +330,8 @@ class AiTag(Model):
     id: str
     label: str
     type: str
-    evidence_text: str
+    evidence_text: str = Field(description="The AI's quote, or for source \"treatment\" the listed treatment that implies the tag.")
+    source: Literal["ai", "treatment"] = "ai"
 
 
 class AiTags(Model):
@@ -349,8 +350,8 @@ class Term(Model):
     key: str = Field(description='"mesh:<MeSH id>", "tag:<tag id>", "kw:<keyword>", or "drug:rxcui:<id>" / "drug:ncit:<code>" / "drug:name:<name>"')
     label: str
     kind: Literal["condition", "tag", "keyword", "drug"]
-    sources: list[Literal["mesh", "tag", "keyword"]] = Field(default_factory=list, description="Where the topic comes from; several when a keyword or tag matched a MeSH term.")
-    evidence: str | None = Field(None, description="For AI tags: the quote the tag rests on.")
+    sources: list[Literal["mesh", "tag", "keyword", "treatment"]] = Field(default_factory=list, description="Where the topic comes from; several when a keyword or tag matched a MeSH term.")
+    evidence: str | None = Field(None, description="For AI tags: the quote the tag rests on; for treatment-implied tags: the treatment.")
     intervention: str | None = Field(None, description="For drugs: the intervention name as the registry lists it.")
     other_count: int = derived("Other cached studies with the same key.", default=0)
 
@@ -380,6 +381,7 @@ class ProcessedStudy(Model):
     related: list[Related] = Field(default_factory=list)
     enrollment_bucket: str | None = derived("Size bucket relative to all SCLC studies.")
     sponsor_study_count: int = derived("Cached studies with the same lead sponsor, this one included.", default=0)
+    in_universe: bool = derived("In the small cell lung cancer set that the overview counts cover.", default=True)
 
 
 class IndexRow(Model):
@@ -403,6 +405,7 @@ class IndexRow(Model):
     tags: list[str]
     concepts: list[str] = derived("Concept-list ids linked from the study's eligibility criteria.", default_factory=list)
     enriched: bool
+    in_universe: bool = derived("In the small cell lung cancer set that the overview counts cover.", default=True)
 
 
 class IndexFile(Model):

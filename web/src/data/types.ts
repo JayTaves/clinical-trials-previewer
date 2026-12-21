@@ -156,9 +156,13 @@ export interface AiSummary {
  * via the `definition` "AiTag".
  */
 export interface AiTag {
+  /**
+   * The AI's quote, or for source "treatment" the listed treatment that implies the tag.
+   */
   evidence_text: string;
   id: string;
   label: string;
+  source: "ai" | "treatment";
   type: string;
 }
 /**
@@ -298,6 +302,10 @@ export interface IndexRow {
   enrollment_bucket: string | null;
   enrollment_count: number | null;
   enrollment_type: ("ACTUAL" | "ESTIMATED") | null;
+  /**
+   * In the small cell lung cancer set that the overview counts cover.
+   */
+  in_universe: boolean;
   nct_id: string;
   phase_label: string;
   phase_rank: number | null;
@@ -382,6 +390,10 @@ export interface ProcessedStudy {
    * Size bucket relative to all SCLC studies.
    */
   enrollment_bucket: string | null;
+  /**
+   * In the small cell lung cancer set that the overview counts cover.
+   */
+  in_universe: boolean;
   related: Related[];
   /**
    * Cached studies with the same lead sponsor, this one included.
@@ -520,7 +532,7 @@ export interface StatusInfo {
  */
 export interface Term {
   /**
-   * For AI tags: the quote the tag rests on.
+   * For AI tags: the quote the tag rests on; for treatment-implied tags: the treatment.
    */
   evidence: string | null;
   /**
@@ -540,7 +552,7 @@ export interface Term {
   /**
    * Where the topic comes from; several when a keyword or tag matched a MeSH term.
    */
-  sources: ("mesh" | "tag" | "keyword")[];
+  sources: ("mesh" | "tag" | "keyword" | "treatment")[];
 }
 /**
  * This interface was referenced by `SiteData`'s JSON-Schema
@@ -548,6 +560,10 @@ export interface Term {
  */
 export interface Tag {
   definition: string;
+  /**
+   * Drug names that imply this tag when a study lists one.
+   */
+  drugs: string[];
   id: string;
   label: string;
   mesh_id: string | null;

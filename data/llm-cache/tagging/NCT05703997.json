@@ -1,16 +1,21 @@
 {
-  "cost_usd": 0.044928,
+  "cost_usd": 0.0,
   "errors": [],
   "flags": [
-    "1 fit issue(s) reported"
+    "2 fit issue(s) reported"
   ],
-  "input_hash": "5f52a65e5a9b493bf233b47eeb420720be56cf1999b96810a8209926cae37cbd",
+  "input_hash": "242799bcdf791c9f3c9ff651c901477f1516cc8d635a050c508c087a5f7fdf93",
   "output": {
     "fit_issues": [
       {
-        "issue": "ambiguous",
-        "item": "induction atezolizumab plus carboplatin and etoposide chemoimmunotherapy",
-        "note": "Platinum-etoposide is prior induction, not the tested maintenance intervention, so platinum_etoposide was not assigned."
+        "issue": "multiple_fit",
+        "item": "dietary_supplement: Cyclic, 5-day calorie restriction",
+        "note": "Registered as a dietary supplement but is a fasting-mimicking diet, so lifestyle_behavioral fits rather than traditional_medicine."
+      },
+      {
+        "issue": "multiple_fit",
+        "item": "Maintenance treatment with cyclic, 5-day calorie restriction plus atezolizumab",
+        "note": "First-line maintenance after induction fits both first_line and maintenance; both assigned."
       }
     ],
     "proposals": [],
@@ -24,11 +29,15 @@
         "tag_id": "maintenance"
       },
       {
+        "evidence_text": "standard first-line, chemo-immunotherapy approach",
+        "tag_id": "first_line"
+      },
+      {
         "evidence_text": "drug: Atezolizumab",
         "tag_id": "checkpoint_inhibitor"
       },
       {
-        "evidence_text": "Cyclic, 5-day calorie restriction",
+        "evidence_text": "Cyclic, 5-day calorie restriction is a safe metabolic intervention",
         "tag_id": "lifestyle_behavioral"
       },
       {
@@ -36,33 +45,33 @@
         "tag_id": "combination_regimen"
       },
       {
+        "evidence_text": "open-label, single arm, phase II clinical study",
+        "tag_id": "single_arm"
+      },
+      {
         "evidence_text": "Histologically or cytologically confirmed diagnosis of small-cell lung cancer (SCLC).",
         "tag_id": "sclc_focused"
       },
       {
-        "evidence_text": "single arm, phase II clinical study",
-        "tag_id": "single_arm"
-      },
-      {
-        "evidence_text": "An Eastern Cooperative Oncology Group (ECOG) performance status of 0, 1 or 2.",
-        "tag_id": "poor_performance_status"
-      },
-      {
         "evidence_text": "Patients with a history of treated CNS metastases are eligible",
         "tag_id": "brain_metastases"
+      },
+      {
+        "evidence_text": "performance status of 0, 1 or 2",
+        "tag_id": "poor_performance_status"
       }
     ]
   },
   "provenance": {
-    "generated_at": "2026-12-21T19:02:54+00:00",
-    "input_hash": "5f52a65e5a9b493bf233b47eeb420720be56cf1999b96810a8209926cae37cbd",
-    "model": "claude-opus-5-5",
-    "prompt_version": "tagging_v1+taxonomy1",
+    "generated_at": "2026-12-21T22:35:54+00:00",
+    "input_hash": "242799bcdf791c9f3c9ff651c901477f1516cc8d635a050c508c087a5f7fdf93",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
     "validation_status": "flagged"
   },
   "repairs": 0,
   "usage": {
-    "input_tokens": 8542,
-    "output_tokens": 538
+    "input_tokens": 0,
+    "output_tokens": 0
   }
 }

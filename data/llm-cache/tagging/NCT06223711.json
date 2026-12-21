@@ -1,22 +1,22 @@
 {
-  "cost_usd": 0.045996,
+  "cost_usd": 0.0,
   "errors": [],
   "flags": [
     "1 new tag(s) proposed",
     "1 fit issue(s) reported"
   ],
-  "input_hash": "fdc5db7971fefda531492fd0f34bd68699729f377c06ade33a217f3f5d6ef9bc",
+  "input_hash": "76b67ad0c5ff8dafc679672da347fc68e5462110096f81a31d9189efed7e38f7",
   "output": {
     "fit_issues": [
       {
-        "issue": "multiple_fit",
-        "item": "stereotactic radiotherapy is delivered to the up to four further tumor locations",
-        "note": "Stereotactic radiotherapy to metastases may include brain lesions (brain_radiation) or other sites (other_radiation); other_radiation chosen as primary."
+        "issue": "ambiguous",
+        "item": "Stable disease (SD) or partial response (PR) according to RECIST 1.1 criteria after previous treatment with two cycles of platinum/etoposide/durvalumab.",
+        "note": "Patients enter after two first-line cycles and the study continues first-line therapy, so first_line is assigned though they are not fully treatment-naive."
       }
     ],
     "proposals": [
       {
-        "evidence_text": "Oligometastatic disease defined as follows",
+        "evidence_text": "Patients with oligometastatic extensive stage SCLC will be enrolled in the trial.",
         "label": "Oligometastatic disease",
         "parent_id": "extensive_stage",
         "type": "setting"
@@ -24,24 +24,16 @@
     ],
     "tags": [
       {
-        "evidence_text": "Oligometastatic ES-SCLC",
+        "evidence_text": "Histologically confirmed first diagnosis of ES-SCLC",
         "tag_id": "extensive_stage"
       },
       {
-        "evidence_text": "Histologically confirmed first diagnosis of ES-SCLC",
+        "evidence_text": "apart from two cycles of etoposide/platinum + durvalumab",
         "tag_id": "first_line"
       },
       {
-        "evidence_text": "followed by durvalumab maintenance therapy in combination with stereotactic radiotherapy",
+        "evidence_text": "followed by durvalumab maintenance therapy",
         "tag_id": "maintenance"
-      },
-      {
-        "evidence_text": "drug: durvalumab",
-        "tag_id": "checkpoint_inhibitor"
-      },
-      {
-        "evidence_text": "further two cycles platinum/etoposide q3w",
-        "tag_id": "platinum_etoposide"
       },
       {
         "evidence_text": "radiation: Thoracic Radiochemotherapy",
@@ -52,29 +44,37 @@
         "tag_id": "other_radiation"
       },
       {
+        "evidence_text": "Concomitant chemotherapy consists of further two cycles platinum/etoposide q3w",
+        "tag_id": "platinum_etoposide"
+      },
+      {
+        "evidence_text": "drug: durvalumab",
+        "tag_id": "checkpoint_inhibitor"
+      },
+      {
         "evidence_text": "immunotherapy with durvalumab concomitant with radiochemotherapy",
         "tag_id": "combination_regimen"
       },
       {
-        "evidence_text": "Extensive-stage Small-cell Lung Cancer",
-        "tag_id": "sclc_focused"
+        "evidence_text": "Open-label, single-arm",
+        "tag_id": "single_arm"
       },
       {
-        "evidence_text": "Open-label, single-arm, prospective multicenter phase II clinical trial",
-        "tag_id": "single_arm"
+        "evidence_text": "Conditions: Extensive-stage Small-cell Lung Cancer",
+        "tag_id": "sclc_focused"
       }
     ]
   },
   "provenance": {
-    "generated_at": "2026-12-21T19:02:07+00:00",
-    "input_hash": "fdc5db7971fefda531492fd0f34bd68699729f377c06ade33a217f3f5d6ef9bc",
-    "model": "claude-opus-5-5",
-    "prompt_version": "tagging_v1+taxonomy1",
+    "generated_at": "2026-12-21T22:35:54+00:00",
+    "input_hash": "76b67ad0c5ff8dafc679672da347fc68e5462110096f81a31d9189efed7e38f7",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
     "validation_status": "flagged"
   },
   "repairs": 0,
   "usage": {
-    "input_tokens": 8359,
-    "output_tokens": 628
+    "input_tokens": 0,
+    "output_tokens": 0
   }
 }

@@ -59,6 +59,16 @@ export const DERIVED_FIELDS: DerivedField[] = [
     field: "sponsor_study_count",
     how: "How many studies in this sample have the same lead sponsor, this one included.",
   },
+  {
+    key: "ProcessedStudy.in_universe",
+    field: "in_universe",
+    how: "Whether the study is among the small cell lung cancer studies the overview counts (its conditions map to that MeSH term). Studies added by hand from other cancers are false.",
+  },
+  {
+    key: "IndexRow.in_universe",
+    field: "in_universe (study list)",
+    how: "The same flag on the study list, for the Cancer filter.",
+  },
   { key: "Study.url", field: "url", how: "Built from the NCT ID: the official record on ClinicalTrials.gov." },
   {
     key: "PhaseInfo.label",

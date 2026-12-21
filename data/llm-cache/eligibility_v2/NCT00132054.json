@@ -1,0 +1,773 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "fit issue: no_good_fit: daunorubicin ≥ 25 mg/kg",
+    "fit issue: missing_info: Creatinine normal"
+  ],
+  "input_hash": "1676ab8d6a4d9d30509537df327ad500af9a0a92973dad983b7509ee84842fc6",
+  "output": {
+    "criteria": [
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "small cell lung cancer",
+        "drugs": [],
+        "effect": "required",
+        "line": 1,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Histologically or cytologically confirmed small cell lung cancer",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "extensive-stage disease",
+        "drugs": [],
+        "effect": "required",
+        "line": 2,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Extensive stage disease",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "relapsed disease",
+        "drugs": [],
+        "effect": "required",
+        "line": 3,
+        "operator": null,
+        "qualifiers": [
+          "recurrent"
+        ],
+        "section": "inclusion",
+        "source_text": "Recurrent or relapsed disease",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "prior chemotherapy and radiotherapy regimens",
+        "drugs": [],
+        "effect": "required",
+        "line": 3,
+        "operator": ">=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "after 1-2 prior chemotherapy and/or radiotherapy regimens",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": "lines",
+        "value": 1.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "prior chemotherapy and radiotherapy regimens",
+        "drugs": [],
+        "effect": "required",
+        "line": 3,
+        "operator": "<=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "after 1-2 prior chemotherapy and/or radiotherapy regimens",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": "lines",
+        "value": 2.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "pleural effusion",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 4,
+        "operator": null,
+        "qualifiers": [
+          "uncontrolled",
+          "severe"
+        ],
+        "section": "exclusion",
+        "source_text": "No unmanageable massive pleural effusion or pericardial effusion by chest CT scan",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "pericardial effusion",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 4,
+        "operator": null,
+        "qualifiers": [
+          "uncontrolled",
+          "severe"
+        ],
+        "section": "exclusion",
+        "source_text": "No unmanageable massive pleural effusion or pericardial effusion by chest CT scan",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "brain metastases",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 5,
+        "operator": null,
+        "qualifiers": [
+          "symptomatic"
+        ],
+        "section": "exclusion",
+        "source_text": "No symptomatic brain metastasis",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "age",
+        "drugs": [],
+        "effect": "required",
+        "line": 8,
+        "operator": ">=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "18 and over",
+        "time_window": null,
+        "type": "age",
+        "unit": "years",
+        "value": 18.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "ECOG performance status",
+        "drugs": [],
+        "effect": "required",
+        "line": 10,
+        "operator": "<=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "ECOG 0-2",
+        "time_window": null,
+        "type": "performance_status",
+        "unit": "points",
+        "value": 2.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "life expectancy",
+        "drugs": [],
+        "effect": "required",
+        "line": 12,
+        "operator": ">",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "More than 3 months",
+        "time_window": null,
+        "type": "life_expectancy",
+        "unit": "months",
+        "value": 3.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "absolute granulocyte count",
+        "drugs": [],
+        "effect": "required",
+        "line": 14,
+        "operator": ">=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Absolute granulocyte count ≥ 1,500/mm\\^3",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "/mm3",
+        "value": 1500.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "platelet count",
+        "drugs": [],
+        "effect": "required",
+        "line": 15,
+        "operator": ">=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Platelet count ≥ 100,000/mm\\^3",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "/mm3",
+        "value": 100000.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "hemoglobin",
+        "drugs": [],
+        "effect": "required",
+        "line": 16,
+        "operator": ">=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Hemoglobin ≥ 8.5 g/dL",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "g/dL",
+        "value": 8.5
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "ALT",
+        "drugs": [],
+        "effect": "required",
+        "line": 18,
+        "operator": "<=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "ALT and AST ≤ 2 times upper limit of normal",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "x ULN",
+        "value": 2.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "AST",
+        "drugs": [],
+        "effect": "required",
+        "line": 18,
+        "operator": "<=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "ALT and AST ≤ 2 times upper limit of normal",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "x ULN",
+        "value": 2.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "bilirubin",
+        "drugs": [],
+        "effect": "required",
+        "line": 19,
+        "operator": "<=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Bilirubin ≤ 1.5 mg/dL",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "mg/dL",
+        "value": 1.5
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "normal creatinine",
+        "drugs": [],
+        "effect": "required",
+        "line": 21,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Creatinine normal",
+        "time_window": null,
+        "type": "organ_function",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "hypertension",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 23,
+        "operator": null,
+        "qualifiers": [
+          "uncontrolled"
+        ],
+        "section": "exclusion",
+        "source_text": "No uncontrolled hypertension",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "unstable angina",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 24,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "No unstable angina",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "congestive heart failure",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 25,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "No congestive heart failure",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "myocardial infarction",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 26,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "No myocardial infarction within the past year",
+        "time_window": {
+          "amount": 1.0,
+          "anchor": "not_stated",
+          "relation": "within",
+          "text": "within the past year",
+          "unit": "years"
+        },
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "ventricular arrhythmia",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 27,
+        "operator": null,
+        "qualifiers": [
+          "requiring_treatment"
+        ],
+        "section": "exclusion",
+        "source_text": "No ventricular arrhythmia requiring medical intervention",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "cardiovascular disease",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 28,
+        "operator": null,
+        "qualifiers": [
+          "severe"
+        ],
+        "section": "exclusion",
+        "source_text": "No other serious cardiovascular disease",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "arterial oxygen pressure",
+        "drugs": [],
+        "effect": "required",
+        "line": 30,
+        "operator": ">=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Arterial oxygen pressure (PaO_2) ≥ 70 torr",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "mmHg",
+        "value": 70.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "interstitial pneumonitis",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 31,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "No interstitial pneumonitis or pulmonary fibrosis by chest x-ray",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "pulmonary fibrosis",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 31,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "No interstitial pneumonitis or pulmonary fibrosis by chest x-ray",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "diarrhea",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 33,
+        "operator": null,
+        "qualifiers": [
+          "severe"
+        ],
+        "section": "exclusion",
+        "source_text": "No serious diarrhea",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "paralytic ileus",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 34,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "No paralytic or obstructive ileus",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "obstructive ileus",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 34,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "No paralytic or obstructive ileus",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "pregnancy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 36,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Not pregnant or nursing",
+        "time_window": null,
+        "type": "pregnancy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "breastfeeding",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 36,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Not pregnant or nursing",
+        "time_window": null,
+        "type": "pregnancy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "diabetes",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 37,
+        "operator": null,
+        "qualifiers": [
+          "uncontrolled"
+        ],
+        "section": "exclusion",
+        "source_text": "No uncontrolled diabetes",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "infectious disorder",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 38,
+        "operator": null,
+        "qualifiers": [
+          "severe"
+        ],
+        "section": "exclusion",
+        "source_text": "No severe infectious disorder",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "anthracycline above upper cumulative dose limit",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 44,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "No prior anthracycline or its derivatives at > the upper dose limit",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "daunorubicin cumulative dose",
+        "drugs": [
+          "daunorubicin"
+        ],
+        "effect": "excluded",
+        "line": 44,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "daunorubicin ≥ 25 mg/kg",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "doxorubicin cumulative dose",
+        "drugs": [
+          "doxorubicin"
+        ],
+        "effect": "excluded",
+        "line": 44,
+        "operator": ">=",
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "doxorubicin ≥ 500 mg/m\\^2",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": "mg/m2",
+        "value": 500.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "epirubicin cumulative dose",
+        "drugs": [
+          "epirubicin"
+        ],
+        "effect": "excluded",
+        "line": 44,
+        "operator": ">=",
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "epirubicin ≥ 900 mg/m\\^2",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": "mg/m2",
+        "value": 900.0
+      }
+    ],
+    "fit_issues": [
+      {
+        "issue": "no_good_fit",
+        "item": "daunorubicin ≥ 25 mg/kg",
+        "note": "mg/kg is not an allowed unit, so the daunorubicin dose limit is recorded without a number."
+      },
+      {
+        "issue": "missing_info",
+        "item": "Creatinine normal",
+        "note": "No numeric creatinine limit is given, only 'normal', so it is recorded as organ function."
+      }
+    ],
+    "non_criteria": [
+      {
+        "kind": "heading",
+        "line": 0
+      },
+      {
+        "kind": "heading",
+        "line": 6
+      },
+      {
+        "kind": "heading",
+        "line": 7
+      },
+      {
+        "kind": "heading",
+        "line": 9
+      },
+      {
+        "kind": "heading",
+        "line": 11
+      },
+      {
+        "kind": "heading",
+        "line": 13
+      },
+      {
+        "kind": "heading",
+        "line": 17
+      },
+      {
+        "kind": "heading",
+        "line": 20
+      },
+      {
+        "kind": "heading",
+        "line": 22
+      },
+      {
+        "kind": "heading",
+        "line": 29
+      },
+      {
+        "kind": "heading",
+        "line": 32
+      },
+      {
+        "kind": "heading",
+        "line": 35
+      },
+      {
+        "kind": "heading",
+        "line": 39
+      },
+      {
+        "kind": "heading",
+        "line": 40
+      },
+      {
+        "kind": "heading",
+        "line": 42
+      },
+      {
+        "kind": "heading",
+        "line": 45
+      },
+      {
+        "kind": "heading",
+        "line": 47
+      },
+      {
+        "kind": "heading",
+        "line": 49
+      },
+      {
+        "kind": "note",
+        "line": 41
+      },
+      {
+        "kind": "note",
+        "line": 46
+      },
+      {
+        "kind": "note",
+        "line": 50
+      },
+      {
+        "kind": "reference",
+        "line": 43
+      },
+      {
+        "kind": "reference",
+        "line": 48
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T22:35:54+00:00",
+    "input_hash": "1676ab8d6a4d9d30509537df327ad500af9a0a92973dad983b7509ee84842fc6",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "eligibility_v2",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "2 fit issue(s) reported"
+  ],
+  "input_hash": "2f53e523ae71cc40de3b54fbe31b9221e6bf0b30f0caf210796f3a066641a597",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "missing_info",
+        "item": "drug: ZL-1310",
+        "note": "The record never says what kind of drug ZL-1310 is, so no treatment tag was assigned for it."
+      },
+      {
+        "issue": "ambiguous",
+        "item": "no prior systemic treatment other than 1 cycle of platinum-based chemotherapy",
+        "note": "Part 3 starts after one cycle of first-line chemotherapy; it was tagged first_line, though it is close to early maintenance."
+      }
+    ],
+    "proposals": [],
+    "tags": [
+      {
+        "evidence_text": "For Part 1, participants must have SCLC that has progressed or recurred following at least 1 line of platinum-based anti-cancer therapy.",
+        "tag_id": "relapsed_refractory"
+      },
+      {
+        "evidence_text": "For Part 3, participants must have extensive-stage SCLC (ES-SCLC)",
+        "tag_id": "extensive_stage"
+      },
+      {
+        "evidence_text": "with no prior systemic treatment other than 1 cycle of platinum-based chemotherapy",
+        "tag_id": "first_line"
+      },
+      {
+        "evidence_text": "Participants with treated brain metastases are eligible provided they meet the criteria specified in the protocol.",
+        "tag_id": "brain_metastases"
+      },
+      {
+        "evidence_text": "drug: Tarlatamab",
+        "tag_id": "t_cell_engager"
+      },
+      {
+        "evidence_text": "With or Without Anti-PD-L1",
+        "tag_id": "checkpoint_inhibitor"
+      },
+      {
+        "evidence_text": "Tarlatamab in Combination With ZL-1310 With or Without Anti-PD-L1",
+        "tag_id": "combination_regimen"
+      },
+      {
+        "evidence_text": "to determine the maximum tolerated combination dose (MTCD)",
+        "tag_id": "first_in_human"
+      },
+      {
+        "evidence_text": "Participants with Histologically or cytologically confirmed SCLC:",
+        "tag_id": "sclc_focused"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T22:35:55+00:00",
+    "input_hash": "2f53e523ae71cc40de3b54fbe31b9221e6bf0b30f0caf210796f3a066641a597",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

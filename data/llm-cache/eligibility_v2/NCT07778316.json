@@ -1,0 +1,863 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "fit issue: ambiguous: symptomatic congestive heart failure (New York Heart Associa",
+    "fit issue: missing_info: Presence or history of viral infection based on criteria per"
+  ],
+  "input_hash": "fff73b1ebca5d22f8841df7fec8ea3a7fbad02924f497c25ceffd041e1679317",
+  "output": {
+    "criteria": [
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "informed consent",
+        "drugs": [],
+        "effect": "required",
+        "line": 0,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Participant has provided informed consent prior to initiation of any study specific activities/procedures.",
+        "time_window": null,
+        "type": "consent",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "age",
+        "drugs": [],
+        "effect": "required",
+        "line": 1,
+        "operator": ">=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Age ≥ 18 years",
+        "time_window": null,
+        "type": "age",
+        "unit": "years",
+        "value": 18.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "small cell lung cancer",
+        "drugs": [],
+        "effect": "required",
+        "line": 2,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Histologically or cytologically confirmed SCLC",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": 1,
+        "applies_to": "all",
+        "concept": "disease progression",
+        "drugs": [],
+        "effect": "required",
+        "line": 2,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "with demonstrated progression or relapse.",
+        "time_window": null,
+        "type": "treatment_response",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": 1,
+        "applies_to": "all",
+        "concept": "relapse",
+        "drugs": [],
+        "effect": "required",
+        "line": 2,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "with demonstrated progression or relapse.",
+        "time_window": null,
+        "type": "treatment_response",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "platinum-based regimen",
+        "drugs": [],
+        "effect": "required",
+        "line": 3,
+        "operator": "=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Participants who progressed or recurred following 1 platinum-based regimen.",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": "lines",
+        "value": 1.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "measurable disease",
+        "drugs": [],
+        "effect": "required",
+        "line": 4,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Measurable disease as defined per RECIST 1.1 within the 21-day screening period.",
+        "time_window": {
+          "amount": 21.0,
+          "anchor": "screening",
+          "relation": "within",
+          "text": "within the 21-day screening period",
+          "unit": "days"
+        },
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "ECOG performance status",
+        "drugs": [],
+        "effect": "required",
+        "line": 5,
+        "operator": "<=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Eastern Cooperative Oncology Group (ECOG) PS of 0 or 1.",
+        "time_window": null,
+        "type": "performance_status",
+        "unit": "points",
+        "value": 1.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "life expectancy",
+        "drugs": [],
+        "effect": "required",
+        "line": 6,
+        "operator": ">=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Minimum life expectancy of 12 weeks.",
+        "time_window": null,
+        "type": "life_expectancy",
+        "unit": "weeks",
+        "value": 12.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "adequate organ function",
+        "drugs": [],
+        "effect": "required",
+        "line": 7,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Adequate organ function.",
+        "time_window": null,
+        "type": "organ_function",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "people_with_brain_metastases",
+        "concept": "protocol-defined considerations for CNS metastases",
+        "drugs": [],
+        "effect": "required",
+        "line": 8,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "History of central nervous system (CNS) metastases are allowed with considerations defined in the protocol.",
+        "time_window": null,
+        "type": "other",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "non-small cell lung cancer",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 10,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "Any previous diagnosis of non-small cell lung cancer (NSCLC), epidermal growth factor receptor (EGFR) activating mutation that has transformed to SCLC, or mixed SCLC and NSCLC histology, with exceptions defined in the protocol.",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "EGFR-mutant cancer transformed to SCLC",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 10,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "epidermal growth factor receptor (EGFR) activating mutation that has transformed to SCLC",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "mixed SCLC and NSCLC histology",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 10,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "mixed SCLC and NSCLC histology, with exceptions defined in the protocol.",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "myocardial infarction",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 12,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Myocardial infarction and/or symptomatic congestive heart failure (New York Heart Association > class II) within 6 months prior to first dose of study treatment.",
+        "time_window": {
+          "amount": 6.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 6 months prior to first dose of study treatment",
+          "unit": "months"
+        },
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "congestive heart failure",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 12,
+        "operator": ">",
+        "qualifiers": [
+          "symptomatic"
+        ],
+        "section": "exclusion",
+        "source_text": "symptomatic congestive heart failure (New York Heart Association > class II) within 6 months prior to first dose of study treatment.",
+        "time_window": {
+          "amount": 6.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 6 months prior to first dose of study treatment",
+          "unit": "months"
+        },
+        "type": "comorbidity",
+        "unit": "points",
+        "value": 2.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "arterial thrombosis",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 13,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "History of arterial thrombosis (e.g., stroke or transient ischemic attack) within 6 months prior to first dose of study treatment.",
+        "time_window": {
+          "amount": 6.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 6 months prior to first dose of study treatment",
+          "unit": "months"
+        },
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "interstitial lung disease requiring immunosuppressive treatment",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 14,
+        "operator": null,
+        "qualifiers": [
+          "history",
+          "requiring_treatment"
+        ],
+        "section": "exclusion",
+        "source_text": "Current evidence or history of ILD (interstitial lung disease) that required steroids or other immunosuppressive treatment.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "other malignancy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 15,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "History of other malignancy within the past 2 years, with exceptions defined in the protocol.",
+        "time_window": {
+          "amount": 2.0,
+          "anchor": "not_stated",
+          "relation": "within",
+          "text": "within the past 2 years",
+          "unit": "years"
+        },
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "viral infection",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 16,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "Presence or history of viral infection based on criteria per protocol.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "solid organ transplant",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 17,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "History of solid organ transplantation.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "systemic infection requiring antibiotics",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 18,
+        "operator": null,
+        "qualifiers": [
+          "active",
+          "uncontrolled",
+          "requiring_treatment"
+        ],
+        "section": "exclusion",
+        "source_text": "Symptoms and/or radiographic signs that indicate an acute and/or uncontrolled active systemic infection requiring antibiotics within 7 days prior to the first dose study treatment.",
+        "time_window": {
+          "amount": 7.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 7 days prior to the first dose study treatment",
+          "unit": "days"
+        },
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "sensitivity to study products",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 19,
+        "operator": null,
+        "qualifiers": [
+          "known"
+        ],
+        "section": "exclusion",
+        "source_text": "Known sensitivity or a contraindication to any of the products or components.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "contraindication to study products",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 19,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Known sensitivity or a contraindication to any of the products or components.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "pleural effusion",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 20,
+        "operator": null,
+        "qualifiers": [
+          "uncontrolled",
+          "requiring_treatment",
+          "recurrent"
+        ],
+        "section": "exclusion",
+        "source_text": "Uncontrolled pleural effusion, pericardial effusion, or ascites requiring recurrent drainage procedures.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "pericardial effusion",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 20,
+        "operator": null,
+        "qualifiers": [
+          "uncontrolled",
+          "requiring_treatment",
+          "recurrent"
+        ],
+        "section": "exclusion",
+        "source_text": "Uncontrolled pleural effusion, pericardial effusion, or ascites requiring recurrent drainage procedures.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "ascites",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 20,
+        "operator": null,
+        "qualifiers": [
+          "uncontrolled",
+          "requiring_treatment",
+          "recurrent"
+        ],
+        "section": "exclusion",
+        "source_text": "Uncontrolled pleural effusion, pericardial effusion, or ascites requiring recurrent drainage procedures.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "systemic anticancer therapy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 22,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Prior systemic anticancer therapy within 30 days of enrolment",
+        "time_window": {
+          "amount": 30.0,
+          "anchor": "enrollment",
+          "relation": "within",
+          "text": "within 30 days of enrolment",
+          "unit": "days"
+        },
+        "type": "washout",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "adverse events from immune-mediated therapy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 23,
+        "operator": null,
+        "qualifiers": [
+          "history",
+          "severe"
+        ],
+        "section": "exclusion",
+        "source_text": "Prior history of severe or life-threatening events from any immune-mediated therapy.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "systemic corticosteroid therapy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 24,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Receiving systemic corticosteroid therapy or any other form of immunosuppressive therapy within 14 days prior to first dose of study treatment.",
+        "time_window": {
+          "amount": 14.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 14 days prior to first dose of study treatment",
+          "unit": "days"
+        },
+        "type": "concurrent_medication",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "immunosuppressive therapy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 24,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Receiving systemic corticosteroid therapy or any other form of immunosuppressive therapy within 14 days prior to first dose of study treatment.",
+        "time_window": {
+          "amount": 14.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 14 days prior to first dose of study treatment",
+          "unit": "days"
+        },
+        "type": "concurrent_medication",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "live vaccine",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 25,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Live and live-attenuated vaccines within 28 days prior to the start of study treatment.",
+        "time_window": {
+          "amount": 28.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 28 days prior to the start of study treatment",
+          "unit": "days"
+        },
+        "type": "concurrent_medication",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "live-attenuated vaccine",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 25,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Live and live-attenuated vaccines within 28 days prior to the start of study treatment.",
+        "time_window": {
+          "amount": 28.0,
+          "anchor": "first_dose",
+          "relation": "within",
+          "text": "within 28 days prior to the start of study treatment",
+          "unit": "days"
+        },
+        "type": "concurrent_medication",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "anticancer therapy for another malignancy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 26,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Receiving another anticancer therapy for a malignancy other than SCLC.",
+        "time_window": null,
+        "type": "concurrent_medication",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "anticancer therapy for SCLC",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 27,
+        "operator": ">",
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "More than 1 prior line of anticancer therapy for SCLC.",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": "lines",
+        "value": 1.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "participation in a tarlatamab clinical trial",
+        "drugs": [
+          "tarlatamab"
+        ],
+        "effect": "excluded",
+        "line": 28,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Participation in a tarlatamab clinical trial or prior therapy with any selective inhibitor of the delta-like ligand 3 (DLL3) pathway.",
+        "time_window": null,
+        "type": "administrative",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "DLL3-targeted therapy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 28,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "prior therapy with any selective inhibitor of the delta-like ligand 3 (DLL3) pathway.",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "treatment in another investigational trial",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 29,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Treatment in an alternative investigational trial within 28 days prior to enrolment.",
+        "time_window": {
+          "amount": 28.0,
+          "anchor": "enrollment",
+          "relation": "within",
+          "text": "within 28 days prior to enrolment",
+          "unit": "days"
+        },
+        "type": "administrative",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "hypersensitivity to similar products",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 30,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "History of allergy or hypersensitivity to similar products (eg, drugs with a similar chemical structure or other monoclonal antibody) or any excipient.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "hypersensitivity to excipients",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 30,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "History of allergy or hypersensitivity to similar products (eg, drugs with a similar chemical structure or other monoclonal antibody) or any excipient.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "ability to receive subcutaneous injections",
+        "drugs": [],
+        "effect": "required",
+        "line": 32,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Participants unable to have SC injections administered in the abdomen or thigh.",
+        "time_window": null,
+        "type": "other",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "ability to complete study procedures",
+        "drugs": [],
+        "effect": "required",
+        "line": 33,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Participant unlikely to be able to complete all protocol-required procedures, restrictions and requirements.",
+        "time_window": null,
+        "type": "administrative",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "other clinically significant disorder",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 34,
+        "operator": null,
+        "qualifiers": [
+          "clinically_significant"
+        ],
+        "section": "exclusion",
+        "source_text": "History or evidence of any other clinically significant disorder, condition, or disease that, in the opinion of the investigator, would pose a risk to participant safety.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      }
+    ],
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "symptomatic congestive heart failure (New York Heart Association > class II)",
+        "note": "New York Heart Association class is not a listed unit, so it is recorded on a points scale."
+      },
+      {
+        "issue": "missing_info",
+        "item": "Presence or history of viral infection based on criteria per protocol.",
+        "note": "The viral infection criteria are only in the protocol, so the specific infections cannot be listed."
+      }
+    ],
+    "non_criteria": [
+      {
+        "kind": "heading",
+        "line": 9
+      },
+      {
+        "kind": "heading",
+        "line": 11
+      },
+      {
+        "kind": "heading",
+        "line": 21
+      },
+      {
+        "kind": "heading",
+        "line": 31
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T22:16:57+00:00",
+    "input_hash": "fff73b1ebca5d22f8841df7fec8ea3a7fbad02924f497c25ceffd041e1679317",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "eligibility_v2",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

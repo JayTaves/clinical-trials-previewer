@@ -1,38 +1,22 @@
 {
-  "cost_usd": 0.041284,
+  "cost_usd": 0.0,
   "errors": [],
-  "flags": [
-    "1 new tag(s) proposed",
-    "1 fit issue(s) reported"
-  ],
-  "input_hash": "6e6c324fd52092086f42a3176e515231bbb9fe21179e28ee3ecab78b709b5abf",
+  "flags": [],
+  "input_hash": "fbc6fabd853326113c7f6adc1ab24bca2a92894586b011f533aaef8574caea4b",
   "output": {
-    "fit_issues": [
-      {
-        "issue": "ambiguous",
-        "item": "chemotherapy free-interval [CTFI] (duration from stop date of the platinum agent in 1L therapy to radiological PD) of ≥30 days",
-        "note": "A 30-day CTFI threshold only excludes highly platinum-refractory disease rather than selecting a sensitive or resistant group."
-      }
-    ],
-    "proposals": [
-      {
-        "evidence_text": "a B7-H3 Antibody Drug Conjugate (ADC)",
-        "label": "B7-H3 target",
-        "parent_id": null,
-        "type": "biomarker"
-      }
-    ],
+    "fit_issues": [],
+    "proposals": [],
     "tags": [
       {
-        "evidence_text": "Subjects With Relapsed Small Cell Lung Cancer",
+        "evidence_text": "Relapsed Small Cell Lung Cancer",
         "tag_id": "relapsed_refractory"
       },
       {
-        "evidence_text": "extensive-stage small cell lung cancer (ES-SCLC)",
+        "evidence_text": "Has histologically or cytologically documented extensive-stage small cell lung cancer (ES-SCLC).",
         "tag_id": "extensive_stage"
       },
       {
-        "evidence_text": "chemotherapy free-interval [CTFI] (duration from stop date of the platinum agent in 1L therapy to radiological PD) of ≥30 days",
+        "evidence_text": "a chemotherapy free-interval [CTFI] (duration from stop date of the platinum agent in 1L therapy to radiological PD) of ≥30 days",
         "tag_id": "platinum_sensitivity"
       },
       {
@@ -44,29 +28,33 @@
         "tag_id": "antibody_drug_conjugate"
       },
       {
+        "evidence_text": "Ifinatamab Deruxtecan (I-DXd), a B7-H3 Antibody Drug Conjugate (ADC)",
+        "tag_id": "b7h3"
+      },
+      {
         "evidence_text": "drug: Topotecan; drug: Amrubicin; drug: Lurbinectedin",
         "tag_id": "other_chemotherapy"
       },
       {
-        "evidence_text": "Relapsed Small Cell Lung Cancer (SCLC)",
-        "tag_id": "sclc_focused"
+        "evidence_text": "A Phase 3, Multicenter, Randomized, Open-label Study",
+        "tag_id": "randomized_controlled"
       },
       {
-        "evidence_text": "Phase 3, Multicenter, Randomized, Open-label Study",
-        "tag_id": "randomized_controlled"
+        "evidence_text": "Condition MeSH terms: Small Cell Lung Carcinoma",
+        "tag_id": "sclc_focused"
       }
     ]
   },
   "provenance": {
-    "generated_at": "2026-12-21T19:05:18+00:00",
-    "input_hash": "6e6c324fd52092086f42a3176e515231bbb9fe21179e28ee3ecab78b709b5abf",
-    "model": "claude-opus-5-5",
-    "prompt_version": "tagging_v1+taxonomy1",
-    "validation_status": "flagged"
+    "generated_at": "2026-12-21T22:35:54+00:00",
+    "input_hash": "fbc6fabd853326113c7f6adc1ab24bca2a92894586b011f533aaef8574caea4b",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
+    "validation_status": "passed"
   },
   "repairs": 0,
   "usage": {
-    "input_tokens": 7126,
-    "output_tokens": 639
+    "input_tokens": 0,
+    "output_tokens": 0
   }
 }

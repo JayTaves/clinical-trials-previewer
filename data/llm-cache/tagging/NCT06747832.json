@@ -1,16 +1,16 @@
 {
-  "cost_usd": 0.036988,
+  "cost_usd": 0.0,
   "errors": [],
   "flags": [
     "1 fit issue(s) reported"
   ],
-  "input_hash": "987203eaa30f9b267481be04c9e409710921e4e30b28a839bcf66fb7b2966e0e",
+  "input_hash": "e212a9a1dc8aae6c960f136ff49278a1ce7f25e714d4337b9183f0c903bc2306",
   "output": {
     "fit_issues": [
       {
         "issue": "ambiguous",
         "item": "locally advanced unresectable or metastatic small cell lung cancer",
-        "note": "Stage spans both limited and extensive disease, so neither stage tag was assigned."
+        "note": "Could include limited- or extensive-stage disease, so no stage tag was assigned."
       }
     ],
     "proposals": [],
@@ -20,16 +20,16 @@
         "tag_id": "maintenance"
       },
       {
-        "evidence_text": "Induced pluripotent setm cells(iPSCs) derived NK cells",
+        "evidence_text": "iNK Cell therapy group",
         "tag_id": "cell_therapy"
-      },
-      {
-        "evidence_text": "Conditions: Small Cell Lung Cancer",
-        "tag_id": "sclc_focused"
       },
       {
         "evidence_text": "Single-center, Single-arm Clinical Study",
         "tag_id": "single_arm"
+      },
+      {
+        "evidence_text": "Conditions: Small Cell Lung Cancer",
+        "tag_id": "sclc_focused"
       },
       {
         "evidence_text": "asymptomatic CNS metastases, or asymptomatic after local treatment and stable condition for 4 weeks can be enrolled",
@@ -38,15 +38,15 @@
     ]
   },
   "provenance": {
-    "generated_at": "2026-12-21T18:58:49+00:00",
-    "input_hash": "987203eaa30f9b267481be04c9e409710921e4e30b28a839bcf66fb7b2966e0e",
-    "model": "claude-opus-5-5",
-    "prompt_version": "tagging_v1+taxonomy1",
+    "generated_at": "2026-12-21T22:35:54+00:00",
+    "input_hash": "e212a9a1dc8aae6c960f136ff49278a1ce7f25e714d4337b9183f0c903bc2306",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
     "validation_status": "flagged"
   },
   "repairs": 0,
   "usage": {
-    "input_tokens": 7557,
-    "output_tokens": 338
+    "input_tokens": 0,
+    "output_tokens": 0
   }
 }

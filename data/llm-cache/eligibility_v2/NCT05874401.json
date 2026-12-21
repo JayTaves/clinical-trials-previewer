@@ -1,0 +1,446 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "fit issue: no_good_fit: except for adjuvant hormonal therapy for breast cancer and p",
+    "fit issue: no_good_fit: except for curatively treated solid tumors with no evidence "
+  ],
+  "input_hash": "35695d3112c5aca464b103a75c2a4e99c2a4bd2493a1391c1f79186c331133e4",
+  "output": {
+    "criteria": [
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "extensive-stage disease",
+        "drugs": [],
+        "effect": "required",
+        "line": 0,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "ES-SCLC",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "small cell lung cancer",
+        "drugs": [],
+        "effect": "required",
+        "line": 0,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "confirmed diagnosis of SCLC by histology or cytology",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "disease progression",
+        "drugs": [],
+        "effect": "required",
+        "line": 1,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Progression during or after prior first or second line chemotherapy",
+        "time_window": null,
+        "type": "treatment_response",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "prior lines of chemotherapy",
+        "drugs": [],
+        "effect": "required",
+        "line": 1,
+        "operator": ">=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "prior first or second line chemotherapy",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": "lines",
+        "value": 1.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "prior lines of chemotherapy",
+        "drugs": [],
+        "effect": "required",
+        "line": 1,
+        "operator": "<=",
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "prior first or second line chemotherapy",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": "lines",
+        "value": 2.0
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "platinum-containing combination chemotherapy",
+        "drugs": [],
+        "effect": "required",
+        "line": 1,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "First-line regimen must have been a platinum-containing combination.",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": 1,
+        "applies_to": "all",
+        "concept": "measurable disease",
+        "drugs": [],
+        "effect": "required",
+        "line": 2,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Measurable or evaluable disease as defined by RECIST v1.1",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": 1,
+        "applies_to": "all",
+        "concept": "evaluable disease",
+        "drugs": [],
+        "effect": "required",
+        "line": 2,
+        "operator": null,
+        "qualifiers": [],
+        "section": "inclusion",
+        "source_text": "Measurable or evaluable disease as defined by RECIST v1.1",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "topotecan",
+        "drugs": [
+          "topotecan"
+        ],
+        "effect": "excluded",
+        "line": 3,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "History of topotecan (or other topoisomerase I inhibitor) or trilaciclib treatment for SCLC",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "topoisomerase I inhibitor",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 3,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "History of topotecan (or other topoisomerase I inhibitor) or trilaciclib treatment for SCLC",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "trilaciclib",
+        "drugs": [
+          "trilaciclib"
+        ],
+        "effect": "excluded",
+        "line": 3,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "History of topotecan (or other topoisomerase I inhibitor) or trilaciclib treatment for SCLC",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "chemotherapy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 4,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Any chemotherapy, immunotherapy, biologic, investigational, or hormonal therapy for cancer treatment within 3 weeks",
+        "time_window": {
+          "amount": 3.0,
+          "anchor": "not_stated",
+          "relation": "within",
+          "text": "within 3 weeks",
+          "unit": "weeks"
+        },
+        "type": "washout",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "immunotherapy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 4,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Any chemotherapy, immunotherapy, biologic, investigational, or hormonal therapy for cancer treatment within 3 weeks",
+        "time_window": {
+          "amount": 3.0,
+          "anchor": "not_stated",
+          "relation": "within",
+          "text": "within 3 weeks",
+          "unit": "weeks"
+        },
+        "type": "washout",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "biologic therapy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 4,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Any chemotherapy, immunotherapy, biologic, investigational, or hormonal therapy for cancer treatment within 3 weeks",
+        "time_window": {
+          "amount": 3.0,
+          "anchor": "not_stated",
+          "relation": "within",
+          "text": "within 3 weeks",
+          "unit": "weeks"
+        },
+        "type": "washout",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "investigational therapy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 4,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Any chemotherapy, immunotherapy, biologic, investigational, or hormonal therapy for cancer treatment within 3 weeks",
+        "time_window": {
+          "amount": 3.0,
+          "anchor": "not_stated",
+          "relation": "within",
+          "text": "within 3 weeks",
+          "unit": "weeks"
+        },
+        "type": "washout",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "hormonal therapy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 4,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Any chemotherapy, immunotherapy, biologic, investigational, or hormonal therapy for cancer treatment within 3 weeks",
+        "time_window": {
+          "amount": 3.0,
+          "anchor": "not_stated",
+          "relation": "within",
+          "text": "within 3 weeks",
+          "unit": "weeks"
+        },
+        "type": "washout",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "brain metastases",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 5,
+        "operator": null,
+        "qualifiers": [
+          "requiring_treatment"
+        ],
+        "section": "exclusion",
+        "source_text": "Presence of brain metastases/leptomeningeal disease requiring immediate treatment with radiation therapy or steroids",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "leptomeningeal disease",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 5,
+        "operator": null,
+        "qualifiers": [
+          "requiring_treatment"
+        ],
+        "section": "exclusion",
+        "source_text": "Presence of brain metastases/leptomeningeal disease requiring immediate treatment with radiation therapy or steroids",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "radiotherapy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 6,
+        "operator": null,
+        "qualifiers": [],
+        "section": "exclusion",
+        "source_text": "Radiotherapy within 2 weeks",
+        "time_window": {
+          "amount": 2.0,
+          "anchor": "not_stated",
+          "relation": "within",
+          "text": "within 2 weeks",
+          "unit": "weeks"
+        },
+        "type": "washout",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "interstitial lung disease",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 7,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "History of ILD/pneumonitis",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "pneumonitis",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 7,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "History of ILD/pneumonitis",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "other malignancy",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 8,
+        "operator": null,
+        "qualifiers": [
+          "history"
+        ],
+        "section": "exclusion",
+        "source_text": "History of other malignancies",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      }
+    ],
+    "fit_issues": [
+      {
+        "issue": "no_good_fit",
+        "item": "except for adjuvant hormonal therapy for breast cancer and prostate cancer",
+        "note": "Exceptions to an exclusion cannot be attached to the washout criteria."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "except for curatively treated solid tumors with no evidence of disease for ≥ 2 years or other NCS cancers",
+        "note": "The carve-out for curatively treated cancers disease-free for 2 years (and 'NCS cancers', likely a typo) cannot be attached to the malignancy exclusion."
+      }
+    ],
+    "non_criteria": []
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T22:35:54+00:00",
+    "input_hash": "35695d3112c5aca464b103a75c2a4e99c2a4bd2493a1391c1f79186c331133e4",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "eligibility_v2",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

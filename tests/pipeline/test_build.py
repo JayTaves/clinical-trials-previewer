@@ -1,0 +1,58 @@
+import json
+
+from pipeline.build import _with_evidence, load_enrichment
+from pipeline.models import Term
+from pipeline.tags import Tag, Taxonomy
+from tests.pipeline.test_aggregate import _study
+
+TAX = Taxonomy(version="t", tags=[
+    Tag(id="dll3", label="DLL3 target", type="biomarker", definition="d", drugs=["tarlatamab"]),
+    Tag(id="sclc_focused", label="SCLC only", type="scope", definition="d"),
+])
+PROV = {"model": "m", "prompt_version": "p", "input_hash": "h", "generated_at": "2026-12-21T00:00:00+00:00",
+        "validation_status": "passed"}
+
+
+def _cache(tmp_path, tags):
+    d = tmp_path / "tagging"
+    d.mkdir()
+    (d / "NCT1.json").write_text(json.dumps({"provenance": PROV, "output": {"tags": tags, "proposals": [], "fit_issues": []}}))
+    return tmp_path
+
+
+def test_listed_treatment_adds_its_tag_with_treatment_source(tmp_path):
+    study = _study(drugs=[("DRUG", "Tarlatamab", ())])
+    cache = _cache(tmp_path, [{"tag_id": "sclc_focused", "evidence_text": "small cell"}])
+    tags = load_enrichment("NCT1", TAX, cache, study).tags.tags
+    assert [(t.id, t.source, t.evidence_text) for t in tags] == [
+        ("sclc_focused", "ai", "small cell"), ("dll3", "treatment", "Tarlatamab")]
+
+
+def test_ai_evidence_wins_when_the_ai_also_assigned_the_tag(tmp_path):
+    study = _study(drugs=[("DRUG", "Tarlatamab", ())])
+    cache = _cache(tmp_path, [{"tag_id": "dll3", "evidence_text": "targets DLL3"}])
+    tags = load_enrichment("NCT1", TAX, cache, study).tags.tags
+    assert [(t.id, t.source) for t in tags] == [("dll3", "ai")]
+
+
+def test_treatment_implied_topic_rows_say_so(tmp_path):
+    study = _study(drugs=[("DRUG", "Tarlatamab", ())])
+    enrichment = load_enrichment("NCT1", TAX, _cache(tmp_path, []), study)
+    rows = _with_evidence([Term(key="tag:dll3", label="DLL3 target", kind="tag", sources=["tag"])], enrichment)
+    assert (rows[0].sources, rows[0].evidence) == (["treatment"], "Tarlatamab")
+
+
+def test_cached_ids_add_hand_picked_studies_after_the_sample(tmp_path):
+    from pipeline.build import cached_ids
+
+    (tmp_path / "manifest.json").write_text(json.dumps({"cached_ids": ["NCT2", "NCT1"]}))
+    assert cached_ids(tmp_path) == ["NCT2", "NCT1"]
+    (tmp_path / "added.json").write_text(json.dumps({"note": "n", "ids": ["NCT1", "NCT3"]}))
+    assert cached_ids(tmp_path) == ["NCT2", "NCT1", "NCT3"]
+
+
+def test_index_row_carries_whether_the_study_is_in_the_universe():
+    from pipeline.build import index_row
+
+    assert index_row(_study(), None, None).in_universe is True
+    assert index_row(_study(), None, None, in_universe=False).in_universe is False

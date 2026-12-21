@@ -1,61 +1,47 @@
 {
-  "cost_usd": 0.059648,
+  "cost_usd": 0.0,
   "errors": [],
   "flags": [
-    "1 new tag(s) proposed",
-    "3 fit issue(s) reported"
+    "1 fit issue(s) reported"
   ],
-  "input_hash": "82d839f445d5e68a3716217f93f549a11fe20194744ee9ad95e74b387a8c3694",
+  "input_hash": "8cbf33ecdca3700dbc600f3413989ba0df030d9487df1a326fed210caa813315",
   "output": {
     "fit_issues": [
       {
-        "issue": "ambiguous",
-        "item": "Safety Run-In and Phase II Trial",
-        "note": "Safety run-in with DLT evaluation but no dose escalation, so first_in_human was not assigned."
-      },
-      {
-        "issue": "no_good_fit",
-        "item": "allocation: NON_RANDOMIZED, model: SEQUENTIAL",
-        "note": "Multiple non-randomized arms, so this is neither single_arm nor randomized_controlled."
-      },
-      {
-        "issue": "ambiguous",
-        "item": "Patients must have histologically or cytologically confirmed small cell lung cancer (SCLC) or extrapulmonary small cell cancers.",
-        "note": "Extrapulmonary small cell cancers are included, so sclc_focused does not strictly apply."
+        "issue": "multiple_fit",
+        "item": "bifunctional fusion protein consisting of an anti-programmed death ligand 1 (PDL1) antibody and the extracellular domain of transforming growth factor beta (TGF-beta) receptor type 2, a TGF-beta trap",
+        "note": "M7824 is both a PD-L1 checkpoint inhibitor and a TGF-beta trap; only the checkpoint tag was assigned, though other_targeted could also fit the TGF-beta part."
       }
     ],
-    "proposals": [
-      {
-        "evidence_text": "Patients with SCLC should in addition have received and have disease progression on or after prior immunotherapy.",
-        "label": "Prior immunotherapy required",
-        "parent_id": "relapsed_refractory",
-        "type": "setting"
-      }
-    ],
+    "proposals": [],
     "tags": [
       {
-        "evidence_text": "Subjects with relapsed SCLC (diagnosed with limited or extensive stage disease) with tumor progression on or after at least one prior chemotherapy",
+        "evidence_text": "Relapsed Small Cell Lung Cancers",
         "tag_id": "relapsed_refractory"
       },
       {
-        "evidence_text": "M7824 and Topotecan or Temozolomide",
-        "tag_id": "other_chemotherapy"
-      },
-      {
-        "evidence_text": "bifunctional fusion protein consisting of an anti-programmed death ligand 1 (PDL1) antibody",
+        "evidence_text": "anti-programmed death ligand 1 (PDL1) antibody",
         "tag_id": "checkpoint_inhibitor"
       },
       {
-        "evidence_text": "Arm B (M7824 plus topotecan) and Arm C (M7824 plus temozolomide)",
-        "tag_id": "combination_regimen"
+        "evidence_text": "M7824 plus topotecan or temozolomide in relapsed SCLC",
+        "tag_id": "other_chemotherapy"
       },
       {
-        "evidence_text": "Up to 10 patients with extrapulmonary small cell cancer will be enrolled in arm C",
-        "tag_id": "neuroendocrine"
+        "evidence_text": "Combining immunotherapy, and chemotherapy",
+        "tag_id": "combination_regimen"
       },
       {
         "evidence_text": "subjects who have asymptomatic brain metastases, and those had treatment for their brain metastasis and whose brain disease is stable without steroid therapy for 2 weeks may be enrolled",
         "tag_id": "brain_metastases"
+      },
+      {
+        "evidence_text": "Up to 10 patients with extrapulmonary small cell cancer will be enrolled in arm C",
+        "tag_id": "extrapulmonary_neuroendocrine"
+      },
+      {
+        "evidence_text": "histologically or cytologically confirmed small cell lung cancer (SCLC) or extrapulmonary small cell cancers",
+        "tag_id": "neuroendocrine"
       },
       {
         "evidence_text": "Eastern Cooperative Oncology Group (ECOG) less than or equal to 2",
@@ -64,15 +50,15 @@
     ]
   },
   "provenance": {
-    "generated_at": "2026-12-21T19:00:01+00:00",
-    "input_hash": "82d839f445d5e68a3716217f93f549a11fe20194744ee9ad95e74b387a8c3694",
-    "model": "claude-opus-5-5",
-    "prompt_version": "tagging_v1+taxonomy1",
+    "generated_at": "2026-12-21T22:35:54+00:00",
+    "input_hash": "8cbf33ecdca3700dbc600f3413989ba0df030d9487df1a326fed210caa813315",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "tagging_v1+taxonomy2",
     "validation_status": "flagged"
   },
   "repairs": 0,
   "usage": {
-    "input_tokens": 10967,
-    "output_tokens": 789
+    "input_tokens": 0,
+    "output_tokens": 0
   }
 }

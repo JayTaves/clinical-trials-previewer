@@ -1,0 +1,498 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D003581",
+          "term": "Cytodiagnosis"
+        },
+        {
+          "id": "D003584",
+          "term": "Cytological Techniques"
+        },
+        {
+          "id": "D019411",
+          "term": "Clinical Laboratory Techniques"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D003949",
+          "term": "Diagnostic Techniques, Surgical"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        },
+        {
+          "id": "D013057",
+          "term": "Spectrum Analysis"
+        },
+        {
+          "id": "D002623",
+          "term": "Chemistry Techniques, Analytical"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D001706",
+          "term": "Biopsy"
+        },
+        {
+          "id": "D013048",
+          "term": "Specimen Handling"
+        },
+        {
+          "id": "D009682",
+          "term": "Magnetic Resonance Spectroscopy"
+        },
+        {
+          "id": "C000722655",
+          "term": "AMG 757"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients receive tarlatamab IV over 60 minutes on days 1, 8, and 15 of cycle 1, then on days 1 and 15 of remaining cycles. Cycles repeat every 28 days in the absence of disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Procedure: Biopsy Procedure",
+            "Procedure: Biospecimen Collection",
+            "Procedure: Computed Tomography",
+            "Procedure: Echocardiography Test",
+            "Other: Electronic Health Record Review",
+            "Procedure: Magnetic Resonance Imaging",
+            "Procedure: Multigated Acquisition Scan",
+            "Other: Questionnaire Administration",
+            "Drug: Tarlatamab"
+          ],
+          "label": "Treatment (tarlatamab)",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Treatment (tarlatamab)"
+          ],
+          "description": "Undergo biopsies",
+          "name": "Biopsy Procedure",
+          "otherNames": [
+            "Biopsy",
+            "BIOPSY_TYPE",
+            "Bx"
+          ],
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (tarlatamab)"
+          ],
+          "description": "Undergo blood sample collection",
+          "name": "Biospecimen Collection",
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Specimen Collection"
+          ],
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (tarlatamab)"
+          ],
+          "description": "Undergo computed tomography",
+          "name": "Computed Tomography",
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "Computerized Tomography (CT) scan",
+            "CT",
+            "CT Scan",
+            "Diagnostic CAT Scan",
+            "Diagnostic CAT Scan Service Type",
+            "tomography"
+          ],
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (tarlatamab)"
+          ],
+          "description": "Undergo ECHO",
+          "name": "Echocardiography Test",
+          "otherNames": [
+            "EC",
+            "Echocardiography"
+          ],
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (tarlatamab)"
+          ],
+          "description": "Ancillary studies",
+          "name": "Electronic Health Record Review",
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (tarlatamab)"
+          ],
+          "description": "Undergo MRI",
+          "name": "Magnetic Resonance Imaging",
+          "otherNames": [
+            "Magnetic Resonance",
+            "Magnetic Resonance Imaging (MRI)",
+            "Magnetic resonance imaging (procedure)",
+            "Magnetic Resonance Imaging Scan",
+            "Medical Imaging, Magnetic Resonance / Nuclear Magnetic Resonance",
+            "MR",
+            "MR Imaging",
+            "MRI",
+            "MRI Scan",
+            "MRIs",
+            "NMR Imaging",
+            "NMRI",
+            "Nuclear Magnetic Resonance Imaging",
+            "sMRI",
+            "Structural MRI"
+          ],
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (tarlatamab)"
+          ],
+          "description": "Undergo MUGA",
+          "name": "Multigated Acquisition Scan",
+          "otherNames": [
+            "Blood Pool Scan",
+            "Equilibrium Radionuclide Angiography",
+            "Gated Blood Pool Imaging",
+            "Gated Heart Pool Scan",
+            "MUGA",
+            "MUGA Scan",
+            "Multi-Gated Acquisition Scan",
+            "Radionuclide Ventriculogram Scan",
+            "Radionuclide Ventriculography",
+            "RNV Scan",
+            "RNVG",
+            "SYMA Scanning",
+            "Synchronized Multigated Acquisition Scanning"
+          ],
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (tarlatamab)"
+          ],
+          "description": "Ancillary studies",
+          "name": "Questionnaire Administration",
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (tarlatamab)"
+          ],
+          "description": "Given IV",
+          "name": "Tarlatamab",
+          "otherNames": [
+            "AMG 757",
+            "AMG-757",
+            "AMG757",
+            "Anti-DLL3 x Anti-CD3 BiTE AMG 757",
+            "Bispecific T-cell Engager Antibody AMG 757",
+            "BiTE Antibody AMG 757",
+            "DLL3/CD3-directed Bispecific T-cell Engager Antibody AMG 757",
+            "Imdelltra",
+            "Tarlatamab-dlle"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive Stage Lung Small Cell Carcinoma"
+      ],
+      "keywords": [
+        "tarlatamab",
+        "Small cell lung cancer",
+        "extensive stage small cell lung cancer",
+        "window of opportunity"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Columbus",
+          "country": "United States",
+          "facility": "Ohio State University Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          },
+          "state": "Ohio",
+          "status": "RECRUITING",
+          "zip": "43210"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial tests the effect of tarlatamab in treating patients with small-cell lung cancer (SCLC) that has spread from where it first started to other parts of the body (extensive-stage). SCLC is an aggressive cancer that has a low 5-year survival rate. Tarlatamab is a bispecific antibody that can bind to two different antigens at the same time. Tarlatamab binds to DLL3, a protein found on the surface of some types of tumor cells, including small-cell lung cancer, and to CD3, which is present on immune system T-cells (a type of white blood cell), and may interfere with tumor cell ability to grow and spread. This may increase the time to progression (growing, spreading, or worsening) and help patients with extensive-stage SCLC live longer.",
+      "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. To assess the 6-month progression-free survival (PFS) rate for extensive-stage SCLC (ES-SCLC) patients treated with tarlatamab as first-line therapy.\n\nII. Interim analysis for futility monitoring: To monitor the rate of rapid disease progression (PD) at 4 weeks, with a goal of \\< 40%.\n\nSECONDARY OBJECTIVES:\n\nI. To evaluate the safety and toxicity of tarlatamab as first-line therapy for ES-SCLC using National Cancer Institute (NCI) Common Terminology Criteria (CTCAE) version 5.0 for all adverse events (AEs) and the American Society for Transplantation and Cellular Therapy (ASTCT) Consensus Grading Criteria for cytokine release syndrome (CRS) and Immune Effector Cell-Associated Neurotoxicity Syndrome (ICANS).\n\nII. To assess objective response rate (ORR), duration of response (DOR), and disease control rate (DCR) in ES-SCLC patients treated with tarlatamab in first-line settings as measured by Response Evaluation Criteria in Solid Tumors (RECIST) version (v) 1.1.\n\nIII. To evaluate the intracranial (ic) antitumor activity of tarlatamab as first-line therapy in ES-SCLC with baseline brain metastasis as measured by ic best ORR, time to intracranial response, icDOR, and icPFS rate at 6 months.\n\nIV. To assess median PFS, 12-month overall survival (OS), and median OS in ES-SCLC patients treated with tarlatamab in first-line settings.\n\nEXPLORATORY OBJECTIVES:\n\nI. To assess quality of life (QoL) as measured by the Functional Assessment of Cancer Therapy-Lung (FACT-L) QOL.\n\nII. To assess the clinical efficacy of platinum-based chemotherapy (PC) and immune checkpoint inhibitors (ICI) in second-line settings (progression on tarlatamab) as measured by time to second progression (PFS2).\n\nIII. To measure the time to initiation of PC and ICI in ES-SCLC (after disease progression on tarlatamab).\n\nOUTLINE:\n\nPatients receive tarlatamab intravenously (IV) over 60 minutes on days 1, 8, and 15 of cycle 1, then on days 1 and 15 of remaining cycles. Cycles repeat every 28 days unless disease progression or unacceptable toxicity occurs.\n\nPatients receive a safety response assessment scan after 4 weeks of starting treatment. Patients with rapid disease progression will immediately start standard of care platinum-based chemotherapy and immune checkpoint inhibitors. Response assessment scans will be done every 8 weeks (2 cycles).\n\nAfter completion of study treatment, patients are followed at 30 days, then every 3 months for up to 2 years."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE",
+          "maskingDescription": "Patients will receive an early safety response assessment scan after 4 weeks of starting treatment. Patients with rapid disease progression will immediately start standard of care platinum based chemotherapy and immune checkpoint inhibitors."
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 39,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Written informed consent and Health Insurance Portability and Accountability Act (HIPAA) authorization for release of personal health information\n\n  * NOTE: HIPAA authorization may be included in the informed consent or obtained separately\n* Age ≥ 18 years at the time of consent\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 2\n* Have a histologically or cytologically documented new diagnosis of the extensive-stage (i.e., metastatic and/or recurrent) SCLC. Patients with multiple lung nodules and/or lymph node involvement that are too extensive or have tumor/nodal volume that is too large to be encompassed in a tolerable radiation plan are allowed\n\n  * Recurrent limited-stage SCLC disease after 6 months of completing standard-of-care systemic platinum-based chemotherapy and radiation can be considered after discussion with the sponsor\n* Measurable disease according to RECIST v 1.1\n* All patients must have brain MRI. Subjects with brain metastases are eligible provided they meet the following criteria:\n\n  * Patients with treated brain metastases are eligible if they completed definitive therapy at least 1 week prior to the first dose of tarlatamab, are asymptomatic (unless symptoms are deemed irreversible by the investigator), and on stable dose of steroids (=\\< 10 mg prednisone equivalent) for at least 7 days prior to study treatment\n  * Patients with asymptomatic untreated brain metastases with no radiological evidence of vasogenic edema may be considered for inclusion after discussion with the sponsor\n* Absolute neutrophil count (ANC) ≥ 1500 cells/uL\n* Platelets ≥ 100,000/uL\n* Hemoglobin ≥ 9.0 g/dL\n* Lymphocyte count ≥ 500/uL\n* Estimated glomerular filtration rate (eGFR) based on MDRD (Modification of Diet in Renal Disease) calculation ≥ 30 mL/min/1.73 m\\^2\n* Total bilirubin \\< 1.5 x upper limit of normal (ULN) (or \\< 2 x ULN for subjects with liver metastases, or \\< 3 x ULN for subjects with known Gilbert disease)\n* Aspartate aminotransferase (AST) \\< 3 x ULN (or \\< 5 x ULN for subjects with liver involvement)\n* Alanine aminotransferase (ALT) \\< 3 x ULN (or \\< 5 x ULN for subjects with liver involvement)\n* Alkaline phosphatase (ALP) \\< 3 x ULN (or \\< 5 x ULN for subjects with liver involvement)\n* Albumin ≥ 2.5 g/dL\n* Patients with indwelling catheters (e.g., PleurX®) are allowed\n* Baseline oxygen saturation ≥ 90% on room air\n* Chronic obstructive pulmonary disease (COPD) patients on stable supplementary oxygen (O2) for at least 6 months may be considered for inclusion after discussion with the sponsor\n* Left ventricular ejection fraction (LVEF) ≥ 50%, no clinically significant pericardial effusion as determined by an ECHO or MUGA, and no clinically significant electrocardiogram (ECG) findings\n* As determined by the enrolling physician or protocol designee, the ability of the subject to understand and comply with study procedures for the entire length of the study\n* Availability of archival tissue, preferably a formalin-fixed, paraffin-embedded (FFPE) tumor tissue block (or ideally at least 15 newly cut unstained slides). For eligibility, only confirmation of archival tissue is needed. Verification of tumor burden in the biopsy is encouraged. For optimal biomarker results, tumor content should be \\> 30% of total tissue area\n* Be willing to provide peripheral blood samples at specified time-points during the study\n\nExclusion Criteria:\n\n* Patients currently participating and receiving study therapy or has participated in a study of an investigational agent and received study therapy within 4 weeks of the first dose of treatment\n* Patients with a prior or concurrent malignancy whose natural history or treatment could potentially interfere with the safety or efficacy assessment of the investigational regimen are not eligible for this trial\n* Symptomatic brain metastases and/or leptomeningeal disease\n* Clinically significant cardiovascular disease per the investigator. Examples include unstable arrhythmia, unstable angina, myocardial infarction, and/or symptomatic congestive heart failure (New York Heart Association class II) within 3 months of the first dose of tarlatamab\n* Current history of active and uncontrolled central nervous system (CNS) disease, such as stroke, transient ischemic attack, epilepsy, CNS vasculitis, or neurodegenerative disease\n\n  * Patients with a history of stroke who have not experienced a stroke or transient ischemic attack in the past 6 months and have no residual neurologic deficits as judged by the investigator are permitted to enroll\n  * Patients with a history of epilepsy who have had controlled symptoms and no seizures in the past 2 years are allowed\n* Subject with symptoms and/or clinical signs and/or radiographic signs that indicate an acute and/or uncontrolled active systemic infection within 7 days prior to the first dose of tarlatamab administration\n\n  * Subject has known active infection requiring parenteral antibiotic treatment. Upon completion of parenteral antibiotics and resolution of symptoms, the subject may be considered eligible for the study from an infection standpoint\n  * NOTE: Simple urinary tract infections and uncomplicated bacterial pharyngitis are permitted if responding to active treatment and after consultation with sponsor. Subjects requiring oral antibiotics who have been afebrile for \\> 72 hours, have no leukocytosis, nor clinical signs of infection are eligible. Screening for chronic infectious conditions is not required unless otherwise noted as an exclusion criterion\n* Subjects with active hepatitis or HIV infection, testing is required\n\n  * Patients with a past or resolved hepatitis B virus (HBV) infection (defined as the presence of hepatitis B core antibody \\[anti-HBc\\] and absence of hepatitis B virus surface antigen \\[HBsAg\\]) are eligible\n  * In patients with evidence of chronic hepatitis B virus (HBV) infection, the HBV viral load must be undetectable on suppressive therapy, if indicated\n  * Patients positive for hepatitis C (HCV) antibody are eligible only if polymerase chain reaction is negative for HCV RNA\n  * Subjects with HIV/AIDS with adequate antiviral therapy to control viral load (i.e., undetectable) and lymphocyte count would be allowed if they are stable and have been on treatment for ≥ 4 weeks prior to the first dose of study drug(s)\n  * Subjects with viral hepatitis with controlled viral load would be allowed while on suppressive antiviral therapy\n* Subject has known sensitivity and immediate hypersensitivity to any components of tarlatamab\n* Prior treatment for SCLC. Subjects with limited-stage SCLC (LS-SCLC) who progressed after 6 months from completing chemotherapy and radiation may be considered for inclusion after discussion with the sponsor\n\n  * Palliative radiotherapy is allowed to non-target lesions, and must have been completed at least 7 days prior to the first dose of tarlatamab\n  * Subjects with irreversible toxicity (defined as having been present and stable for \\> 21 days) that, in the opinion of the treating physician, is not reasonably expected to be exacerbated by the investigational product may be included (e.g., neuropathy, alopecia, hearing loss, hormone deficiency requiring replacement therapy)\n* Subjects who received major surgery within 30 days. Subjects must have recovered adequately from the toxicity and/or complications from the intervention prior to starting therapy\n* Subjects with known active autoimmune disease or immune deficiency that has required systemic treatment or steroids (except replacement therapy) within the past 2 years or any other diseases requiring immunosuppressive therapy while on study\n\n  * Replacement therapy (e.g., thyroxine, insulin, or physiologic corticosteroid replacement therapy for adrenal or pituitary insufficiency, etc.) is not considered a form of systemic treatment\n  * Patients with controlled type 1 diabetes mellitus who are on an insulin regimen are eligible for the study.\n  * Physiologic doses of steroids are permitted\n* Subjects with a known history of solid organ transplantation\n* Subjects with evidence of interstitial lung disease or active, non-infectious pneumonitis, or evidence of active pneumonitis on screening chest computed tomography (CT) scan. Subjects with history of radiation pneumonitis in the radiation field (fibrosis) are permitted\n* Subjects with known psychiatric or substance abuse disorders that would interfere with cooperation with the requirements of the trial\n* Live and live attenuated vaccination are prohibited within 28 days prior to the first dose of tarlatamab treatment and for the duration of study. Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) vaccination should be avoided during screening at least 14 days prior to the first day of tarlatamab treatment\n* Subjects of both genders of child-bearing potential who are not willing to practice an acceptable method(s) of effective birth control while on study, and through 60 days (for female subjects) or through 60 days (for male subjects) after receiving last dose of tarlatamab\n\n  * Females who are pregnant or planning to become pregnant or breastfeeding or who plan to breastfeed while on study through 60 days after receiving the last dose of tarlatamab. Subjects who are willing to suspend breastfeeding prior to starting treatment with tarlatamab and do not intend to resume breastfeeding 60 days after receiving the last dose of tarlatamab can be enrolled.\n  * Males who are unwilling to abstain from sperm donation while on study and through 60 days after receiving the last dose of tarlatamab\n* Symptomatic pleural effusion, pericardial effusion, or ascites requiring recurrent drainage procedures\n\n  * Patients with indwelling catheters (e.g., PleurX) are allowed\n* Subjects with uncontrolled respiratory symptoms or concern about impending respiratory failure due to tumor compression requiring urgent intervention\n* Subjects with a history or current evidence of clinically significant disease, condition, therapeutic intervention, or laboratory abnormality that would pose a risk to subject safety and might confound the study evaluation, procedures or completion or may interfere with the subject's participation for the full duration of the trial, in the opinion of the treating investigator",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Tarlatamab for the Treatment of Extensive Stage Small-cell Lung Cancer",
+      "nctId": "NCT07423585",
+      "officialTitle": "A Front-Line Window-of-Opportunity Phase 2 Study of Tarlatamab (Bispecific T Cell Engager: DLL3-CD3) in Patients With Extensive-Stage Small-Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "OSU-25028"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Ohio State University Comprehensive Cancer Center"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "CTRP (Clinical Trial Reporting Program)",
+          "id": "NCI-2026-00832",
+          "type": "REGISTRY"
+        },
+        {
+          "domain": "Ohio State University Comprehensive Cancer Center",
+          "id": "OSU-25028",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Will be evaluated using Response Evaluation Criteria in Solid Tumors (RECIST) version (v) 1.1 or death as a result of any cause. Will be calculated as the proportion of patients who are progression-free and alive divided by the total number of evaluable patients. Exact binomial 95% confidence intervals (CIs) for the 6-month PFS true rate will be calculated.",
+          "measure": "6-month progression-free survival (PFS)",
+          "timeFrame": "From the initiation of investigational therapy to progression, symptomatic deterioration, or death due to any cause, whichever comes first, assessed up to 6 months"
+        },
+        {
+          "description": "Will be measured by RECIST v 1.1. Will be measured by the proportion of patients who have clinical and rapid clinical and radiological progression and move on to receive subsequent standard of care platinum-based chemotherapy and immune checkpoint inhibitors divided by the total number of evaluable patients. Exact binomial 95% CIs for the tarlatamab failure true rate will be calculated.",
+          "measure": "Rapid progressive disease (PD) on tarlatamab rate probability (Interim analysis for futility monitoring)",
+          "timeFrame": "Within 4 weeks of starting tarlatamab"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Will be summarized using National Cancer Institute Common Terminology Criteria for Adverse Events v 5.0. Frequency and severity and tolerability of the regimen will be collected and summarized using descriptive statistics. The maximum grade for each type of toxicity will be recorded for each patient, and frequency tables will be reviewed to determine toxicity patterns. The incidence of all and severe (grade 3+) AEs or toxicities will be described. Time to onset and duration will be described. The number of patients who required dose delays and/or treatment discontinuation will be assessed. Will capture the proportion of patients who go off treatment due to adverse reactions or even those who refuse further treatment for lesser toxicities that inhibit their willingness to continue participation on the trial.",
+          "measure": "Rate of all adverse events (AEs)",
+          "timeFrame": "Up to 30 days after last dose of study treatment"
+        },
+        {
+          "description": "Will be measured using American Society for Transplantation and Cellular Therapy (ASTCT). Frequency and severity and tolerability of the regimen will be collected and summarized using descriptive statistics. The maximum grade for each type of toxicity will be recorded for each patient, and frequency tables will be reviewed to determine toxicity patterns. The incidence of all and severe (grade 3+) AEs or toxicities will be described. Time to onset and duration will be described. The number of patients who required dose delays and/or treatment discontinuation will be assessed. Will capture the proportion of patients who go off treatment due to adverse reactions or even those who refuse further treatment for lesser toxicities that inhibit their willingness to continue participation on the trial.",
+          "measure": "Rate of all cytokine release syndrome",
+          "timeFrame": "Up to 30 days after last dose of study treatment"
+        },
+        {
+          "description": "Will be measured using ASTCT. Frequency and severity and tolerability of the regimen will be collected and summarized using descriptive statistics. The maximum grade for each type of toxicity will be recorded for each patient, and frequency tables will be reviewed to determine toxicity patterns. The incidence of all and severe (grade 3+) AEs or toxicities will be described. Time to onset and duration will be described. The number of patients who required dose delays and/or treatment discontinuation will be assessed. Will capture the proportion of patients who go off treatment due to adverse reactions or even those who refuse further treatment for lesser toxicities that inhibit their willingness to continue participation on the trial.",
+          "measure": "Rate of all immune effector cell associated neurotoxicity syndrome",
+          "timeFrame": "Up to 30 days after last dose of study treatment"
+        },
+        {
+          "description": "Will be calculated by the proportion of patients with confirmed complete response (CR) or partial response (PR) using RECIST v 1.1 divided by the total number of evaluable patients. Exact binomial 95% CIs for the true PR + CR response rate will be calculated.",
+          "measure": "Overall objective response rate (ORR)",
+          "timeFrame": "Up to 2 years after last dose of study treatment"
+        },
+        {
+          "description": "Will be determined using RECIST v 1.1. The Kaplan-Meier method will be used to estimate DOR. Median with 95% CI will be calculated.",
+          "measure": "Duration of response (DOR)",
+          "timeFrame": "From first occurrence of a documented objective response to the time of disease progression or death from any cause, whichever comes first, assessed up to 2 years after last dose of study treatment"
+        },
+        {
+          "description": "Will be calculated as the proportion of patients with stable disease (SD), PR or CR according to RECIST v 1.1 divided by the total number of evaluable patients. Exact binomial 95% CIs for the true SD + PR + CR response rate will be calculated.",
+          "measure": "Disease control rate",
+          "timeFrame": "Up to 2 years after last dose of study treatment"
+        },
+        {
+          "description": "Will be defined as the percentage of patients without intracranial disease progression including development of new lesions, development of symptomatic lesions or leptomeningeal disease, or intervention required for disease control (such as radiation or surgery). The Kaplan-Meier method will be used to estimate icPFS. Median with 95% CI will be calculated.",
+          "measure": "Intracranial PFS rate (icPFS)",
+          "timeFrame": "From initiation of investigational therapy to progression, symptomatic deterioration, or death due to any cause, whichever comes first, assessed up to 6 months"
+        },
+        {
+          "description": "Will be defined as the best overall intracranial response across all efficacy assessments, based on up to 5 measurable intracranial lesions (as per RECIST 1.1 criteria for measurable/target lesions) as well as unmeasurable and new intracranial disease per RECIST 1.1 principles.",
+          "measure": "Best intracranial ORR",
+          "timeFrame": "From start of investigational therapy to the first documented objective intracranial response, assessed up to 2 years after last dose of study treatment"
+        },
+        {
+          "description": "Progression will be defined by RECIST v 1.1. The Kaplan-Meier method will be used to estimate PFS. Median with 95% CI will be calculated.",
+          "measure": "Median PFS",
+          "timeFrame": "From initiation of investigational therapy until criteria for disease progression is met or death as a result of any cause, assessed up to 2 years after last dose of study treatment"
+        },
+        {
+          "description": "The Kaplan-Meier method will be used to estimate OS. Median with 95% CI will be calculated.",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "From initiation of investigational therapy to date of death from any cause, assessed up to 12 months"
+        },
+        {
+          "description": "Will be defined as the percentage of patients alive. The Kaplan-Meier method will be used to estimate OS. Median with 95% CI will be calculated.",
+          "measure": "OS in patients treated with tarlatamab in first-line settings",
+          "timeFrame": "From initiation of investigational therapy to death as a result of any cause, assessed up to 12 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "isUsExport": false,
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "The Jamesline",
+          "url": "http://cancer.osu.edu"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Amgen"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Asrar Alahmadi"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Ohio State University Comprehensive Cancer Center",
+        "type": "SPONSOR_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-07-06",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-07-01",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-03-20",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-07",
+      "studyFirstPostDateStruct": {
+        "date": "2026-02-20",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-02-13",
+      "studyFirstSubmitQcDate": "2026-02-13"
+    }
+  }
+}

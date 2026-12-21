@@ -41,6 +41,16 @@ describe("StudyView", () => {
     expect(screen.getByRole("heading", { name: "Further along" })).toBeInTheDocument();
   });
 
+  it("says when a cached study isn't a small cell lung cancer study", () => {
+    const sclc = processed("NCT06598306");
+    const other = { ...sclc, in_universe: false };
+    const { unmount } = render(<MemoryRouter><StudyView processed={sclc} live={false} /></MemoryRouter>);
+    expect(screen.queryByText("Not a small cell lung cancer study.")).not.toBeInTheDocument();
+    unmount();
+    render(<MemoryRouter><StudyView processed={other} live={false} /></MemoryRouter>);
+    expect(screen.getByText("Not a small cell lung cancer study.")).toBeInTheDocument();
+  });
+
   it("has no axe violations for a cached study without AI output, with empty states", async () => {
     const p = processed("NCT03556228");
     expect(p.enrichment).toBeNull();
@@ -103,6 +113,15 @@ describe("IndexPage", () => {
     const phase3 = index.studies.filter((r: { phase_label: string }) => r.phase_label === "Phase 3").length;
     expect(screen.getByText(`Showing ${phase3} of ${index.studies.length}`)).toBeInTheDocument();
     expect(screen.getByTestId("location").textContent).toBe("?phase=Phase+3");
+  });
+
+  it("splits small cell lung cancer studies from other cancers and labels the others", async () => {
+    renderIndex("?set=other");
+    const other = index.studies.filter((r: { in_universe: boolean }) => !r.in_universe).length;
+    expect(other).toBeGreaterThan(0);
+    expect(await screen.findByText(`Showing ${other} of ${index.studies.length}`)).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /^Other cancers/ })).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getAllByText("Not small cell lung cancer")).toHaveLength(other);
   });
 
   it("restores filters from the URL", async () => {
