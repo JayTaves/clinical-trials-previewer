@@ -1,7 +1,7 @@
 """Remove people and contact details from raw ClinicalTrials.gov records.
 
 We keep sites (facility, city, country, status) and organisations, but never
-names, phone numbers or email addresses of people (see data-attribution.md).
+names, phone numbers or email addresses of people (see the README).
 """
 
 from __future__ import annotations
