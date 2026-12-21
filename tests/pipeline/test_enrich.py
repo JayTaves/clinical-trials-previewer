@@ -27,3 +27,28 @@ def test_first_study_finishes_before_the_rest_start_so_their_prompts_hit_the_cac
     first_other_start = min(i for i, e in enumerate(events) if e[0] == "start" and e[1] != "A")
     assert last_a_end < first_other_start
     assert {e[2] for e in events} == {"summary", "eligibility_v3", "tagging"}
+
+
+def test_spending_is_totalled_and_the_cap_stops_new_work(monkeypatch):
+    from pipeline.llm import TaskResult
+    from pipeline.models import Provenance
+
+    calls = []
+
+    def paid(name):
+        def run(runner, study, *rest):
+            calls.append((study, name))
+            r = TaskResult(task=name, nct_id=study, output=None, status="passed", cost_usd=1.0,
+                           provenance=Provenance(model="m", prompt_version="v", input_hash="h",
+                                                 generated_at="2026-12-21T00:00:00+00:00", validation_status="passed"))
+            return (r, None) if name == "summary" else r
+        return run
+
+    monkeypatch.setattr(enrich, "load_study", lambda nct: nct)
+    monkeypatch.setattr(enrich, "load_taxonomy", lambda: None)
+    monkeypatch.setattr(enrich.summary, "run_summary", paid("summary"))
+    monkeypatch.setattr(enrich.eligibility_v3, "run_eligibility_v3", paid("eligibility_v3"))
+    monkeypatch.setattr(enrich.tagging, "run_tagging", paid("tagging"))
+    results = enrich.run_enrich(["A", "B"], runner=None, max_cost=2.5, workers=1)
+    assert len(results) == 3  # A's three calls cost $3, over the cap, so B never starts
+    assert {c[0] for c in calls} == {"A"}

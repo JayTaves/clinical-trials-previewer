@@ -83,6 +83,7 @@ def run_enrich(ids: list[str], runner: LlmRunner, max_cost: float = 10.0, worker
         return job()
 
     def collect(futures):
+        nonlocal spent
         for future in as_completed(futures):
             for r in future.result():
                 if r is None:
