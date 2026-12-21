@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { FilterChips, type FilterOption } from "../components/FilterChips";
-import { loadAggregates, loadIndex } from "../data/load";
-import type { Aggregates, IndexFile, IndexRow } from "../data/types";
+import { loadAggregates, loadConcepts, loadIndex } from "../data/load";
+import type { Aggregates, ConceptSummary, IndexFile, IndexRow } from "../data/types";
 
 function options(rows: IndexRow[], key: "phase_label" | "status_group", order: string[]): FilterOption[] {
   const counts = new Map<string, number>();
@@ -19,6 +19,7 @@ function matches(row: IndexRow, q: string): boolean {
 export function IndexPage() {
   const [index, setIndex] = useState<IndexFile | null>(null);
   const [aggregates, setAggregates] = useState<Aggregates | null>(null);
+  const [concepts, setConcepts] = useState<Map<string, ConceptSummary>>(new Map());
   const [error, setError] = useState<string | null>(null);
   const [params, setParams] = useSearchParams();
 
@@ -30,20 +31,25 @@ export function IndexPage() {
         setAggregates(a);
       })
       .catch((e: unknown) => setError(e instanceof Error ? e.message : String(e)));
+    loadConcepts()
+      .then((f) => setConcepts(new Map(f.concepts.map((c) => [c.id, c]))))
+      .catch(() => undefined); // only labels the concept filter
   }, []);
 
   const phases = params.getAll("phase");
   const statuses = params.getAll("status");
   const aiOnly = params.get("ai") === "1";
   const q = params.get("q") ?? "";
+  const conceptIds = params.getAll("concept");
 
   const rows = useMemo(() => {
     if (!index) return [];
     return index.studies
       .filter((r) => (!phases.length || phases.includes(r.phase_label)) && (!statuses.length || statuses.includes(r.status_group)))
       .filter((r) => (!aiOnly || r.enriched) && matches(r, q))
+      .filter((r) => conceptIds.every((c) => r.concepts.includes(c)))
       .sort((a, b) => Number(b.enriched) - Number(a.enriched) || (b.start ?? "").localeCompare(a.start ?? ""));
-  }, [index, phases.join("|"), statuses.join("|"), aiOnly, q]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [index, phases.join("|"), statuses.join("|"), aiOnly, q, conceptIds.join("|")]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const update = (fn: (p: URLSearchParams) => void) => {
     const next = new URLSearchParams(params);
@@ -86,6 +92,21 @@ export function IndexPage() {
           <input type="checkbox" checked={aiOnly} onChange={() => update((p) => (aiOnly ? p.delete("ai") : p.set("ai", "1")))} />
           Only studies with AI summaries
         </label>
+        {conceptIds.length > 0 && (
+          <fieldset className="filter">
+            <legend>Eligibility mentions</legend>
+            <ul className="chips">
+              {conceptIds.map((id) => (
+                <li key={id}>
+                  <button type="button" className="chip chip-toggle" aria-pressed="true" onClick={() => toggle("concept", id)}>
+                    {concepts.get(id)?.label ?? id} <span aria-hidden="true">×</span>
+                    <span className="visually-hidden"> (remove filter)</span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </fieldset>
+        )}
       </form>
 
       <p className="count" aria-live="polite">

@@ -169,11 +169,17 @@ details > summary { cursor: pointer; color: var(--accent); font-size: 0.9rem; }
 .criterion-type { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
 .criterion-concept { font-weight: 500; }
 .criterion-source { grid-column: 2; font-size: 0.85rem; color: var(--muted); }
+.criterion-scope { font-weight: 400; color: var(--muted); }
+.criterion-concepts { grid-column: 2; display: flex; flex-wrap: wrap; gap: 0.25rem 0.75rem; }
+.concept-link { color: var(--accent); }
+.criterion-group > .criteria { grid-column: 2; }
+.criterion-group > .criteria li { border-bottom: 0; padding: 0.25rem 0; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .criteria-text, .prose { white-space: pre-wrap; font-size: 0.925rem; }
 .criteria-text { max-height: 28rem; overflow: auto; padding: 0.75rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
 @media (max-width: 40rem) {
   .criteria li { grid-template-columns: 1fr; }
-  .criterion-source { grid-column: 1; }
+  .criterion-source, .criterion-concepts, .criterion-group > .criteria { grid-column: 1; }
   .lookup { margin-left: 0; }
 }
 

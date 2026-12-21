@@ -15,10 +15,13 @@ import shutil
 from datetime import datetime, timezone
 from pathlib import Path
 
+from pipeline.concepts import load_concepts, load_variants
 from pipeline.criteria import split_criteria
+from pipeline.display import from_v1, from_v2, link_all
+from pipeline.drugs import load_drug_codes
 from pipeline.aggregate import bucket_for, enrollment_buckets, histograms, light_universe, related, term_keys
 from pipeline.models import (
-    Aggregates, AiEligibility, AiSummary, AiTag, AiTags, Criterion, Enrichment,
+    Aggregates, AiEligibility, AiSummary, AiTag, AiTags, ConceptsFile, ConceptSummary, Criterion, CriterionV2, Enrichment,
     IndexFile, IndexRow, ProcessedStudy, Provenance, Study, Term, export_schemas,
 )
 from pipeline.normalize import normalize
@@ -40,6 +43,17 @@ def _cached(task: str, nct: str, cache: Path) -> dict | None:
     return record if record["provenance"]["validation_status"] in SHOWN else None
 
 
+_VOCAB: tuple | None = None
+
+
+def _vocab() -> tuple:
+    """Concept list, seen variants and drug codes, loaded once per build."""
+    global _VOCAB
+    if _VOCAB is None:
+        _VOCAB = (load_concepts(), load_variants(), load_drug_codes())
+    return _VOCAB
+
+
 def load_enrichment(nct: str, taxonomy: Taxonomy, cache: Path = CACHE, study: Study | None = None) -> Enrichment | None:
     enrichment = Enrichment()
     if (s := _cached("summary", nct, cache)) is not None:
@@ -50,9 +64,13 @@ def load_enrichment(nct: str, taxonomy: Taxonomy, cache: Path = CACHE, study: St
             judge_faithful=judge["output"]["faithful"] if judge else None,
             judge_notes=(judge["output"]["notes"] or None) if judge else None,
         )
-    if (e := _cached("eligibility", nct, cache)) is not None:
+    v2 = _cached("eligibility_v2", nct, cache)
+    if (e := v2 or _cached("eligibility", nct, cache)) is not None:
+        shown = ([from_v2(CriterionV2(**c)) for c in e["output"]["criteria"]] if v2
+                 else [from_v1(Criterion(**c)) for c in e["output"]["criteria"]])
         enrichment.eligibility = AiEligibility(
-            criteria=[Criterion(**c) for c in e["output"]["criteria"]],
+            version="v2" if v2 else "v1",
+            criteria=link_all(shown, *_vocab()),
             unsectioned_lines=[l.index for l in split_criteria(study.eligibility.criteria_text) if l.section == "unsectioned"]
             if study else [],
             status=e["provenance"]["validation_status"], provenance=Provenance(**e["provenance"]),
@@ -87,6 +105,8 @@ def index_row(study: Study, enrichment: Enrichment | None, bucket: str | None) -
         sponsor=study.lead_sponsor.name if study.lead_sponsor else None,
         conditions=study.conditions,
         tags=[t.id for t in enrichment.tags.tags] if enrichment and enrichment.tags else [],
+        concepts=sorted({i for c in enrichment.eligibility.criteria for i in c.concept_ids})
+        if enrichment and enrichment.eligibility else [],
         enriched=enrichment is not None,
     )
 
@@ -145,6 +165,15 @@ def run_build(raw: Path = RAW, cache: Path = CACHE, out: Path = OUT, web: Path |
     )
     (out / "aggregates.json").write_text(aggregates.model_dump_json(indent=1) + "\n")
     (out / "taxonomy.json").write_text(json.dumps(taxonomy.model_dump(), indent=1) + "\n")
+    concepts = load_concepts()
+    used: dict[str, set[str]] = {}
+    for row in rows:
+        for cid in row.concepts:
+            used.setdefault(cid, set()).add(row.nct_id)
+    concepts_file = ConceptsFile(version=concepts.version, concepts=[
+        ConceptSummary(id=c.id, label=c.label, definition=c.definition, types=list(c.types), study_count=len(used.get(c.id, ())))
+        for c in concepts.concepts if c.status != "deprecated"])
+    (out / "concepts.json").write_text(concepts_file.model_dump_json() + "\n")
     export_schemas(out / "schema")
 
     if web is not None:

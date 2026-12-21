@@ -1,14 +1,14 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { AiSummary } from "../components/AiSummary";
-import { Eligibility } from "../components/Eligibility";
+import { Eligibility, type ConceptMap } from "../components/Eligibility";
 import { PhaseTrack } from "../components/PhaseTrack";
 import { RelatedPopover } from "../components/RelatedPopover";
 import { SizeBadge } from "../components/SizeBadge";
 import { StatusTimeline } from "../components/StatusTimeline";
 import { TermChips } from "../components/TermChips";
 import { fetchLive } from "../data/live";
-import { loadAggregates, loadStudy } from "../data/load";
+import { loadAggregates, loadConcepts, loadStudy } from "../data/load";
 import type { Aggregates, ProcessedStudy, Study } from "../data/types";
 import { humanize, plural } from "../lib/format";
 
@@ -92,6 +92,17 @@ function Message({ title, children }: { title: string; children: React.ReactNode
 }
 
 export function StudyView({ processed, live }: { processed: ProcessedStudy; live: boolean }) {
+  const [concepts, setConcepts] = useState<ConceptMap | undefined>(undefined);
+  useEffect(() => {
+    if (!processed.enrichment?.eligibility) return;
+    let cancelled = false;
+    loadConcepts()
+      .then((f) => !cancelled && setConcepts(new Map(f.concepts.map((c) => [c.id, c]))))
+      .catch(() => undefined); // concept links are optional
+    return () => {
+      cancelled = true;
+    };
+  }, [processed]);
   const { study, enrichment, related, terms } = processed;
   const bySponsor = related.filter((r) => r.relation === "same_sponsor");
   const byEligibility = related.filter((r) => r.relation === "similar_eligibility");
@@ -237,7 +248,7 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
 
       <section aria-labelledby="elig-h">
         <h2 id="elig-h">Eligibility</h2>
-        <Eligibility study={study} ai={enrichment?.eligibility} />
+        <Eligibility study={study} ai={enrichment?.eligibility} concepts={concepts} />
       </section>
 
       {!live && (
@@ -268,7 +279,7 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
           <p className="muted small">The same study in other registries, or the sponsor's own protocol number.</p>
           <ul className="small">
             {study.secondary_ids.map((s) => (
-              <li key={s.id}>
+              <li key={`${s.id}-${s.domain ?? ""}-${s.type ?? ""}`}>
                 {s.id}
                 {s.domain || s.type ? <span className="muted"> ({s.domain ?? humanize(s.type)})</span> : null}
               </li>

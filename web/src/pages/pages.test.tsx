@@ -47,9 +47,10 @@ function renderIndex(search = "") {
 describe("IndexPage", () => {
   const index = readJson("index.json");
   const aggregates = readJson("aggregates.json");
+  const concepts = readJson("concepts.json");
   beforeEach(() => {
     vi.stubGlobal("fetch", vi.fn(async (url: string) => {
-      const body = url.endsWith("index.json") ? index : aggregates;
+      const body = url.endsWith("index.json") ? index : url.endsWith("concepts.json") ? concepts : aggregates;
       return new Response(JSON.stringify(body), { headers: { "content-type": "application/json" } });
     }));
   });
@@ -69,6 +70,15 @@ describe("IndexPage", () => {
     const n = index.studies.filter((r: { status_group: string; enriched: boolean }) => r.status_group === "Stopped early" && r.enriched).length;
     expect(await screen.findByText(`Showing ${n} of ${index.studies.length}`)).toBeInTheDocument();
     expect(screen.getByRole("button", { name: /^Stopped early/ })).toHaveAttribute("aria-pressed", "true");
+  });
+
+  it("filters by an eligibility concept from the URL and labels it", async () => {
+    renderIndex("?concept=brain_metastases");
+    const n = index.studies.filter((r: { concepts: string[] }) => r.concepts.includes("brain_metastases")).length;
+    expect(await screen.findByText(`Showing ${n} of ${index.studies.length}`)).toBeInTheDocument();
+    expect(await screen.findByRole("button", { name: /Brain metastases/ })).toHaveAttribute("aria-pressed", "true");
+    await userEvent.click(screen.getByRole("button", { name: /Brain metastases/ }));
+    expect(screen.getByText(`Showing ${index.studies.length} of ${index.studies.length}`)).toBeInTheDocument();
   });
 
   it("marks enriched rows", async () => {

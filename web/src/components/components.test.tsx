@@ -112,13 +112,36 @@ describe("Eligibility", () => {
     expect(screen.getByRole("heading", { name: "Section not stated in the registry" })).toBeInTheDocument();
   });
 
-  it("doesn't show double negatives", () => {
-    const base = { line: 0, type: "comorbidity", value: null, unit: null, time_window: null, source_text: "x" } as const;
-    // "No documented prior brain metastases" under exclusion: shown as the excluding condition, no "Not".
-    expect(condition({ ...base, section: "exclusion", concept: "prior brain metastases", operator: "absent", negated: true })).toBe("prior brain metastases");
-    // An inclusion criterion requiring absence reads "No ...".
-    expect(condition({ ...base, section: "inclusion", concept: "brain metastases", operator: "absent", negated: true })).toBe("No brain metastases");
-    expect(condition({ ...base, section: "inclusion", concept: "measurable disease", operator: "present", negated: false })).toBe("measurable disease");
+  it("groups by effect, so an inclusion 'No X' reads as X under Who can't join", () => {
+    const base = { line: 0, type: "comorbidity", concept_ids: [], qualifiers: [], operator: null, value: null, unit: null,
+      time_window: null, applies_to: "all", any_of_group: null, drugs: [], source_text: "No brain metastases" } as const;
+    const p = processed("NCT06211036");
+    const ai = { ...p.enrichment!.eligibility!, criteria: [{ ...base, section: "inclusion", effect: "excluded", concept: "brain metastases" } as const] };
+    render(<Eligibility study={p.study} ai={ai} />);
+    const cant = screen.getByRole("region", { name: "Who can't join" });
+    expect(within(cant).getByText("Brain metastases")).toBeInTheDocument();
+    expect(screen.queryByRole("region", { name: "Who can join" })).toBeNull();
+  });
+
+  it("shows qualifiers, limits, time windows and subgroups in one line", () => {
+    const c = { line: 0, section: "exclusion", effect: "excluded", type: "comorbidity", concept: "brain metastases", concept_ids: [],
+      qualifiers: ["untreated"], operator: null, value: null, unit: null, time_window: "within 28 days", applies_to: "all",
+      any_of_group: null, drugs: [], source_text: "x" } as const;
+    expect(condition(c)).toBe("Untreated brain metastases (within 28 days)");
+    expect(condition({ ...c, qualifiers: ["history", "requiring_treatment"], time_window: null })).toBe("History of brain metastases requiring treatment");
+    expect(condition({ ...c, qualifiers: [], concept: "ECOG performance status", operator: "<=", value: 1, unit: "points", time_window: null }))
+      .toBe("ECOG performance status <= 1 points");
+  });
+
+  it("shows v2 alternatives together and links concepts", () => {
+    const p = processed("NCT04155034"); // v2 trial output
+    expect(p.enrichment!.eligibility!.version).toBe("v2");
+    const concepts = new Map([["brain_metastases", { id: "brain_metastases", label: "Brain metastases", definition: "d", types: ["comorbidity"], study_count: 21 }]]);
+    render(<MemoryRouter><Eligibility study={p.study} ai={p.enrichment!.eligibility} concepts={concepts} /></MemoryRouter>);
+    expect(screen.getAllByText("Any one of").length).toBeGreaterThan(0);
+    const link = screen.getAllByRole("link", { name: /^Brain metastases\s*·\s*21 studies$/ })[0];
+    expect(link).toHaveAttribute("href", "/?concept=brain_metastases");
+    expect(link).toHaveAccessibleDescription("d");
   });
 
   it("falls back to the registry text without enrichment", () => {

@@ -66,48 +66,47 @@ export interface YearCount {
  * via the `definition` "AiEligibility".
  */
 export interface AiEligibility {
-  criteria: Criterion[];
+  criteria: DisplayCriterion[];
   provenance: Provenance;
   status: "passed" | "flagged" | "failed" | "refused";
   /**
    * Criteria lines with no inclusion/exclusion header in the registry; the AI assigned their section.
    */
   unsectioned_lines: number[];
+  /**
+   * Extraction schema version that produced these criteria.
+   */
+  version: "v1" | "v2";
 }
 /**
+ * One extracted criterion as the site shows it, from either extraction version.
+ *
  * This interface was referenced by `SiteData`'s JSON-Schema
- * via the `definition` "Criterion".
+ * via the `definition` "DisplayCriterion".
  */
-export interface Criterion {
+export interface DisplayCriterion {
+  any_of_group: number | null;
+  applies_to: string;
+  /**
+   * The concept as the extractor named it.
+   */
   concept: string;
   /**
-   * Number of the line this comes from.
+   * Concept-list entries it links to (free matching only; empty if none matched).
    */
+  concept_ids: string[];
+  drugs: string[];
+  effect: "required" | "excluded";
   line: number;
-  negated: boolean;
-  operator: (">=" | "<=" | ">" | "<" | "=" | "present" | "absent") | null;
+  operator: string | null;
+  qualifiers: string[];
   section: "inclusion" | "exclusion";
-  /**
-   * Exact words from the line, copied character for character.
-   */
   source_text: string;
+  /**
+   * The time limit as written.
+   */
   time_window: string | null;
-  type:
-    | "age"
-    | "sex"
-    | "condition"
-    | "disease_stage"
-    | "lab_threshold"
-    | "organ_function"
-    | "performance_status"
-    | "prior_therapy"
-    | "washout"
-    | "concurrent_medication"
-    | "comorbidity"
-    | "pregnancy"
-    | "consent"
-    | "screening_instrument"
-    | "other";
+  type: string;
   unit: string | null;
   value: number | null;
 }
@@ -166,6 +165,28 @@ export interface Arm {
   intervention_names: string[];
   label: string;
   type: string | null;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "ConceptSummary".
+ */
+export interface ConceptSummary {
+  definition: string;
+  id: string;
+  label: string;
+  /**
+   * Enriched studies with at least one criterion linked to this concept.
+   */
+  study_count: number;
+  types: string[];
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "ConceptsFile".
+ */
+export interface ConceptsFile {
+  concepts: ConceptSummary[];
+  version: string;
 }
 /**
  * This interface was referenced by `SiteData`'s JSON-Schema
@@ -255,6 +276,10 @@ export interface IndexFile {
  * via the `definition` "IndexRow".
  */
 export interface IndexRow {
+  /**
+   * Concept-list ids linked from the study's eligibility criteria.
+   */
+  concepts: string[];
   conditions: string[];
   enriched: boolean;
   enrollment_bucket: string | null;

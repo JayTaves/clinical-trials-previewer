@@ -9,6 +9,21 @@ export interface DerivedField {
 }
 
 export const DERIVED_FIELDS: DerivedField[] = [
+  {
+    key: "DisplayCriterion.concept_ids",
+    field: "enrichment.eligibility.criteria[].concept_ids",
+    how: "Each AI-extracted criterion linked to the site's concept list, by matching its wording against the list's names, synonyms and every wording seen before, or a named drug through its standard drug class. Different wordings of the same requirement link to the same concept.",
+  },
+  {
+    key: "IndexRow.concepts",
+    field: "concepts (study list)",
+    how: "Every concept a study's eligibility criteria link to; used to filter the study list by requirement.",
+  },
+  {
+    key: "ConceptSummary.study_count",
+    field: "concepts.json: study_count",
+    how: "How many AI-enriched studies have at least one criterion linked to the concept.",
+  },
   { key: "Study.url", field: "url", how: "Built from the NCT ID: the official record on ClinicalTrials.gov." },
   {
     key: "PhaseInfo.label",

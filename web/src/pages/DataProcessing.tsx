@@ -68,7 +68,12 @@ export function DataProcessing() {
         </li>
         <li>
           <strong>Structured eligibility criteria.</strong> The registry text is split into lines by code; the model
-          turns each into a typed criterion and must quote the exact words it came from, which code verifies.
+          turns each into a typed criterion and must quote the exact words it came from, which code verifies. Each
+          criterion is then linked to a shared concept list (about 170 requirements such as “brain metastases” or
+          “absolute neutrophil count”), so the same requirement groups across studies however it is worded; specific
+          drugs are linked to standard drug ids (RxNorm or the NCI Thesaurus) rather than listed by hand. Three studies
+          show a newer extraction format that also records qualifiers (such as “untreated”), time windows, who a rule
+          applies to and either/or alternatives.
         </li>
         <li>
           <strong>Tags</strong> from a fixed list (below), each with a quote as evidence. The model can propose new

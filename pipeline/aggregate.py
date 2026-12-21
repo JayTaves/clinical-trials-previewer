@@ -53,12 +53,20 @@ def _sponsor_key(name: str | None) -> str:
     return re.sub(r"\s+", " ", (name or "").strip().lower())
 
 
-def _criteria_set(criteria: list[Criterion]) -> set[tuple[str, str]]:
-    return {(c.type, re.sub(r"\s+", " ", c.concept.strip().lower())) for c in criteria if c.type != "other"}
+def _criteria_set(criteria: list) -> set[tuple[str, str]]:
+    """Concept-list ids where a criterion is linked (so spellings don't matter), else its type and concept text."""
+    out: set[tuple[str, str]] = set()
+    for c in criteria:
+        ids = getattr(c, "concept_ids", None)
+        if ids:
+            out |= {("concept", i) for i in ids}
+        elif c.type != "other":
+            out.add((c.type, re.sub(r"\s+", " ", c.concept.strip().lower())))
+    return out
 
 
-def eligibility_similarity(a: list[Criterion], b: list[Criterion]) -> float:
-    """Jaccard similarity of (criterion type, concept) pairs."""
+def eligibility_similarity(a: list, b: list) -> float:
+    """Jaccard similarity of the studies' linked concepts (see _criteria_set)."""
     sa, sb = _criteria_set(a), _criteria_set(b)
     return len(sa & sb) / len(sa | sb) if sa | sb else 0.0
 

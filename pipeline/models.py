@@ -277,13 +277,46 @@ class AiSummary(Model):
     judge_notes: str | None = None
 
 
+class DisplayCriterion(Model):
+    """One extracted criterion as the site shows it, from either extraction version."""
+    line: int
+    section: Literal["inclusion", "exclusion"]
+    effect: Literal["required", "excluded"]
+    type: str
+    concept: str = Field(description="The concept as the extractor named it.")
+    concept_ids: list[str] = derived("Concept-list entries it links to (free matching only; empty if none matched).", default_factory=list)
+    qualifiers: list[str] = Field(default_factory=list)
+    operator: str | None = None
+    value: float | None = None
+    unit: str | None = None
+    time_window: str | None = Field(None, description="The time limit as written.")
+    applies_to: str = "all"
+    any_of_group: int | None = None
+    drugs: list[str] = Field(default_factory=list)
+    source_text: str
+
+
 class AiEligibility(Model):
-    criteria: list[Criterion]
+    version: Literal["v1", "v2"] = Field(description="Extraction schema version that produced these criteria.")
+    criteria: list[DisplayCriterion]
     unsectioned_lines: list[int] = derived(
         "Criteria lines with no inclusion/exclusion header in the registry; the AI assigned their section."
     )
     status: ValidationStatus
     provenance: Provenance
+
+
+class ConceptSummary(Model):
+    id: str
+    label: str
+    definition: str
+    types: list[str]
+    study_count: int = derived("Enriched studies with at least one criterion linked to this concept.")
+
+
+class ConceptsFile(Model):
+    version: str
+    concepts: list[ConceptSummary]
 
 
 class AiTag(Model):
@@ -354,6 +387,7 @@ class IndexRow(Model):
     sponsor: str | None
     conditions: list[str]
     tags: list[str]
+    concepts: list[str] = derived("Concept-list ids linked from the study's eligibility criteria.", default_factory=list)
     enriched: bool
 
 
@@ -397,7 +431,7 @@ def export_schemas(directory: Path) -> None:
 
     directory.mkdir(parents=True, exist_ok=True)
     models = {"study": Study, "processed-study": ProcessedStudy, "index": IndexFile, "aggregates": Aggregates,
-              "taxonomy": Taxonomy}
+              "taxonomy": Taxonomy, "concepts": ConceptsFile}
     for name, model in models.items():
         (directory / f"{name}.schema.json").write_text(json.dumps(model.model_json_schema(), indent=2, sort_keys=True) + "\n")
     # One schema holding every model, for generating the website's TypeScript types.
