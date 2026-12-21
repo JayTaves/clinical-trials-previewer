@@ -182,13 +182,17 @@ describe("Eligibility", () => {
     source_text: "x", ...over,
   }) as never;
 
-  it("collapses groups with their counts", () => {
+  it("folds groups of several rows and opens one-row groups, with counts", () => {
     const p = processed("NCT06211036");
     const { container } = renderE(<Eligibility study={p.study} ai={p.enrichment!.eligibility} />);
-    const summaries = [...container.querySelectorAll("details.crit-group > summary")].map((s) => s.textContent);
-    expect(summaries.length).toBeGreaterThan(2);
-    expect(summaries.every((t) => /· \d+$/.test(t ?? ""))).toBe(true);
-    expect(container.querySelector("details.crit-group[open]")).toBeNull();
+    const groups = [...container.querySelectorAll("details.crit-group")] as HTMLDetailsElement[];
+    expect(groups.length).toBeGreaterThan(2);
+    for (const d of groups) {
+      const text = d.querySelector("summary")!.textContent ?? "";
+      expect(text).toMatch(/· \d+$/);
+      if (Number(text.split("· ").pop()) > 1 && !/^Consent/.test(text)) expect(d.open).toBe(false);
+      if (Number(text.split("· ").pop()) === 1) expect(d.open).toBe(true);
+    }
   });
 
   it("opens every group with Expand all", async () => {
@@ -214,6 +218,19 @@ describe("Eligibility", () => {
     const ai = { ...p.enrichment!.eligibility!, criteria: [crit({ time_window: "within 6 months" })] };
     renderE(<Eligibility study={p.study} ai={ai} />);
     expect(screen.getAllByRole("columnheader").map((h) => h.textContent)).toEqual(["Requirement", "When"]);
+  });
+
+  it("each row's title is its registry wording in quotes", () => {
+    const p = processed("NCT06211036");
+    const ai = { ...p.enrichment!.eligibility!, criteria: [
+      crit({ source_text: "Known brain metastases" }),
+      crit({ type: "performance_status", concept: "ECOG", source_text: "ECOG 0-1", any_of_group: 4 }),
+      crit({ type: "performance_status", concept: "Karnofsky", source_text: "KPS >= 70", any_of_group: 4 }),
+    ] };
+    const { container } = renderE(<Eligibility study={p.study} ai={ai} />);
+    const titles = [...container.querySelectorAll("table.criteria-table tbody tr")].map((tr) => tr.getAttribute("title"));
+    expect(titles).toContain("“Known brain metastases”");
+    expect(titles).toContain("“ECOG 0-1” / “KPS >= 70”");
   });
 
   it("shows registry wording on request", async () => {

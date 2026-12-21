@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { rawFixture } from "../../test/fixtures";
 import type { DisplayCriterion, Study } from "../../data/types";
-import { groupCriteria } from "./group";
+import { groupCriteria, initiallyOpen } from "./group";
 
 export const crit = (over: Partial<DisplayCriterion>): DisplayCriterion => ({
   lines: [0], cohorts: [], section: "inclusion", effect: "required", type: "comorbidity", concept: "x", concept_ids: [],
@@ -60,5 +60,30 @@ describe("groupCriteria", () => {
   it("orders groups and omits empty ones", () => {
     const out = groupCriteria([crit({ type: "pregnancy" }), crit({ type: "condition" }), crit({ type: "mystery" as never })], study({}));
     expect(keys(out.required)).toEqual(["condition", "pregnancy", "other"]);
+  });
+});
+
+describe("initiallyOpen", () => {
+  const g = (key: string, criteria: ReturnType<typeof crit>[]) => ({ key, label: key, criteria });
+  const n = (k: number) => Array.from({ length: k }, () => crit({}));
+
+  it("opens one-row groups and the only group in a section", () => {
+    const open = initiallyOpen([
+      { effect: "required", groups: [g("condition", n(1)), g("comorbidity", n(3))] },
+      { effect: "excluded", groups: [g("lab", n(5))] },
+    ], 0);
+    expect([...open].sort()).toEqual(["excluded-lab", "required-condition"]);
+  });
+
+  it("counts an either/or group as one row", () => {
+    const open = initiallyOpen([
+      { effect: "required", groups: [g("performance_status", [crit({ any_of_group: 1 }), crit({ any_of_group: 1 })]), g("other", n(2))] },
+    ], 0);
+    expect([...open]).toEqual(["required-performance_status"]);
+  });
+
+  it("opens logistics only when it has one row", () => {
+    expect(initiallyOpen([], 1).has("logistics")).toBe(true);
+    expect(initiallyOpen([], 3).has("logistics")).toBe(false);
   });
 });

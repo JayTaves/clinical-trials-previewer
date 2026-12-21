@@ -31,6 +31,16 @@ describe("StudyView", () => {
     expect(within(ids).queryByRole("link", { name: /S1827/ })).toBeNull();
   });
 
+  it("the detailed description starts open", () => {
+    render(
+      <MemoryRouter>
+        <StudyView processed={processed("NCT04155034")} live={false} />
+      </MemoryRouter>,
+    );
+    const section = screen.getByRole("region", { name: "Detailed description" });
+    expect(section.querySelector("details")).toHaveAttribute("open");
+  });
+
   it("shows related studies in Earlier stage and Further along columns", () => {
     render(
       <MemoryRouter>

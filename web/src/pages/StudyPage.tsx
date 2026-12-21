@@ -188,7 +188,7 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
       {study.detailed_description && (
         <section aria-labelledby="desc-h">
           <h2 id="desc-h">Detailed description</h2>
-          <details>
+          <details open>
             <summary>Read the registry's detailed description</summary>
             <div className="prose">{study.detailed_description}</div>
           </details>

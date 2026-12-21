@@ -78,3 +78,20 @@ export function groupCriteria(
     GROUP_ORDER.filter(([k]) => m.has(k)).map(([key, label]) => ({ key, label, criteria: m.get(key)! }));
   return { required: ordered(byEffect.required), excluded: ordered(byEffect.excluded), logistics };
 }
+
+/** Rows a group shows: each lone criterion is one row, and each either/or group is one row. */
+export function rowCount(criteria: DisplayCriterion[]): number {
+  return units(criteria).length;
+}
+
+/**
+ * Groups that start unfolded: any group with one row (folding it hides as much as it shows), and the only group in
+ * its section. The consent and logistics group stays folded unless it has one row.
+ */
+export function initiallyOpen(sections: { effect: string; groups: TypeGroup[] }[], logisticsRows: number): Set<string> {
+  const open = new Set<string>();
+  for (const s of sections)
+    for (const g of s.groups) if (s.groups.length === 1 || rowCount(g.criteria) === 1) open.add(`${s.effect}-${g.key}`);
+  if (logisticsRows === 1) open.add("logistics");
+  return open;
+}

@@ -3,7 +3,7 @@ import type { AiEligibility, Study } from "../data/types";
 import { humanize, plural } from "../lib/format";
 import { AiLabel } from "./AiLabel";
 import { CriteriaTable, limit, requirement, type ConceptMap } from "./eligibility/CriteriaTable";
-import { groupCriteria, type TypeGroup } from "./eligibility/group";
+import { groupCriteria, initiallyOpen, rowCount } from "./eligibility/group";
 import { HelpTip } from "./HelpTip";
 
 export type { ConceptMap };
@@ -42,12 +42,15 @@ function Group({ id, label, children, open, onToggle, count }: {
   );
 }
 
-const rowCount = (g: TypeGroup) => new Set(g.criteria.map((c, i) => (c.any_of_group === null ? `c${i}` : `g${c.any_of_group}`))).size;
 
 export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligibility | null | undefined; concepts?: ConceptMap }) {
   const text = study.eligibility.criteria_text;
-  const [open, setOpen] = useState<Set<string>>(new Set());
   const [wording, setWording] = useState<Set<string>>(new Set());
+  const [open, setOpen] = useState<Set<string>>(() => {
+    if (!ai) return new Set();
+    const g = groupCriteria(ai.criteria, study);
+    return initiallyOpen(SECTIONS.map((sec) => ({ effect: sec.effect, groups: g[sec.effect] })), rowCount(g.logistics));
+  });
   const headline = (
     <dl className="kv">
       <dt>Ages</dt>
@@ -135,7 +138,7 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
             {groups.map((g) => {
               const id = `${s.effect}-${g.key}`;
               return (
-                <Group key={id} id={id} label={g.label} count={rowCount(g)} open={open.has(id)} onToggle={toggle}>
+                <Group key={id} id={id} label={g.label} count={rowCount(g.criteria)} open={open.has(id)} onToggle={toggle}>
                   <CriteriaTable criteria={g.criteria} lab={g.key === "lab"} wording={showWording} cohortCount={ai.cohort_count} concepts={concepts} />
                 </Group>
               );
@@ -147,7 +150,7 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
         <Group
           id="logistics"
           label="Consent and study logistics"
-          count={rowCount({ key: "logistics", label: "", criteria: grouped.logistics })}
+          count={rowCount(grouped.logistics)}
           open={open.has("logistics")}
           onToggle={toggle}
         >

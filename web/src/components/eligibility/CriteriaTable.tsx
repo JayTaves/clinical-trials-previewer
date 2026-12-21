@@ -105,7 +105,7 @@ export function CriteriaTable({ criteria, lab = false, wording, cohortCount, con
           const first = unit[0];
           const alternatives = unit.length > 1;
           return (
-            <tr key={`${first.lines[0]}-${i}`}>
+            <tr key={`${first.lines[0]}-${i}`} title={unit.map((c) => `“${c.source_text}”`).join(" / ")}>
               <td>
                 {alternatives ? (
                   <>
