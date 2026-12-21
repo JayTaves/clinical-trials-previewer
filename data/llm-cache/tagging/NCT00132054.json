@@ -1,0 +1,65 @@
+{
+  "cost_usd": 0.037436,
+  "errors": [],
+  "flags": [
+    "2 fit issue(s) reported"
+  ],
+  "input_hash": "423c00e263a66c3df4a7cdcb156a429f5806057430fec29cad2a4190c853cf45",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "No symptomatic brain metastasis",
+        "note": "Asymptomatic brain metastases may be implicitly allowed, but it is not stated clearly enough to assign brain_metastases."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Giving more than one drug (combination chemotherapy)",
+        "note": "The regimen combines two chemotherapies of the same treatment type, so combination_regimen (different treatment types) does not apply."
+      }
+    ],
+    "proposals": [],
+    "tags": [
+      {
+        "evidence_text": "Extensive stage disease",
+        "tag_id": "extensive_stage"
+      },
+      {
+        "evidence_text": "Recurrent or relapsed disease after 1-2 prior chemotherapy and/or radiotherapy regimens",
+        "tag_id": "relapsed_refractory"
+      },
+      {
+        "evidence_text": "Weekly Irinotecan Combined With Amrubicin",
+        "tag_id": "other_chemotherapy"
+      },
+      {
+        "evidence_text": "Histologically or cytologically confirmed small cell lung cancer",
+        "tag_id": "sclc_focused"
+      },
+      {
+        "evidence_text": "This is a dose-escalation study of amrubicin.",
+        "tag_id": "first_in_human"
+      },
+      {
+        "evidence_text": "Patients receive amrubicin on day 1 and irinotecan IV on days 1 and 8.",
+        "tag_id": "single_arm"
+      },
+      {
+        "evidence_text": "ECOG 0-2",
+        "tag_id": "poor_performance_status"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T18:59:33+00:00",
+    "input_hash": "423c00e263a66c3df4a7cdcb156a429f5806057430fec29cad2a4190c853cf45",
+    "model": "claude-opus-5-5",
+    "prompt_version": "tagging_v1+taxonomy1",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 6899,
+    "output_tokens": 492
+  }
+}

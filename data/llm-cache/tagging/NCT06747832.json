@@ -1,0 +1,52 @@
+{
+  "cost_usd": 0.036988,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "987203eaa30f9b267481be04c9e409710921e4e30b28a839bcf66fb7b2966e0e",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "locally advanced unresectable or metastatic small cell lung cancer",
+        "note": "Stage spans both limited and extensive disease, so neither stage tag was assigned."
+      }
+    ],
+    "proposals": [],
+    "tags": [
+      {
+        "evidence_text": "INK Cells As Maintenance Therapy After Chemoradiotherapy",
+        "tag_id": "maintenance"
+      },
+      {
+        "evidence_text": "Induced pluripotent setm cells(iPSCs) derived NK cells",
+        "tag_id": "cell_therapy"
+      },
+      {
+        "evidence_text": "Conditions: Small Cell Lung Cancer",
+        "tag_id": "sclc_focused"
+      },
+      {
+        "evidence_text": "Single-center, Single-arm Clinical Study",
+        "tag_id": "single_arm"
+      },
+      {
+        "evidence_text": "asymptomatic CNS metastases, or asymptomatic after local treatment and stable condition for 4 weeks can be enrolled",
+        "tag_id": "brain_metastases"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T18:58:49+00:00",
+    "input_hash": "987203eaa30f9b267481be04c9e409710921e4e30b28a839bcf66fb7b2966e0e",
+    "model": "claude-opus-5-5",
+    "prompt_version": "tagging_v1+taxonomy1",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 7557,
+    "output_tokens": 338
+  }
+}

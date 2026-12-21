@@ -1,0 +1,204 @@
+{
+  "cost_usd": 0.043844,
+  "errors": [],
+  "flags": [
+    "2 fit issue(s) reported"
+  ],
+  "input_hash": "5faab186efd3be2f5fdb33bf8621d1fb6ea0f3b5341d2ce71c7a7acba6afee97",
+  "output": {
+    "criteria": [
+      {
+        "concept": "extensive-stage small cell lung cancer",
+        "line": 0,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Histologically or cytologically confirmed extensive-stage small cell lung cancer (ES-SCLC).",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "prior systemic therapy for ES-SCLC",
+        "line": 1,
+        "negated": true,
+        "operator": "absent",
+        "section": "inclusion",
+        "source_text": "For Phase 2 (except the Part B doublet cohort) and Phase 3: no prior systemic therapy for ES-SCLC.",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "prior chemotherapy cycles for life-threatening ES-SCLC (allowed)",
+        "line": 1,
+        "negated": false,
+        "operator": "<=",
+        "section": "inclusion",
+        "source_text": "Participants who received 1 cycle of chemotherapy (without immunotherapy) for management of life-threatening ES-SCLC are eligible if all other criteria are met.",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": "cycles",
+        "value": 1.0
+      },
+      {
+        "concept": "time since last chemo/radiotherapy for limited-stage SCLC",
+        "line": 2,
+        "negated": false,
+        "operator": ">=",
+        "section": "inclusion",
+        "source_text": "Treatment-free for at least 6 months since last chemo/radiotherapy, among those treated (with curative intent) with prior chemo/radiotherapy for limited-stage SCLC",
+        "time_window": null,
+        "type": "washout",
+        "unit": "months",
+        "value": 6.0
+      },
+      {
+        "concept": "measurable disease per RECIST v1.1",
+        "line": 3,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Have at least one measurable lesion as the targeted lesion based on RECIST V1.1.",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "ECOG performance status",
+        "line": 4,
+        "negated": false,
+        "operator": "<=",
+        "section": "inclusion",
+        "source_text": "Eastern Cooperative Oncology Group performance status of 0 or 1.",
+        "time_window": null,
+        "type": "performance_status",
+        "unit": null,
+        "value": 1.0
+      },
+      {
+        "concept": "adequate organ function",
+        "line": 5,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Adequate organ function",
+        "time_window": null,
+        "type": "organ_function",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "active CNS lesions",
+        "line": 6,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Active central nervous system (CNS) lesions, including brainstem, meningeal, or spinal cord metastases/compression.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "leptomeningeal disease",
+        "line": 7,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Leptomeningeal disease",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "risk of hemorrhage or fistula",
+        "line": 8,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Clinically significant risk of hemorrhage or fistula, including radiographic evidence of major blood vessel invasion/infiltration or tumor invasion of critical organs.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "other malignancy",
+        "line": 9,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "History of another malignancy within 2 years, except for certain low-risk cancers.",
+        "time_window": "within 2 years",
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "active autoimmune disease requiring systemic treatment",
+        "line": 10,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Active autoimmune diseases requiring systemic treatment within the past 2 years",
+        "time_window": "within the past 2 years",
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "interstitial lung disease or pneumonitis",
+        "line": 11,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Evidence of non-infectious/drug-induced interstitial lung disease (ILD) or pneumonitis, or certain severe pulmonary conditions.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "uncontrolled significant comorbidities",
+        "line": 12,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Uncontrolled significant comorbidities within 6 months before study treatment",
+        "time_window": "within 6 months before study treatment",
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      }
+    ],
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "certain untreated asymptomatic brain metastases, may be eligible",
+        "note": "The conditions under which untreated brain metastases are allowed are not specified."
+      },
+      {
+        "issue": "missing_info",
+        "item": "except for certain low-risk cancers",
+        "note": "The low-risk cancers that are excepted are not listed."
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T19:03:54+00:00",
+    "input_hash": "5faab186efd3be2f5fdb33bf8621d1fb6ea0f3b5341d2ce71c7a7acba6afee97",
+    "model": "claude-opus-5-5",
+    "prompt_version": "eligibility_v1",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 3251,
+    "output_tokens": 1542
+  }
+}

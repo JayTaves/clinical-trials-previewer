@@ -1,0 +1,387 @@
+{
+  "cost_usd": 0.159424,
+  "errors": [],
+  "flags": [
+    "5 fit issue(s) reported"
+  ],
+  "input_hash": "58a66825de0574e853607528f101bf26af1948ac041c1f7714f87d7c0587abb6",
+  "output": {
+    "criteria": [
+      {
+        "concept": "small cell lung cancer",
+        "line": 0,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Histologically or cytologically proven small cell lung cancer",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "CR or PR after first line chemotherapy",
+        "line": 0,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Complete response (CR) or partial response (PR) following first line chemotherapy required",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "chest x-ray showing CR or PR",
+        "line": 0,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Chest x-ray showing CR or PR required",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "prior brain metastases",
+        "line": 0,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "No documented prior brain metastases",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "age",
+        "line": 1,
+        "negated": false,
+        "operator": ">=",
+        "section": "inclusion",
+        "source_text": "Age: 16 and over",
+        "time_window": null,
+        "type": "age",
+        "unit": "years",
+        "value": 16.0
+      },
+      {
+        "concept": "ECOG performance status",
+        "line": 1,
+        "negated": false,
+        "operator": "<=",
+        "section": "inclusion",
+        "source_text": "Performance status: ECOG 0-2",
+        "time_window": null,
+        "type": "performance_status",
+        "unit": null,
+        "value": 2.0
+      },
+      {
+        "concept": "life expectancy",
+        "line": 1,
+        "negated": false,
+        "operator": ">=",
+        "section": "inclusion",
+        "source_text": "Life expectancy: At least 12 weeks",
+        "time_window": null,
+        "type": "other",
+        "unit": "weeks",
+        "value": 12.0
+      },
+      {
+        "concept": "pregnant or nursing",
+        "line": 1,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "Not pregnant or nursing",
+        "time_window": null,
+        "type": "pregnancy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "effective contraception",
+        "line": 1,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Effective contraception use by men or women of reproductive potential",
+        "time_window": null,
+        "type": "pregnancy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "prior malignancy",
+        "line": 1,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "No prior malignancies within 5 years except: Adequately treated nonmelanomatous skin cancer Adequately treated carcinoma in situ of the cervix",
+        "time_window": "within 5 years",
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "concurrent malignancy",
+        "line": 1,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "No other concurrent malignancies",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "prior breast cancer, melanoma, or hypernephroma",
+        "line": 1,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "No prior diagnosis of breast cancer, melanoma, or hypernephroma",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "major medical illness",
+        "line": 1,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "No major medical illness that would preclude prolonged administration of marimastat or required follow up",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "active peptic ulceration",
+        "line": 1,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "No active peptic ulceration or symptoms suggestive of this diagnosis",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "grade 3 or 4 musculoskeletal disorders",
+        "line": 1,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "No grade 3 or 4 musculoskeletal disorders",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "one prior induction combination chemotherapy regimen",
+        "line": 2,
+        "negated": false,
+        "operator": "=",
+        "section": "inclusion",
+        "source_text": "One prior induction combination chemotherapy regimen required",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": "lines",
+        "value": 1.0
+      },
+      {
+        "concept": "chemotherapy completed",
+        "line": 2,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Must be completed prior to randomization Hematologically recovered before randomization",
+        "time_window": "prior to randomization",
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "chemotherapy cycles",
+        "line": 2,
+        "negated": false,
+        "operator": ">=",
+        "section": "inclusion",
+        "source_text": "Minimum of 4 cycles required",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": "cycles",
+        "value": 4.0
+      },
+      {
+        "concept": "regimen change due to progression",
+        "line": 2,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "No change in regimen due to progression",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "chemotherapy if thoracic radiation before/with chemotherapy",
+        "line": 2,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "No chemotherapy within 28 days prior to randomization if thoracic radiation is given prior to or concurrent with chemotherapy",
+        "time_window": "within 28 days prior to randomization",
+        "type": "washout",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "prior marimastat",
+        "line": 2,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "No prior marimastat",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "prior radiotherapy completed",
+        "line": 2,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Prior radiotherapy allowed Must be completed prior to randomization",
+        "time_window": "prior to randomization",
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "last radiation dose timing",
+        "line": 2,
+        "negated": false,
+        "operator": null,
+        "section": "inclusion",
+        "source_text": "Last dose of radiation treatment must be within 7-14 days prior to randomization if thoracic radiation and/or prophylactic cranial irradiation is given after completion of chemotherapy",
+        "time_window": "within 7-14 days prior to randomization",
+        "type": "washout",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "randomization after radiation with severe esophagitis",
+        "line": 2,
+        "negated": false,
+        "operator": "<=",
+        "section": "inclusion",
+        "source_text": "If severe esophagitis precludes administration of oral medication, randomization may be within 21 days after radiation therapy",
+        "time_window": "within 21 days after radiation therapy",
+        "type": "washout",
+        "unit": "days",
+        "value": 21.0
+      },
+      {
+        "concept": "surgery",
+        "line": 2,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "No surgery within 2 weeks prior to randomization",
+        "time_window": "within 2 weeks prior to randomization",
+        "type": "washout",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "investigational agents",
+        "line": 2,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "No other investigational agents within 4 weeks prior to study, and none planned",
+        "time_window": "within 4 weeks prior to study",
+        "type": "washout",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "coumarin anticoagulants",
+        "line": 2,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "No concurrent coumarin anticoagulants and no coumarin anticoagulants within 4 weeks prior to randomization",
+        "time_window": "within 4 weeks prior to randomization",
+        "type": "concurrent_medication",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "concurrent antitumor treatment",
+        "line": 2,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "No concurrent antitumor treatment",
+        "time_window": null,
+        "type": "concurrent_medication",
+        "unit": null,
+        "value": null
+      }
+    ],
+    "fit_issues": [
+      {
+        "issue": "no_good_fit",
+        "item": "Life expectancy: At least 12 weeks",
+        "note": "Life expectancy has no dedicated type."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Hematopoietic: Not specified Hepatic: Not specified Renal: Not specified",
+        "note": "Not specified fields state no requirement."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Biologic therapy: Not specified",
+        "note": "States no requirement."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Endocrine therapy: Not specified",
+        "note": "States no requirement."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Prior complete resection of tumor allowed",
+        "note": "Permission rather than a requirement."
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T19:06:31+00:00",
+    "input_hash": "58a66825de0574e853607528f101bf26af1948ac041c1f7714f87d7c0587abb6",
+    "model": "claude-opus-5-5",
+    "prompt_version": "eligibility_v1",
+    "validation_status": "flagged"
+  },
+  "repairs": 1,
+  "usage": {
+    "input_tokens": 10776,
+    "output_tokens": 5816
+  }
+}

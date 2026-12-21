@@ -24,7 +24,7 @@ def derived(description: str, **kwargs: Any) -> Any:
 
 
 class Model(BaseModel):
-    model_config = ConfigDict(extra="forbid")
+    model_config = ConfigDict(extra="forbid", json_schema_serialization_defaults_required=True)
 
 
 class PhaseInfo(Model):
@@ -216,6 +216,9 @@ class AiSummary(Model):
 
 class AiEligibility(Model):
     criteria: list[Criterion]
+    unsectioned_lines: list[int] = derived(
+        "Criteria lines with no inclusion/exclusion header in the registry; the AI assigned their section."
+    )
     status: ValidationStatus
     provenance: Provenance
 
@@ -325,6 +328,19 @@ class Aggregates(Model):
 
 def export_schemas(directory: Path) -> None:
     """One JSON Schema per file the website reads."""
+    from pydantic.json_schema import models_json_schema
+
+    from pipeline.tags import Taxonomy  # imports this module, so import late
+
     directory.mkdir(parents=True, exist_ok=True)
-    for name, model in {"study": Study, "processed-study": ProcessedStudy, "index": IndexFile, "aggregates": Aggregates}.items():
+    models = {"study": Study, "processed-study": ProcessedStudy, "index": IndexFile, "aggregates": Aggregates,
+              "taxonomy": Taxonomy}
+    for name, model in models.items():
         (directory / f"{name}.schema.json").write_text(json.dumps(model.model_json_schema(), indent=2, sort_keys=True) + "\n")
+    # One schema holding every model, for generating the website's TypeScript types.
+    # Serialization mode marks fields with defaults as required, which they are in the written files.
+    _, combined = models_json_schema([(m, "serialization") for m in models.values()], title="SiteData")
+    for definition in combined["$defs"].values():  # property titles would become one TS alias per field
+        for prop in definition.get("properties", {}).values():
+            prop.pop("title", None)
+    (directory / "all.schema.json").write_text(json.dumps(combined, indent=2, sort_keys=True) + "\n")

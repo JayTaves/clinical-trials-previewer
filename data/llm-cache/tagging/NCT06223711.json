@@ -1,0 +1,80 @@
+{
+  "cost_usd": 0.045996,
+  "errors": [],
+  "flags": [
+    "1 new tag(s) proposed",
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "fdc5db7971fefda531492fd0f34bd68699729f377c06ade33a217f3f5d6ef9bc",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "multiple_fit",
+        "item": "stereotactic radiotherapy is delivered to the up to four further tumor locations",
+        "note": "Stereotactic radiotherapy to metastases may include brain lesions (brain_radiation) or other sites (other_radiation); other_radiation chosen as primary."
+      }
+    ],
+    "proposals": [
+      {
+        "evidence_text": "Oligometastatic disease defined as follows",
+        "label": "Oligometastatic disease",
+        "parent_id": "extensive_stage",
+        "type": "setting"
+      }
+    ],
+    "tags": [
+      {
+        "evidence_text": "Oligometastatic ES-SCLC",
+        "tag_id": "extensive_stage"
+      },
+      {
+        "evidence_text": "Histologically confirmed first diagnosis of ES-SCLC",
+        "tag_id": "first_line"
+      },
+      {
+        "evidence_text": "followed by durvalumab maintenance therapy in combination with stereotactic radiotherapy",
+        "tag_id": "maintenance"
+      },
+      {
+        "evidence_text": "drug: durvalumab",
+        "tag_id": "checkpoint_inhibitor"
+      },
+      {
+        "evidence_text": "further two cycles platinum/etoposide q3w",
+        "tag_id": "platinum_etoposide"
+      },
+      {
+        "evidence_text": "radiation: Thoracic Radiochemotherapy",
+        "tag_id": "thoracic_radiotherapy"
+      },
+      {
+        "evidence_text": "radiation: Stereotactic radiotherapy of further tumor locations",
+        "tag_id": "other_radiation"
+      },
+      {
+        "evidence_text": "immunotherapy with durvalumab concomitant with radiochemotherapy",
+        "tag_id": "combination_regimen"
+      },
+      {
+        "evidence_text": "Extensive-stage Small-cell Lung Cancer",
+        "tag_id": "sclc_focused"
+      },
+      {
+        "evidence_text": "Open-label, single-arm, prospective multicenter phase II clinical trial",
+        "tag_id": "single_arm"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T19:02:07+00:00",
+    "input_hash": "fdc5db7971fefda531492fd0f34bd68699729f377c06ade33a217f3f5d6ef9bc",
+    "model": "claude-opus-5-5",
+    "prompt_version": "tagging_v1+taxonomy1",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 8359,
+    "output_tokens": 628
+  }
+}

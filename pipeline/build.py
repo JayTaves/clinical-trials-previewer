@@ -15,6 +15,7 @@ import shutil
 from datetime import datetime, timezone
 from pathlib import Path
 
+from pipeline.criteria import split_criteria
 from pipeline.aggregate import bucket_for, enrollment_buckets, histograms, light_universe, related, term_keys
 from pipeline.models import (
     Aggregates, AiEligibility, AiSummary, AiTag, AiTags, Criterion, Enrichment,
@@ -39,7 +40,7 @@ def _cached(task: str, nct: str, cache: Path) -> dict | None:
     return record if record["provenance"]["validation_status"] in SHOWN else None
 
 
-def load_enrichment(nct: str, taxonomy: Taxonomy, cache: Path = CACHE) -> Enrichment | None:
+def load_enrichment(nct: str, taxonomy: Taxonomy, cache: Path = CACHE, study: Study | None = None) -> Enrichment | None:
     enrichment = Enrichment()
     if (s := _cached("summary", nct, cache)) is not None:
         judge = _cached("judge", nct, cache)
@@ -52,6 +53,8 @@ def load_enrichment(nct: str, taxonomy: Taxonomy, cache: Path = CACHE) -> Enrich
     if (e := _cached("eligibility", nct, cache)) is not None:
         enrichment.eligibility = AiEligibility(
             criteria=[Criterion(**c) for c in e["output"]["criteria"]],
+            unsectioned_lines=[l.index for l in split_criteria(study.eligibility.criteria_text) if l.section == "unsectioned"]
+            if study else [],
             status=e["provenance"]["validation_status"], provenance=Provenance(**e["provenance"]),
         )
     if (t := _cached("tagging", nct, cache)) is not None:
@@ -108,7 +111,7 @@ def run_build(raw: Path = RAW, cache: Path = CACHE, out: Path = OUT, web: Path |
     universe = json.loads((raw / "universe.json").read_text())["studies"]
     taxonomy = load_taxonomy()
     studies = [normalize(json.loads((raw / "studies" / f"{nct}.json").read_text())) for nct in manifest["cached_ids"]]
-    enrichments = {s.nct_id: load_enrichment(s.nct_id, taxonomy, cache) for s in studies}
+    enrichments = {s.nct_id: load_enrichment(s.nct_id, taxonomy, cache, s) for s in studies}
     tags = {n: [t.id for t in e.tags.tags] for n, e in enrichments.items() if e and e.tags}
     criteria = {n: e.eligibility.criteria for n, e in enrichments.items() if e and e.eligibility}
 

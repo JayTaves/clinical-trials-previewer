@@ -1,0 +1,450 @@
+{
+  "cost_usd": 0.224976,
+  "errors": [],
+  "flags": [
+    "8 fit issue(s) reported"
+  ],
+  "input_hash": "43f7a62a4848290ba7f220ade27224a7abc8d3ee7a477084ca1011d92c67f577",
+  "output": {
+    "criteria": [
+      {
+        "concept": "age",
+        "line": 0,
+        "negated": false,
+        "operator": ">=",
+        "section": "inclusion",
+        "source_text": "Age ≥ 18 years",
+        "time_window": null,
+        "type": "age",
+        "unit": "years",
+        "value": 18.0
+      },
+      {
+        "concept": "small-cell lung cancer",
+        "line": 1,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Histologically/cytologically proven diagnosis of SCLC",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "limited or extensive stage",
+        "line": 2,
+        "negated": false,
+        "operator": null,
+        "section": "inclusion",
+        "source_text": "Limited and extensive stage",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "LS SCLC stage I-III treatable with definitive radiation",
+        "line": 3,
+        "negated": false,
+        "operator": null,
+        "section": "inclusion",
+        "source_text": "LS SCLC: Stage I-III (T any, N any, M0, according to UICC TNM staging v8.0) that can be safely treated with definitive radiation doses",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "ES SCLC stage IV or extensive T3-4",
+        "line": 4,
+        "negated": false,
+        "operator": null,
+        "section": "inclusion",
+        "source_text": "ES SCLC: Stage IV (T any, N any, M 1a/b), or T3-4 due to multiple lung nodules that are too extensive or have tumour/nodal volume that is too large to be encompassed in a tolerable radiation plan.",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "LS-SCLC: 4-6 cycles platinum doublet plus definitive thoracic RT or surgery",
+        "line": 6,
+        "negated": false,
+        "operator": null,
+        "section": "inclusion",
+        "source_text": "For patients with LS-SCLC, this includes a combination of 4-6 cycles of platinum-based doublet chemotherapy and either definitive thoracic radiotherapy",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "ES-SCLC: 4-6 cycles platinum doublet chemotherapy",
+        "line": 7,
+        "negated": false,
+        "operator": null,
+        "section": "inclusion",
+        "source_text": "For patients with ES-SCLC, this includes 4-6 cycles of platinum-based doublet chemotherapy either with or without thoracic radiotherapy",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "immunotherapy allowed",
+        "line": 8,
+        "negated": false,
+        "operator": null,
+        "section": "inclusion",
+        "source_text": "Immunotherapy concurrent with and/or adjuvant to standard therapy is allowed at the discretion of the treating physician.",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "progressive disease",
+        "line": 9,
+        "negated": true,
+        "operator": "absent",
+        "section": "inclusion",
+        "source_text": "Absence of progressive disease after completed standard therapy",
+        "time_window": "28 days before randomization",
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "brain metastases or leptomeningeal disease",
+        "line": 10,
+        "negated": true,
+        "operator": "absent",
+        "section": "inclusion",
+        "source_text": "Absence of brain metastases or leptomeningeal disease",
+        "time_window": "within 28 days before randomization",
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "time from last chemotherapy cycle to randomization",
+        "line": 11,
+        "negated": false,
+        "operator": "<=",
+        "section": "inclusion",
+        "source_text": "Interval from day 1 of last cycle of chemotherapy to randomization of ≤8 weeks",
+        "time_window": null,
+        "type": "washout",
+        "unit": "weeks",
+        "value": 8.0
+      },
+      {
+        "concept": "ECOG performance status",
+        "line": 12,
+        "negated": false,
+        "operator": "<=",
+        "section": "inclusion",
+        "source_text": "ECOG PS ≤ 2",
+        "time_window": null,
+        "type": "performance_status",
+        "unit": null,
+        "value": 2.0
+      },
+      {
+        "concept": "creatinine clearance",
+        "line": 13,
+        "negated": false,
+        "operator": ">=",
+        "section": "inclusion",
+        "source_text": "Estimated creatinine clearance ≥ 30 mL/min",
+        "time_window": null,
+        "type": "lab_threshold",
+        "unit": "mL/min",
+        "value": 30.0
+      },
+      {
+        "concept": "negative serum pregnancy test",
+        "line": 14,
+        "negated": false,
+        "operator": null,
+        "section": "inclusion",
+        "source_text": "Women of child bearing potential (WOCBP) must have a negative serum pregnancy test within 3 days prior to randomization.",
+        "time_window": "within 3 days prior to randomization",
+        "type": "pregnancy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "adequate contraception",
+        "line": 16,
+        "negated": false,
+        "operator": null,
+        "section": "inclusion",
+        "source_text": "should use adequate birth control measures",
+        "time_window": "for at least 30 days after the last dose of radiotherapy",
+        "type": "pregnancy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "breastfeeding",
+        "line": 24,
+        "negated": false,
+        "operator": "absent",
+        "section": "inclusion",
+        "source_text": "Female subjects who are breast feeding should discontinue nursing prior to the first dose of radiotherapy",
+        "time_window": "until 30 days after the last dose of radiotherapy",
+        "type": "pregnancy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "willing and able to comply",
+        "line": 25,
+        "negated": false,
+        "operator": null,
+        "section": "inclusion",
+        "source_text": "Patient is willing and able to comply with the protocol",
+        "time_window": null,
+        "type": "consent",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "written informed consent",
+        "line": 26,
+        "negated": false,
+        "operator": null,
+        "section": "inclusion",
+        "source_text": "written informed consent must be given",
+        "time_window": null,
+        "type": "consent",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "prior brain radiotherapy",
+        "line": 27,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Prior radiotherapy to the brain or whole brain radiotherapy.",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "contraindication to contrast media",
+        "line": 28,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Known contraindication to imaging tracer or any product of contrast media",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "contraindication to MRI",
+        "line": 28,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Known contraindication to MRI",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "other active malignancy",
+        "line": 29,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Other active hematologic or solid tumour malignancy requiring current active treatment.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "unresolved toxicity > CTCAE grade 2",
+        "line": 30,
+        "negated": false,
+        "operator": ">",
+        "section": "exclusion",
+        "source_text": "Any unresolved toxicities from prior therapy (e.g., chemotherapy, radiotherapy) greater than CTCAE grade 2",
+        "time_window": "at the time of randomization",
+        "type": "comorbidity",
+        "unit": null,
+        "value": 2.0
+      },
+      {
+        "concept": "unstable angina or CHF requiring hospitalization",
+        "line": 32,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Unstable angina and/or congestive heart failure requiring hospitalization within 6 months prior to randomization",
+        "time_window": "within 6 months prior to randomization",
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "transmural myocardial infarction",
+        "line": 33,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Transmural myocardial infarction within 6 months prior to randomization",
+        "time_window": "within 6 months prior to randomization",
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "acute infection requiring treatment",
+        "line": 34,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Acute infection requiring treatment at the time of randomization",
+        "time_window": "at the time of randomization",
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "COPD exacerbation or acute respiratory illness",
+        "line": 35,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Chronic obstructive pulmonary disease exacerbation or other acute respiratory illness precluding study therapy at the time of randomization",
+        "time_window": "at the time of randomization",
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "Child-Pugh B or C hepatic disease",
+        "line": 36,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Severe hepatic disease defined as a diagnosis of Child-Pugh class B or C hepatic disease",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "CD4 count in HIV positive",
+        "line": 37,
+        "negated": false,
+        "operator": "<",
+        "section": "exclusion",
+        "source_text": "HIV positive with CD4 count < 200 cells/microliter",
+        "time_window": "within 16 weeks prior to randomization",
+        "type": "lab_threshold",
+        "unit": "cells/μL",
+        "value": 200.0
+      },
+      {
+        "concept": "severe comorbidity hampering participation",
+        "line": 38,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Any severe comorbidity that in the opinion of the Investigator might hamper the participation to the study and/or the treatment administration.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "severe neurological or psychiatric disorder",
+        "line": 39,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Severe neurological (including dementia and epilepsy) or psychiatric disorder requiring active treatment.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "condition hampering compliance",
+        "line": 40,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Any psychological, familial, sociological or geographical condition potentially hampering compliance with the study protocol and follow-up schedule",
+        "time_window": null,
+        "type": "consent",
+        "unit": null,
+        "value": null
+      }
+    ],
+    "fit_issues": [
+      {
+        "issue": "no_good_fit",
+        "item": "Note: women of childbearing potential are defined as premenopausal females capable of becoming pregnant (i.e. females who have had any evidence of menses in the past 12 months, with the exception of those who had prior hysterectomy). However, women who have been amenorrheic for 12 or more months are still considered to be of childbearing potential if the amenorrhea is possibly due to prior chemotherapy, antioestrogens, low body weight, ovarian suppression or other reasons.",
+        "note": "Definition text, not a requirement."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Combined (oestrogen and progestogen containing) hormonal contraception associated with inhibition of ovulation (oral, intravaginal, transdermal)",
+        "note": "Example contraceptive method, captured under line 16."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Progestogen-only hormonal contraception associated with inhibition of ovulation (oral, injectable, implantable)",
+        "note": "Example contraceptive method, captured under line 16."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Intrauterine device (IUD)",
+        "note": "Example contraceptive method, captured under line 16."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Intrauterine hormone-releasing system (IUS)",
+        "note": "Example contraceptive method, captured under line 16."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Bilateral tubal occlusion",
+        "note": "Example contraceptive method, captured under line 16."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Vasectomized partner",
+        "note": "Example contraceptive method, captured under line 16."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Sexual abstinence (the reliability of sexual abstinence needs to be evaluated in relation to the duration of the clinical trial and the preferred and usual lifestyle of the patient)",
+        "note": "Example contraceptive method, captured under line 16."
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T19:07:30+00:00",
+    "input_hash": "43f7a62a4848290ba7f220ade27224a7abc8d3ee7a477084ca1011d92c67f577",
+    "model": "claude-opus-5-5",
+    "prompt_version": "eligibility_v1",
+    "validation_status": "flagged"
+  },
+  "repairs": 1,
+  "usage": {
+    "input_tokens": 15244,
+    "output_tokens": 8200
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "cost_usd": 0.07656,
+  "errors": [],
+  "flags": [
+    "4 fit issue(s) reported"
+  ],
+  "input_hash": "197cf24ef47901d402ee14fe76329d9c5b6dd081c59bf0d279eb22a822db75e8",
+  "output": {
+    "criteria": [
+      {
+        "concept": "signed informed consent",
+        "line": 1,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Sign and date the informed consent form (ICF) prior to the start of any study-specific qualification procedures.",
+        "time_window": "prior to the start of any study-specific qualification procedures",
+        "type": "consent",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "age",
+        "line": 2,
+        "negated": false,
+        "operator": ">=",
+        "section": "inclusion",
+        "source_text": "Adults greater than or equal to (≥)18 years or the minimum legal adult age (whichever is greater)",
+        "time_window": "at the time the ICF is signed",
+        "type": "age",
+        "unit": "years",
+        "value": 18.0
+      },
+      {
+        "concept": "small cell lung cancer, histologically or cytologically documented",
+        "line": 3,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Has histologically or cytologically documented extensive-stage small cell lung cancer (ES-SCLC).",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "extensive-stage disease",
+        "line": 3,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "extensive-stage small cell lung cancer (ES-SCLC)",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "adequate baseline tumor tissue sample",
+        "line": 4,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "The participant must provide adequate baseline tumor samples with sufficient quantity and quality of tumor tissue content.",
+        "time_window": null,
+        "type": "other",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "prior platinum-based systemic therapy lines",
+        "line": 5,
+        "negated": false,
+        "operator": "=",
+        "section": "inclusion",
+        "source_text": "Has received prior therapy with only one prior platinum-based line as systemic therapy for SCLC",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": "lines",
+        "value": 1.0
+      },
+      {
+        "concept": "cycles of prior platinum therapy",
+        "line": 5,
+        "negated": false,
+        "operator": ">=",
+        "section": "inclusion",
+        "source_text": "with at least 2 cycles of therapy",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": "cycles",
+        "value": 2.0
+      },
+      {
+        "concept": "chemotherapy-free interval",
+        "line": 5,
+        "negated": false,
+        "operator": ">=",
+        "section": "inclusion",
+        "source_text": "a chemotherapy free-interval [CTFI] (duration from stop date of the platinum agent in 1L therapy to radiological PD) of ≥30 days",
+        "time_window": null,
+        "type": "washout",
+        "unit": "days",
+        "value": 30.0
+      },
+      {
+        "concept": "measurable disease per RECIST v1.1",
+        "line": 6,
+        "negated": false,
+        "operator": ">=",
+        "section": "inclusion",
+        "source_text": "Has at least 1 measurable lesion according to RECIST v1.1 as assessed by the investigator.",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": 1.0
+      },
+      {
+        "concept": "radiological progression on/after most recent systemic therapy",
+        "line": 7,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Has documentation of radiological disease progression on or after the most recent systemic therapy.",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "ECOG performance status",
+        "line": 8,
+        "negated": false,
+        "operator": "<=",
+        "section": "inclusion",
+        "source_text": "Has ECOG PS of less than or equal to (≤)1 within 7 days prior to Cycle 1 Day 1 (C1D1).",
+        "time_window": "within 7 days prior to Cycle 1 Day 1 (C1D1)",
+        "type": "performance_status",
+        "unit": null,
+        "value": 1.0
+      },
+      {
+        "concept": "brain metastasis/leptomeningeal disease allowed if protocol criteria met",
+        "line": 9,
+        "negated": false,
+        "operator": null,
+        "section": "inclusion",
+        "source_text": "Participants with brain metastasis/leptomeningeal disease are eligible if protocol specified criteria are met.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "prior B7-H3 targeted agents",
+        "line": 11,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "Has received prior treatment with orlotamab, enoblituzumab, or other B7 homologue 3 (B7-H3) targeted agents, including I-DXd.",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "prior discontinuation of exatecan-derivative ADC due to toxicity",
+        "line": 12,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "Prior discontinuation of an antibody drug conjugate (ADC) that consists of an exatecan derivative (eg, trastuzumab deruxtecan) due to treatment-related toxicities.",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "prior study comparators or topoisomerase I inhibitor",
+        "line": 13,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "Has received any of the comparators used in this study or any topoisomerase I inhibitor.",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "inadequate washout before randomization",
+        "line": 14,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "Has inadequate washout period before randomization as specified in the protocol.",
+        "time_window": "before randomization",
+        "type": "washout",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "stroke, TIA, or arterial thromboembolic event",
+        "line": 15,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "Has any of the following conditions within the past 6 months: cerebrovascular accident, transient ischemic attack, or another arterial thromboembolic event.",
+        "time_window": "within the past 6 months",
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "uncontrolled or significant cardiovascular disease",
+        "line": 16,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "Has uncontrolled or significant cardiovascular (CV) disease.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "clinically significant corneal disease",
+        "line": 17,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "Has clinically significant corneal disease.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "history of ILD/pneumonitis",
+        "line": 19,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "Any history of ILD/pneumonitis irrespective of steroid use, except for a history of radiation pneumonitis that did not require steroids.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "current ILD",
+        "line": 20,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "Current diagnosis of ILD.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "suspected ILD",
+        "line": 21,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "Clinical or radiographic suspicion of ILD for which the diagnosis of ILD cannot be ruled out.",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "central radiology review of screening CT before randomization",
+        "line": 21,
+        "negated": false,
+        "operator": null,
+        "section": "exclusion",
+        "source_text": "Screening computed tomography (CT) scans must be submitted for independent central radiology review and results before randomization.",
+        "time_window": "before randomization",
+        "type": "other",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "clinically severe pulmonary compromise",
+        "line": 22,
+        "negated": true,
+        "operator": "absent",
+        "section": "exclusion",
+        "source_text": "Has clinically severe pulmonary compromise resulting from intercurrent pulmonary illnesses",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      }
+    ],
+    "fit_issues": [
+      {
+        "issue": "no_good_fit",
+        "item": "The participant must provide adequate baseline tumor samples with sufficient quantity and quality of tumor tissue content.",
+        "note": "Tissue sample provision is a procedural requirement with no matching type."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Screening computed tomography (CT) scans must be submitted for independent central radiology review and results before randomization.",
+        "note": "Procedural imaging review requirement fits no listed type."
+      },
+      {
+        "issue": "missing_info",
+        "item": "Participants with brain metastasis/leptomeningeal disease are eligible if protocol specified criteria are met.",
+        "note": "Conditions for eligibility are defined only in the protocol."
+      },
+      {
+        "issue": "missing_info",
+        "item": "Has inadequate washout period before randomization as specified in the protocol.",
+        "note": "Washout duration not stated."
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T19:05:26+00:00",
+    "input_hash": "197cf24ef47901d402ee14fe76329d9c5b6dd081c59bf0d279eb22a822db75e8",
+    "model": "claude-opus-5-5",
+    "prompt_version": "eligibility_v1",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 3860,
+    "output_tokens": 3056
+  }
+}

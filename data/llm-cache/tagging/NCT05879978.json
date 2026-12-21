@@ -1,0 +1,73 @@
+{
+  "cost_usd": 0.042676,
+  "errors": [],
+  "flags": [
+    "2 fit issue(s) reported"
+  ],
+  "input_hash": "3067acaf5edd2f411982e1558d13d0b47ecd5d79a97cf931357cbe0a57813622",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "missing_info",
+        "item": "Obrixtamig (BI 764532)",
+        "note": "The record does not explicitly state obrixtamig is a T-cell engager; inferred from the DLL3 TcE context in exclusion criteria."
+      },
+      {
+        "issue": "ambiguous",
+        "item": "obrixtamig + ezabenlimab treatment group",
+        "note": "Bispecific plus checkpoint inhibitor are both immunotherapies, so combination_regimen of different treatment types is unclear and was not assigned."
+      }
+    ],
+    "proposals": [],
+    "tags": [
+      {
+        "evidence_text": "Patient who failed conventional treatment or for whom no therapy of proven efficacy exists",
+        "tag_id": "relapsed_refractory"
+      },
+      {
+        "evidence_text": "Subjects with brain metastases are eligible provided they meet the following criteria",
+        "tag_id": "brain_metastases"
+      },
+      {
+        "evidence_text": "Obrixtamig (BI 764532)",
+        "tag_id": "t_cell_engager"
+      },
+      {
+        "evidence_text": "Ezabenlimab",
+        "tag_id": "checkpoint_inhibitor"
+      },
+      {
+        "evidence_text": "Tumours must be positive for Delta-like 3 (DLL3) expression",
+        "tag_id": "dll3"
+      },
+      {
+        "evidence_text": "Tumours must be positive for Delta-like 3 (DLL3) expression (on archived tissue) according to central pathology review",
+        "tag_id": "biomarker_selected"
+      },
+      {
+        "evidence_text": "Large cells neuroendocrine lung carcinoma(LCNEC)",
+        "tag_id": "neuroendocrine"
+      },
+      {
+        "evidence_text": "Dose Escalation Trial",
+        "tag_id": "first_in_human"
+      },
+      {
+        "evidence_text": "model: SINGLE_GROUP",
+        "tag_id": "single_arm"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T18:59:17+00:00",
+    "input_hash": "3067acaf5edd2f411982e1558d13d0b47ecd5d79a97cf931357cbe0a57813622",
+    "model": "claude-opus-5-5",
+    "prompt_version": "tagging_v1+taxonomy1",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 7664,
+    "output_tokens": 601
+  }
+}

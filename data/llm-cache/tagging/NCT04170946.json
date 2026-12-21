@@ -1,0 +1,68 @@
+{
+  "cost_usd": 0.039448,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "e5f29d694f0e6579a0bb4edfd6955763ef6967f3ccfe9160fae0f5392c1b5cec",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "Untreated brain metastases.",
+        "note": "Only untreated brain metastases are excluded; treated ones are implicitly allowed but not specifically addressed, so brain_metastases was not assigned."
+      }
+    ],
+    "proposals": [],
+    "tags": [
+      {
+        "evidence_text": "Extensive Stage Small Cell Lung Cancer",
+        "tag_id": "extensive_stage"
+      },
+      {
+        "evidence_text": "low dose consolidative thoracic radiotherapy",
+        "tag_id": "maintenance"
+      },
+      {
+        "evidence_text": "Talazoparib and Thoracic RT for ES-SCLC",
+        "tag_id": "parp_ddr_inhibitor"
+      },
+      {
+        "evidence_text": "Consolidative Thoracic Radiotherapy",
+        "tag_id": "thoracic_radiotherapy"
+      },
+      {
+        "evidence_text": "Talazoparib in Combination with Low Dose Radiotherapy (RT)",
+        "tag_id": "combination_regimen"
+      },
+      {
+        "evidence_text": "Histological documented diagnosis of SCLC confirmed by a UHN pathologist.",
+        "tag_id": "sclc_focused"
+      },
+      {
+        "evidence_text": "This is a phase I, dose escalating study",
+        "tag_id": "first_in_human"
+      },
+      {
+        "evidence_text": "Arms: Talazoparib in Combination with Low Dose RT",
+        "tag_id": "single_arm"
+      },
+      {
+        "evidence_text": "Eastern Cooperative Oncology Group (ECOG) performance status 0-2",
+        "tag_id": "poor_performance_status"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T18:59:27+00:00",
+    "input_hash": "e5f29d694f0e6579a0bb4edfd6955763ef6967f3ccfe9160fae0f5392c1b5cec",
+    "model": "claude-opus-5-5",
+    "prompt_version": "tagging_v1+taxonomy1",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 7257,
+    "output_tokens": 521
+  }
+}

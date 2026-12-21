@@ -1,0 +1,73 @@
+{
+  "cost_usd": 0.04156,
+  "errors": [],
+  "flags": [
+    "2 fit issue(s) reported"
+  ],
+  "input_hash": "e1f2978dd9d74945bb6fafdcc828dc500916078f379949890414437026d2eec5",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "chemosensitive at least 60 days after prior therapy vs chemoresistant less than 60 days after or progression during prior therapy",
+        "note": "Stratification is by sensitivity to prior chemotherapy, not explicitly platinum, so platinum_sensitivity is an approximation."
+      },
+      {
+        "issue": "multiple_fit",
+        "item": "Relapsed or progressive extrapulmonary small cell carcinoma of unknown origin",
+        "note": "Inclusion of extrapulmonary small cell carcinoma conflicts somewhat with sclc_focused scope."
+      }
+    ],
+    "proposals": [],
+    "tags": [
+      {
+        "evidence_text": "Histologically or cytologically confirmed relapsed or progressive small cell lung cancer",
+        "tag_id": "relapsed_refractory"
+      },
+      {
+        "evidence_text": "Patients receive oral temozolomide once daily on days 1-7 and 15-21.",
+        "tag_id": "other_chemotherapy"
+      },
+      {
+        "evidence_text": "chemosensitive at least 60 days after prior therapy vs chemoresistant less than 60 days after or progression during prior therapy",
+        "tag_id": "platinum_sensitivity"
+      },
+      {
+        "evidence_text": "Previously radiated brain metastases allowed provided stable or improved",
+        "tag_id": "brain_metastases"
+      },
+      {
+        "evidence_text": "Relapsed or progressive extrapulmonary small cell carcinoma of unknown origin",
+        "tag_id": "neuroendocrine"
+      },
+      {
+        "evidence_text": "ECOG 0-2",
+        "tag_id": "poor_performance_status"
+      },
+      {
+        "evidence_text": "model: SINGLE_GROUP",
+        "tag_id": "single_arm"
+      },
+      {
+        "evidence_text": "Assess quality of life of patients treated with this drug.",
+        "tag_id": "quality_of_life"
+      },
+      {
+        "evidence_text": "Temozolomide in Treating Patients With Relapsed or Progressive Small Cell Lung Cancer",
+        "tag_id": "sclc_focused"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T19:01:29+00:00",
+    "input_hash": "e1f2978dd9d74945bb6fafdcc828dc500916078f379949890414437026d2eec5",
+    "model": "claude-opus-5-5",
+    "prompt_version": "tagging_v1+taxonomy1",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 7050,
+    "output_tokens": 668
+  }
+}

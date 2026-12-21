@@ -1,0 +1,390 @@
+{
+  "cost_usd": 0.209804,
+  "errors": [],
+  "flags": [
+    "8 fit issue(s) reported"
+  ],
+  "input_hash": "1925bd9f585ee8db3b9d1d563bf802684ef7fa3e5a53b3802a5feadffc275df7",
+  "output": {
+    "criteria": [
+      {
+        "concept": "small-cell lung cancer",
+        "line": 0,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Patient must have a histologically confirmed diagnosis of small-cell lung cancer (SCLC)",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "brain MRI showing no brain metastases",
+        "line": 1,
+        "negated": false,
+        "operator": null,
+        "section": "inclusion",
+        "source_text": "Patient must have an MRI of the brain performed within 28 days prior to registration documenting no evidence of brain metastases or leptomeningeal disease",
+        "time_window": "within 28 days prior to registration",
+        "type": "other",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "history of brain metastases or leptomeningeal disease",
+        "line": 1,
+        "negated": true,
+        "operator": "absent",
+        "section": "inclusion",
+        "source_text": "Patient also must not have a history of brain metastases or leptomeningeal disease",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "LS-SCLC: completed platinum chemotherapy plus definitive thoracic radiotherapy or surgery",
+        "line": 2,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Patients with limited-stage (LS)-SCLC must have completed platinum-based chemotherapy and either definitive thoracic radiotherapy (including stereotactic body radiation therapy [SBRT] for early-stage T1-2 N0 M0 disease who do not undergo surgery) or definitive surgical resection",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "ES-SCLC: completed platinum-based chemotherapy",
+        "line": 2,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Patients with extensive-stage (ES)-SCLC must have completed platinum-based chemotherapy",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "prior treatment adverse events resolved to CTCAE grade",
+        "line": 3,
+        "negated": false,
+        "operator": "<=",
+        "section": "inclusion",
+        "source_text": "All adverse events from prior treatment must have resolved to =< grade 2",
+        "time_window": "prior to randomization",
+        "type": "other",
+        "unit": null,
+        "value": 2.0
+      },
+      {
+        "concept": "response to first-line therapy without progression",
+        "line": 4,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Patient must have had a response to first-line therapy and no evidence of progression in opinion of the treating investigator",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "systemic imaging (CT or PET/CT)",
+        "line": 4,
+        "negated": false,
+        "operator": null,
+        "section": "inclusion",
+        "source_text": "Systemic imaging (computed tomography [CT] or positron emission tomography [PET]/CT including the chest and abdomen) must be performed within 28 days prior to randomization",
+        "time_window": "within 28 days prior to randomization",
+        "type": "other",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "time since day 1 of last chemotherapy cycle",
+        "line": 5,
+        "negated": false,
+        "operator": "<=",
+        "section": "inclusion",
+        "source_text": "No more than 8 weeks may have elapsed between day 1 of the last cycle of chemotherapy and randomization",
+        "time_window": "between day 1 of the last cycle of chemotherapy and randomization",
+        "type": "washout",
+        "unit": "weeks",
+        "value": 8.0
+      },
+      {
+        "concept": "prior brain radiotherapy",
+        "line": 6,
+        "negated": true,
+        "operator": "absent",
+        "section": "inclusion",
+        "source_text": "Patient must not have received prior radiotherapy to the brain or whole brain radiotherapy",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "Zubrod performance status",
+        "line": 7,
+        "negated": false,
+        "operator": "<=",
+        "section": "inclusion",
+        "source_text": "Patient must have Zubrod performance status of 0-2",
+        "time_window": null,
+        "type": "performance_status",
+        "unit": null,
+        "value": 2.0
+      },
+      {
+        "concept": "contraindication to MRI",
+        "line": 8,
+        "negated": true,
+        "operator": "absent",
+        "section": "inclusion",
+        "source_text": "Patient must not have a contraindication to MR imaging, such as implanted metal devices or foreign bodies",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "contraindication to gadolinium contrast",
+        "line": 9,
+        "negated": true,
+        "operator": "absent",
+        "section": "inclusion",
+        "source_text": "Patient must not have a contraindication to gadolinium contrast administration during MR imaging, such as allergy or insufficient renal function",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "other metastatic malignancy requiring active treatment",
+        "line": 10,
+        "negated": true,
+        "operator": "absent",
+        "section": "inclusion",
+        "source_text": "Patient must not have other metastatic malignancies requiring current active treatment",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "unstable angina or CHF requiring hospitalization",
+        "line": 12,
+        "negated": true,
+        "operator": "absent",
+        "section": "inclusion",
+        "source_text": "Unstable angina and/or congestive heart failure requiring hospitalization within 6 months prior to randomization",
+        "time_window": "within 6 months prior to randomization",
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "transmural myocardial infarction",
+        "line": 13,
+        "negated": true,
+        "operator": "absent",
+        "section": "inclusion",
+        "source_text": "Transmural myocardial infarction within 6 months prior to randomization",
+        "time_window": "within 6 months prior to randomization",
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "acute infection requiring IV antibiotics",
+        "line": 14,
+        "negated": true,
+        "operator": "absent",
+        "section": "inclusion",
+        "source_text": "Acute bacterial or fungal infection requiring intravenous antibiotics at the time of randomization",
+        "time_window": "at the time of randomization",
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "COPD exacerbation or acute respiratory illness",
+        "line": 15,
+        "negated": true,
+        "operator": "absent",
+        "section": "inclusion",
+        "source_text": "Chronic obstructive pulmonary disease exacerbation or other acute respiratory illness precluding study therapy at the time of randomization",
+        "time_window": "at the time of randomization",
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "Child-Pugh class B or C hepatic disease",
+        "line": 16,
+        "negated": true,
+        "operator": "absent",
+        "section": "inclusion",
+        "source_text": "Severe hepatic disease defined as a diagnosis of Child-Pugh class B or C hepatic disease",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "HIV with CD4 count",
+        "line": 17,
+        "negated": true,
+        "operator": "<",
+        "section": "inclusion",
+        "source_text": "Human immunodeficiency virus (HIV) positive with CD4 count < 200 cells/microliter",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": "cells/μL",
+        "value": 200.0
+      },
+      {
+        "concept": "CD4 count in HIV-positive patients on HAART",
+        "line": 18,
+        "negated": false,
+        "operator": ">=",
+        "section": "inclusion",
+        "source_text": "patients who are HIV positive are eligible, provided they are under treatment with highly active antiretroviral therapy (HAART) and have a CD4 count >= 200 cells/microliter within 16 weeks prior to randomization",
+        "time_window": "within 16 weeks prior to randomization",
+        "type": "lab_threshold",
+        "unit": "cells/μL",
+        "value": 200.0
+      },
+      {
+        "concept": "pregnancy",
+        "line": 20,
+        "negated": true,
+        "operator": "absent",
+        "section": "inclusion",
+        "source_text": "Patient must not be pregnant",
+        "time_window": null,
+        "type": "pregnancy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "male contraception",
+        "line": 20,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Men must have agreed to use an effective contraceptive method during PCI and for six months after completing PCI",
+        "time_window": "during PCI and for six months after completing PCI",
+        "type": "pregnancy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "female contraception",
+        "line": 20,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Women of reproductive potential must have agreed to use an effective contraceptive method during PCI",
+        "time_window": "during PCI",
+        "type": "pregnancy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "agree to cognitive function testing",
+        "line": 21,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Patients who speak and understand English or French must agree to participate in cognitive function testing",
+        "time_window": null,
+        "type": "consent",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "offered specimen banking",
+        "line": 22,
+        "negated": false,
+        "operator": null,
+        "section": "inclusion",
+        "source_text": "Patient must be offered the opportunity to have specimens submitted for banking",
+        "time_window": null,
+        "type": "other",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "written informed consent",
+        "line": 23,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "must sign and give written informed consent in accordance with institutional and federal guidelines",
+        "time_window": null,
+        "type": "consent",
+        "unit": null,
+        "value": null
+      }
+    ],
+    "fit_issues": [
+      {
+        "issue": "no_good_fit",
+        "item": "Patient must have an MRI of the brain performed within 28 days prior to registration",
+        "note": "A required screening procedure is not a listed type."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "All adverse events from prior treatment must have resolved to =< grade 2",
+        "note": "Adverse event grade recovery has no matching type or unit."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Systemic imaging (computed tomography [CT] or positron emission tomography [PET]/CT including the chest and abdomen) must be performed within 28 days prior to randomization",
+        "note": "Required imaging procedure is not a listed type."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Patient must be offered the opportunity to have specimens submitted for banking",
+        "note": "Site obligation, not a patient characteristic."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Immunotherapy concurrent with and/or adjuvant to first-line therapy is allowed at the discretion of the treating physician.",
+        "note": "Permissive statement, not a requirement."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Patients who have undergone prior stereotactic radiosurgery for benign tumors or conditions (e.g., acoustic neuroma, grade I meningioma, trigeminal neuralgia) may be considered on a case-by-case basis",
+        "note": "Case-by-case allowance, not a firm requirement."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Note also that HIV testing is not required for eligibility for this protocol",
+        "note": "Informational note, not a requirement."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "As a part of the Oncology Patient Enrollment Network (OPEN) randomization process the treating institution?s identity is provided in order to ensure that the current (within 365 days) date of institutional review board approval for this study has been entered in the system",
+        "note": "Administrative process text, not a patient requirement."
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T19:06:17+00:00",
+    "input_hash": "1925bd9f585ee8db3b9d1d563bf802684ef7fa3e5a53b3802a5feadffc275df7",
+    "model": "claude-opus-5-5",
+    "prompt_version": "eligibility_v1",
+    "validation_status": "flagged"
+  },
+  "repairs": 1,
+  "usage": {
+    "input_tokens": 13996,
+    "output_tokens": 7691
+  }
+}

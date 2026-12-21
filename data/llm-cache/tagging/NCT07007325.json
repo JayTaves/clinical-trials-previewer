@@ -1,0 +1,60 @@
+{
+  "cost_usd": 0.036436,
+  "errors": [],
+  "flags": [
+    "1 new tag(s) proposed",
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "066247afb29d8a2a77738b278ad7f16a0d3279655dff9e80d632b5b23ded434c",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "Patients eligible for 1st line metastatic treatment.",
+        "note": "Imaging is done in untreated patients before first-line therapy and also at progression, so the setting spans first-line and relapse."
+      }
+    ],
+    "proposals": [
+      {
+        "evidence_text": "CXCR4 is a chemokine receptor that is highly expressed in this cancer.",
+        "label": "CXCR4 target",
+        "parent_id": null,
+        "type": "biomarker"
+      }
+    ],
+    "tags": [
+      {
+        "evidence_text": "[68Ga]Ga-PentixaFor PET-CT will be performed in patients with Small cell lung cancer (SCLC)",
+        "tag_id": "diagnostic_imaging"
+      },
+      {
+        "evidence_text": "Patient with histologically proven small cell lung carcinoma, inoperable, non-pre-treated.",
+        "tag_id": "sclc_focused"
+      },
+      {
+        "evidence_text": "model: SINGLE_GROUP",
+        "tag_id": "single_arm"
+      },
+      {
+        "evidence_text": "Metastatic disease documented by conventional imaging",
+        "tag_id": "extensive_stage"
+      },
+      {
+        "evidence_text": "Patients eligible for 1st line metastatic treatment.",
+        "tag_id": "first_line"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T18:58:57+00:00",
+    "input_hash": "066247afb29d8a2a77738b278ad7f16a0d3279655dff9e80d632b5b23ded434c",
+    "model": "claude-opus-5-5",
+    "prompt_version": "tagging_v1+taxonomy1",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 7064,
+    "output_tokens": 409
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "cost_usd": 0.03688,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "d879c37955d682633bc93e6ea76e505237b4aa1189f44db2448f778ac3cb5039",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "planned extensive stage first-line therapy of etoposide plus platinum plus PD-L1 inhibitor (atezolizumab or durvalumab)",
+        "note": "Chemo-immunotherapy is standard of care background, not a studied intervention, so treatment tags were not assigned."
+      }
+    ],
+    "proposals": [],
+    "tags": [
+      {
+        "evidence_text": "participants with extensive stage (ES) SCLC",
+        "tag_id": "extensive_stage"
+      },
+      {
+        "evidence_text": "For participants entering prior to first line therapy",
+        "tag_id": "first_line"
+      },
+      {
+        "evidence_text": "post completion of standard of care first line prior to second line therapy",
+        "tag_id": "relapsed_refractory"
+      },
+      {
+        "evidence_text": "plasma ctDNA and CTC biomarker profiling",
+        "tag_id": "diagnostic_imaging"
+      },
+      {
+        "evidence_text": "The study is a non-interventional evaluation",
+        "tag_id": "real_world_registry"
+      },
+      {
+        "evidence_text": "Histologically confirmed small cell lung cancer diagnosis",
+        "tag_id": "sclc_focused"
+      },
+      {
+        "evidence_text": "ECOG performance status of 0-2 at time of enrollment",
+        "tag_id": "poor_performance_status"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T19:06:37+00:00",
+    "input_hash": "d879c37955d682633bc93e6ea76e505237b4aa1189f44db2448f778ac3cb5039",
+    "model": "claude-opus-5-5",
+    "prompt_version": "tagging_v1+taxonomy1",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 7095,
+    "output_tokens": 425
+  }
+}

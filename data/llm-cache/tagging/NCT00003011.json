@@ -1,0 +1,65 @@
+{
+  "cost_usd": 0.038,
+  "errors": [],
+  "flags": [
+    "2 fit issue(s) reported"
+  ],
+  "input_hash": "c0eae6d54bdb78100b52c802ad55a7ba3db5d2534b86969ef06bc51aa015ebca",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "multiple_fit",
+        "item": "Marimastat may stop the growth of lung cancer by stopping blood flow to the tumor.",
+        "note": "Marimastat is an MMP inhibitor described as anti-angiogenic in rationale; tagged as other_targeted rather than anti_angiogenic."
+      },
+      {
+        "issue": "ambiguous",
+        "item": "Patients are stratified by stage of disease at diagnosis",
+        "note": "Both limited and extensive stage appear eligible, so neither stage tag was assigned."
+      }
+    ],
+    "proposals": [],
+    "tags": [
+      {
+        "evidence_text": "Marimastat Following Chemotherapy in Treating Patients With Small Cell Lung Cancer",
+        "tag_id": "maintenance"
+      },
+      {
+        "evidence_text": "oral matrix metalloproteinase inhibitor (MMPI) marimastat",
+        "tag_id": "other_targeted"
+      },
+      {
+        "evidence_text": "Histologically or cytologically proven small cell lung cancer",
+        "tag_id": "sclc_focused"
+      },
+      {
+        "evidence_text": "Randomized phase III trial",
+        "tag_id": "randomized_controlled"
+      },
+      {
+        "evidence_text": "placebo controlled study",
+        "tag_id": "placebo_controlled"
+      },
+      {
+        "evidence_text": "Performance status: ECOG 0-2",
+        "tag_id": "poor_performance_status"
+      },
+      {
+        "evidence_text": "Determine the effect of prolonged administration of marimastat on the quality of life",
+        "tag_id": "quality_of_life"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T19:05:38+00:00",
+    "input_hash": "c0eae6d54bdb78100b52c802ad55a7ba3db5d2534b86969ef06bc51aa015ebca",
+    "model": "claude-opus-5-5",
+    "prompt_version": "tagging_v1+taxonomy1",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 7015,
+    "output_tokens": 497
+  }
+}

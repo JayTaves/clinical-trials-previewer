@@ -1,0 +1,31 @@
+{
+  "cost_usd": 0.0151,
+  "errors": [],
+  "flags": [
+    "unexplained acronym or code: HER2",
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "f7ae3ba42805e987c92a9412af1dc8227563b921a19dd033ac69ca277e69541d",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "Study type: INTERVENTIONAL; phase: Phase 2; status: Not yet recruiting ... primary purpose: DIAGNOSTIC",
+        "note": "Although labeled Phase 2, the opened modules measure whether tumors show the target on imaging rather than early signs that a treatment works, so the question reflects the diagnostic aim."
+      }
+    ],
+    "summary": "Do brain tumors that spread from HER2-positive or triple-negative breast cancer, or small cell lung cancer, show up on scans using radioactive tracers (DOTATATE, PSMA-11), suggesting possible targeted treatment?"
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T19:02:59+00:00",
+    "input_hash": "f7ae3ba42805e987c92a9412af1dc8227563b921a19dd033ac69ca277e69541d",
+    "model": "claude-opus-5-5",
+    "prompt_version": "summary_v1",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 2635,
+    "output_tokens": 228
+  }
+}

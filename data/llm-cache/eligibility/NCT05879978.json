@@ -1,0 +1,473 @@
+{
+  "cost_usd": 0.231424,
+  "errors": [],
+  "flags": [
+    "3 fit issue(s) reported"
+  ],
+  "input_hash": "bfe3bff5da874ce4e48e5b4b6d9e7d822573cfcbf39503fc02ce9670f3fb031a",
+  "output": {
+    "criteria": [
+      {
+        "concept": "age",
+        "line": 0,
+        "negated": false,
+        "operator": ">=",
+        "section": "inclusion",
+        "source_text": "Age ≥18 years",
+        "time_window": null,
+        "type": "age",
+        "unit": "years",
+        "value": 18.0
+      },
+      {
+        "concept": "written informed consent",
+        "line": 1,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Signed and dated, written informed consent form (main ICF) in accordance with ICH-GCP and local legislation prior to any trial-specific procedures, sampling, or analyses.",
+        "time_window": "prior to any trial-specific procedures, sampling, or analyses",
+        "type": "consent",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "locally advanced, metastatic or relapsed cancer not amenable to curative treatment",
+        "line": 2,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Diagnosed with locally advanced, metastatic or relapsed cancer not amenable to curative treatment",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "small cell lung carcinoma",
+        "line": 3,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Small cell lung carcinoma (SCLC)",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "large cell neuroendocrine lung carcinoma",
+        "line": 4,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Large cells neuroendocrine lung carcinoma(LCNEC)",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "neuroendocrine carcinoma or small cell carcinoma of other origin",
+        "line": 5,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Neuroendocrine carcinoma (NEC) or small cell carcinoma of any other origin",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "DLL3-positive tumour",
+        "line": 6,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Tumours must be positive for Delta-like 3 (DLL3) expression (on archived tissue) according to central pathology review",
+        "time_window": null,
+        "type": "condition",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "neuroendocrine/small cell component in mixed histology",
+        "line": 7,
+        "negated": false,
+        "operator": ">=",
+        "section": "inclusion",
+        "source_text": "neuroendocrine carcinoma/small tumor cells component is predominant and represent at least 50% of the overall tumor tissue",
+        "time_window": null,
+        "type": "condition",
+        "unit": "%",
+        "value": 50.0
+      },
+      {
+        "concept": "failed or ineligible for standard treatment",
+        "line": 8,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Patient must have exhausted available treatment options known to prolong survival for their disease.",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "prior platinum-based chemotherapy",
+        "line": 8,
+        "negated": false,
+        "operator": ">=",
+        "section": "inclusion",
+        "source_text": "Previous therapies should include at least one line of platinum-based chemotherapy.",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": "lines",
+        "value": 1.0
+      },
+      {
+        "concept": "ECOG performance status",
+        "line": 9,
+        "negated": false,
+        "operator": "<=",
+        "section": "inclusion",
+        "source_text": "Eastern Cooperative Oncology Group (ECOG) performance status of 0-1.",
+        "time_window": null,
+        "type": "performance_status",
+        "unit": null,
+        "value": 1.0
+      },
+      {
+        "concept": "evaluable lesion outside CNS per RECIST 1.1",
+        "line": 10,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "At least one evaluable lesion outside of Central Nervous System (CNS) as defined per Response Evaluation Criteria in Solid Tumors (RECIST) 1.1",
+        "time_window": null,
+        "type": "disease_stage",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "time since radiotherapy for brain metastases",
+        "line": 12,
+        "negated": false,
+        "operator": ">=",
+        "section": "inclusion",
+        "source_text": "radiotherapy or surgery for brain metastases was completed at least 2 weeks or 4 weeks respectively",
+        "time_window": "prior to the first administration of obrixtamig",
+        "type": "washout",
+        "unit": "weeks",
+        "value": 2.0
+      },
+      {
+        "concept": "time since surgery for brain metastases",
+        "line": 12,
+        "negated": false,
+        "operator": ">=",
+        "section": "inclusion",
+        "source_text": "radiotherapy or surgery for brain metastases was completed at least 2 weeks or 4 weeks respectively",
+        "time_window": "prior to the first administration of obrixtamig",
+        "type": "washout",
+        "unit": "weeks",
+        "value": 4.0
+      },
+      {
+        "concept": "off steroids",
+        "line": 13,
+        "negated": false,
+        "operator": ">=",
+        "section": "inclusion",
+        "source_text": "patient is off steroids for at least 7 days (physiologic doses of steroids are permitted)",
+        "time_window": null,
+        "type": "washout",
+        "unit": "days",
+        "value": 7.0
+      },
+      {
+        "concept": "off or stable anti-epileptic drugs",
+        "line": 13,
+        "negated": false,
+        "operator": ">=",
+        "section": "inclusion",
+        "source_text": "the patient is off anti-epileptic drugs for at least 7 days or on stable doses of anti-epileptic drugs for malignant CNS disease",
+        "time_window": null,
+        "type": "concurrent_medication",
+        "unit": "days",
+        "value": 7.0
+      },
+      {
+        "concept": "male or female",
+        "line": 14,
+        "negated": false,
+        "operator": null,
+        "section": "inclusion",
+        "source_text": "Male or female patients.",
+        "time_window": null,
+        "type": "sex",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "highly effective contraception",
+        "line": 14,
+        "negated": false,
+        "operator": "present",
+        "section": "inclusion",
+        "source_text": "Women of childbearing potential (WOCBP)1 and men able to father a child must be ready and able to use highly effective methods of birth control per ICH M3 (R2)",
+        "time_window": "during the study and for at least 3 months after the last dose of obrixtamig",
+        "type": "pregnancy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "prior DLL3-targeting T-cell engager or cell therapy",
+        "line": 16,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Previous treatment with T-cell-engager (TcE) or cell therapies targeting DLL3.",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "other DLL3 targeting agents without post-treatment DLL3 positivity",
+        "line": 16,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Other DLL3 targeting agents (like RovaT) are allowed only if DLL3 positivity is documented after completion of treatment with DLL3 targeting agent in post-treatment biopsy.",
+        "time_window": null,
+        "type": "prior_therapy",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "other malignancy",
+        "line": 17,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Previous or concomitant malignancies other than the one treated in this trial within the last 2 years",
+        "time_window": "within the last 2 years",
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "effectively treated non-melanoma skin cancer allowed",
+        "line": 18,
+        "negated": false,
+        "operator": null,
+        "section": "exclusion",
+        "source_text": "effectively treated non-melanoma skin cancers",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "effectively treated cervical carcinoma in situ allowed",
+        "line": 19,
+        "negated": false,
+        "operator": null,
+        "section": "exclusion",
+        "source_text": "effectively treated carcinoma in situ of the cervix",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "effectively treated DCIS allowed",
+        "line": 20,
+        "negated": false,
+        "operator": null,
+        "section": "exclusion",
+        "source_text": "effectively treated ductal carcinoma in situ",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "other malignancy cured by local treatment allowed",
+        "line": 21,
+        "negated": false,
+        "operator": null,
+        "section": "exclusion",
+        "source_text": "other effectively treated malignancy that is considered cured by local treatment",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "major injury, surgery or bone fracture",
+        "line": 22,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Major injuries and/or surgery or bone fracture within 28 days of first dose obrixtamig",
+        "time_window": "within 28 days of first dose obrixtamig",
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "planned surgery",
+        "line": 22,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "planned surgical procedures",
+        "time_window": null,
+        "type": "other",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "leptomeningeal disease or spinal cord compression",
+        "line": 23,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Known leptomeningeal disease or spinal cord compression due to metastatic disease",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "anticoagulant that cannot be interrupted",
+        "line": 24,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Anticoagulant treatment that cannot be safely interrupted based on opinion of the investigator if medically needed",
+        "time_window": null,
+        "type": "concurrent_medication",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "fever, leukocytosis or signs of infection",
+        "line": 25,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Patients who have been febrile, have had leukocytosis, or any clinical signs of infection within 48 h prior to randomization/start of trial treatment are not eligible.",
+        "time_window": "within 48 h prior to randomization/start of trial treatment",
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "therapeutic antimicrobials",
+        "line": 25,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Oral or intravenous antimicrobials for management of fungal, bacterial, viral, or other infection are prohibited within 7 days prior to randomization/start of trial treatment.",
+        "time_window": "within 7 days prior to randomization/start of trial treatment",
+        "type": "concurrent_medication",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "SARS-CoV-2 infection",
+        "line": 26,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Severe acute respiratory syndrome coronavirus 2 (SARS COV2) infection within 2 weeks prior to study entry",
+        "time_window": "within 2 weeks prior to study entry",
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "suspected SARS-CoV-2 infection or close contact",
+        "line": 26,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "suspected SARS-CoV-2 infection as per physician assessment, or close contact (within 1 week) with an individual with confirmed SARS-CoV-2 infection",
+        "time_window": "within 1 week",
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "HBsAg positive",
+        "line": 28,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Positive results of hepatitis B surface (HBs) antigen",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "HBc antibody with HBV DNA",
+        "line": 29,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Presence of hepatitis B core (HBc) antibody together with hepatitis B virus (HBV)-Deoxyribonucleic Acid (DNA)",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      },
+      {
+        "concept": "hepatitis C RNA",
+        "line": 30,
+        "negated": false,
+        "operator": "present",
+        "section": "exclusion",
+        "source_text": "Presence of hepatitis C Ribonucleic acid (RNA)",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": null,
+        "value": null
+      }
+    ],
+    "fit_issues": [
+      {
+        "issue": "no_good_fit",
+        "item": "Further inclusion criteria apply.",
+        "note": "Not a requirement."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Further exclusion criteria apply.",
+        "note": "Not a requirement."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "planned surgical procedures",
+        "note": "Planned future surgery is not an illness or therapy type."
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T19:01:04+00:00",
+    "input_hash": "bfe3bff5da874ce4e48e5b4b6d9e7d822573cfcbf39503fc02ce9670f3fb031a",
+    "model": "claude-opus-5-5",
+    "prompt_version": "eligibility_v1",
+    "validation_status": "flagged"
+  },
+  "repairs": 1,
+  "usage": {
+    "input_tokens": 14536,
+    "output_tokens": 8664
+  }
+}

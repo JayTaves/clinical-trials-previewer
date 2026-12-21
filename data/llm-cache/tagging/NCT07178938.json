@@ -1,0 +1,65 @@
+{
+  "cost_usd": 0.046112,
+  "errors": [],
+  "flags": [
+    "1 new tag(s) proposed",
+    "2 fit issue(s) reported"
+  ],
+  "input_hash": "6a8b6805797c4420b6abf6db47f2bc666bacd6f61308a7edf4f5dc30b4691524",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "Arms: THERABREAST (D1); THERALUNG (D2); THERABREAST-2 (D3)",
+        "note": "Design is listed as single group, but the trial has three separate non-randomized sub-cohorts, so single_arm is only approximate."
+      },
+      {
+        "issue": "no_good_fit",
+        "item": "Radiotracer targeting somatostatin receptor 2 (SSTR2) ([⁶⁸Ga]Ga-DOTATATE)",
+        "note": "The tracer measures SSTR2 expression but does not select patients by it, and the theranostic radioligand therapy module is not yet defined, so neither biomarker_selected nor other_radiation applies."
+      }
+    ],
+    "proposals": [
+      {
+        "evidence_text": "Adaptive Platform Study With Independent Diagnostic and Therapeutic Modules",
+        "label": "Platform trial",
+        "parent_id": null,
+        "type": "design"
+      }
+    ],
+    "tags": [
+      {
+        "evidence_text": "Solid Tumors With Active Brain Metastases",
+        "tag_id": "brain_metastases"
+      },
+      {
+        "evidence_text": "as assessed by positron emission tomography/computed tomography (PET/CT)",
+        "tag_id": "diagnostic_imaging"
+      },
+      {
+        "evidence_text": "Solid Tumors; HER2-positive Breast Cancer; Triple Negative Breast Cancer (TNBC); Small Cell Lung Cancer ( SCLC )",
+        "tag_id": "multi_tumor"
+      },
+      {
+        "evidence_text": "Eastern Cooperative Oncology Group performance status (ECOG PS) ≤ 2.",
+        "tag_id": "poor_performance_status"
+      },
+      {
+        "evidence_text": "model: SINGLE_GROUP",
+        "tag_id": "single_arm"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T19:03:36+00:00",
+    "input_hash": "6a8b6805797c4420b6abf6db47f2bc666bacd6f61308a7edf4f5dc30b4691524",
+    "model": "claude-opus-5-5",
+    "prompt_version": "tagging_v1+taxonomy1",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 8578,
+    "output_tokens": 590
+  }
+}

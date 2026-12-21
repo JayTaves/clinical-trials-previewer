@@ -1,0 +1,78 @@
+{
+  "cost_usd": 0.049776,
+  "errors": [],
+  "flags": [
+    "3 fit issue(s) reported"
+  ],
+  "input_hash": "b0d5c10a1e92c2639641bd6755b8194ec286f0bc904c3bd1e45c02423b63138e",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "missing_info",
+        "item": "drug: Chemotherapy",
+        "note": "The chemotherapy regimen is not named, so platinum_etoposide cannot be confirmed although it is likely."
+      },
+      {
+        "issue": "missing_info",
+        "item": "PF-08634404 is designed to target two pathways involved in cancer growth and survival.",
+        "note": "The targets of PF-08634404 are not stated, so its drug class tags (e.g., checkpoint or anti-angiogenic) cannot be assigned from the record."
+      },
+      {
+        "issue": "ambiguous",
+        "item": "The results will help determine the recommended dose and treatment regimen for future study.",
+        "note": "Phase 2 includes dose selection but is not clearly a dose-escalation or first-in-human study."
+      }
+    ],
+    "proposals": [],
+    "tags": [
+      {
+        "evidence_text": "Histologically or cytologically confirmed extensive-stage small cell lung cancer (ES-SCLC).",
+        "tag_id": "extensive_stage"
+      },
+      {
+        "evidence_text": "no prior systemic therapy for ES-SCLC",
+        "tag_id": "first_line"
+      },
+      {
+        "evidence_text": "Participants with adequately treated and stable brain metastases, or certain untreated asymptomatic brain metastases, may be eligible.",
+        "tag_id": "brain_metastases"
+      },
+      {
+        "evidence_text": "drug: Tarlatamab",
+        "tag_id": "t_cell_engager"
+      },
+      {
+        "evidence_text": "tarlatamab, an approved immunotherapy that helps the body's immune system recognize and attack small cell lung cancer cells",
+        "tag_id": "dll3"
+      },
+      {
+        "evidence_text": "atezolizumab plus chemotherapy",
+        "tag_id": "checkpoint_inhibitor"
+      },
+      {
+        "evidence_text": "PF-08634404 plus tarlatamab and chemotherapy",
+        "tag_id": "combination_regimen"
+      },
+      {
+        "evidence_text": "Conditions: Small Cell Lung Cancer (SCLC)",
+        "tag_id": "sclc_focused"
+      },
+      {
+        "evidence_text": "allocation: RANDOMIZED",
+        "tag_id": "randomized_controlled"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T19:03:57+00:00",
+    "input_hash": "b0d5c10a1e92c2639641bd6755b8194ec286f0bc904c3bd1e45c02423b63138e",
+    "model": "claude-opus-5-5",
+    "prompt_version": "tagging_v1+taxonomy1",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 6989,
+    "output_tokens": 1091
+  }
+}

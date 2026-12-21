@@ -1,0 +1,30 @@
+{
+  "cost_usd": 0.012712,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "09b2840d7d249c238d10b5519ae3281445bd3661f14315b10b803e94cc7a9502",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "phase: Not phased",
+        "note": "The registry lists the study as not phased, but the summary calls it a phase III non-inferiority trial, so it was framed as a Phase 3 comparison."
+      }
+    ],
+    "summary": "For people with small cell lung cancer, does regular brain MRI monitoring alone help people live as long as preventive brain radiation plus MRI monitoring?"
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T19:06:01+00:00",
+    "input_hash": "09b2840d7d249c238d10b5519ae3281445bd3661f14315b10b803e94cc7a9502",
+    "model": "claude-opus-5-5",
+    "prompt_version": "summary_v1",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 2458,
+    "output_tokens": 144
+  }
+}

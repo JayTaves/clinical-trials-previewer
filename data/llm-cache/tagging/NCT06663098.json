@@ -1,0 +1,72 @@
+{
+  "cost_usd": 0.047548,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "d404182d3362f2d9dd64a9eb68d12dbe9b0a13decf3d3aa8ea5b83140a7583ca",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "followed by atezolizumab 1200 mg flat dosing every 3 weeks (maintenance phase)",
+        "note": "Maintenance phase is part of a second-line regimen, not post-first-line maintenance, so the maintenance tag was not assigned."
+      }
+    ],
+    "proposals": [],
+    "tags": [
+      {
+        "evidence_text": "Extensive Stage Small Cell Lung Cancer (ES-SCLC)",
+        "tag_id": "extensive_stage"
+      },
+      {
+        "evidence_text": "Relapsed Patients With Extensive-stage Small Cell Lung Cancer",
+        "tag_id": "relapsed_refractory"
+      },
+      {
+        "evidence_text": "Sensitive relapse is defined as SCLC relapsed or progressed to first-line chemo-immunotherapy with PD-L1 inhibition (with either atezolizumab or durvalumab) at least 60 days after the last chemotherapy administration.",
+        "tag_id": "platinum_sensitivity"
+      },
+      {
+        "evidence_text": "Patients with treated brain metastases (or untreated but asymptomatic)",
+        "tag_id": "brain_metastases"
+      },
+      {
+        "evidence_text": "rechallenge carboplatin-etoposide chemotherapy",
+        "tag_id": "platinum_etoposide"
+      },
+      {
+        "evidence_text": "Continued PD-L1 Inhibition With Atezolizumab",
+        "tag_id": "checkpoint_inhibitor"
+      },
+      {
+        "evidence_text": "adding atezolizumab to rechallenge carboplatin-etoposide chemotherapy",
+        "tag_id": "combination_regimen"
+      },
+      {
+        "evidence_text": "Eastern Cooperative Oncology Group performance status (ECOG PS) ≤2.",
+        "tag_id": "poor_performance_status"
+      },
+      {
+        "evidence_text": "Diagnosis of small-cell lung cancer (SCLC)",
+        "tag_id": "sclc_focused"
+      },
+      {
+        "evidence_text": "open-label single-arm phase II trial",
+        "tag_id": "single_arm"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T19:00:45+00:00",
+    "input_hash": "d404182d3362f2d9dd64a9eb68d12dbe9b0a13decf3d3aa8ea5b83140a7583ca",
+    "model": "claude-opus-5-5",
+    "prompt_version": "tagging_v1+taxonomy1",
+    "validation_status": "flagged"
+  },
+  "repairs": 0,
+  "usage": {
+    "input_tokens": 8517,
+    "output_tokens": 674
+  }
+}
