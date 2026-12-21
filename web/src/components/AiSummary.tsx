@@ -1,12 +1,13 @@
 import type { AiSummary as AiSummaryData } from "../data/types";
 import { formatTimestamp } from "../lib/format";
+import { AiLabel } from "./AiLabel";
 
 export function AiSummary({ summary }: { summary: AiSummaryData | null | undefined }) {
   if (!summary) return <p className="muted ai-none">AI summary not available for this study.</p>;
   const p = summary.provenance;
   return (
     <section className="ai-summary" aria-label="AI-generated summary">
-      <span className="badge badge-ai">AI-generated</span>
+      <AiLabel />
       <p className="ai-summary-text">{summary.text}</p>
       <details>
         <summary>How this summary was made</summary>

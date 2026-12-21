@@ -3,7 +3,10 @@ import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it } from "vitest";
 import { link, processed, rawFixture } from "../test/fixtures";
+import { AiLabel } from "./AiLabel";
 import { AiSummary } from "./AiSummary";
+import { HelpTip } from "./HelpTip";
+import { StudySidebar } from "./StudySidebar";
 import { condition, Eligibility } from "./Eligibility";
 import { Footer } from "./Footer";
 import { PhaseTrack } from "./PhaseTrack";
@@ -156,5 +159,55 @@ describe("Footer", () => {
     withRouter(<Footer dataTimestamp="2026-12-18T10:00:05" />);
     expect(screen.getByText(/U.S. National Library of Medicine, as of Dec 18, 2026/)).toBeInTheDocument();
     expect(screen.getByText(/Not affiliated with or endorsed by NLM or NIH/)).toBeInTheDocument();
+  });
+});
+
+describe("HelpTip", () => {
+  it("opens on click and closes on Escape, returning focus", async () => {
+    render(<HelpTip label="phases"><p>Phases explained</p></HelpTip>);
+    const button = screen.getByRole("button", { name: "About phases" });
+    expect(button).toHaveAttribute("aria-expanded", "false");
+    await userEvent.click(button);
+    expect(button).toHaveAttribute("aria-expanded", "true");
+    expect(screen.getByText("Phases explained")).toBeVisible();
+    await userEvent.keyboard("{Escape}");
+    expect(button).toHaveAttribute("aria-expanded", "false");
+    expect(screen.queryByText("Phases explained")).not.toBeInTheDocument();
+    expect(button).toHaveFocus();
+  });
+
+  it("closes on outside click", async () => {
+    render(<div><p>outside</p><HelpTip label="size"><p>Size explained</p></HelpTip></div>);
+    await userEvent.click(screen.getByRole("button", { name: "About size" }));
+    await userEvent.click(screen.getByText("outside"));
+    expect(screen.queryByText("Size explained")).not.toBeInTheDocument();
+  });
+});
+
+describe("AiLabel", () => {
+  it("hides the icon from screen readers", () => {
+    const { container } = render(<AiLabel />);
+    expect(screen.getByText("AI-generated")).toBeInTheDocument();
+    expect(container.querySelector("svg")).toHaveAttribute("aria-hidden", "true");
+  });
+});
+
+describe("StudySidebar", () => {
+  const today = new Date("2026-12-21");
+  it("links the sponsor to its studies", () => {
+    const p = processed("NCT04155034");
+    render(<MemoryRouter><StudySidebar processed={p} buckets={[]} today={today} /></MemoryRouter>);
+    const link = screen.getByRole("link", { name: /SWOG Cancer Research Network/ });
+    expect(link.getAttribute("href")).toContain("?sponsor=swog+cancer+research+network");
+    expect(screen.getByText(`${p.sponsor_study_count} studies in this sample`)).toBeInTheDocument();
+    for (const h of ["Phase", "Timeline", "Size", "Who runs it", "Design"]) expect(screen.getByRole("heading", { name: h })).toBeInTheDocument();
+  });
+
+  it("renders for a live study", () => {
+    const study = rawFixture("NCT06590857");
+    const p = { study, enrichment: null, terms: [], related: [], enrollment_bucket: null, sponsor_study_count: 0 };
+    render(<MemoryRouter><StudySidebar processed={p} buckets={[]} today={today} /></MemoryRouter>);
+    expect(screen.queryByText(/studies in this sample/)).not.toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Who runs it" })).toBeInTheDocument();
   });
 });

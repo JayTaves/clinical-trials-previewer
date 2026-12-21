@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
+import { AiLabel } from "../components/AiLabel";
 import { FilterChips, type FilterOption } from "../components/FilterChips";
 import { loadAggregates, loadConcepts, loadIndex, loadTerms } from "../data/load";
 import type { Aggregates, ConceptSummary, IndexFile, IndexRow } from "../data/types";
@@ -141,9 +142,7 @@ export function IndexPage() {
               </Link>
               {r.summary && (
                 <p className="study-row-summary">
-                  <span className="badge badge-ai" title="Plain-language summary written by AI">
-                    AI summary
-                  </span>{" "}
+                  <AiLabel text="AI summary" />{" "}
                   {r.summary}
                 </p>
               )}

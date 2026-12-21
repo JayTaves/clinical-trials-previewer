@@ -206,3 +206,33 @@ table.derived th, table.derived td { text-align: left; vertical-align: top; padd
   .site-header { padding: 0.75rem 1rem; }
   .ai-summary-text { font-size: 1.05rem; }
 }
+
+/* Study layout: key facts in a sticky sidebar on wide screens */
+.study-layout { display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1fr); }
+.study-sidebar { display: grid; gap: 0.75rem; align-content: start; }
+.sidebar-item { padding: 0.75rem 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.sidebar-item p { margin: 0.25rem 0; }
+.sidebar-head { display: flex; align-items: center; gap: 0.4rem; }
+.sidebar-head h3 { margin: 0 0 0.25rem; font-size: 1rem; }
+@media (min-width: 64rem) {
+  .study-layout { grid-template-columns: 18rem minmax(0, 1fr); }
+  .study-sidebar { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; }
+}
+
+/* "?" help tips */
+.helptip { position: relative; display: inline-block; }
+.helptip-button {
+  width: 1.4rem; height: 1.4rem; padding: 0; border-radius: 50%; border: 1px solid var(--line); background: var(--bg);
+  color: var(--muted); font-size: 0.8rem; font-weight: 700; line-height: 1; cursor: pointer;
+}
+.helptip-button[aria-expanded="true"], .helptip-button:hover { color: var(--text); border-color: var(--text); }
+.helptip-pop {
+  position: absolute; z-index: 20; top: 1.8rem; left: -0.5rem; width: min(20rem, 80vw); padding: 0.6rem 0.75rem;
+  border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: 0 4px 16px rgb(0 0 0 / 0.15);
+  font-weight: 400;
+}
+.helptip-pop p { margin: 0.25rem 0; }
+
+/* AI label */
+.ai-label { display: inline-flex; align-items: center; gap: 0.25rem; }
+.sparkle { fill: currentColor; flex: none; }

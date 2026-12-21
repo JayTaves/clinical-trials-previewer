@@ -2,15 +2,13 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { AiSummary } from "../components/AiSummary";
 import { Eligibility, type ConceptMap } from "../components/Eligibility";
-import { PhaseTrack } from "../components/PhaseTrack";
 import { RelatedPopover } from "../components/RelatedPopover";
-import { SizeBadge } from "../components/SizeBadge";
-import { StatusTimeline } from "../components/StatusTimeline";
+import { StudySidebar } from "../components/StudySidebar";
 import { TermChips } from "../components/TermChips";
 import { fetchLive } from "../data/live";
 import { loadAggregates, loadConcepts, loadStudy } from "../data/load";
-import type { Aggregates, ProcessedStudy, Study } from "../data/types";
-import { humanize, plural } from "../lib/format";
+import type { Aggregates, EnrollmentBucket, ProcessedStudy, Study } from "../data/types";
+import { humanize } from "../lib/format";
 
 export const NCT_PATTERN = /^NCT\d{8}$/;
 
@@ -28,7 +26,10 @@ function bucketFor(count: number | null, aggregates: Aggregates | null): string 
 
 /** A live study shown with the same layout as a cached one, minus what only the pipeline produces. */
 function asProcessed(study: Study, aggregates: Aggregates | null): ProcessedStudy {
-  return { study, enrichment: null, terms: [], related: [], enrollment_bucket: bucketFor(study.enrollment.count, aggregates) };
+  return {
+    study, enrichment: null, terms: [], related: [], enrollment_bucket: bucketFor(study.enrollment.count, aggregates),
+    sponsor_study_count: 0,
+  };
 }
 
 export function StudyPage() {
@@ -93,6 +94,16 @@ function Message({ title, children }: { title: string; children: React.ReactNode
 
 export function StudyView({ processed, live }: { processed: ProcessedStudy; live: boolean }) {
   const [concepts, setConcepts] = useState<ConceptMap | undefined>(undefined);
+  const [buckets, setBuckets] = useState<EnrollmentBucket[]>([]);
+  useEffect(() => {
+    let cancelled = false;
+    loadAggregates()
+      .then((a) => !cancelled && setBuckets(a.enrollment_buckets))
+      .catch(() => undefined); // only the size graphic uses them
+    return () => {
+      cancelled = true;
+    };
+  }, []);
   useEffect(() => {
     if (!processed.enrichment?.eligibility) return;
     let cancelled = false;
@@ -106,7 +117,6 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
   const { study, enrichment, related, terms } = processed;
   const bySponsor = related.filter((r) => r.relation === "same_sponsor");
   const byEligibility = related.filter((r) => r.relation === "similar_eligibility");
-  const design = study.design;
   return (
     <article className="study">
       <p>
@@ -141,66 +151,10 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
         </p>
       )}
 
+      <div className="study-layout">
+        <StudySidebar processed={processed} buckets={buckets} />
+        <div className="study-main">
       {!live && <AiSummary summary={enrichment?.summary} />}
-
-      <section className="glance" aria-labelledby="glance-h">
-        <h2 id="glance-h">At a glance</h2>
-        <div className="glance-grid">
-          <div className="card">
-            <h3>Phase</h3>
-            <PhaseTrack phase={study.phase} />
-          </div>
-          <div className="card">
-            <h3>Timeline</h3>
-            <StatusTimeline study={study} />
-          </div>
-          <div className="card">
-            <h3>Size</h3>
-            <SizeBadge enrollment={study.enrollment} bucket={processed.enrollment_bucket} />
-          </div>
-          <div className="card">
-            <h3>Who runs it</h3>
-            <p>{study.lead_sponsor?.name ?? "Not stated"}</p>
-            {study.collaborators.length > 0 && <p className="small muted">With {study.collaborators.join(", ")}</p>}
-            <p className="small">
-              {study.locations.site_count
-                ? `${plural(study.locations.site_count, "site")} in ${study.locations.countries.join(", ") || "unlisted countries"}`
-                : "No sites listed"}
-            </p>
-          </div>
-          <div className="card">
-            <h3>Design</h3>
-            <dl className="kv small">
-              <dt>Type</dt>
-              <dd>{humanize(study.study_type)}</dd>
-              {design.primary_purpose && (
-                <>
-                  <dt>Purpose</dt>
-                  <dd>{humanize(design.primary_purpose)}</dd>
-                </>
-              )}
-              {design.allocation && (
-                <>
-                  <dt>Allocation</dt>
-                  <dd>{humanize(design.allocation)}</dd>
-                </>
-              )}
-              {design.masking && (
-                <>
-                  <dt>Masking</dt>
-                  <dd>{humanize(design.masking)}</dd>
-                </>
-              )}
-              {design.observational_model && (
-                <>
-                  <dt>Model</dt>
-                  <dd>{humanize(design.observational_model)}</dd>
-                </>
-              )}
-            </dl>
-          </div>
-        </div>
-      </section>
 
       <section aria-labelledby="treat-h">
         <h2 id="treat-h">What's being studied</h2>
@@ -287,6 +241,8 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
           </ul>
         </section>
       )}
+        </div>
+      </div>
     </article>
   );
 }

@@ -1,3 +1,4 @@
+import { AiLabel } from "./AiLabel";
 import { useId } from "react";
 import { Link } from "react-router-dom";
 import type { AiEligibility, ConceptSummary, DisplayCriterion, Study } from "../data/types";
@@ -135,7 +136,7 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
       {ai ? (
         <>
           <p className="small">
-            <span className="badge badge-ai">AI-extracted</span> Each criterion was pulled out of the registry text by{" "}
+            <AiLabel text="AI-extracted" /> Each criterion was pulled out of the registry text by{" "}
             {ai.provenance.model}; the quote shows the exact words it came from. Links under a criterion group it with the
             same requirement in other studies, however each study words it.
           </p>

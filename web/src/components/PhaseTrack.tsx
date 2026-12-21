@@ -1,6 +1,6 @@
 import type { PhaseInfo } from "../data/types";
 
-const STEPS = [
+export const PHASE_STEPS = [
   { key: "EARLY_PHASE1", short: "Early 1", help: "A very small first look in people, often at low doses." },
   { key: "PHASE1", short: "1", help: "First tests in a small group: is it safe, and what dose should be used?" },
   { key: "PHASE2", short: "2", help: "Does it work well enough to keep testing, and what are the side effects?" },
@@ -27,12 +27,12 @@ export function PhaseTrack({ phase }: { phase: PhaseInfo }) {
   }
   const active = new Set<string>(phase.phases);
   const width = 300;
-  const gap = width / STEPS.length;
+  const gap = width / PHASE_STEPS.length;
   return (
     <figure className="phase-track">
       <svg viewBox={`0 0 ${width} 56`} role="img" aria-label={`${phase.label} of 4`} className="phase-svg">
         <line x1={gap / 2} x2={width - gap / 2} y1={18} y2={18} className="track-line" />
-        {STEPS.map((step, i) => {
+        {PHASE_STEPS.map((step, i) => {
           const on = active.has(step.key);
           return (
             <g key={step.key} className={on ? "step on" : "step"} data-step={step.key}>
@@ -45,7 +45,7 @@ export function PhaseTrack({ phase }: { phase: PhaseInfo }) {
         })}
       </svg>
       <figcaption>
-        {STEPS.filter((s) => active.has(s.key)).map((s) => (
+        {PHASE_STEPS.filter((s) => active.has(s.key)).map((s) => (
           <p key={s.key} className="small">
             <strong>{s.key === "EARLY_PHASE1" ? "Early Phase 1" : `Phase ${s.short}`}:</strong> {s.help}
           </p>
