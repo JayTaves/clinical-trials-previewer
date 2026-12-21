@@ -31,6 +31,16 @@ describe("StudyView", () => {
     expect(within(ids).queryByRole("link", { name: /S1827/ })).toBeNull();
   });
 
+  it("the detailed description starts open", () => {
+    render(
+      <MemoryRouter>
+        <StudyView processed={processed("NCT04155034")} live={false} />
+      </MemoryRouter>,
+    );
+    const section = screen.getByRole("region", { name: "Detailed description" });
+    expect(section.querySelector("details")).toHaveAttribute("open");
+  });
+
   it("shows related studies in Earlier stage and Further along columns", () => {
     render(
       <MemoryRouter>
@@ -106,13 +116,75 @@ describe("IndexPage", () => {
   });
   afterEach(() => vi.unstubAllGlobals());
 
-  it("narrows the list with filters and keeps them in the URL", async () => {
+  it("filters by a phase square and keeps it in the URL", async () => {
     renderIndex();
     expect(await screen.findByText(`Showing ${index.studies.length} of ${index.studies.length}`)).toBeInTheDocument();
-    await userEvent.click(screen.getByRole("button", { name: /^Phase 3/ }));
-    const phase3 = index.studies.filter((r: { phase_label: string }) => r.phase_label === "Phase 3").length;
-    expect(screen.getByText(`Showing ${phase3} of ${index.studies.length}`)).toBeInTheDocument();
-    expect(screen.getByTestId("location").textContent).toBe("?phase=Phase+3");
+    await userEvent.click(screen.getByRole("radio", { name: /^Phase 2,/ }));
+    const phase2 = index.studies.filter((r: { phases: string[] }) => r.phases.includes("PHASE2")).length;
+    expect(phase2).toBeGreaterThan(0);
+    expect(screen.getByText(`Showing ${phase2} of ${index.studies.length}`)).toBeInTheDocument();
+    expect(screen.getByTestId("location").textContent).toBe("?phase=2");
+    await userEvent.click(screen.getByRole("radio", { name: /^Any phase,/ }));
+    expect(screen.getByTestId("location").textContent).toBe("");
+    expect(screen.getByText(`Showing ${index.studies.length} of ${index.studies.length}`)).toBeInTheDocument();
+  });
+
+  it("typing ecog suggests the concept and its limits", async () => {
+    renderIndex();
+    await screen.findByText(/^Showing/);
+    await userEvent.type(screen.getByRole("combobox", { name: /Search/ }), "ecog");
+    const options = within(screen.getByRole("listbox")).getAllByRole("option").map((o) => o.textContent ?? "");
+    expect(options.some((t) => /^Performance status.*Eligibility mentions/.test(t))).toBe(true);
+    expect(options.some((t) => /^Performance status ≤ 1 points.*Eligibility limit/.test(t))).toBe(true);
+  });
+
+  it("picking a limit adds an Eligibility limit chip and filters", async () => {
+    renderIndex();
+    await screen.findByText(/^Showing/);
+    const box = screen.getByRole("combobox", { name: /Search/ });
+    await userEvent.type(box, "ecog <= 1{Enter}");
+    const key = "performance_status~<=~1~points";
+    const n = index.studies.filter((r: { limits: { concept_id: string; operator: string; value: number; unit: string | null }[] }) =>
+      r.limits.some((l) => `${l.concept_id}~${l.operator}~${l.value}~${l.unit ?? ""}` === key)).length;
+    expect(n).toBeGreaterThan(0);
+    expect(screen.getByText(`Showing ${n} of ${index.studies.length}`)).toBeInTheDocument();
+    expect(new URLSearchParams(screen.getByTestId("location").textContent!).get("limit")).toBe(key);
+    expect(box).toHaveValue("");
+    expect(screen.getByRole("button", { name: /Performance status ≤ 1 points.*Eligibility limit/ })).toBeInTheDocument();
+  });
+
+  it("free text matches requirement synonyms such as ECOG", async () => {
+    renderIndex("?q=ecog");
+    const withPs = index.studies.filter((r: { concepts: string[] }) => r.concepts.includes("performance_status")).length;
+    const shown = Number((await screen.findByText(/^Showing \d+ of/)).textContent!.match(/\d+/)![0]);
+    expect(shown).toBeGreaterThanOrEqual(withPs);
+  });
+
+  it("chip kinds sit in a chip-kind span", async () => {
+    const id = readJson("concepts.json").concepts.find((c: { study_count: number }) => c.study_count > 0).id;
+    renderIndex(`?concept=${id}`);
+    await screen.findByText(/^Showing/);
+    const chip = screen.getByRole("button", { name: /Eligibility mentions/ });
+    expect(chip.querySelector(".chip-kind")).toHaveTextContent("Eligibility mentions");
+    expect(chip.querySelector(".chip-kind")).not.toHaveClass("muted");
+  });
+
+  it("a stale limit param shows the raw key and the empty state", async () => {
+    renderIndex("?limit=gone~%3C%3D~9");
+    expect(await screen.findByText("No studies match these filters.")).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /gone~<=~9/ })).toBeInTheDocument();
+  });
+
+  it("free text also matches tag and requirement names", async () => {
+    const terms = readJson("terms.json").terms as { key: string; label: string }[];
+    const row = index.studies.find((r: { terms: string[]; title: string; summary: string | null }) => r.terms.some((k) => {
+      const label = terms.find((t) => t.key === k && k.startsWith("tag:"))?.label;
+      return label && !`${r.title} ${r.summary ?? ""}`.toLowerCase().includes(label.toLowerCase());
+    }));
+    const tag = terms.find((t) => t.key.startsWith("tag:") && row.terms.includes(t.key) && !`${row.title} ${row.summary ?? ""}`.toLowerCase().includes(t.label.toLowerCase()))!;
+    renderIndex(`?q=${encodeURIComponent(tag.label)}`);
+    await screen.findByText(/^Showing/);
+    expect(screen.getByRole("link", { name: row.title })).toBeInTheDocument();
   });
 
   it("splits small cell lung cancer studies from other cancers and labels the others", async () => {

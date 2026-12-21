@@ -16,7 +16,7 @@ import shutil
 from datetime import datetime, timezone
 from pathlib import Path
 
-from pipeline.concepts import load_concepts, load_variants
+from pipeline.concepts import ConceptList, load_concepts, load_variants
 from pipeline.criteria import split_criteria
 from pipeline.display import merge_duplicates, from_v1, from_v2, link_all
 from pipeline.drugs import load_drug_codes
@@ -25,7 +25,8 @@ from pipeline.aggregate import (
     term_study_counts,
 )
 from pipeline.models import (
-    Aggregates, AiEligibility, AiSummary, AiTag, AiTags, ConceptsFile, ConceptSummary, Criterion, CriterionV2, Enrichment,
+    Aggregates, AiEligibility, AiSummary, AiTag, AiTags, ConceptsFile, ConceptSummary, Criterion, CriterionV2, DisplayCriterion,
+    Enrichment, IndexLimit,
     IndexFile, IndexRow, ProcessedStudy, Provenance, Study, Term, TermsFile, TermSummary, export_schemas,
 )
 from pipeline.normalize import normalize
@@ -113,6 +114,19 @@ def cached_ids(raw: Path) -> list[str]:
     return list(dict.fromkeys([*ids, *extra]))
 
 
+def concept_summaries(concepts: ConceptList, used: dict[str, set[str]]) -> list[ConceptSummary]:
+    """The site's concept list: every concept not deprecated, with its synonyms and how many studies link to it."""
+    return [ConceptSummary(id=c.id, label=c.label, definition=c.definition, types=list(c.types), synonyms=list(c.synonyms),
+                           study_count=len(used.get(c.id, ()))) for c in concepts.concepts if c.status != "deprecated"]
+
+
+def index_limits(criteria: list[DisplayCriterion]) -> list[IndexLimit]:
+    """Distinct numeric requirements to join, one per linked concept."""
+    seen = {(cid, c.operator, c.value, c.unit) for c in criteria
+            if c.effect == "required" and c.operator and c.value is not None for cid in c.concept_ids}
+    return [IndexLimit(concept_id=cid, operator=op, value=v, unit=u) for cid, op, v, u in sorted(seen, key=repr)]
+
+
 def index_row(study: Study, enrichment: Enrichment | None, bucket: str | None, terms: list[str] | None = None,
               in_universe: bool = True) -> IndexRow:
     return IndexRow(
@@ -138,6 +152,8 @@ def index_row(study: Study, enrichment: Enrichment | None, bucket: str | None, t
         concepts=sorted({i for c in enrichment.eligibility.criteria for i in c.concept_ids})
         if enrichment and enrichment.eligibility else [],
         enriched=enrichment is not None,
+        phases=[p for p in study.phase.phases if p != "NA"],
+        limits=index_limits(enrichment.eligibility.criteria) if enrichment and enrichment.eligibility else [],
     )
 
 
@@ -210,9 +226,7 @@ def run_build(raw: Path = RAW, cache: Path = CACHE, out: Path = OUT, web: Path |
     for row in rows:
         for cid in row.concepts:
             used.setdefault(cid, set()).add(row.nct_id)
-    concepts_file = ConceptsFile(version=concepts.version, concepts=[
-        ConceptSummary(id=c.id, label=c.label, definition=c.definition, types=list(c.types), study_count=len(used.get(c.id, ())))
-        for c in concepts.concepts if c.status != "deprecated"])
+    concepts_file = ConceptsFile(version=concepts.version, concepts=concept_summaries(concepts, used))
     (out / "concepts.json").write_text(concepts_file.model_dump_json() + "\n")
     terms_file = TermsFile(terms=sorted(summaries.values(), key=lambda t: t.key))
     (out / "terms.json").write_text(terms_file.model_dump_json() + "\n")

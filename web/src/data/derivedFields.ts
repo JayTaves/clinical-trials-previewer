@@ -50,6 +50,16 @@ export const DERIVED_FIELDS: DerivedField[] = [
     how: "Every topic and drug key a study has: condition MeSH terms, AI tags, registry keywords (merged into a MeSH term or tag when the wording matches) and drugs, keyed by RxNorm ID, else NCI Thesaurus code, else name. Used to filter the study list.",
   },
   {
+    key: "IndexRow.phases",
+    field: "phases (study list)",
+    how: "The registry's phase codes, without \"not applicable\". A combined Phase 1/2 study lists both, so the phase filter finds it under 1 and under 2.",
+  },
+  {
+    key: "IndexRow.limits",
+    field: "limits (study list)",
+    how: "Each numeric requirement to join that the AI extracted and linked to the concept list, such as ECOG performance status ≤ 1. Used by the search's eligibility-limit suggestions; only AI-processed studies have them.",
+  },
+  {
     key: "IndexRow.sponsor_key",
     field: "sponsor_key (study list)",
     how: "The lead sponsor's name, lowercased with spaces squashed, so the same sponsor spelled slightly differently filters together.",

@@ -1,7 +1,7 @@
 import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { link, processed, rawFixture } from "../test/fixtures";
 import { AiLabel } from "./AiLabel";
 import { AiSummary } from "./AiSummary";
@@ -15,7 +15,11 @@ import { StatusTimeline } from "./StatusTimeline";
 import { InterventionList } from "./InterventionList";
 import { TopicsTable } from "./TopicsTable";
 import { RelatedColumns } from "./RelatedColumns";
-import type { DisplayCriterion, Term } from "../data/types";
+import type { DisplayCriterion, IndexRow, Term } from "../data/types";
+import { PHASE_CHOICES, PhaseFilter, phaseMatches } from "./PhaseFilter";
+import { SearchBox } from "./SearchBox";
+import type { Suggestion } from "../data/search";
+import { useState } from "react";
 
 const withRouter = (ui: React.ReactElement) => render(<MemoryRouter>{ui}</MemoryRouter>);
 
@@ -33,6 +37,13 @@ describe("PhaseTrack", () => {
     const phase = { phases: ["EARLY_PHASE1"], label: "Early Phase 1", rank: 0, missing: null };
     const { container } = render(<PhaseTrack phase={phase} />);
     expect(filled(container)).toEqual(["EARLY_PHASE1"]);
+  });
+
+  it("has no caption under the squares", () => {
+    const { container } = render(<PhaseTrack phase={rawFixture("NCT06590857").phase} />);
+    expect(container.querySelector("figcaption")).toBeNull();
+    expect(container.querySelector("svg")!.getAttribute("viewBox")!.split(" ")[3]).toBe("40"); // no room left for a caption
+    expect(screen.getByRole("img", { name: "Phase 1/2 of 4" })).toBeInTheDocument();
   });
 
   it('shows "Not phased" with no squares for NA', () => {
@@ -66,6 +77,14 @@ describe("StatusTimeline", () => {
     expect(items(container)).toEqual(["Started", "Primary completion", "Today", "Study completion"]);
   });
 
+  it("the today marker reads Today only, keeping the date for screen readers", () => {
+    const s = study({ start: { value: "2024-01", type: "ACTUAL", precision: "month" } });
+    const { container } = render(<StatusTimeline study={s} today={today} />);
+    const marker = container.querySelector(".timeline-today")!;
+    expect(marker.textContent).toBe("Today");
+    expect(marker.getAttribute("aria-label")).toMatch(/^Today, .*2026/);
+  });
+
   it("shows no Today marker without dates", () => {
     const { container } = render(<StatusTimeline study={study({})} today={today} />);
     expect(container.querySelector(".timeline-today")).toBeNull();
@@ -93,24 +112,28 @@ describe("SizeBuckets", () => {
     { label: "Large (60–166)", min: 60, max: 166, count: 293 },
     { label: "Very large (167+)", min: 167, max: null, count: 293 },
   ];
+  const visible = (el: HTMLElement) => {
+    const clone = el.cloneNode(true) as HTMLElement;
+    clone.querySelectorAll(".visually-hidden").forEach((n) => n.remove());
+    return clone.textContent ?? "";
+  };
 
-  it('highlights the study\'s bucket with "This study"', () => {
-    render(<SizeBuckets enrollment={{ count: 40, type: "ACTUAL", missing: null }} bucket="Medium (29–59)" buckets={buckets} />);
-    const current = screen.getAllByRole("listitem").filter((li) => li.getAttribute("aria-current") === "true");
-    expect(current).toHaveLength(1);
-    expect(current[0]).toHaveTextContent("Medium (29–59)");
-    expect(current[0]).toHaveTextContent("This study");
-    expect(screen.getByText(/40 participants/)).toBeInTheDocument();
+  it("heads the box with the count, one row per bucket, ranges only", () => {
+    const { container } = render(<SizeBuckets enrollment={{ count: 563, type: "ACTUAL", missing: null }} bucket="Very large (167+)" buckets={buckets} />);
+    expect(screen.getByRole("heading", { level: 3, name: "563 participants" })).toBeInTheDocument();
+    expect(screen.getByText("Actual")).toBeInTheDocument();
+    const rows = screen.getAllByRole("listitem");
+    expect(rows.map((li) => li.querySelectorAll("svg.meeple").length)).toEqual([1, 2, 3, 4]);
+    expect(visible(container)).toContain("0–28");
+    expect(visible(container)).toContain("167+");
+    expect(visible(container)).not.toMatch(/Small|Medium|Large/);
+    expect(rows[0]).toHaveTextContent("Small");
+    expect(rows[3]).toHaveAttribute("aria-current", "true");
   });
 
-  it("shows 1 to 4 meeples", () => {
-    render(<SizeBuckets enrollment={{ count: 40, type: "ACTUAL", missing: null }} bucket="Medium (29–59)" buckets={buckets} />);
-    expect(screen.getAllByRole("listitem").map((li) => li.querySelectorAll("svg.meeple").length)).toEqual([1, 2, 3, 4]);
-  });
-
-  it('with no enrollment shows "Size not stated" and no highlight', () => {
+  it('with no enrollment the heading reads "Size not stated" and no row is current', () => {
     render(<SizeBuckets enrollment={{ count: null, type: null, missing: "not_reported" }} bucket={null} buckets={buckets} />);
-    expect(screen.getByText("Size not stated")).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 3, name: "Size not stated" })).toBeInTheDocument();
     expect(screen.getAllByRole("listitem").some((li) => li.getAttribute("aria-current") === "true")).toBe(false);
   });
 });
@@ -119,34 +142,40 @@ describe("AiSummary", () => {
   const summary = processed("NCT06211036").enrichment!.summary!;
   const registry = "The registry's own brief summary.";
 
-  it("defaults to the AI summary when present", () => {
+  it("shows the AI summary first, with one View original button", () => {
     withRouter(<AiSummary summary={summary} registrySummary={registry} />);
-    expect(screen.getByRole("button", { name: "AI summary" })).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getByRole("button", { name: "View original" })).toHaveAttribute("aria-pressed", "false");
     expect(screen.getByText(summary.text)).toBeInTheDocument();
-    expect(screen.getByText("AI-generated")).toBeInTheDocument();
     expect(screen.queryByText(registry)).not.toBeInTheDocument();
   });
 
-  it("switches to the registry summary", async () => {
+  it("swaps to the registry summary and back", async () => {
     withRouter(<AiSummary summary={summary} registrySummary={registry} />);
-    await userEvent.click(screen.getByRole("button", { name: "Registry summary" }));
-    expect(screen.getByRole("button", { name: "Registry summary" })).toHaveAttribute("aria-pressed", "true");
+    await userEvent.click(screen.getByRole("button", { name: "View original" }));
     expect(screen.getByText(registry)).toBeInTheDocument();
     expect(screen.queryByText(summary.text)).not.toBeInTheDocument();
+    await userEvent.click(screen.getByRole("button", { name: "View AI summary" }));
+    expect(screen.getByText(summary.text)).toBeInTheDocument();
   });
 
-  it("shows only the registry summary when there is no AI summary", () => {
-    withRouter(<AiSummary summary={null} registrySummary={registry} />);
-    expect(screen.queryByRole("button", { name: "AI summary" })).not.toBeInTheDocument();
-    expect(screen.getByText(registry)).toBeInTheDocument();
-    expect(screen.getByText("AI summary not available for this study.")).toBeInTheDocument();
-  });
-
-  it("links to the methods section and keeps provenance in a help tip", async () => {
+  it("the AI label links to the methods section", () => {
     withRouter(<AiSummary summary={summary} registrySummary={registry} />);
-    expect(screen.getByRole("link", { name: "How AI summaries are made" }).getAttribute("href")).toMatch(/\/data-processing\?section=ai-summaries$/);
-    await userEvent.click(screen.getByRole("button", { name: "About this AI summary" }));
-    expect(screen.getAllByText(summary.provenance.model).length).toBeGreaterThan(0);
+    const link = screen.getByRole("link", { name: /AI-generated/ });
+    expect(link.getAttribute("href")).toMatch(/\/data-processing\?section=ai-summaries$/);
+    expect(link).toHaveAccessibleDescription(new RegExp(summary.provenance.model));
+    expect(screen.queryByRole("button", { name: "About this AI summary" })).toBeNull();
+    expect(screen.queryByRole("link", { name: "How AI summaries are made" })).toBeNull();
+  });
+
+  it("shows only the registry summary, with no button, when there's no AI summary", () => {
+    withRouter(<AiSummary summary={null} registrySummary={registry} />);
+    expect(screen.getByText(registry)).toBeInTheDocument();
+    expect(screen.queryByRole("button")).toBeNull();
+  });
+
+  it("renders nothing when there's no summary at all", () => {
+    const { container } = withRouter(<AiSummary summary={null} registrySummary={null} />);
+    expect(container).toBeEmptyDOMElement();
   });
 });
 
@@ -158,13 +187,17 @@ describe("Eligibility", () => {
     source_text: "x", ...over,
   }) as never;
 
-  it("collapses groups with their counts", () => {
+  it("folds groups of several rows and opens one-row groups, with counts", () => {
     const p = processed("NCT06211036");
     const { container } = renderE(<Eligibility study={p.study} ai={p.enrichment!.eligibility} />);
-    const summaries = [...container.querySelectorAll("details.crit-group > summary")].map((s) => s.textContent);
-    expect(summaries.length).toBeGreaterThan(2);
-    expect(summaries.every((t) => /· \d+$/.test(t ?? ""))).toBe(true);
-    expect(container.querySelector("details.crit-group[open]")).toBeNull();
+    const groups = [...container.querySelectorAll("details.crit-group")] as HTMLDetailsElement[];
+    expect(groups.length).toBeGreaterThan(2);
+    for (const d of groups) {
+      const text = d.querySelector("summary")!.textContent ?? "";
+      expect(text).toMatch(/· \d+$/);
+      if (Number(text.split("· ").pop()) > 1 && !/^Consent/.test(text)) expect(d.open).toBe(false);
+      if (Number(text.split("· ").pop()) === 1) expect(d.open).toBe(true);
+    }
   });
 
   it("opens every group with Expand all", async () => {
@@ -190,6 +223,19 @@ describe("Eligibility", () => {
     const ai = { ...p.enrichment!.eligibility!, criteria: [crit({ time_window: "within 6 months" })] };
     renderE(<Eligibility study={p.study} ai={ai} />);
     expect(screen.getAllByRole("columnheader").map((h) => h.textContent)).toEqual(["Requirement", "When"]);
+  });
+
+  it("each row's title is its registry wording in quotes", () => {
+    const p = processed("NCT06211036");
+    const ai = { ...p.enrichment!.eligibility!, criteria: [
+      crit({ source_text: "Known brain metastases" }),
+      crit({ type: "performance_status", concept: "ECOG", source_text: "ECOG 0-1", any_of_group: 4 }),
+      crit({ type: "performance_status", concept: "Karnofsky", source_text: "KPS >= 70", any_of_group: 4 }),
+    ] };
+    const { container } = renderE(<Eligibility study={p.study} ai={ai} />);
+    const titles = [...container.querySelectorAll("table.criteria-table tbody tr")].map((tr) => tr.getAttribute("title"));
+    expect(titles).toContain("“Known brain metastases”");
+    expect(titles).toContain("“ECOG 0-1” / “KPS >= 70”");
   });
 
   it("shows registry wording on request", async () => {
@@ -298,7 +344,9 @@ describe("StudySidebar", () => {
     const link = screen.getByRole("link", { name: /SWOG Cancer Research Network/ });
     expect(link.getAttribute("href")).toContain("?sponsor=swog+cancer+research+network");
     expect(screen.getByText(`${p.sponsor_study_count} studies in this sample`)).toBeInTheDocument();
-    for (const h of ["Phase", "Timeline", "Size", "Who runs it", "Design"]) expect(screen.getByRole("heading", { name: h })).toBeInTheDocument();
+    for (const h of ["Phase", "Timeline", "Who runs it", "Design"]) expect(screen.getByRole("heading", { name: h })).toBeInTheDocument();
+    expect(screen.queryByRole("heading", { name: "Size" })).toBeNull();
+    expect(screen.getByRole("heading", { name: /participants$/ })).toBeInTheDocument();
   });
 
   it("renders for a live study", () => {
@@ -322,7 +370,7 @@ describe("TopicsTable", () => {
       term({}),
       term({ key: "kw:pci", label: "PCI", kind: "keyword", sources: ["keyword"] }),
     ]} />);
-    const [mesh, tag, kw] = rows(container);
+    const [kw, mesh, tag] = rows(container);
     expect(mesh).toHaveTextContent("Registry MeSH term");
     expect(tag.querySelector("em")).toHaveTextContent("extensive stage SCLC");
     expect(kw).toHaveTextContent("Keyword listed by the sponsor");
@@ -354,6 +402,26 @@ describe("TopicsTable", () => {
     expect(screen.getByText("Show all 12 topics")).toBeInTheDocument();
     expect(container.querySelector("details")).not.toHaveAttribute("open");
     expect(rows(container)).toHaveLength(12);
+  });
+
+  it("orders sponsor keywords, then MeSH terms, then tags", () => {
+    const { container } = withRouter(<TopicsTable terms={[
+      term({ key: "tag:t", label: "A tag", kind: "tag", sources: ["tag"] }),
+      term({ key: "tag:d", label: "DLL3 target", kind: "tag", sources: ["treatment"], evidence: "Tarlatamab" }),
+      term({}),
+      term({ key: "kw:z", label: "Zeta keyword", kind: "keyword", sources: ["keyword"] }),
+      term({ key: "mesh:D2", label: "Merged term", kind: "condition", sources: ["mesh", "keyword"] }),
+    ]} />);
+    expect(rows(container).map((r) => r.querySelector("th")!.textContent!.replace(/AI tag/, "").trim()))
+      .toEqual(["Merged term", "Zeta keyword", "Brain Neoplasms", "A tag", "DLL3 target"]);
+  });
+
+  it("AI tags show the sparkle only", () => {
+    const { container } = withRouter(<TopicsTable terms={[term({ key: "tag:t", label: "A tag", kind: "tag", sources: ["tag"] })]} />);
+    const th = rows(container)[0].querySelector("th")!;
+    expect(th.querySelector(".visually-hidden")).toHaveTextContent("AI tag");
+    expect(th.querySelector("svg.sparkle")).not.toBeNull();
+    expect(th).toHaveTextContent(/A tag\s*AI tag$/);
   });
 
   it("says when there are no topics", () => {
@@ -403,5 +471,90 @@ describe("RelatedColumns", () => {
   it("lists not-comparable studies in a disclosure", () => {
     withRouter(<RelatedColumns related={[link("NCT00000003", "other")]} />);
     expect(screen.getByText("More related studies (1)")).toBeInTheDocument();
+  });
+});
+
+describe("PhaseFilter", () => {
+  const row = (phases: string[], phase_label: string) => ({ phases, phase_label }) as unknown as IndexRow;
+  const counts = { any: 291, early1: 2, "1": 60, "2": 105, "3": 40, "4": 3, none: 80 };
+
+  it("matches combined phases under each, and unphased studies under none", () => {
+    const p12 = row(["PHASE1", "PHASE2"], "Phase 1/2");
+    expect(phaseMatches(p12, "1") && phaseMatches(p12, "2")).toBe(true);
+    expect(phaseMatches(p12, "3")).toBe(false);
+    for (const label of ["Observational", "Expanded access", "Not phased"]) expect(phaseMatches(row([], label), "none")).toBe(true);
+    expect(phaseMatches(row(["EARLY_PHASE1"], "Early Phase 1"), "early1")).toBe(true);
+    expect([p12, row([], "Observational")].every((r) => phaseMatches(r, "any"))).toBe(true);
+  });
+
+  it("is a radio group of 7 squares with counts in their names", () => {
+    render(<PhaseFilter counts={counts} value="2" onChange={() => undefined} />);
+    expect(screen.getByRole("radiogroup", { name: "Phase" })).toBeInTheDocument();
+    const radios = screen.getAllByRole("radio");
+    expect(radios).toHaveLength(7);
+    expect(PHASE_CHOICES).toEqual(["any", "early1", "1", "2", "3", "4", "none"]);
+    expect(screen.getByRole("radio", { name: /^Phase 2, \d+ stud/ })).toHaveAttribute("aria-checked", "true");
+    expect(radios.filter((r) => r.getAttribute("aria-checked") === "true")).toHaveLength(1);
+    expect(radios.map((r) => r.tabIndex)).toEqual([-1, -1, -1, 0, -1, -1, -1]);
+  });
+
+  it("arrow keys move focus and select", async () => {
+    const onChange = vi.fn();
+    render(<PhaseFilter counts={counts} value="2" onChange={onChange} />);
+    screen.getByRole("radio", { name: /^Phase 2,/ }).focus();
+    await userEvent.keyboard("{ArrowRight}");
+    expect(onChange).toHaveBeenLastCalledWith("3");
+    expect(screen.getByRole("radio", { name: /^Phase 3,/ })).toHaveFocus();
+    await userEvent.keyboard("{ArrowLeft}{ArrowLeft}");
+    expect(onChange).toHaveBeenLastCalledWith("1");
+  });
+});
+
+describe("SearchBox", () => {
+  const vocab: Suggestion[] = [
+    { kind: "concept", label: "Performance status", param: "concept", value: "performance_status", count: 24, aliases: ["performance status", "ecog"] },
+    { kind: "limit", label: "Performance status ≤ 1 points", param: "limit", value: "performance_status~<=~1~points", count: 30,
+      aliases: ["performance status ≤ 1 points", "performance status", "ecog"] },
+  ];
+  function Harness({ onPick }: { onPick: (s: Suggestion) => void }) {
+    const [q, setQ] = useState("");
+    return <SearchBox value={q} onChange={setQ} vocab={vocab} onPick={onPick} />;
+  }
+
+  it("is a combobox whose list opens as you type and shows kind and count", async () => {
+    render(<Harness onPick={() => undefined} />);
+    const box = screen.getByRole("combobox");
+    expect(box).toHaveAttribute("aria-expanded", "false");
+    await userEvent.type(box, "ecog");
+    expect(box).toHaveAttribute("aria-expanded", "true");
+    const list = screen.getByRole("listbox");
+    expect(box.getAttribute("aria-controls")).toBe(list.id);
+    const options = within(list).getAllByRole("option");
+    expect(options[0]).toHaveTextContent(/Performance status ≤ 1 points.*Eligibility limit.*30 studies/);
+  });
+
+  it("ArrowDown highlights, Enter picks, Escape closes", async () => {
+    const onPick = vi.fn();
+    render(<Harness onPick={onPick} />);
+    const box = screen.getByRole("combobox");
+    await userEvent.type(box, "ecog");
+    expect(box).not.toHaveAttribute("aria-activedescendant");
+    await userEvent.keyboard("{ArrowDown}");
+    const first = screen.getAllByRole("option")[0];
+    expect(box.getAttribute("aria-activedescendant")).toBe(first.id);
+    expect(first).toHaveAttribute("aria-selected", "true");
+    await userEvent.keyboard("{Enter}");
+    expect(onPick).toHaveBeenCalledWith(vocab[1]);
+    await userEvent.type(box, "e");
+    await userEvent.keyboard("{Escape}");
+    expect(box).toHaveAttribute("aria-expanded", "false");
+    expect(screen.queryByRole("listbox")).toBeNull();
+  });
+
+  it("Enter on a typed limit picks it without highlighting", async () => {
+    const onPick = vi.fn();
+    render(<Harness onPick={onPick} />);
+    await userEvent.type(screen.getByRole("combobox"), "ECOG <= 1{Enter}");
+    expect(onPick).toHaveBeenCalledWith(vocab[1]);
   });
 });

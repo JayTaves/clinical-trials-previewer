@@ -1,19 +1,26 @@
+import type { ReactNode } from "react";
 import type { Enrollment, EnrollmentBucket } from "../data/types";
+import { HelpTip } from "./HelpTip";
 import { Meeple } from "./Meeple";
 
-/** The four size groups side by side, bucket i with i + 1 pawns; the study's own group is highlighted. */
-export function SizeBuckets({ enrollment, bucket, buckets }: { enrollment: Enrollment; bucket: string | null; buckets: EnrollmentBucket[] }) {
+const range = (b: EnrollmentBucket) => (b.max === null ? `${b.min}+` : `${b.min}–${b.max}`);
+
+/** The participant count as the heading, then one line per size group: its pawns and range; the study's row is highlighted. */
+export function SizeBuckets({ enrollment, bucket, buckets, help }: {
+  enrollment: Enrollment;
+  bucket: string | null;
+  buckets: EnrollmentBucket[];
+  help?: ReactNode;
+}) {
   const kind = enrollment.type === "ESTIMATED" ? "Estimated" : enrollment.type === "ACTUAL" ? "Actual" : null;
+  const heading = enrollment.count === null ? "Size not stated" : `${enrollment.count.toLocaleString("en-US")} participants`;
   return (
     <div className="size">
-      {enrollment.count === null ? (
-        <p className="size-count muted">Size not stated</p>
-      ) : (
-        <p className="size-count">
-          {enrollment.count.toLocaleString("en-US")} participants
-          {kind && <span className="size-kind"> · {kind}</span>}
-        </p>
-      )}
+      <div className="sidebar-head">
+        <h3>{heading}</h3>
+        {kind && <span className="size-kind small muted">{kind}</span>}
+        {help && <HelpTip label="study size">{help}</HelpTip>}
+      </div>
       {buckets.length > 0 && (
         <ol className="size-buckets">
           {buckets.map((b, i) => {
@@ -25,8 +32,8 @@ export function SizeBuckets({ enrollment, bucket, buckets }: { enrollment: Enrol
                     <Meeple key={j} filled={here} />
                   ))}
                 </span>
-                <span className="size-bucket-label">{b.label}</span>
-                {here && <span className="size-here">This study</span>}
+                <span className="size-range small">{range(b)}</span>
+                <span className="visually-hidden">{b.label}{here ? ", this study" : ""}</span>
               </li>
             );
           })}
