@@ -348,7 +348,7 @@ describe("TopicsTable", () => {
       term({}),
       term({ key: "kw:pci", label: "PCI", kind: "keyword", sources: ["keyword"] }),
     ]} />);
-    const [mesh, tag, kw] = rows(container);
+    const [kw, mesh, tag] = rows(container);
     expect(mesh).toHaveTextContent("Registry MeSH term");
     expect(tag.querySelector("em")).toHaveTextContent("extensive stage SCLC");
     expect(kw).toHaveTextContent("Keyword listed by the sponsor");
@@ -380,6 +380,26 @@ describe("TopicsTable", () => {
     expect(screen.getByText("Show all 12 topics")).toBeInTheDocument();
     expect(container.querySelector("details")).not.toHaveAttribute("open");
     expect(rows(container)).toHaveLength(12);
+  });
+
+  it("orders sponsor keywords, then MeSH terms, then tags", () => {
+    const { container } = withRouter(<TopicsTable terms={[
+      term({ key: "tag:t", label: "A tag", kind: "tag", sources: ["tag"] }),
+      term({ key: "tag:d", label: "DLL3 target", kind: "tag", sources: ["treatment"], evidence: "Tarlatamab" }),
+      term({}),
+      term({ key: "kw:z", label: "Zeta keyword", kind: "keyword", sources: ["keyword"] }),
+      term({ key: "mesh:D2", label: "Merged term", kind: "condition", sources: ["mesh", "keyword"] }),
+    ]} />);
+    expect(rows(container).map((r) => r.querySelector("th")!.textContent!.replace(/AI tag/, "").trim()))
+      .toEqual(["Merged term", "Zeta keyword", "Brain Neoplasms", "A tag", "DLL3 target"]);
+  });
+
+  it("AI tags show the sparkle only", () => {
+    const { container } = withRouter(<TopicsTable terms={[term({ key: "tag:t", label: "A tag", kind: "tag", sources: ["tag"] })]} />);
+    const th = rows(container)[0].querySelector("th")!;
+    expect(th.querySelector(".visually-hidden")).toHaveTextContent("AI tag");
+    expect(th.querySelector("svg.sparkle")).not.toBeNull();
+    expect(th).toHaveTextContent(/A tag\s*AI tag$/);
   });
 
   it("says when there are no topics", () => {

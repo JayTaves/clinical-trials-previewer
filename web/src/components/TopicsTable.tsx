@@ -5,7 +5,8 @@ import { plural } from "../lib/format";
 import { AiLabel } from "./AiLabel";
 
 const SHOWN = 10;
-const ORDER: Record<string, number> = { condition: 0, tag: 1, keyword: 2 };
+/** Sponsor keywords first (including MeSH rows the sponsor also listed), then MeSH terms, then tags. */
+const rank = (t: Term) => (t.sources.includes("keyword") ? 0 : t.kind === "condition" ? 1 : 2);
 
 function Evidence({ t }: { t: Term }) {
   const notes = [
@@ -26,7 +27,7 @@ function Row({ t }: { t: Term }) {
   return (
     <tr>
       <th scope="row">
-        {t.label} {t.sources.includes("tag") && <AiLabel text="AI tag" />}
+        {t.label} {t.sources.includes("tag") && <AiLabel text="AI tag" iconOnly />}
       </th>
       <td className="evidence">
         <Evidence t={t} />
@@ -65,7 +66,7 @@ function Table({ rows }: { rows: Term[] }) {
 export function TopicsTable({ terms }: { terms: Term[] }) {
   const rows = terms
     .filter((t) => t.kind !== "drug")
-    .sort((a, b) => (ORDER[a.kind] ?? 9) - (ORDER[b.kind] ?? 9) || a.label.localeCompare(b.label));
+    .sort((a, b) => rank(a) - rank(b) || a.label.localeCompare(b.label));
   if (!rows.length) return <p className="muted">No topics beyond small cell lung cancer itself.</p>;
   return (
     <>
