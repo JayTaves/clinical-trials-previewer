@@ -5,11 +5,14 @@ from __future__ import annotations
 import collections
 import re
 
-from pipeline.models import Criterion, EnrollmentBucket, Related, Study
+from pipeline.drugs import DrugCodes, drug_key, norm
+from pipeline.models import Criterion, EnrollmentBucket, Related, Study, Term
 from pipeline.normalize import STATUS_GROUPS, STATUS_ORDER, phase_info
 
 # Every study in the dataset has this condition, so it links nothing.
 UNIVERSAL_CONDITIONS = {"Small Cell Lung Carcinoma"}
+UNIVERSAL_KEYWORDS = {"small cell lung cancer", "small cell lung carcinoma", "small-cell lung cancer", "sclc"}
+DRUG_TYPES = {"DRUG", "BIOLOGICAL"}
 # Order of statuses within one phase, from earliest to furthest along.
 STATUS_PROGRESS = {"Not yet recruiting": 0, "Recruiting": 1, "Active, not recruiting": 2, "Completed": 3}
 PHASE_ORDER = ["Early Phase 1", "Phase 1", "Phase 1/2", "Phase 2", "Phase 2/3", "Phase 3", "Phase 4",
@@ -42,15 +45,76 @@ def direction(me: Study, other: Study) -> str:
     return "further_along" if size_b > size_a else "earlier_stage"
 
 
-def term_keys(study: Study, tags: list[str]) -> list[str]:
-    keys = [f"mesh:{m.id}" for m in study.condition_mesh if m.term not in UNIVERSAL_CONDITIONS]
-    keys += [f"mesh:{m.id}" for m in study.intervention_mesh]
-    keys += [f"tag:{t}" for t in tags]
-    return list(dict.fromkeys(keys))
+def keyword_key(text: str) -> str:
+    return f"kw:{norm(text)}"
+
+
+def label_aliases(studies: list[Study], tag_labels: dict[str, str]) -> dict[str, str]:
+    """Normalized MeSH term and tag labels to their keys, so a matching keyword or tag joins that topic."""
+    out: dict[str, str] = {}
+    for s in studies:
+        for m in s.condition_mesh:
+            if m.term not in UNIVERSAL_CONDITIONS:
+                out.setdefault(norm(m.term), f"mesh:{m.id}")
+    for tag_id, label in tag_labels.items():
+        out.setdefault(norm(label), f"tag:{tag_id}")
+    return out
+
+
+def study_terms(study: Study, tag_ids: list[str], tag_labels: dict[str, str], drugs: dict[str, DrugCodes],
+                aliases: dict[str, str], counts: dict[str, set[str]] | None = None) -> list[Term]:
+    """The study's topics (condition MeSH terms, AI tags, registry keywords) and drugs, merged by key."""
+    rows: dict[str, Term] = {}
+
+    def add(key: str, label: str, kind: str, source: str | None = None, intervention: str | None = None) -> None:
+        if key in rows:
+            if source and source not in rows[key].sources:
+                rows[key].sources.append(source)
+            return
+        rows[key] = Term(key=key, label=label, kind=kind, sources=[source] if source else [], intervention=intervention)
+
+    universal = UNIVERSAL_KEYWORDS | {norm(t) for t in UNIVERSAL_CONDITIONS}
+    for m in study.condition_mesh:
+        if m.term not in UNIVERSAL_CONDITIONS:
+            add(f"mesh:{m.id}", m.term, "condition", "mesh")
+    for t in tag_ids:
+        label = tag_labels.get(t, t)
+        add(aliases.get(norm(label), f"tag:{t}"), label, "tag", "tag")
+    for k in study.keywords:
+        if norm(k) not in universal:
+            add(aliases.get(norm(k), keyword_key(k)), k.strip(), "keyword", "keyword")
+    for i in study.interventions:
+        if i.type in DRUG_TYPES:
+            add(drug_key(i.name, i.other_names, drugs), i.name, "drug", intervention=i.name)
+
+    terms = list(rows.values())
+    for t in terms:
+        sharing = (counts or {}).get(t.key, set())
+        t.other_count = len(sharing - {study.nct_id})
+    return terms
+
+
+def term_keys(study: Study, tag_ids: list[str], tag_labels: dict[str, str] | None = None,
+              drugs: dict[str, DrugCodes] | None = None, aliases: dict[str, str] | None = None) -> list[str]:
+    return [t.key for t in study_terms(study, tag_ids, tag_labels or {}, drugs or {}, aliases or {})]
+
+
+def term_study_counts(studies: list[Study], tags: dict[str, list[str]], tag_labels: dict[str, str],
+                      drugs: dict[str, DrugCodes], aliases: dict[str, str]) -> dict[str, set[str]]:
+    """Each term key to the studies that have it."""
+    out: dict[str, set[str]] = {}
+    for s in studies:
+        for key in term_keys(s, tags.get(s.nct_id, []), tag_labels, drugs, aliases):
+            out.setdefault(key, set()).add(s.nct_id)
+    return out
+
+
+def sponsor_key(name: str | None) -> str | None:
+    return norm(name) if name and name.strip() else None
 
 
 def _sponsor_key(name: str | None) -> str:
-    return re.sub(r"\s+", " ", (name or "").strip().lower())
+    return sponsor_key(name) or ""
 
 
 def _criteria_set(criteria: list) -> set[tuple[str, str]]:
@@ -71,16 +135,6 @@ def eligibility_similarity(a: list, b: list) -> float:
     return len(sa & sb) / len(sa | sb) if sa | sb else 0.0
 
 
-def _term_label(study: Study, key: str, tag_labels: dict[str, str]) -> str:
-    kind, ident = key.split(":", 1)
-    if kind == "tag":
-        return tag_labels.get(ident, ident)
-    for m in [*study.condition_mesh, *study.intervention_mesh]:
-        if m.id == ident:
-            return m.term
-    return ident
-
-
 def _link(me: Study, other: Study, relation: str, reason: str, term: str | None = None) -> Related:
     return Related(
         nct_id=other.nct_id, title=other.brief_title, phase_label=other.phase.label,
@@ -96,9 +150,15 @@ def related(
     criteria: dict[str, list[Criterion]],
     top_n: int = 10,
     tag_labels: dict[str, str] | None = None,
+    drugs: dict[str, DrugCodes] | None = None,
+    aliases: dict[str, str] | None = None,
 ) -> list[Related]:
-    """Up to ``top_n`` links per relation (per term, for shared terms), each with a plain-language reason."""
-    tag_labels = tag_labels or {}
+    """Up to ``top_n`` links per relation (per term, for shared terms), each with a plain-language reason.
+
+    Registry keywords don't make related-study links: they are many and noisy, and the topics table links them to
+    the filtered study list instead.
+    """
+    tag_labels, drugs, aliases = tag_labels or {}, drugs or {}, aliases or {}
     others = [s for s in studies if s.nct_id != me.nct_id]
     order = {"further_along": 0, "earlier_stage": 1, "other": 2}
     links: list[Related] = []
@@ -110,11 +170,13 @@ def related(
         links += [_link(me, s, "same_sponsor", f"Same lead sponsor: {me.lead_sponsor.name}") for s in same[:top_n]]
 
     # Per term: up to top_n other studies that share it, so each term chip on the page can list them.
-    for key in term_keys(me, tags.get(me.nct_id, [])):
-        sharing = [s for s in others if key in term_keys(s, tags.get(s.nct_id, []))]
+    keysets = {s.nct_id: set(term_keys(s, tags.get(s.nct_id, []), tag_labels, drugs, aliases)) for s in others}
+    for t in study_terms(me, tags.get(me.nct_id, []), tag_labels, drugs, aliases):
+        if t.kind == "keyword":
+            continue
+        sharing = [s for s in others if t.key in keysets[s.nct_id]]
         sharing.sort(key=lambda s: (order[direction(me, s)], s.nct_id))
-        label = _term_label(me, key, tag_labels)
-        links += [_link(me, s, "shared_term", f"Both involve {label}", term=key) for s in sharing[:top_n]]
+        links += [_link(me, s, "shared_term", f"Both involve {t.label}", term=t.key) for s in sharing[:top_n]]
 
     if me.nct_id in criteria:
         scored = []

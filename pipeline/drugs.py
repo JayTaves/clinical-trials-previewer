@@ -9,6 +9,7 @@ is kept with empty codes and listed for review.
 from __future__ import annotations
 
 import json
+import re
 import urllib.parse
 from pathlib import Path
 from typing import Callable
@@ -28,6 +29,26 @@ class DrugCodes(Model):
     ncit: str | None = None
     atc: list[str] = []
     atc_names: list[str] = []
+
+
+def norm(text: str) -> str:
+    """Lowercase, trimmed, single-spaced: the shared form for drug names, keywords and sponsors."""
+    return re.sub(r"\s+", " ", text.strip().lower())
+
+
+def drug_key(name: str, other_names: list[str], codes: dict[str, DrugCodes]) -> str:
+    """A stable key for one drug: RxNorm id, else NCI Thesaurus code, else the normalized name.
+
+    The intervention's name is tried first, then each of its other names, so "AMG 757" (other name tarlatamab)
+    gets tarlatamab's key.
+    """
+    for n in [name, *other_names]:
+        c = codes.get(norm(n))
+        if c and c.rxcui:
+            return f"drug:rxcui:{c.rxcui}"
+        if c and c.ncit:
+            return f"drug:ncit:{c.ncit}"
+    return f"drug:name:{norm(name)}"
 
 
 def _json(get: Get, url: str) -> dict:

@@ -4,16 +4,18 @@ from pathlib import Path
 import pytest
 
 from pipeline.aggregate import (
+    label_aliases, study_terms, term_study_counts,
     direction, enrollment_buckets, eligibility_similarity, histograms, light_universe, progress_key, related, term_keys,
 )
 from pipeline.build import index_row
+from pipeline.drugs import DrugCodes, drug_key
 from pipeline.models import Criterion, Enrollment, PhaseInfo, StatusInfo
 from pipeline.normalize import normalize
 
 FIXTURES = Path(__file__).resolve().parents[1] / "fixtures" / "raw"
 
 
-def _study(nct="NCT1", phases=("PHASE2",), status="RECRUITING", count=50, sponsor="Acme", mesh=(), imesh=()):
+def _study(nct="NCT1", phases=("PHASE2",), status="RECRUITING", count=50, sponsor="Acme", mesh=(), imesh=(), keywords=(), drugs=()):
     raw = json.loads((FIXTURES / "NCT06590857.json").read_text())
     p = raw["protocolSection"]
     p["identificationModule"]["nctId"] = nct
@@ -23,6 +25,10 @@ def _study(nct="NCT1", phases=("PHASE2",), status="RECRUITING", count=50, sponso
     p["sponsorCollaboratorsModule"]["leadSponsor"]["name"] = sponsor
     raw["derivedSection"]["conditionBrowseModule"]["meshes"] = [{"id": f"D{i}", "term": t} for i, t in enumerate(mesh)]
     raw["derivedSection"].setdefault("interventionBrowseModule", {})["meshes"] = [{"id": f"I{i}", "term": t} for i, t in enumerate(imesh)]
+    p.setdefault("conditionsModule", {})["keywords"] = list(keywords)
+    if drugs:
+        p.setdefault("armsInterventionsModule", {})["interventions"] = [
+            {"type": t, "name": n, "otherNames": list(o)} for t, n, o in drugs]
     return normalize(raw)
 
 
@@ -51,19 +57,20 @@ def test_same_phase_and_status_falls_back_to_enrollment():
 
 def test_term_keys_skip_the_universal_condition():
     s = _study(mesh=("Small Cell Lung Carcinoma", "Lung Neoplasms"), imesh=("Etoposide",))
-    keys = term_keys(s, tags=["checkpoint_inhibitor"])
-    assert "mesh:D1" in keys and "mesh:I0" in keys and "tag:checkpoint_inhibitor" in keys
+    keys = term_keys(s, ["checkpoint_inhibitor"])
+    assert "mesh:D1" in keys and "tag:checkpoint_inhibitor" in keys
     assert "mesh:D0" not in keys  # every study has it, so it links nothing useful
+    assert "mesh:I0" not in keys  # intervention MeSH terms gave way to drug keys
 
 
 def test_related_by_sponsor_and_term_excludes_self_and_caps():
-    me = _study("ME", sponsor="Acme Oncology", imesh=("Etoposide",))
-    others = [_study(f"O{i}", sponsor="ACME oncology ", imesh=("Etoposide",)) for i in range(15)]
+    me = _study("ME", sponsor="Acme Oncology", drugs=[("DRUG", "Etoposide", ())])
+    others = [_study(f"O{i}", sponsor="ACME oncology ", drugs=[("DRUG", "etoposide", ())]) for i in range(15)]
     links = related(me, [me, *others], tags={}, criteria={}, top_n=10)
     assert all(l.nct_id != "ME" for l in links)
     assert len([l for l in links if l.relation == "same_sponsor"]) == 10
     term_links = [l for l in links if l.relation == "shared_term"]
-    assert len(term_links) == 10 and {l.term for l in term_links} == {"mesh:I0"}
+    assert len(term_links) == 10 and {l.term for l in term_links} == {"drug:name:etoposide"}
 
 
 def test_criteria_similarity_only_for_enriched():
@@ -98,3 +105,54 @@ def test_index_row_marks_enriched():
     s = _study("ME")
     row = index_row(s, enrichment=None, bucket="Medium")
     assert row.enriched is False and row.summary is None and row.phase_label == "Phase 2"
+
+
+CODES = {
+    "tarlatamab": DrugCodes(name="tarlatamab", ncit="C142888"),
+    "carboplatin": DrugCodes(name="carboplatin", rxcui="40048", ncit="C1282"),
+}
+
+
+def test_drug_key_prefers_rxcui_then_ncit_then_name():
+    assert drug_key("Carboplatin", [], CODES) == "drug:rxcui:40048"
+    assert drug_key("Tarlatamab", [], CODES) == "drug:ncit:C142888"
+    assert drug_key("Placebo  Tablet", [], CODES) == "drug:name:placebo tablet"
+
+
+def test_drug_key_uses_other_names():
+    assert drug_key("AMG 757", ["tarlatamab"], CODES) == drug_key("tarlatamab", [], CODES)
+
+
+def test_keyword_merges_into_matching_mesh_row():
+    s = _study(mesh=["Brain Neoplasms"], keywords=["brain neoplasms", "Immunotherapy", "SCLC"])
+    terms = study_terms(s, [], {}, CODES, label_aliases([s], {}))
+    rows = {t.label: t for t in terms}
+    assert rows["Brain Neoplasms"].sources == ["mesh", "keyword"]
+    assert rows["Immunotherapy"].kind == "keyword" and rows["Immunotherapy"].key == "kw:immunotherapy"
+    assert "SCLC" not in rows  # names the whole dataset, so it links nothing
+
+
+def test_keyword_matching_another_studys_mesh_term_uses_its_key():
+    a = _study("A", mesh=["Brain Neoplasms"])
+    b = _study("B", keywords=["Brain neoplasms"])
+    aliases = label_aliases([a, b], {})
+    assert term_keys(b, [], {}, CODES, aliases) == term_keys(a, [], {}, CODES, aliases)
+
+
+def test_drug_terms_only_for_drugs_and_biologicals():
+    s = _study(drugs=[("DRUG", "Carboplatin", ()), ("BIOLOGICAL", "AMG 757", ("tarlatamab",)), ("RADIATION", "PCI", ())])
+    drugs = [t for t in study_terms(s, [], {}, CODES, {}) if t.kind == "drug"]
+    assert [(t.key, t.intervention) for t in drugs] == [("drug:rxcui:40048", "Carboplatin"), ("drug:ncit:C142888", "AMG 757")]
+
+
+def test_other_count_excludes_self():
+    studies = [_study(n, mesh=["Brain Neoplasms"]) for n in ("A", "B", "C")]
+    counts = term_study_counts(studies, {}, {}, CODES, label_aliases(studies, {}))
+    terms = study_terms(studies[0], [], {}, CODES, label_aliases(studies, {}), counts)
+    assert terms[0].other_count == 2
+
+
+def test_index_row_has_terms_and_sponsor_key():
+    s = _study("ME", sponsor="  Amgen   Inc ", mesh=["Brain Neoplasms"])
+    row = index_row(s, enrichment=None, bucket="Medium", terms=["mesh:D0"])
+    assert row.sponsor_key == "amgen inc" and row.terms == ["mesh:D0"]

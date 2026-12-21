@@ -302,6 +302,10 @@ export interface IndexRow {
   phase_label: string;
   phase_rank: number | null;
   sponsor: string | null;
+  /**
+   * Lowercased, single-spaced sponsor name, for the sponsor filter.
+   */
+  sponsor_key: string | null;
   start: string | null;
   status: string;
   status_group: string;
@@ -309,6 +313,10 @@ export interface IndexRow {
   study_type: "INTERVENTIONAL" | "OBSERVATIONAL" | "EXPANDED_ACCESS";
   summary: string | null;
   tags: string[];
+  /**
+   * Term keys (MeSH, tags, keywords, drugs), for the topic and drug filters.
+   */
+  terms: string[];
   title: string;
 }
 /**
@@ -375,6 +383,10 @@ export interface ProcessedStudy {
    */
   enrollment_bucket: string | null;
   related: Related[];
+  /**
+   * Cached studies with the same lead sponsor, this one included.
+   */
+  sponsor_study_count: number;
   study: Study;
   terms: Term[];
 }
@@ -508,11 +520,27 @@ export interface StatusInfo {
  */
 export interface Term {
   /**
-   * "mesh:<MeSH id>" or "tag:<tag id>"
+   * For AI tags: the quote the tag rests on.
+   */
+  evidence: string | null;
+  /**
+   * For drugs: the intervention name as the registry lists it.
+   */
+  intervention: string | null;
+  /**
+   * "mesh:<MeSH id>", "tag:<tag id>", "kw:<keyword>", or "drug:rxcui:<id>" / "drug:ncit:<code>" / "drug:name:<name>"
    */
   key: string;
-  kind: "condition" | "intervention" | "tag";
+  kind: "condition" | "tag" | "keyword" | "drug";
   label: string;
+  /**
+   * Other cached studies with the same key.
+   */
+  other_count: number;
+  /**
+   * Where the topic comes from; several when a keyword or tag matched a MeSH term.
+   */
+  sources: ("mesh" | "tag" | "keyword")[];
 }
 /**
  * This interface was referenced by `SiteData`'s JSON-Schema
@@ -534,4 +562,24 @@ export interface Tag {
 export interface Taxonomy {
   tags: Tag[];
   version: string;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "TermSummary".
+ */
+export interface TermSummary {
+  key: string;
+  kind: "condition" | "tag" | "keyword" | "drug";
+  label: string;
+  /**
+   * Cached studies with this key.
+   */
+  study_count: number;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "TermsFile".
+ */
+export interface TermsFile {
+  terms: TermSummary[];
 }

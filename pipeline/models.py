@@ -341,9 +341,13 @@ class Enrichment(Model):
 
 
 class Term(Model):
-    key: str = Field(description='"mesh:<MeSH id>" or "tag:<tag id>"')
+    key: str = Field(description='"mesh:<MeSH id>", "tag:<tag id>", "kw:<keyword>", or "drug:rxcui:<id>" / "drug:ncit:<code>" / "drug:name:<name>"')
     label: str
-    kind: Literal["condition", "intervention", "tag"]
+    kind: Literal["condition", "tag", "keyword", "drug"]
+    sources: list[Literal["mesh", "tag", "keyword"]] = Field(default_factory=list, description="Where the topic comes from; several when a keyword or tag matched a MeSH term.")
+    evidence: str | None = Field(None, description="For AI tags: the quote the tag rests on.")
+    intervention: str | None = Field(None, description="For drugs: the intervention name as the registry lists it.")
+    other_count: int = derived("Other cached studies with the same key.", default=0)
 
 
 class Related(Model):
@@ -370,6 +374,7 @@ class ProcessedStudy(Model):
     terms: list[Term] = Field(default_factory=list)
     related: list[Related] = Field(default_factory=list)
     enrollment_bucket: str | None = derived("Size bucket relative to all SCLC studies.")
+    sponsor_study_count: int = derived("Cached studies with the same lead sponsor, this one included.", default=0)
 
 
 class IndexRow(Model):
@@ -387,6 +392,8 @@ class IndexRow(Model):
     enrollment_bucket: str | None
     start: str | None
     sponsor: str | None
+    sponsor_key: str | None = derived("Lowercased, single-spaced sponsor name, for the sponsor filter.", default=None)
+    terms: list[str] = derived("Term keys (MeSH, tags, keywords, drugs), for the topic and drug filters.", default_factory=list)
     conditions: list[str]
     tags: list[str]
     concepts: list[str] = derived("Concept-list ids linked from the study's eligibility criteria.", default_factory=list)
@@ -411,6 +418,17 @@ class YearCount(Model):
     count: int
 
 
+class TermSummary(Model):
+    key: str
+    label: str
+    kind: Literal["condition", "tag", "keyword", "drug"]
+    study_count: int = derived("Cached studies with this key.")
+
+
+class TermsFile(Model):
+    terms: list[TermSummary]
+
+
 class Aggregates(Model):
     generated_at: str
     data_timestamp: str | None
@@ -433,7 +451,7 @@ def export_schemas(directory: Path) -> None:
 
     directory.mkdir(parents=True, exist_ok=True)
     models = {"study": Study, "processed-study": ProcessedStudy, "index": IndexFile, "aggregates": Aggregates,
-              "taxonomy": Taxonomy, "concepts": ConceptsFile}
+              "taxonomy": Taxonomy, "concepts": ConceptsFile, "terms": TermsFile}
     for name, model in models.items():
         (directory / f"{name}.schema.json").write_text(json.dumps(model.model_json_schema(), indent=2, sort_keys=True) + "\n")
     # One schema holding every model, for generating the website's TypeScript types.

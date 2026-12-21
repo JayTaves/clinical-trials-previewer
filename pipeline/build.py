@@ -10,6 +10,7 @@ Outputs (in ``data/processed/``, copied to ``web/public/data/``):
 from __future__ import annotations
 
 import argparse
+import collections
 import json
 import shutil
 from datetime import datetime, timezone
@@ -19,10 +20,13 @@ from pipeline.concepts import load_concepts, load_variants
 from pipeline.criteria import split_criteria
 from pipeline.display import merge_duplicates, from_v1, from_v2, link_all
 from pipeline.drugs import load_drug_codes
-from pipeline.aggregate import bucket_for, enrollment_buckets, histograms, light_universe, related, term_keys
+from pipeline.aggregate import (
+    bucket_for, enrollment_buckets, histograms, label_aliases, light_universe, related, sponsor_key, study_terms,
+    term_study_counts,
+)
 from pipeline.models import (
     Aggregates, AiEligibility, AiSummary, AiTag, AiTags, ConceptsFile, ConceptSummary, Criterion, CriterionV2, Enrichment,
-    IndexFile, IndexRow, ProcessedStudy, Provenance, Study, Term, export_schemas,
+    IndexFile, IndexRow, ProcessedStudy, Provenance, Study, Term, TermsFile, TermSummary, export_schemas,
 )
 from pipeline.normalize import normalize
 from pipeline.tags import Taxonomy, load_taxonomy
@@ -89,7 +93,7 @@ def load_enrichment(nct: str, taxonomy: Taxonomy, cache: Path = CACHE, study: St
     return enrichment
 
 
-def index_row(study: Study, enrichment: Enrichment | None, bucket: str | None) -> IndexRow:
+def index_row(study: Study, enrichment: Enrichment | None, bucket: str | None, terms: list[str] | None = None) -> IndexRow:
     return IndexRow(
         nct_id=study.nct_id,
         title=study.brief_title,
@@ -105,6 +109,8 @@ def index_row(study: Study, enrichment: Enrichment | None, bucket: str | None) -
         enrollment_bucket=bucket,
         start=study.dates.start.value if study.dates.start else None,
         sponsor=study.lead_sponsor.name if study.lead_sponsor else None,
+        sponsor_key=sponsor_key(study.lead_sponsor.name if study.lead_sponsor else None),
+        terms=terms or [],
         conditions=study.conditions,
         tags=[t.id for t in enrichment.tags.tags] if enrichment and enrichment.tags else [],
         concepts=sorted({i for c in enrichment.eligibility.criteria for i in c.concept_ids})
@@ -113,18 +119,13 @@ def index_row(study: Study, enrichment: Enrichment | None, bucket: str | None) -
     )
 
 
-def _terms(study: Study, tags: list[str], taxonomy: Taxonomy) -> list[Term]:
-    labels = {t.id: t.label for t in taxonomy.tags}
-    by_id = {m.id: (m.term, "condition") for m in study.condition_mesh}
-    by_id |= {m.id: (m.term, "intervention") for m in study.intervention_mesh}
-    terms = []
-    for key in term_keys(study, tags):
-        kind, ident = key.split(":", 1)
-        if kind == "tag":
-            terms.append(Term(key=key, label=labels.get(ident, ident), kind="tag"))
-        else:
-            label, k = by_id[ident]
-            terms.append(Term(key=key, label=label, kind=k))
+def _with_evidence(terms: list[Term], enrichment: Enrichment | None) -> list[Term]:
+    """Tag rows carry the quote their AI tag rests on."""
+    quotes = {f"tag:{t.id}": t.evidence_text for t in enrichment.tags.tags} if enrichment and enrichment.tags else {}
+    by_label = {t.label.lower(): t.evidence_text for t in enrichment.tags.tags} if enrichment and enrichment.tags else {}
+    for t in terms:
+        if "tag" in t.sources:
+            t.evidence = quotes.get(t.key) or by_label.get(t.label.lower())
     return terms
 
 
@@ -145,16 +146,26 @@ def run_build(raw: Path = RAW, cache: Path = CACHE, out: Path = OUT, web: Path |
         shutil.rmtree(out)
     (out / "studies").mkdir(parents=True)
     tag_labels = {t.id: t.label for t in taxonomy.tags}
+    drugs = _vocab()[2]
+    aliases = label_aliases(studies, tag_labels)
+    counts = term_study_counts(studies, tags, tag_labels, drugs, aliases)
+    sponsors = collections.Counter(sponsor_key(s.lead_sponsor.name if s.lead_sponsor else None) for s in studies)
     rows = []
+    summaries: dict[str, TermSummary] = {}
     for s in studies:
         e = enrichments[s.nct_id]
         bucket = bucket_for(s.enrollment.count, buckets)
+        terms = _with_evidence(study_terms(s, tags.get(s.nct_id, []), tag_labels, drugs, aliases, counts), e)
+        skey = sponsor_key(s.lead_sponsor.name if s.lead_sponsor else None)
         processed = ProcessedStudy(
-            study=s, enrichment=e, terms=_terms(s, tags.get(s.nct_id, []), taxonomy),
-            related=related(s, studies, tags, criteria, tag_labels=tag_labels), enrollment_bucket=bucket,
+            study=s, enrichment=e, terms=terms,
+            related=related(s, studies, tags, criteria, tag_labels=tag_labels, drugs=drugs, aliases=aliases),
+            enrollment_bucket=bucket, sponsor_study_count=sponsors[skey] if skey else 0,
         )
         (out / "studies" / f"{s.nct_id}.json").write_text(processed.model_dump_json(indent=1) + "\n")
-        rows.append(index_row(s, e, bucket))
+        rows.append(index_row(s, e, bucket, [t.key for t in terms]))
+        for t in terms:
+            summaries.setdefault(t.key, TermSummary(key=t.key, label=t.label, kind=t.kind, study_count=len(counts[t.key])))
 
     index = IndexFile(generated_at=now, data_timestamp=manifest.get("dataTimestamp"),
                       taxonomy_version=taxonomy.version, studies=rows)
@@ -176,6 +187,8 @@ def run_build(raw: Path = RAW, cache: Path = CACHE, out: Path = OUT, web: Path |
         ConceptSummary(id=c.id, label=c.label, definition=c.definition, types=list(c.types), study_count=len(used.get(c.id, ())))
         for c in concepts.concepts if c.status != "deprecated"])
     (out / "concepts.json").write_text(concepts_file.model_dump_json() + "\n")
+    terms_file = TermsFile(terms=sorted(summaries.values(), key=lambda t: t.key))
+    (out / "terms.json").write_text(terms_file.model_dump_json() + "\n")
     export_schemas(out / "schema")
 
     if web is not None:
