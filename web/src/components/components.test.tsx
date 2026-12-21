@@ -15,7 +15,7 @@ import { SizeBuckets } from "./SizeBuckets";
 import { StatusTimeline } from "./StatusTimeline";
 import { InterventionList } from "./InterventionList";
 import { TopicsTable } from "./TopicsTable";
-import type { Term } from "../data/types";
+import type { DisplayCriterion, Term } from "../data/types";
 
 const withRouter = (ui: React.ReactElement) => render(<MemoryRouter>{ui}</MemoryRouter>);
 
@@ -177,57 +177,104 @@ describe("AiSummary", () => {
 });
 
 describe("Eligibility", () => {
-  it("shows each structured criterion's source text, and the original text in a disclosure", () => {
+  const renderE = (ui: React.ReactElement) => render(<MemoryRouter>{ui}</MemoryRouter>);
+  const crit = (over: Record<string, unknown>) => ({
+    lines: [0], cohorts: [], section: "exclusion", effect: "excluded", type: "comorbidity", concept: "brain metastases", concept_ids: [],
+    qualifiers: [], operator: null, value: null, unit: null, time_window: null, applies_to: "all", any_of_group: null, drugs: [],
+    source_text: "x", ...over,
+  }) as never;
+
+  it("collapses groups with their counts", () => {
     const p = processed("NCT06211036");
-    const { container } = render(<Eligibility study={p.study} ai={p.enrichment!.eligibility} />);
-    const first = p.enrichment!.eligibility!.criteria[0];
-    expect(screen.getAllByText(first.source_text).length).toBeGreaterThan(0);
-    expect(screen.getByText("Original criteria text from the registry")).toBeInTheDocument();
-    expect(container.querySelector("details .criteria-text")).not.toBeNull();
+    const { container } = renderE(<Eligibility study={p.study} ai={p.enrichment!.eligibility} />);
+    const summaries = [...container.querySelectorAll("details.crit-group > summary")].map((s) => s.textContent);
+    expect(summaries.length).toBeGreaterThan(2);
+    expect(summaries.every((t) => /· \d+$/.test(t ?? ""))).toBe(true);
+    expect(container.querySelector("details.crit-group[open]")).toBeNull();
   });
 
-  it('groups criteria without a registry section under "Section not stated in the registry"', () => {
-    const p = processed("NCT00132054"); // old NCI format
-    render(<Eligibility study={p.study} ai={p.enrichment!.eligibility} />);
-    expect(screen.getByRole("heading", { name: "Section not stated in the registry" })).toBeInTheDocument();
+  it("opens every group with Expand all", async () => {
+    const p = processed("NCT06211036");
+    const { container } = renderE(<Eligibility study={p.study} ai={p.enrichment!.eligibility} />);
+    await userEvent.click(screen.getByRole("button", { name: "Expand all" }));
+    const groups = [...container.querySelectorAll("details.crit-group")];
+    expect(groups.every((d) => d.hasAttribute("open"))).toBe(true);
+    expect(screen.getByRole("button", { name: "Collapse all" })).toBeInTheDocument();
+  });
+
+  it("renders lab values as a Test | Limit table", () => {
+    const p = processed("NCT06211036");
+    const ai = { ...p.enrichment!.eligibility!, criteria: [crit({ effect: "required", section: "inclusion", type: "lab_threshold", concept: "absolute neutrophil count", operator: ">=", value: 1.5, unit: "x10^9/L" })] };
+    renderE(<Eligibility study={p.study} ai={ai} />);
+    expect(screen.getByText("Lab values · 1")).toBeInTheDocument();
+    expect(screen.getAllByRole("columnheader").map((h) => h.textContent)).toEqual(["Test", "Limit"]);
+    expect(screen.getByRole("cell", { name: "≥ 1.5 x10^9/L" })).toBeInTheDocument();
+  });
+
+  it("drops empty columns", () => {
+    const p = processed("NCT06211036");
+    const ai = { ...p.enrichment!.eligibility!, criteria: [crit({ time_window: "within 6 months" })] };
+    renderE(<Eligibility study={p.study} ai={ai} />);
+    expect(screen.getAllByRole("columnheader").map((h) => h.textContent)).toEqual(["Requirement", "When"]);
+  });
+
+  it("shows registry wording on request", async () => {
+    const p = processed("NCT06211036");
+    const ai = { ...p.enrichment!.eligibility!, criteria: [crit({ source_text: "Known untreated brain metastases" })] };
+    renderE(<Eligibility study={p.study} ai={ai} />);
+    expect(screen.queryByText("Known untreated brain metastases")).not.toBeInTheDocument();
+    await userEvent.click(screen.getAllByRole("button", { name: "Show registry wording" })[0]);
+    expect(screen.getByText("Known untreated brain metastases")).toBeInTheDocument();
+  });
+
+  it('reads "All 3 cohorts" for a criterion merged across every cohort', () => {
+    const p = processed("NCT07178938");
+    expect(p.enrichment!.eligibility!.cohort_count).toBe(3);
+    renderE(<Eligibility study={p.study} ai={p.enrichment!.eligibility} />);
+    expect(screen.getAllByRole("cell", { name: "All 3 cohorts" }).length).toBeGreaterThan(0);
+  });
+
+  it("puts consent and logistics last, folded", () => {
+    const p = processed("NCT06211036");
+    const { container } = renderE(<Eligibility study={p.study} ai={p.enrichment!.eligibility} />);
+    const all = [...container.querySelectorAll("details.crit-group > summary")].map((s) => s.textContent ?? "");
+    expect(all.at(-1)).toMatch(/^Consent and study logistics · \d+$/);
   });
 
   it("groups by effect, so an inclusion 'No X' reads as X under Who can't join", () => {
-    const base = { lines: [0], cohorts: [], type: "comorbidity", concept_ids: [], qualifiers: [], operator: null, value: null, unit: null,
-      time_window: null, applies_to: "all", any_of_group: null, drugs: [], source_text: "No brain metastases" } as const;
     const p = processed("NCT06211036");
-    const ai = { ...p.enrichment!.eligibility!, criteria: [{ ...base, section: "inclusion", effect: "excluded", concept: "brain metastases" } as const] };
-    render(<Eligibility study={p.study} ai={ai} />);
+    const ai = { ...p.enrichment!.eligibility!, criteria: [crit({ section: "inclusion" })] };
+    renderE(<Eligibility study={p.study} ai={ai} />);
     const cant = screen.getByRole("region", { name: "Who can't join" });
     expect(within(cant).getByText("Brain metastases")).toBeInTheDocument();
     expect(screen.queryByRole("region", { name: "Who can join" })).toBeNull();
   });
 
-  it("shows qualifiers, limits, time windows and subgroups in one line", () => {
-    const c = { lines: [0], cohorts: [], section: "exclusion", effect: "excluded", type: "comorbidity", concept: "brain metastases", concept_ids: [],
-      qualifiers: ["untreated"], operator: null, value: null, unit: null, time_window: "within 28 days", applies_to: "all",
-      any_of_group: null, drugs: [], source_text: "x" } as const;
+  it("shows qualifiers and time windows in the requirement text", () => {
+    const c = crit({ qualifiers: ["untreated"], time_window: "within 28 days" }) as DisplayCriterion;
     expect(condition(c)).toBe("Untreated brain metastases (within 28 days)");
     expect(condition({ ...c, qualifiers: ["history", "requiring_treatment"], time_window: null })).toBe("History of brain metastases requiring treatment");
-    expect(condition({ ...c, qualifiers: [], concept: "ECOG performance status", operator: "<=", value: 1, unit: "points", time_window: null }))
-      .toBe("ECOG performance status <= 1 points");
   });
 
-  it("shows v2 alternatives together and links concepts", () => {
-    const p = processed("NCT04155034"); // v2 trial output
-    expect(p.enrichment!.eligibility!.version).toBe("v2");
+  it("shows v2 alternatives together and links concepts", async () => {
+    const p = processed("NCT04155034");
     const concepts = new Map([["brain_metastases", { id: "brain_metastases", label: "Brain metastases", definition: "d", types: ["comorbidity"], study_count: 21 }]]);
-    render(<MemoryRouter><Eligibility study={p.study} ai={p.enrichment!.eligibility} concepts={concepts} /></MemoryRouter>);
+    renderE(<Eligibility study={p.study} ai={p.enrichment!.eligibility} concepts={concepts} />);
     expect(screen.getAllByText("Any one of").length).toBeGreaterThan(0);
-    const link = screen.getAllByRole("link", { name: /^Brain metastases\s*·\s*21 studies$/ })[0];
+    const link = screen.getAllByRole("link", { name: /^Brain metastases\s*·\s*21 studies$/, hidden: true })[0];
     expect(link).toHaveAttribute("href", "/?concept=brain_metastases");
-    expect(link).toHaveAccessibleDescription("d");
+  });
+
+  it("explains unsectioned lines in the help tip", async () => {
+    const p = processed("NCT00132054"); // old NCI format
+    renderE(<Eligibility study={p.study} ai={p.enrichment!.eligibility} />);
+    expect(screen.getByText(/had no inclusion or exclusion heading/)).toBeInTheDocument();
   });
 
   it("falls back to the registry text without enrichment", () => {
-    const study = rawFixture("NCT07853703");
-    render(<Eligibility study={study} ai={null} />);
+    renderE(<Eligibility study={rawFixture("NCT07853703")} ai={null} />);
     expect(screen.getByText(/Structured criteria aren't available/)).toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "Expand all" })).not.toBeInTheDocument();
   });
 });
 

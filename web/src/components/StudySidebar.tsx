@@ -59,7 +59,7 @@ export function StudySidebar({ processed, buckets, today }: { processed: Process
         <SizeBuckets enrollment={study.enrollment} bucket={processed.enrollment_bucket} buckets={buckets} />
       </Item>
       <Item title="Who runs it" help={<p>The lead sponsor is responsible for the study. Collaborators help fund or run it.</p>}>
-        {sponsor && key && processed.sponsor_study_count > 0 ? (
+        {sponsor && key && processed.sponsor_study_count > 1 ? (
           <p>
             <Link to={listUrl("sponsor", key)}>{sponsor}</Link>
             <br />
