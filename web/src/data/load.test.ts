@@ -1,6 +1,6 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
-import { describe, expect, it, vi } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { DERIVED_FIELDS } from "./derivedFields";
 import { dataUrl, loadIndex, loadStudy } from "./load";
 
@@ -8,26 +8,48 @@ const json = (body: unknown, status = 200) =>
   Promise.resolve(new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } }));
 
 describe("data loader", () => {
+  const stubFetch = (...responses: Promise<Response>[]) => {
+    const fetchFn = vi.fn();
+    for (const r of responses) fetchFn.mockReturnValueOnce(r);
+    vi.stubGlobal("fetch", fetchFn);
+    return fetchFn;
+  };
+  afterEach(() => vi.unstubAllGlobals());
+
   it("loadStudy returns null on 404", async () => {
-    const fetchFn = vi.fn(() => json({}, 404)) as unknown as typeof fetch;
-    expect(await loadStudy("NCT00000000", fetchFn)).toBeNull();
+    stubFetch(json({}, 404));
+    expect(await loadStudy("NCT00000000")).toBeNull();
   });
 
   it("loadIndex resolves relative to the base URL", async () => {
-    const fetchFn = vi.fn(() => json({ studies: [] })) as unknown as typeof fetch;
-    await loadIndex(fetchFn);
+    const fetchFn = stubFetch(json({ studies: [] }));
+    await loadIndex();
     expect(fetchFn).toHaveBeenCalledWith(`${import.meta.env.BASE_URL}data/index.json`);
     expect(dataUrl("index.json").endsWith("/data/index.json")).toBe(true);
   });
 
   it("treats an HTML fallback page as a missing file", async () => {
-    const fetchFn = vi.fn(async () => new Response("<!doctype html>", { status: 200, headers: { "content-type": "text/html" } })) as unknown as typeof fetch;
-    expect(await loadStudy("NCT00000000", fetchFn)).toBeNull();
+    stubFetch(Promise.resolve(new Response("<!doctype html>", { status: 200, headers: { "content-type": "text/html" } })));
+    expect(await loadStudy("NCT00000000")).toBeNull();
   });
 
-  it("throws a readable error on a server error", async () => {
-    const fetchFn = vi.fn(() => json({}, 500)) as unknown as typeof fetch;
-    await expect(loadIndex(fetchFn)).rejects.toThrow("HTTP 500");
+  it("loads each file once", async () => {
+    const fetchFn = stubFetch(json({ studies: [] }));
+    await loadIndex();
+    await loadIndex();
+    expect(fetchFn).toHaveBeenCalledTimes(1);
+  });
+
+  it("doesn't cache a missing file, so a later request can find it", async () => {
+    stubFetch(json({}, 404), json({ study: {} }));
+    expect(await loadStudy("NCT00000001")).toBeNull();
+    expect(await loadStudy("NCT00000001")).toEqual({ study: {} });
+  });
+
+  it("throws a readable error on a server error, and tries again next time", async () => {
+    stubFetch(json({}, 500), json({ studies: [] }));
+    await expect(loadIndex()).rejects.toThrow("HTTP 500");
+    expect(await loadIndex()).toEqual({ studies: [] });
   });
 });
 
