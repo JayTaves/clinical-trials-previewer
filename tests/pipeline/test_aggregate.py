@@ -156,3 +156,17 @@ def test_index_row_has_terms_and_sponsor_key():
     s = _study("ME", sponsor="  Amgen   Inc ", mesh=["Brain Neoplasms"])
     row = index_row(s, enrichment=None, bucket="Medium", terms=["mesh:D0"])
     assert row.sponsor_key == "amgen inc" and row.terms == ["mesh:D0"]
+
+
+def test_placebo_and_generic_treatments_are_not_drug_terms():
+    s = _study(drugs=[("DRUG", "Placebo", ()), ("DRUG", "Matching placebo", ()), ("DRUG", "Chemotherapy", ()),
+                      ("DRUG", "Standard of care", ()), ("DRUG", "Best Supportive Care", ()), ("DRUG", "Carboplatin", ())])
+    drugs = [t.key for t in study_terms(s, [], {}, CODES, {}) if t.kind == "drug"]
+    assert drugs == ["drug:rxcui:40048"]
+
+
+def test_terms_file_counts_studies():
+    from pipeline.aggregate import term_study_counts
+    studies = [_study("A", drugs=[("DRUG", "Carboplatin", ())]), _study("B", drugs=[("DRUG", "Carboplatin", ())]), _study("C")]
+    counts = term_study_counts(studies, {}, {}, CODES, label_aliases(studies, {}))
+    assert counts["drug:rxcui:40048"] == {"A", "B"}

@@ -13,6 +13,14 @@ from pipeline.normalize import STATUS_GROUPS, STATUS_ORDER, phase_info
 UNIVERSAL_CONDITIONS = {"Small Cell Lung Carcinoma"}
 UNIVERSAL_KEYWORDS = {"small cell lung cancer", "small cell lung carcinoma", "small-cell lung cancer", "sclc"}
 DRUG_TYPES = {"DRUG", "BIOLOGICAL"}
+# Registered as drug interventions but not a specific drug, so they don't link studies.
+NOT_DRUGS = {"chemotherapy", "standard chemotherapy", "standard of care", "standard of care chemotherapy",
+             "best supportive care", "supportive care"}
+
+
+def is_specific_drug(name: str) -> bool:
+    n = norm(name)
+    return "placebo" not in n and n not in NOT_DRUGS
 # Order of statuses within one phase, from earliest to furthest along.
 STATUS_PROGRESS = {"Not yet recruiting": 0, "Recruiting": 1, "Active, not recruiting": 2, "Completed": 3}
 PHASE_ORDER = ["Early Phase 1", "Phase 1", "Phase 1/2", "Phase 2", "Phase 2/3", "Phase 3", "Phase 4",
@@ -84,7 +92,7 @@ def study_terms(study: Study, tag_ids: list[str], tag_labels: dict[str, str], dr
         if norm(k) not in universal:
             add(aliases.get(norm(k), keyword_key(k)), k.strip(), "keyword", "keyword")
     for i in study.interventions:
-        if i.type in DRUG_TYPES:
+        if i.type in DRUG_TYPES and is_specific_drug(i.name):
             add(drug_key(i.name, i.other_names, drugs), i.name, "drug", intervention=i.name)
 
     terms = list(rows.values())
