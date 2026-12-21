@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -16,6 +16,28 @@ describe("StudyView", () => {
       </MemoryRouter>,
     );
     expect(await axe(container)).toHaveNoViolations();
+  });
+
+  it("links registry ids that have a known record page, and leaves sponsor codes as text", () => {
+    render(
+      <MemoryRouter>
+        <StudyView processed={processed("NCT04155034")} live={false} />
+      </MemoryRouter>,
+    );
+    const ids = screen.getByRole("region", { name: "Other IDs" });
+    expect(within(ids).getByRole("link", { name: /NCI-2019-05338/ }).getAttribute("href")).toContain("cancer.gov");
+    expect(within(ids).getByRole("link", { name: /U10CA180888/ }).getAttribute("href")).toContain("reporter.nih.gov");
+    expect(within(ids).queryByRole("link", { name: /S1827/ })).toBeNull();
+  });
+
+  it("shows related studies in Earlier stage and Further along columns", () => {
+    render(
+      <MemoryRouter>
+        <StudyView processed={processed("NCT06211036")} live={false} />
+      </MemoryRouter>,
+    );
+    expect(screen.getByRole("heading", { name: "Earlier stage" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Further along" })).toBeInTheDocument();
   });
 
   it("has no axe violations for a live study, and says it is live", async () => {

@@ -10,11 +10,11 @@ import { StudySidebar } from "./StudySidebar";
 import { condition, Eligibility } from "./Eligibility";
 import { Footer } from "./Footer";
 import { PhaseTrack } from "./PhaseTrack";
-import { RelatedPopover } from "./RelatedPopover";
 import { SizeBuckets } from "./SizeBuckets";
 import { StatusTimeline } from "./StatusTimeline";
 import { InterventionList } from "./InterventionList";
 import { TopicsTable } from "./TopicsTable";
+import { RelatedColumns } from "./RelatedColumns";
 import type { DisplayCriterion, Term } from "../data/types";
 
 const withRouter = (ui: React.ReactElement) => render(<MemoryRouter>{ui}</MemoryRouter>);
@@ -112,32 +112,6 @@ describe("SizeBuckets", () => {
     render(<SizeBuckets enrollment={{ count: null, type: null, missing: "not_reported" }} bucket={null} buckets={buckets} />);
     expect(screen.getByText("Size not stated")).toBeInTheDocument();
     expect(screen.getAllByRole("listitem").some((li) => li.getAttribute("aria-current") === "true")).toBe(false);
-  });
-});
-
-describe("RelatedPopover", () => {
-  const links = [link("NCT1", "further_along"), link("NCT2", "earlier_stage"), link("NCT3", "other")];
-
-  it("opens on keyboard focus and groups by direction", async () => {
-    withRouter(<RelatedPopover label="Same sponsor" title="Other studies led by Acme" links={links} />);
-    const trigger = screen.getByRole("button", { name: /Same sponsor/ });
-    expect(trigger).toHaveAttribute("aria-expanded", "false");
-    await userEvent.tab();
-    expect(trigger).toHaveFocus();
-    expect(trigger).toHaveAttribute("aria-expanded", "true");
-    const panel = screen.getByRole("region", { name: "Other studies led by Acme" });
-    const headings = [...panel.querySelectorAll(".popover-heading")].map((h) => h.textContent);
-    expect(headings).toEqual(["Earlier stage", "Further along", "Other"]);
-    expect(within(panel).getByRole("link", { name: "Study NCT1" })).toHaveAttribute("href", "/study/NCT1");
-    await userEvent.keyboard("{Escape}");
-    expect(trigger).toHaveAttribute("aria-expanded", "false");
-  });
-
-  it("stays open when clicked", async () => {
-    withRouter(<RelatedPopover label="Same sponsor" title="t" links={links} />);
-    const trigger = screen.getByRole("button", { name: /Same sponsor/ });
-    await userEvent.click(trigger);
-    expect(trigger).toHaveAttribute("aria-expanded", "true");
   });
 });
 
@@ -390,5 +364,30 @@ describe("InterventionList", () => {
     expect(screen.getByRole("link", { name: "19 other studies" }).getAttribute("href")).toBe("/?term=drug%3Arxcui%3A40048");
     expect(screen.getByText("PCI")).toBeInTheDocument();
     expect(screen.getAllByRole("link")).toHaveLength(1);
+  });
+});
+
+describe("RelatedColumns", () => {
+  it("heads the columns Earlier stage and Further along, linking each study", () => {
+    withRouter(<RelatedColumns related={[link("NCT00000001", "earlier_stage"), link("NCT00000002", "further_along")]} />);
+    expect(screen.getByRole("heading", { name: "Earlier stage" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Further along" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Study NCT00000001" })).toHaveAttribute("href", "/study/NCT00000001");
+  });
+
+  it("shows at most two reasons per study", () => {
+    const reasons = ["Both involve a", "Both involve b", "Both involve c"];
+    withRouter(<RelatedColumns related={reasons.map((r, i) => link("NCT00000001", "earlier_stage", { relation: "shared_term", reason: r, term: `t${i}` }))} />);
+    expect(screen.getByText("Both involve a; Both involve b; and 1 more")).toBeInTheDocument();
+  });
+
+  it("says when a column is empty", () => {
+    withRouter(<RelatedColumns related={[link("NCT00000002", "further_along")]} />);
+    expect(screen.getByText("No earlier-stage studies in this sample are related.")).toBeInTheDocument();
+  });
+
+  it("lists not-comparable studies in a disclosure", () => {
+    withRouter(<RelatedColumns related={[link("NCT00000003", "other")]} />);
+    expect(screen.getByText("More related studies (1)")).toBeInTheDocument();
   });
 });

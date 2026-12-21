@@ -2,7 +2,8 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { AiSummary } from "../components/AiSummary";
 import { Eligibility, type ConceptMap } from "../components/Eligibility";
-import { RelatedPopover } from "../components/RelatedPopover";
+import { RelatedColumns } from "../components/RelatedColumns";
+import { idLink } from "../data/idLinks";
 import { StudySidebar } from "../components/StudySidebar";
 import { HelpTip } from "../components/HelpTip";
 import { InterventionList } from "../components/InterventionList";
@@ -117,8 +118,6 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
     };
   }, [processed]);
   const { study, enrichment, related, terms } = processed;
-  const bySponsor = related.filter((r) => r.relation === "same_sponsor");
-  const byEligibility = related.filter((r) => r.relation === "similar_eligibility");
   return (
     <article className="study">
       <p>
@@ -195,37 +194,47 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
 
       {!live && (
         <section aria-labelledby="rel-h">
-          <h2 id="rel-h">Related studies</h2>
-          {bySponsor.length || byEligibility.length ? (
-            <ul className="chips">
-              {bySponsor.length > 0 && (
-                <li>
-                  <RelatedPopover label="Same sponsor" title={`Other studies led by ${study.lead_sponsor?.name}`} links={bySponsor} />
-                </li>
-              )}
-              {byEligibility.length > 0 && (
-                <li>
-                  <RelatedPopover label="Similar eligibility" title="Studies with overlapping AI-extracted criteria" links={byEligibility} />
-                </li>
-              )}
-            </ul>
-          ) : (
-            <p className="muted">No other cached studies share this sponsor or eligibility criteria.</p>
-          )}
+          <div className="heading-row">
+            <h2 id="rel-h">Related studies</h2>
+            <HelpTip label="related studies">
+              <p>
+                Other studies in this sample with the same sponsor, a shared topic or drug, or similar AI-extracted
+                eligibility. "Earlier stage" studies are at an earlier phase than this one; "Further along" studies are
+                at a later phase. Studies related in several ways are listed first.
+              </p>
+            </HelpTip>
+          </div>
+          {related.length ? <RelatedColumns related={related} /> : <p className="muted">No other cached studies are related to this one.</p>}
         </section>
       )}
 
       {study.secondary_ids.length > 0 && (
         <section aria-labelledby="ids-h">
-          <h2 id="ids-h">Other IDs</h2>
-          <p className="muted small">The same study in other registries, or the sponsor's own protocol number.</p>
+          <div className="heading-row">
+            <h2 id="ids-h">Other IDs</h2>
+            <HelpTip label="other IDs">
+              <p>
+                The same study in other registries, its grant numbers, or the sponsor's own protocol number. IDs from
+                registries with a public record page are linked; sponsor and review-board codes have nowhere to link to.
+              </p>
+            </HelpTip>
+          </div>
           <ul className="small">
-            {study.secondary_ids.map((s) => (
-              <li key={`${s.id}-${s.domain ?? ""}-${s.type ?? ""}`}>
-                {s.id}
-                {s.domain || s.type ? <span className="muted"> ({s.domain ?? humanize(s.type)})</span> : null}
-              </li>
-            ))}
+            {study.secondary_ids.map((s) => {
+              const href = idLink(s);
+              return (
+                <li key={`${s.id}-${s.domain ?? ""}-${s.type ?? ""}`}>
+                  {href ? (
+                    <a href={href} target="_blank" rel="noreferrer">
+                      {s.id}
+                    </a>
+                  ) : (
+                    s.id
+                  )}
+                  {s.domain || s.type ? <span className="muted"> ({s.domain ?? humanize(s.type)})</span> : null}
+                </li>
+              );
+            })}
           </ul>
         </section>
       )}

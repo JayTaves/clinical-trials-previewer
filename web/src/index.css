@@ -285,3 +285,11 @@ table.criteria-table .criterion-source { display: block; margin-top: 0.15rem; fo
 table.criteria-table .criterion-concepts { display: block; }
 ul.alternatives { margin: 0.1rem 0 0; padding-left: 1.1rem; }
 table.criteria-table .criterion-concepts { display: flex; flex-wrap: wrap; gap: 0 0.75rem; }
+
+/* Related studies: two columns */
+.related-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.related-columns h3 { margin-top: 0.25rem; font-size: 1rem; }
+.related-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; }
+.related-list li { line-height: 1.35; }
+.related-why { display: block; color: var(--muted); }
+@media (max-width: 40rem) { .related-columns { grid-template-columns: 1fr; } }
