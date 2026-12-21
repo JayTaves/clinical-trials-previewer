@@ -116,17 +116,23 @@ describe("IndexPage", () => {
   });
   afterEach(() => vi.unstubAllGlobals());
 
-  it("filters by a phase square and keeps it in the URL", async () => {
+  it("phase squares toggle, combine, and stay in the URL", async () => {
     renderIndex();
-    expect(await screen.findByText(`Showing ${index.studies.length} of ${index.studies.length}`)).toBeInTheDocument();
-    await userEvent.click(screen.getByRole("radio", { name: /^Phase 2,/ }));
-    const phase2 = index.studies.filter((r: { phases: string[] }) => r.phases.includes("PHASE2")).length;
-    expect(phase2).toBeGreaterThan(0);
-    expect(screen.getByText(`Showing ${phase2} of ${index.studies.length}`)).toBeInTheDocument();
-    expect(screen.getByTestId("location").textContent).toBe("?phase=2");
-    await userEvent.click(screen.getByRole("radio", { name: /^Any phase,/ }));
-    expect(screen.getByTestId("location").textContent).toBe("");
-    expect(screen.getByText(`Showing ${index.studies.length} of ${index.studies.length}`)).toBeInTheDocument();
+    const total = index.studies.length;
+    expect(await screen.findByText(`Showing ${total} of ${total}`)).toBeInTheDocument();
+    const inPhase = (codes: string[]) => index.studies.filter((r: { phases: string[] }) => r.phases.some((p) => codes.includes(p))).length;
+    const loc = () => screen.getByTestId("location").textContent;
+    await userEvent.click(screen.getByRole("button", { name: /^Phase 1,/ }));
+    expect(loc()).toBe("?phase=1");
+    expect(screen.getByText(`Showing ${inPhase(["PHASE1"])} of ${total}`)).toBeInTheDocument();
+    await userEvent.click(screen.getByRole("button", { name: /^Phase 3,/ }));
+    expect(loc()).toBe("?phase=1&phase=3");
+    expect(screen.getByText(`Showing ${inPhase(["PHASE1", "PHASE3"])} of ${total}`)).toBeInTheDocument();
+    await userEvent.click(screen.getByRole("button", { name: /^Phase 1,/ }));
+    expect(loc()).toBe("?phase=3");
+    await userEvent.click(screen.getByRole("button", { name: /^Any phase,/ }));
+    expect(loc()).toBe("");
+    expect(screen.getByText(`Showing ${total} of ${total}`)).toBeInTheDocument();
   });
 
   it("typing ecog suggests the concept and its limits", async () => {

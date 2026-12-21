@@ -302,16 +302,16 @@ ul.alternatives { margin: 0.1rem 0 0; padding-left: 1.1rem; }
 .size-bucket.here { border-color: var(--accent); background: var(--accent-soft); color: var(--text); font-weight: 700; }
 .meeples { display: inline-flex; flex-wrap: nowrap; width: 5.5rem; }
 
-/* Phase filter: the study page's squares as single-choice buttons */
+/* Phase filter: the study page's squares as toggle buttons */
 .phase-filter { display: flex; flex-wrap: wrap; gap: 0.35rem; }
 .phase-choice { display: grid; justify-items: center; gap: 0.15rem; padding: 0; border: 0; background: none; cursor: pointer; color: var(--muted); font: inherit; }
 .phase-choice-square { display: grid; place-items: center; min-width: 2.25rem; height: 2.25rem; padding: 0 0.4rem; border: 2px solid var(--muted); border-radius: 4px; background: var(--surface); font-size: 0.85rem; font-weight: 600; }
-.phase-choice[aria-checked="true"] .phase-choice-square { background: var(--accent); border-color: var(--accent); color: #fff; }
+.phase-choice[aria-pressed="true"] .phase-choice-square { background: var(--accent); border-color: var(--accent); color: #fff; }
 .phase-choice:hover .phase-choice-square { border-color: var(--accent); }
 .phase-choice:focus-visible { outline: none; }
 .phase-choice:focus-visible .phase-choice-square { outline: 2px solid var(--accent); outline-offset: 2px; }
 .phase-choice-count { font-size: 0.75rem; }
-.phase-choice[aria-checked="true"] .phase-choice-count { color: var(--text); font-weight: 600; }
+.phase-choice[aria-pressed="true"] .phase-choice-count { color: var(--text); font-weight: 600; }
 
 /* Eligibility: one line per requirement; limit, timing, who and cohort follow inline only when present */
 .criteria-list { list-style: none; margin: 0; padding: 0; font-size: 0.85rem; }

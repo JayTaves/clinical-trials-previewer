@@ -524,26 +524,32 @@ describe("PhaseFilter", () => {
     expect([p12, row([], "Observational")].every((r) => phaseMatches(r, "any"))).toBe(true);
   });
 
-  it("is a radio group of 7 squares with counts in their names", () => {
-    render(<PhaseFilter counts={counts} value="2" onChange={() => undefined} />);
-    expect(screen.getByRole("radiogroup", { name: "Phase" })).toBeInTheDocument();
-    const radios = screen.getAllByRole("radio");
-    expect(radios).toHaveLength(7);
+  it("is a group of 7 toggle squares with counts in their names", () => {
+    render(<PhaseFilter counts={counts} selected={["1", "3"]} onToggle={() => undefined} onClear={() => undefined} />);
+    expect(screen.getByRole("group", { name: "Phase" })).toBeInTheDocument();
+    const buttons = screen.getAllByRole("button");
+    expect(buttons).toHaveLength(7);
     expect(PHASE_CHOICES).toEqual(["any", "early1", "1", "2", "3", "4", "none"]);
-    expect(screen.getByRole("radio", { name: /^Phase 2, \d+ stud/ })).toHaveAttribute("aria-checked", "true");
-    expect(radios.filter((r) => r.getAttribute("aria-checked") === "true")).toHaveLength(1);
-    expect(radios.map((r) => r.tabIndex)).toEqual([-1, -1, -1, 0, -1, -1, -1]);
+    expect(buttons.filter((b) => b.getAttribute("aria-pressed") === "true").map((b) => b.getAttribute("aria-label")))
+      .toEqual(["Phase 1, 60 studies", "Phase 3, 40 studies"]);
   });
 
-  it("arrow keys move focus and select", async () => {
-    const onChange = vi.fn();
-    render(<PhaseFilter counts={counts} value="2" onChange={onChange} />);
-    screen.getByRole("radio", { name: /^Phase 2,/ }).focus();
-    await userEvent.keyboard("{ArrowRight}");
-    expect(onChange).toHaveBeenLastCalledWith("3");
-    expect(screen.getByRole("radio", { name: /^Phase 3,/ })).toHaveFocus();
-    await userEvent.keyboard("{ArrowLeft}{ArrowLeft}");
-    expect(onChange).toHaveBeenLastCalledWith("1");
+  it("Any is pressed when nothing is selected, and clears the selection", async () => {
+    const onClear = vi.fn();
+    render(<PhaseFilter counts={counts} selected={[]} onToggle={() => undefined} onClear={onClear} />);
+    const any = screen.getByRole("button", { name: /^Any phase,/ });
+    expect(any).toHaveAttribute("aria-pressed", "true");
+    await userEvent.click(any);
+    expect(onClear).toHaveBeenCalled();
+  });
+
+  it("clicking a square toggles that phase", async () => {
+    const onToggle = vi.fn();
+    render(<PhaseFilter counts={counts} selected={["2"]} onToggle={onToggle} onClear={() => undefined} />);
+    await userEvent.click(screen.getByRole("button", { name: /^Phase 2,/ }));
+    expect(onToggle).toHaveBeenLastCalledWith("2");
+    await userEvent.click(screen.getByRole("button", { name: /^No phase,/ }));
+    expect(onToggle).toHaveBeenLastCalledWith("none");
   });
 });
 
