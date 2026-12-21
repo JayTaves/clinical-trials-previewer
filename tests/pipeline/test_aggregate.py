@@ -170,3 +170,27 @@ def test_terms_file_counts_studies():
     studies = [_study("A", drugs=[("DRUG", "Carboplatin", ())]), _study("B", drugs=[("DRUG", "Carboplatin", ())]), _study("C")]
     counts = term_study_counts(studies, {}, {}, CODES, label_aliases(studies, {}))
     assert counts["drug:rxcui:40048"] == {"A", "B"}
+
+
+def test_index_row_phases():
+    assert index_row(_study("P", phases=("PHASE1", "PHASE2")), enrichment=None, bucket=None).phases == ["PHASE1", "PHASE2"]
+    assert index_row(_study("O", phases=()), enrichment=None, bucket=None).phases == []
+    assert index_row(_study("N", phases=("NA",)), enrichment=None, bucket=None).phases == []
+
+
+def test_index_row_limits():
+    from pipeline.build import index_limits
+    from pipeline.models import DisplayCriterion
+    base = {"lines": [0], "section": "inclusion", "effect": "required", "type": "performance_status",
+            "concept": "ECOG performance status", "concept_ids": ["ecog_performance_status"],
+            "operator": "<=", "value": 1.0, "unit": "points", "source_text": "x"}
+    crit = lambda **kw: DisplayCriterion(**(base | kw))  # noqa: E731
+    limits = index_limits([
+        crit(),
+        crit(effect="excluded", concept="ANC", concept_ids=["absolute_neutrophil_count"], operator="<", value=1.5, unit="x10^9/L"),
+        crit(lines=[3]),
+        crit(concept_ids=[]),
+        crit(operator=None, value=None),
+    ])
+    assert [l.model_dump() for l in limits] == [
+        {"concept_id": "ecog_performance_status", "operator": "<=", "value": 1.0, "unit": "points"}]

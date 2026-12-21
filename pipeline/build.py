@@ -25,7 +25,8 @@ from pipeline.aggregate import (
     term_study_counts,
 )
 from pipeline.models import (
-    Aggregates, AiEligibility, AiSummary, AiTag, AiTags, ConceptsFile, ConceptSummary, Criterion, CriterionV2, Enrichment,
+    Aggregates, AiEligibility, AiSummary, AiTag, AiTags, ConceptsFile, ConceptSummary, Criterion, CriterionV2, DisplayCriterion,
+    Enrichment, IndexLimit,
     IndexFile, IndexRow, ProcessedStudy, Provenance, Study, Term, TermsFile, TermSummary, export_schemas,
 )
 from pipeline.normalize import normalize
@@ -107,6 +108,13 @@ def cached_ids(raw: Path) -> list[str]:
     return list(dict.fromkeys([*ids, *extra]))
 
 
+def index_limits(criteria: list[DisplayCriterion]) -> list[IndexLimit]:
+    """Distinct numeric requirements to join, one per linked concept."""
+    seen = {(cid, c.operator, c.value, c.unit) for c in criteria
+            if c.effect == "required" and c.operator and c.value is not None for cid in c.concept_ids}
+    return [IndexLimit(concept_id=cid, operator=op, value=v, unit=u) for cid, op, v, u in sorted(seen, key=repr)]
+
+
 def index_row(study: Study, enrichment: Enrichment | None, bucket: str | None, terms: list[str] | None = None,
               in_universe: bool = True) -> IndexRow:
     return IndexRow(
@@ -132,6 +140,8 @@ def index_row(study: Study, enrichment: Enrichment | None, bucket: str | None, t
         concepts=sorted({i for c in enrichment.eligibility.criteria for i in c.concept_ids})
         if enrichment and enrichment.eligibility else [],
         enriched=enrichment is not None,
+        phases=[p for p in study.phase.phases if p != "NA"],
+        limits=index_limits(enrichment.eligibility.criteria) if enrichment and enrichment.eligibility else [],
     )
 
 

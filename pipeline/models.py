@@ -379,6 +379,14 @@ class ProcessedStudy(Model):
     in_universe: bool = derived("In the small cell lung cancer set that the overview counts cover.", default=True)
 
 
+class IndexLimit(Model):
+    """A numeric limit a study states as a requirement to join, e.g. ECOG performance status <= 1 points."""
+    concept_id: str
+    operator: str
+    value: float
+    unit: str | None = None
+
+
 class IndexRow(Model):
     nct_id: str
     title: str
@@ -399,6 +407,10 @@ class IndexRow(Model):
     conditions: list[str]
     tags: list[str]
     concepts: list[str] = derived("Concept-list ids linked from the study's eligibility criteria.", default_factory=list)
+    phases: list[str] = derived("Registry phase codes (EARLY_PHASE1, PHASE1 ... PHASE4); empty when not phased.",
+                                default_factory=list)
+    limits: list[IndexLimit] = derived("Numeric limits stated as requirements to join, from AI-extracted criteria.",
+                                       default_factory=list)
     enriched: bool
     in_universe: bool = derived("In the small cell lung cancer set that the overview counts cover.", default=True)
 

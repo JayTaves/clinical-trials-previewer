@@ -306,9 +306,17 @@ export interface IndexRow {
    * In the small cell lung cancer set that the overview counts cover.
    */
   in_universe: boolean;
+  /**
+   * Numeric limits stated as requirements to join, from AI-extracted criteria.
+   */
+  limits: IndexLimit[];
   nct_id: string;
   phase_label: string;
   phase_rank: number | null;
+  /**
+   * Registry phase codes (EARLY_PHASE1, PHASE1 ... PHASE4); empty when not phased.
+   */
+  phases: string[];
   sponsor: string | null;
   /**
    * Lowercased, single-spaced sponsor name, for the sponsor filter.
@@ -326,6 +334,18 @@ export interface IndexRow {
    */
   terms: string[];
   title: string;
+}
+/**
+ * A numeric limit a study states as a requirement to join, e.g. ECOG performance status <= 1 points.
+ *
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "IndexLimit".
+ */
+export interface IndexLimit {
+  concept_id: string;
+  operator: string;
+  unit: string | null;
+  value: number;
 }
 /**
  * This interface was referenced by `SiteData`'s JSON-Schema
