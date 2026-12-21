@@ -145,7 +145,7 @@ export function IndexPage() {
               {chips.map((c) => (
                 <li key={`${c.key}-${c.value}`}>
                   <button type="button" className="chip chip-toggle" aria-pressed="true" onClick={() => toggle(c.key, c.value)}>
-                    {c.label} <span className="muted small">· {c.kind}</span> <span aria-hidden="true">×</span>
+                    {c.label} <span className="chip-kind">· {c.kind}</span> <span aria-hidden="true">×</span>
                     <span className="visually-hidden"> (remove filter)</span>
                   </button>
                 </li>

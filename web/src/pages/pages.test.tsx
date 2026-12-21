@@ -153,6 +153,15 @@ describe("IndexPage", () => {
     expect(screen.getByRole("button", { name: /Performance status ≤ 1 points.*Eligibility limit/ })).toBeInTheDocument();
   });
 
+  it("chip kinds sit in a chip-kind span", async () => {
+    const id = readJson("concepts.json").concepts.find((c: { study_count: number }) => c.study_count > 0).id;
+    renderIndex(`?concept=${id}`);
+    await screen.findByText(/^Showing/);
+    const chip = screen.getByRole("button", { name: /Eligibility mentions/ });
+    expect(chip.querySelector(".chip-kind")).toHaveTextContent("Eligibility mentions");
+    expect(chip.querySelector(".chip-kind")).not.toHaveClass("muted");
+  });
+
   it("a stale limit param shows the raw key and the empty state", async () => {
     renderIndex("?limit=gone~%3C%3D~9");
     expect(await screen.findByText("No studies match these filters.")).toBeInTheDocument();
