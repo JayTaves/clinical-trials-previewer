@@ -77,3 +77,27 @@ def test_repo_taxonomy_is_valid():
     assert len(ids) == len(set(ids))
     assert 30 <= len([t for t in taxonomy.tags if t.status == "active"]) <= 80
     assert all(t.definition for t in taxonomy.tags)
+
+
+def test_treatment_implies_tags_by_drug_name():
+    from pipeline.models import Intervention
+    from pipeline.tags import Tag, implied_tags
+
+    tax = Taxonomy(version="t", tags=[
+        Tag(id="dll3", label="DLL3 target", type="biomarker", definition="d", drugs=["tarlatamab", "AMG 757"]),
+        Tag(id="old", label="Old", type="biomarker", definition="d", drugs=["tarlatamab"], status="candidate"),
+        Tag(id="pd1", label="PD-1", type="treatment", definition="d", drugs=["durvalumab"]),
+    ])
+    interventions = [
+        Intervention(type="DRUG", name="Atezolizumab, Etoposide, Carboplatin, Tarlatamab"),
+        Intervention(type="BIOLOGICAL", name="Study drug", other_names=["AMG 757"]),
+        Intervention(type="DRUG", name="Durvalumabx"),  # not a whole-word match
+    ]
+    assert implied_tags(interventions, tax) == [("dll3", "Atezolizumab, Etoposide, Carboplatin, Tarlatamab")]
+
+
+def test_repo_taxonomy_drug_tags_are_active_and_unique():
+    tax = load_taxonomy()
+    ids = [t.id for t in tax.tags]
+    assert len(ids) == len(set(ids))
+    assert all(t.status == "active" for t in tax.tags if t.drugs)

@@ -29,7 +29,7 @@ from pipeline.models import (
     IndexFile, IndexRow, ProcessedStudy, Provenance, Study, Term, TermsFile, TermSummary, export_schemas,
 )
 from pipeline.normalize import normalize
-from pipeline.tags import Taxonomy, load_taxonomy
+from pipeline.tags import Taxonomy, implied_tags, load_taxonomy
 
 RAW = Path("data/raw/ctgov")
 CACHE = Path("data/llm-cache")
@@ -88,6 +88,12 @@ def load_enrichment(nct: str, taxonomy: Taxonomy, cache: Path = CACHE, study: St
                         evidence_text=a["evidence_text"]) for a in t["output"]["tags"] if a["tag_id"] in by_id],
             status=t["provenance"]["validation_status"], provenance=Provenance(**t["provenance"]),
         )
+    if enrichment.tags is not None and study is not None:
+        have = {t.id for t in enrichment.tags.tags}
+        by_id = taxonomy.by_id()
+        enrichment.tags.tags += [AiTag(id=tid, label=by_id[tid].label, type=by_id[tid].type, evidence_text=drug,
+                                       source="treatment")
+                                 for tid, drug in implied_tags(study.interventions, taxonomy) if tid not in have]
     if enrichment.summary is None and enrichment.eligibility is None and enrichment.tags is None:
         return None
     return enrichment
@@ -120,12 +126,15 @@ def index_row(study: Study, enrichment: Enrichment | None, bucket: str | None, t
 
 
 def _with_evidence(terms: list[Term], enrichment: Enrichment | None) -> list[Term]:
-    """Tag rows carry the quote their AI tag rests on."""
-    quotes = {f"tag:{t.id}": t.evidence_text for t in enrichment.tags.tags} if enrichment and enrichment.tags else {}
-    by_label = {t.label.lower(): t.evidence_text for t in enrichment.tags.tags} if enrichment and enrichment.tags else {}
+    """Tag rows carry the quote their AI tag rests on; tags implied by a listed treatment say so instead."""
+    tags = enrichment.tags.tags if enrichment and enrichment.tags else []
+    by_key = {f"tag:{t.id}": t for t in tags}
+    by_label = {t.label.lower(): t for t in tags}
     for t in terms:
-        if "tag" in t.sources:
-            t.evidence = quotes.get(t.key) or by_label.get(t.label.lower())
+        if "tag" in t.sources and (tag := by_key.get(t.key) or by_label.get(t.label.lower())):
+            t.evidence = tag.evidence_text
+            if tag.source == "treatment":
+                t.sources = ["treatment" if s == "tag" else s for s in t.sources]
     return terms
 
 

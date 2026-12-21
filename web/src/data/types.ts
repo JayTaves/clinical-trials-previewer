@@ -156,9 +156,13 @@ export interface AiSummary {
  * via the `definition` "AiTag".
  */
 export interface AiTag {
+  /**
+   * The AI's quote, or for source "treatment" the listed treatment that implies the tag.
+   */
   evidence_text: string;
   id: string;
   label: string;
+  source: "ai" | "treatment";
   type: string;
 }
 /**
@@ -520,7 +524,7 @@ export interface StatusInfo {
  */
 export interface Term {
   /**
-   * For AI tags: the quote the tag rests on.
+   * For AI tags: the quote the tag rests on; for treatment-implied tags: the treatment.
    */
   evidence: string | null;
   /**
@@ -540,7 +544,7 @@ export interface Term {
   /**
    * Where the topic comes from; several when a keyword or tag matched a MeSH term.
    */
-  sources: ("mesh" | "tag" | "keyword")[];
+  sources: ("mesh" | "tag" | "keyword" | "treatment")[];
 }
 /**
  * This interface was referenced by `SiteData`'s JSON-Schema
@@ -548,6 +552,10 @@ export interface Term {
  */
 export interface Tag {
   definition: string;
+  /**
+   * Drug names that imply this tag when a study lists one.
+   */
+  drugs: string[];
   id: string;
   label: string;
   mesh_id: string | null;

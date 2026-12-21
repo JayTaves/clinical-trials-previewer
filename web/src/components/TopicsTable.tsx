@@ -12,6 +12,7 @@ function Evidence({ t }: { t: Term }) {
     ...(t.sources.includes("mesh") ? ["Registry MeSH term"] : []),
     ...(t.sources.includes("keyword") ? ["Keyword listed by the sponsor"] : []),
   ];
+  if (t.sources.includes("treatment")) return <em>From the listed treatment “{t.evidence}”</em>;
   return (
     <em>
       {t.evidence && <>“{t.evidence}”</>}
