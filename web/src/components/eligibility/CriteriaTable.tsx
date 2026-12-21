@@ -1,4 +1,4 @@
-import { useId } from "react";
+import { useId, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import type { ConceptSummary, DisplayCriterion } from "../../data/types";
 import { humanize, plural } from "../../lib/format";
@@ -29,108 +29,103 @@ function forWhom(c: DisplayCriterion): string | null {
   return c.applies_to === "other" ? "Some participants" : capital(humanize(c.applies_to).toLowerCase());
 }
 
-function cohortText(c: DisplayCriterion, count: number): string {
-  if (count > 1 && c.cohorts.length === count) return `All ${count} cohorts`;
-  return c.cohorts.join(", ") || "Not stated";
+/** Cohort names, only when the row applies to some cohorts but not all of them. */
+function cohortText(c: DisplayCriterion, count: number): string | null {
+  if (count < 2 || !c.cohorts.length || c.cohorts.length === count) return null;
+  return c.cohorts.join(", ");
 }
 
-function ConceptLinks({ ids, concepts }: { ids: string[]; concepts?: ConceptMap }) {
+const words = (s: string) => ` ${s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").split(" ").filter(Boolean).map((w) => (w.length > 3 ? w.replace(/s$/, "") : w)).join(" ")} `;
+
+/** A requirement whose text already contains the concept's name ("ECOG performance status" → Performance status) is the link itself. */
+function merges(text: string, label: string): boolean {
+  return words(text).includes(words(label));
+}
+
+function ConceptLink({ id, concepts, children, className }: { id: string; concepts: ConceptMap; children?: ReactNode; className: string }) {
   const uid = useId();
-  if (!ids.length || !concepts) return null;
+  const c = concepts.get(id)!;
+  const count = plural(c.study_count, "study", "studies");
   return (
-    <span className="criterion-concepts small">
-      {ids.map((id) => {
-        const c = concepts.get(id);
-        if (!c) return null;
-        return (
-          <span key={id}>
-            <Link className="concept-link" to={`/?concept=${encodeURIComponent(id)}`} aria-describedby={`${uid}-${id}`}>
-              {c.label}
-              {c.study_count > 1 && <span className="chip-count"> · {plural(c.study_count, "study", "studies")}</span>}
-            </Link>
-            <span id={`${uid}-${id}`} hidden>
-              {c.definition}
-            </span>
-          </span>
-        );
-      })}
-    </span>
+    <>
+      <Link className={className} to={`/?concept=${encodeURIComponent(id)}`} aria-describedby={uid} title={`${c.label}: ${count} in this sample`}>
+        {children ?? c.label}
+        <span className="visually-hidden"> · {count}</span>
+      </Link>
+      <span id={uid} hidden>
+        {c.definition}
+      </span>
+    </>
   );
 }
 
-function What({ c, concepts, wording, withLimit }: { c: DisplayCriterion; concepts?: ConceptMap; wording: boolean; withLimit?: boolean }) {
-  const l = withLimit ? limit(c) : null;
+/** One requirement on one line: its name (a link when it names a concept), limit, and any narrower concept links. */
+function What({ c, concepts, wording }: { c: DisplayCriterion; concepts?: ConceptMap; wording: boolean }) {
+  const text = requirement(c);
+  const l = limit(c);
+  const ids = concepts ? c.concept_ids.filter((id) => concepts.has(id)) : [];
+  const merged = ids.find((id) => merges(text, concepts!.get(id)!.label));
   return (
     <>
       <span className="criterion-concept">
-        {requirement(c)}
-        {l && ` ${l}`}
+        {merged ? <ConceptLink id={merged} concepts={concepts!} className="concept-link merged">{text}</ConceptLink> : text}
       </span>
-      <ConceptLinks ids={c.concept_ids} concepts={concepts} />
+      {l && <span className="criterion-limit"> {l}</span>}
+      {ids.filter((id) => id !== merged).map((id) => (
+        <span key={id}>
+          {" "}
+          <ConceptLink id={id} concepts={concepts!} className="concept-link concept-pill" />
+        </span>
+      ))}
       {wording && <q className="criterion-source">{c.source_text}</q>}
     </>
   );
 }
 
-/** One compact table per group; columns no row uses are left out. Either/or alternatives share one row. */
-export function CriteriaTable({ criteria, lab = false, wording, cohortCount, concepts, showEffect = false }: {
+const Meta = ({ children }: { children: ReactNode }) => (
+  <span className="criterion-meta">
+    <span aria-hidden="true"> · </span>
+    {children}
+  </span>
+);
+
+/** One line per requirement, no column headers; timing, who it's for and cohort appear only on rows that have them. */
+export function CriteriaTable({ criteria, wording, cohortCount, concepts, showEffect = false }: {
   criteria: DisplayCriterion[];
-  lab?: boolean;
   wording: boolean;
   cohortCount: number;
   concepts?: ConceptMap;
   showEffect?: boolean;
 }) {
-  const rows = units(criteria);
-  const has = {
-    limit: criteria.some((c) => c.operator),
-    when: criteria.some((c) => c.time_window),
-    for: criteria.some((c) => c.applies_to !== "all"),
-    cohort: cohortCount > 1,
-  };
   return (
-    <table className="criteria-table">
-      <thead>
-        <tr>
-          <th scope="col">{lab ? "Test" : "Requirement"}</th>
-          {showEffect && <th scope="col">Rule</th>}
-          {has.limit && <th scope="col">Limit</th>}
-          {has.when && <th scope="col">When</th>}
-          {has.for && <th scope="col">For</th>}
-          {has.cohort && <th scope="col">Cohort</th>}
-        </tr>
-      </thead>
-      <tbody>
-        {rows.map((unit, i) => {
-          const first = unit[0];
-          const alternatives = unit.length > 1;
-          return (
-            <tr key={`${first.lines[0]}-${i}`} title={unit.map((c) => `“${c.source_text}”`).join(" / ")}>
-              <td>
-                {alternatives ? (
-                  <>
-                    <span className="criterion-type">Any one of</span>
-                    <ul className="alternatives">
-                      {unit.map((c, j) => (
-                        <li key={j}>
-                          <What c={c} concepts={concepts} wording={wording} withLimit />
-                        </li>
-                      ))}
-                    </ul>
-                  </>
-                ) : (
-                  <What c={first} concepts={concepts} wording={wording} />
-                )}
-              </td>
-              {showEffect && <td>{first.effect === "required" ? "Needed to join" : "Rules someone out"}</td>}
-              {has.limit && <td>{alternatives ? "" : limit(first) ?? ""}</td>}
-              {has.when && <td>{first.time_window ?? ""}</td>}
-              {has.for && <td>{forWhom(first) ?? ""}</td>}
-              {has.cohort && <td>{cohortText(first, cohortCount)}</td>}
-            </tr>
-          );
-        })}
-      </tbody>
-    </table>
+    <ul className="criteria-list">
+      {units(criteria).map((unit, i) => {
+        const first = unit[0];
+        const cohort = cohortText(first, cohortCount);
+        // A named cohort already says the row is for some participants.
+        const who = cohort && first.applies_to === "other" ? null : forWhom(first);
+        return (
+          <li key={`${first.lines[0]}-${i}`} title={unit.map((c) => `“${c.source_text}”`).join(" / ")}>
+            {showEffect && <span className={`criterion-rule ${first.effect}`}>{first.effect === "required" ? "Needed" : "Rules out"}</span>}
+            {unit.length > 1 ? (
+              <>
+                <span className="criterion-type">Any one of: </span>
+                {unit.map((c, j) => (
+                  <span key={j} className="alternative">
+                    {j > 0 && <span className="muted"> or </span>}
+                    <What c={c} concepts={concepts} wording={wording} />
+                  </span>
+                ))}
+              </>
+            ) : (
+              <What c={first} concepts={concepts} wording={wording} />
+            )}
+            {first.time_window && <Meta>{first.time_window}</Meta>}
+            {who && <Meta>for {who.charAt(0).toLowerCase() + who.slice(1)}</Meta>}
+            {cohort && <Meta>{cohort}</Meta>}
+          </li>
+        );
+      })}
+    </ul>
   );
 }

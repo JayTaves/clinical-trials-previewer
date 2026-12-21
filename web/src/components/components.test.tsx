@@ -209,20 +209,53 @@ describe("Eligibility", () => {
     expect(screen.getByRole("button", { name: "Collapse all" })).toBeInTheDocument();
   });
 
-  it("renders lab values as a Test | Limit table", () => {
+  const rowsOf = (c: HTMLElement) => [...c.querySelectorAll("ul.criteria-list > li")] as HTMLElement[];
+  const visible = (el: HTMLElement) => {
+    const clone = el.cloneNode(true) as HTMLElement;
+    clone.querySelectorAll(".visually-hidden, [hidden]").forEach((n) => n.remove());
+    return (clone.textContent ?? "").replace(/\s+/g, " ").trim();
+  };
+
+  it("has no column headers: each requirement is one row with its limit inline", () => {
     const p = processed("NCT06211036");
     const ai = { ...p.enrichment!.eligibility!, criteria: [crit({ effect: "required", section: "inclusion", type: "lab_threshold", concept: "absolute neutrophil count", operator: ">=", value: 1.5, unit: "x10^9/L" })] };
-    renderE(<Eligibility study={p.study} ai={ai} />);
+    const { container } = renderE(<Eligibility study={p.study} ai={ai} />);
     expect(screen.getByText("Lab values · 1")).toBeInTheDocument();
-    expect(screen.getAllByRole("columnheader").map((h) => h.textContent)).toEqual(["Test", "Limit"]);
-    expect(screen.getByRole("cell", { name: "≥ 1.5 x10^9/L" })).toBeInTheDocument();
+    expect(screen.queryAllByRole("columnheader")).toHaveLength(0);
+    expect(rowsOf(container).map(visible)).toEqual(["Absolute neutrophil count ≥ 1.5 x10^9/L"]);
   });
 
-  it("drops empty columns", () => {
+  it("shows timing only on rows that have it", () => {
     const p = processed("NCT06211036");
-    const ai = { ...p.enrichment!.eligibility!, criteria: [crit({ time_window: "within 6 months" })] };
-    renderE(<Eligibility study={p.study} ai={ai} />);
-    expect(screen.getAllByRole("columnheader").map((h) => h.textContent)).toEqual(["Requirement", "When"]);
+    const ai = { ...p.enrichment!.eligibility!, criteria: [crit({ time_window: "within 6 months" }), crit({ concept: "hepatitis B", lines: [1] })] };
+    const { container } = renderE(<Eligibility study={p.study} ai={ai} />);
+    expect(rowsOf(container).map(visible).sort()).toEqual(["Brain metastases · within 6 months", "Hepatitis B"]);
+  });
+
+  it("makes the requirement itself the link when it repeats the concept's name", () => {
+    const p = processed("NCT06211036");
+    const concepts = new Map([
+      ["brain_metastases", { id: "brain_metastases", label: "Brain metastases", definition: "d", types: ["comorbidity"], study_count: 21, synonyms: [] }],
+      ["performance_status", { id: "performance_status", label: "Performance status", definition: "d", types: ["performance_status"], study_count: 60, synonyms: [] }],
+    ]);
+    const ai = { ...p.enrichment!.eligibility!, criteria: [
+      crit({ qualifiers: ["untreated"], concept_ids: ["brain_metastases"] }),
+      crit({ lines: [1], effect: "required", section: "inclusion", type: "performance_status", concept: "ECOG performance status", concept_ids: ["performance_status"], operator: "<=", value: 1, unit: "points" }),
+    ] };
+    const { container } = renderE(<Eligibility study={p.study} ai={ai} concepts={concepts} />);
+    expect(screen.getByRole("link", { name: /^Untreated brain metastases\s*·\s*21 studies$/ })).toHaveAttribute("href", "/?concept=brain_metastases");
+    expect(screen.getByRole("link", { name: /^ECOG performance status\s*·\s*60 studies$/ })).toHaveAttribute("href", "/?concept=performance_status");
+    expect(screen.getAllByRole("link")).toHaveLength(2);
+    expect(rowsOf(container).map(visible)).toContain("ECOG performance status ≤ 1 points");
+  });
+
+  it("keeps a separate link when the requirement names something narrower", () => {
+    const p = processed("NCT06211036");
+    const concepts = new Map([["anthracycline", { id: "anthracycline", label: "Anthracycline", definition: "d", types: ["prior_therapy"], study_count: 1, synonyms: [] }]]);
+    const ai = { ...p.enrichment!.eligibility!, criteria: [crit({ type: "prior_therapy", concept: "doxorubicin cumulative dose", concept_ids: ["anthracycline"], operator: ">=", value: 500, unit: "mg/m2" })] };
+    const { container } = renderE(<Eligibility study={p.study} ai={ai} concepts={concepts} />);
+    expect(rowsOf(container).map(visible)).toEqual(["Doxorubicin cumulative dose ≥ 500 mg/m2 Anthracycline"]);
+    expect(screen.getByRole("link", { name: /^Anthracycline/ })).toHaveAttribute("href", "/?concept=anthracycline");
   });
 
   it("each row's title is its registry wording in quotes", () => {
@@ -233,7 +266,7 @@ describe("Eligibility", () => {
       crit({ type: "performance_status", concept: "Karnofsky", source_text: "KPS >= 70", any_of_group: 4 }),
     ] };
     const { container } = renderE(<Eligibility study={p.study} ai={ai} />);
-    const titles = [...container.querySelectorAll("table.criteria-table tbody tr")].map((tr) => tr.getAttribute("title"));
+    const titles = rowsOf(container).map((li) => li.getAttribute("title"));
     expect(titles).toContain("“Known brain metastases”");
     expect(titles).toContain("“ECOG 0-1” / “KPS >= 70”");
   });
@@ -247,11 +280,15 @@ describe("Eligibility", () => {
     expect(screen.getByText("Known untreated brain metastases")).toBeInTheDocument();
   });
 
-  it('reads "All 3 cohorts" for a criterion merged across every cohort', () => {
+  it("names cohorts only on rows that apply to some of them", async () => {
     const p = processed("NCT07178938");
     expect(p.enrichment!.eligibility!.cohort_count).toBe(3);
-    renderE(<Eligibility study={p.study} ai={p.enrichment!.eligibility} />);
-    expect(screen.getAllByRole("cell", { name: "All 3 cohorts" }).length).toBeGreaterThan(0);
+    const { container } = renderE(<Eligibility study={p.study} ai={p.enrichment!.eligibility} />);
+    await userEvent.click(screen.getAllByRole("button", { name: "Expand all" })[0]);
+    const texts = rowsOf(container).map(visible);
+    expect(texts.some((t) => /All 3 cohorts/.test(t))).toBe(false);
+    expect(texts.some((t) => /THERALUNG D2$/.test(t))).toBe(true);
+    expect(texts.some((t) => /for some participants · THERA/.test(t))).toBe(false);
   });
 
   it("puts consent and logistics last, folded", () => {
@@ -278,10 +315,10 @@ describe("Eligibility", () => {
 
   it("shows v2 alternatives together and links concepts", async () => {
     const p = processed("NCT04155034");
-    const concepts = new Map([["brain_metastases", { id: "brain_metastases", label: "Brain metastases", definition: "d", types: ["comorbidity"], study_count: 21 }]]);
+    const concepts = new Map([["brain_metastases", { id: "brain_metastases", label: "Brain metastases", definition: "d", types: ["comorbidity"], study_count: 21, synonyms: [] }]]);
     renderE(<Eligibility study={p.study} ai={p.enrichment!.eligibility} concepts={concepts} />);
-    expect(screen.getAllByText("Any one of").length).toBeGreaterThan(0);
-    const link = screen.getAllByRole("link", { name: /^Brain metastases\s*·\s*21 studies$/, hidden: true })[0];
+    expect(screen.getAllByText(/^Any one of/).length).toBeGreaterThan(0);
+    const link = screen.getAllByRole("link", { name: /brain metastases\s*·\s*21 studies$/i, hidden: true })[0];
     expect(link).toHaveAttribute("href", "/?concept=brain_metastases");
   });
 

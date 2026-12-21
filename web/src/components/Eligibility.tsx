@@ -139,7 +139,7 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
               const id = `${s.effect}-${g.key}`;
               return (
                 <Group key={id} id={id} label={g.label} count={rowCount(g.criteria)} open={open.has(id)} onToggle={toggle}>
-                  <CriteriaTable criteria={g.criteria} lab={g.key === "lab"} wording={showWording} cohortCount={ai.cohort_count} concepts={concepts} />
+                  <CriteriaTable criteria={g.criteria} wording={showWording} cohortCount={ai.cohort_count} concepts={concepts} />
                 </Group>
               );
             })}

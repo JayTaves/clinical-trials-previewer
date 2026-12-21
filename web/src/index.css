@@ -281,14 +281,7 @@ table.topics td.evidence { color: var(--muted); }
 details.crit-group { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); margin: 0.35rem 0; }
 details.crit-group > summary { padding: 0.4rem 0.75rem; color: var(--text); font-weight: 600; font-size: 0.9rem; }
 details.crit-group[open] > summary { border-bottom: 1px solid var(--line); }
-table.criteria-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
-table.criteria-table th, table.criteria-table td { text-align: left; vertical-align: top; padding: 0.3rem 0.75rem; border-bottom: 1px solid var(--line); }
-table.criteria-table tr:last-child td { border-bottom: 0; }
-table.criteria-table thead th { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); font-weight: 600; }
-table.criteria-table .criterion-source { display: block; margin-top: 0.15rem; font-size: 0.8rem; color: var(--muted); }
-table.criteria-table .criterion-concepts { display: block; }
 ul.alternatives { margin: 0.1rem 0 0; padding-left: 1.1rem; }
-table.criteria-table .criterion-concepts { display: flex; flex-wrap: wrap; gap: 0 0.75rem; }
 
 /* Related studies: two columns */
 .related-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
@@ -319,3 +312,16 @@ table.criteria-table .criterion-concepts { display: flex; flex-wrap: wrap; gap: 
 .phase-choice:focus-visible .phase-choice-square { outline: 2px solid var(--accent); outline-offset: 2px; }
 .phase-choice-count { font-size: 0.75rem; }
 .phase-choice[aria-checked="true"] .phase-choice-count { color: var(--text); font-weight: 600; }
+
+/* Eligibility: one line per requirement; limit, timing, who and cohort follow inline only when present */
+.criteria-list { list-style: none; margin: 0; padding: 0; font-size: 0.85rem; }
+.criteria-list > li { padding: 0.3rem 0.75rem; border-bottom: 1px solid var(--line); line-height: 1.45; }
+.criteria-list > li:last-child { border-bottom: 0; }
+.criteria-list .criterion-limit { font-weight: 600; white-space: nowrap; }
+.criteria-list .criterion-meta { color: var(--muted); }
+.criteria-list .criterion-type { color: var(--muted); }
+.criteria-list .concept-pill { font-size: 0.75rem; padding: 0 0.4rem; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; white-space: nowrap; }
+.criteria-list .concept-pill::before { content: "→ "; }
+.criteria-list .concept-pill:hover { border-color: var(--accent); }
+.criteria-list .criterion-rule { display: inline-block; margin-right: 0.4rem; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+.criteria-list .criterion-source { display: block; margin-top: 0.15rem; font-size: 0.8rem; color: var(--muted); }
