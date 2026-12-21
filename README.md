@@ -4,7 +4,6 @@ A static site that makes small-cell lung cancer (SCLC) clinical trials easier to
 
 - `pipeline/`: an offline Python pipeline that fetches records from the ClinicalTrials.gov API, normalizes them, adds LLM-generated summaries, structured eligibility criteria and tags, and writes JSON files for the site.
 - `web/`: the static React site (coming in Milestone 4), served from GitHub Pages.
-- `docs/`: design notes, the implementation plan, and LLM cost estimates.
 
 ## Running the pipeline
 
