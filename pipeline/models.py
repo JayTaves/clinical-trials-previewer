@@ -41,6 +41,10 @@ class StatusInfo(Model):
     label: str = derived("Readable status label.")
     last_known: str | None = Field(None, description="lastKnownStatus, given when overall status is UNKNOWN.")
     why_stopped: str | None = Field(None, description="Free-text reason for terminated, suspended or withdrawn studies.")
+    group: str = derived(
+        "Status family for charts and filters: Not yet recruiting, Recruiting, Active, not recruiting, "
+        "Completed, Stopped early, Unknown status, Expanded access."
+    )
     stale: bool = derived("True when the status is UNKNOWN: the sponsor has not verified the record in 2+ years.")
 
 
@@ -171,3 +175,156 @@ class Provenance(Model):
     input_hash: str = Field(description="sha256 of system prompt, user prompt, prompt version, model and schema.")
     generated_at: str
     validation_status: ValidationStatus
+
+
+# --- structured eligibility -------------------------------------------------
+
+CriterionType = Literal[
+    "age", "sex", "condition", "disease_stage", "lab_threshold", "organ_function", "performance_status",
+    "prior_therapy", "washout", "concurrent_medication", "comorbidity", "pregnancy", "consent",
+    "screening_instrument", "other",
+]
+Operator = Literal[">=", "<=", ">", "<", "=", "present", "absent"]
+NUMERIC_OPERATORS = {">=", "<=", ">", "<", "="}
+
+
+class Criterion(Model):
+    line: int = Field(description="Number of the line this comes from.")
+    section: Literal["inclusion", "exclusion"]
+    type: CriterionType
+    concept: str
+    operator: Operator | None = None
+    value: float | None = None
+    unit: str | None = None
+    time_window: str | None = None
+    negated: bool = False
+    source_text: str = Field(description="Exact words from the line, copied character for character.")
+
+
+# --- processed output for the website -----------------------------------------
+
+Direction = Literal["further_along", "earlier_stage", "other"]
+
+
+class AiSummary(Model):
+    text: str
+    status: ValidationStatus
+    provenance: Provenance
+    judge_faithful: int | None = None
+    judge_notes: str | None = None
+
+
+class AiEligibility(Model):
+    criteria: list[Criterion]
+    status: ValidationStatus
+    provenance: Provenance
+
+
+class AiTag(Model):
+    id: str
+    label: str
+    type: str
+    evidence_text: str
+
+
+class AiTags(Model):
+    tags: list[AiTag]
+    status: ValidationStatus
+    provenance: Provenance
+
+
+class Enrichment(Model):
+    summary: AiSummary | None = None
+    eligibility: AiEligibility | None = None
+    tags: AiTags | None = None
+
+
+class Term(Model):
+    key: str = Field(description='"mesh:<MeSH id>" or "tag:<tag id>"')
+    label: str
+    kind: Literal["condition", "intervention", "tag"]
+
+
+class Related(Model):
+    nct_id: str
+    title: str
+    phase_label: str
+    status_label: str
+    relation: Literal["same_sponsor", "shared_term", "similar_eligibility"]
+    term: str | None = Field(None, description="Term key, for shared_term links.")
+    reason: str
+    direction: Direction = derived("Where the linked study is relative to this one: further along, earlier stage, or not comparable.")
+
+
+class EnrollmentBucket(Model):
+    label: str
+    min: int
+    max: int | None
+    count: int = 0
+
+
+class ProcessedStudy(Model):
+    study: Study
+    enrichment: Enrichment | None = None
+    terms: list[Term] = Field(default_factory=list)
+    related: list[Related] = Field(default_factory=list)
+    enrollment_bucket: str | None = derived("Size bucket relative to all SCLC studies.")
+
+
+class IndexRow(Model):
+    nct_id: str
+    title: str
+    summary: str | None = None
+    study_type: StudyType
+    phase_label: str
+    phase_rank: int | None
+    status: str
+    status_label: str
+    status_group: str
+    enrollment_count: int | None
+    enrollment_type: DateType | None
+    enrollment_bucket: str | None
+    start: str | None
+    sponsor: str | None
+    conditions: list[str]
+    tags: list[str]
+    enriched: bool
+
+
+class IndexFile(Model):
+    generated_at: str
+    data_timestamp: str | None
+    taxonomy_version: str
+    studies: list[IndexRow]
+
+
+class PhaseStatusCell(Model):
+    phase_label: str
+    status_group: str
+    count: int
+
+
+class YearCount(Model):
+    year: int
+    count: int
+
+
+class Aggregates(Model):
+    generated_at: str
+    data_timestamp: str | None
+    universe_count: int
+    cached_count: int
+    enriched_count: int
+    phase_order: list[str]
+    status_order: list[str]
+    phase_status: list[PhaseStatusCell]
+    start_year: list[YearCount]
+    start_year_missing: int
+    enrollment_buckets: list[EnrollmentBucket]
+
+
+def export_schemas(directory: Path) -> None:
+    """One JSON Schema per file the website reads."""
+    directory.mkdir(parents=True, exist_ok=True)
+    for name, model in {"study": Study, "processed-study": ProcessedStudy, "index": IndexFile, "aggregates": Aggregates}.items():
+        (directory / f"{name}.schema.json").write_text(json.dumps(model.model_json_schema(), indent=2, sort_keys=True) + "\n")

@@ -1,0 +1,161 @@
+"""``python -m pipeline build``: write the website's data files from raw records and LLM results.
+
+Outputs (in ``data/processed/``, copied to ``web/public/data/``):
+  index.json          one row per cached study, for the list, filters and search
+  aggregates.json     counts over all SCLC studies, for the overview chart
+  studies/{NCT}.json  one full record per cached study, with enrichment and related links
+  schema/*.json       JSON Schemas of the above
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import shutil
+from datetime import datetime, timezone
+from pathlib import Path
+
+from pipeline.aggregate import bucket_for, enrollment_buckets, histograms, light_universe, related, term_keys
+from pipeline.models import (
+    Aggregates, AiEligibility, AiSummary, AiTag, AiTags, Criterion, Enrichment,
+    IndexFile, IndexRow, ProcessedStudy, Provenance, Study, Term, export_schemas,
+)
+from pipeline.normalize import normalize
+from pipeline.tags import Taxonomy, load_taxonomy
+
+RAW = Path("data/raw/ctgov")
+CACHE = Path("data/llm-cache")
+OUT = Path("data/processed")
+WEB = Path("web/public/data")
+# Only results that passed or were flagged for review are shown; failed and refused ones are not.
+SHOWN = {"passed", "flagged"}
+
+
+def _cached(task: str, nct: str, cache: Path) -> dict | None:
+    path = cache / task / f"{nct}.json"
+    if not path.exists():
+        return None
+    record = json.loads(path.read_text())
+    return record if record["provenance"]["validation_status"] in SHOWN else None
+
+
+def load_enrichment(nct: str, taxonomy: Taxonomy, cache: Path = CACHE) -> Enrichment | None:
+    enrichment = Enrichment()
+    if (s := _cached("summary", nct, cache)) is not None:
+        judge = _cached("judge", nct, cache)
+        status = "flagged" if judge is None or "flagged" in (s["provenance"]["validation_status"], judge["provenance"]["validation_status"]) else "passed"
+        enrichment.summary = AiSummary(
+            text=s["output"]["summary"], status=status, provenance=Provenance(**s["provenance"]),
+            judge_faithful=judge["output"]["faithful"] if judge else None,
+            judge_notes=(judge["output"]["notes"] or None) if judge else None,
+        )
+    if (e := _cached("eligibility", nct, cache)) is not None:
+        enrichment.eligibility = AiEligibility(
+            criteria=[Criterion(**c) for c in e["output"]["criteria"]],
+            status=e["provenance"]["validation_status"], provenance=Provenance(**e["provenance"]),
+        )
+    if (t := _cached("tagging", nct, cache)) is not None:
+        by_id = taxonomy.by_id()
+        enrichment.tags = AiTags(
+            tags=[AiTag(id=a["tag_id"], label=by_id[a["tag_id"]].label, type=by_id[a["tag_id"]].type,
+                        evidence_text=a["evidence_text"]) for a in t["output"]["tags"] if a["tag_id"] in by_id],
+            status=t["provenance"]["validation_status"], provenance=Provenance(**t["provenance"]),
+        )
+    if enrichment.summary is None and enrichment.eligibility is None and enrichment.tags is None:
+        return None
+    return enrichment
+
+
+def index_row(study: Study, enrichment: Enrichment | None, bucket: str | None) -> IndexRow:
+    return IndexRow(
+        nct_id=study.nct_id,
+        title=study.brief_title,
+        summary=enrichment.summary.text if enrichment and enrichment.summary else None,
+        study_type=study.study_type,
+        phase_label=study.phase.label,
+        phase_rank=study.phase.rank,
+        status=study.status.overall,
+        status_label=study.status.label,
+        status_group=study.status.group,
+        enrollment_count=study.enrollment.count,
+        enrollment_type=study.enrollment.type,
+        enrollment_bucket=bucket,
+        start=study.dates.start.value if study.dates.start else None,
+        sponsor=study.lead_sponsor.name if study.lead_sponsor else None,
+        conditions=study.conditions,
+        tags=[t.id for t in enrichment.tags.tags] if enrichment and enrichment.tags else [],
+        enriched=enrichment is not None,
+    )
+
+
+def _terms(study: Study, tags: list[str], taxonomy: Taxonomy) -> list[Term]:
+    labels = {t.id: t.label for t in taxonomy.tags}
+    by_id = {m.id: (m.term, "condition") for m in study.condition_mesh}
+    by_id |= {m.id: (m.term, "intervention") for m in study.intervention_mesh}
+    terms = []
+    for key in term_keys(study, tags):
+        kind, ident = key.split(":", 1)
+        if kind == "tag":
+            terms.append(Term(key=key, label=labels.get(ident, ident), kind="tag"))
+        else:
+            label, k = by_id[ident]
+            terms.append(Term(key=key, label=label, kind=k))
+    return terms
+
+
+def run_build(raw: Path = RAW, cache: Path = CACHE, out: Path = OUT, web: Path | None = WEB) -> dict:
+    manifest = json.loads((raw / "manifest.json").read_text())
+    universe = json.loads((raw / "universe.json").read_text())["studies"]
+    taxonomy = load_taxonomy()
+    studies = [normalize(json.loads((raw / "studies" / f"{nct}.json").read_text())) for nct in manifest["cached_ids"]]
+    enrichments = {s.nct_id: load_enrichment(s.nct_id, taxonomy, cache) for s in studies}
+    tags = {n: [t.id for t in e.tags.tags] for n, e in enrichments.items() if e and e.tags}
+    criteria = {n: e.eligibility.criteria for n, e in enrichments.items() if e and e.eligibility}
+
+    light = light_universe(universe)
+    buckets = enrollment_buckets([r["enrollment"] for r in light if r["enrollment"] is not None])
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+    if out.exists():
+        shutil.rmtree(out)
+    (out / "studies").mkdir(parents=True)
+    tag_labels = {t.id: t.label for t in taxonomy.tags}
+    rows = []
+    for s in studies:
+        e = enrichments[s.nct_id]
+        bucket = bucket_for(s.enrollment.count, buckets)
+        processed = ProcessedStudy(
+            study=s, enrichment=e, terms=_terms(s, tags.get(s.nct_id, []), taxonomy),
+            related=related(s, studies, tags, criteria, tag_labels=tag_labels), enrollment_bucket=bucket,
+        )
+        (out / "studies" / f"{s.nct_id}.json").write_text(processed.model_dump_json(indent=1) + "\n")
+        rows.append(index_row(s, e, bucket))
+
+    index = IndexFile(generated_at=now, data_timestamp=manifest.get("dataTimestamp"),
+                      taxonomy_version=taxonomy.version, studies=rows)
+    (out / "index.json").write_text(index.model_dump_json() + "\n")
+
+    hist = histograms(light)
+    aggregates = Aggregates(
+        generated_at=now, data_timestamp=manifest.get("dataTimestamp"), cached_count=len(studies),
+        enriched_count=sum(1 for e in enrichments.values() if e), enrollment_buckets=buckets, **hist,
+    )
+    (out / "aggregates.json").write_text(aggregates.model_dump_json(indent=1) + "\n")
+    (out / "taxonomy.json").write_text(json.dumps(taxonomy.model_dump(), indent=1) + "\n")
+    export_schemas(out / "schema")
+
+    if web is not None:
+        if web.exists():
+            shutil.rmtree(web)
+        shutil.copytree(out, web)
+    return {"studies": len(studies), "enriched": aggregates.enriched_count, "universe": len(light)}
+
+
+def configure(parser: argparse.ArgumentParser) -> None:
+    parser.add_argument("--no-web", action="store_true", help="don't copy the output into web/public/data/")
+
+
+def run(args: argparse.Namespace) -> int:
+    stats = run_build(web=None if args.no_web else WEB)
+    print(f"built {stats['studies']} studies ({stats['enriched']} enriched), aggregates over {stats['universe']}")
+    return 0

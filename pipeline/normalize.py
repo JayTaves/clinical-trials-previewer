@@ -49,6 +49,25 @@ STATUS_LABELS = {
     "WITHHELD": "Withheld",
 }
 
+STATUS_GROUPS = {
+    "NOT_YET_RECRUITING": "Not yet recruiting",
+    "RECRUITING": "Recruiting",
+    "ENROLLING_BY_INVITATION": "Recruiting",
+    "ACTIVE_NOT_RECRUITING": "Active, not recruiting",
+    "COMPLETED": "Completed",
+    "TERMINATED": "Stopped early",
+    "WITHDRAWN": "Stopped early",
+    "SUSPENDED": "Stopped early",
+    "UNKNOWN": "Unknown status",
+    "AVAILABLE": "Expanded access",
+    "NO_LONGER_AVAILABLE": "Expanded access",
+    "TEMPORARILY_NOT_AVAILABLE": "Expanded access",
+    "APPROVED_FOR_MARKETING": "Expanded access",
+    "WITHHELD": "Expanded access",
+}
+STATUS_ORDER = ["Not yet recruiting", "Recruiting", "Active, not recruiting", "Completed", "Stopped early",
+                "Unknown status", "Expanded access"]
+
 AGE_UNITS_IN_YEARS = {
     "year": 1.0,
     "month": 1 / 12,
@@ -141,6 +160,7 @@ def normalize(raw: dict) -> Study:
             label=STATUS_LABELS.get(overall, overall.replace("_", " ").capitalize()),
             last_known=status.get("lastKnownStatus"),
             why_stopped=status.get("whyStopped"),
+            group=STATUS_GROUPS.get(overall, "Unknown status"),
             stale=overall == "UNKNOWN",
         ),
         dates=StudyDates(

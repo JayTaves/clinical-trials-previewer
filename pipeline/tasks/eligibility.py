@@ -4,40 +4,16 @@ from __future__ import annotations
 
 import re
 from pathlib import Path
-from typing import Literal
-
 import yaml
 from pydantic import Field
 
 from pipeline.criteria import CriterionLine, clean_text, split_criteria
 from pipeline.llm import LlmRunner, TaskResult
-from pipeline.models import FitIssue, Model, Study
+from pipeline.models import NUMERIC_OPERATORS, Criterion, CriterionType, FitIssue, Model, Operator, Study
 
 PROMPTS = Path(__file__).parent / "prompts"
 ELIGIBILITY_VERSION = "eligibility_v1"
 UNITS: set[str] = set(yaml.safe_load((Path(__file__).parents[1] / "config" / "units.yaml").read_text())["units"])
-
-CriterionType = Literal[
-    "age", "sex", "condition", "disease_stage", "lab_threshold", "organ_function", "performance_status",
-    "prior_therapy", "washout", "concurrent_medication", "comorbidity", "pregnancy", "consent",
-    "screening_instrument", "other",
-]
-Operator = Literal[">=", "<=", ">", "<", "=", "present", "absent"]
-NUMERIC_OPERATORS = {">=", "<=", ">", "<", "="}
-
-
-class Criterion(Model):
-    line: int = Field(description="Number of the line this comes from.")
-    section: Literal["inclusion", "exclusion"]
-    type: CriterionType
-    concept: str
-    operator: Operator | None = None
-    value: float | None = None
-    unit: str | None = None
-    time_window: str | None = None
-    negated: bool = False
-    source_text: str = Field(description="Exact words from the line, copied character for character.")
-
 
 class EligibilityOut(Model):
     criteria: list[Criterion]
