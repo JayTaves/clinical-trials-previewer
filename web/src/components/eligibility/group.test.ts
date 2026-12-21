@@ -1,13 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { rawFixture } from "../../test/fixtures";
+import { crit, rawFixture } from "../../test/fixtures";
 import type { DisplayCriterion, Study } from "../../data/types";
 import { groupCriteria, initiallyOpen } from "./group";
-
-export const crit = (over: Partial<DisplayCriterion>): DisplayCriterion => ({
-  lines: [0], cohorts: [], section: "inclusion", effect: "required", type: "comorbidity", concept: "x", concept_ids: [],
-  qualifiers: [], operator: null, value: null, unit: null, time_window: null, applies_to: "all", any_of_group: null, drugs: [],
-  source_text: "x", ...over,
-});
 
 const study = (eligibility: Partial<Study["eligibility"]>): Study => {
   const s = rawFixture("NCT06590857");
@@ -58,13 +52,13 @@ describe("groupCriteria", () => {
   });
 
   it("orders groups and omits empty ones", () => {
-    const out = groupCriteria([crit({ type: "pregnancy" }), crit({ type: "condition" }), crit({ type: "mystery" as never })], study({}));
+    const out = groupCriteria([crit({ type: "pregnancy" }), crit({ type: "condition" }), crit({ type: "mystery" })], study({}));
     expect(keys(out.required)).toEqual(["condition", "pregnancy", "other"]);
   });
 });
 
 describe("initiallyOpen", () => {
-  const g = (key: string, criteria: ReturnType<typeof crit>[]) => ({ key, label: key, criteria });
+  const g = (key: string, criteria: DisplayCriterion[]) => ({ key, label: key, criteria });
   const n = (k: number) => Array.from({ length: k }, () => crit({}));
 
   it("opens one-row groups and the only group in a section", () => {

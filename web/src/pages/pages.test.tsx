@@ -79,7 +79,7 @@ describe("StudyView", () => {
     const study = rawFixture("NCT07853703");
     const { container } = render(
       <MemoryRouter>
-        <StudyView processed={{ study, enrichment: null, terms: [], related: [], enrollment_bucket: null }} live />
+        <StudyView processed={{ study, enrichment: null, terms: [], related: [], enrollment_bucket: null, sponsor_study_count: 0, in_universe: true }} live />
       </MemoryRouter>,
     );
     expect(screen.getByText(/shown live from ClinicalTrials.gov/)).toBeInTheDocument();

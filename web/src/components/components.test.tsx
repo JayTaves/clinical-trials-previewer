@@ -2,7 +2,7 @@ import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it, vi } from "vitest";
-import { link, processed, rawFixture } from "../test/fixtures";
+import { crit as baseCrit, link, processed, rawFixture } from "../test/fixtures";
 import { AiLabel } from "./AiLabel";
 import { AiSummary } from "./AiSummary";
 import { HelpTip } from "./HelpTip";
@@ -15,7 +15,7 @@ import { StatusTimeline } from "./StatusTimeline";
 import { InterventionList } from "./InterventionList";
 import { TopicsTable } from "./TopicsTable";
 import { RelatedColumns } from "./RelatedColumns";
-import type { DisplayCriterion, IndexRow, Term } from "../data/types";
+import type { DisplayCriterion, IndexRow, PhaseInfo, Term } from "../data/types";
 import { PHASE_CHOICES, PhaseFilter, phaseMatches } from "./PhaseFilter";
 import { SearchBox } from "./SearchBox";
 import type { Suggestion } from "../data/search";
@@ -34,7 +34,7 @@ describe("PhaseTrack", () => {
   });
 
   it("fills only Early 1 for EARLY_PHASE1", () => {
-    const phase = { phases: ["EARLY_PHASE1"], label: "Early Phase 1", rank: 0, missing: null };
+    const phase: PhaseInfo = { phases: ["EARLY_PHASE1"], label: "Early Phase 1", rank: 0, missing: null };
     const { container } = render(<PhaseTrack phase={phase} />);
     expect(filled(container)).toEqual(["EARLY_PHASE1"]);
   });
@@ -181,11 +181,8 @@ describe("AiSummary", () => {
 
 describe("Eligibility", () => {
   const renderE = (ui: React.ReactElement) => render(<MemoryRouter>{ui}</MemoryRouter>);
-  const crit = (over: Record<string, unknown>) => ({
-    lines: [0], cohorts: [], section: "exclusion", effect: "excluded", type: "comorbidity", concept: "brain metastases", concept_ids: [],
-    qualifiers: [], operator: null, value: null, unit: null, time_window: null, applies_to: "all", any_of_group: null, drugs: [],
-    source_text: "x", ...over,
-  }) as never;
+  const crit = (over: Partial<DisplayCriterion>) =>
+    baseCrit({ section: "exclusion", effect: "excluded", concept: "brain metastases", ...over });
 
   it("folds groups of several rows and opens one-row groups, with counts", () => {
     const p = processed("NCT06211036");
@@ -308,7 +305,7 @@ describe("Eligibility", () => {
   });
 
   it("shows qualifiers and time windows in the requirement text", () => {
-    const c = crit({ qualifiers: ["untreated"], time_window: "within 28 days" }) as DisplayCriterion;
+    const c = crit({ qualifiers: ["untreated"], time_window: "within 28 days" });
     expect(condition(c)).toBe("Untreated brain metastases (within 28 days)");
     expect(condition({ ...c, qualifiers: ["history", "requiring_treatment"], time_window: null })).toBe("History of brain metastases requiring treatment");
   });
@@ -388,7 +385,7 @@ describe("StudySidebar", () => {
 
   it("renders for a live study", () => {
     const study = rawFixture("NCT06590857");
-    const p = { study, enrichment: null, terms: [], related: [], enrollment_bucket: null, sponsor_study_count: 0 };
+    const p = { study, enrichment: null, terms: [], related: [], enrollment_bucket: null, sponsor_study_count: 0, in_universe: true };
     render(<MemoryRouter><StudySidebar processed={p} buckets={[]} today={today} /></MemoryRouter>);
     expect(screen.queryByText(/studies in this sample/)).not.toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "Who runs it" })).toBeInTheDocument();
