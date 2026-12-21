@@ -1,0 +1,74 @@
+"""Deterministic split of free-text eligibility criteria into numbered lines.
+
+No LLM here: the model later receives these numbered lines, and its
+``source_text`` quotes are checked against the same cleaned text.
+"""
+
+from __future__ import annotations
+
+import re
+import unicodedata
+from typing import Literal
+
+from pydantic import BaseModel
+
+Section = Literal["inclusion", "exclusion", "unsectioned"]
+
+_HEADER = re.compile(
+    r"^[*_\s]*(?:(?:key|main|major|general)\s+)?(inclusion|exclusion)\s+criteria[*_\s]*:?[*_\s]*$",
+    re.IGNORECASE,
+)
+_MARKER = re.compile(r"^(\s*)(?:[*\-•]|\d+[.)])\s+")
+
+
+class CriterionLine(BaseModel):
+    section: Section
+    index: int
+    text: str
+    parent: int | None = None  # index of the enclosing bullet, for nested sub-criteria
+
+
+def clean_text(s: str) -> str:
+    """Unicode NFKC (non-breaking spaces -> spaces, micro sign -> mu), collapsed spaces, no trailing whitespace.
+
+    Comparators such as ≥ and ≤ are unaffected by NFKC. Newlines are kept.
+    """
+    s = unicodedata.normalize("NFKC", s).replace("\r\n", "\n").replace("\r", "\n")
+    return "\n".join(re.sub(r"[ \t]+", " ", line).strip() for line in s.split("\n"))
+
+
+def split_criteria(text: str | None) -> list[CriterionLine]:
+    if not text or not text.strip():
+        return []
+
+    section: Section = "unsectioned"
+    lines: list[CriterionLine] = []
+    # Stack of (indent, index) for bullets, to find each nested bullet's parent.
+    stack: list[tuple[int, int]] = []
+
+    raw_lines = unicodedata.normalize("NFKC", text).replace("\r\n", "\n").replace("\r", "\n").split("\n")
+    for raw in raw_lines:
+        if not raw.strip():
+            continue
+        header = _HEADER.match(raw.strip())
+        if header:
+            section = header.group(1).lower()  # type: ignore[assignment]
+            stack.clear()
+            continue
+
+        marker = _MARKER.match(raw)
+        indent = len(marker.group(1).expandtabs(4)) if marker else 0
+        body = raw[marker.end():] if marker else raw
+        body = clean_text(body)
+
+        parent = None
+        if marker:
+            while stack and stack[-1][0] >= indent:
+                stack.pop()
+            parent = stack[-1][1] if stack else None
+            stack.append((indent, len(lines)))
+        else:
+            stack.clear()  # prose line ends any bullet nesting
+
+        lines.append(CriterionLine(section=section, index=len(lines), text=body, parent=parent))
+    return lines
