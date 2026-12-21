@@ -32,100 +32,85 @@ INGEST, ENRICH, PUBLISH, SERVE, OPS, REVIEW = "#1f77b4", "#9467bd", "#2ca02c", "
 
 
 def build(show: bool = False) -> None:
+    # Data flows left to right; Step Functions gets one edge ("runs steps 1-5") instead of one per step, and each
+    # stage's label carries its step number, so the orchestration reads without arrows crossing the picture.
     with Diagram(
         "Clinical Trial Explorer: production on AWS",
         filename=str(OUT),
         outformat="png",
         show=show,
         direction="LR",
-        curvestyle="curved",
-        graph_attr=GRAPH,
+        graph_attr=GRAPH | {"splines": "spline", "newrank": "true"},
         node_attr=NODE,
         edge_attr=EDGE,
     ):
         ctgov = Internet("ClinicalTrials.gov\nAPI v2")
         vocab = Internet("NLM RxNav /\nNCI EVS")
-        reviewer = User("Reviewer")
-        reader = User("Reader's browser")
+        reader = User("Reader")
 
-        with Cluster("Ops"):
+        with Cluster("Orchestration and operations"):
             schedule = EventbridgeScheduler("EventBridge Scheduler\nweekdays")
-            flow = StepFunctions("Step Functions\ndaily-refresh")
+            flow = StepFunctions("Step Functions\nruns steps 1-5")
+            dlq = SQS("SQS DLQ\nstudies that keep failing")
             logs = Cloudwatch("CloudWatch\nlogs, metrics, alarms")
-            alerts = SNS("SNS\nalerts")
-            dlq = SQS("SQS DLQ\nfailed studies")
+            alerts = SNS("SNS alerts")
             budgets = Budgets("AWS Budgets")
-            trail = Cloudtrail("CloudTrail")
+            trail = Cloudtrail("CloudTrail\naudit")
 
-        with Cluster("Ingest"):
-            fetch = Lambda("fetch\n(strip contacts)")
-            raw = S3("raw bucket\nctgov records")
+        with Cluster("1 Ingest"):
+            fetch = Lambda("fetch\nstrip contacts")
+            raw = S3("raw bucket")
 
-        with Cluster("Enrich"):
-            enrich = Lambda("enrich + validate\n(Map over studies)")
-            bedrock = Bedrock("Bedrock\non-demand")
-            batch = Bedrock("Bedrock\nbatch inference")
+        with Cluster("2 Enrich"):
+            enrich = Lambda("enrich + validate")
+            with Cluster("Amazon Bedrock (Claude)"):
+                bedrock = Bedrock("on-demand\ndaily set")
+                batch = Bedrock("batch\nbackfills")
             cache = S3("LLM cache\nby input hash")
-            review = S3("review reports\n(private)")
 
-        with Cluster("Publish"):
-            build_ds = Codebuild("CodeBuild\nbuild dataset")
-            gate = Lambda("validate\ndataset")
-            publish = Lambda("publish\n(pointer switch)")
-            site_build = Codepipeline("CodePipeline\nsite + config")
-            repo = Github("GitHub repo\ncode + config")
+        with Cluster("Review (people)"):
+            review = S3("review reports")
+            reviewer = User("Reviewer")
+            repo = Github("GitHub\ncode + config")
+            pipeline = Codepipeline("CodePipeline")
+
+        with Cluster("3-5 Build, check, publish"):
+            build_ds = Codebuild("3 CodeBuild\nbuild dataset")
+            gate = Lambda("4 validate\ndataset")
+            publish = Lambda("5 publish\npointer switch")
 
         with Cluster("Serve"):
-            dns = Route53("Route 53")
-            cdn = CloudFront("CloudFront\n(OAC)")
-            waf = WAF("WAF")
             site = S3("site bucket\nversioned data")
+            cdn = CloudFront("CloudFront\nOAC + WAF")
+            dns = Route53("Route 53")
 
-        # Scheduled ingest
-        schedule >> Edge(label="daily trigger", color=INGEST) >> flow
-        flow >> Edge(label="1 fetch", color=INGEST) >> fetch
-        fetch >> Edge(label="studies updated\nsince watermark", color=INGEST) >> ctgov
-        fetch >> Edge(label="records", color=INGEST) >> raw
-
-        # Enrichment
-        flow >> Edge(label="2 changed tasks", color=ENRICH) >> enrich
-        raw >> Edge(label="read", color=ENRICH, style="dashed") >> enrich
-        enrich >> Edge(label="hash hit? skip", color=ENRICH) >> cache
-        enrich >> Edge(label="daily set\n+ repairs", color=ENRICH) >> bedrock
-        flow >> Edge(label="backfill /\nprompt change", color=ENRICH) >> batch
-        batch >> Edge(label="JSONL results\n-> validate", color=ENRICH, style="dashed") >> enrich
-        enrich >> Edge(label="drug names", color=ENRICH, style="dashed") >> vocab
-        enrich >> Edge(label="flags, fit issues,\nproposals", color=REVIEW) >> review
-
-        # Build and publish
-        flow >> Edge(label="3 build", color=PUBLISH) >> build_ds
-        cache >> Edge(color=PUBLISH, style="dashed") >> build_ds
-        build_ds >> Edge(label="data/v/<id>/", color=PUBLISH) >> site
-        flow >> Edge(label="4 check", color=PUBLISH) >> gate
-        gate >> Edge(label="5 pass", color=PUBLISH) >> publish
+        # Main data flow, left to right
+        schedule >> Edge(color=OPS) >> flow >> Edge(label="runs", color=OPS) >> fetch
+        ctgov >> Edge(label="updated since\nwatermark", color=INGEST) >> fetch >> Edge(color=INGEST) >> raw
+        raw >> Edge(color=ENRICH) >> enrich
+        enrich >> Edge(color=ENRICH) >> bedrock
+        enrich >> Edge(color=ENRICH, style="dashed") >> batch
+        vocab >> Edge(label="drug ids", color=ENRICH, style="dashed") >> enrich
+        enrich >> Edge(color=ENRICH) >> cache
+        cache >> Edge(color=PUBLISH) >> build_ds >> Edge(color=PUBLISH) >> gate
+        gate >> Edge(label="pass", color=PUBLISH) >> publish
+        build_ds >> Edge(label="new version", color=PUBLISH) >> site
         publish >> Edge(label="current.json", color=PUBLISH) >> site
-        publish >> Edge(label="invalidate", color=PUBLISH) >> cdn
+        publish >> Edge(label="invalidate", color=PUBLISH, style="dashed") >> cdn
+        reader >> Edge(color=SERVE) >> dns >> Edge(color=SERVE) >> cdn
+        site >> Edge(label="read via OAC", color=SERVE) >> cdn
 
-        # Human review and promotion
-        review >> Edge(label="report", color=REVIEW) >> reviewer
-        reviewer >> Edge(label="PR: promote tags,\nconcepts", color=REVIEW) >> repo
-        repo >> Edge(label="merge to main", color=REVIEW) >> site_build
-        site_build >> Edge(label="web app", color=REVIEW) >> site
-        site_build >> Edge(label="targeted re-run", color=REVIEW, style="dashed") >> flow
-
-        # Reader requests
-        reader >> Edge(label="HTTPS", color=SERVE) >> dns
-        dns >> Edge(color=SERVE) >> cdn
-        waf >> Edge(color=SERVE, style="dotted") >> cdn
-        cdn >> Edge(label="GET (OAC only)", color=SERVE) >> site
+        # Review and promotion
+        enrich >> Edge(color=REVIEW) >> review >> Edge(color=REVIEW) >> reviewer
+        reviewer >> Edge(label="PR", color=REVIEW) >> repo >> Edge(color=REVIEW) >> pipeline
+        pipeline >> Edge(label="web app", color=REVIEW) >> site
 
         # Failures and monitoring
-        flow >> Edge(label="items that\nkeep failing", color=OPS, style="dashed") >> dlq
-        flow >> Edge(label="logs, metrics", color=OPS, style="dashed") >> logs
-        gate >> Edge(label="fail: no publish", color=OPS, style="dashed") >> alerts
-        logs >> Edge(label="alarms", color=OPS) >> alerts
-        budgets >> Edge(label="spend alert", color=OPS, style="dashed") >> alerts
-        trail >> Edge(color=OPS, style="invis") >> logs
+        flow >> Edge(color=OPS, style="dashed") >> dlq
+        flow >> Edge(color=OPS, style="dashed") >> logs >> Edge(color=OPS) >> alerts
+        gate >> Edge(label="fail", color=OPS, style="dashed") >> alerts
+        budgets >> Edge(color=OPS, style="dashed") >> alerts
+        trail >> Edge(style="invis") >> logs
 
 
 if __name__ == "__main__":

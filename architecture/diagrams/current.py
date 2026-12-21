@@ -31,8 +31,7 @@ def build(show: bool = False) -> None:
         outformat="png",
         show=show,
         direction="LR",
-        curvestyle="curved",
-        graph_attr=GRAPH,
+        graph_attr=GRAPH | {"splines": "spline", "newrank": "true"},
         node_attr=NODE,
         edge_attr=EDGE,
     ):
