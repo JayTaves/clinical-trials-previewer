@@ -1,0 +1,123 @@
+import { useEffect, useState } from "react";
+import { DERIVED_FIELDS } from "../data/derivedFields";
+import { loadAggregates, loadTaxonomy } from "../data/load";
+import type { Aggregates, Taxonomy } from "../data/types";
+import { formatTimestamp } from "../lib/format";
+
+export function DataProcessing() {
+  const [aggregates, setAggregates] = useState<Aggregates | null>(null);
+  const [taxonomy, setTaxonomy] = useState<Taxonomy | null>(null);
+  useEffect(() => {
+    document.title = "Data processing · Clinical Trials Previewer";
+    loadAggregates().then(setAggregates).catch(() => undefined);
+    loadTaxonomy().then(setTaxonomy).catch(() => undefined);
+  }, []);
+  const types = taxonomy ? [...new Set(taxonomy.tags.map((t) => t.type))] : [];
+
+  return (
+    <article className="prose-page">
+      <h1>How this data was made</h1>
+
+      <h2>Source</h2>
+      <p>
+        Every study comes from the ClinicalTrials.gov API (version 2){aggregates ? `, as of ${formatTimestamp(aggregates.data_timestamp)}` : ""}.
+        The set is every study whose conditions map to the MeSH term “Small Cell Lung Carcinoma”
+        {aggregates ? ` (${aggregates.universe_count.toLocaleString("en-US")} studies)` : ""}. Counts on the overview
+        use all of them. Full records are cached for a sample
+        {aggregates ? ` of ${aggregates.cached_count}` : ""}, drawn at random within each phase and status so that rare
+        combinations are included. Any other study ID is fetched live from ClinicalTrials.gov when you open it.
+      </p>
+
+      <h2>Privacy</h2>
+      <p>
+        Names, phone numbers and email addresses of people (study contacts, investigators, officials) are removed
+        before anything is stored, and email addresses are removed from all free text. Organizations and site
+        locations are kept.
+      </p>
+
+      <h2>Fields this site adds</h2>
+      <p>Everything else is the registry's own data, reformatted. These fields are computed:</p>
+      <table className="derived">
+        <thead>
+          <tr>
+            <th scope="col">Field</th>
+            <th scope="col">How it's computed</th>
+          </tr>
+        </thead>
+        <tbody>
+          {DERIVED_FIELDS.map((f) => (
+            <tr key={f.key}>
+              <td>
+                <code>{f.field}</code>
+              </td>
+              <td>{f.how}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+
+      <h2>AI-generated content</h2>
+      <p>
+        For {aggregates ? aggregates.enriched_count : "a sample of"} studies, Claude (model <code>claude-opus-5-5</code>)
+        wrote three things, each labeled on the study page with the model, prompt version and date:
+      </p>
+      <ul>
+        <li>
+          <strong>A one-question summary</strong> in plain language. Code checks length, overclaiming words (such as
+          “cure” or “breakthrough”) and unexplained acronyms; a second call scores it for faithfulness to the record.
+        </li>
+        <li>
+          <strong>Structured eligibility criteria.</strong> The registry text is split into lines by code; the model
+          turns each into a typed criterion and must quote the exact words it came from, which code verifies.
+        </li>
+        <li>
+          <strong>Tags</strong> from a fixed list (below), each with a quote as evidence. The model can propose new
+          tags, which a person reviews before any are added.
+        </li>
+      </ul>
+      <p>
+        When a check fails, the model gets one or two chances to fix its answer; results that still fail aren't
+        shown. Results the model marked as uncertain are shown but flagged for human review. AI output can be wrong:
+        the official record is always linked.
+      </p>
+
+      <h2>Known gaps in the source data</h2>
+      <ul>
+        <li>
+          About one in nine cached records (mostly 1997–2012) use an older format with headings such as “DISEASE
+          CHARACTERISTICS” instead of inclusion and exclusion lists. Their criteria are shown as “Section not stated
+          in the registry”.
+        </li>
+        <li>
+          Studies with status “Unknown” haven't been confirmed by their sponsor in over two years; their dates and
+          status may be out of date.
+        </li>
+        <li>
+          Estimated dates and participant counts are the sponsor's plans, and are marked as estimated wherever shown.
+        </li>
+        <li>Phases apply only to drug and biologic studies; device, radiation and behavioral studies are “Not phased”.</li>
+      </ul>
+
+      {taxonomy && (
+        <>
+          <h2>Tag list (version {taxonomy.version})</h2>
+          {types.map((type) => (
+            <section key={type}>
+              <h3>{type.charAt(0).toUpperCase() + type.slice(1)}</h3>
+              <dl className="kv taxonomy">
+                {taxonomy.tags
+                  .filter((t) => t.type === type && t.status === "active")
+                  .map((t) => (
+                    <div key={t.id}>
+                      <dt>{t.label}</dt>
+                      <dd>{t.definition}</dd>
+                    </div>
+                  ))}
+              </dl>
+            </section>
+          ))}
+        </>
+      )}
+    </article>
+  );
+}

@@ -1,0 +1,71 @@
+/**
+ * Every field the pipeline adds or changes, shown on the Data processing page. A test checks that
+ * every schema property marked "x-derived" is listed here, so this page can't fall out of date.
+ */
+export interface DerivedField {
+  key: string; // "<Model>.<field>" in the JSON Schema
+  field: string; // where it appears in a study record
+  how: string;
+}
+
+export const DERIVED_FIELDS: DerivedField[] = [
+  { key: "Study.url", field: "url", how: "Built from the NCT ID: the official record on ClinicalTrials.gov." },
+  {
+    key: "PhaseInfo.label",
+    field: "phase.label",
+    how: 'Readable phase: combined phases are joined ("Phase 1/2"); NA becomes "Not phased"; observational and expanded-access studies have no phase and are labeled as such.',
+  },
+  {
+    key: "PhaseInfo.rank",
+    field: "phase.rank",
+    how: "Highest phase as a number (Early Phase 1 = 0 … Phase 4 = 4), used to order studies. A Phase 1/2 study ranks as Phase 2.",
+  },
+  {
+    key: "PhaseInfo.missing",
+    field: "phase.missing",
+    how: '"not_applicable" when the study type has no phases; "not_reported" when an interventional study gives none.',
+  },
+  { key: "StatusInfo.label", field: "status.label", how: "Readable version of the registry's status code." },
+  {
+    key: "StatusInfo.group",
+    field: "status.group",
+    how: 'Statuses grouped into families for filters and charts, e.g. Terminated, Withdrawn and Suspended are "Stopped early".',
+  },
+  {
+    key: "StatusInfo.stale",
+    field: "status.stale",
+    how: 'True when the status is "Unknown": the sponsor hasn\'t verified the record in over two years, so its dates and status may be out of date.',
+  },
+  {
+    key: "FlexDate.precision",
+    field: "dates.*.precision",
+    how: "Whether a date was registered to the day, month or year, so it is never shown more precisely than registered.",
+  },
+  {
+    key: "Enrollment.missing",
+    field: "enrollment.missing",
+    how: "Set when the registry gives no participant count.",
+  },
+  {
+    key: "Age.years",
+    field: "eligibility.minimum_age.years, maximum_age.years",
+    how: 'Age limits such as "18 Years" or "6 Months" converted to years.',
+  },
+  { key: "Locations.countries", field: "locations.countries", how: "Distinct countries of the registered sites." },
+  { key: "Locations.site_count", field: "locations.site_count", how: "Number of registered sites." },
+  {
+    key: "ProcessedStudy.enrollment_bucket",
+    field: "enrollment_bucket",
+    how: "Size compared with every SCLC study on ClinicalTrials.gov: four buckets split at the quartiles of their participant counts.",
+  },
+  {
+    key: "AiEligibility.unsectioned_lines",
+    field: "enrichment.eligibility.unsectioned_lines",
+    how: "Criteria lines that sit under no inclusion or exclusion header in the registry (common in older records). The AI assigned their section, and the page says so.",
+  },
+  {
+    key: "Related.direction",
+    field: "related[].direction",
+    how: 'Where a related study sits relative to this one: "Further along" (later phase, or same phase and further through recruitment), "Earlier stage", or "Other" when the two can\'t be ordered (for example, a study without phases or one stopped early).',
+  },
+];

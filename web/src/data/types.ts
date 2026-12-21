@@ -1,0 +1,499 @@
+/* Generated from pipeline/models.py by npm run gen:types. Do not edit. */
+
+export interface SiteData {
+  [k: string]: unknown;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "Age".
+ */
+export interface Age {
+  /**
+   * Age limit as registered, e.g. "18 Years"; null means no limit.
+   */
+  raw: string | null;
+  /**
+   * The limit converted to years.
+   */
+  years: number | null;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "Aggregates".
+ */
+export interface Aggregates {
+  cached_count: number;
+  data_timestamp: string | null;
+  enriched_count: number;
+  enrollment_buckets: EnrollmentBucket[];
+  generated_at: string;
+  phase_order: string[];
+  phase_status: PhaseStatusCell[];
+  start_year: YearCount[];
+  start_year_missing: number;
+  status_order: string[];
+  universe_count: number;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "EnrollmentBucket".
+ */
+export interface EnrollmentBucket {
+  count: number;
+  label: string;
+  max: number | null;
+  min: number;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "PhaseStatusCell".
+ */
+export interface PhaseStatusCell {
+  count: number;
+  phase_label: string;
+  status_group: string;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "YearCount".
+ */
+export interface YearCount {
+  count: number;
+  year: number;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "AiEligibility".
+ */
+export interface AiEligibility {
+  criteria: Criterion[];
+  provenance: Provenance;
+  status: "passed" | "flagged" | "failed" | "refused";
+  /**
+   * Criteria lines with no inclusion/exclusion header in the registry; the AI assigned their section.
+   */
+  unsectioned_lines: number[];
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "Criterion".
+ */
+export interface Criterion {
+  concept: string;
+  /**
+   * Number of the line this comes from.
+   */
+  line: number;
+  negated: boolean;
+  operator: (">=" | "<=" | ">" | "<" | "=" | "present" | "absent") | null;
+  section: "inclusion" | "exclusion";
+  /**
+   * Exact words from the line, copied character for character.
+   */
+  source_text: string;
+  time_window: string | null;
+  type:
+    | "age"
+    | "sex"
+    | "condition"
+    | "disease_stage"
+    | "lab_threshold"
+    | "organ_function"
+    | "performance_status"
+    | "prior_therapy"
+    | "washout"
+    | "concurrent_medication"
+    | "comorbidity"
+    | "pregnancy"
+    | "consent"
+    | "screening_instrument"
+    | "other";
+  unit: string | null;
+  value: number | null;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "Provenance".
+ */
+export interface Provenance {
+  generated_at: string;
+  /**
+   * sha256 of system prompt, user prompt, prompt version, model and schema.
+   */
+  input_hash: string;
+  /**
+   * Model that produced the output (the fallback model if one served it).
+   */
+  model: string;
+  prompt_version: string;
+  validation_status: "passed" | "flagged" | "failed" | "refused";
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "AiSummary".
+ */
+export interface AiSummary {
+  judge_faithful: number | null;
+  judge_notes: string | null;
+  provenance: Provenance;
+  status: "passed" | "flagged" | "failed" | "refused";
+  text: string;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "AiTag".
+ */
+export interface AiTag {
+  evidence_text: string;
+  id: string;
+  label: string;
+  type: string;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "AiTags".
+ */
+export interface AiTags {
+  provenance: Provenance;
+  status: "passed" | "flagged" | "failed" | "refused";
+  tags: AiTag[];
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "Arm".
+ */
+export interface Arm {
+  intervention_names: string[];
+  label: string;
+  type: string | null;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "Design".
+ */
+export interface Design {
+  allocation: string | null;
+  intervention_model: string | null;
+  masking: string | null;
+  observational_model: string | null;
+  patient_registry: boolean | null;
+  primary_purpose: string | null;
+  time_perspective: string | null;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "Eligibility".
+ */
+export interface Eligibility {
+  /**
+   * Eligibility criteria text, with Markdown escapes removed.
+   */
+  criteria_text: string | null;
+  healthy_volunteers: boolean | null;
+  maximum_age: Age;
+  minimum_age: Age;
+  sex: ("ALL" | "FEMALE" | "MALE") | null;
+  /**
+   * CHILD, ADULT, OLDER_ADULT.
+   */
+  std_ages: string[];
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "Enrichment".
+ */
+export interface Enrichment {
+  eligibility: AiEligibility | null;
+  summary: AiSummary | null;
+  tags: AiTags | null;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "Enrollment".
+ */
+export interface Enrollment {
+  count: number | null;
+  /**
+   * Set when no count is registered.
+   */
+  missing: ("not_applicable" | "not_reported" | "stale") | null;
+  /**
+   * ACTUAL enrollment, or ESTIMATED (target).
+   */
+  type: ("ACTUAL" | "ESTIMATED") | null;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "FlexDate".
+ */
+export interface FlexDate {
+  /**
+   * Precision of value.
+   */
+  precision: "day" | "month" | "year";
+  /**
+   * ACTUAL or ESTIMATED (anticipated); null if not stated.
+   */
+  type: ("ACTUAL" | "ESTIMATED") | null;
+  /**
+   * Date as registered: YYYY, YYYY-MM or YYYY-MM-DD.
+   */
+  value: string;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "IndexFile".
+ */
+export interface IndexFile {
+  data_timestamp: string | null;
+  generated_at: string;
+  studies: IndexRow[];
+  taxonomy_version: string;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "IndexRow".
+ */
+export interface IndexRow {
+  conditions: string[];
+  enriched: boolean;
+  enrollment_bucket: string | null;
+  enrollment_count: number | null;
+  enrollment_type: ("ACTUAL" | "ESTIMATED") | null;
+  nct_id: string;
+  phase_label: string;
+  phase_rank: number | null;
+  sponsor: string | null;
+  start: string | null;
+  status: string;
+  status_group: string;
+  status_label: string;
+  study_type: "INTERVENTIONAL" | "OBSERVATIONAL" | "EXPANDED_ACCESS";
+  summary: string | null;
+  tags: string[];
+  title: string;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "Intervention".
+ */
+export interface Intervention {
+  name: string;
+  other_names: string[];
+  type: string;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "Locations".
+ */
+export interface Locations {
+  /**
+   * Distinct site countries, sorted.
+   */
+  countries: string[];
+  /**
+   * Number of registered sites.
+   */
+  site_count: number;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "MeshTerm".
+ */
+export interface MeshTerm {
+  id: string;
+  term: string;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "PhaseInfo".
+ */
+export interface PhaseInfo {
+  /**
+   * Display label, e.g. "Phase 1/2", "Not phased", "Observational".
+   */
+  label: string;
+  /**
+   * Why there is no phase, when there isn't one.
+   */
+  missing: ("not_applicable" | "not_reported" | "stale") | null;
+  /**
+   * Phases as registered; combined phases list both, e.g. PHASE1 + PHASE2.
+   */
+  phases: ("EARLY_PHASE1" | "PHASE1" | "PHASE2" | "PHASE3" | "PHASE4" | "NA")[];
+  /**
+   * Highest phase number (Early Phase 1 = 0, Phase 1 = 1, ... Phase 4 = 4); null when the study is not phased.
+   */
+  rank: number | null;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "ProcessedStudy".
+ */
+export interface ProcessedStudy {
+  enrichment: Enrichment | null;
+  /**
+   * Size bucket relative to all SCLC studies.
+   */
+  enrollment_bucket: string | null;
+  related: Related[];
+  study: Study;
+  terms: Term[];
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "Related".
+ */
+export interface Related {
+  /**
+   * Where the linked study is relative to this one: further along, earlier stage, or not comparable.
+   */
+  direction: "further_along" | "earlier_stage" | "other";
+  nct_id: string;
+  phase_label: string;
+  reason: string;
+  relation: "same_sponsor" | "shared_term" | "similar_eligibility";
+  status_label: string;
+  /**
+   * Term key, for shared_term links.
+   */
+  term: string | null;
+  title: string;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "Study".
+ */
+export interface Study {
+  acronym: string | null;
+  arms: Arm[];
+  brief_summary: string | null;
+  brief_title: string;
+  collaborators: string[];
+  /**
+   * MeSH terms mapped by ClinicalTrials.gov.
+   */
+  condition_mesh: MeshTerm[];
+  /**
+   * Conditions as written by the sponsor.
+   */
+  conditions: string[];
+  dates: StudyDates;
+  design: Design;
+  detailed_description: string | null;
+  eligibility: Eligibility;
+  enrollment: Enrollment;
+  has_results: boolean;
+  intervention_mesh: MeshTerm[];
+  interventions: Intervention[];
+  keywords: string[];
+  lead_sponsor: Sponsor | null;
+  locations: Locations;
+  nct_id: string;
+  official_title: string | null;
+  phase: PhaseInfo;
+  /**
+   * Other registry IDs, e.g. EudraCT.
+   */
+  secondary_ids: SecondaryId[];
+  status: StatusInfo;
+  study_type: "INTERVENTIONAL" | "OBSERVATIONAL" | "EXPANDED_ACCESS";
+  /**
+   * Link to the official record on ClinicalTrials.gov.
+   */
+  url: string;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "StudyDates".
+ */
+export interface StudyDates {
+  completion: FlexDate | null;
+  first_posted: FlexDate | null;
+  last_update_posted: FlexDate | null;
+  primary_completion: FlexDate | null;
+  start: FlexDate | null;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "Sponsor".
+ */
+export interface Sponsor {
+  name: string;
+  /**
+   * INDUSTRY, NIH, OTHER_GOV, OTHER, ...
+   */
+  sponsor_class: string | null;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "SecondaryId".
+ */
+export interface SecondaryId {
+  domain: string | null;
+  id: string;
+  type: string | null;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "StatusInfo".
+ */
+export interface StatusInfo {
+  /**
+   * Status family for charts and filters: Not yet recruiting, Recruiting, Active, not recruiting, Completed, Stopped early, Unknown status, Expanded access.
+   */
+  group: string;
+  /**
+   * Readable status label.
+   */
+  label: string;
+  /**
+   * lastKnownStatus, given when overall status is UNKNOWN.
+   */
+  last_known: string | null;
+  /**
+   * overallStatus as registered, e.g. RECRUITING, COMPLETED, UNKNOWN.
+   */
+  overall: string;
+  /**
+   * True when the status is UNKNOWN: the sponsor has not verified the record in 2+ years.
+   */
+  stale: boolean;
+  /**
+   * Free-text reason for terminated, suspended or withdrawn studies.
+   */
+  why_stopped: string | null;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "Term".
+ */
+export interface Term {
+  /**
+   * "mesh:<MeSH id>" or "tag:<tag id>"
+   */
+  key: string;
+  kind: "condition" | "intervention" | "tag";
+  label: string;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "Tag".
+ */
+export interface Tag {
+  definition: string;
+  id: string;
+  label: string;
+  mesh_id: string | null;
+  status: "active" | "candidate" | "deprecated";
+  synonyms: string[];
+  type: "setting" | "treatment" | "biomarker" | "population" | "scope" | "design";
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "Taxonomy".
+ */
+export interface Taxonomy {
+  tags: Tag[];
+  version: string;
+}

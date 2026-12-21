@@ -1,0 +1,54 @@
+# Build the site's data from the committed raw records and AI results, test, and deploy to GitHub Pages.
+# Nothing here calls ClinicalTrials.gov or Claude: fetching and enrichment are run by hand (see README).
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Test the pipeline and build the data files
+        run: |
+          uv sync --frozen
+          uv run pytest -q
+          uv run python -m pipeline build
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Test and build the site
+        working-directory: web
+        run: |
+          npm ci
+          npm run gen:types && git diff --exit-code src/data/types.ts
+          npm test
+          npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

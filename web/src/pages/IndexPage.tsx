@@ -1,0 +1,128 @@
+import { useEffect, useMemo, useState } from "react";
+import { Link, useSearchParams } from "react-router-dom";
+import { FilterChips, type FilterOption } from "../components/FilterChips";
+import { loadAggregates, loadIndex } from "../data/load";
+import type { Aggregates, IndexFile, IndexRow } from "../data/types";
+
+function options(rows: IndexRow[], key: "phase_label" | "status_group", order: string[]): FilterOption[] {
+  const counts = new Map<string, number>();
+  for (const r of rows) counts.set(r[key], (counts.get(r[key]) ?? 0) + 1);
+  return order.filter((v) => counts.has(v)).map((v) => ({ value: v, label: v, count: counts.get(v)! }));
+}
+
+function matches(row: IndexRow, q: string): boolean {
+  if (!q) return true;
+  const hay = `${row.nct_id} ${row.title} ${row.summary ?? ""} ${row.sponsor ?? ""}`.toLowerCase();
+  return q.toLowerCase().split(/\s+/).every((w) => hay.includes(w));
+}
+
+export function IndexPage() {
+  const [index, setIndex] = useState<IndexFile | null>(null);
+  const [aggregates, setAggregates] = useState<Aggregates | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [params, setParams] = useSearchParams();
+
+  useEffect(() => {
+    document.title = "Small cell lung cancer trials · Clinical Trials Previewer";
+    Promise.all([loadIndex(), loadAggregates()])
+      .then(([i, a]) => {
+        setIndex(i);
+        setAggregates(a);
+      })
+      .catch((e: unknown) => setError(e instanceof Error ? e.message : String(e)));
+  }, []);
+
+  const phases = params.getAll("phase");
+  const statuses = params.getAll("status");
+  const aiOnly = params.get("ai") === "1";
+  const q = params.get("q") ?? "";
+
+  const rows = useMemo(() => {
+    if (!index) return [];
+    return index.studies
+      .filter((r) => (!phases.length || phases.includes(r.phase_label)) && (!statuses.length || statuses.includes(r.status_group)))
+      .filter((r) => (!aiOnly || r.enriched) && matches(r, q))
+      .sort((a, b) => Number(b.enriched) - Number(a.enriched) || (b.start ?? "").localeCompare(a.start ?? ""));
+  }, [index, phases.join("|"), statuses.join("|"), aiOnly, q]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const update = (fn: (p: URLSearchParams) => void) => {
+    const next = new URLSearchParams(params);
+    fn(next);
+    setParams(next, { replace: true });
+  };
+  const toggle = (key: string, value: string) =>
+    update((p) => {
+      const values = p.getAll(key);
+      p.delete(key);
+      for (const v of values.includes(value) ? values.filter((x) => x !== value) : [...values, value]) p.append(key, v);
+    });
+  const reset = () => setParams(new URLSearchParams(), { replace: true });
+
+  if (error) return <p role="alert">Couldn't load the study list: {error}</p>;
+  if (!index || !aggregates) return <p role="status">Loading studies…</p>;
+
+  const enrichedCount = index.studies.filter((r) => r.enriched).length;
+  return (
+    <div className="index">
+      <h1>Small cell lung cancer trials</h1>
+      <p className="lead">
+        ClinicalTrials.gov lists {aggregates.universe_count.toLocaleString("en-US")} studies of small cell lung cancer.
+        This site includes {index.studies.length} of them, picked to cover every phase and status, and{" "}
+        {enrichedCount} have an AI-written plain-language summary and structured eligibility.
+      </p>
+
+      <form className="filters" role="search" onSubmit={(e) => e.preventDefault()}>
+        <label className="search">
+          Search titles, summaries, sponsors and IDs
+          <input
+            type="search"
+            value={q}
+            onChange={(e) => update((p) => (e.target.value ? p.set("q", e.target.value) : p.delete("q")))}
+          />
+        </label>
+        <FilterChips legend="Phase" options={options(index.studies, "phase_label", aggregates.phase_order)} selected={phases} onToggle={(v) => toggle("phase", v)} />
+        <FilterChips legend="Status" options={options(index.studies, "status_group", aggregates.status_order)} selected={statuses} onToggle={(v) => toggle("status", v)} />
+        <label className="checkbox">
+          <input type="checkbox" checked={aiOnly} onChange={() => update((p) => (aiOnly ? p.delete("ai") : p.set("ai", "1")))} />
+          Only studies with AI summaries
+        </label>
+      </form>
+
+      <p className="count" aria-live="polite">
+        Showing {rows.length} of {index.studies.length}
+      </p>
+      {rows.length === 0 ? (
+        <div className="empty">
+          <p>No studies match these filters.</p>
+          <button type="button" onClick={reset}>
+            Reset filters
+          </button>
+        </div>
+      ) : (
+        <ul className="study-list">
+          {rows.map((r) => (
+            <li key={r.nct_id} className="study-row">
+              <Link to={`/study/${r.nct_id}`} className="study-row-title">
+                {r.title}
+              </Link>
+              {r.summary && (
+                <p className="study-row-summary">
+                  <span className="badge badge-ai" title="Plain-language summary written by AI">
+                    AI summary
+                  </span>{" "}
+                  {r.summary}
+                </p>
+              )}
+              <p className="study-row-meta small">
+                <span>{r.nct_id}</span> · <span>{r.phase_label}</span> · <span>{r.status_label}</span>
+                {r.enrollment_count !== null && <> · {r.enrollment_count.toLocaleString("en-US")} participants{r.enrollment_type === "ESTIMATED" ? " (estimated)" : ""}</>}
+                {r.start && <> · {r.start.slice(0, 4)}</>}
+                {r.sponsor && <> · {r.sponsor}</>}
+              </p>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
