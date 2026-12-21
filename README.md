@@ -1,44 +1,72 @@
-# Clinical Trials Previewer
+### The Project
 
-A static site that makes small-cell lung cancer (SCLC) clinical trials easier to understand: what each trial tests, how far along it is, and who can join, with links to related trials.
+I chose to focus on Clinical Trials data by expanding and improving on the data already available on clinicaltrials.gov. The government data is already extensive and helpful so I wanted to expand on it and let it shine without changing too much. My main area of focus was quickly comparing the inclusion and exclusion criteria of trials. Comparing trial results side-by-side isn't a typical workflow because the inclusion criteria and different methodologies can lead to drastically different results. Comparing the criteria themselves is often done however, to understand the current work and inform future studies.
+
+I created an LLM tagging and summarization pipeline that will enrich current clinical trials data with
+- Study summaries that are easily understandable at a glance
+- Auto-categorization of inclusion/exclusion data for quick comparison to other similar trials
+
+### Scope of data
+
+I picked Small-Cell Lung Cancer as a subset to focus on for this project. Out of 617,096 clinical trials in total there were 1,217 in the SCLC subset. Of those I processed 25 through my representative LLM pipeline. Based on the cost to process this subset I anticipate that processing the full set of data would cost [about $156,000 on demand, or about $78,000 with batch pricing](architecture/README.md#10-cost-estimate-per-month-rough) and processing only recent data (479,617 studies first posted in 2013 or later) would be [about $121,000 on demand, or about $61,000 with batch pricing](architecture/README.md#10-cost-estimate-per-month-rough). Daily processing based on current volume would cost about $90 a weekday, and at most about $250 if every updated study's text changed
+
+I'm sure there are many good test subsets, but SCLC seemed to have rich data and importantly had enough medical and scientific jargon that I as a reviewer benefitted from the tags and the summaries so I could get a sense of how helpful they were. 
+
+### Current Architecture
+
+![Current proof-of-concept flow: a local Python pipeline writes data files that GitHub Actions builds into the static site on GitHub Pages](architecture/current.png)
+
+### Proposed Production Architecture
+
+![Proposed AWS production architecture: scheduled ingest, Bedrock enrichment, review, build and publish to S3 behind CloudFront](architecture/production.png)
+
+### Design Choices
+
+### Technical Setup instructions
+
+The live site is at https://jaytaves.github.io/clinical-trials-previewer/.
 
 - `pipeline/`: an offline Python pipeline that fetches records from the ClinicalTrials.gov API, normalizes them, adds LLM-generated summaries, structured eligibility criteria and tags, and writes JSON files for the site.
 - `web/`: the static React site (Vite + TypeScript), served from GitHub Pages.
 
-## Running it
-
-Requires [uv](https://docs.astral.sh/uv/) (it installs Python 3.12) and Node 22 or later.
+**Requirements:** [uv](https://docs.astral.sh/uv/) (it installs Python 3.12) and Node 22 or later. On macOS:
 
 ```bash
-uv run python -m pipeline build      # data/raw + data/llm-cache -> data/processed and web/public/data
+brew install uv node
+```
+
+**Build the data and run the site locally:**
+
+```bash
+uv run python -m pipeline build
 cd web && npm install && npm run dev
 ```
 
-The raw records (`data/raw/ctgov/`) and the AI results (`data/llm-cache/`) are committed, so `build` needs no
-network and no API key. Pushing to `main` runs the same steps in GitHub Actions and deploys to Pages
-(`.github/workflows/pages.yml`).
+The raw records (`data/raw/ctgov/`) and the AI results (`data/llm-cache/`) are committed, so `build` needs no network and no API key. It writes `data/processed/` and copies it into `web/public/data/`.
 
-Tests: `uv run pytest` and `cd web && npm test` (the web tests read `data/processed/`, so run `build` first).
-
-### Refreshing the data
+**Run the tests** (the web tests read `data/processed/`, so run `build` first):
 
 ```bash
-uv run python -m pipeline fetch      # re-download from ClinicalTrials.gov (about 3 minutes)
-uv run python -m pipeline enrich --dry-run   # cost estimate; makes no calls
-uv run python -m pipeline enrich     # Claude API: summaries, eligibility, tags for the sample
-uv run python -m pipeline review     # Markdown report of flags, fit issues and proposed tags
+uv run pytest
+cd web && npm test
 ```
 
-Enrichment calls the Claude API. Sign in with `ant auth login` (a Claude Console account) or set
-`ANTHROPIC_API_KEY`. Results are cached by input hash, so unchanged studies aren't re-sent. After changing
-`pipeline/models.py`, run `build` and then `npm run gen:types` in `web/` to regenerate the TypeScript types.
+**Deploy:** pushing to `main` runs the tests, builds the data and the site, and deploys to GitHub Pages (`.github/workflows/pages.yml`). In the repository's Pages settings, Source must be set to "GitHub Actions".
 
-## Data source and attribution
+**Refresh the data and re-run the AI enrichment:**
 
-Study data from [ClinicalTrials.gov](https://clinicaltrials.gov), a database of the U.S. National Library of Medicine. This project refreshes data periodically and may not reflect the latest records, so always check the official record (linked on each study). We changed the data's format and added derived fields, including AI-generated summaries, which are labeled as such; the site's Data processing page lists every change. Contact details from the records are not stored.
+```bash
+uv run python -m pipeline fetch              # re-download from ClinicalTrials.gov (about 3 minutes)
+uv run python -m pipeline enrich --dry-run   # cost estimate; makes no calls
+uv run python -m pipeline enrich             # Claude API: summaries, eligibility, tags for the sample
+uv run python -m pipeline review             # Markdown report of flags, fit issues and proposed tags
+```
 
-Provided without warranty; not medical advice. Not affiliated with or endorsed by NLM or NIH.
+Enrichment calls the Claude API and is billed to your Claude Console account. Sign in with `ant auth login`, or set `ANTHROPIC_API_KEY`. Results are cached by a hash of their input, so unchanged studies aren't sent again. After changing `pipeline/models.py`, run `build` and then `npm run gen:types` in `web/` to regenerate the TypeScript types.
 
-## License
+**Re-render the architecture diagrams** (needs Graphviz: `brew install graphviz`):
 
-The code is released under the [MIT License](LICENSE). The MIT license covers the code, not ClinicalTrials.gov data.
+```bash
+uv run --group diagrams python architecture/diagrams/current.py
+uv run --group diagrams python architecture/diagrams/production.py
+```
