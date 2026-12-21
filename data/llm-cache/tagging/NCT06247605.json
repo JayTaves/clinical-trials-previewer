@@ -1,0 +1,63 @@
+{
+  "cost_usd": 0.045088,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "5af4d5e5ac266bd87af3b557cc85043c3a66e3a11952b27c5fe8a15c28a685dd",
+  "output": {
+    "fit_issues": [
+      {
+        "issue": "missing_info",
+        "item": "AL8326 tablets",
+        "note": "The record does not state AL8326's mechanism; it is a multi-kinase inhibitor that may be anti-angiogenic, so other_targeted vs anti_angiogenic is uncertain."
+      }
+    ],
+    "proposals": [],
+    "tags": [
+      {
+        "evidence_text": "disease progression or recurrence after receiving at least second-line treatment regimens",
+        "tag_id": "relapsed_refractory"
+      },
+      {
+        "evidence_text": "AL8326 tablets",
+        "tag_id": "other_targeted"
+      },
+      {
+        "evidence_text": "Histologically or cytologically confirmed small cell lung cancer patients",
+        "tag_id": "sclc_focused"
+      },
+      {
+        "evidence_text": "randomized, double-blind, placebo-controlled",
+        "tag_id": "randomized_controlled"
+      },
+      {
+        "evidence_text": "the control group receiving placebo",
+        "tag_id": "placebo_controlled"
+      },
+      {
+        "evidence_text": "ECOG (PS) score of 0 to 2",
+        "tag_id": "poor_performance_status"
+      },
+      {
+        "evidence_text": "except for CNS metastases or spinal cord compression that are clinically stable and do not require corticosteroids",
+        "tag_id": "brain_metastases"
+      }
+    ]
+  },
+  "provenance": {
+    "generated_at": "2026-12-21T22:39:57+00:00",
+    "input_hash": "5af4d5e5ac266bd87af3b557cc85043c3a66e3a11952b27c5fe8a15c28a685dd",
+    "model": "claude-opus-5-5",
+    "prompt_version": "tagging_v1+taxonomy1",
+    "validation_status": "flagged"
+  },
+  "repair_errors": [],
+  "repairs": 0,
+  "usage": {
+    "cache_creation_input_tokens": 5272,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 2597,
+    "output_tokens": 417
+  }
+}
