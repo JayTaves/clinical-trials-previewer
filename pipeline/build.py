@@ -17,7 +17,7 @@ from pathlib import Path
 
 from pipeline.concepts import load_concepts, load_variants
 from pipeline.criteria import split_criteria
-from pipeline.display import from_v1, from_v2, link_all
+from pipeline.display import merge_duplicates, from_v1, from_v2, link_all
 from pipeline.drugs import load_drug_codes
 from pipeline.aggregate import bucket_for, enrollment_buckets, histograms, light_universe, related, term_keys
 from pipeline.models import (
@@ -68,12 +68,14 @@ def load_enrichment(nct: str, taxonomy: Taxonomy, cache: Path = CACHE, study: St
     if (e := v2 or _cached("eligibility", nct, cache)) is not None:
         shown = ([from_v2(CriterionV2(**c)) for c in e["output"]["criteria"]] if v2
                  else [from_v1(Criterion(**c)) for c in e["output"]["criteria"]])
+        split = split_criteria(study.eligibility.criteria_text) if study else []
+        cohort_of = {l.index: l.cohort for l in split if l.cohort}
         enrichment.eligibility = AiEligibility(
             version="v2" if v2 else "v1",
-            criteria=link_all(shown, *_vocab()),
-            unsectioned_lines=[l.index for l in split_criteria(study.eligibility.criteria_text) if l.section == "unsectioned"]
-            if study else [],
+            criteria=merge_duplicates(link_all(shown, *_vocab()), cohort_of),
+            unsectioned_lines=[l.index for l in split if l.section == "unsectioned"],
             status=e["provenance"]["validation_status"], provenance=Provenance(**e["provenance"]),
+            cohort_count=len(set(cohort_of.values())),
         )
     if (t := _cached("tagging", nct, cache)) is not None:
         by_id = taxonomy.by_id()

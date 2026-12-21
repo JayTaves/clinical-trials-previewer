@@ -140,7 +140,7 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
             same requirement in other studies, however each study words it.
           </p>
           {GROUPS.map((g) => {
-            const items = ai.criteria.filter((c) => c.effect === g.effect && !unsectioned.has(c.line));
+            const items = ai.criteria.filter((c) => c.effect === g.effect && !c.lines.some((l) => unsectioned.has(l)));
             return items.length ? (
               <section key={g.effect} aria-label={g.title}>
                 <h3>{g.title}</h3>
@@ -148,7 +148,7 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
               </section>
             ) : null;
           })}
-          {ai.criteria.some((c) => unsectioned.has(c.line)) && (
+          {ai.criteria.some((c) => c.lines.some((l) => unsectioned.has(l))) && (
             <section aria-label="Section not stated in the registry">
               <h3>Section not stated in the registry</h3>
               <p className="muted small">
@@ -156,7 +156,7 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
                 read each as a requirement to join ("Who can join") or a reason someone can't ("Who can't join").
               </p>
               {GROUPS.map((g) => {
-                const items = ai.criteria.filter((c) => c.effect === g.effect && unsectioned.has(c.line));
+                const items = ai.criteria.filter((c) => c.effect === g.effect && c.lines.some((l) => unsectioned.has(l)));
                 return items.length ? (
                   <div key={g.effect}>
                     <h4 className="subtle">Read as: {g.title.toLowerCase()}</h4>

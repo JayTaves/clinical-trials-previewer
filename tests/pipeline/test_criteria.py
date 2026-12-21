@@ -121,3 +121,19 @@ def test_old_nci_format_stays_unsectioned():
     lines = split_criteria("DISEASE CHARACTERISTICS: Histologically proven SCLC\nPATIENT CHARACTERISTICS: Age: 18 and over")
     assert {l.section for l in lines} == {"unsectioned"}
     assert len(lines) == 2
+
+
+def test_cohort_label_from_qualified_header():
+    lines = split_criteria(
+        "Inclusion Criteria (THERALUNG D2)\n- Age 18\nExclusion Criteria for Part B:\n- Pregnant\nInclusion Criteria:\n- ECOG 0-1"
+    )
+    by_text = {l.text: l.cohort for l in lines}
+    assert by_text["Age 18"] == "THERALUNG D2"
+    assert by_text["Inclusion Criteria (THERALUNG D2)"] == "THERALUNG D2"
+    assert by_text["Pregnant"] == "Part B"
+    assert by_text["ECOG 0-1"] is None
+
+
+def test_time_qualifier_is_not_a_cohort():
+    lines = split_criteria("Inclusion Criteria at the time of registration:\n- Age 18")
+    assert all(l.cohort is None for l in lines)

@@ -279,7 +279,7 @@ class AiSummary(Model):
 
 class DisplayCriterion(Model):
     """One extracted criterion as the site shows it, from either extraction version."""
-    line: int
+    lines: list[int] = Field(min_length=1, description="Criteria lines it came from; several when repeats were merged.")
     section: Literal["inclusion", "exclusion"]
     effect: Literal["required", "excluded"]
     type: str
@@ -294,6 +294,7 @@ class DisplayCriterion(Model):
     any_of_group: int | None = None
     drugs: list[str] = Field(default_factory=list)
     source_text: str
+    cohorts: list[str] = derived("Cohorts its lines fall under, from headings such as 'Inclusion Criteria (Cohort A)'.", default_factory=list)
 
 
 class AiEligibility(Model):
@@ -304,6 +305,7 @@ class AiEligibility(Model):
     )
     status: ValidationStatus
     provenance: Provenance
+    cohort_count: int = derived("Distinct cohorts named in the criteria headings; 0 if none.", default=0)
 
 
 class ConceptSummary(Model):

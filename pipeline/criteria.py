@@ -24,22 +24,29 @@ _INLINE_REST = re.compile(r"\s*:\s*(?P<inline>.*\S)")  # "Inclusion: Age 18 or o
 _QUALIFIED_REST = re.compile(                            # "(THERABREAST D1)", "at the time of registration:"
     r"\s*\([^)]*\)[*_:\s]*|\s+(?:at|for|in|during)\b[^:]{0,80}:[*_\s]*", re.IGNORECASE
 )
+_COHORT = re.compile(r"\s*\((?P<paren>[^)]*\S[^)]*)\)|\s+for\s+(?P<for>[^:]*\S)\s*:", re.IGNORECASE)  # not "at the time of"
 
 
-def _header(line: str) -> tuple[Section, str | None] | None:
-    """If ``line`` (not a bullet) is a section header, return its section and any text to keep as a line."""
+def _cohort(rest: str) -> str | None:
+    """The cohort a qualified header names: "(THERABREAST D1)" or "for Part B:"; None for time qualifiers."""
+    m = _COHORT.match(rest)
+    return (m.group("paren") or m.group("for")).strip(" *_") if m else None
+
+
+def _header(line: str) -> tuple[Section, str | None, str | None] | None:
+    """If ``line`` (not a bullet) is a section header: its section, any text to keep as a line, and its cohort."""
     match = _HEADER.match(line)
     if not match:
         return None
     kind: Section = match.group("kind").lower()  # type: ignore[assignment]
     rest = match.group("rest")
     if _BARE_REST.fullmatch(rest):
-        return kind, None
+        return kind, None, None
     if _QUALIFIED_REST.fullmatch(rest):
-        return kind, line  # keep the qualifier as context, e.g. "Inclusion Criteria for Part B:"
+        return kind, line, _cohort(rest)  # keep the qualifier as context, e.g. "Inclusion Criteria for Part B:"
     inline = _INLINE_REST.fullmatch(rest)
     if inline:
-        return kind, inline.group("inline")
+        return kind, inline.group("inline"), None
     return None  # prose that merely starts with the word, e.g. "Exclusion of patients with ..."
 
 
@@ -48,6 +55,7 @@ class CriterionLine(BaseModel):
     index: int
     text: str
     parent: int | None = None  # index of the enclosing bullet, for nested sub-criteria
+    cohort: str | None = None  # set by the latest qualified header, e.g. "THERABREAST D1"; reset by a plain one
 
 
 def clean_text(s: str) -> str:
@@ -64,6 +72,7 @@ def split_criteria(text: str | None) -> list[CriterionLine]:
         return []
 
     section: Section = "unsectioned"
+    cohort: str | None = None
     lines: list[CriterionLine] = []
     # Stack of (indent, index) for bullets, to find each nested bullet's parent.
     stack: list[tuple[int, int]] = []
@@ -75,10 +84,10 @@ def split_criteria(text: str | None) -> list[CriterionLine]:
         marker = _MARKER.match(raw)
         header = None if marker else _header(clean_text(raw))
         if header:
-            section, keep = header
+            section, keep, cohort = header
             stack.clear()
             if keep:
-                lines.append(CriterionLine(section=section, index=len(lines), text=clean_text(keep)))
+                lines.append(CriterionLine(section=section, index=len(lines), text=clean_text(keep), cohort=cohort))
             continue
 
         indent = len(marker.group(1).expandtabs(4)) if marker else 0
@@ -94,5 +103,5 @@ def split_criteria(text: str | None) -> list[CriterionLine]:
         else:
             stack.clear()  # prose line ends any bullet nesting
 
-        lines.append(CriterionLine(section=section, index=len(lines), text=body, parent=parent))
+        lines.append(CriterionLine(section=section, index=len(lines), text=body, parent=parent, cohort=cohort))
     return lines

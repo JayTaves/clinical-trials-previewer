@@ -66,6 +66,10 @@ export interface YearCount {
  * via the `definition` "AiEligibility".
  */
 export interface AiEligibility {
+  /**
+   * Distinct cohorts named in the criteria headings; 0 if none.
+   */
+  cohort_count: number;
   criteria: DisplayCriterion[];
   provenance: Provenance;
   status: "passed" | "flagged" | "failed" | "refused";
@@ -88,6 +92,10 @@ export interface DisplayCriterion {
   any_of_group: number | null;
   applies_to: string;
   /**
+   * Cohorts its lines fall under, from headings such as 'Inclusion Criteria (Cohort A)'.
+   */
+  cohorts: string[];
+  /**
    * The concept as the extractor named it.
    */
   concept: string;
@@ -97,7 +105,12 @@ export interface DisplayCriterion {
   concept_ids: string[];
   drugs: string[];
   effect: "required" | "excluded";
-  line: number;
+  /**
+   * Criteria lines it came from; several when repeats were merged.
+   *
+   * @minItems 1
+   */
+  lines: [number, ...number[]];
   operator: string | null;
   qualifiers: string[];
   section: "inclusion" | "exclusion";
