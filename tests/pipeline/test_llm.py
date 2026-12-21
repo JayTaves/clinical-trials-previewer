@@ -169,3 +169,35 @@ def test_default_model_can_be_changed(tmp_path):
 def test_sonnet_5_6_prices():
     from pipeline.llm import CACHE_READ
     assert PRICES["claude-sonnet-5-6"] == (2.0, 10.0) and CACHE_READ["claude-sonnet-5-6"] == 0.05
+
+
+def test_a_truncated_answer_is_not_resent_unchanged(tmp_path):
+    # The same prompt with the same max_tokens truncates again: retrying it only multiplies the bill.
+    runner, fake = _runner(tmp_path, [response(None, stop_reason="max_tokens")] * 3)
+    result = _run(runner)
+    assert len(fake.calls) == 1
+    assert result.status == "failed" and "max_tokens" in result.errors[0]
+
+
+def test_a_cached_output_that_no_longer_fits_the_schema_is_rerun(tmp_path):
+    from typing import Literal
+
+    class Old(BaseModel):
+        answer: Literal["x", "y"]
+
+    class New(BaseModel):
+        answer: Literal["x"]
+
+    runner, fake = _runner(tmp_path, [response(Old(answer="y")), response(New(answer="x"))])
+    runner.run(task="demo", nct_id="NCT1", prompt_version="v1", system="sys", user="u", schema=Old,
+               validate=lambda o: [])
+    result = runner.run(task="demo", nct_id="NCT1", prompt_version="v1", system="sys", user="u", schema=New,
+                        validate=lambda o: [])
+    assert result.output == New(answer="x") and len(fake.calls) == 2
+
+
+def test_a_failed_cached_result_is_retried(tmp_path):
+    runner, fake = _runner(tmp_path, [response(None, stop_reason="max_tokens"), response(Out(answer="ok"))])
+    assert _run(runner).status == "failed"
+    assert _run(runner).status == "passed"
+    assert len(fake.calls) == 2

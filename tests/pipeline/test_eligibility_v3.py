@@ -139,3 +139,21 @@ def test_tagging_and_the_judge_run_on_sonnet_unless_a_model_is_named():
         ["claude-opus-5-5", "claude-opus-5-5", "claude-sonnet-5-6", "claude-sonnet-5-6"]
     runner = enrich.make_runner(None, parser.parse_args(["--model", "claude-sonnet-5-6"]))
     assert {runner.model_for(t) for t in ("summary", "eligibility_v3", "tagging", "judge")} == {"claude-sonnet-5-6"}
+
+
+def test_a_line_error_inside_a_group_resends_the_whole_group():
+    # Re-sending only line 2 would split its group from line 0, and the merge would fail the group check.
+    out = good()
+    out.criteria[1].line = 2  # the pair now spans lines 0 and 2
+    out.criteria[2].concept = "no brain metastases"
+    fix = partial_repair_v3(study(), LINES)(out, check_eligibility_v3(out, LINES))
+    assert "[0] (inclusion)" in fix.prompt and "[2] (exclusion)" in fix.prompt
+
+
+def test_a_repair_does_not_repeat_fit_issues():
+    from pipeline.models import FitIssue
+
+    issue = FitIssue(item="Able to swallow pills", issue="no_good_fit", note="No type covers it.")
+    out = good().model_copy(update={"fit_issues": [issue]})
+    fix = partial_repair_v3(study(), LINES)(out, ["concept 'x' (line 2) is phrased as an absence"])
+    assert fix.merge(EligibilityV3Out(criteria=[], fit_issues=[issue])).fit_issues == [issue]

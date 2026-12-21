@@ -162,8 +162,8 @@ def run_summary(runner: LlmRunner, study: Study) -> tuple[TaskResult, TaskResult
         flag=summary_flags,
         max_tokens=4000,
     )
-    if summary.output is None:
-        return summary, None
+    if summary.status not in ("passed", "flagged"):
+        return summary, None  # a failed summary is never shown, so it is not worth judging
     judge = runner.run(
         task="judge",
         nct_id=study.nct_id,

@@ -52,3 +52,23 @@ def test_spending_is_totalled_and_the_cap_stops_new_work(monkeypatch):
     results = enrich.run_enrich(["A", "B"], runner=None, max_cost=2.5, workers=1)
     assert len(results) == 3  # A's three calls cost $3, over the cap, so B never starts
     assert {c[0] for c in calls} == {"A"}
+
+
+def test_a_job_that_raises_stops_new_work_and_keeps_what_was_done(monkeypatch, capsys):
+    import pytest
+
+    calls = []
+
+    def boom(runner, study, *rest):
+        calls.append(study)
+        raise RuntimeError("API down")
+
+    monkeypatch.setattr(enrich, "load_study", lambda nct: nct)
+    monkeypatch.setattr(enrich, "load_taxonomy", lambda: None)
+    monkeypatch.setattr(enrich.summary, "run_summary", boom)
+    monkeypatch.setattr(enrich.eligibility_v3, "run_eligibility_v3", lambda r, s: None)
+    monkeypatch.setattr(enrich.tagging, "run_tagging", lambda r, s, t: None)
+    with pytest.raises(RuntimeError):
+        enrich.run_enrich(["A", "B", "C", "D"], runner=None, workers=1)
+    assert calls == ["A"]  # the first study's failure stops the queued studies from running and billing
+    assert "API down" in capsys.readouterr().err

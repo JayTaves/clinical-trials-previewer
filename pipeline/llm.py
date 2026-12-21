@@ -9,6 +9,7 @@ input hash, so unchanged studies are never re-billed.
 
 from __future__ import annotations
 
+import dataclasses
 import hashlib
 import json
 from dataclasses import dataclass, field
@@ -130,11 +131,12 @@ class LlmRunner:
         return self.cache_dir / task / f"{nct_id}.json"
 
     def cached(self, task: str, nct_id: str, schema: type[BaseModel]) -> TaskResult | None:
-        """The cached result for (task, study), whatever its input hash (used by the build step)."""
+        """The cached result for (task, study), whatever its input hash."""
         path = self._cache_path(task, nct_id)
-        if not path.exists():
-            return None
-        data = json.loads(path.read_text())
+        return self._result(task, nct_id, schema, json.loads(path.read_text())) if path.exists() else None
+
+    @staticmethod
+    def _result(task: str, nct_id: str, schema: type[BaseModel], data: dict) -> TaskResult:
         return TaskResult(
             task=task,
             nct_id=nct_id,
@@ -161,9 +163,7 @@ class LlmRunner:
             "errors": result.errors,
             "flags": result.flags,
             "repairs": result.repairs,
-            "usage": {"input_tokens": result.usage.input_tokens, "output_tokens": result.usage.output_tokens,
-                      "cache_creation_input_tokens": result.usage.cache_creation_input_tokens,
-                      "cache_read_input_tokens": result.usage.cache_read_input_tokens},
+            "usage": dataclasses.asdict(result.usage),
             "repair_errors": result.repair_errors,
             "output_chars": result.output_chars,
             "cost_usd": round(result.cost_usd, 6),
@@ -186,9 +186,13 @@ class LlmRunner:
         model = self.model_for(task)
         digest = input_hash(system, user, prompt_version, model, schema)
 
-        hit = self.cached(task, nct_id, schema)
-        if hit is not None and hit.provenance.input_hash == digest:
-            return hit
+        # Reuse a result only for the same input, and never a failed one: failures are often transient.
+        # The hash is compared before the cached output is parsed, since a changed schema may reject it.
+        path = self._cache_path(task, nct_id)
+        if path.exists():
+            data = json.loads(path.read_text())
+            if data["input_hash"] == digest and data["provenance"]["validation_status"] != "failed":
+                return self._result(task, nct_id, schema, data)
 
         usage = Usage()
         output: BaseModel | None = None
@@ -200,7 +204,6 @@ class LlmRunner:
         merge: Callable[[Any], Any] | None = None
         repair_errors: list[list[str]] = []
         output_chars: list[int] = []
-        served_by = model
         # The system prompt is the same for every study of a task, so it is cached; the study text is not.
         system_blocks = [{"type": "text", "text": system, "cache_control": {"type": "ephemeral"}}]
 
@@ -229,9 +232,13 @@ class LlmRunner:
             if response.stop_reason == "refusal":
                 status, output, errors = "refused", None, ["the model declined this request"]
                 break
-            if response.stop_reason == "max_tokens" or response.parsed_output is None:
-                errors = [f"no complete structured output (stop_reason={response.stop_reason})"]
-                continue  # nothing to repair from; retry the original prompt
+            if response.stop_reason == "max_tokens":
+                # The same request would be cut off again: stop rather than pay for it twice more.
+                errors = ["the answer was cut off at max_tokens"]
+                break
+            if response.parsed_output is None:
+                errors = [f"no structured output (stop_reason={response.stop_reason})"]
+                continue  # nothing to repair from; send the same prompt again
             output = merge(response.parsed_output) if merge else response.parsed_output
             errors = validate(output)
             if not errors:
@@ -241,7 +248,7 @@ class LlmRunner:
             partial = repair(output, errors) if repair else None
             prompt, merge = (partial.prompt, partial.merge) if partial else (_repair_prompt(user, output, errors), None)
 
-        flags = (flag(output) if flag else []) if status == "passed" and output is not None else []
+        flags = flag(output) if flag and status == "passed" else []
         if flags:
             status = "flagged"
 
@@ -257,7 +264,7 @@ class LlmRunner:
                 validation_status=status,
             ),
             status=status,
-            errors=errors if status in ("failed", "refused") else [],
+            errors=errors if status != "passed" else [],
             flags=flags,
             repairs=attempts,
             usage=usage,

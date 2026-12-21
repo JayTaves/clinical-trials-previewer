@@ -95,3 +95,16 @@ def test_run_summary_calls_judge_with_summary(tmp_path):
     assert summary.status == "passed" and judged.status == "passed"
     assert REFERENCE in fake.calls[1]["messages"][0]["content"]
     assert fake.calls[1]["output_format"] is JudgeOut
+
+
+def test_a_failed_summary_is_not_judged():
+    from pipeline.llm import LlmRunner
+    from pipeline.tasks.summary import SummaryOut, run_summary
+    from tests.pipeline.fakes import FakeAnthropic, response
+    import tempfile
+
+    bad = SummaryOut(summary="word " * 80)  # too long: fails the length check every time
+    fake = FakeAnthropic([response(bad)] * 3)
+    with tempfile.TemporaryDirectory() as d:
+        summary, judge = run_summary(LlmRunner(fake, cache_dir=d), _study("NCT06590857"))
+    assert summary.status == "failed" and judge is None and len(fake.calls) == 3

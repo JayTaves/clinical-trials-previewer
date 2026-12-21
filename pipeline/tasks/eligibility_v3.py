@@ -42,7 +42,9 @@ def _failing_lines(out: EligibilityV3Out, errors: list[str]) -> set[int] | None:
         if not found:
             return None
         failing |= found
-    return failing
+    # A line in an any_of group goes back with the rest of its group, or the merge would split the group.
+    groups = {c.any_of_group for c in out.criteria if c.line in failing and c.any_of_group is not None}
+    return failing | {c.line for c in out.criteria if c.any_of_group in groups}
 
 
 def partial_repair_v3(study: Study, lines: list[CriterionLine]):
@@ -74,7 +76,7 @@ def partial_repair_v3(study: Study, lines: list[CriterionLine]):
             criteria = [c for c in out.criteria if c.line not in failing] + fresh
             criteria.sort(key=lambda c: c.line)
             non = sorted([n for n in out.non_criteria if n.line not in failing] + list(new.non_criteria), key=lambda n: n.line)
-            return EligibilityV3Out(criteria=criteria, non_criteria=non, fit_issues=list(out.fit_issues) + list(new.fit_issues))
+            return EligibilityV3Out(criteria=criteria, non_criteria=non, fit_issues=list({json.dumps(f.model_dump(), sort_keys=True): f for f in [*out.fit_issues, *new.fit_issues]}.values()))
 
         return PartialRepair(prompt=prompt, merge=merge)
 

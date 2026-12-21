@@ -87,29 +87,31 @@ def run_enrich(ids: list[str], runner: LlmRunner, max_cost: float = 10.0, worker
 
     results: list[TaskResult] = []
     spent = 0.0
-    lock = threading.Lock()
-    stop = threading.Event()
+    error: BaseException | None = None
+    stop = threading.Event()  # set when spend passes the cap or a job raises; queued jobs then do nothing
 
     def guarded(job):
-        if stop.is_set():
-            return []
-        return job()
+        return [] if stop.is_set() else job()
 
-    def collect(futures):
-        nonlocal spent
+    def collect(futures):  # runs on the main thread only
+        nonlocal spent, error
         for future in as_completed(futures):
-            for r in future.result():
-                if r is None:
-                    continue
-                with lock:
-                    results.append(r)
-                    if not r.cached:
-                        spent += r.cost_usd
-                    print(f"{r.nct_id} {r.task:<11} {r.status:<8} ${r.cost_usd:.4f}"
-                          f"{' (cached)' if r.cached else ''}  total ${spent:.2f}", flush=True)
-                    if spent > max_cost and not stop.is_set():
-                        stop.set()
-                        print(f"Stopping: spent ${spent:.2f} > --max-cost ${max_cost:.2f}", file=sys.stderr)
+            try:
+                done = future.result()
+            except Exception as e:  # e.g. an API error after the SDK's retries
+                print(f"Stopping: {type(e).__name__}: {e}", file=sys.stderr)
+                stop.set()
+                error = error or e
+                continue
+            for r in filter(None, done):
+                results.append(r)
+                if not r.cached:
+                    spent += r.cost_usd
+                print(f"{r.nct_id} {r.task:<11} {r.status:<8} ${r.cost_usd:.4f}"
+                      f"{' (cached)' if r.cached else ''}  total ${spent:.2f}", flush=True)
+                if spent > max_cost and not stop.is_set():
+                    stop.set()
+                    print(f"Stopping: spent ${spent:.2f} > --max-cost ${max_cost:.2f}", file=sys.stderr)
 
     # Each task's system prompt is cached by the API once a call with it has finished, so the first study runs
     # alone; the rest then read those prompts from the cache instead of paying for them in full.
@@ -117,6 +119,8 @@ def run_enrich(ids: list[str], runner: LlmRunner, max_cost: float = 10.0, worker
         if studies:
             collect([pool.submit(guarded, job) for job in jobs_for(studies[0])])
         collect([pool.submit(guarded, job) for s in studies[1:] for job in jobs_for(s)])
+    if error:
+        raise error  # finished results are already saved, so a rerun pays only for what is left
     return results
 
 
