@@ -1,0 +1,23 @@
+[project]
+name = "clinical-trials-previewer"
+version = "0.1.0"
+description = "Offline pipeline that fetches, normalizes and enriches ClinicalTrials.gov records for a static previewer site"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=1,<2",
+    "pydantic>=2",
+    "pyyaml",
+    "textstat",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.uv]
+package = false
