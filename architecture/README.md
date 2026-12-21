@@ -166,21 +166,28 @@ SNS alarms: a failed execution, a non-empty DLQ, a dataset older than 48 hours, 
 
 ## 10. Cost estimate (per month, rough)
 
-Model costs come from Run 1: $6.31 for 25 studies on Claude Opus 5.5 at **Anthropic list prices**, about $0.25 a study. Study counts are the ClinicalTrials.gov API's `totalCount` on 2026-12-21 (all studies, and `AREA[StudyFirstPostDate]RANGE[2013-01-01,MAX]`). Eligibility was 74% of it. **Bedrock sets its own Claude prices**, so treat these as a guide.
+Model costs are measured, at **Anthropic list prices**: **$0.132 a study** with Claude Opus 5.5 for the summary and eligibility, and Claude Sonnet 5.6 for tagging and the judge (a 4-study test, $0.53). The first run, on Opus alone, cost $0.252 a study (25 studies, $6.31). Eligibility is 79% of the cost, so it is where the next savings are. Study counts are the ClinicalTrials.gov API's `totalCount` on 2026-12-21 (all studies, and `AREA[StudyFirstPostDate]RANGE[2013-01-01,MAX]`). **Bedrock sets its own Claude prices**, so treat these as a guide.
 
 | Item | Assumption | Estimate |
 |---|---|---|
-| Daily enrichment, upper bound | 1,000 studies × all tasks × 22 weekdays | ~$5,500 |
-| Daily enrichment, expected | ~200 new studies + ~20% of updated ones change text (to measure) | ~$2,000 |
-| One-time backfill, whole registry (617k) | On-demand / batch at half price | ~$156k / ~$78k |
-| One-time backfill, studies first posted 2013 or later (480k) | On-demand / batch at half price | ~$121k / ~$61k |
+| Daily enrichment, upper bound | 1,000 studies × all tasks × 22 weekdays | ~$2,900 |
+| Daily enrichment, expected | ~200 new studies + ~20% of updated ones change text (to measure) | ~$1,050 |
+| One-time backfill, whole registry (617k) | On-demand / batch at half price | ~$81k / ~$41k |
+| One-time backfill, studies first posted 2013 or later (480k) | On-demand / batch at half price | ~$63k / ~$32k |
 | S3 | ~50 GB with history | ~$2 |
 | CloudFront | Low traffic, mostly within the free allowance | $0–20 |
 | Lambda, Step Functions, SQS, SNS | Small daily runs | < $5 |
 | CodeBuild | ~30 min a day | ~$10 |
 | CloudWatch, WAF, Route 53 | Logs, alarms, one web ACL | ~$20 |
 
-Infrastructure costs tens of dollars a month; nearly all the rest is model calls. The ways to cut that: pick the model per task on a hand-labeled set, run anything non-urgent in batch, and keep fields that change often out of the model input (section 12).
+Infrastructure costs tens of dollars a month; nearly all the rest is model calls. The PoC already cut the per-study cost by about half:
+
+- **Prompt caching:** each task's instructions and tag list are cached, about 20% of the cost.
+- **Smaller eligibility answers:** each criterion names its line instead of quoting it, and leaves out fields that don't apply.
+- **Cheaper repairs:** a failed check re-sends only the lines it names.
+- **A model per task:** tagging and the judge run on Sonnet, which gave nearly the same tags at half the price.
+
+Still to do: run anything non-urgent in batch (half price), measure each task's model choice on a hand-labeled set, and keep fields that change often out of the model input (section 12).
 
 ## 11. Security and privacy
 
