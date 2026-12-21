@@ -201,6 +201,68 @@ class Criterion(Model):
     source_text: str = Field(description="Exact words from the line, copied character for character.")
 
 
+# --- structured eligibility, v2 ---------------------------------------------------
+# v1 said "no" three ways (section, negated, operator "absent") and let concepts join two things with "or".
+# v2: one positive concept per criterion, one effect field, qualifiers and time windows as structure, and
+# non-criteria lines listed apart from real fit problems. Concept ids are added afterwards by the link step.
+
+CriterionTypeV2 = Literal[
+    "age", "sex", "condition", "disease_stage", "treatment_response", "lab_threshold", "organ_function",
+    "performance_status", "life_expectancy", "prior_therapy", "washout", "concurrent_medication", "comorbidity",
+    "pregnancy", "consent", "required_test", "screening_instrument", "administrative", "other",
+]
+Comparison = Literal[">=", "<=", ">", "<", "="]
+Qualifier = Literal[
+    "active", "history", "untreated", "treated", "stable", "symptomatic", "asymptomatic", "uncontrolled",
+    "clinically_significant", "requiring_treatment", "known", "suspected", "severe", "chronic", "recurrent",
+]
+AppliesTo = Literal[
+    "all", "women_of_childbearing_potential", "men_with_partners_of_childbearing_potential",
+    "people_with_hiv", "people_with_hbv_or_hcv", "people_with_brain_metastases", "prior_treated_patients", "other",
+]
+TimeUnit = Literal["days", "weeks", "months", "years"]
+TimeAnchor = Literal[
+    "enrollment", "randomization", "first_dose", "screening", "diagnosis", "last_prior_treatment",
+    "end_of_study_treatment", "other",
+]
+
+
+class TimeWindow(Model):
+    relation: Literal["within", "at_least", "until"] = Field(
+        description="within: in the N units before/after the anchor; at_least: N or more units since; until: up to N units after."
+    )
+    amount: float = Field(gt=0)
+    unit: TimeUnit
+    anchor: TimeAnchor
+    text: str = Field(description="The time phrase as written.")
+
+
+class CriterionV2(Model):
+    line: int = Field(description="Number of the line this comes from.")
+    section: Literal["inclusion", "exclusion"] = Field(description="Where the registry lists it (decided by the model for unsectioned lines).")
+    effect: Literal["required", "excluded"] = Field(
+        description="What having the concept does: required to join, or rules a person out."
+    )
+    type: CriterionTypeV2
+    concept: str = Field(description="One thing, named positively: 'brain metastases', never 'no brain metastases' or 'X or Y'.")
+    qualifiers: list[Qualifier] = Field(default_factory=list)
+    operator: Comparison | None = None
+    value: float | None = None
+    unit: str | None = None
+    time_window: TimeWindow | None = None
+    applies_to: AppliesTo = "all"
+    any_of_group: int | None = Field(
+        default=None, description="Criteria sharing a number are alternatives: meeting any one of them is enough."
+    )
+    drugs: list[str] = Field(default_factory=list, description="Specific drugs named, by generic name.")
+    source_text: str = Field(description="Exact words from the line, copied character for character.")
+
+
+class NonCriterion(Model):
+    line: int
+    kind: Literal["heading", "note", "definition", "reference", "example"]
+
+
 # --- processed output for the website -----------------------------------------
 
 Direction = Literal["further_along", "earlier_stage", "other"]

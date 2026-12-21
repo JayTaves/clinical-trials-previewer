@@ -25,6 +25,7 @@ def test_every_run1_concept_links_without_a_model_call():
 
 
 def test_key_ignores_case_and_punctuation():
-    assert key("  Brain-Metastases, untreated ") == "brain metastases untreated"
+    assert key("  Brain-Metastases, untreated ") == "brain metastase untreated"
+    assert key("anticoagulants") == key("anticoagulant")
     table = matcher(load_concepts(), load_variants())
     assert link_exact("CNS metastases", table) == ["brain_metastases"]

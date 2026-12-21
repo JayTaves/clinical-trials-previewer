@@ -16,19 +16,13 @@ from typing import Literal
 import yaml
 from pydantic import Field
 
-from pipeline.models import Model
+from pipeline.models import CriterionTypeV2, Model
 
 CONFIG = Path(__file__).parent / "config"
 CONCEPTS_PATH = CONFIG / "concepts.yaml"
 VARIANTS_PATH = CONFIG / "concept_variants.json"
 
-# Criterion types, revised from run 1's fit issues (required_test, treatment_response, life_expectancy,
-# administrative are new). The extraction schema switches to this list in its next version.
-ConceptType = Literal[
-    "age", "sex", "condition", "disease_stage", "treatment_response", "lab_threshold", "organ_function",
-    "performance_status", "life_expectancy", "prior_therapy", "washout", "concurrent_medication", "comorbidity",
-    "pregnancy", "consent", "required_test", "screening_instrument", "administrative", "other",
-]
+ConceptType = CriterionTypeV2  # same list the v2 extraction uses
 
 
 class Concept(Model):
@@ -38,6 +32,9 @@ class Concept(Model):
     definition: str
     synonyms: list[str] = Field(default_factory=list)
     mesh_id: str | None = None
+    codes: dict[str, str] = Field(
+        default_factory=dict, description="Verified ids in standard vocabularies, e.g. {'atc': 'L01FF', 'ncit': 'C...'}."
+    )
     status: Literal["active", "candidate", "deprecated"] = "active"
 
 
@@ -58,8 +55,9 @@ def load_variants(path: Path = VARIANTS_PATH) -> dict[str, list[str]]:
 
 
 def key(text: str) -> str:
-    """Matching key: lowercase, punctuation and extra spaces removed."""
-    return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", text.lower())).strip()
+    """Matching key: lowercase, punctuation removed, a plural "s" dropped (on both sides, so it only has to agree)."""
+    words = re.sub(r"[^\w\s]", " ", text.lower()).split()
+    return " ".join(w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w for w in words)
 
 
 def matcher(concepts: ConceptList, variants: dict[str, list[str]]) -> dict[str, list[str]]:

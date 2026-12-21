@@ -3,6 +3,8 @@
 # 25-study sample (done in a Claude Code session, not through the pipeline API). Draft: to be reviewed.
 # Qualifiers (treated, active, prior, within N months, grade) are not separate entries: they become
 # attributes of the criterion. Comments give how many run-1 criteria and studies use each entry.
+# Single drugs are not entries: criteria name them in `drugs`, resolved to RxNorm/NCIt ids in
+# drug_codes.json; entries are classes (with ATC codes where ATC has the same class).
 # status: active (the link step may assign it) | candidate (proposed, under review) | deprecated
 version: "1-draft"
 concepts:
@@ -564,22 +566,19 @@ concepts:
     label: "Platinum-based chemotherapy"
     types: [prior_therapy]
     definition: "Chemotherapy that includes a platinum drug such as cisplatin or carboplatin."
-    synonyms: ["cisplatin", "carboplatin", "platinum doublet", "platinum-etoposide"]
+    synonyms: ["EP", "cisplatin", "carboplatin", "platinum doublet", "platinum-etoposide"]
+    codes: {atc: L01XA}
   - id: chemotherapy  # 20 criteria, 13 studies
     label: "Chemotherapy"
     types: [prior_therapy, washout, concurrent_medication]
     definition: "Drugs that kill fast-growing cancer cells."
     synonyms: ["cytotoxic chemotherapy", "docetaxel"]
-  - id: etoposide  # 11 criteria, 6 studies
-    label: "Etoposide"
-    types: [prior_therapy]
-    definition: "A chemotherapy drug usually paired with platinum as standard first treatment for small cell lung cancer."
-    synonyms: ["EP", "VP-16"]
   - id: pd1_pdl1_inhibitor  # 9 criteria, 6 studies
     label: "PD-1/PD-L1 inhibitor"
     types: [prior_therapy]
     definition: "An immunotherapy drug that blocks the PD-1 or PD-L1 proteins so the immune system can attack cancer."
     synonyms: ["anti-PD-1", "anti-PD-L1", "atezolizumab", "durvalumab", "pembrolizumab"]
+    codes: {atc: L01FF}
   - id: brain_radiotherapy  # 8 criteria, 7 studies
     label: "Brain radiotherapy"
     types: [prior_therapy, washout]
@@ -604,12 +603,23 @@ concepts:
     label: "DLL3-targeted therapy"
     types: [prior_therapy]
     definition: "Treatment aimed at the DLL3 protein found on small cell lung cancer cells, such as T-cell engagers, antibody-drug conjugates or cell therapies."
-    synonyms: ["DLL3 T-cell engager", "rovalpituzumab tesirine", "Rova-T"]
+    synonyms: ["DLL3 T-cell engager", "tarlatamab", "AMG 757", "rovalpituzumab tesirine", "Rova-T"]
   - id: topoisomerase_inhibitor  # 3 criteria, 3 studies
     label: "Topoisomerase I inhibitor"
     types: [prior_therapy]
     definition: "Chemotherapy drugs, such as topotecan and irinotecan, that block an enzyme cancer cells need to copy DNA."
-    synonyms: ["camptothecin", "irinotecan", "topo I inhibitor"]
+    synonyms: ["topotecan", "camptothecin", "irinotecan", "topo I inhibitor"]
+    codes: {atc: L01CE}
+  - id: cdk46_inhibitor  # from trilaciclib (drug ids now live in drug_codes.json)
+    label: "CDK4/6 inhibitor"
+    types: [prior_therapy]
+    definition: "Drugs that block CDK4 and CDK6, proteins that drive cell division; in small cell lung cancer, trilaciclib is given to protect the bone marrow during chemotherapy."
+    synonyms: ["trilaciclib", "palbociclib", "ribociclib", "abemaciclib"]
+  - id: mmp_inhibitor  # from marimastat
+    label: "Matrix metalloproteinase inhibitor"
+    types: [prior_therapy]
+    definition: "Drugs that block enzymes tumors use to break through surrounding tissue; tested in the 1990s, never approved."
+    synonyms: ["MMPI", "marimastat"]
   - id: androgen_deprivation_therapy  # 2 criteria, 1 studies
     label: "Androgen deprivation therapy"
     types: [prior_therapy, concurrent_medication]
@@ -635,11 +645,7 @@ concepts:
     types: [prior_therapy]
     definition: "A targeted drug that blocks the PARP enzyme cancer cells use to repair DNA."
     synonyms: ["olaparib", "talazoparib"]
-  - id: tarlatamab  # 2 criteria, 1 studies
-    label: "Tarlatamab"
-    types: [prior_therapy, administrative]
-    definition: "A DLL3-targeted drug that links immune T cells to small cell lung cancer cells."
-    synonyms: ["AMG 757", "Imdelltra"]
+    codes: {atc: L01XK}
   - id: androgen_receptor_pathway_inhibitor  # 1 criteria, 1 studies
     label: "Androgen receptor pathway inhibitor"
     types: [prior_therapy]
@@ -660,26 +666,11 @@ concepts:
     types: [prior_therapy]
     definition: "Treatment aimed at the B7-H3 protein on tumor cells."
     synonyms: ["anti-B7-H3", "orlotamab", "enoblituzumab"]
-  - id: marimastat  # 1 criteria, 1 studies
-    label: "Marimastat"
-    types: [prior_therapy]
-    definition: "An experimental drug that blocks enzymes tumors use to spread."
-    synonyms: ["matrix metalloproteinase inhibitor"]
   - id: standard_therapy_exhausted  # 1 criteria, 1 studies
     label: "No remaining standard treatment"
     types: [prior_therapy]
     definition: "The patient has already tried, or cannot receive, the usual approved treatments for their cancer."
     synonyms: ["refractory to standard therapy", "no standard treatment options"]
-  - id: topotecan  # 1 criteria, 1 studies
-    label: "Topotecan"
-    types: [prior_therapy]
-    definition: "A topoisomerase I chemotherapy drug used as a standard second treatment for small cell lung cancer."
-    synonyms: ["Hycamtin"]
-  - id: trilaciclib  # 1 criteria, 1 studies
-    label: "Trilaciclib"
-    types: [prior_therapy]
-    definition: "A drug given before chemotherapy to protect the bone marrow from damage."
-    synonyms: ["Cosela", "CDK4/6 inhibitor"]
   # --- washout (10) -----------------------------------------------------
   - id: radiotherapy  # 21 criteria, 12 studies
     label: "Radiotherapy"

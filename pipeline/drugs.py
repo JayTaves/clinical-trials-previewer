@@ -1,0 +1,68 @@
+"""Drug names -> standard ids, so we never hand-write an entry per drug.
+
+Approved drugs resolve in RxNorm (NLM's RxNav, free, no key) and get their ATC class from RxClass;
+investigational ones that RxNorm lacks fall back to the NCI Thesaurus (EVS API). Results are cached in
+config/drug_codes.json and committed, so the site build needs no network. A name that resolves nowhere
+is kept with empty codes and listed for review.
+"""
+
+from __future__ import annotations
+
+import json
+import urllib.parse
+from pathlib import Path
+from typing import Callable
+
+from pipeline.ctgov import urllib_get
+from pipeline.models import Model
+
+DRUG_CODES_PATH = Path(__file__).parent / "config" / "drug_codes.json"
+RXNAV = "https://rxnav.nlm.nih.gov/REST"
+EVS = "https://api-evsrest.nci.nih.gov/api/v1"
+Get = Callable[[str], bytes]
+
+
+class DrugCodes(Model):
+    name: str
+    rxcui: str | None = None
+    ncit: str | None = None
+    atc: list[str] = []
+    atc_names: list[str] = []
+
+
+def _json(get: Get, url: str) -> dict:
+    return json.loads(get(url))
+
+
+def resolve(name: str, get: Get = urllib_get) -> DrugCodes:
+    name = name.strip().lower()
+    q = urllib.parse.quote(name)
+    codes = DrugCodes(name=name)
+    ids = _json(get, f"{RXNAV}/rxcui.json?name={q}&search=2").get("idGroup", {}).get("rxnormId") or []
+    if ids:
+        codes.rxcui = ids[0]
+        info = _json(get, f"{RXNAV}/rxclass/class/byRxcui.json?rxcui={codes.rxcui}&relaSource=ATC")
+        classes = {(c["rxclassMinConceptItem"]["classId"], c["rxclassMinConceptItem"]["className"])
+                   for c in info.get("rxclassDrugInfoList", {}).get("rxclassDrugInfo", [])}
+        codes.atc = [i for i, _ in sorted(classes)]
+        codes.atc_names = [n for _, n in sorted(classes)]
+    found = _json(get, f"{EVS}/concept/ncit/search?term={q}&type=match&pageSize=1").get("concepts", [])
+    if found:
+        codes.ncit = found[0]["code"]
+    return codes
+
+
+def load_drug_codes(path: Path = DRUG_CODES_PATH) -> dict[str, DrugCodes]:
+    if not path.exists():
+        return {}
+    return {k: DrugCodes.model_validate(v) for k, v in json.loads(path.read_text()).items()}
+
+
+def update_drug_codes(names: list[str], path: Path = DRUG_CODES_PATH, get: Get = urllib_get) -> list[str]:
+    """Resolve names not yet cached; returns the ones that resolved nowhere."""
+    cache = load_drug_codes(path)
+    for name in sorted({n.strip().lower() for n in names if n.strip()}):
+        if name not in cache:
+            cache[name] = resolve(name, get)
+    path.write_text(json.dumps({k: v.model_dump() for k, v in sorted(cache.items())}, indent=1) + "\n")
+    return [k for k, v in cache.items() if not (v.rxcui or v.ncit)]
