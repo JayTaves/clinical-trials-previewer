@@ -26,30 +26,28 @@ export function PhaseTrack({ phase }: { phase: PhaseInfo }) {
     );
   }
   const active = new Set<string>(phase.phases);
-  const width = 300;
-  const gap = width / PHASE_STEPS.length;
+  const size = 40;
+  const gap = 8;
+  const width = PHASE_STEPS.length * size + (PHASE_STEPS.length - 1) * gap;
   return (
     <figure className="phase-track">
-      <svg viewBox={`0 0 ${width} 56`} role="img" aria-label={`${phase.label} of 4`} className="phase-svg">
-        <line x1={gap / 2} x2={width - gap / 2} y1={18} y2={18} className="track-line" />
+      <svg viewBox={`0 0 ${width} ${size + 18}`} role="img" aria-label={`${phase.label} of 4`} className="phase-svg">
         {PHASE_STEPS.map((step, i) => {
           const on = active.has(step.key);
+          const x = i * (size + gap);
           return (
-            <g key={step.key} className={on ? "step on" : "step"} data-step={step.key}>
-              <circle cx={gap / 2 + i * gap} cy={18} r={on ? 11 : 7} />
-              <text x={gap / 2 + i * gap} y={48} textAnchor="middle">
-                {step.short}
+            <g key={step.key} data-step={step.key} data-filled={on ? "true" : "false"} className={on ? "step on" : "step"}>
+              <rect className="phase-square" x={x + 1} y={1} width={size - 2} height={size - 2} rx={4} />
+              <text x={x + size / 2} y={size / 2 + 5} textAnchor="middle" className="phase-square-text">
+                {step.short === "Early 1" ? "E1" : step.short}
               </text>
             </g>
           );
         })}
       </svg>
-      <figcaption>
-        {PHASE_STEPS.filter((s) => active.has(s.key)).map((s) => (
-          <p key={s.key} className="small">
-            <strong>{s.key === "EARLY_PHASE1" ? "Early Phase 1" : `Phase ${s.short}`}:</strong> {s.help}
-          </p>
-        ))}
+      <figcaption className="small">
+        {phase.label}
+        {active.has("EARLY_PHASE1") ? " (E1 = Early Phase 1)" : ""}
       </figcaption>
     </figure>
   );

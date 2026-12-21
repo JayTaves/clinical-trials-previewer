@@ -11,50 +11,104 @@ import { condition, Eligibility } from "./Eligibility";
 import { Footer } from "./Footer";
 import { PhaseTrack } from "./PhaseTrack";
 import { RelatedPopover } from "./RelatedPopover";
-import { SizeBadge } from "./SizeBadge";
+import { SizeBuckets } from "./SizeBuckets";
 import { StatusTimeline } from "./StatusTimeline";
 
 const withRouter = (ui: React.ReactElement) => render(<MemoryRouter>{ui}</MemoryRouter>);
 
 describe("PhaseTrack", () => {
-  it("highlights both steps of a combined Phase 1/2 study", () => {
+  const filled = (c: HTMLElement) => [...c.querySelectorAll('[data-filled="true"]')].map((g) => g.getAttribute("data-step"));
+
+  it("fills both squares for Phase 1/2", () => {
     const { container } = render(<PhaseTrack phase={rawFixture("NCT06590857").phase} />);
     expect(screen.getByRole("img", { name: "Phase 1/2 of 4" })).toBeInTheDocument();
-    const on = [...container.querySelectorAll(".step.on")].map((g) => g.getAttribute("data-step"));
-    expect(on).toEqual(["PHASE1", "PHASE2"]);
+    expect(filled(container)).toEqual(["PHASE1", "PHASE2"]);
+    expect(container.querySelectorAll("rect.phase-square")).toHaveLength(5);
   });
 
-  it('shows "Not phased" with an explanation for NA', () => {
-    render(<PhaseTrack phase={rawFixture("NCT07853703").phase} />);
+  it("fills only Early 1 for EARLY_PHASE1", () => {
+    const phase = { phases: ["EARLY_PHASE1"], label: "Early Phase 1", rank: 0, missing: null };
+    const { container } = render(<PhaseTrack phase={phase} />);
+    expect(filled(container)).toEqual(["EARLY_PHASE1"]);
+  });
+
+  it('shows "Not phased" with no squares for NA', () => {
+    const { container } = render(<PhaseTrack phase={rawFixture("NCT07853703").phase} />);
     expect(screen.getByText("Not phased")).toBeInTheDocument();
-    expect(screen.queryByRole("img")).not.toBeInTheDocument();
+    expect(container.querySelectorAll("rect.phase-square")).toHaveLength(0);
   });
 });
 
 describe("StatusTimeline", () => {
   const today = new Date(Date.UTC(2026, 11, 21));
+  const study = (dates: Record<string, { value: string; type: "ACTUAL" | "ESTIMATED"; precision: "day" | "month" } | null>) => {
+    const s = rawFixture("NCT07760649");
+    return { ...s, status: { ...s.status, overall: "RECRUITING" }, dates: { ...s.dates, start: null, primary_completion: null, completion: null, ...dates } };
+  };
+  const items = (c: HTMLElement) => [...c.querySelectorAll("ol.vtimeline > li")].map((li) => li.querySelector(".vt-label")?.textContent);
+
+  it("places Today between past and future points", () => {
+    const s = study({ start: { value: "2024-01", type: "ACTUAL", precision: "month" }, completion: { value: "2027-06", type: "ESTIMATED", precision: "month" } });
+    const { container } = render(<StatusTimeline study={s} today={today} />);
+    expect(items(container)).toEqual(["Started", "Today", "Study completion"]);
+  });
+
+  it("treats month precision as the 1st and puts same-day dates before Today", () => {
+    const s = study({
+      start: { value: "2026-12", type: "ACTUAL", precision: "month" },
+      primary_completion: { value: "2026-12-21", type: "ESTIMATED", precision: "day" },
+      completion: { value: "2026-12-22", type: "ESTIMATED", precision: "day" },
+    });
+    const { container } = render(<StatusTimeline study={s} today={today} />);
+    expect(items(container)).toEqual(["Started", "Primary completion", "Today", "Study completion"]);
+  });
+
+  it("shows no Today marker without dates", () => {
+    const { container } = render(<StatusTimeline study={study({})} today={today} />);
+    expect(container.querySelector(".timeline-today")).toBeNull();
+    expect(screen.getByText("No dates are registered for this study.")).toBeInTheDocument();
+  });
 
   it("dashes estimated segments and says so in text", () => {
-    const study = rawFixture("NCT07760649"); // future start, estimated dates
-    const { container } = render(<StatusTimeline study={study} today={today} />);
-    expect(container.querySelector(".segment.estimated")).not.toBeNull();
+    const { container } = render(<StatusTimeline study={rawFixture("NCT07760649")} today={today} />);
+    expect(container.querySelector(".vt-point.estimated")).not.toBeNull();
     expect(screen.getAllByText("(estimated)").length).toBeGreaterThan(0);
     expect(screen.getByText("Starts")).toBeInTheDocument();
   });
 
   it("shows a stopped marker and the reason for a terminated study", () => {
-    const study = rawFixture("NCT06421636");
-    const { container } = render(<StatusTimeline study={study} today={today} />);
-    expect(container.querySelector(".marker.stopped")).not.toBeNull();
+    const { container } = render(<StatusTimeline study={rawFixture("NCT06421636")} today={today} />);
+    expect(container.querySelector(".vt-point.stopped")).not.toBeNull();
     expect(screen.getByText(/Sponsor Decision/)).toBeInTheDocument();
   });
 });
 
-describe("SizeBadge", () => {
-  it("shows the bucket label and whether the count is actual or estimated", () => {
-    render(<SizeBadge enrollment={{ count: 120, type: "ESTIMATED", missing: null }} bucket="Large (60–166)" />);
-    expect(screen.getByText("Large (60–166)")).toBeInTheDocument();
-    expect(screen.getByText(/Estimated/)).toBeInTheDocument();
+describe("SizeBuckets", () => {
+  const buckets = [
+    { label: "Small (0–28)", min: 0, max: 28, count: 303 },
+    { label: "Medium (29–59)", min: 29, max: 59, count: 288 },
+    { label: "Large (60–166)", min: 60, max: 166, count: 293 },
+    { label: "Very large (167+)", min: 167, max: null, count: 293 },
+  ];
+
+  it('highlights the study\'s bucket with "This study"', () => {
+    render(<SizeBuckets enrollment={{ count: 40, type: "ACTUAL", missing: null }} bucket="Medium (29–59)" buckets={buckets} />);
+    const current = screen.getAllByRole("listitem").filter((li) => li.getAttribute("aria-current") === "true");
+    expect(current).toHaveLength(1);
+    expect(current[0]).toHaveTextContent("Medium (29–59)");
+    expect(current[0]).toHaveTextContent("This study");
+    expect(screen.getByText(/40 participants/)).toBeInTheDocument();
+  });
+
+  it("shows 1 to 4 meeples", () => {
+    render(<SizeBuckets enrollment={{ count: 40, type: "ACTUAL", missing: null }} bucket="Medium (29–59)" buckets={buckets} />);
+    expect(screen.getAllByRole("listitem").map((li) => li.querySelectorAll("svg.meeple").length)).toEqual([1, 2, 3, 4]);
+  });
+
+  it('with no enrollment shows "Size not stated" and no highlight', () => {
+    render(<SizeBuckets enrollment={{ count: null, type: null, missing: "not_reported" }} bucket={null} buckets={buckets} />);
+    expect(screen.getByText("Size not stated")).toBeInTheDocument();
+    expect(screen.getAllByRole("listitem").some((li) => li.getAttribute("aria-current") === "true")).toBe(false);
   });
 });
 

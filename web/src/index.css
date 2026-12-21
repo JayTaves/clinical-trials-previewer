@@ -137,31 +137,41 @@ details > summary { cursor: pointer; color: var(--accent); font-size: 0.9rem; }
 .kv.taxonomy dt { color: var(--text); font-weight: 600; }
 
 .phase-track { margin: 0; }
-.phase-svg { width: 100%; max-width: 20rem; height: auto; }
-.track-line { stroke: var(--line); stroke-width: 3; }
-.step circle { fill: var(--surface); stroke: var(--muted); stroke-width: 2; }
-.step.on circle { fill: var(--accent); stroke: var(--accent); }
-.step text { font-size: 12px; fill: var(--muted); }
-.step.on text { fill: var(--text); font-weight: 700; }
-.phase-none-label { font-weight: 600; }
-
+.phase-svg { width: 100%; max-width: 15rem; height: auto; }
+.phase-square { fill: var(--surface); stroke: var(--muted); stroke-width: 2; }
+.step.on .phase-square { fill: var(--accent); stroke: var(--accent); }
+.phase-square-text { font-size: 14px; fill: var(--muted); }
+.step.on .phase-square-text { fill: #fff; font-weight: 700; }
 .timeline { margin: 0; }
-.timeline-svg { width: 100%; max-width: 20rem; height: auto; }
-.segment { stroke: var(--accent); stroke-width: 3; }
-.segment.estimated { stroke-dasharray: 5 4; opacity: 0.8; }
-.marker { fill: var(--accent); }
-.marker.estimated { fill: var(--surface); stroke: var(--accent); stroke-width: 2; }
-.marker.stopped { fill: var(--stop); stroke: var(--stop); }
-.today { stroke: var(--muted); stroke-width: 1.5; }
-.timeline-list { display: grid; grid-template-columns: max-content 1fr; gap: 0.1rem 0.75rem; margin: 0.25rem 0; font-size: 0.875rem; }
-.timeline-list > div { display: contents; }
-.timeline-list dt { color: var(--muted); }
-.timeline-list dd { margin: 0; }
-.estimated-note { color: var(--muted); }
+/* Vertical timeline: a line down the left, a dot per date; dashed where the date ahead is estimated */
+.vtimeline { list-style: none; margin: 0.25rem 0; padding: 0; font-size: 0.875rem; }
+.vtimeline > li { position: relative; padding: 0 0 0.6rem 1.25rem; border-left: 2px solid var(--accent); margin-left: 0.4rem; }
+.vtimeline > li:last-child { border-left-color: transparent; padding-bottom: 0; }
+.vtimeline > li.estimated { border-left-style: dashed; }
+.vtimeline > li::before {
+  content: ""; position: absolute; left: -0.45rem; top: 0.2rem; width: 0.7rem; height: 0.7rem; border-radius: 50%;
+  background: var(--accent); border: 2px solid var(--accent); box-sizing: border-box;
+}
+.vtimeline > li.estimated::before { background: var(--surface); }
+.vtimeline > li.stopped::before { border-radius: 2px; background: var(--stop); border-color: var(--stop); }
+.vt-label { display: block; color: var(--muted); }
+.vt-date { font-weight: 600; }
+.vtimeline > li.timeline-today { border-left-style: dotted; border-left-color: var(--muted); }
+.vtimeline > li.timeline-today::before { width: 1.1rem; height: 2px; border-radius: 0; left: -0.6rem; top: 0.55rem; border: 0; background: var(--text); }
+.timeline-today .vt-label { color: var(--text); font-weight: 700; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.04em; }
+.timeline-today .vt-date { font-weight: 400; color: var(--muted); }
+.estimated-note { color: var(--muted); font-weight: 400; }
 .stopped-note { color: var(--stop); font-size: 0.875rem; }
 
 .size-count { font-size: 1.1rem; font-weight: 600; }
 .size-kind { font-weight: 400; color: var(--muted); font-size: 0.9rem; }
+.size-buckets { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.3rem; margin: 0.5rem 0 0; padding: 0; }
+.size-bucket { display: grid; justify-items: center; align-content: start; gap: 0.15rem; padding: 0.35rem 0.15rem; border-radius: var(--radius); border: 1px solid transparent; font-size: 0.72rem; text-align: center; color: var(--muted); }
+.size-bucket.here { border-color: var(--accent); background: var(--accent-soft); color: var(--text); font-weight: 700; }
+.meeples { display: flex; flex-wrap: wrap; justify-content: center; min-height: 18px; }
+.meeple { fill: none; stroke: currentColor; stroke-width: 1.5; }
+.meeple.filled { fill: var(--accent); stroke: var(--accent); }
+.size-here { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--accent); }
 
 .interventions { list-style: none; padding: 0; display: grid; gap: 0.3rem; }
 .criteria { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }

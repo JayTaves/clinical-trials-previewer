@@ -5,7 +5,7 @@ import type { EnrollmentBucket, ProcessedStudy } from "../data/types";
 import { humanize, plural } from "../lib/format";
 import { HelpTip } from "./HelpTip";
 import { PHASE_STEPS, PhaseTrack } from "./PhaseTrack";
-import { SizeBadge } from "./SizeBadge";
+import { SizeBuckets } from "./SizeBuckets";
 import { StatusTimeline } from "./StatusTimeline";
 
 function Item({ title, help, children }: { title: string; help?: ReactNode; children: ReactNode }) {
@@ -56,7 +56,7 @@ export function StudySidebar({ processed, buckets, today }: { processed: Process
           </p>
         }
       >
-        <SizeBadge enrollment={study.enrollment} bucket={processed.enrollment_bucket} />
+        <SizeBuckets enrollment={study.enrollment} bucket={processed.enrollment_bucket} buckets={buckets} />
       </Item>
       <Item title="Who runs it" help={<p>The lead sponsor is responsible for the study. Collaborators help fund or run it.</p>}>
         {sponsor && key && processed.sponsor_study_count > 0 ? (
