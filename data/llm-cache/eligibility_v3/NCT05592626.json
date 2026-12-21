@@ -1,18 +1,17 @@
 {
-  "cost_usd": 0.194957,
+  "cost_usd": 0.123799,
   "errors": [],
   "flags": [
-    "fit issue: no_good_fit: Hepatic metastases unless adequately treated ... and stable ",
-    "fit issue: no_good_fit: Exceptions may be made for patients who have had allergic re",
-    "fit issue: missing_info: NSCLC (recurrent or Primary Stage 4)"
+    "fit issue: no_good_fit: Participants with ≤ Grade 2 neuropathy or ≤ Grade 2 alopecia",
+    "fit issue: missing_info: CRC with pMMR/MSS (without TMB-H requirement)"
   ],
-  "input_hash": "3b618f291f6be8566a2e1ca29a2d65711bd1ba257e7f4ed108255990a6d474d9",
+  "input_hash": "a56bb41f813c98a34c455da051532b64844d099cb11d65b136463489e3a68b13",
   "output": {
     "criteria": [
       {
         "any_of_group": null,
         "applies_to": "all",
-        "concept": "histologically confirmed solid tumor",
+        "concept": "solid tumor",
         "drugs": [],
         "effect": "required",
         "line": 0,
@@ -102,7 +101,7 @@
       {
         "any_of_group": 5,
         "applies_to": "all",
-        "concept": "intolerable toxicity from standard curative therapy",
+        "concept": "intolerable toxicity of standard curative therapy",
         "drugs": [],
         "effect": "required",
         "line": 0,
@@ -192,7 +191,7 @@
       {
         "any_of_group": 1,
         "applies_to": "other",
-        "concept": "immunogenic solid tumor with sponsor approval",
+        "concept": "immunogenic solid tumor",
         "drugs": [],
         "effect": "required",
         "line": 5,
@@ -205,69 +204,9 @@
         "value": null
       },
       {
-        "any_of_group": 2,
-        "applies_to": "other",
-        "concept": "TMB-H tumor",
-        "drugs": [],
-        "effect": "required",
-        "line": 7,
-        "operator": null,
-        "qualifiers": [],
-        "section": "inclusion",
-        "time_window": null,
-        "type": "condition",
-        "unit": null,
-        "value": null
-      },
-      {
-        "any_of_group": 2,
-        "applies_to": "other",
-        "concept": "MSI-H/dMMR tumor",
-        "drugs": [],
-        "effect": "required",
-        "line": 8,
-        "operator": null,
-        "qualifiers": [],
-        "section": "inclusion",
-        "time_window": null,
-        "type": "condition",
-        "unit": null,
-        "value": null
-      },
-      {
-        "any_of_group": 2,
-        "applies_to": "other",
-        "concept": "colorectal cancer",
-        "drugs": [],
-        "effect": "required",
-        "line": 9,
-        "operator": null,
-        "qualifiers": [],
-        "section": "inclusion",
-        "time_window": null,
-        "type": "condition",
-        "unit": null,
-        "value": null
-      },
-      {
-        "any_of_group": null,
+        "any_of_group": 4,
         "applies_to": "other",
         "concept": "non-small cell lung cancer",
-        "drugs": [],
-        "effect": "required",
-        "line": 10,
-        "operator": null,
-        "qualifiers": [],
-        "section": "inclusion",
-        "time_window": null,
-        "type": "condition",
-        "unit": null,
-        "value": null
-      },
-      {
-        "any_of_group": 6,
-        "applies_to": "other",
-        "concept": "recurrent disease",
         "drugs": [],
         "effect": "required",
         "line": 10,
@@ -277,14 +216,14 @@
         ],
         "section": "inclusion",
         "time_window": null,
-        "type": "disease_stage",
+        "type": "condition",
         "unit": null,
         "value": null
       },
       {
-        "any_of_group": 6,
+        "any_of_group": 4,
         "applies_to": "other",
-        "concept": "primary stage 4 disease",
+        "concept": "primary stage 4 non-small cell lung cancer",
         "drugs": [],
         "effect": "required",
         "line": 10,
@@ -297,8 +236,8 @@
         "value": null
       },
       {
-        "any_of_group": 2,
-        "applies_to": "other",
+        "any_of_group": null,
+        "applies_to": "all",
         "concept": "pMMR/MSS colorectal cancer",
         "drugs": [],
         "effect": "required",
@@ -314,29 +253,13 @@
       {
         "any_of_group": null,
         "applies_to": "people_with_brain_metastases",
-        "concept": "CNS metastases",
-        "drugs": [],
-        "effect": "required",
-        "line": 13,
-        "operator": null,
-        "qualifiers": [
-          "treated"
-        ],
-        "section": "inclusion",
-        "time_window": null,
-        "type": "comorbidity",
-        "unit": null,
-        "value": null
-      },
-      {
-        "any_of_group": null,
-        "applies_to": "people_with_brain_metastases",
-        "concept": "asymptomatic CNS metastases duration",
+        "concept": "CNS metastases treated and asymptomatic",
         "drugs": [],
         "effect": "required",
         "line": 13,
         "operator": ">=",
         "qualifiers": [
+          "treated",
           "asymptomatic"
         ],
         "section": "inclusion",
@@ -348,8 +271,10 @@
       {
         "any_of_group": null,
         "applies_to": "people_with_brain_metastases",
-        "concept": "treatment for CNS disease",
-        "drugs": [],
+        "concept": "concurrent treatment for CNS disease",
+        "drugs": [
+          "prednisone"
+        ],
         "effect": "excluded",
         "line": 14,
         "operator": null,
@@ -359,23 +284,6 @@
         "type": "concurrent_medication",
         "unit": null,
         "value": null
-      },
-      {
-        "any_of_group": null,
-        "applies_to": "people_with_brain_metastases",
-        "concept": "corticosteroids prednisone equivalent",
-        "drugs": [
-          "prednisone"
-        ],
-        "effect": "excluded",
-        "line": 14,
-        "operator": ">",
-        "qualifiers": [],
-        "section": "inclusion",
-        "time_window": null,
-        "type": "concurrent_medication",
-        "unit": "mg",
-        "value": 10.0
       },
       {
         "any_of_group": null,
@@ -395,7 +303,7 @@
       {
         "any_of_group": null,
         "applies_to": "all",
-        "concept": "spinal cord compression",
+        "concept": "cord compression",
         "drugs": [],
         "effect": "excluded",
         "line": 15,
@@ -410,15 +318,15 @@
       {
         "any_of_group": null,
         "applies_to": "prior_treated_patients",
-        "concept": "checkpoint inhibitor immune-related toxicity",
+        "concept": "resolution of checkpoint inhibitor immune-related toxicity",
         "drugs": [],
-        "effect": "excluded",
+        "effect": "required",
         "line": 16,
-        "operator": ">",
+        "operator": "<=",
         "qualifiers": [],
         "section": "inclusion",
         "time_window": null,
-        "type": "comorbidity",
+        "type": "prior_therapy",
         "unit": "grade",
         "value": 1.0
       },
@@ -440,7 +348,7 @@
       {
         "any_of_group": null,
         "applies_to": "prior_treated_patients",
-        "concept": "sponsor approval for prior grade 3-4 CPI-related serious toxicity",
+        "concept": "Sponsor approval for prior grade 3-4 CPI-related severe toxicity",
         "drugs": [],
         "effect": "required",
         "line": 18,
@@ -530,7 +438,7 @@
       {
         "any_of_group": null,
         "applies_to": "all",
-        "concept": "prednisone equivalent dose",
+        "concept": "systemic corticosteroids",
         "drugs": [
           "prednisone"
         ],
@@ -595,7 +503,7 @@
       {
         "any_of_group": null,
         "applies_to": "all",
-        "concept": "small molecule inhibitors",
+        "concept": "small molecule inhibitor",
         "drugs": [],
         "effect": "excluded",
         "line": 31,
@@ -616,7 +524,7 @@
       {
         "any_of_group": null,
         "applies_to": "all",
-        "concept": "radiation",
+        "concept": "radiation therapy",
         "drugs": [],
         "effect": "excluded",
         "line": 31,
@@ -658,7 +566,7 @@
       {
         "any_of_group": null,
         "applies_to": "all",
-        "concept": "unresolved adverse events from prior therapy",
+        "concept": "unresolved adverse events from prior agent",
         "drugs": [],
         "effect": "excluded",
         "line": 31,
@@ -673,7 +581,7 @@
       {
         "any_of_group": null,
         "applies_to": "all",
-        "concept": "monoclonal antibodies",
+        "concept": "monoclonal antibody",
         "drugs": [],
         "effect": "excluded",
         "line": 32,
@@ -694,7 +602,7 @@
       {
         "any_of_group": null,
         "applies_to": "all",
-        "concept": "antibody-drug conjugates",
+        "concept": "antibody-drug conjugate",
         "drugs": [],
         "effect": "excluded",
         "line": 32,
@@ -715,7 +623,7 @@
       {
         "any_of_group": null,
         "applies_to": "all",
-        "concept": "radioimmunoconjugates",
+        "concept": "radioimmunoconjugate",
         "drugs": [],
         "effect": "excluded",
         "line": 32,
@@ -732,6 +640,21 @@
         "type": "washout",
         "unit": null,
         "value": null
+      },
+      {
+        "any_of_group": null,
+        "applies_to": "all",
+        "concept": "unresolved adverse events from prior agent",
+        "drugs": [],
+        "effect": "excluded",
+        "line": 32,
+        "operator": ">",
+        "qualifiers": [],
+        "section": "exclusion",
+        "time_window": null,
+        "type": "comorbidity",
+        "unit": "grade",
+        "value": 1.0
       },
       {
         "any_of_group": null,
@@ -848,7 +771,7 @@
       {
         "any_of_group": null,
         "applies_to": "all",
-        "concept": "HIV infection",
+        "concept": "HIV",
         "drugs": [],
         "effect": "excluded",
         "line": 36,
@@ -912,7 +835,7 @@
         "time_window": {
           "amount": 1.0,
           "anchor": "not_stated",
-          "relation": "within",
+          "relation": "at_least",
           "text": "not in remission for ≥ 1 year",
           "unit": "years"
         },
@@ -922,7 +845,7 @@
       },
       {
         "any_of_group": null,
-        "applies_to": "women",
+        "applies_to": "all",
         "concept": "pregnancy",
         "drugs": [],
         "effect": "excluded",
@@ -937,22 +860,7 @@
       },
       {
         "any_of_group": null,
-        "applies_to": "women",
-        "concept": "likely to become pregnant",
-        "drugs": [],
-        "effect": "excluded",
-        "line": 38,
-        "operator": null,
-        "qualifiers": [],
-        "section": "exclusion",
-        "time_window": null,
-        "type": "pregnancy",
-        "unit": null,
-        "value": null
-      },
-      {
-        "any_of_group": null,
-        "applies_to": "women",
+        "applies_to": "all",
         "concept": "lactation",
         "drugs": [],
         "effect": "excluded",
@@ -985,7 +893,7 @@
       {
         "any_of_group": null,
         "applies_to": "all",
-        "concept": "bulky disease lesion size",
+        "concept": "bulky lesion",
         "drugs": [],
         "effect": "excluded",
         "line": 40,
@@ -1001,18 +909,13 @@
     "fit_issues": [
       {
         "issue": "no_good_fit",
-        "item": "Hepatic metastases unless adequately treated ... and stable for 3 months",
-        "note": "Exception requiring treatment and 3-month stability cannot be fully represented."
-      },
-      {
-        "issue": "no_good_fit",
-        "item": "Exceptions may be made for patients who have had allergic reaction to iodinated contrast media. Steroids for topical, ophthalmic, inhaled, or nasal administration are allowed.",
-        "note": "Exceptions to the steroid exclusion cannot be expressed in the fields."
+        "item": "Participants with ≤ Grade 2 neuropathy or ≤ Grade 2 alopecia are an exception to this criterion",
+        "note": "Exceptions to an adverse-event exclusion cannot be expressed in the fields."
       },
       {
         "issue": "missing_info",
-        "item": "NSCLC (recurrent or Primary Stage 4)",
-        "note": "This line is one tumor-type option under parent line 6, whose other alternatives are not shown, so the cross-line alternative grouping can't be expressed here."
+        "item": "CRC with pMMR/MSS (without TMB-H requirement)",
+        "note": "This line is one option in a list of tumor types under line 6, but the other options are not shown here, so the any-of grouping cannot be expressed."
       }
     ],
     "non_criteria": [
@@ -1023,6 +926,18 @@
       {
         "kind": "heading",
         "line": 6
+      },
+      {
+        "kind": "note",
+        "line": 7
+      },
+      {
+        "kind": "note",
+        "line": 8
+      },
+      {
+        "kind": "note",
+        "line": 9
       },
       {
         "kind": "note",
@@ -1062,11 +977,16 @@
       }
     ]
   },
+  "output_chars": [
+    7717,
+    3852,
+    397
+  ],
   "provenance": {
-    "generated_at": "2026-12-21T22:44:09+00:00",
-    "input_hash": "3b618f291f6be8566a2e1ca29a2d65711bd1ba257e7f4ed108255990a6d474d9",
+    "generated_at": "2026-12-21T23:08:38+00:00",
+    "input_hash": "a56bb41f813c98a34c455da051532b64844d099cb11d65b136463489e3a68b13",
     "model": "claude-opus-5-5",
-    "prompt_version": "eligibility_v3",
+    "prompt_version": "eligibility_v3+checks2",
     "validation_status": "flagged"
   },
   "repair_errors": [
@@ -1074,18 +994,19 @@
       "concept 'unresectable, locally advanced, or metastatic disease' (line 0) joins several things; make one criterion per thing",
       "concept 'standard curative therapy unavailable, ineffective or intolerable' (line 0) joins several things; make one criterion per thing",
       "concept 'prior regimens for advanced or metastatic disease' (line 0) joins several things; make one criterion per thing",
-      "concept 'non-small cell lung cancer recurrent or stage 4' (line 10) joins several things; make one criterion per thing",
-      "concept 'prednisone or equivalent' (line 29) joins several things; make one criterion per thing"
+      "concept 'non-small cell lung cancer recurrent or primary stage 4' (line 10) joins several things; make one criterion per thing",
+      "concept 'cytotoxic chemotherapy, small molecule inhibitors, radiation or interventional radiology' (line 31) joins several things; make one criterion per thing",
+      "concept 'monoclonal antibodies, ADCs or radioimmunoconjugates' (line 32) joins several things; make one criterion per thing"
     ],
     [
-      "any_of_group 4 has only one criterion; alternatives need at least two"
+      "any_of_group 2 has only one criterion; alternatives need at least two"
     ]
   ],
   "repairs": 2,
   "usage": {
     "cache_creation_input_tokens": 0,
-    "cache_read_input_tokens": 14187,
-    "input_tokens": 5285,
-    "output_tokens": 8549
+    "cache_read_input_tokens": 14316,
+    "input_tokens": 5424,
+    "output_tokens": 4962
   }
 }

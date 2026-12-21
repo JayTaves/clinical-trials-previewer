@@ -13,7 +13,7 @@ from pipeline.enrich import CACHE_DIR, SAMPLE_FILE, read_sample_ids
 
 TASKS = ("summary", "judge", "eligibility", "tagging")
 STATUSES = ("passed", "flagged", "failed", "refused")
-ESTIMATE_PER_STUDY = 0.111  # Opus 5.5 list prices, four calls (see the cost estimate)
+ESTIMATE_PER_STUDY = 0.132  # measured on the cost test: Opus summary + eligibility, Sonnet tagging + judge, list prices
 
 
 def load_results(ids: list[str], cache_dir: Path = CACHE_DIR) -> dict[str, dict[str, dict]]:
@@ -24,6 +24,10 @@ def load_results(ids: list[str], cache_dir: Path = CACHE_DIR) -> dict[str, dict[
             path = cache_dir / task / f"{nct}.json"
             if path.exists():
                 out[task][nct] = json.loads(path.read_text())
+    for nct in ids:  # eligibility v3 (what enrich runs now) replaces v1 where a study has it
+        path = cache_dir / "eligibility_v3" / f"{nct}.json"
+        if path.exists():
+            out["eligibility"][nct] = json.loads(path.read_text())
     return out
 
 
@@ -56,11 +60,13 @@ def render_review(results: dict[str, dict[str, dict]], ids: list[str]) -> str:
         lines += ["Missing results:", "", *[f"- {m}" for m in missing], ""]
 
     total = sum(r.get("cost_usd", 0) for task in TASKS for r in results[task].values())
-    lines += ["## Cost", "", "| Task | Cost | Input tokens | Output tokens |", "|---|---|---|---|"]
+    lines += ["## Cost", "", "| Task | Cost | Input tokens | Cached input tokens | Output tokens |", "|---|---|---|---|---|"]
     for task in TASKS:
         recs = list(results[task].values())
         lines.append(f"| {task} | ${sum(r.get('cost_usd', 0) for r in recs):.4f} | "
-                     f"{sum(r['usage']['input_tokens'] for r in recs):,} | {sum(r['usage']['output_tokens'] for r in recs):,} |")
+                     f"{sum(r['usage']['input_tokens'] for r in recs):,} | "
+                     f"{sum(r['usage'].get('cache_read_input_tokens', 0) + r['usage'].get('cache_creation_input_tokens', 0) for r in recs):,} | "
+                     f"{sum(r['usage']['output_tokens'] for r in recs):,} |")
     per_study = total / len(ids) if ids else 0
     lines += ["", f"Total ${total:.4f} for {len(ids)} studies: ${per_study:.4f} per study, "
               f"against an estimate of ${ESTIMATE_PER_STUDY:.3f} ({per_study / ESTIMATE_PER_STUDY:.1f}x).", ""]

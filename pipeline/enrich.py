@@ -20,8 +20,8 @@ SAMPLE_FILE = Path("pipeline/config/enrich_sample.txt")
 STUDIES_DIR = Path("data/raw/ctgov/studies")
 CACHE_DIR = Path("data/llm-cache")
 # Expected output tokens per call, including ~300 thinking (see the cost estimate).
-# Eligibility is per study from Run 1 (~5,000 tokens with quotes); v3 drops the quotes, about a quarter of it.
-EXPECTED_OUTPUT = {"summary": 450, "judge": 500, "eligibility": 3800, "tagging": 700}
+# Output tokens per call, measured on the cost test (eligibility includes its line-only repairs).
+EXPECTED_OUTPUT = {"summary": 130, "judge": 210, "eligibility": 3950, "tagging": 680}
 
 
 # Tagging and the judge give the same answers on Sonnet 5.6 (24 of 27 tags agreed on the cost test) at half the
@@ -63,16 +63,18 @@ def input_chars(study: Study) -> dict[str, int]:
     }
 
 
-def estimate(chars_per_study: list[dict[str, int]], model: str) -> dict[str, float]:
-    """Rough token and cost estimate: ~4 characters per input token, fixed expected output per call."""
-    price_in, price_out = PRICES.get(model, PRICES[DEFAULT_MODEL])
-    tokens_in = sum(c // 4 for chars in chars_per_study for c in chars.values())
-    tokens_out = sum(EXPECTED_OUTPUT[t] for chars in chars_per_study for t in chars)
-    return {
-        "input_tokens": tokens_in,
-        "output_tokens": tokens_out,
-        "cost_usd": (tokens_in * price_in + tokens_out * price_out) / 1_000_000,
-    }
+def estimate(chars_per_study: list[dict[str, int]], model: str, task_models: dict[str, str] | None = None) -> dict[str, float]:
+    """Rough token and cost estimate: ~4 characters per input token, measured output per call, each task priced on
+    its own model. Ignores prompt caching, so it runs high on input (caching cut the cost test by about a fifth)."""
+    tokens_in = tokens_out = 0
+    dollars = 0.0
+    for chars in chars_per_study:
+        for task, c in chars.items():
+            price_in, price_out = PRICES.get((task_models or {}).get(task, model), PRICES[DEFAULT_MODEL])
+            tokens_in += c // 4
+            tokens_out += EXPECTED_OUTPUT[task]
+            dollars += (c // 4 * price_in + EXPECTED_OUTPUT[task] * price_out) / 1_000_000
+    return {"input_tokens": tokens_in, "output_tokens": tokens_out, "cost_usd": dollars}
 
 
 def run_enrich(ids: list[str], runner: LlmRunner, max_cost: float = 10.0, workers: int = 4) -> list[TaskResult]:
@@ -130,9 +132,10 @@ def configure(parser: argparse.ArgumentParser) -> None:
 def run(args: argparse.Namespace) -> int:
     ids = read_sample_ids(args.ids)
     if args.dry_run:
-        est = estimate([input_chars(load_study(nct)) for nct in ids], args.model or DEFAULT_MODEL)
-        print(f"{len(ids)} studies x 4 calls on {args.model or DEFAULT_MODEL}: ~{est['input_tokens']:,} input + "
-              f"~{est['output_tokens']:,} output tokens = ~${est['cost_usd']:.2f} (list prices, no repairs)")
+        est = estimate([input_chars(load_study(nct)) for nct in ids], args.model or DEFAULT_MODEL,
+                       None if args.model else TASK_MODELS)
+        print(f"{len(ids)} studies x 4 calls on {args.model or f'{DEFAULT_MODEL} (tagging and judge on Sonnet)'}: ~{est['input_tokens']:,} input + "
+              f"~{est['output_tokens']:,} output tokens = ~${est['cost_usd']:.2f} (list prices, no caching)")
         return 0
     import anthropic
 

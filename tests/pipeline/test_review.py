@@ -50,3 +50,19 @@ def test_estimate_is_positive_and_scales():
     small = estimate([{"summary": 4000, "judge": 4000, "eligibility": 4000, "tagging": 8000}], "claude-opus-5-5")
     big = estimate([{"summary": 4000, "judge": 4000, "eligibility": 4000, "tagging": 8000}] * 2, "claude-opus-5-5")
     assert 0 < small["cost_usd"] < big["cost_usd"]
+
+
+def test_review_prefers_v3_eligibility_and_falls_back_to_v1(tmp_path):
+    _write(tmp_path, "eligibility", "NCT1", cost=0.5)
+    _write(tmp_path, "eligibility", "NCT2", cost=0.5)
+    _write(tmp_path, "eligibility_v3", "NCT2", cost=0.1)
+    results = load_results(["NCT1", "NCT2"], cache_dir=tmp_path)
+    assert results["eligibility"]["NCT1"]["cost_usd"] == 0.5 and results["eligibility"]["NCT2"]["cost_usd"] == 0.1
+
+
+def test_estimate_prices_each_task_on_its_own_model():
+    from pipeline.enrich import TASK_MODELS
+    from pipeline.review import ESTIMATE_PER_STUDY
+    chars = [{"summary": 4000, "judge": 4000, "eligibility": 4000, "tagging": 8000}]
+    assert estimate(chars, "claude-opus-5-5", TASK_MODELS)["cost_usd"] < estimate(chars, "claude-opus-5-5")["cost_usd"]
+    assert ESTIMATE_PER_STUDY == 0.132

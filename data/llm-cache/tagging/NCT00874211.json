@@ -1,19 +1,12 @@
 {
-  "cost_usd": 0.016378,
+  "cost_usd": 0.009716,
   "errors": [],
   "flags": [
-    "1 new tag(s) proposed",
-    "1 fit issue(s) reported"
+    "1 new tag(s) proposed"
   ],
-  "input_hash": "b1bbb0bb789e4f567efc07cc22d7ab7945c86ea3fdbf87958fb69412d470e4cd",
+  "input_hash": "45b81fb3ba3a45fc0c9d1e415707d12faf09ba2772f7ae7ceea66722a4ac4065",
   "output": {
-    "fit_issues": [
-      {
-        "issue": "ambiguous",
-        "item": "procedure: assessment of therapy complications",
-        "note": "The study observes a complication of bone-targeted supportive therapy rather than testing a treatment, so supportive_care applies only loosely."
-      }
-    ],
+    "fit_issues": [],
     "proposals": [
       {
         "evidence_text": "cancer patients with bone metastasis receiving zoledronic acid treatment",
@@ -24,27 +17,30 @@
     ],
     "tags": [
       {
-        "evidence_text": "A Prospective Observational Multicenter Cohort Study",
-        "tag_id": "real_world_registry"
-      },
-      {
-        "evidence_text": "bone metastasis from multiple myeloma, solid tumors, or other malignancy",
-        "tag_id": "multi_tumor"
-      },
-      {
         "evidence_text": "Osteonecrosis of the Jaw in Patients With Cancer Receiving Zoledronic Acid for Bone Metastases",
         "tag_id": "supportive_care"
       },
       {
         "evidence_text": "Zubrod performance status 0-3",
         "tag_id": "poor_performance_status"
+      },
+      {
+        "evidence_text": "bone metastasis from multiple myeloma, solid tumors, or other malignancy",
+        "tag_id": "multi_tumor"
+      },
+      {
+        "evidence_text": "A Prospective Observational Multicenter Cohort Study",
+        "tag_id": "real_world_registry"
       }
     ]
   },
+  "output_chars": [
+    607
+  ],
   "provenance": {
-    "generated_at": "2026-12-21T22:42:57+00:00",
-    "input_hash": "b1bbb0bb789e4f567efc07cc22d7ab7945c86ea3fdbf87958fb69412d470e4cd",
-    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-21T22:59:03+00:00",
+    "input_hash": "45b81fb3ba3a45fc0c9d1e415707d12faf09ba2772f7ae7ceea66722a4ac4065",
+    "model": "claude-sonnet-5-6",
     "prompt_version": "tagging_v1+taxonomy1",
     "validation_status": "flagged"
   },
@@ -52,8 +48,8 @@
   "repairs": 0,
   "usage": {
     "cache_creation_input_tokens": 0,
-    "cache_read_input_tokens": 5272,
+    "cache_read_input_tokens": 5435,
     "input_tokens": 2031,
-    "output_tokens": 360
+    "output_tokens": 511
   }
 }

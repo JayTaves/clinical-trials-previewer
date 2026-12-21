@@ -1,30 +1,22 @@
 {
-  "cost_usd": 0.015398,
+  "cost_usd": 0.008445,
   "errors": [],
-  "flags": [
-    "1 fit issue(s) reported"
-  ],
-  "input_hash": "2702efa32141caaa1b46f10b76c2fd929ae24d35a2a75374088dca2be6e13561",
+  "flags": [],
+  "input_hash": "95d8fbdc277f25a1ee1366397da285a5fae41c704cc69342dc37cebb06fe5da6",
   "output": {
-    "fit_issues": [
-      {
-        "issue": "ambiguous",
-        "item": "Comparison of 3 different dose schedules",
-        "note": "Randomization compares dose schedules of the same combination rather than different treatments, and Part 1 is a safety/dose-selection phase rather than true first-in-human."
-      }
-    ],
+    "fit_issues": [],
     "proposals": [],
     "tags": [
       {
-        "evidence_text": "Extensive-stage Disease Small Cell Lung Cancer",
+        "evidence_text": "extensive-stage disease small cell lung cancer",
         "tag_id": "extensive_stage"
       },
       {
-        "evidence_text": "After Failure of First Line Standard Therapy",
+        "evidence_text": "Radiographically progression following a platinum-based standard prior chemotherapy regimen.",
         "tag_id": "relapsed_refractory"
       },
       {
-        "evidence_text": "Anti-PD-1 Antibody SHR-1210",
+        "evidence_text": "SHR-1210 is a humanized monoclonal antibody against Programmed death 1(PD-1).",
         "tag_id": "checkpoint_inhibitor"
       },
       {
@@ -49,19 +41,22 @@
       }
     ]
   },
+  "output_chars": [
+    818
+  ],
   "provenance": {
-    "generated_at": "2026-12-21T22:42:52+00:00",
-    "input_hash": "2702efa32141caaa1b46f10b76c2fd929ae24d35a2a75374088dca2be6e13561",
-    "model": "claude-opus-5-5",
+    "generated_at": "2026-12-21T22:58:57+00:00",
+    "input_hash": "95d8fbdc277f25a1ee1366397da285a5fae41c704cc69342dc37cebb06fe5da6",
+    "model": "claude-sonnet-5-6",
     "prompt_version": "tagging_v1+taxonomy1",
-    "validation_status": "flagged"
+    "validation_status": "passed"
   },
   "repair_errors": [],
   "repairs": 0,
   "usage": {
     "cache_creation_input_tokens": 0,
-    "cache_read_input_tokens": 5272,
+    "cache_read_input_tokens": 5435,
     "input_tokens": 1321,
-    "output_tokens": 453
+    "output_tokens": 526
   }
 }
