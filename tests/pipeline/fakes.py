@@ -15,7 +15,7 @@ def response(parsed=None, stop_reason="end_turn", input_tokens=1000, output_toke
         usage=SimpleNamespace(input_tokens=input_tokens, output_tokens=output_tokens,
                               cache_creation_input_tokens=cache_creation_input_tokens,
                               cache_read_input_tokens=cache_read_input_tokens),
-        content=[],
+        content=[SimpleNamespace(type="text", text=parsed.model_dump_json())] if parsed is not None else [],
     )
 
 

@@ -18,4 +18,6 @@ Each criterion has:
 - any_of_group: when the criteria offer alternatives and meeting ANY ONE is enough (on one line or across lines, e.g. a list introduced by "one of the following") ("ECOG 0-1 or Karnofsky ≥ 70"; "measurable or evaluable disease"), give those criteria the same small number; else null. Several excluded things joined by "or" are not alternatives: having any of them excludes, so leave any_of_group null.
 - drugs: specific drugs the criterion names, by generic name ("pembrolizumab", not "Keytruda"); empty if it names only a class.
 
+Leave out any field that doesn't apply: omit null values, empty lists, and applies_to when it is "all". A missing field means none.
+
 Never drop a requirement.

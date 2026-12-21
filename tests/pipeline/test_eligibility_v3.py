@@ -93,3 +93,26 @@ def test_build_shows_v3_criteria_with_their_line_text(tmp_path):
     assert e.version == "v2" and e.provenance.prompt_version == "eligibility_v3"
     brain = next(c for c in e.criteria if c.concept == "brain metastases")
     assert brain.source_text == LINES[2].text
+
+
+def test_a_joined_concept_is_flagged_not_failed():
+    from pipeline.tasks.eligibility_v3 import eligibility_v3_flags
+    out = good()
+    out.criteria[2].concept = "ascites or pleural effusion"
+    assert check_eligibility_v3(out, LINES) == []
+    assert any("joins several things" in f and "line 2" in f for f in eligibility_v3_flags(out, study()))
+
+
+def test_only_the_core_fields_are_required_and_the_prompt_says_to_leave_out_the_rest():
+    from pipeline.tasks.eligibility import PROMPTS
+    required = EligibilityV3Out.model_json_schema()["$defs"]["CriterionV3"]["required"]
+    assert sorted(required) == ["concept", "effect", "line", "section", "type"]
+    assert "Leave out any field that doesn't apply" in (PROMPTS / "eligibility_v3.md").read_text()
+
+
+def test_enrich_takes_a_model_and_cache_folder():
+    import argparse
+    from pipeline import enrich
+    parser = argparse.ArgumentParser(); enrich.configure(parser)
+    args = parser.parse_args(["--model", "claude-sonnet-5-6", "--cache-dir", "/tmp/x"])
+    assert args.model == "claude-sonnet-5-6" and str(args.cache_dir) == "/tmp/x"

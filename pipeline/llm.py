@@ -16,7 +16,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Callable
 
-from pydantic import BaseModel
+from pydantic import BaseModel, ValidationError
 
 from pipeline.models import Provenance, ValidationStatus
 
@@ -27,12 +27,15 @@ FALLBACK_BETA = "server-side-fallback-2026-07-01"
 PRICES: dict[str, tuple[float, float]] = {
     "claude-opus-5-5": (4.0, 20.0),
     "claude-sonnet-5-5": (2.0, 10.0),
+    "claude-sonnet-5-6": (2.0, 10.0),
+    "claude-opus-5-6": (4.0, 20.0),
     "claude-haiku-5-5": (0.10, 0.50),
 }
 
 # Prompt caching, as multiples of the input price: a 5-minute cache write, and a cache read.
 CACHE_WRITE = 1.25
-CACHE_READ: dict[str, float] = {"claude-opus-5-5": 0.05, "claude-sonnet-5-5": 0.05, "claude-haiku-5-5": 0.10}
+CACHE_READ: dict[str, float] = {"claude-opus-5-5": 0.05, "claude-opus-5-6": 0.05, "claude-sonnet-5-5": 0.05,
+                                 "claude-sonnet-5-6": 0.05, "claude-haiku-5-5": 0.10}
 
 Check = Callable[[Any], list[str]]
 
@@ -73,6 +76,7 @@ class TaskResult:
     cost_usd: float = 0.0
     cached: bool = False
     repair_errors: list[list[str]] = field(default_factory=list)
+    output_chars: list[int] = field(default_factory=list)  # size of each attempt's raw JSON answer
 
 
 def input_hash(system: str, user: str, prompt_version: str, model: str, schema: type[BaseModel]) -> str:
@@ -109,6 +113,7 @@ class LlmRunner:
         effort: str = "low",
         max_tokens: int = 8000,
         max_repairs: int = 2,
+        default_model: str = DEFAULT_MODEL,
     ) -> None:
         self.client = client
         self.cache_dir = Path(cache_dir)
@@ -116,9 +121,10 @@ class LlmRunner:
         self.effort = effort
         self.max_tokens = max_tokens
         self.max_repairs = max_repairs
+        self.default_model = default_model
 
     def model_for(self, task: str) -> str:
-        return self.models.get(task, DEFAULT_MODEL)
+        return self.models.get(task, self.default_model)
 
     def _cache_path(self, task: str, nct_id: str) -> Path:
         return self.cache_dir / task / f"{nct_id}.json"
@@ -142,6 +148,7 @@ class LlmRunner:
             cost_usd=data.get("cost_usd", 0.0),
             cached=True,
             repair_errors=data.get("repair_errors", []),
+            output_chars=data.get("output_chars", []),
         )
 
     def _save(self, result: TaskResult) -> None:
@@ -158,6 +165,7 @@ class LlmRunner:
                       "cache_creation_input_tokens": result.usage.cache_creation_input_tokens,
                       "cache_read_input_tokens": result.usage.cache_read_input_tokens},
             "repair_errors": result.repair_errors,
+            "output_chars": result.output_chars,
             "cost_usd": round(result.cost_usd, 6),
         }
         path.write_text(json.dumps(data, indent=2, ensure_ascii=False, sort_keys=True) + "\n")
@@ -191,23 +199,32 @@ class LlmRunner:
         attempts = 0
         merge: Callable[[Any], Any] | None = None
         repair_errors: list[list[str]] = []
+        output_chars: list[int] = []
+        served_by = model
         # The system prompt is the same for every study of a task, so it is cached; the study text is not.
         system_blocks = [{"type": "text", "text": system, "cache_control": {"type": "ephemeral"}}]
 
         for attempts in range(self.max_repairs + 1):
             # Streamed: long structured outputs (eligibility) exceed the SDK's non-streaming time limit.
-            with self.client.beta.messages.stream(
-                model=model,
-                max_tokens=max_tokens or self.max_tokens,
-                betas=[FALLBACK_BETA],
-                fallbacks="default",
-                output_config={"effort": self.effort},
-                output_format=schema,
-                system=system_blocks,
-                messages=[{"role": "user", "content": prompt}],
-            ) as stream:
-                response = stream.get_final_message()
+            try:
+                with self.client.beta.messages.stream(
+                    model=model,
+                    max_tokens=max_tokens or self.max_tokens,
+                    betas=[FALLBACK_BETA],
+                    fallbacks="default",
+                    output_config={"effort": self.effort},
+                    output_format=schema,
+                    system=system_blocks,
+                    messages=[{"role": "user", "content": prompt}],
+                ) as stream:
+                    response = stream.get_final_message()
+            except ValidationError as e:
+                # Sonnet 5.6 can stop with schema_enforcement_failed; the SDK then fails to parse the answer
+                # mid-stream. That attempt's usage is lost to us (it is still billed); retry the same prompt.
+                errors = [f"answer did not match the schema: {e.error_count()} error(s)"]
+                continue
             usage.add(response.usage)
+            output_chars.append(sum(len(b.text) for b in response.content if getattr(b, "type", None) == "text"))
             served_by = getattr(response, "model", None) or model
             if response.stop_reason == "refusal":
                 status, output, errors = "refused", None, ["the model declined this request"]
@@ -246,6 +263,7 @@ class LlmRunner:
             usage=usage,
             cost_usd=cost(model, usage),
             repair_errors=repair_errors,
+            output_chars=output_chars,
         )
         self._save(result)
         return result

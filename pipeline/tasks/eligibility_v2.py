@@ -23,7 +23,8 @@ class EligibilityV2Out(Model):
     fit_issues: list[FitIssue] = Field(default_factory=list)
 
 
-def check_eligibility_v2(out: EligibilityV2Out, lines: list[CriterionLine], quotes: bool = True) -> list[str]:
+def check_eligibility_v2(out: EligibilityV2Out, lines: list[CriterionLine], quotes: bool = True,
+                         joined_is_error: bool = True) -> list[str]:
     errors: list[str] = []
     by_index = {l.index: l for l in lines}
     covered: set[int] = {n.line for n in out.non_criteria}
@@ -43,7 +44,7 @@ def check_eligibility_v2(out: EligibilityV2Out, lines: list[CriterionLine], quot
             errors.append(f"criterion from line {c.line} must have section '{line.section}', not '{c.section}'")
         if NEGATIVE_START.search(c.concept.strip()):
             errors.append(f"concept '{c.concept}' (line {c.line}) is phrased as an absence; name the thing and set effect 'excluded'")
-        if JOINED.search(c.concept):
+        if joined_is_error and JOINED.search(c.concept):
             errors.append(f"concept '{c.concept}' (line {c.line}) joins several things; make one criterion per thing")
         if c.unit is not None and c.unit not in UNITS:
             errors.append(f"unit '{c.unit}' (line {c.line}) is not in the allowed list; use one of: {', '.join(sorted(UNITS))}")

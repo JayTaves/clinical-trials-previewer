@@ -141,3 +141,31 @@ def test_partial_repair_can_decline_and_fall_back_to_a_full_repair(tmp_path):
     result = runner.run(task="demo", nct_id="NCT1", prompt_version="v1", system="sys", user="Question", schema=Out,
                         validate=lambda o: [] if o.answer == "good" else ["must be good"], repair=lambda o, e: None)
     assert "Question" in fake.calls[1]["messages"][-1]["content"] and result.status == "passed"
+
+
+def test_an_answer_that_fails_schema_parsing_is_retried(tmp_path):
+    def schema_failure(kwargs):
+        Out.model_validate_json('{"wrong": 1}')  # raises, as the SDK does mid-stream on schema_enforcement_failed
+
+    runner, fake = _runner(tmp_path, [schema_failure, response(Out(answer="ok"))])
+    result = _run(runner)
+    assert result.status == "passed" and len(fake.calls) == 2 and result.repairs == 1
+
+
+def test_raw_answer_size_is_saved_per_attempt(tmp_path):
+    runner, _ = _runner(tmp_path, [response(Out(answer="bad")), response(Out(answer="good"))])
+    _run(runner, validate=lambda o: [] if o.answer == "good" else ["must be good"])
+    saved = json.loads((tmp_path / "demo" / "NCT1.json").read_text())
+    assert saved["output_chars"] == [len('{"answer":"bad"}'), len('{"answer":"good"}')]
+
+
+def test_default_model_can_be_changed(tmp_path):
+    fake = FakeAnthropic([response(Out(answer="ok"))])
+    runner = LlmRunner(fake, cache_dir=tmp_path, default_model="claude-sonnet-5-6")
+    runner.run(task="other", nct_id="NCT1", prompt_version="v1", system="s", user="u", schema=Out, validate=lambda o: [])
+    assert fake.calls[0]["model"] == "claude-sonnet-5-6"
+
+
+def test_sonnet_5_6_prices():
+    from pipeline.llm import CACHE_READ
+    assert PRICES["claude-sonnet-5-6"] == (2.0, 10.0) and CACHE_READ["claude-sonnet-5-6"] == 0.05
