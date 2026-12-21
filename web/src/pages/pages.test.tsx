@@ -116,13 +116,17 @@ describe("IndexPage", () => {
   });
   afterEach(() => vi.unstubAllGlobals());
 
-  it("narrows the list with filters and keeps them in the URL", async () => {
+  it("filters by a phase square and keeps it in the URL", async () => {
     renderIndex();
     expect(await screen.findByText(`Showing ${index.studies.length} of ${index.studies.length}`)).toBeInTheDocument();
-    await userEvent.click(screen.getByRole("button", { name: /^Phase 3/ }));
-    const phase3 = index.studies.filter((r: { phase_label: string }) => r.phase_label === "Phase 3").length;
-    expect(screen.getByText(`Showing ${phase3} of ${index.studies.length}`)).toBeInTheDocument();
-    expect(screen.getByTestId("location").textContent).toBe("?phase=Phase+3");
+    await userEvent.click(screen.getByRole("radio", { name: /^Phase 2,/ }));
+    const phase2 = index.studies.filter((r: { phases: string[] }) => r.phases.includes("PHASE2")).length;
+    expect(phase2).toBeGreaterThan(0);
+    expect(screen.getByText(`Showing ${phase2} of ${index.studies.length}`)).toBeInTheDocument();
+    expect(screen.getByTestId("location").textContent).toBe("?phase=2");
+    await userEvent.click(screen.getByRole("radio", { name: /^Any phase,/ }));
+    expect(screen.getByTestId("location").textContent).toBe("");
+    expect(screen.getByText(`Showing ${index.studies.length} of ${index.studies.length}`)).toBeInTheDocument();
   });
 
   it("splits small cell lung cancer studies from other cancers and labels the others", async () => {

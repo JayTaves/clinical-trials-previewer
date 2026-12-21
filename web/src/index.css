@@ -102,7 +102,7 @@ button:hover { border-color: var(--accent); }
 
 .filters { display: grid; gap: 0.75rem; margin: 1.25rem 0; padding: 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
 .filter { border: 0; padding: 0; margin: 0; }
-.filter legend { font-size: 0.8rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 0.25rem; }
+.filter legend, .filter-legend { display: block; font-size: 0.8rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 0.25rem; }
 .search { display: grid; gap: 0.25rem; font-size: 0.875rem; }
 .checkbox { font-size: 0.9rem; display: flex; gap: 0.4rem; align-items: center; }
 .count { color: var(--muted); font-size: 0.9rem; }
@@ -297,3 +297,14 @@ table.criteria-table .criterion-concepts { display: flex; flex-wrap: wrap; gap: 
 .size-bucket { display: flex; align-items: center; gap: 0.6rem; padding: 0.2rem 0.4rem; border-radius: var(--radius); border: 1px solid transparent; color: var(--muted); }
 .size-bucket.here { border-color: var(--accent); background: var(--accent-soft); color: var(--text); font-weight: 700; }
 .meeples { display: inline-flex; flex-wrap: nowrap; width: 5.5rem; }
+
+/* Phase filter: the study page's squares as single-choice buttons */
+.phase-filter { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.phase-choice { display: grid; justify-items: center; gap: 0.15rem; padding: 0; border: 0; background: none; cursor: pointer; color: var(--muted); font: inherit; }
+.phase-choice-square { display: grid; place-items: center; min-width: 2.25rem; height: 2.25rem; padding: 0 0.4rem; border: 2px solid var(--muted); border-radius: 4px; background: var(--surface); font-size: 0.85rem; font-weight: 600; }
+.phase-choice[aria-checked="true"] .phase-choice-square { background: var(--accent); border-color: var(--accent); color: #fff; }
+.phase-choice:hover .phase-choice-square { border-color: var(--accent); }
+.phase-choice:focus-visible { outline: none; }
+.phase-choice:focus-visible .phase-choice-square { outline: 2px solid var(--accent); outline-offset: 2px; }
+.phase-choice-count { font-size: 0.75rem; }
+.phase-choice[aria-checked="true"] .phase-choice-count { color: var(--text); font-weight: 600; }

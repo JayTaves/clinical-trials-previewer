@@ -1,7 +1,7 @@
 import { render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { link, processed, rawFixture } from "../test/fixtures";
 import { AiLabel } from "./AiLabel";
 import { AiSummary } from "./AiSummary";
@@ -15,7 +15,8 @@ import { StatusTimeline } from "./StatusTimeline";
 import { InterventionList } from "./InterventionList";
 import { TopicsTable } from "./TopicsTable";
 import { RelatedColumns } from "./RelatedColumns";
-import type { DisplayCriterion, Term } from "../data/types";
+import type { DisplayCriterion, IndexRow, Term } from "../data/types";
+import { PHASE_CHOICES, PhaseFilter, phaseMatches } from "./PhaseFilter";
 
 const withRouter = (ui: React.ReactElement) => render(<MemoryRouter>{ui}</MemoryRouter>);
 
@@ -466,5 +467,41 @@ describe("RelatedColumns", () => {
   it("lists not-comparable studies in a disclosure", () => {
     withRouter(<RelatedColumns related={[link("NCT00000003", "other")]} />);
     expect(screen.getByText("More related studies (1)")).toBeInTheDocument();
+  });
+});
+
+describe("PhaseFilter", () => {
+  const row = (phases: string[], phase_label: string) => ({ phases, phase_label }) as unknown as IndexRow;
+  const counts = { any: 291, early1: 2, "1": 60, "2": 105, "3": 40, "4": 3, none: 80 };
+
+  it("matches combined phases under each, and unphased studies under none", () => {
+    const p12 = row(["PHASE1", "PHASE2"], "Phase 1/2");
+    expect(phaseMatches(p12, "1") && phaseMatches(p12, "2")).toBe(true);
+    expect(phaseMatches(p12, "3")).toBe(false);
+    for (const label of ["Observational", "Expanded access", "Not phased"]) expect(phaseMatches(row([], label), "none")).toBe(true);
+    expect(phaseMatches(row(["EARLY_PHASE1"], "Early Phase 1"), "early1")).toBe(true);
+    expect([p12, row([], "Observational")].every((r) => phaseMatches(r, "any"))).toBe(true);
+  });
+
+  it("is a radio group of 7 squares with counts in their names", () => {
+    render(<PhaseFilter counts={counts} value="2" onChange={() => undefined} />);
+    expect(screen.getByRole("radiogroup", { name: "Phase" })).toBeInTheDocument();
+    const radios = screen.getAllByRole("radio");
+    expect(radios).toHaveLength(7);
+    expect(PHASE_CHOICES).toEqual(["any", "early1", "1", "2", "3", "4", "none"]);
+    expect(screen.getByRole("radio", { name: /^Phase 2, \d+ stud/ })).toHaveAttribute("aria-checked", "true");
+    expect(radios.filter((r) => r.getAttribute("aria-checked") === "true")).toHaveLength(1);
+    expect(radios.map((r) => r.tabIndex)).toEqual([-1, -1, -1, 0, -1, -1, -1]);
+  });
+
+  it("arrow keys move focus and select", async () => {
+    const onChange = vi.fn();
+    render(<PhaseFilter counts={counts} value="2" onChange={onChange} />);
+    screen.getByRole("radio", { name: /^Phase 2,/ }).focus();
+    await userEvent.keyboard("{ArrowRight}");
+    expect(onChange).toHaveBeenLastCalledWith("3");
+    expect(screen.getByRole("radio", { name: /^Phase 3,/ })).toHaveFocus();
+    await userEvent.keyboard("{ArrowLeft}{ArrowLeft}");
+    expect(onChange).toHaveBeenLastCalledWith("1");
   });
 });

@@ -2,10 +2,11 @@ import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { AiLabel } from "../components/AiLabel";
 import { FilterChips, type FilterOption } from "../components/FilterChips";
+import { PHASE_CHOICES, PhaseFilter, phaseMatches } from "../components/PhaseFilter";
 import { loadAggregates, loadConcepts, loadIndex, loadTerms } from "../data/load";
 import type { Aggregates, ConceptSummary, IndexFile, IndexRow } from "../data/types";
 
-function options(rows: IndexRow[], key: "phase_label" | "status_group", order: string[]): FilterOption[] {
+function options(rows: IndexRow[], key: "status_group", order: string[]): FilterOption[] {
   const counts = new Map<string, number>();
   for (const r of rows) counts.set(r[key], (counts.get(r[key]) ?? 0) + 1);
   return order.filter((v) => counts.has(v)).map((v) => ({ value: v, label: v, count: counts.get(v)! }));
@@ -41,7 +42,8 @@ export function IndexPage() {
       .catch(() => undefined); // only labels the topic and drug filters
   }, []);
 
-  const phases = params.getAll("phase");
+  const phaseParam = params.get("phase");
+  const phase = phaseParam && (PHASE_CHOICES as readonly string[]).includes(phaseParam) ? phaseParam : "any";
   const statuses = params.getAll("status");
   const aiOnly = params.get("ai") === "1";
   const q = params.get("q") ?? "";
@@ -50,17 +52,23 @@ export function IndexPage() {
   const sponsor = params.get("sponsor");
   const sets = params.getAll("set");
 
-  const rows = useMemo(() => {
+  // Every filter but the phase choice, so each phase square can count what choosing it would show.
+  const unphased = useMemo(() => {
     if (!index) return [];
     return index.studies
-      .filter((r) => (!phases.length || phases.includes(r.phase_label)) && (!statuses.length || statuses.includes(r.status_group)))
+      .filter((r) => !statuses.length || statuses.includes(r.status_group))
       .filter((r) => (!aiOnly || r.enriched) && matches(r, q))
       .filter((r) => conceptIds.every((c) => r.concepts.includes(c)) && termKeys.every((t) => r.terms.includes(t)))
       .filter((r) => !sponsor || r.sponsor_key === sponsor)
       .filter((r) => !sets.length || sets.includes(r.in_universe ? "sclc" : "other"))
       .sort((a, b) => Number(b.enriched) - Number(a.enriched) || Number(b.in_universe) - Number(a.in_universe)
         || (b.start ?? "").localeCompare(a.start ?? ""));
-  }, [index, phases.join("|"), statuses.join("|"), aiOnly, q, conceptIds.join("|"), termKeys.join("|"), sponsor, sets.join("|")]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [index, statuses.join("|"), aiOnly, q, conceptIds.join("|"), termKeys.join("|"), sponsor, sets.join("|")]); // eslint-disable-line react-hooks/exhaustive-deps
+  const rows = useMemo(() => unphased.filter((r) => phaseMatches(r, phase)), [unphased, phase]);
+  const phaseCounts = useMemo(
+    () => Object.fromEntries(PHASE_CHOICES.map((c) => [c, unphased.filter((r) => phaseMatches(r, c)).length])),
+    [unphased],
+  );
 
   const update = (fn: (p: URLSearchParams) => void) => {
     const next = new URLSearchParams(params);
@@ -109,7 +117,7 @@ export function IndexPage() {
             onChange={(e) => update((p) => (e.target.value ? p.set("q", e.target.value) : p.delete("q")))}
           />
         </label>
-        <FilterChips legend="Phase" options={options(index.studies, "phase_label", aggregates.phase_order)} selected={phases} onToggle={(v) => toggle("phase", v)} />
+        <PhaseFilter counts={phaseCounts} value={phase} onChange={(v) => update((p) => (v === "any" ? p.delete("phase") : p.set("phase", v)))} />
         <FilterChips legend="Status" options={options(index.studies, "status_group", aggregates.status_order)} selected={statuses} onToggle={(v) => toggle("status", v)} />
         {otherCount > 0 && <FilterChips legend="Cancer" options={setOptions} selected={sets} onToggle={(v) => toggle("set", v)} />}
         <label className="checkbox">
