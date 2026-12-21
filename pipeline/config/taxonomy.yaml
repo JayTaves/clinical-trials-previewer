@@ -1,0 +1,135 @@
+# Curated, typed tag list for small cell lung cancer trials. Version "1" was drafted on 2026-12-21
+# from the MeSH terms, keywords and intervention types of the 250 cached records
+# (`uv run python -m pipeline.tags seed`), for human review.
+# status: active (the model may assign it) | candidate (proposed, under review) | deprecated (kept so old outputs stay explainable)
+version: "1"
+tags:
+  # --- disease setting --------------------------------------------------------
+  - {id: limited_stage, label: Limited-stage disease, type: setting, status: active,
+     definition: "Cancer confined to one side of the chest that can be treated with one radiation field (limited-stage SCLC).",
+     synonyms: [LS-SCLC, limited stage]}
+  - {id: extensive_stage, label: Extensive-stage disease, type: setting, status: active,
+     definition: "Cancer that has spread beyond one side of the chest (extensive-stage SCLC).",
+     synonyms: [ES-SCLC, extensive stage]}
+  - {id: first_line, label: First treatment, type: setting, status: active,
+     definition: "For people who have not yet been treated for this cancer (first-line or treatment-naive).",
+     synonyms: [first-line, frontline, treatment-naive, untreated]}
+  - {id: maintenance, label: Maintenance after first treatment, type: setting, status: active,
+     definition: "Treatment given after first treatment has controlled the cancer, to keep it from growing.",
+     synonyms: [maintenance therapy, consolidation]}
+  - {id: relapsed_refractory, label: Cancer that came back or didn't respond, type: setting, status: active,
+     definition: "For people whose cancer returned or kept growing after earlier treatment (recurrent, relapsed or refractory).",
+     synonyms: [recurrent, relapsed, refractory, second-line, previously treated]}
+  - {id: platinum_sensitivity, label: Platinum-sensitive or -resistant, type: setting, status: active,
+     definition: "Eligibility depends on how long the cancer stayed controlled after platinum chemotherapy.",
+     synonyms: [platinum-sensitive, platinum-resistant, platinum-refractory]}
+  - {id: brain_metastases, label: Brain metastases, type: setting, status: active,
+     definition: "The study is about, or specifically allows or treats, cancer that has spread to the brain.",
+     synonyms: [brain metastasis, CNS metastases]}
+  - {id: early_stage_surgery, label: Early stage / surgery, type: setting, status: active,
+     definition: "Early-stage disease treated with surgery, or surgery as part of treatment.",
+     synonyms: [resectable, surgical resection]}
+  # --- treatment approach -----------------------------------------------------
+  - {id: platinum_etoposide, label: Platinum + etoposide chemotherapy, type: treatment, status: active,
+     definition: "Carboplatin or cisplatin with etoposide, the standard chemotherapy for SCLC.",
+     synonyms: [EP, EC regimen, cisplatin etoposide, carboplatin etoposide]}
+  - {id: other_chemotherapy, label: Other chemotherapy, type: treatment, status: active,
+     definition: "Chemotherapy other than platinum + etoposide, e.g. topotecan, irinotecan, lurbinectedin, temozolomide, amrubicin, paclitaxel.",
+     synonyms: [topotecan, irinotecan, lurbinectedin, temozolomide, amrubicin]}
+  - {id: checkpoint_inhibitor, label: Immunotherapy (checkpoint inhibitor), type: treatment, status: active,
+     definition: "Antibodies that release the immune system's brakes: PD-1, PD-L1, CTLA-4, TIGIT and similar (e.g. atezolizumab, durvalumab, pembrolizumab, nivolumab).",
+     synonyms: [PD-1, PD-L1, CTLA-4, TIGIT, immune checkpoint inhibitor]}
+  - {id: t_cell_engager, label: T-cell engager (bispecific), type: treatment, status: active,
+     definition: "Bispecific antibodies that link immune T cells to cancer cells, e.g. DLL3-targeted tarlatamab (AMG 757).",
+     synonyms: [bispecific, BiTE, tarlatamab, AMG 757]}
+  - {id: antibody_drug_conjugate, label: Antibody-drug conjugate, type: treatment, status: active,
+     definition: "An antibody that carries a chemotherapy payload to cancer cells (ADC), e.g. rovalpituzumab tesirine, ifinatamab deruxtecan.",
+     synonyms: [ADC, rovalpituzumab tesirine, Rova-T, lorvotuzumab mertansine]}
+  - {id: cell_therapy, label: Cell therapy, type: treatment, status: active,
+     definition: "Engineered or expanded immune cells given as treatment, e.g. CAR-T, NK cells, cytokine-induced killer cells.",
+     synonyms: [CAR-T, NK cells, CIK]}
+  - {id: cancer_vaccine, label: Cancer vaccine, type: treatment, status: active,
+     definition: "A vaccine meant to train the immune system against the cancer.",
+     synonyms: [vaccine, peptide vaccine]}
+  - {id: parp_ddr_inhibitor, label: PARP / DNA-repair inhibitor, type: treatment, status: active,
+     definition: "Drugs that block cancer cells' DNA repair, e.g. olaparib, talazoparib, ATR or WEE1 inhibitors.",
+     synonyms: [PARP inhibitor, olaparib, ATR inhibitor, WEE1]}
+  - {id: anti_angiogenic, label: Blood-vessel blocker (anti-angiogenic), type: treatment, status: active,
+     definition: "Drugs that block tumor blood-vessel growth, e.g. anlotinib, apatinib, bevacizumab, sunitinib.",
+     synonyms: [anti-angiogenic, VEGF, anlotinib, apatinib, bevacizumab]}
+  - {id: other_targeted, label: Other targeted therapy, type: treatment, status: active,
+     definition: "Drugs aimed at a specific molecule not covered by another tag, e.g. BCL-2, Aurora kinase, mTOR, EZH2 inhibitors.",
+     synonyms: [targeted therapy, small molecule inhibitor]}
+  - {id: thoracic_radiotherapy, label: Chest radiation, type: treatment, status: active,
+     definition: "Radiation to the chest (thoracic radiotherapy), including with chemotherapy (chemoradiation).",
+     synonyms: [thoracic radiotherapy, TRT, chemoradiotherapy, concurrent chemoradiation]}
+  - {id: brain_radiation, label: Brain radiation (PCI or radiosurgery), type: treatment, status: active,
+     definition: "Radiation to the brain: preventive (prophylactic cranial irradiation), whole-brain, or stereotactic radiosurgery.",
+     synonyms: [PCI, prophylactic cranial irradiation, whole brain radiotherapy, SRS, radiosurgery]}
+  - {id: other_radiation, label: Other radiation, type: treatment, status: active,
+     definition: "Radiation not to the chest or brain, e.g. to bone or other metastases, or radioligand therapy.",
+     synonyms: [SBRT, radioligand, palliative radiotherapy]}
+  - {id: supportive_care, label: Supportive care, type: treatment, status: active,
+     definition: "Treatment of symptoms or side effects rather than the cancer itself, e.g. preventing low blood counts, nausea, fatigue, or bone damage.",
+     synonyms: [G-CSF, filgrastim, trilaciclib, myeloprotection, palliative care]}
+  - {id: lifestyle_behavioral, label: Lifestyle or behavioral, type: treatment, status: active,
+     definition: "Exercise, nutrition, smoking cessation, psychological or education programs.",
+     synonyms: [exercise, nutrition, smoking cessation, behavioral]}
+  - {id: traditional_medicine, label: Traditional or herbal medicine, type: treatment, status: active,
+     definition: "Traditional Chinese medicine, herbal products or dietary supplements.",
+     synonyms: [TCM, herbal, supplement]}
+  - {id: diagnostic_imaging, label: Diagnosis or imaging, type: treatment, status: active,
+     definition: "The study tests a scan, blood test, or other way of finding or monitoring cancer rather than a treatment.",
+     synonyms: [PET, MRI, liquid biopsy, ctDNA, diagnostic test]}
+  - {id: combination_regimen, label: Combination of treatment types, type: treatment, status: active,
+     definition: "Two or more different kinds of treatment given together in the same arm, e.g. chemotherapy plus immunotherapy.",
+     synonyms: [chemo-immunotherapy, combination therapy]}
+  # --- biomarker --------------------------------------------------------------
+  - {id: dll3, label: DLL3 target, type: biomarker, status: active,
+     definition: "The treatment targets DLL3, a protein found on most SCLC cells, or eligibility depends on DLL3.",
+     synonyms: [DLL3, delta-like ligand 3]}
+  - {id: biomarker_selected, label: Biomarker-selected, type: biomarker, status: active,
+     definition: "Only people whose tumor or blood tests positive for a specific marker can join (e.g. SLFN11, MYC, a gene change).",
+     synonyms: [biomarker-driven, molecularly selected, SLFN11]}
+  - {id: neuroendocrine, label: Neuroendocrine cancers, type: biomarker, status: active,
+     definition: "Includes other neuroendocrine cancers (e.g. large-cell neuroendocrine carcinoma, extrapulmonary small cell, neuroendocrine prostate cancer).",
+     synonyms: [neuroendocrine carcinoma, LCNEC, NEC, extrapulmonary small cell]}
+  # --- population ---------------------------------------------------------------
+  - {id: older_adults, label: Older adults, type: population, status: active,
+     definition: "Specifically for older people (e.g. 65 or 70 and over) or adapted for them.",
+     synonyms: [elderly, geriatric]}
+  - {id: poor_performance_status, label: Weaker general health allowed, type: population, status: active,
+     definition: "Allows or targets people too unwell for standard trials (e.g. ECOG 2 or higher).",
+     synonyms: [ECOG 2, poor performance status, frail]}
+  - {id: caregivers_families, label: Caregivers and families, type: population, status: active,
+     definition: "Caregivers or family members also take part.",
+     synonyms: [caregiver, family]}
+  # --- scope ------------------------------------------------------------------
+  - {id: sclc_focused, label: Small cell lung cancer only, type: scope, status: active,
+     definition: "The study is only for small cell lung cancer.",
+     synonyms: [SCLC only]}
+  - {id: mixed_lung_cancer, label: SCLC and other lung cancers, type: scope, status: active,
+     definition: "Includes small cell and non-small cell lung cancer (or lung cancer in general).",
+     synonyms: [lung cancer, NSCLC and SCLC]}
+  - {id: multi_tumor, label: Many cancer types (basket), type: scope, status: active,
+     definition: "Open to many solid tumor types, of which small cell lung cancer is one.",
+     synonyms: [basket trial, solid tumors, advanced solid tumors]}
+  # --- design -----------------------------------------------------------------
+  - {id: first_in_human, label: First in humans / dose finding, type: design, status: active,
+     definition: "The first time a treatment is given to people, or a study to find the right dose (dose escalation).",
+     synonyms: [first-in-human, dose escalation, dose finding, maximum tolerated dose]}
+  - {id: randomized_controlled, label: Randomized comparison, type: design, status: active,
+     definition: "People are assigned by chance to different groups to compare treatments.",
+     synonyms: [randomized, randomised, RCT]}
+  - {id: placebo_controlled, label: Placebo-controlled, type: design, status: active,
+     definition: "One group receives a placebo (an inactive look-alike).",
+     synonyms: [placebo, sham]}
+  - {id: single_arm, label: Single group, type: design, status: active,
+     definition: "Everyone receives the same treatment; there is no comparison group.",
+     synonyms: [single-arm, open-label single group]}
+  - {id: real_world_registry, label: Real-world data or registry, type: design, status: active,
+     definition: "Observes people in routine care or collects records, without assigning a treatment.",
+     synonyms: [observational, registry, retrospective, real-world]}
+  - {id: quality_of_life, label: Quality of life focus, type: design, status: active,
+     definition: "A main goal is measuring symptoms, well-being or quality of life.",
+     synonyms: [quality of life, patient-reported outcomes, QoL]}
