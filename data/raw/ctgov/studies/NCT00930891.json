@@ -1,0 +1,914 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D061067",
+          "term": "Antibodies, Monoclonal, Humanized"
+        },
+        {
+          "id": "D000911",
+          "term": "Antibodies, Monoclonal"
+        },
+        {
+          "id": "D000906",
+          "term": "Antibodies"
+        },
+        {
+          "id": "D007136",
+          "term": "Immunoglobulins"
+        },
+        {
+          "id": "D007162",
+          "term": "Immunoproteins"
+        },
+        {
+          "id": "D001798",
+          "term": "Blood Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D012712",
+          "term": "Serum Globulins"
+        },
+        {
+          "id": "D005916",
+          "term": "Globulins"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C058905",
+          "term": "2,2',4,4',5-pentachlorodiphenyl ether"
+        },
+        {
+          "id": "D000068258",
+          "term": "Bevacizumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "4 additional cycles of chemotherapy",
+          "interventionNames": [
+            "Drug: Standard Chemotherapy (PCDE or PE)",
+            "Drug: Prerandomization Chemotherapy (PCDE or PE)"
+          ],
+          "label": "Arm A",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "4 additional cycles of chemotherapy + bevacizumab",
+          "interventionNames": [
+            "Drug: Experimental Treatment (PCDE or PE + bevacizumab)",
+            "Drug: Prerandomization Chemotherapy (PCDE or PE)"
+          ],
+          "label": "Arm B",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm A"
+          ],
+          "description": "PCDE: cisPlatin 75 mg/m² D2 ; Cyclophosphamide 300 mg/m² D1 to D3; 4'-epiDoxorubicin 30 mg/m² D1; Etoposide 75 mg/m² D1 to D3, 4 cycles\n\nPE: cisPlatin 80 mg/m², D2; Etoposide 120 mg/m² D1 to D3, 4 cycles",
+          "name": "Standard Chemotherapy (PCDE or PE)",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm B"
+          ],
+          "description": "PCDE: cisPlatin 75 mg/m² D2; Cyclophosphamide 300 mg/m² D1 to D3; 4'-epiDoxorubicin 30 mg/m² D1; Etoposide 75 mg/m² D1 to D3, 4 cycles Bevacizumab 7.5 mg/kg, D1, until progression\n\nPE: cisPlatin 80 mg/m², D2; Etoposide 120 mg/m² D1 to D3, 4 cycles Bevacizumab 7.5 mg/kg, D1, until progression",
+          "name": "Experimental Treatment (PCDE or PE + bevacizumab)",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A",
+            "Arm B"
+          ],
+          "description": "PCDE: cisPlatin 75 mg/m² D2; Cyclophosphamide 300 mg/m² D1 to D3; 4'-epiDoxorubicin 30 mg/m² D1; Etoposide 75 mg/m² D1 to D3, 2 cycles\n\nPE: cisplatin 80 mg/m², D2; Etoposide 120 mg/m² D1 to D3, 2 cycles",
+          "name": "Prerandomization Chemotherapy (PCDE or PE)",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Extensive-Disease Small-Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Ambilly",
+          "country": "France",
+          "facility": "Annemasse - CH",
+          "geoPoint": {
+            "lat": 46.1952,
+            "lon": 6.2243
+          },
+          "zip": "74100"
+        },
+        {
+          "city": "Angers",
+          "country": "France",
+          "facility": "Angers - CHU",
+          "geoPoint": {
+            "lat": 47.47156,
+            "lon": -0.55202
+          },
+          "zip": "49000"
+        },
+        {
+          "city": "Armentières",
+          "country": "France",
+          "facility": "Armentières - CH",
+          "geoPoint": {
+            "lat": 50.68568,
+            "lon": 2.88214
+          }
+        },
+        {
+          "city": "Besançon",
+          "country": "France",
+          "facility": "CHU Besancon - Pneumologie",
+          "geoPoint": {
+            "lat": 47.24878,
+            "lon": 6.01815
+          },
+          "zip": "25000"
+        },
+        {
+          "city": "Caen",
+          "country": "France",
+          "facility": "Centre F. Baclesse",
+          "geoPoint": {
+            "lat": 49.18585,
+            "lon": -0.35912
+          },
+          "zip": "14000"
+        },
+        {
+          "city": "Caen",
+          "country": "France",
+          "facility": "CHU - Pneumologie",
+          "geoPoint": {
+            "lat": 49.18585,
+            "lon": -0.35912
+          },
+          "zip": "14000"
+        },
+        {
+          "city": "Cahors",
+          "country": "France",
+          "facility": "Cahors - CH",
+          "geoPoint": {
+            "lat": 44.4491,
+            "lon": 1.43663
+          },
+          "zip": "46000"
+        },
+        {
+          "city": "Chauny",
+          "country": "France",
+          "facility": "Chauny - CH",
+          "geoPoint": {
+            "lat": 49.61514,
+            "lon": 3.21857
+          }
+        },
+        {
+          "city": "Châlons-en-Champagne",
+          "country": "France",
+          "facility": "Chalons-en-Champagne - CH",
+          "geoPoint": {
+            "lat": 48.95393,
+            "lon": 4.36724
+          }
+        },
+        {
+          "city": "Clamart",
+          "country": "France",
+          "facility": "Hôpital Percy-Armées - Pneumologie",
+          "geoPoint": {
+            "lat": 48.80299,
+            "lon": 2.26692
+          },
+          "zip": "92140"
+        },
+        {
+          "city": "Clermont-Ferrand",
+          "country": "France",
+          "facility": "Clermont Ferrand - CHU",
+          "geoPoint": {
+            "lat": 45.77969,
+            "lon": 3.08682
+          },
+          "zip": "63000"
+        },
+        {
+          "city": "Colmar",
+          "country": "France",
+          "facility": "Colmar - CH",
+          "geoPoint": {
+            "lat": 48.08078,
+            "lon": 7.35584
+          },
+          "zip": "68000"
+        },
+        {
+          "city": "Compiègne",
+          "country": "France",
+          "facility": "CH - Compiègne",
+          "geoPoint": {
+            "lat": 49.41794,
+            "lon": 2.82606
+          },
+          "zip": "60300"
+        },
+        {
+          "city": "Créteil",
+          "country": "France",
+          "facility": "Créteil - CHI",
+          "geoPoint": {
+            "lat": 48.79266,
+            "lon": 2.46569
+          },
+          "zip": "94000"
+        },
+        {
+          "city": "Dijon",
+          "country": "France",
+          "facility": "Dijon - CAC",
+          "geoPoint": {
+            "lat": 47.31344,
+            "lon": 5.01391
+          },
+          "zip": "21000"
+        },
+        {
+          "city": "Dijon",
+          "country": "France",
+          "facility": "Dijon - CHU",
+          "geoPoint": {
+            "lat": 47.31344,
+            "lon": 5.01391
+          },
+          "zip": "63000"
+        },
+        {
+          "city": "Draguignan",
+          "country": "France",
+          "facility": "Draguignan - CH",
+          "geoPoint": {
+            "lat": 43.53692,
+            "lon": 6.46458
+          },
+          "zip": "83300"
+        },
+        {
+          "city": "Grenoble",
+          "country": "France",
+          "facility": "CHU Grenoble - pneumologie",
+          "geoPoint": {
+            "lat": 45.17869,
+            "lon": 5.71479
+          },
+          "zip": "38000"
+        },
+        {
+          "city": "Harfleur",
+          "country": "France",
+          "facility": "Harfleur - Clinique du Petit Colmoulins",
+          "geoPoint": {
+            "lat": 49.5066,
+            "lon": 0.19827
+          },
+          "zip": "76700"
+        },
+        {
+          "city": "Helfaut",
+          "country": "France",
+          "facility": "Saint Omer - CHI",
+          "geoPoint": {
+            "lat": 50.69783,
+            "lon": 2.24234
+          },
+          "zip": "62570"
+        },
+        {
+          "city": "Jonzac",
+          "country": "France",
+          "facility": "Jonzac - CH",
+          "geoPoint": {
+            "lat": 45.44636,
+            "lon": -0.43485
+          },
+          "zip": "17500"
+        },
+        {
+          "city": "Le Coudray",
+          "country": "France",
+          "facility": "Chartres - CH",
+          "geoPoint": {
+            "lat": 48.42115,
+            "lon": 1.50057
+          },
+          "zip": "28630"
+        },
+        {
+          "city": "Le Mans",
+          "country": "France",
+          "facility": "Centre Hospitalier - Pneumologie",
+          "geoPoint": {
+            "lat": 48.0021,
+            "lon": 0.20251
+          },
+          "zip": "72000"
+        },
+        {
+          "city": "Longjumeau",
+          "country": "France",
+          "facility": "CH",
+          "geoPoint": {
+            "lat": 48.69307,
+            "lon": 2.29431
+          }
+        },
+        {
+          "city": "Marseille",
+          "country": "France",
+          "facility": "APHM - Hôpital Sainte Marguerite",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          },
+          "zip": "13000"
+        },
+        {
+          "city": "Marseille",
+          "country": "France",
+          "facility": "Marseille - CRLCC",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          }
+        },
+        {
+          "city": "Maubeuge",
+          "country": "France",
+          "facility": "Maubeuge - Polyclinique du Parc",
+          "geoPoint": {
+            "lat": 50.27875,
+            "lon": 3.97267
+          },
+          "zip": "59600"
+        },
+        {
+          "city": "Meaux",
+          "country": "France",
+          "facility": "Meaux - CH",
+          "geoPoint": {
+            "lat": 48.96014,
+            "lon": 2.87885
+          },
+          "zip": "77100"
+        },
+        {
+          "city": "Metz",
+          "country": "France",
+          "facility": "Metz - CHR",
+          "geoPoint": {
+            "lat": 49.11911,
+            "lon": 6.17269
+          },
+          "zip": "57000"
+        },
+        {
+          "city": "Mont-de-Marsan",
+          "country": "France",
+          "facility": "Mont de Marsan - CH",
+          "geoPoint": {
+            "lat": 43.89022,
+            "lon": -0.49713
+          },
+          "zip": "40000"
+        },
+        {
+          "city": "Montpellier",
+          "country": "France",
+          "facility": "Montpellier - CHRU",
+          "geoPoint": {
+            "lat": 43.61093,
+            "lon": 3.87635
+          },
+          "zip": "34295"
+        },
+        {
+          "city": "Mulhouse",
+          "country": "France",
+          "facility": "Mulhouse - CH",
+          "geoPoint": {
+            "lat": 47.75205,
+            "lon": 7.32866
+          },
+          "zip": "68000"
+        },
+        {
+          "city": "Neuilly",
+          "country": "France",
+          "facility": "Neuilly - Hôpital Américain de Paris",
+          "geoPoint": {
+            "lat": 47.91641,
+            "lon": 3.43844
+          },
+          "zip": "92200"
+        },
+        {
+          "city": "Nevers",
+          "country": "France",
+          "facility": "Nevers - CH",
+          "geoPoint": {
+            "lat": 46.98956,
+            "lon": 3.159
+          },
+          "zip": "58033"
+        },
+        {
+          "city": "Nice",
+          "country": "France",
+          "facility": "Nice - CAC",
+          "geoPoint": {
+            "lat": 43.70313,
+            "lon": 7.26608
+          },
+          "zip": "06000"
+        },
+        {
+          "city": "Orléans",
+          "country": "France",
+          "facility": "Orléans - CH",
+          "geoPoint": {
+            "lat": 47.90248,
+            "lon": 1.90407
+          },
+          "zip": "45000"
+        },
+        {
+          "city": "Paris",
+          "country": "France",
+          "facility": "APHP - Saint-Antoine - pneumologie",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          },
+          "zip": "75012"
+        },
+        {
+          "city": "Paris",
+          "country": "France",
+          "facility": "APHP - Hopital Tenon - Pneumologie",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          },
+          "zip": "75020"
+        },
+        {
+          "city": "Pau",
+          "country": "France",
+          "facility": "Pau - CH",
+          "geoPoint": {
+            "lat": 43.31117,
+            "lon": -0.35583
+          },
+          "zip": "64046"
+        },
+        {
+          "city": "Pierre-Bénite",
+          "country": "France",
+          "facility": "HCL - Lyon Sud (Pneumologie)",
+          "geoPoint": {
+            "lat": 45.70359,
+            "lon": 4.82424
+          },
+          "zip": "69495"
+        },
+        {
+          "city": "Reims",
+          "country": "France",
+          "facility": "Reims - CHU",
+          "geoPoint": {
+            "lat": 49.26526,
+            "lon": 4.02853
+          },
+          "zip": "51092"
+        },
+        {
+          "city": "Reims",
+          "country": "France",
+          "facility": "Reims - CRLCC",
+          "geoPoint": {
+            "lat": 49.26526,
+            "lon": 4.02853
+          }
+        },
+        {
+          "city": "Rouen",
+          "country": "France",
+          "facility": "Rouen - CHU",
+          "geoPoint": {
+            "lat": 49.44313,
+            "lon": 1.09932
+          },
+          "zip": "76000"
+        },
+        {
+          "city": "Saint-Brieuc",
+          "country": "France",
+          "facility": "Saint Brieuc - CHG",
+          "geoPoint": {
+            "lat": 48.51513,
+            "lon": -2.76838
+          },
+          "zip": "22000"
+        },
+        {
+          "city": "Saint-Nazaire",
+          "country": "France",
+          "facility": "Saint Nazaire - Centre Etienne Dolet",
+          "geoPoint": {
+            "lat": 47.27506,
+            "lon": -2.2179
+          },
+          "zip": "44600"
+        },
+        {
+          "city": "Saint-Priest-en-Jarez",
+          "country": "France",
+          "facility": "Saint Priest en Jarez - ICL",
+          "geoPoint": {
+            "lat": 45.4739,
+            "lon": 4.37678
+          },
+          "zip": "42270"
+        },
+        {
+          "city": "Saint-Quentin",
+          "country": "France",
+          "facility": "Saint Quentin - CH",
+          "geoPoint": {
+            "lat": 49.84889,
+            "lon": 3.28757
+          },
+          "zip": "02100"
+        },
+        {
+          "city": "Saverne",
+          "country": "France",
+          "facility": "Saverne - CH",
+          "geoPoint": {
+            "lat": 48.74164,
+            "lon": 7.36221
+          }
+        },
+        {
+          "city": "Senlis",
+          "country": "France",
+          "facility": "Senlis - CH",
+          "geoPoint": {
+            "lat": 49.20724,
+            "lon": 2.58661
+          },
+          "zip": "60300"
+        },
+        {
+          "city": "Strasbourg",
+          "country": "France",
+          "facility": "Nouvel Hopital Civil - Pneumologie",
+          "geoPoint": {
+            "lat": 48.58392,
+            "lon": 7.74553
+          },
+          "zip": "63000"
+        },
+        {
+          "city": "Suresnes",
+          "country": "France",
+          "facility": "Suresnes - Hopital Foch",
+          "geoPoint": {
+            "lat": 48.87143,
+            "lon": 2.22929
+          },
+          "zip": "92151"
+        },
+        {
+          "city": "Thonon-les-Bains",
+          "country": "France",
+          "facility": "Thonon les bains",
+          "geoPoint": {
+            "lat": 46.37049,
+            "lon": 6.47985
+          },
+          "zip": "74200"
+        },
+        {
+          "city": "Toulon",
+          "country": "France",
+          "facility": "Toulon - HIA",
+          "geoPoint": {
+            "lat": 43.12442,
+            "lon": 5.92836
+          },
+          "zip": "83000"
+        },
+        {
+          "city": "Toulouse",
+          "country": "France",
+          "facility": "CHU Toulouse - Pneumologie",
+          "geoPoint": {
+            "lat": 43.60426,
+            "lon": 1.44367
+          }
+        },
+        {
+          "city": "Toulouse",
+          "country": "France",
+          "facility": "Toulouse - Clinique Pasteur",
+          "geoPoint": {
+            "lat": 43.60426,
+            "lon": 1.44367
+          }
+        },
+        {
+          "city": "Tours",
+          "country": "France",
+          "facility": "Tours - CHU",
+          "geoPoint": {
+            "lat": 47.39484,
+            "lon": 0.70398
+          },
+          "zip": "37000"
+        },
+        {
+          "city": "Vandœuvre-lès-Nancy",
+          "country": "France",
+          "facility": "Nancy - CHU",
+          "geoPoint": {
+            "lat": 48.66115,
+            "lon": 6.17114
+          },
+          "zip": "54500"
+        },
+        {
+          "city": "Verdun",
+          "country": "France",
+          "facility": "Verdun - CHG",
+          "geoPoint": {
+            "lat": 49.15964,
+            "lon": 5.3829
+          }
+        },
+        {
+          "city": "Vesoul",
+          "country": "France",
+          "facility": "Vesoul - CHI",
+          "geoPoint": {
+            "lat": 47.62604,
+            "lon": 6.14251
+          },
+          "zip": "70000"
+        },
+        {
+          "city": "Villejuif",
+          "country": "France",
+          "facility": "Institut Gustave Roussy",
+          "geoPoint": {
+            "lat": 48.7939,
+            "lon": 2.35992
+          },
+          "zip": "94800"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Despite the fact that a substantial response rate may be obtained in small-cell lung cancers (using double-drug chemotherapy: cisplatin-etoposide, PE), a cure remains an exception. More aggressive regimens remain controversial and recent attempts at increasing dose-intensity have been restricted to patients with a more favourable presentation.\n\nBevacizumab is a humanized monoclonal antibody which binds to VEGF (Vascular Endothelial Growth Factor). In association with double-drug standard chemotherapies, it has been proven that bevacizumab can improve survival of previously untreated advanced non-small-cell lung cancers (NSCLC), compared to chemotherapy without bevacizumab). Such promising effects on NSCLC deserve to be tested on small-cell lung cancers.\n\nIn this trial (IFCT-0802), standard chemotherapy (PCDE or PE) will be compared to experimental treatment (PCDE or PE + bevacizumab 7.5 mg/kg) for previously untreated SCLC patients."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 143,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria (must be checked at the inclusion, week -8):\n\n* Small-Cell Lung Cancer histologically or cytologically proved\n* Extended disease as defined by Veteran's Administration Lung Cancer Group (VALG)\n* At least one unidimensionally measurable lesion (RECIST criterion)\n* Age between 18 and 75 years\n* Weight loss \\< 10% for the last three month\n* Performance Status (PS)≤ 2\n* Creatininemia \\< 110 µmol/L and creatinin clearance \\> 60 mL/min\n* Neutrophils ≥ 1,500/µL and platelets ≥ 100,000/µL\n* Bilirubin ≤ 1.5 x normal value\n* Transaminases, Alkaline Phosphatase ≤ 2.5 x ULN excepted in case of liver metastasis (5xULN)\n* Left ventricular ejection fraction (measured by echocardiographic or isotopic method) \\> 50% if PCDE is planned\n* Electrocardiogram without uncontrolled coronaropathy\n* Signed informed consent\n\nRandomization Criteria (to be checked during the randomization (week 0)):\n\n* Partial or complete tumoral response as defined by RECIST\n* All chemotherapy-induced toxicities decreased to level ≤ 2 as defined by NCI CTC VS 3 (except for alopecia)\n* Inclusion criteria concerning creatininemia, clearance, neutrophils, platelets, transaminases, alkaline phosphatases and left ventricular ejection fraction must be checked again\n\nExclusion Criteria:\n\n* Non-Small-Cell Lung Cancer or mixed cancer (small-cell / non-small-cell)\n* Previous antitumoral treatment of the small-cell lung cancer (chemotherapy, radiotherapy, immunotherapy, surgery)\n* Non-extended disease as defined by VALG\n* Natremia \\< 125 mmol/L\n* Hypercalcemia whereas a corrective treatment\n* Pathology contra-indicating the hyper-hydration\n* Hemoptysis in the last three months\n* Tumor invading large vessels or invading the proximal trachea-bronchial tree (visible at the medical imagery). Investigator or radiologist must reject tumors adjoining, merging or extending to large vessel's lumen (for example : pulmonary artery, superior vena cava)\n* Symptomatic cerebral or meningeal metastasis\n* Other cancer in progress or medical history of cancer in the five last years (excepted basal cell carcinoma or in situ cervical cancer of the uterus.\n* Important surgical intervention (including surgical biopsy), traumatic lesion during 28 days before starting the treatment, or anticipation of an important surgical intervention during the study\n* Minor surgical intervention, including implanting permanent catheter during the 24 hours before the first administration of bevacizumab\n* Unhealed wound, evolutive gastroduodenal ulcer, fractured bone\n* Medical history of abdominal fistula, trachea-oesophageal fistula, of another type with a severity rank of 4, gastrointestinal perforation or intraabdominal abscess during 6 month before inclusion\n* Ongoing or recent use of aspirin (during 10 days before the first administration of bevacizumab) (\\>325 mg/day) or use of another platelet aggregation inhibitor (dipyridamole, ticlopidine, clopidogrel \\> 75 mg/day), or ongoing or recent use of a therapeutic dose (during 10 days before the first administration of bevacizumab) of anticoagulant or thrombolytic drugs per os or in parenteral injection. Prophylactic use of anticoagulant drug is allowed\n* Medical history or genetic predisposition to bleeding or coagulopathy\n* Clinically significative cardiac disease: infarct or CVA during 6 month before inclusion, unstable angina, congestive cardiac failure level \\> II as defined by New York Heart Association (NYHA) or cardiac arrythmia needing a specific treatment which risk to interfere with the study, or uncontrolled arrythmia.\n* Known allergy or hypersensibility to monoclonal antibodies (bevacizumab), to chinese hamster ovary cells or to any humanized or recombinant antibody\n* Uncontrolled high blood pressure (systolic pressure \\> 150 mm Hg and/or diastolic pressure \\> 100 mm Hg), with or without hypotension treatment. Patients presenting an high blood pressure are eligibles if their treatment can decrease their blood pressure to the values required by the protocol.\n* Severe ongoing infectious disease or fever \\> 38.5°C or evidence of any other pathology, organic or neurologic functions deterioration, physical examination or laboratory result which cause suspicion of a disease which contra-indicate use of any studied treatment.\n* Woman with a positive pregnancy test or who has not made a pregnancy test (unless pregnancy risk can be excluded)\n* Lactating woman\n* Sexually active woman who don't use hormonal or mechanical contraceptive method or sexually active man who has a sexually active partner who don't want to use an effective contraceptive method during the course of the study and during the 6 months after last treatment administration\n* Patient who as already been included and treated in the present study\n* Patient who participate or who has participated in another study during 4 weeks before treatment administration\n* Patient who receive a previous antiangiogenic treatment (experimental or commercial : bevacizumab, thalidomide, CP-547632, sunitinib, sorafenib...)\n* Geographical or psychological condition which not allowed a good comprehension or compliance to protocol\n* Liberty deprived patient",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "CPC",
+      "briefTitle": "Bevacizumab in Extensive Small Cell Lung Cancer",
+      "nctId": "NCT00930891",
+      "officialTitle": "Randomized Phase II-III Study of Bevacizumab 7,5 mg/kg in Combination With Chemotherapy Versus Chemotherapy in Extensive-Disease Small-Cell Lung Cancer After Response to Chemotherapy : PCDE (cisPlatin - Cyclophosphamide - epiDoxorubicin - Etoposide) or PE (cisPlatin - Etoposide)",
+      "orgStudyIdInfo": {
+        "id": "IFCT-0802"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Intergroupe Francophone de Cancerologie Thoracique"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2009-010187-42"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Response rate (complete response + partial response)",
+          "timeFrame": "6 weeks after randomization"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Progression-free survival",
+          "timeFrame": "12 weeks"
+        },
+        {
+          "measure": "Complete response length",
+          "timeFrame": "12 weeks"
+        },
+        {
+          "measure": "Quality of life",
+          "timeFrame": "12 weeks"
+        },
+        {
+          "measure": "Toxicities",
+          "timeFrame": "12 weeks"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Pujol JL, Breton JL, Gervais R, Tanguy ML, Quoix E, David P, Janicot H, Westeel V, Gameroff S, Geneve J, Maraninchi D. Phase III double-blind, placebo-controlled study of thalidomide in extensive-disease small-cell lung cancer after response to chemotherapy: an intergroup study FNCLCC cleo04 IFCT 00-01. J Clin Oncol. 2007 Sep 1;25(25):3945-51. doi: 10.1200/JCO.2007.11.8109.",
+          "pmid": "17761978",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Pujol JL, Daures JP, Riviere A, Quoix E, Westeel V, Quantin X, Breton JL, Lemarie E, Poudenx M, Milleron B, Moro D, Debieuvre D, Le Chevalier T. Etoposide plus cisplatin with or without the combination of 4'-epidoxorubicin plus cyclophosphamide in treatment of extensive small-cell lung cancer: a French Federation of Cancer Institutes multicenter phase III randomized study. J Natl Cancer Inst. 2001 Feb 21;93(4):300-8. doi: 10.1093/jnci/93.4.300.",
+          "pmid": "11181777",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Horn L, Dahlberg SE, Sandler AB, Dowlati A, Moore DF, Murren JR, Schiller JH. Phase II study of cisplatin plus etoposide and bevacizumab for previously untreated, extensive-stage small-cell lung cancer: Eastern Cooperative Oncology Group Study E3501. J Clin Oncol. 2009 Dec 10;27(35):6006-11. doi: 10.1200/JCO.2009.23.7545. Epub 2009 Oct 13.",
+          "pmid": "19826110",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Pujol JL, Lavole A, Quoix E, Molinier O, Souquet PJ, Barlesi F, Le Caer H, Moro-Sibilot D, Fournel P, Oster JP, Chatellain P, Barre P, Jeannin G, Mourlanette P, Derollez M, Herman D, Renault A, Dayen C, Lamy PJ, Langlais A, Morin F, Zalcman G; French Cooperative Thoracic Intergroup (IFCT). Randomized phase II-III study of bevacizumab in combination with chemotherapy in previously untreated extensive small-cell lung cancer: results from the IFCT-0802 trialdagger. Ann Oncol. 2015 May;26(5):908-914. doi: 10.1093/annonc/mdv065. Epub 2015 Feb 16.",
+          "pmid": "25688059",
+          "type": "RESULT"
+        },
+        {
+          "citation": "Negre E, Coffy A, Langlais A, Daures JP, Lavole A, Quoix E, Molinier O, Greillier L, Audigier-Valette C, Moro-Sibilot D, Westeel V, Morin F, Roch B, Pujol JL. Development and Validation of a Simplified Prognostic Score in SCLC. JTO Clin Res Rep. 2020 Feb 12;1(1):100016. doi: 10.1016/j.jtocrr.2020.100016. eCollection 2020 Mar.",
+          "pmid": "34589918",
+          "type": "DERIVED"
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "IFCT official website",
+          "url": "http://www.ifct.fr"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Intergroupe Francophone de Cancerologie Thoracique"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2013-07",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2016-03-10",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-03-09",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2012-07",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2009-09"
+      },
+      "statusVerifiedDate": "2016-03",
+      "studyFirstPostDateStruct": {
+        "date": "2009-07-02",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2009-07-01",
+      "studyFirstSubmitQcDate": "2009-07-01"
+    }
+  }
+}

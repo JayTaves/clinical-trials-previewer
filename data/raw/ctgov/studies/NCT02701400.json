@@ -1,0 +1,380 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D019583",
+          "term": "Dose Fractionation, Radiation"
+        },
+        {
+          "id": "D011879",
+          "term": "Radiotherapy Dosage"
+        },
+        {
+          "id": "D011878",
+          "term": "Radiotherapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        },
+        {
+          "id": "D013238",
+          "term": "Stereotaxic Techniques"
+        },
+        {
+          "id": "D019635",
+          "term": "Neurosurgical Procedures"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000613593",
+          "term": "durvalumab"
+        },
+        {
+          "id": "D000069473",
+          "term": "Radiation Dose Hypofractionation"
+        },
+        {
+          "id": "D016634",
+          "term": "Radiosurgery"
+        },
+        {
+          "id": "C520704",
+          "term": "tremelimumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients receive tremelimumab IV over 1 hour on day 1. Treatment repeats every 4 weeks for up to 4 courses in the absence of disease progression or unacceptable toxicity. Patients also receive durvalumab IV over 1 hour on day 1. Treatment repeats every 4 weeks for up to 1 year in the absence of disease progression or unacceptable toxicity. Patients achieving disease control may restart treatment upon evidence of progressive disease, with or without confirmation.",
+          "interventionNames": [
+            "Biological: Durvalumab",
+            "Biological: Tremelimumab"
+          ],
+          "label": "Arm I (tremelimumab, durvalumab)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients undergo stereotactic body radiation therapy (SBRT) or hypofractionated radiation therapy daily for 5 days over 1 week or for 3 fractions every other day for 1 week and then receive the same treatment as in Arm I.",
+          "interventionNames": [
+            "Biological: Durvalumab",
+            "Radiation: Hypofractionated Radiation Therapy",
+            "Radiation: Stereotactic Body Radiation Therapy",
+            "Biological: Tremelimumab"
+          ],
+          "label": "Arm II (RT, tremelimumab, durvalumab)",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm I (tremelimumab, durvalumab)",
+            "Arm II (RT, tremelimumab, durvalumab)"
+          ],
+          "description": "Given IV",
+          "name": "Durvalumab",
+          "otherNames": [
+            "MEDI4736"
+          ],
+          "type": "BIOLOGICAL"
+        },
+        {
+          "armGroupLabels": [
+            "Arm II (RT, tremelimumab, durvalumab)"
+          ],
+          "description": "Undergo hypofractionated radiation therapy",
+          "name": "Hypofractionated Radiation Therapy",
+          "otherNames": [
+            "Hypofractionated Radiotherapy",
+            "Hypofractionation"
+          ],
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "Arm II (RT, tremelimumab, durvalumab)"
+          ],
+          "description": "Undergo SBRT",
+          "name": "Stereotactic Body Radiation Therapy",
+          "otherNames": [
+            "SBRT"
+          ],
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "Arm I (tremelimumab, durvalumab)",
+            "Arm II (RT, tremelimumab, durvalumab)"
+          ],
+          "description": "Given IV",
+          "name": "Tremelimumab",
+          "otherNames": [
+            "Anti-CTLA4 Human Monoclonal Antibody CP-675,206",
+            "CP-675,206",
+            "Ticilimumab"
+          ],
+          "type": "BIOLOGICAL"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Recurrent Small Cell Lung Carcinoma"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Atlanta",
+          "country": "United States",
+          "facility": "Emory University Hospital Midtown",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          },
+          "state": "Georgia",
+          "zip": "30308"
+        },
+        {
+          "city": "Atlanta",
+          "country": "United States",
+          "facility": "Emory University/Winship Cancer Institute",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          },
+          "state": "Georgia",
+          "zip": "30322"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This randomized clinical trial studies how well tremelimumab and durvalumab with or without radiation therapy works in treating patients with small cell lung cancer that has returned after a period of improvement. Monoclonal antibodies, such as tremelimumab and durvalumab, may limit the ability of tumor cells to grow and spread by enhancing immune function. Radiation therapy uses high energy x-rays to kill tumor cells and shrink tumors. Giving tremelimumab and durvalumab together with radiation therapy may lead to improved clinical benefit.",
+      "detailedDescription": "PRIMARY OBJECTIVE:\n\nI. To assess the efficacy (progression free survival \\[PFS\\] and objective response rate \\[ORR\\]) of combined immune checkpoint inhibitor therapy as treatment for relapsed small-cell lung cancer (SCLC).\n\nSECONDARY OBJECTIVES:\n\nI. To assess the impact of antigen priming using radiation therapy (XRT) on the efficacy of immune checkpoint inhibitors.\n\nII. To determine immune related objective response rate.\n\nIII. To estimate overall survival measured as time from randomization to death from any cause.\n\nTERTIARY OBJECTIVES:\n\nI. To characterize tumor infiltrating lymphocytes (TILs) and programmed cell death 1 ligand 1 (PD-L1)/programmed cell death 1 (PD1) expression in paired tumor biopsies at baseline, end of cycle 2 and at the time of progression.\n\nII. To determine dynamic changes in cell free deoxyribonucleic acid (DNA) (cfDNA) and the immunophenotype of peripheral blood repertoire of circulating lymphocytes using multiparameter flow cytometry.\n\nIII. To determine changes in circulating cytokine mediators of inflammation and immunity using Luminex assay.\n\nOUTLINE: Patients are randomized to 1 of 2 treatment arms.\n\nARM I: Patients receive tremelimumab intravenously (IV) over 1 hour on day 1. Treatment repeats every 4 weeks for up to 4 courses in the absence of disease progression or unacceptable toxicity. Patients also receive durvalumab IV over 1 hour on day 1. Treatment repeats every 4 weeks for up to 1 year in the absence of disease progression or unacceptable toxicity. Patients achieving disease control may restart treatment upon evidence of progressive disease, with or without confirmation.\n\nARM II: Patients undergo radiation therapy daily for 5 days over 1 week or for 3 fractions every other day for 1 week and then receive the same treatment as in Arm I.\n\nAfter completion of study treatment, patients are followed up periodically."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 18,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Written informed consent and any locally-required authorization (e.g.,) obtained from the subject prior to performing any protocol-related procedures, including screening evaluations\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0, 1 or 2\n* Hemoglobin ≥ 9.0 g/dL\n* Absolute neutrophil count (ANC) ≥ 1.5 x 10⁹/L (≥ 1500 per mm³)\n* Platelet count ≥ 100 x 10⁹/L (≥ 100,000 per mm³)\n* Serum bilirubin ≤ 1.5 x institutional upper limit of normal (ULN); this will not apply to subjects with confirmed Gilbert's syndrome (persistent or recurrent hyperbilirubinemia that is predominantly unconjugated in the absence of hemolysis or hepatic pathology), who will be allowed only in consultation with their physician\n* Aspartate aminotransferase (AST) (serum glutamic oxaloacetic transaminase \\[SGOT\\])/alanine aminotransferase (ALT) (serum glutamate pyruvate transaminase \\[SGPT\\]) ≤ 2.5 x institutional upper limit of normal unless liver metastases are present, in which case it must be ≤ 5 x ULN\n* Serum creatinine clearance (CL) \\> 40 mL/min by the Cockcroft-Gault formula or by 24-hour urine collection for determination of creatinine clearance\n* Female subjects must either be of non-reproductive potential (i.e., post-menopausal by history: ≥ 60 years old and no menses for ≥ 1 year without an alternative medical cause; OR history of hysterectomy, OR history of bilateral tubal ligation, OR history of bilateral oophorectomy) or must have a negative serum pregnancy upon study entry\n* Subject is willing and able to comply with the protocol for the duration of the study including undergoing treatment and scheduled visits and examinations including follow up\n* Patients must have baseline evaluations performed prior to the first dose of study drug and must meet all inclusion and exclusion criteria\n* Patients must have histologically or cytologically confirmed small cell lung cancer\n* Patients must have measurable disease, defined as at least one lesion (excluding the lesion for XRT) that can be accurately measured in at least one dimension (longest diameter to be recorded for non-nodal lesions and short axis for nodal lesions) as \\> 20 mm with conventional techniques or as \\> 10 mm with spiral computed tomography (CT) scan\n* Patient must have failed or found to be intolerant of standard frontline platinum-based regimens and must not have received \\> 2 prior lines of therapy (nota bene \\[NB\\]: retreatment with a platinum-based doublet for sensitive relapse counts as another line therapy; however substitution of cisplatin with carboplatin or vice versa due to toxicity does not count as a separate regimen)\n* Negative serum pregnancy test within 48 hours before starting study treatment in women with childbearing potential\n* Ability to understand and the willingness to sign a written informed consent document\n\nExclusion Criteria:\n\n* Involvement in the planning and/or conduct of the study (applies to both AstraZeneca staff and/or staff at the study site)\n* Previous enrollment or randomization in the present study\n* Treatment with an investigational product during the last 2 weeks\n* Any previous treatment with a PD1 or PD-L1 inhibitor, including durvalumab or an anti-cytotoxic T-lymphocyte-associated protein 4 (CTLA4), including tremelimumab\n* Receipt of the last dose of anti-cancer therapy (chemotherapy, immunotherapy, endocrine therapy, targeted therapy, biologic therapy, tumor embolization, monoclonal antibodies, other investigational agent) ≤ 14 days prior to the first dose of study drug (≤ 7 days or four half-lives, whichever is longer, prior to the first dose of study drug for subjects who have received prior tyrosine kinase inhibitors \\[TKIs\\] \\[e.g., erlotinib, gefitinib and crizotinib\\] and within 6 weeks for nitrosourea or mitomycin C)\n* Mean QT interval corrected for heart rate (QTc) ≥ 470 ms calculated from 3 electrocardiograms (ECGs) using Fredericia's Correction\n* Current or prior use of immunosuppressive medication within 28 days before the first dose of durvalumab or tremelimumab, with the exceptions of intranasal and inhaled corticosteroids or systemic corticosteroids at physiological doses, which are not to exceed 10 mg/day of prednisone, or an equivalent corticosteroid\n* Any unresolved toxicity (\\> Common Terminology Criteria for Adverse Events \\[CTCAE\\] grade 2) from previous anti-cancer therapy; subjects with irreversible toxicity that is not reasonably expected to be exacerbated by the investigational product may be included (e.g., hearing loss, peripherally neuropathy)\n* Any prior grade ≥ 3 immune-related adverse event (irAE) while receiving any previous immunotherapy agent, or any unresolved irAE \\> grade 1\n* Active or prior documented autoimmune disease within the past 2 years; NOTE: subjects with vitiligo, Grave's disease, or psoriasis not requiring systemic treatment (within the past 2 years) are not excluded\n* Active or prior documented inflammatory bowel disease (e.g., Crohn's disease, ulcerative colitis)\n* History of primary immunodeficiency\n* History of allogeneic organ transplant\n* History of hypersensitivity to durvalumab or any excipient\n* History of hypersensitivity to the combination or comparator agent\n* Uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, uncontrolled hypertension, unstable angina pectoris, cardiac arrhythmia, active peptic ulcer disease or gastritis, active bleeding diatheses including any subject known to have evidence of acute or chronic hepatitis B, hepatitis C or human immunodeficiency virus (HIV), or psychiatric illness/social situations that would limit compliance with study requirements or compromise the ability of the subject to give written informed consent\n* Known history of previous clinical diagnosis of tuberculosis\n* History of leptomeningeal carcinomatosis\n* Receipt of live attenuated vaccination within 30 days prior to study entry or within 30 days of receiving durvalumab or tremelimumab\n* Female subjects who are pregnant, breast-feeding or male or female patients of reproductive potential who are not employing an effective method of birth control\n* Any condition that, in the opinion of the investigator, would interfere with evaluation of study treatment or interpretation of patient safety or study results\n* Symptomatic or uncontrolled brain metastases requiring concurrent treatment, inclusive of but not limited to surgery, radiation and/or corticosteroids\n* Subjects with uncontrolled seizures\n* Female patients who are pregnant or breastfeeding or male or female patients of reproductive potential who are not willing to employ effective birth control from screening to 180 days after the last dose of durvalumab + tremelimumab combination therapy or 90 days after the last dose of durvalumab monotherapy, whichever is the longer time period\n* Patients receiving any other investigational agents for any reason or non-investigational agents administered for the purpose of controlling cancer growth (use of conventional external beam radiation therapy will be allowed during protocol therapy solely for palliation of localized painful lesions or bone lesions at risk of fracture provided the radiation field does not encompass any selected target lesions required for assessment)",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Tremelimumab and Durvalumab With or Without Radiation Therapy in Patients With Relapsed Small Cell Lung Cancer",
+      "nctId": "NCT02701400",
+      "officialTitle": "A Randomized Study of Tremelimumab Plus Durvalumab Combination With or Without Radiation in Relapsed Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "IRB00086004"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Emory University"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "CTRP (Clinical Trial Reporting Program)",
+          "id": "NCI-2016-00026",
+          "type": "REGISTRY"
+        },
+        {
+          "domain": "AstraZeneca",
+          "id": "ESR-14-10531",
+          "type": "OTHER"
+        },
+        {
+          "domain": "Emory University/Winship Cancer Institute",
+          "id": "Winship3112-15",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "description": "Change in circulating and tumor-infiltrating lymphocytes between baseline and on-treatment samples at the end of Cycle 1. The proportion was calculated as the number of specific lymphocytes subset out of the total number of lymphocytes at baseline compared to the same proportion at the end of cycle 1.",
+          "measure": "Change From Baseline in the Proportion of Lymphocyte Subset (CD8+ICOS+) Between Baseline and On-Treament (End of Cycle 1)",
+          "timeFrame": "Result presented for assessment at baseline and the end of cycle 1."
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "Time from initiation of therapy to objective disease progress or death",
+          "measure": "Progression Free Survival (PFS)",
+          "timeFrame": "From initiation of systemic therapy to first documented disease progression, assessed through study completion, up to 2 years"
+        },
+        {
+          "description": "Disease response to therapy measured according to RECIST 1.1 criteria",
+          "measure": "Objective Response Rate",
+          "timeFrame": "After every 2 cycles of treatment (1 cycle = 4 weeks), assessed through study completion, up to 2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Disease response to treatment using immune-related response rate (irRR) criteria",
+          "measure": "Immune-related Objective Response Rate",
+          "timeFrame": "Assessed after every 2 cycles (1 cycle = 4 weeks) on treatment; assessed through study completion, up to 2 years"
+        },
+        {
+          "description": "Time interval from entering the study until death",
+          "measure": "Overall Survival",
+          "timeFrame": "From randomization until death from any cause, assessed through study completion, up to 2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Pakkala S, Higgins K, Chen Z, Sica G, Steuer C, Zhang C, Zhang G, Wang S, Hossain MS, Nazha B, Beardslee T, Khuri FR, Curran W, Lonial S, Waller EK, Ramalingam S, Owonikoko TK. Durvalumab and tremelimumab with or without stereotactic body radiation therapy in relapsed small cell lung cancer: a randomized phase II study. J Immunother Cancer. 2020 Dec;8(2):e001302. doi: 10.1136/jitc-2020-001302.",
+          "pmid": "33428583",
+          "type": "DERIVED"
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "Journal Manuscript",
+          "url": "https://orcid.org/0000-0002-7724-7728"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "AstraZeneca"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Emory University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Emory University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2020-08-07",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2021-06-22",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-05-28",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2020-08-07",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2021-06-22",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2020-11-05",
+      "resultsFirstSubmitQcDate": "2021-05-28",
+      "startDateStruct": {
+        "date": "2016-04-14",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2021-05",
+      "studyFirstPostDateStruct": {
+        "date": "2016-03-08",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2016-02-23",
+      "studyFirstSubmitQcDate": "2016-03-02"
+    }
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Subjects receive Ivonescimab+Cadonilimab + Etoposide+Carboplatin for 4 cycles followed by Ivonescimab and Cadonilimab until progression.",
+          "interventionNames": [
+            "Drug: Ivonescimab",
+            "Drug: Cadonilimab",
+            "Drug: Etoposide",
+            "Drug: Carboplatin"
+          ],
+          "label": "ES-SCLC :Ivonescimab and Cadonilimab plus Chemotherapy",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "ES-SCLC :Ivonescimab and Cadonilimab plus Chemotherapy"
+          ],
+          "description": "20mg/kg，IV infusion，Day1，Q3W",
+          "name": "Ivonescimab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "ES-SCLC :Ivonescimab and Cadonilimab plus Chemotherapy"
+          ],
+          "description": "10mg/kg，IV infusion，Day8，Q6W",
+          "name": "Cadonilimab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "ES-SCLC :Ivonescimab and Cadonilimab plus Chemotherapy"
+          ],
+          "description": "100mg/kg，IV infusion，Day1-3，Q3W",
+          "name": "Etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "ES-SCLC :Ivonescimab and Cadonilimab plus Chemotherapy"
+          ],
+          "description": "AUC 5，IV infusion，Day1，Q3W",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Chengdu",
+          "country": "China",
+          "facility": "West China Hospital, Sichuan University",
+          "geoPoint": {
+            "lat": 30.66667,
+            "lon": 104.06667
+          },
+          "state": "Sichuan",
+          "status": "RECRUITING"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a phase II study. All patients are treatment naive extensive stage small cell lung cancer(ES-SCLC), Eastern Cooperative Oncology Group (ECOG) performance status 0-1. The purpose of this study is to evaluate the efficacy and safety of Ivonescimab and Cadonilimab in combination with chemotherapy in patients with ES-SCLC."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 80,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1.Ability to understand and voluntarily sign a written informed consent form (ICF), which must be signed before the specified study procedures required for the study are performed； 2.18 to 75 years old (at the time of inform consent obtained)； 3.Have an Eastern Cooperative Oncology Group (ECOG) performance status of 0-1； 4.Have a life expectancy of at least 3 months； 5.Have histologically- or cytologically-confirmed diagnosis of Extensive Stage SCLC； 6.Had not received previous systemic therapy; Or ES-SCLC patients who had received definitive chemoradiotherapy for limited-stage small-cell lung cancer but had disease progression \\> 6 months earlier; 7.Have measurable disease based on Response Evaluation Criteria in Solid Tumors (RECIST) 1.1 assessed by investigator； 8.Be able to provide formalin fixed, paraffin-embedded (FFPE) tumor tissue obtained from either a core or excisional tumor biopsy； 9.Have adequate organ function； 10.All female and male subjects of reproductive potential must agree to use an effective method of contraception, as determined by the Investigator, during and for 120 days after the last dose of study treatment；\n\nExclusion Criteria:\n\n1. Active malignancies within the past 5 years, with the exception of tumors in this study and cured local tumors；\n2. Received palliative local treatment, non-specific immunomodulatory treatment within 2 weeks prior to the first dose; and Chinese herbal medicine or traditional Chinese medicinal products with anti-tumor indications within 1 weeks prior to the first dose；\n3. Subjects who received any prior treatments targeting the mechanism of tumor immunity；\n4. Subjects who received any prior anti-angiogenic therapy；\n5. Tumor surrounds important blood vessels or has obvious necrosis, cavitation, or invades surrounding important organs and blood vessels；\n6. Active autoimmune disease requiring systemic treatment within 2 years prior to the start of study treatment；\n7. Symptomatic metastases of the central nervous system；\n8. Presence of clinically symptomatic pleural effusion, pericardial effusion, or ascites requiring frequent drainage；\n9. History of perforation of the gastrointestinal tract and/or fistula, history of gastrointestinal obstruction (including incomplete intestinal obstruction requiring parenteral nutrition), extensive bowel resection (partial colectomy or extensive small bowel resection, complicated by chronic diarrhea) within 6 months before the first study drug administration；\n10. Has known active Hepatitis B (e.g., HBsAg reactive) or Hepatitis C (e.g., HCV RNA \\[qualitative\\] is detected);\n11. History of myocardial infarction, unstable angina, cardiac or other vascular stenting, angioplasty, or surgery within 12 months prior to day 1 of study treatment;\n12. Severe infection within 4 weeks prior to the first dose, including but not limited to comorbidities requiring hospitalization, sepsis, or severe pneumonia; active infection that has received systemic anti-infective therapy within 2 weeks prior to the first dose (excluding antiviral therapy for hepatitis B or C)；\n13. Concurrent enrollment in another clinical study, unless it is a noninterventional clinical study or the follow-up period of the interventional study is more than 4 weeks from the last dose of the prior clinical study or more than 5 half-lives of the prior study drug, whichever is shorter.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Phase II Study of Ivonescimab and Cadonilimab in Combination with Chemotherapy in Patients with ES-SCLC",
+      "nctId": "NCT06769971",
+      "officialTitle": "Phase II Study of Ivonescimab (PD1/VEGF Bispecific) and Cadonilimab（PDL1/CTLA4 Bispecific）in Combination with Etoposide and Carboplatin As First-line Therapy in Patients with Extensive Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "HX-AK112-02"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Sichuan University"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "ORR",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "description": "Grade 3-4 AEs",
+          "measure": "Safety",
+          "timeFrame": "Up to approximately 2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "DCR",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "DOR",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "TTR",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "PFS",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "measure": "OS",
+          "timeFrame": "Up to approximately 2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "isUsExport": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Sichuan University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Sichuan University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-01-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-01-06",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2026-12-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2025-02-01",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2025-01",
+      "studyFirstPostDateStruct": {
+        "date": "2025-01-10",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-01-06",
+      "studyFirstSubmitQcDate": "2025-01-06"
+    }
+  }
+}

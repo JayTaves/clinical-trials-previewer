@@ -1,0 +1,249 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D014054",
+          "term": "Tomography"
+        },
+        {
+          "id": "D003952",
+          "term": "Diagnostic Imaging"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008279",
+          "term": "Magnetic Resonance Imaging"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Each subject receives a single intravenous injection of DLL3-targeted probe and undergoes PET/CT imaging within the specified time.",
+          "interventionNames": [
+            "Diagnostic Test: conventional imaging (CT, MRI or 18F-FDG PET/CT), DLL3-targeted PET/CT"
+          ],
+          "label": "DLL3-targeted PET/CT",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "DLL3-targeted PET/CT"
+          ],
+          "description": "Participants will undergo DLL3-Targeted PET/CT imaging for the evaluation of tumor lesions. Imaging findings will be compared with conventional imaging modalities as part of the study analysis.",
+          "name": "conventional imaging (CT, MRI or 18F-FDG PET/CT), DLL3-targeted PET/CT",
+          "type": "DIAGNOSTIC_TEST"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "PET/CT",
+        "Small Cell Lung Cancer ( SCLC )",
+        "DLL3-targeted PET/CT",
+        "Delta-like Protein 3"
+      ],
+      "keywords": [
+        "DLL3-targeted PET/CT",
+        "PET/CT",
+        "Small Cell Lung Cancer",
+        "SCLC",
+        "Delta-like protein 3"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Xiamen",
+          "country": "China",
+          "facility": "The First Affiliated Hospital of Xiamen University",
+          "geoPoint": {
+            "lat": 24.47979,
+            "lon": 118.08187
+          },
+          "state": "Fujian",
+          "status": "RECRUITING",
+          "zip": "361000"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The objective of the study is to evaluate the diagnostic value of DLL3-targeted PET/CT in patients with suspected or histologically confirmed small cell lung cancer, and to compare with conventional imaging modalities.",
+      "detailedDescription": "This study is designed to investigate DLL3-targeted PET/CT as a noninvasive approach for detecting tumor lesions in patients with suspected or confirmed small cell lung cancer (SCLC).In this research, patients with SCLC or highly suspected recurrence detection underwent contemporaneous DLL3-targeted PET/CT and conventional imaging (such as CT, MRI or 18F-FDG) either for an initial assessment or for metastases or highly suspected recurrence detection. Tumor uptake was quantified by the maximum standardized uptake value (SUVmax). By correlating immunohistochemistry with tumor uptake of the DLL3-targeted tracer, the investigators will explore the feasibility of visualizing tumor DLL3 expression using DLL3-targeted PET. The numbers of positive tumor lesions of conventional imaging and DLL3-targeted PET/CT were recorded by visual interpretation. The diagnostic accuracy of DLL3-targeted was calculated and compared to conventional imaging."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "DIAGNOSTIC"
+      },
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Adult patients (aged 18 years or older);\n* Patients with suspected, newly diagnosed, and previously treated small cell lung cancer(supporting evidence may include imaging findings and pathology report);\n* Serum ProGRP or NSE level ≥ 3 times the upper limit of normal;\n* Patients who were able to provide informed consent (signed by participant, parent or legal representative) and assent according to the guidelines of the Clinical Research Ethics Committee.\n* Estimated life expectancy of more than 3 months, as assessed by the investigator, and ability to comply with study procedures and scheduled visits;\n\nExclusion Criteria:\n\n* The inability or unwillingness of the research participant or legal representative to provide written informed consent.\n* Inability to complete PET/CT imaging.",
+      "healthyVolunteers": false,
+      "maximumAge": "80 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "DLL3-Targeted PET/CT in Small Cell Lung Cancer",
+      "nctId": "NCT07677787",
+      "officialTitle": "Delta-like Protein 3 (DLL3)- Targeted PET Imaging in Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "XMYY-2026KY105"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "The First Affiliated Hospital of Xiamen University"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Vital signs, including body temperature, pulse rate, respiratory rate, systolic blood pressure, and diastolic blood pressure, will be monitored before and after administration of the DLL3-targeted tracer. Participants with at least one clinically significant abnormality in vital signs after tracer administration, as determined by the investigator, will be reported.\n\nUnit of Measure: Participants",
+          "measure": "Number of Participants With Clinically Significant Abnormal Vital Signs After Administration of the DLL3-targeted Tracer",
+          "timeFrame": "1 day"
+        },
+        {
+          "description": "Radiation dosimetry will be calculated using serial whole-body PET/CT imaging after administration of the DLL3-targeted tracer. Time-activity curves will be generated for major organs, and absorbed doses will be estimated using standard internal dosimetry software (e.g., OLINDA/EXM). Unit of Measure: Absorbed radiation dose (mGy/MBq).",
+          "measure": "Radiation absorbed dose of the DLL3-targeted PET tracer in normal organs and whole body",
+          "timeFrame": "1 year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Tumor DLL3 expression will be quantified using immunohistochemistry (IHC) and reported as an H-score (range 0-300). Tumor uptake of the DLL3-targeted PET tracer will be measured as maximum standardized uptake value (SUVmax) on PET/CT imaging. The correlation between DLL3 IHC H-score and PET SUVmax will be analyzed to evaluate the feasibility of noninvasively visualizing and quantifying tumor DLL3 expression using DLL3-targeted PET imaging.",
+          "measure": "Correlation between tumor DLL3 expression assessed by immunohistochemistry (H-score) and tumor uptake of the DLL3-targeted PET tracer (SUVmax)",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "Lesion detection rate of 68Ga-DLL3 PET/CT",
+          "timeFrame": "The number and proportion of primary and metastatic lesions detected by 68Ga-DLL3 PET/CT compared with conventional imaging modalities (CT, MRI, bone scintigraphy, or 18F-FDG PET/CT, as applicable)."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "The First Affiliated Hospital of Xiamen University"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2028-05-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-12-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-24",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2028-05-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-05-09",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-05",
+      "studyFirstPostDateStruct": {
+        "date": "2026-07-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-06-08",
+      "studyFirstSubmitQcDate": "2026-06-25"
+    }
+  }
+}

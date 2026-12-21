@@ -1,0 +1,359 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "The induction phase will consist of four cycles of ZKAB001 plus chemotherapy, with each cycle being 21 days in duration. On Day 1 of each cycle, patients will receive drug infusions in the following order:\n\nZKAB001 → carboplatin → etoposide",
+          "interventionNames": [
+            "Biological: ZKAB001",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "ZKAB001＋carboplatin+etoposide",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "The induction phase will consist of four cycles of placebo plus chemotherapy, with each cycle being 21 days in duration. On Day 1 of each cycle, all eligible patients will receive drug infusions in the following order:\n\nplacebo → carboplatin → etoposide",
+          "interventionNames": [
+            "Drug: Placebo",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "placebo + carboplatin + etoposide",
+          "type": "PLACEBO_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "ZKAB001＋carboplatin+etoposide"
+          ],
+          "description": "Patients will receive ZKAB001 5mg/kg administered by IV infusion every 21days，",
+          "name": "ZKAB001",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "armGroupLabels": [
+            "placebo + carboplatin + etoposide"
+          ],
+          "description": "Patients will receive placebo administered by IV infusion every 21days.",
+          "name": "Placebo",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "ZKAB001＋carboplatin+etoposide",
+            "placebo + carboplatin + etoposide"
+          ],
+          "description": "Carboplatin should be administered after completion of placebo/ZKAB001 by IV infusion over 30-60 minutes to achieve an initial target AUC of 5 mg/mL/min. Carboplatin and etoposide will be used for a total of 4 cycles， followed by placebo/ZKAB001 maintenance therapy.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "ZKAB001＋carboplatin+etoposide",
+            "placebo + carboplatin + etoposide"
+          ],
+          "description": "Etoposide (100 mg/m\\^2) should be administered intravenously over 60 minutes following carboplatin administration. On Days 2 and 3 of each cycle, etoposide 100 mg/m2) should be administered intravenously over 60 minutes.\n\nCarboplatin and etoposide will be used for a total of 4 cycles， followed by placebo/ZKAB001 maintenance therapy.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small-cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai Chest Hospital",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "state": "Shanghai Municipality",
+          "zip": "021"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a randomized, Phase III, multicenter, double-blinded, placebo-controlled study designed to evaluate the safety and efficacy of ZKAB001 in combination with carboplatin + etoposide compared with treatment with placebo + carboplatin + etoposide in patients who have ES-SCLC and are untreated for their extensive-stage disease.",
+      "detailedDescription": "This study is a randomized, double-blind, placebo-controlled multicenter III study.\n\nEligible patients will randomly enter the trial group or control group at 1:1, that is, ZKAB001+ carboplatin + etoposide or placebo + carboplatin + etoposide, with a treatment cycle every 3 weeks. There are 4 cycles of chemotherapy.\n\nStratification factors included gender (male / female), PS score (0/1) and brain metastasis (yes / no).\n\nThe study included screening period, treatment period (subjects received study treatment until confirmed disease progression, or intolerable toxic reaction, or reached the maximum medication cycle of 2 years, or the subject voluntarily requested the end of the study treatment) and follow-up period (including safety follow-up and survival follow-up)."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Randomized, double-blind, placebo-controlled",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 498,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Both men and women, age ≥ 18 years.\n2. Small Cell Lung Cancer confirmed by histology or cytology.\n3. Extensive-stage SCLC (defined as AJCC 8th Edition IV (Tany,Nany,M1a/b/c), or T3-4 cannot be included in a tolerable radiotherapy plan due to multiple pulmonary nodules or tumor/nodule size).\n4. Have not received first-line systemic treatment for ES-SCLC in the past.\n5. surgery and adjuvant therapy for cure, such as radiotherapy and chemotherapy, were performed in the past, and there was no treatment interval of at least 6 months from the last chemotherapy, radiotherapy or radiotherapy or chemotherapy to the diagnosis of ES-SCLC.\n6. ECOG PS 0,1.\n7. The estimated survival ≥ 8 weeks.\n8. CT or MRI scan with at least one measurable lesion (according to RECIST v1.1) ≤ 28 days before administration of the first study drug.\n9. Male partners of childbearing age and female subjects of childbearing age must have contraception within 6 months after signing the informed consent form to the last study of the drug, and the (HCG) test of human chorionic gonadotropin in blood / urine of female subjects of childbearing age must be negative 7 days before the first use of the drug.\n10. Before the first dose , the laboratory test values meets the following conditions: (1) Blood routine test (corrected without blood transfusion and hematopoietic factor drugs within 14 days before screening): White blood cell count ((WBC) ≥ 3.0x10\\^9); absolute neutrophil count ((ANC)) ≥ 1.5x10\\^9; platelet (PLT) ≥ 100x10\\^9; hemoglobin content ((hGB) ≥ 90g). (2) Liver function: aspartate aminotransferase (AST) ≤ 2.5 ULN, alanine liver aminotransferase (ALT) ≤ 2.5 ULN; ALT and AST \\< 5 ULN; serum total bilirubin (TBIL) ≤ 1.5 ULN; albumin (ALB) ≥ 30 g L; (3) Renal function: serum creatinine ≤ 1.5 ULN or creatinine clearance rate (Ccr) ≥ 40 mL/min (Cockcroft/Gault formula). (4) Coagulation function: international standardized ratio (INR) ≤ 1.5 ULN, activated partial thromboplastin time (APTT) ≤ 1.5 ULN; (5) alkaline phosphatase (ALP) ≤ 2.5 ULN, bone metastasis subjects, ALP ≤ 5 ULN.\n11. Tumor tissue samples that can meet the the requirements of PD-L1 expression detection can be provided within 4 weeks from the screening period to 4 weeks after enrollment.\n12. Sign informed consent form voluntarily，have good compliance and cooperation with follow-up.\n\nExclusion Criteria:\n\n1. Received any T cell costimulatory or immune checkpoint inhibitors before entering the group, including, but not limited to, cytotoxic T lymphocyte associated antigen-4 (CTLA-4) inhibitors, PD-1 inhibitors, PD-L1/2 inhibitors or other drugs targeting T cells; previously received anti-vascular endothelial growth factor (VEGF) or vascular endothelial growth factor receptor (VEGFR) therapy.\n2. Active brain metastasis or meningeal metastasis. Patients with brain metastasis after treatment need to meet the following conditions: asymptomatic; no imaging evidence of progress ≥ 4 weeks after treatment; completion of treatment within 7 days before the first dose of the study drug; and no need to receive systemic corticosteroids (\\> 10mg/ prednisone or equivalent) less than 14 days before the first dose of the study drug. If a new asymptomatic brain metastasis is found during the screening period, radiotherapy and/or surgery are required.\n\n   If all other criteria are met after treatment, additional brain scans are not required before randomization.\n3. The completion time of radiotherapy for the brain and palliative radiotherapy for the focus of bone disease is less than 7 days before the first dose of the study drug.\n4. Active, known or suspected autoimmune diseases, including, but not limited to, myasthenia gravis, myositis, autoimmune hepatitis, systemic lupus erythematosus, rheumatoid arthritis, inflammatory bowel disease, vascular thrombosis associated with antiphospholipid syndrome, Wegener's granuloma, Sjogren's syndrome, Guillain-Barre syndrome, multiple sclerosis, vasculitis or glomerulonephritis. Only cases of residual hypothyroidism due to autoimmune thyroiditis, controlled type I diabetes, or no recurrence expected in the absence of external stimulation that require hormone replacement therapy can be included. Only patients with eczema, psoriasis, neurodermatitis or vitiligo (psoriatic arthritis patients will need to be excluded) can be enrolled in the group if they meet the following conditions: the area covered by the rash must be less than 10% of the body surface area; the disease is well controlled at the baseline level, requiring only inefficient topical steroids, and those with no acute exacerbation in the past 12 months can be enrolled.\n5. Uncontrolled pleural effusion, pericardial effusion or ascites requiring repeated drainage (once a month or more frequently). Patients who use indwelling catheters are allowed to be selected.\n6. Corticosteroids (\\> 10 mg/ prednisone or equivalent dose) or other immunosuppressants were used within 14 days before the first study. Inhalation or topical use of steroids and adrenal replacement steroids are allowed in the absence of active autoimmune disease; for patients receiving short-term, systemic immunosuppressive therapy, for example, glucocorticoids for nausea, vomiting, or allergic reaction management or preventive use can be admitted after consultation with the sponsor. Allow the use of salt corticosteroids in the treatment of postural hypotension and the use of low-dose glucocorticoid supplements in the treatment of adrenocortical insufficiency.\n7. Patients who had been vaccinated or planned to receive live vaccines within 4 weeks before drug administration were studied for the first time.\n8. Major surgery was performed within 4 weeks before drug administration, or major surgery was planned during the study period.\n9. Interstitial pneumonia (ILD) disease, drug-induced pneumonia, radiation pneumonia requiring steroid treatment or active pneumonia with clinical symptoms.\n10. Active pulmonary tuberculosis or screening patients with a history of active pulmonary tuberculosis infection within 1 year before treatment, whether treated or not.\n11. Uncontrolled cardiovascular diseases, such as: (1) New York Heart Association (NYHA) grade 2 or above heart failure (2) unstable angina pectoris (3) myocardial infarction or cerebrovascular accident within 6 months (4) clinically significant supraventricular or ventricular arrhythmias need to be treated.\n12. Uncontrolled active infections (e.g. need intravenous antibiotics, antifungal or antiviral therapy).\n13. Active hepatitis B or C (unless HBV-DNA titer \\< 500IU/mL or copy number \\< 1000copies/ml, HCV-RNA negative after antiviral treatment can be included in), HIV positive or known history of acquired immunodeficiency syndrome.\n14. Known allergies to research drugs or excipients, and known severe allergic reactions to any monoclonal antibody; allergic history of carboplatin or etoposide.\n15. Patients who have previously received allogeneic bone marrow transplantation or solid organ transplantation.\n16. Other malignant tumors occurred less than 5 years before the first dose, except for fully treated cervical carcinoma in situ, basal cell or squamous cell skin cancer, local prostate cancer after radical resection, and ductal carcinoma in situ after radical mastectomy.\n17. Have been treated with any other experimental drugs or participated in another interventional clinical study within 4 weeks before signing ICF.\n18. Pregnant or lactating women.\n19. Known cases of mental illness, alcohol abuse, inability to quit smoking, drug use or substance abuse.\n20. Other situations judged by the investigators to be unsuitable for inclusion in the group",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study of Carboplatin Plus Etoposide With or Without ZKAB001 (Anti-PD-L1 Antibody) in Patients With ES-SCLC",
+      "nctId": "NCT04878016",
+      "officialTitle": "A Phase III, Randomized，Double-blind Placebo-controlled Study of Carboplatin Plus Etoposide With or Without ZKAB001 (Anti-PD-L1 Antibody) in Patients With Untreated Extensive-stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "ZKAB001-LEES-2020-07"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Lee's Pharmaceutical Limited"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "The time from the date of randomization to the date of death from any cause.",
+          "measure": "overall survival",
+          "timeFrame": "2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The time between the date of randomization and the date of first documented disease progression or death, whichever occurs first.",
+          "measure": "progression free survival",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "ORR is defined as either an unconfirmed CR or a PR, as determined by the investigator using RECIST v1.1.",
+          "measure": "objective response rate",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "It refers to the percentage of patients with the best overall efficacy of CR, PR and SD and maintained for more than 4 weeks in patients who can evaluate the efficacy.",
+          "measure": "disease control rate",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "DOR is defined as the time interval from the date of the first occurrence of a CR or PR (whichever status is recorded first) until the first date that progressive disease or death is documented, whichever occurs first.",
+          "measure": "duration of response",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "Time to deterioration will be measured using the EORTC QLQ-C30.",
+          "measure": "Time to Deterioration",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "Time to deterioration will be measured using the EORTC QLQ-LC13.",
+          "measure": "Time to Deterioration",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "Incidence, nature, and severity of adverse events graded according to the NCI CTCAE v5.0",
+          "measure": "Safety Outcome Measures",
+          "timeFrame": "2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Chen Z, Chen J, Huang D, Zhang W, Wu L, Yi T, Wang Q, Han L, Tan L, Li Y, Zhang Z, Li N, Li J, Zhang T, Hu Y, Sun H, Wu Y, He Z, Yang R, Cheng P, Li X, Shi J, Yu G, Ma D, Li BX, Dai X, Wong M, Li Y, Yu X, Lu S; Socazolimab Study Group. A multicenter, randomized, double-blind, placebo-controlled phase 3 study of Socazolimab or placebo combined with carboplatin and etoposide in the first-line treatment of extensive-stage small cell lung cancer. Signal Transduct Target Ther. 2025 Jan 13;10(1):28. doi: 10.1038/s41392-024-02115-5.",
+          "pmid": "39800716",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Lu S, Chen Z, Cui J, Guo R, Li Z, Li BX, Dai X. Efficacy and Safety of Anti-Programmed Death-Ligand 1 Monoclonal Antibody Socazolimab With Carboplatin and Etoposide for Extensive-Stage SCLC: Results From the Phase 1b Clinical Trial. JTO Clin Res Rep. 2023 Feb 28;4(4):100478. doi: 10.1016/j.jtocrr.2023.100478. eCollection 2023 Apr.",
+          "pmid": "37020926",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Lee's Pharmaceutical Limited"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2023-10-13",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-02-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-02-01",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2023-10-13",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2021-07-15",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-02",
+      "studyFirstPostDateStruct": {
+        "date": "2021-05-07",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-04-29",
+      "studyFirstSubmitQcDate": "2021-05-06"
+    }
+  }
+}

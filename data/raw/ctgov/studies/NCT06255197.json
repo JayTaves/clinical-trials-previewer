@@ -1,0 +1,236 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D000077192",
+          "term": "Adenocarcinoma of Lung"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients who were diagnosed with lung cancer and received surgical resection in participating medical centers during the designed study period.",
+          "label": "Patients with surgically resected lung cancer"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer",
+        "Lung Adenocarcinoma",
+        "Lung Squamous Cell Carcinoma",
+        "Non Small Cell Lung Cancer",
+        "Small-cell Lung Cancer"
+      ],
+      "keywords": [
+        "Lung cancer",
+        "Surgery",
+        "Real world"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "National Cancer Center/National Clinical Research Center for Cancer/Cancer Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "state": "Beijing Municipality",
+          "status": "RECRUITING",
+          "zip": "100021"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is a multi-center, observational, real-world study for patients with resected lung cancers in China. With the help of a properly designed data processing algorithm and extensively performed data quality assurance, this study aims to harness the potential of real-world big data to (1) describe characteristics and treatment patterns and their evolving trends; (2) discover features associated with overall survival; and (3) address recently-emerging clinical questions.",
+      "detailedDescription": "Lung cancer is the leading cause of cancer-related deaths in China. The recent decade witnessed rapid evolving of demographics, pathological features and prognoses of patients with surgically resected lung cancers. The introduction of minimally invasive surgery (MIS) concept and techniques, targeted therapy and immunotherapy changed treatment landscape for patients with surgically resected lung cancers. With more early-stage lung cancers discovered due to the application of CT screening, questions focusing on extent of lung resection, lymph node dissection, application of targeted or immune-therapy to early-stage lung cancers are emerging. This study aims to create a cohort of patients with surgically resected lung cancers and an analytic framework to address the aforementioned clinical questions."
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "OTHER"
+      },
+      "enrollmentInfo": {
+        "count": 60000,
+        "type": "ESTIMATED"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age above 18.\n* Have received surgical resection for lung malignancies.\n\nExclusion Criteria:\n\n* Participants whose data are of low quality, poor completeness or poor internal linkage.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Participants eligible for this study would be screened from consecutive patients who received surgical resection for lung malignancies in participating medical centers during the designed study period."
+    },
+    "identificationModule": {
+      "briefTitle": "Characteristics, Treatment Patterns and Outcomes for Patients With Surgically Resected Lung Cancers",
+      "nctId": "NCT06255197",
+      "officialTitle": "Characteristics, Treatment Patterns and Outcomes for Patients With Surgically Resected Lung Cancers",
+      "orgStudyIdInfo": {
+        "id": "LungReal_01"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Cancer Institute and Hospital, Chinese Academy of Medical Sciences"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Time from surgery to death from any cause.",
+          "measure": "Overall survival",
+          "timeFrame": "January 2014 to December 2031"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Demographics, symptoms at diagnosis, tobacco exposure, family history, previous medical history, etc.",
+          "measure": "Baseline characteristics of included participants",
+          "timeFrame": "January 2014 to December 2028"
+        },
+        {
+          "description": "Extent of lung resection and lymph node dissection, application of certain surgical techniques or not; application of chemotherapy, targeted therapy, immunotherapy and/or radiotherapy before and/or after surgery.",
+          "measure": "Treatment patterns of included participants",
+          "timeFrame": "January 2014 to December 2028"
+        },
+        {
+          "description": "Location, size, classification, presence or absence of certain pathological features of resected tumor(s); number of metastasized and dissected lymph nodes in each station.",
+          "measure": "Pathological characteristics of included participants",
+          "timeFrame": "January 2014 to December 2028"
+        },
+        {
+          "description": "Features within the range of collected baseline characteristics, treatment patterns and pathological characteristics that are associated with overall survival.",
+          "measure": "Features associated with overall survival",
+          "timeFrame": "First analysis is anticipated to be performed from April to August 2024; the final analysis is anticipated in 2032."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Cancer Institute and Hospital, Chinese Academy of Medical Sciences"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2031-12-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-02-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-02-14",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2028-12-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2019-11-04",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-01",
+      "studyFirstPostDateStruct": {
+        "date": "2024-02-13",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-02-04",
+      "studyFirstSubmitQcDate": "2024-02-04"
+    }
+  }
+}

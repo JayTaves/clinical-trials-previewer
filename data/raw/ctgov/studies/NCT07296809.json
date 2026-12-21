@@ -1,0 +1,370 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D004333",
+          "term": "Drug Administration Routes"
+        },
+        {
+          "id": "D004358",
+          "term": "Drug Therapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D007267",
+          "term": "Injections"
+        },
+        {
+          "id": "C087128",
+          "term": "18-O-demethylcervinomycin A2"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants will receive KL-A167 followed by SKB500",
+          "interventionNames": [
+            "Drug: SKB500 Powder for Injection",
+            "Drug: KL-A167 Injection"
+          ],
+          "label": "1. SKB500+KL-A167",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants will receive KL-A167 followed by SKB500 with Carboplatin",
+          "interventionNames": [
+            "Drug: SKB500 Powder for Injection",
+            "Drug: KL-A167 Injection",
+            "Drug: Carboplatin Injection"
+          ],
+          "label": "2. SKB500 +KL-A167+Carboplatin",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants will receive KL-A167 followed by SKB500, Carboplatin with Etoposide",
+          "interventionNames": [
+            "Drug: SKB500 Powder for Injection",
+            "Drug: KL-A167 Injection",
+            "Drug: Carboplatin Injection",
+            "Drug: Etoposide Injection"
+          ],
+          "label": "3. SKB500+KL-A167+Carboplatin+Etoposide",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "1. SKB500+KL-A167",
+            "2. SKB500 +KL-A167+Carboplatin",
+            "3. SKB500+KL-A167+Carboplatin+Etoposide"
+          ],
+          "description": "SKB500 will be administered as an intravenous (IV) infusion, every 3 weeks on Day 1 of each 21-day cycle and the dose will be determined based on the efficacy and safety data from the SKB500-I-01 study.",
+          "name": "SKB500 Powder for Injection",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "1. SKB500+KL-A167",
+            "2. SKB500 +KL-A167+Carboplatin",
+            "3. SKB500+KL-A167+Carboplatin+Etoposide"
+          ],
+          "description": "KL-A167 will be administered as an intravenous (IV) infusion every 3 weeks on Day 1 of each 21-day cycle (1200mg)",
+          "name": "KL-A167 Injection",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "2. SKB500 +KL-A167+Carboplatin",
+            "3. SKB500+KL-A167+Carboplatin+Etoposide"
+          ],
+          "description": "Carboplatin will be administered as an intravenous (IV) infusion every 3 weeks on Day 1 of each 21-day cycle（AUC 5, Cycles 1-4)",
+          "name": "Carboplatin Injection",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "3. SKB500+KL-A167+Carboplatin+Etoposide"
+          ],
+          "description": "Etoposide will be administered as an intravenous (IV) infusion every 3 weeks on Day 1, 2, and 3 of each 21-day cycle (100 mg/m\\^2, Cycles 1-4).",
+          "name": "Etoposide Injection",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Guangzhou",
+          "country": "China",
+          "facility": "Guangdong Provincial People's Hospital",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          },
+          "state": "Guangdong",
+          "status": "RECRUITING"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to assess the safety, tolerability and preliminary antitumor activity of SKB500 combinations in patients with small cell lung cancer. The study is divided into two parts. Part 1 will be the safety run-in phase, and Part 2 will be the cohort expansion phase."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 80,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Male or female participants between 18 and 75 years old.\n2. Histologically or cytologically confirmed Extensive-stage small cell lung cancer (ES-SCLC):\n\n   * Cohort 1: participant has received or not received prior systemic treatment, with no more than 1 prior systemic therapy in the extensive stage.\n   * Cohort 2\\~3: participant has received no prior systemic treatment.\n3. Agree to provide fresh or archival tumor tissue for biomarker analysis.\n4. Has at least one measurable lesion according to Response Evaluation Criteria in Solid Tumors (RECIST) Version 1.1.\n5. Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.\n6. Life expectancy \\>= 12 weeks.\n7. Has adequate organ and bone marrow functions.\n8. Has recovered to grade ≤ 1 of prior anti-cancer treatment toxicities.\n9. Effective contraceptive methods should be used during the study and for 6 months after the end of treatment.\n10. Voluntarily join this study, sign the informed consent form, and can comply with the protocol-specified visits and procedures.\n\nExclusion Criteria:\n\n1. The pathology suggests the presence of both non-small cell carcinoma and small cell carcinoma components.\n2. Has previously received medications with the same target or the same toxins.\n3. Presence of spinal cord compression or clinically active central nervous system metastases.\n4. Presence of clinical symptoms caused by tumor invasion or compression of important organs and blood vessels.\n5. Severe infection within 4 weeks or active infection requiring systemic anti-infective treatment within 2 weeks prior to the first dose.\n6. With peripheral neuropathy of grade ≥ 2.\n7. History of any serious, life threatening, or permanently discontinuing adverse events mediated by immunotherapy, including infusion reactions.\n8. Presence of uncontrolled concurrent diseases, including but not limited to decompensated liver cirrhosis, nephrotic syndrome, uncontrolled metabolic disorders, Severe active peptic ulcer, gastrointestinal bleeding, gastrointestinal perforation, intestinal obstruction, etc.\n9. Serious or uncontrolled heart disease or clinical symptoms requiring treatment.\n10. History of interstitial lung disease (ILD) /noninfectious pneumonitis that require steroid treatment, or currently has ILD/noninfectious pneumonitis.\n11. Clinical severe lung damage caused by concurrent lung disease.\n12. Uncontrolled hypertension, diabetes, or repeated drainage of pleural effusion/pericardial effusion/ abdominal effusion.\n13. Pregnant or lactating women.\n14. Rapid disease deterioration in the screening process.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "SKB500 Combinations in Patients With Small Cell Lung Cancer",
+      "nctId": "NCT07296809",
+      "officialTitle": "A Phase II, Multicenter, Open-Label Study to Evaluate the Safety and Efficacy of SKB500 Combinations in Patients With Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "SKB500-II-02"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Incidence and severity of adverse events (AEs) graded by Common Terminology Criteria for Adverse Events (CTCAE) v5.0",
+          "measure": "Incidence and severity of adverse events (AEs)",
+          "timeFrame": "up to 24 months"
+        },
+        {
+          "description": "Progression-free survival (PFS) was defined as the time from baseline to the earliest date of the first objective documentation of progressive disease (PD) or death due to any cause.",
+          "measure": "Progression-free survival (PFS)",
+          "timeFrame": "up to 24 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Objective Response Rate (ORR) is the percentage of participants who achieved a best overall response of Complete Response (CR) or Partial Response (PR), assessed by Investigator based on RECIST version 1.1.",
+          "measure": "Objective Response Rate (ORR)",
+          "timeFrame": "up to 24 months"
+        },
+        {
+          "description": "Duration of Response (DOR) was defined as the time from the date of the first documentation of objective response (complete response \\[CR\\] or partial response \\[PR\\]) to the date of the first objective documentation of progressive disease (PD) or death due to any cause. DoR was measured for responding subjects (PR or CR) only.",
+          "measure": "Duration of response (DOR)",
+          "timeFrame": "up to 24 months"
+        },
+        {
+          "description": "Disease control rate (DCR) was defined as the sum of complete response (CR) rate, partial response (PR) rate, and stable disease (SD) rate. As per RECIST v1.1, CR was defined as a disappearance of all lesions, PR was defined as at least a 30% decrease in the sum of diameters of target lesions, and stable disease (SD) was defined as neither sufficient shrinkage to qualify for PR nor sufficient increase to qualify for progressive disease.",
+          "measure": "Disease control rate (DCR)",
+          "timeFrame": "up to 24 months"
+        },
+        {
+          "description": "The time from first dose to death from any cause.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "up to 24 months"
+        },
+        {
+          "measure": "Pharmacokinetic Parameter Maximum Plasma Concentration (Cmax) of SKB500-ADC, SKB500-TAB and free payload",
+          "timeFrame": "Cycle 1-4, 6, 8,12,16, every 8 cycles starting from Cycle 16 Day 1: pre-dose, post-dose (each cycle is 21 days), up to 24 months"
+        },
+        {
+          "measure": "Pharmacokinetic Parameter Minimum Plasma Concentration (Cmin) of SKB500-ADC, SKB500-TAB and free payload",
+          "timeFrame": "Cycle 1-4, 6, 8,12,16, every 8 cycles starting from Cycle 16 Day 1: pre-dose, post-dose (each cycle is 21 days), up to 24 months, up to 24 months"
+        },
+        {
+          "measure": "Anti-drug Antibodies (ADA) for SKB500",
+          "timeFrame": "Cycle 1-4, 6, 8, 12, 16, every 8 cycles starting from Cycle 16 Day 1: pre-dose, (each cycle is 21 days), up to 24 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Sichuan Kelun-Biotech Biopharmaceutical Co., Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2029-12-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-05-08",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-05-05",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2028-12-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-01-30",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-05",
+      "studyFirstPostDateStruct": {
+        "date": "2025-12-22",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-11-25",
+      "studyFirstSubmitQcDate": "2025-12-08"
+    }
+  }
+}

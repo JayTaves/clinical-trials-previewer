@@ -1,0 +1,366 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000708352",
+          "term": "trilaciclib"
+        },
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "removedCountries": [
+        "Austria",
+        "Belgium",
+        "Bulgaria",
+        "Georgia",
+        "Germany",
+        "Greece",
+        "Hungary",
+        "Poland",
+        "Turkey (Türkiye)"
+      ],
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients randomized 1:1 to trilaciclib. Patients receive trilaciclib (240 mg/m²) administered once daily on Days 1 to 5 of each 21-day topotecan chemotherapy cycle.\n\nFollowing administration of trilaciclib on Days 1 to 5, patients receive topotecan (1.5 mg/m²)",
+          "interventionNames": [
+            "Drug: Trilaciclib",
+            "Drug: Topotecan"
+          ],
+          "label": "Trilaciclib (G1T28) 240 mg/m² + Topotecan 1.5 mg/m²",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients are randomized 1:1 to placebo. Patients receive placebo administered once daily on Days 1 to 5 of each 21-day topotecan chemotherapy cycle.\n\nFollowing administration of placebo on Days 1 to 5, patients receive topotecan (1.5 mg/m²).",
+          "interventionNames": [
+            "Drug: Placebo",
+            "Drug: Topotecan"
+          ],
+          "label": "Placebo + Topotecan 1.5 mg/m²",
+          "type": "PLACEBO_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Trilaciclib (G1T28) 240 mg/m² + Topotecan 1.5 mg/m²"
+          ],
+          "description": "Participants will receive intravenous trilaciclib infusion",
+          "name": "Trilaciclib",
+          "otherNames": [
+            "G1T28",
+            "CDK 4/6 inhibitor",
+            "cyclin-dependent kinase 4/6 inhibitor"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo + Topotecan 1.5 mg/m²"
+          ],
+          "description": "Participants will receive intravenous placebo infusion",
+          "name": "Placebo",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo + Topotecan 1.5 mg/m²",
+            "Trilaciclib (G1T28) 240 mg/m² + Topotecan 1.5 mg/m²"
+          ],
+          "description": "Participants will receive intravenous topotecan infusion",
+          "name": "Topotecan",
+          "otherNames": [
+            "Hycamtin"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small-cell Lung Cancer"
+      ],
+      "keywords": [
+        "myelosuppression",
+        "ES-SCLC",
+        "chemotherapy-induced myelosuppression",
+        "chemotherapy-induced neutropenia",
+        "chemotherapy-induced anemia",
+        "myeloprotection"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Seville",
+          "country": "Spain",
+          "facility": "Hospital",
+          "geoPoint": {
+            "lat": 37.38283,
+            "lon": -5.97317
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a multicenter, randomized, double-blind, placebo-controlled study to assess whether trilaciclib administered prior to topotecan is non-inferior to placebo administered prior to topotecan with regard to overall survival.",
+      "detailedDescription": "The study will include 3 study phases: Screening Phase, Treatment Phase, and Survival Follow-up Phase. Patients randomized in this study will receive trilaciclib/placebo + topotecan 1.5 mg/m2 until disease progression, unacceptable toxicity, withdrawal of consent, Investigator decision to discontinue treatment, or the end of the trial, whichever comes first.\n\nTrilaciclib was approved by the United States (US) Food and Drug Administration (FDA) as a treatment to decrease the incidence of chemotherapy-induced myelosuppression in adult patients when administered prior to a platinum/etoposide-containing regimen or topotecan-containing regimen for ES-SCLC. As a post-marketing requirement, the FDA asked the Sponsor to conduct a study in patients with ES-SCLC undergoing chemotherapy to evaluate survival and disease progression following trilaciclib administration in patients treated with a platinum/etoposide-containing regimen or topotecan-containing regimen with at least 2 years of follow-up. This study is designed to fulfill this requirement."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 302,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE4"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. ES-SCLC with confirmed diagnosis of SCLC by histology or cytology\n2. Progression during or after prior first or second line chemotherapy. First-line regimen must have been a platinum-containing combination.\n3. Measurable or evaluable disease as defined by RECIST v1.1\n\nExclusion Criteria:\n\n1. History of topotecan (or other topoisomerase I inhibitor) or trilaciclib treatment for SCLC\n2. Any chemotherapy, immunotherapy, biologic, investigational, or hormonal therapy for cancer treatment within 3 weeks, except for adjuvant hormonal therapy for breast cancer and prostate cancer\n3. Presence of brain metastases/leptomeningeal disease requiring immediate treatment with radiation therapy or steroids\n4. Radiotherapy within 2 weeks\n5. History of ILD/pneumonitis\n6. History of other malignancies, except for curatively treated solid tumors with no evidence of disease for ≥ 2 years or other NCS cancers",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Trilaciclib vs Placebo in Patients With Extensive Stage Small Cell Lung Cancer (ES-SCLC) Receiving Topotecan",
+      "nctId": "NCT05874401",
+      "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled Study of Trilaciclib vs Placebo in Patients With Extensive Stage Small Cell Lung Cancer (ES-SCLC) Receiving Topotecan Chemotherapy",
+      "orgStudyIdInfo": {
+        "id": "G1T28-211"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Pharmacosmos A/S"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "EU-CTR",
+          "id": "2022-502357-34-00",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "To assess the effect of trilaciclib on OS compared with placebo in patients receiving topotecan",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "From date of randomization until date of death due to any cause for those who died; or date of last contact known as alive for those who survived in the study (censored cases), assessed up to 52 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "To assess the effect of trilaciclib on Progression Free Survival (PFS) compared with placebo in patients receiving Topotecan",
+          "measure": "Anti-tumor efficacy",
+          "timeFrame": "From date of randomization until date of documented radiologic disease progression per RECIST v1.1 or death due to any cause, whichever comes first, assessed up to 52 months"
+        },
+        {
+          "description": "To assess the effect of trilaciclib on objective response rate (ORR) compared with placebo in patients receiving Topotecan",
+          "measure": "Anti-tumor efficacy",
+          "timeFrame": "From date of randomization until the occurrence of progressive disease, withdrawal of consent, or initiation of subsequent anti-cancer therapy, assessed up to 52 months"
+        },
+        {
+          "description": "To assess the effect of trilaciclib on duration of response (DOR) compared with placebo in patients receiving Topotecan",
+          "measure": "Anti-tumor efficacy",
+          "timeFrame": "From date of first objective response of complete response (CR) or partial response (PR) and the first date that progressive disease is objectively documented or death, whichever comes first, assessed up to 52 months"
+        },
+        {
+          "description": "Duration of severe (CTCAE Grade 4) neutropenia in Cycle 1",
+          "measure": "Neutrophil-related myeloprotection efficacy",
+          "timeFrame": "From date of randomization until end of cycle 1 (each cycle is 21 days)"
+        },
+        {
+          "description": "Occurrence of severe (CTCAE Grade 4) neutropenia and febrile neutropenia AEs",
+          "measure": "Neutrophil-related myeloprotection efficacy",
+          "timeFrame": "From date of randomization until end of treatment, assessed up to 52 months"
+        },
+        {
+          "description": "Occurrence of G-CSF administration",
+          "measure": "Neutrophil-related myeloprotection efficacy",
+          "timeFrame": "From date of randomization until end of treatment, assessed up to 52 months"
+        },
+        {
+          "description": "Occurrence of CTCAE Grade 3 or 4 decreased hemoglobin laboratory values and ESA administration",
+          "measure": "RBC related myeloprotection efficacy",
+          "timeFrame": "From date of randomization until end of treatment, assessed up to 52 months"
+        },
+        {
+          "description": "RBC transfusions on or after Week 5 (occurrence)",
+          "measure": "RBC related myeloprotection efficacy",
+          "timeFrame": "From date of randomization until end of Week 5"
+        },
+        {
+          "description": "RBC transfusions on or after Week 5 (number of transfusions)",
+          "measure": "RBC related myeloprotection efficacy",
+          "timeFrame": "From date of randomization until end of Week 5"
+        },
+        {
+          "description": "Occurrence of CTCAE Grade 3 or 4 decreased platelet count laboratory values and Platelet transfusions (occurrence)",
+          "measure": "Platelet related myeloprotection efficacy",
+          "timeFrame": "From date of randomization until end of treatment, assessed up to 52 months"
+        },
+        {
+          "description": "Occurrence of CTCAE Grade 3 or 4 decreased platelet count laboratory values and Platelet transfusions (number of transfusions)",
+          "measure": "Platelet related myeloprotection efficacy",
+          "timeFrame": "From date of randomization until end of treatment, assessed up to 52 months"
+        },
+        {
+          "description": "Occurrence of hospitalizations due to chemotherapy-induced myelosuppression",
+          "measure": "Myeloprotection efficacy",
+          "timeFrame": "From date of randomization until end of treatment, assessed up to 52 months"
+        },
+        {
+          "description": "Number of hospitalizations due to chemotherapy-induced myelosuppression",
+          "measure": "Myeloprotection efficacy",
+          "timeFrame": "From date of randomization until end of treatment, assessed up to 52 months"
+        },
+        {
+          "description": "To assess the effects of trilaciclib on chemotherapy dosing (delays) compared with placebo when administered prior to topotecan.",
+          "measure": "Chemotherapy dosing",
+          "timeFrame": "From the date of randomization until end of treatment, assessed up to 52 months"
+        },
+        {
+          "description": "To assess the effects of trilaciclib on chemotherapy dosing (reductions) compared with placebo when administered prior to topotecan.",
+          "measure": "Chemotherapy dosing",
+          "timeFrame": "From the date of randomization until end of treatment, assessed up to 52 months"
+        },
+        {
+          "description": "To assess the effects of trilaciclib administered prior to topotecan compared with placebo administered prior to topotecan on occurrence and severity of adverse events by CTCAE, study treatment discontinuation due to adverse events, and trilaciclib adverse events of special interest",
+          "measure": "Incidence of Treatment-Emergent Adverse Events as Assessed by CTCAE",
+          "timeFrame": "From the date of randomization until end of treatment, assessed up to 52 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Pharmacosmos A/S"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2028-02-05",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-01",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2028-02-05",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2023-10-13",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-10",
+      "studyFirstPostDateStruct": {
+        "date": "2023-05-24",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2023-04-12",
+      "studyFirstSubmitQcDate": "2023-05-22"
+    }
+  }
+}

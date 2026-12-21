@@ -1,0 +1,217 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "DNA isolated from archived tumor tissue and blood samples are analyzed for genetic mutations and gene expression profiling using Illumina exome sequencing. Results are compared with transcriptome of tumors (or cell lines) with and without the specific mutation. Cell culture studies overexpressing or inhibiting the genes of interest are also performed in a mouse model to identified potential drivers of small cell lung cancer.",
+          "interventionNames": [
+            "Other: laboratory biomarker analysis"
+          ],
+          "label": "Basic science (biomarker analysis)"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Basic science (biomarker analysis)"
+          ],
+          "description": "Correlative studies",
+          "name": "laboratory biomarker analysis",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer"
+      ],
+      "keywords": [
+        "small cell lung cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Seattle",
+          "country": "United States",
+          "facility": "Fred Hutchinson Cancer Research Center",
+          "geoPoint": {
+            "lat": 47.60621,
+            "lon": -122.33207
+          },
+          "state": "Washington",
+          "zip": "98109"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "RATIONALE: Studying samples of tumor tissue and blood from patients with cancer in the laboratory may help doctors learn more about changes that occur in DNA and identify biomarkers related to cancer.\n\nPURPOSE: This research study is studying biomarkers in tumor tissue and blood samples from patients with small cell lung cancer registered on CALGB-140202.",
+      "detailedDescription": "OBJECTIVES:\n\nPrimary\n\n* To identify the major genetic alterations in human small cell lung cancer (SCLC) using next-generation sequencing and focusing on mutations in coding sequence.\n\nSecondary\n\n* To follow up with in-depth assessment of candidate oncogenes and tumor suppressor genes using gene expression analysis, cell culture systems, and murine models of SCLC.\n\nOUTLINE: DNA isolated from archived tumor tissue and blood samples are analyzed for genetic mutations and gene expression profiling using Illumina exome sequencing. Results are compared with transcriptome of tumors (or cell lines) with and without the specific mutation. Cell culture studies overexpressing or inhibiting the genes of interest are also performed in a mouse model to identified potential drivers of small cell lung cancer."
+    },
+    "designModule": {
+      "bioSpec": {
+        "description": "Tissue, blood",
+        "retention": "SAMPLES_WITH_DNA"
+      },
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "RETROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 23,
+        "type": "ACTUAL"
+      },
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "* Patients must have been registered to CALGB-140202 trial in which tumor material (frozen tissue and paired blood specimens) is available\n* Institutional Review Board (IRB) review and approval at the institution where the laboratory work will be performed is required",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Patients with small cell lung cancer enrolled on the Cancer and Leukemia Group B (CALGB) 140202 study"
+    },
+    "identificationModule": {
+      "briefTitle": "Studying Biomarkers in Tumor Tissue and Blood Samples From Patients With Small Cell Lung Cancer Registered on CALGB-140202",
+      "nctId": "NCT01503619",
+      "officialTitle": "Genomics of Small Cell Lung Carcinoma",
+      "orgStudyIdInfo": {
+        "id": "CALGB-151111"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Alliance for Clinical Trials in Oncology"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "NCI Physician Data Query",
+          "id": "CDR0000721552",
+          "type": "REGISTRY"
+        },
+        {
+          "domain": "NCI Clinical Trial Reporting Program",
+          "id": "NCI-2012-00104",
+          "type": "REGISTRY"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Identification of genetic alterations in human SCLC (driver or passenger mutations)",
+          "timeFrame": "Baseline"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Gene expression between samples with or without mutations",
+          "timeFrame": "Baseline"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "NIH",
+          "name": "National Cancer Institute (NCI)"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Alliance for Clinical Trials in Oncology"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2019-02-27",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2021-08-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-08-16",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2019-02-27",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2012-01",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2021-08",
+      "studyFirstPostDateStruct": {
+        "date": "2012-01-04",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2012-01-03",
+      "studyFirstSubmitQcDate": "2012-01-03"
+    }
+  }
+}

@@ -1,0 +1,507 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D013048",
+          "term": "Specimen Handling"
+        },
+        {
+          "id": "D019411",
+          "term": "Clinical Laboratory Techniques"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D011677",
+          "term": "Punctures"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D001800",
+          "term": "Blood Specimen Collection"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants with mNSCLC or ES-SCLC will give blood samples at three separate timepoints for ctDNA profiling.",
+          "interventionNames": [
+            "Other: Blood Draw"
+          ],
+          "label": "All-Comer Cohort",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants with mNSCLC or ES-SCLC that have received front-line treatment as defined by the protocol will give blood samples at three separate timepoints for ctDNA profiling.",
+          "interventionNames": [
+            "Other: Blood Draw"
+          ],
+          "label": "Front-line Immunotherapy Re-enrollment Cohort",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "All-Comer Cohort",
+            "Front-line Immunotherapy Re-enrollment Cohort"
+          ],
+          "description": "Participants will have blood drawn at enrollment, the first tumor assessment, and at disease progression or end of therapy.",
+          "name": "Blood Draw",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Non-Small Cell Lung Cancer (NSCLC)",
+        "Small-Cell Lung Cancer (SCLC)"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Birmingham",
+          "country": "United States",
+          "facility": "Alabama Oncology",
+          "geoPoint": {
+            "lat": 33.52066,
+            "lon": -86.80249
+          },
+          "state": "Alabama",
+          "zip": "35205"
+        },
+        {
+          "city": "Huntsville",
+          "country": "United States",
+          "facility": "Clearview Cancer Institute",
+          "geoPoint": {
+            "lat": 34.7304,
+            "lon": -86.58594
+          },
+          "state": "Alabama",
+          "zip": "35805"
+        },
+        {
+          "city": "Chandler",
+          "country": "United States",
+          "facility": "Ironwood Cancer & Research Centers",
+          "geoPoint": {
+            "lat": 33.30616,
+            "lon": -111.84125
+          },
+          "state": "Arizona",
+          "zip": "85224"
+        },
+        {
+          "city": "New Haven",
+          "country": "United States",
+          "facility": "Yale University",
+          "geoPoint": {
+            "lat": 41.30815,
+            "lon": -72.92816
+          },
+          "state": "Connecticut",
+          "zip": "06510"
+        },
+        {
+          "city": "Fort Myers",
+          "country": "United States",
+          "facility": "Florida Cancer Specialists; Department of Oncology",
+          "geoPoint": {
+            "lat": 26.62168,
+            "lon": -81.84059
+          },
+          "state": "Florida",
+          "zip": "33901-8101"
+        },
+        {
+          "city": "St. Petersburg",
+          "country": "United States",
+          "facility": "Florida Cancer Specialist, North Region",
+          "geoPoint": {
+            "lat": 27.77086,
+            "lon": -82.67927
+          },
+          "state": "Florida",
+          "zip": "33705"
+        },
+        {
+          "city": "Tallahassee",
+          "country": "United States",
+          "facility": "SCRI Florida Cancer Specialists PAN",
+          "geoPoint": {
+            "lat": 30.43826,
+            "lon": -84.28073
+          },
+          "state": "Florida",
+          "zip": "32308"
+        },
+        {
+          "city": "West Palm Beach",
+          "country": "United States",
+          "facility": "Florida Cancer Specialists",
+          "geoPoint": {
+            "lat": 26.71534,
+            "lon": -80.05337
+          },
+          "state": "Florida",
+          "zip": "33401"
+        },
+        {
+          "city": "Athens",
+          "country": "United States",
+          "facility": "University Cancer & Blood Center, LLC; Research",
+          "geoPoint": {
+            "lat": 33.96095,
+            "lon": -83.37794
+          },
+          "state": "Georgia",
+          "zip": "30607"
+        },
+        {
+          "city": "Atlanta",
+          "country": "United States",
+          "facility": "Piedmont Cancer Institute, PC",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          },
+          "state": "Georgia",
+          "zip": "30318"
+        },
+        {
+          "city": "Fort Wayne",
+          "country": "United States",
+          "facility": "Fort Wayne Med Oncology & Hematology Inc",
+          "geoPoint": {
+            "lat": 41.1306,
+            "lon": -85.12886
+          },
+          "state": "Indiana",
+          "zip": "46845"
+        },
+        {
+          "city": "Grand Rapids",
+          "country": "United States",
+          "facility": "Cancer & Hematology Centers of Western Michigan",
+          "geoPoint": {
+            "lat": 42.96336,
+            "lon": -85.66809
+          },
+          "state": "Michigan",
+          "zip": "49503"
+        },
+        {
+          "city": "Jackson",
+          "country": "United States",
+          "facility": "Jackson Oncology Associates, PLLC",
+          "geoPoint": {
+            "lat": 32.29876,
+            "lon": -90.18481
+          },
+          "state": "Mississippi",
+          "zip": "39202"
+        },
+        {
+          "city": "Lincoln",
+          "country": "United States",
+          "facility": "Southeast Nebraska Cancer Ctr",
+          "geoPoint": {
+            "lat": 40.8,
+            "lon": -96.66696
+          },
+          "state": "Nebraska",
+          "zip": "68510"
+        },
+        {
+          "city": "East Brunswick",
+          "country": "United States",
+          "facility": "Regional Cancer Care Associates LLC, Central Jersey Division",
+          "geoPoint": {
+            "lat": 40.42788,
+            "lon": -74.41598
+          },
+          "state": "New Jersey",
+          "zip": "08816"
+        },
+        {
+          "city": "East Syracuse",
+          "country": "United States",
+          "facility": "Hematology Oncology Associates of Central New York",
+          "geoPoint": {
+            "lat": 43.06534,
+            "lon": -76.07853
+          },
+          "state": "New York",
+          "zip": "13057"
+        },
+        {
+          "city": "New York",
+          "country": "United States",
+          "facility": "West Clinic",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          },
+          "state": "New York",
+          "zip": "10055"
+        },
+        {
+          "city": "Port Jefferson Station",
+          "country": "United States",
+          "facility": "National Translational Research Group",
+          "geoPoint": {
+            "lat": 40.92538,
+            "lon": -73.04733
+          },
+          "state": "New York",
+          "zip": "11776"
+        },
+        {
+          "city": "Tulsa",
+          "country": "United States",
+          "facility": "Oklahoma Cancer Specialists and Research Institute",
+          "geoPoint": {
+            "lat": 36.15398,
+            "lon": -95.99277
+          },
+          "state": "Oklahoma",
+          "zip": "74146"
+        },
+        {
+          "city": "Chattanooga",
+          "country": "United States",
+          "facility": "SCRI Tennessee Oncology Chattanooga",
+          "geoPoint": {
+            "lat": 35.04563,
+            "lon": -85.30968
+          },
+          "state": "Tennessee",
+          "zip": "37404"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Tennessee Oncology",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37203"
+        },
+        {
+          "city": "Fredericksburg",
+          "country": "United States",
+          "facility": "Hematology Oncology Associates of Fredericksburg, Inc.",
+          "geoPoint": {
+            "lat": 38.30318,
+            "lon": -77.46054
+          },
+          "state": "Virginia",
+          "zip": "22408"
+        },
+        {
+          "city": "Richmond",
+          "country": "United States",
+          "facility": "Virginia Cancer Institute - Richmond",
+          "geoPoint": {
+            "lat": 37.55376,
+            "lon": -77.46026
+          },
+          "state": "Virginia",
+          "zip": "23236"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The main purpose of this study is to evaluate the feasibility of a scalable, prospective research program for participants with metastatic non-small cell lung cancer (mNSCLC) or extensive-stage small-cell lung cancer (ES-SCLC) planning to start standard-of-care (SOC) systemic anti-cancer treatment. The study will also examine ctDNA status over the course of treatment as a predictor of response to therapy."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "OTHER"
+      },
+      "enrollmentInfo": {
+        "count": 945,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE4"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Documented diagnosis of mNSCLC or ES-SCLC\n* Planned initiation of SOC systemic anti-cancer treatment\n* Front-Line Immunotherapy Cohort: Received front-line treatment of an immune blockade therapy including anti-CTLA-4, anti-PD-1, or anti-PD-L1 therapeutic antibody on Protocol GX41563\n\nExclusion Criteria:\n\n\\- Participant actively receiving investigational medicinal product(s) as part of an interventional trial at the time of signing informed consent",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "PCG",
+      "briefTitle": "Prospective Clinicogenomic Program",
+      "nctId": "NCT04180176",
+      "officialTitle": "A Multicenter, Low-Interventional Study to Evaluate the Feasibility of a Prospective Clinicogenomic Program",
+      "orgStudyIdInfo": {
+        "id": "GX41563"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Genentech, Inc."
+      }
+    },
+    "ipdSharingStatementModule": {
+      "description": "Qualified researchers may request access to individual patient level data through the clinical study data request platform (www.vivli.org). Further details on Roche's criteria for eligible studies are available here (https://vivli.org/ourmember/roche/). For further details on Roche's Global Policy on the Sharing of Clinical Information and how to request access to related clinical study documents, see here (https://www.roche.com/research\\_and\\_development/who\\_we\\_are\\_how\\_we\\_work/clinical\\_trials/our\\_commitment\\_to\\_data\\_sharing.htm).",
+      "ipdSharing": "YES"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Proportion of Potential Eligible Participant Enrollment",
+          "timeFrame": "Up to 5 years"
+        },
+        {
+          "measure": "Proportion of Enrolled Participants Submitting Sufficient Blood Samples",
+          "timeFrame": "At enrollment, then at pre-defined intervals from the first tumor assessment until disease assessment or end of therapy, whichever comes first, for up to 5 years."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Blood Level of ctDNA",
+          "timeFrame": "At enrollment, then at pre-defined intervals from the first tumor assessment until disease assessment or end of therapy, whichever comes first, for up to 5 years."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "UNKNOWN",
+          "name": "Flatiron Health, Inc.; Foundation Medicine, Inc."
+        }
+      ],
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Genentech, Inc."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2023-11-30",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-01-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-01-15",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2023-11-30",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2019-12-13",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-01",
+      "studyFirstPostDateStruct": {
+        "date": "2019-11-27",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-11-19",
+      "studyFirstSubmitQcDate": "2019-11-25"
+    }
+  }
+}

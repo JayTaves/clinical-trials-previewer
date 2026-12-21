@@ -1,0 +1,264 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C586365",
+          "term": "talazoparib"
+        },
+        {
+          "id": "D011878",
+          "term": "Radiotherapy"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients will start on talazoparib on day 1 of study intervention, and will continue to orally take talazoparib until the last day of RT (until day 20-23). Patient will start low dose RT on day 6-9, and will continue for 10 fractions throughout 2 weeks. Talazoparib dose levels will start at 0.5mg daily and increase to 1mg if dose limiting toxicites are not observed. Toxicities include renal impairment and other treatment related toxicities Grade ≥3. Patients will be monitored weekly during study treatment, and followed up at 3 weeks, and every 3 months after for 1 year.",
+          "interventionNames": [
+            "Other: Talazoparib in Combination with Low Dose Radiotherapy (RT)"
+          ],
+          "label": "Talazoparib in Combination with Low Dose RT",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Talazoparib in Combination with Low Dose RT"
+          ],
+          "description": "Dose escalation model to determine the safety and MTD of talazoparib in combination with low dose RT.",
+          "name": "Talazoparib in Combination with Low Dose Radiotherapy (RT)",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer",
+        "Small-Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Talazoparib",
+        "Thoracic Radiotherapy",
+        "Chemotherapy"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Toronto",
+          "country": "Canada",
+          "facility": "Princess Margaret Cancer Center, University Health Network",
+          "geoPoint": {
+            "lat": 43.65333,
+            "lon": -79.38389
+          },
+          "state": "Ontario",
+          "status": "RECRUITING",
+          "zip": "M5G 2M9"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a phase I, dose escalating study evaluating the safety of combining talazoparib and low dose consolidative thoracic radiotherapy for small cell lung cancer patients. This study will also determine the maximum tolerated dose (MTD) of talazoparib in combination with low dose thoracic radiotherapy.\n\nPatients will start on talazoparib on day 1 of study intervention, and will continue to orally take talazoparib until the last day of radiation therapy. Up to 24 patients will be enrolled to the study, where the first 3 patients will start with a starting dose level of talazoparib is 0.5 mg PO once daily. This will increase to 1mg daily with each new cohort.",
+      "detailedDescription": "This is a phase I, dose escalating study evaluating the safety of combination talazoparib and low dose consolidative thoracic radiotherapy for extensive-stage small cell lung cancer patients with at least stable disease after standard of care 4 - 6 cycles of chemotherapy (a platinum agent and etoposide). This study will also determine the maximum tolerated dose (MTD) of talazoparib in combination with low dose thoracic radiotherapy. Secondary objectives will be to examine clinical outcomes, including locoregional recurrence within the radiation field, progression-free survival, overall survival and acute/chronic toxicities up to 1 year.\n\nPatients will start on talazoparib on day 1 of study intervention, and will continue to orally take talazoparib until the last day of RT. Patient will start low dose RT on day 6-9, and will continue for 10 fractions throughout 2 weeks. Up to 24 patients will be enrolled to the study, where the first 3 patients will start with a starting dose level of talazoparib is 0.5 mg PO once daily. This will increase to 1mg daily with each new cohort. Patients will be monitored weekly during study treatment, and followed up at 3 weeks, and every 3 months after for 1 year."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SEQUENTIAL",
+        "interventionModelDescription": "Dose escalation based on the maximum tolerated dose from each previous cohort within the study.",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 24,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histological documented diagnosis of SCLC confirmed by a UHN pathologist.\n* Documented extensive disease\n* Completion of induction chemotherapy, 4-6 cycles of a platinum agent and etoposide.\n* No disease progression (i.e.SD or better response by RECIST 1.1) at the completion of chemotherapy.\n* Eastern Cooperative Oncology Group (ECOG) performance status 0-2 (Karnosfsky Performance Score (KPS) ≥50; see Appendix B).\n* Adequate organ and marrow function,\n* Postmenopausal or evidence of non-childbearing status for women of childbearing potential negative urine or serum pregnancy test within 28 days of study treatment and confirmed prior to treatment on day 1.\n\nExclusion Criteria:\n\n* Untreated brain metastases.\n* Previous radiotherapy to thorax (prior breast RT is permitted).\n* Patients receiving any systemic chemotherapy, radiotherapy or immunotherapy (except for standard of care treatments or palliative reasons) within 3 weeks prior to study treatment.\n* Exposure to an investigational product within 30 days or 5 half-lives (whichever is longer) prior to start of the current study drug.\n* Any previous treatment with PARP inhibitor, including talazoparib.\n* Concomitant use of strong P-gp inhibitors\n* Concomitant use of other known P-gp inhibitors, P-gp inducers, or BCRP inhibitors\n* Persistent toxicities (\\>Common Terminology Criteria for Adverse Event (CTCAE) grade 2) caused by previous cancer therapy, excluding alopecia.\n* Patients with myelodysplastic syndrome/acute leukaemia or with features suggestive thereof.\n* Major surgery within 2 weeks of study treatment initiation and patients must have recovered from any effects of any major surgery.\n* Patients considered a poor medical risk due to a serious, uncontrolled medical disorder, non-malignant systemic disease or active/uncontrolled infection. Examples include, but are not limited to, uncontrolled ventricular arrhythmia, recent (within 3 months) myocardial infarction, uncontrolled major seizure disorder, unstable spinal cord compression, superior vena cava syndrome, extensive interstitial bilateral lung disease on High Resolution Computed Tomography (HRCT) scan or any psychiatric disorder that prohibits obtaining informed consent\n* Patients unable to swallow orally administered medication and patients with gastrointestinal disorders likely to interfere with absorption of the study medication.\n* Immunocompromised patients,\n* Previous allogenic bone marrow transplant or double umbilical cord blood transplantation (dUCBT).\n* Whole blood transfusions in the last 120 days prior to entry to the study\n* Other malignancy within the last 5 years\n* Patients with spinal cord compression",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "Talazoparib",
+      "briefTitle": "Talazoparib and Thoracic RT for ES-SCLC",
+      "nctId": "NCT04170946",
+      "officialTitle": "A Phase I Study of Talazoparib and Consolidative Thoracic Radiotherapy for Extensive Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "19-5621"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "University Health Network, Toronto"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Safety will be measured by assessing all adverse events as determined by the investigator using CTCAE v.5.0.",
+          "measure": "Safety of Talazoparib in Combination with Low Dose Thoracic Radiotherapy",
+          "timeFrame": "Up to 3 years upon enrollment"
+        },
+        {
+          "description": "MTD will be defined as the maximum dose by a standard 3+3 design",
+          "measure": "Maximum Tolerated Dose (MTD) of Talazoparib in Combination with Low Dose Thoracic Radiotherapy",
+          "timeFrame": "Up to 1 year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Loco-regional recurrence will be assessed by using RECIST v1.1 criteria",
+          "measure": "Loco-regional Recurrence",
+          "timeFrame": "6 months and 1 year"
+        },
+        {
+          "description": "PFS will be defined as the time of start of radiotherapy to first local/loco-regional or distance recurrence event, or death.",
+          "measure": "Progression-Free Survival (PFS)",
+          "timeFrame": "6 months and 1 year"
+        },
+        {
+          "description": "OS will be defined as the time from the start of radiotherapy to death from any cause.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "6 months and 1 year"
+        },
+        {
+          "description": "Acute toxicities will be assessed by physician-graded CTCAE.",
+          "measure": "Acute Toxicities",
+          "timeFrame": "Up to 1 year"
+        },
+        {
+          "description": "Chronic toxicities will be assessed by physician-graded CTCAE.",
+          "measure": "Chronic Toxicities",
+          "timeFrame": "Up to 1 year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "isUsExport": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Pfizer"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "University Health Network, Toronto"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-09",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-03-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-03-03",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-09",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2020-10-05",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-03",
+      "studyFirstPostDateStruct": {
+        "date": "2019-11-20",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-11-18",
+      "studyFirstSubmitQcDate": "2019-11-18"
+    }
+  }
+}

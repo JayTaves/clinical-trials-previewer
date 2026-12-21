@@ -1,0 +1,199 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Carcinoma"
+      ],
+      "keywords": [
+        "Biomarker",
+        "Immunotherapy"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Brest",
+          "country": "France",
+          "facility": "CHU de Brest",
+          "geoPoint": {
+            "lat": 48.39029,
+            "lon": -4.48628
+          },
+          "zip": "29609"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The goal of this retrospective study is to identify predictive biomarkers of efficacy in tumor samples of small cell lung cancer patients treated with chemotherapy-immunotherapy combination using imaging mass cytometry. The main question it aims to answer is: is there any feature in the tumour microenvironment that can discriminate responders from non responders before treatment? Participants will provide consent for the collection of their clinical data and the study of their tumor samples",
+      "detailedDescription": "Small cell lung cancer patients treated with first-line atezolizumab plus platinum-etoposide regimen with available formalin fixed paraffin embedded (FFPE) biopsies at baseline will be identified from Brest University Hospital medical records and their samples will be retrieved from Brest University Hospital Pathology Laboratory for imaging mass cytometry analyses.\n\nClinical data will be collected for each patient, including progression-free survival (defined as the time between treatment start and date of progression according to investigator, or death from any cause) and overall survival (defined as the time between treatment start and date of death from any cause).\n\nFor imaging mass cytometry analyses, a panel of 39 metal-tagged antibodies will be used to characterize the cell composition of lung tumors at baseline (inflammatory, tumor and stromal cells).\n\nStatistical analyses will be performed to correlate the composition of the tumor microenvironment at baseline and the survival data."
+    },
+    "designModule": {
+      "bioSpec": {
+        "description": "Fixed tissue",
+        "retention": "SAMPLES_WITHOUT_DNA"
+      },
+      "designInfo": {
+        "observationalModel": "CASE_ONLY",
+        "timePerspective": "RETROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 20,
+        "type": "ACTUAL"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients with extensive or metastatic small cell lung cancer\n* Patients who started a first line treatment with atezolizumab plus carboplatin and etoposide in routine practice before February 2021\n* Patients with available tumor sample before treatment start\n* No objection from living patients\n\nExclusion Criteria:\n\n* Patients who started first line treatment with atezolizumab plus carboplatin and etoposide in routine practice after February 2021\n* Patients having received immunotherapy in a clinical trial\n* Patients with auto-immune disorder\n* Patients under legal protection (guardianship, curatorship)\n* Patients refusing to participate to the study",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "samplingMethod": "PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "All patients who started a first line treatment with atezolizumab plus carboplatin and etoposide at Brest University Hospital before February 2021 with available tumor sample before treatment start"
+    },
+    "identificationModule": {
+      "acronym": "HYPE",
+      "briefTitle": "Searching for Predictive Biomarkers of Efficacy in Small Cell Lung Cancer Patients Treated With Chemotherapy-immunotherapy Combination Using Imaging Mass Cytometry (HYPE)",
+      "nctId": "NCT06558903",
+      "officialTitle": "Study of Predictive Biomarkers of Response to Carboplatin Etoposide Atezolizumab Combination in Patients With Small Cell Lung Cancer, Exploratory Study by HYPErionTM Tissue Mass Imaging",
+      "orgStudyIdInfo": {
+        "id": "29BRC21.0110 - HYPE"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "University Hospital, Brest"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "accessCriteria": "Data access requests will be reviewed by the internal committee of Brest University Hospital. requestors will be required to sign and complete a data access agreement",
+      "description": "All collected data that underlie results in a publication",
+      "infoTypes": [
+        "STUDY_PROTOCOL"
+      ],
+      "ipdSharing": "YES",
+      "timeFrame": "Data will be available after the publication of result and ending five years maximum following the last visit of the last patient"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Features in the tumour microenvironment that can discriminate patients responding to anti-PD-L1 from non responders",
+          "measure": "Identification of predictive biomarkers of anti-PD-L1 efficacy in the tumor of small cell lung cancer patients",
+          "timeFrame": "3 year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Time between treatment start and date of progression according to investigator, or death from any cause",
+          "measure": "Progression-free survival",
+          "timeFrame": "3 year"
+        },
+        {
+          "description": "Time between treatment start and date of death from any cause",
+          "measure": "Overall survival",
+          "timeFrame": "3 year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "University Hospital, Brest"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2025-01-01",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "ACTIVE_NOT_RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-08-19",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-08-14",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2021-10-01",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2021-06-24",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-08",
+      "studyFirstPostDateStruct": {
+        "date": "2024-08-19",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-08-09",
+      "studyFirstSubmitQcDate": "2024-08-14"
+    }
+  }
+}

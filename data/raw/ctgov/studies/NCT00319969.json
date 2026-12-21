@@ -1,0 +1,777 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C055866",
+          "term": "amrubicin"
+        },
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Amrubicin 40mg/m\\<2\\> IV days 1, 2, 3 of each 21-day cycle until disease progression.",
+          "interventionNames": [
+            "Drug: Amrubicin"
+          ],
+          "label": "1",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Topotecan 1.5mg/m\\<2\\> IV, days 1, 2, 3, 4, 5 of each 21-day cycle until disease progression.",
+          "interventionNames": [
+            "Drug: Topotecan"
+          ],
+          "label": "2",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "1"
+          ],
+          "description": "Amrubicin 40mg/m\\<2\\> IV days 1, 2, 3 of each 21-day cycle until disease progression.",
+          "name": "Amrubicin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "2"
+          ],
+          "description": "Topotecan 1.5mg/m\\<2\\> IV days 1, 2, 3, 4, 5 of each 21-day cycle until disease progression.",
+          "name": "Topotecan",
+          "otherNames": [
+            "Hycamtin(R)"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "small cell lung cancer",
+        "amrubicin"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Birmingham",
+          "country": "United States",
+          "facility": "Birmingham Hematology & Oncology",
+          "geoPoint": {
+            "lat": 33.52066,
+            "lon": -86.80249
+          },
+          "state": "Alabama",
+          "zip": "35205"
+        },
+        {
+          "city": "Phoenix",
+          "country": "United States",
+          "facility": "Hematology Oncology Associates",
+          "geoPoint": {
+            "lat": 33.44838,
+            "lon": -112.07404
+          },
+          "state": "Arizona",
+          "zip": "85012"
+        },
+        {
+          "city": "Berkeley",
+          "country": "United States",
+          "facility": "Alta Bates Medical Center - Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 37.87159,
+            "lon": -122.27275
+          },
+          "state": "California",
+          "zip": "94704"
+        },
+        {
+          "city": "La Jolla",
+          "country": "United States",
+          "facility": "Moores UCSD Cancer Center",
+          "geoPoint": {
+            "lat": 32.84727,
+            "lon": -117.2742
+          },
+          "state": "California",
+          "zip": "92093"
+        },
+        {
+          "city": "Denver",
+          "country": "United States",
+          "facility": "Rocky Mountain Cancer Center - Denver",
+          "geoPoint": {
+            "lat": 39.73915,
+            "lon": -104.9847
+          },
+          "state": "Colorado",
+          "zip": "80218"
+        },
+        {
+          "city": "Lone Tree",
+          "country": "United States",
+          "facility": "Rocky Mountain Cancer Center - Sky Ridge",
+          "geoPoint": {
+            "lat": 39.55171,
+            "lon": -104.8863
+          },
+          "state": "Colorado",
+          "zip": "80124"
+        },
+        {
+          "city": "Ocala",
+          "country": "United States",
+          "facility": "Ocala Oncology Center",
+          "geoPoint": {
+            "lat": 29.1872,
+            "lon": -82.14009
+          },
+          "state": "Florida",
+          "zip": "34474"
+        },
+        {
+          "city": "Ocoee",
+          "country": "United States",
+          "facility": "Cancer Centers of Florida, PA",
+          "geoPoint": {
+            "lat": 28.56917,
+            "lon": -81.54396
+          },
+          "state": "Florida",
+          "zip": "34761"
+        },
+        {
+          "city": "Columbus",
+          "country": "United States",
+          "facility": "John B. Amos Cancer Center",
+          "geoPoint": {
+            "lat": 32.46098,
+            "lon": -84.98771
+          },
+          "state": "Georgia",
+          "zip": "31904"
+        },
+        {
+          "city": "Niles",
+          "country": "United States",
+          "facility": "Cancer Care & Hematology Specialists of Chicago",
+          "geoPoint": {
+            "lat": 42.01892,
+            "lon": -87.80284
+          },
+          "state": "Illinois",
+          "zip": "60714"
+        },
+        {
+          "city": "Peoria",
+          "country": "United States",
+          "facility": "Oncology & Hematology of Central Illinois",
+          "geoPoint": {
+            "lat": 40.69365,
+            "lon": -89.58899
+          },
+          "state": "Illinois",
+          "zip": "61602"
+        },
+        {
+          "city": "Quincy",
+          "country": "United States",
+          "facility": "Blessing Cancer Center",
+          "geoPoint": {
+            "lat": 39.9356,
+            "lon": -91.40987
+          },
+          "state": "Illinois",
+          "zip": "62301"
+        },
+        {
+          "city": "Indianapolis",
+          "country": "United States",
+          "facility": "Central Indiana Cancer Centers",
+          "geoPoint": {
+            "lat": 39.76838,
+            "lon": -86.15804
+          },
+          "state": "Indiana",
+          "zip": "46227"
+        },
+        {
+          "city": "Terre Haute",
+          "country": "United States",
+          "facility": "Hope Center",
+          "geoPoint": {
+            "lat": 39.4667,
+            "lon": -87.41391
+          },
+          "state": "Indiana",
+          "zip": "47802"
+        },
+        {
+          "city": "Louisville",
+          "country": "United States",
+          "facility": "Norton Healthcare - Louisville Oncology",
+          "geoPoint": {
+            "lat": 38.25424,
+            "lon": -85.75941
+          },
+          "state": "Kentucky",
+          "zip": "40202"
+        },
+        {
+          "city": "Baltimore",
+          "country": "United States",
+          "facility": "Sinai Hospital of Baltimore",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          },
+          "state": "Maryland",
+          "zip": "21215"
+        },
+        {
+          "city": "Baltimore",
+          "country": "United States",
+          "facility": "Johns Hopkins Hospital - The Bunting Blaustein Cancer Research Building",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          },
+          "state": "Maryland",
+          "zip": "21231"
+        },
+        {
+          "city": "Columbia",
+          "country": "United States",
+          "facility": "Maryland Oncology Hematology, PA",
+          "geoPoint": {
+            "lat": 39.24038,
+            "lon": -76.83942
+          },
+          "state": "Maryland",
+          "zip": "21044"
+        },
+        {
+          "city": "Westminster",
+          "country": "United States",
+          "facility": "Alliance Hematology Oncology, PA - Carroll County Cancer Center",
+          "geoPoint": {
+            "lat": 39.57538,
+            "lon": -76.99581
+          },
+          "state": "Maryland",
+          "zip": "21157"
+        },
+        {
+          "city": "Minneapolis",
+          "country": "United States",
+          "facility": "Minnesota Oncology Hematology, PA",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          },
+          "state": "Minnesota",
+          "zip": "55404"
+        },
+        {
+          "city": "Columbia",
+          "country": "United States",
+          "facility": "Missouri Cancer Associates",
+          "geoPoint": {
+            "lat": 38.95171,
+            "lon": -92.33407
+          },
+          "state": "Missouri",
+          "zip": "65201"
+        },
+        {
+          "city": "Saint Joseph",
+          "country": "United States",
+          "facility": "St. Joseph Oncology, Inc.",
+          "geoPoint": {
+            "lat": 39.76861,
+            "lon": -94.84663
+          },
+          "state": "Missouri",
+          "zip": "64507"
+        },
+        {
+          "city": "St Louis",
+          "country": "United States",
+          "facility": "Hematology/Oncology Consultants",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          },
+          "state": "Missouri",
+          "zip": "63136"
+        },
+        {
+          "city": "St Louis",
+          "country": "United States",
+          "facility": "Arch Medical Services - Center for Cancer Care & Research",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          },
+          "state": "Missouri",
+          "zip": "63141"
+        },
+        {
+          "city": "Las Vegas",
+          "country": "United States",
+          "facility": "Comprehensive Cancer Centers of Nevada",
+          "geoPoint": {
+            "lat": 36.17497,
+            "lon": -115.13722
+          },
+          "state": "Nevada",
+          "zip": "89109"
+        },
+        {
+          "city": "Albany",
+          "country": "United States",
+          "facility": "New York Oncology Hematology, PC",
+          "geoPoint": {
+            "lat": 42.65258,
+            "lon": -73.75623
+          },
+          "state": "New York",
+          "zip": "12208"
+        },
+        {
+          "city": "Syracuse",
+          "country": "United States",
+          "facility": "SUNY Upstate Medical University - Regional Oncology Center",
+          "geoPoint": {
+            "lat": 43.04812,
+            "lon": -76.14742
+          },
+          "state": "New York",
+          "zip": "13210"
+        },
+        {
+          "city": "Hickory",
+          "country": "United States",
+          "facility": "Northwestern Carolina Oncology & Hematology",
+          "geoPoint": {
+            "lat": 35.73319,
+            "lon": -81.3412
+          },
+          "state": "North Carolina",
+          "zip": "28602"
+        },
+        {
+          "city": "Raleigh",
+          "country": "United States",
+          "facility": "Cancer Centers of North Carolina",
+          "geoPoint": {
+            "lat": 35.7721,
+            "lon": -78.63861
+          },
+          "state": "North Carolina",
+          "zip": "27607"
+        },
+        {
+          "city": "Eugene",
+          "country": "United States",
+          "facility": "Willamette Valley Cancer Center",
+          "geoPoint": {
+            "lat": 44.05207,
+            "lon": -123.08675
+          },
+          "state": "Oregon",
+          "zip": "97401"
+        },
+        {
+          "city": "Portland",
+          "country": "United States",
+          "facility": "Northwest Cancer Specialists",
+          "geoPoint": {
+            "lat": 45.52345,
+            "lon": -122.67621
+          },
+          "state": "Oregon",
+          "zip": "97225"
+        },
+        {
+          "city": "Kingston",
+          "country": "United States",
+          "facility": "Medical Oncology Associates",
+          "geoPoint": {
+            "lat": 41.26175,
+            "lon": -75.89686
+          },
+          "state": "Pennsylvania",
+          "zip": "18704"
+        },
+        {
+          "city": "Greenville",
+          "country": "United States",
+          "facility": "Cancer Centers of the Carolinas",
+          "geoPoint": {
+            "lat": 34.85262,
+            "lon": -82.39401
+          },
+          "state": "South Carolina",
+          "zip": "29605"
+        },
+        {
+          "city": "Austin",
+          "country": "United States",
+          "facility": "Texas Oncology Cancer Center",
+          "geoPoint": {
+            "lat": 30.26715,
+            "lon": -97.74306
+          },
+          "state": "Texas",
+          "zip": "78731"
+        },
+        {
+          "city": "Dallas",
+          "country": "United States",
+          "facility": "Texas Cancer Center at Medical City",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          },
+          "state": "Texas",
+          "zip": "75230-2510"
+        },
+        {
+          "city": "Dallas",
+          "country": "United States",
+          "facility": "Texas Oncology, PA",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          },
+          "state": "Texas",
+          "zip": "75231"
+        },
+        {
+          "city": "Dallas",
+          "country": "United States",
+          "facility": "Texas Oncology - Sammons Cancer Center",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          },
+          "state": "Texas",
+          "zip": "75246"
+        },
+        {
+          "city": "Fort Worth",
+          "country": "United States",
+          "facility": "Texas Oncology, PA",
+          "geoPoint": {
+            "lat": 32.72541,
+            "lon": -97.32085
+          },
+          "state": "Texas",
+          "zip": "76104"
+        },
+        {
+          "city": "Midland",
+          "country": "United States",
+          "facility": "Alison Cancer Center",
+          "geoPoint": {
+            "lat": 31.99735,
+            "lon": -102.07791
+          },
+          "state": "Texas",
+          "zip": "79701"
+        },
+        {
+          "city": "Odessa",
+          "country": "United States",
+          "facility": "West Texas Cancer Center",
+          "geoPoint": {
+            "lat": 31.84568,
+            "lon": -102.36764
+          },
+          "state": "Texas",
+          "zip": "79761"
+        },
+        {
+          "city": "Tyler",
+          "country": "United States",
+          "facility": "Tyler Cancer Center",
+          "geoPoint": {
+            "lat": 32.35126,
+            "lon": -95.30106
+          },
+          "state": "Texas",
+          "zip": "75702"
+        },
+        {
+          "city": "Waco",
+          "country": "United States",
+          "facility": "Texas Oncology Cancer Care & Research Center",
+          "geoPoint": {
+            "lat": 31.54933,
+            "lon": -97.14667
+          },
+          "state": "Texas",
+          "zip": "76712"
+        },
+        {
+          "city": "Webster",
+          "country": "United States",
+          "facility": "Texas Oncology, PA - Deke Slayton Cancer Center",
+          "geoPoint": {
+            "lat": 29.53773,
+            "lon": -95.11826
+          },
+          "state": "Texas",
+          "zip": "77598"
+        },
+        {
+          "city": "Norfolk",
+          "country": "United States",
+          "facility": "Virginia Oncology Associates",
+          "geoPoint": {
+            "lat": 36.84681,
+            "lon": -76.28522
+          },
+          "state": "Virginia",
+          "zip": "23502"
+        },
+        {
+          "city": "Salem",
+          "country": "United States",
+          "facility": "Oncology & Hematology Associates of SW Virginia, Inc.",
+          "geoPoint": {
+            "lat": 37.29347,
+            "lon": -80.05476
+          },
+          "state": "Virginia",
+          "zip": "24153"
+        },
+        {
+          "city": "Seattle",
+          "country": "United States",
+          "facility": "Puget Sound Cancer Center",
+          "geoPoint": {
+            "lat": 47.60621,
+            "lon": -122.33207
+          },
+          "state": "Washington",
+          "zip": "98133"
+        },
+        {
+          "city": "Vancouver",
+          "country": "United States",
+          "facility": "Northwest Cancer Specialists - Vancouver Cancer Center",
+          "geoPoint": {
+            "lat": 45.63873,
+            "lon": -122.66149
+          },
+          "state": "Washington",
+          "zip": "98684"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of the study is to evaluate the objective tumor response rate of amrubicin or standard topotecan therapy when administered as second-line therapy to ED-SCLC patients who have chemotherapy sensitive recurrent or progressive."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 76,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histological or cytological diagnosis of SCLC\n* Extensive disease (ED) at time of study entry\n* Response to first-line platinum-based chemotherapy\n* Recurrent or progressive SCLC ≥90 days after completion of first-line therapy\n* At least 18 years of age\n* ECOG Performance Status of 0, 1, or 2\n* Measurable disease defined by RECIST criteria\n\n  * Measurable disease: The presence of at least one measurable lesion. If only one lesion is present, the neoplastic nature of the disease site should be confirmed by histology and/or cytology.\n  * Measurable lesion: Lesions that can be accurately measured in at least one dimension with the longest diameter ≥20mm using conventional techniques or ≥10mm using spiral CT scans.\n\nCT (including spiral CT) scans and MRI are the preferred methods of measurement; however, chest x-rays are acceptable if the leions are clearly defined and surrounded by aerated lung. Clinically detected lesions will only be considered measurable when they are superficial (eg., skin nodules and palpable lymph nodes). For the case of skin lesions, documentation by color photography, including a ruler to estimate the size of the lesion is required.\n\n* Adequate organ function including the following:\n\n  * Adequate bone marrow reserve: absolute neutrophil (segmented and bands) count (ANC) ≥1500 cells/μL, platelet count ≥100,000 cells/μL and hemoglobin ≥9 g/dL\n  * Hepatic: bilirubin ≤1.5 X ULN; alanine aminotransferase (ALT) and aspartate aminotransferase (AST) ≤3.0 X ULN\n  * Renal: serum creatinine \\<2.0mg/dL or calculated creatinine clearance \\>60mL/min\n  * Cardiac: Left ventricular ejection fraction (LVEF) ≥50%\n* Negative serum pregnancy test at the time of enrollment for women of child-bearing potential. For men and women of child-producing potential, use of effective contraceptive methods during the study.\n* Ability to understand the requirements of the study, provide written informed consent and authorization of use and disclosure of protected health information, and agree to abide by the study restrictions and to return for the required assessments\n\nExclusion Criteria:\n\n* Pregnant or nursing women\n* Chest radiotherapy within the previous 28 days or other radiotherapy within the previous 14 days. Recovery from the acute toxic effects of radiation required prior to study enrollment. Measurable lesions that have been previously irradiated must be enlarging to be considered target lesions. Prior radiation therapy allowed to \\<25% of the bone marrow.\n* More than 1 prior chemotherapy regimen for SCLC\n* Prior anthracycline treatment\n* Participation in any investigational drug study within 28 days prior to study entry\n* Patients with second primary malignancy (except in situ carcinoma of the cervix or adequately treated nonmelanomatous carcinoma of the skin or other malignancy treated at least 5 years previously with no evidence of recurrence; prior low grade \\[Gleason score ≤6\\] localized prostate cancer is allowed)\n* Concurrent severe or uncontrolled medical disease (i.e., active systemic infection, diabetes, hypertension, coronary artery disease, congestive heart failure) that, in the opinion of the Investigator, would compromise the safety of the patient or compromise the ability of the patient to complete the study.\n* Symptomatic central nervous system metastases. Patients with asymptomatic brain metastases are allowed. The patient must be stable after radiotherapy for ≥2 weeks and off corticosteroids for ≥1 week.\n* History of interstitial lung disease or pulmonary fibrosis",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Study Comparing Amrubicin Versus Topotecan in Patients With Small Cell Lung Cancer Who Have Responded to Prior Therapy.",
+      "nctId": "NCT00319969",
+      "officialTitle": "A Randomized Phase 2 Trial Comparing Amrubicin Versus Topotecan as Second-Line Treatment in Patients With Extensive Small Cell Lung Cancer Sensitive to First-Line Chemotherapy",
+      "orgStudyIdInfo": {
+        "id": "CNF3140-SCLC-05004"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Celgene"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Objective tumor response rate",
+          "timeFrame": "Until Disease Progression"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Time to tumor progression",
+          "timeFrame": "Until Disease Progression"
+        },
+        {
+          "measure": "Progression free survival",
+          "timeFrame": "Until death or disease progression"
+        },
+        {
+          "measure": "Overall survival (median survival time; 1 year survival)",
+          "timeFrame": "Until death"
+        },
+        {
+          "measure": "Toxicity profile",
+          "timeFrame": "Until 30 days after final dose"
+        },
+        {
+          "measure": "Incidence of cumulative cardiomyopathy",
+          "timeFrame": "Until end of study participation"
+        },
+        {
+          "measure": "Regression of CNS metastases",
+          "timeFrame": "Until disease progression"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Celgene Corporation"
+      },
+      "responsibleParty": {
+        "oldOrganization": "Pharmion Corporation"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2009-01",
+        "type": "ACTUAL"
+      },
+      "dispFirstPostDateStruct": {
+        "date": "2009-09-30",
+        "type": "ESTIMATED"
+      },
+      "dispFirstSubmitDate": "2009-09-28",
+      "dispFirstSubmitQcDate": "2009-09-28",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": true
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2009-09-30",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2009-09-28",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2008-07",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2006-04"
+      },
+      "statusVerifiedDate": "2009-09",
+      "studyFirstPostDateStruct": {
+        "date": "2006-04-27",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2006-04-27",
+      "studyFirstSubmitQcDate": "2006-04-27"
+    }
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D019984",
+          "term": "Quality Indicators, Health Care"
+        },
+        {
+          "id": "D011787",
+          "term": "Quality of Health Care"
+        },
+        {
+          "id": "D006298",
+          "term": "Health Services Administration"
+        },
+        {
+          "id": "D017530",
+          "term": "Health Care Quality, Access, and Evaluation"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000597235",
+          "term": "MGN1703"
+        },
+        {
+          "id": "D059039",
+          "term": "Standard of Care"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "MGN1703, solution in Dulbecco's Phosphate-Buffered Saline (DPBS), 2 mL of 60 mg/4 mL (15 mg/mL), administered SC at 2 application sites twice weekly",
+          "interventionNames": [
+            "Drug: MGN1703"
+          ],
+          "label": "MGN1703",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Continous first line therapy",
+          "interventionNames": [
+            "Other: Standard of care"
+          ],
+          "label": "Standard of care",
+          "type": "OTHER"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "MGN1703"
+          ],
+          "name": "MGN1703",
+          "otherNames": [
+            "dSLIM"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Standard of care"
+          ],
+          "description": "Usual Standard of Care according to local investigators practise, e.g. Treatment break continous treatment and other",
+          "name": "Standard of care",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Extensive disease",
+        "After first line therapy",
+        "Immuno therapy"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Innsbruck",
+          "country": "Austria",
+          "facility": "Medizinische Universitaet Innsbruck",
+          "geoPoint": {
+            "lat": 47.26266,
+            "lon": 11.39454
+          },
+          "zip": "6020"
+        },
+        {
+          "city": "Ghent",
+          "country": "Belgium",
+          "facility": "Universitair Ziekenhuis Gent",
+          "geoPoint": {
+            "lat": 51.05,
+            "lon": 3.71667
+          },
+          "zip": "9000"
+        },
+        {
+          "city": "Heidelberg",
+          "country": "Germany",
+          "facility": "Thoraxklinik Heidelberg gGmbH",
+          "geoPoint": {
+            "lat": 49.40768,
+            "lon": 8.69079
+          },
+          "state": "Baden-Wurttemberg",
+          "zip": "69126"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario Fundación Jiménez Díaz",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28040"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Evaluation of efficacy and safety of MGN1703 administered twice weekly subcutaneously (SC) as maintenance treatment in patients with extensive disease small cell lung cancer (SCLC) who achieved at least a partial response (PR) following platinum-based first-line therapy."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 103,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "1. Male and female patients with extensive disease SCLC ≥ 18 years of age receiving first line treatment;\n2. Histology of SCLC or mixed histology of SCLC if SCLC histology is at least 80%;\n3. Completion of 4 cycles of first-line therapy with a platinum-based regimen and no other prior chemotherapy;\n4. Documented evidence of tumor response as assessed by investigators after the first 2 cycles of platinum-based chemotherapy followed by a confirmed PR or CR at the end of fourth cycle by CT or MRI scan;\n5. Brain metastases are allowed only after cranial irradiation, if not requiring continuous treatment with steroids or anticonvulsants;\n6. ECOG performance status 0 or 1;\n7. Adequate organ function with total bilirubin, lactate dehydrogenase \\[LDH\\], alkaline phosphatase \\[AP\\], gamma glutamyltransferase \\[GGT\\], albumin, creatinine, urea, electrolytes, and coagulation parameters ≤ 1.5 × upper limit of normal (ULN), and with aspartate aminotransferase \\[AST\\] and ALT ≤ 2.5 × ULN in the absence of liver metastases or ≤ 5.0 × ULN in the presence of liver metastases;\n8. Adequate hematological parameters: absolute neutrophil count ≥ 1.5 × 109/L; platelet count ≥ 100 × 109/L; leukocyte count ≥ 3.0 × 109/L; lymphocytes ≥ 1.0 × 109/L; hemoglobin ≥ 9.0 g/dL or 5.59 mmol/L;\n9. Patients with reproductive potential agree to use effective contraceptive measures throughout the study;\n10. Negative pregnancy test in women of childbearing potential;\n11. Signed informed consent form (ICF).",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "IMPULSE",
+      "briefTitle": "Randomized Study of Maintenance Therapy With MGN1703 in Patients With SCLC",
+      "nctId": "NCT02200081",
+      "officialTitle": "Randomized Clinical Study of Maintenance Therapy With Immunomodulator MGN1703 in Patients With Extensive Disease Small Cell Lung Cancer After Platinum-Based First-Line Therapy",
+      "orgStudyIdInfo": {
+        "id": "MGN1703-C03"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Mologen AG"
+      }
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "description": "Progression-free survival is the time after randomization to either disease progression (PD), measured using RECIST 1.1 and irRC criteria and confirmed via centralized review or death",
+          "measure": "Progression-free survival (PFS) PFS from the start of the first cycle of induction therapy (PFS1) ass",
+          "timeFrame": "24 months"
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "The primary efficacy endpoint is the OS which is defined as the time interval starting with the randomization and lasting until death (=event) or until the date of last information available from the patient.",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "24 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The secondary efficacy endpoint OS1 is defined as the time interval starting at the first cycle of induction therapy and lasting until death (=event) or until the date of last information available from the patient.\n\nOS1 will be estimated by Kaplan-Meier estimates. The comparison between the treatment groups will be performed using the log-rank test with a significance level of α = 2.5% for the 1-sided test. The OS1 will be presented as Kaplan-Meier figures also.",
+          "measure": "OS1",
+          "timeFrame": "24 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Thomas M, Ponce-Aix S, Navarro A, Riera-Knorrenschild J, Schmidt M, Wiegert E, Kapp K, Wittig B, Mauri C, Domine Gomez M, Kollmeier J, Sadjadian P, Frohling KP, Huber RM, Wolf M; IMPULSE study team. Immunotherapeutic maintenance treatment with toll-like receptor 9 agonist lefitolimod in patients with extensive-stage small-cell lung cancer: results from the exploratory, controlled, randomized, international phase II IMPULSE study. Ann Oncol. 2018 Oct 1;29(10):2076-2084. doi: 10.1093/annonc/mdy326.",
+          "pmid": "30137193",
+          "type": "RESULT"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Mologen AG"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2017-10-05",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2018-11-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2018-11-13",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2016-11",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2014-03",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2018-11",
+      "studyFirstPostDateStruct": {
+        "date": "2014-07-25",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2014-01-09",
+      "studyFirstSubmitQcDate": "2014-07-23"
+    }
+  }
+}

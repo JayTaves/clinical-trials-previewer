@@ -1,0 +1,322 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000077146",
+          "term": "Irinotecan"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Irinotecan 90mg/m2/iv over 90min and cisplatin 30mg/m2/iv over 60min on day 1 and 8, repeat Q 3weeks. Four cycles.",
+          "interventionNames": [
+            "Drug: Irinotecan",
+            "Drug: Cisplatin"
+          ],
+          "label": "Arm A",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Irinotecan 65mg/m2/iv over 90min and cisplatin 30mg/m2/iv over 60min on day 1 and 8, repeat Q 3weeks. Four cycles.",
+          "interventionNames": [
+            "Drug: Irinotecan",
+            "Drug: Cisplatin"
+          ],
+          "label": "Arm B",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm A",
+            "Arm B"
+          ],
+          "name": "Irinotecan",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A",
+            "Arm B"
+          ],
+          "name": "Cisplatin",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Carcinoma"
+      ],
+      "keywords": [
+        "Irinotecan; Cisplatin; Small-cell lung cancer; UGT1A1"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Chongqing",
+          "country": "China",
+          "facility": "Chongqing Cancer Hospital",
+          "geoPoint": {
+            "lat": 29.56026,
+            "lon": 106.55771
+          },
+          "state": "Chongqing Municipality",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Chongqing",
+          "country": "China",
+          "facility": "Xinan Hospital, Third Military Medical University",
+          "geoPoint": {
+            "lat": 29.56026,
+            "lon": 106.55771
+          },
+          "state": "Chongqing Municipality",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Chongqing",
+          "country": "China",
+          "facility": "Xinqiao Hospital, Third Military Medical University",
+          "geoPoint": {
+            "lat": 29.56026,
+            "lon": 106.55771
+          },
+          "state": "Chongqing Municipality",
+          "status": "RECRUITING"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "As the gene polymorphism of uridine diphosphate glucuronosyl transferase 1A1(UGT1A1)is related to the side effect of diarrhea induced by irinotecan. UGT1A1 gene \\*28 (6/6 and 6/7) and \\*6 (G/G and G/A) is related to low probability of diarrhea and UGT1A1 gene \\*28 (7/7) and \\*6 (A/A)is related to high probability of diarrhea. The purpose of this study is to find out the efficacy and side effect between two different dosages of irinotecan combined with cisplatin scheme in extensive disease-small cell lung cancer with UGT1A1 gene \\*28 (6/6 and 6/7)and \\*6 (G/G and G/A), based on the hypothesis that the UGT1A1 gene \\*28 (7/7) and \\*6 (A/A)is few in the Chinese population and increasing the dose of irinotecan can improve the efficacy without increasing the side effect in the patients with UGT1A1 gene \\*28 (6/6 and 6/7)\\*6 (G/G and G/A)."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 110,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologic or cytologic diagnosis of small-cell lung cancer\n* Extensive-stage disease, defined as disease extending beyond one hemithorax involving contralateral mediastinal, hilar or supraclavicular lymph nodes, and/or pleural effusion.\n* Males or females between 18 to 75 years\n* No prior chemotherapy, if the surgery or radiotherapy has been administered, the interval is at least above four weeks.\n* Performance status of 0-2 on the ECOG criteria. Expected survival is above three months.\n* At least one unidimensional measurable lesion meeting Response Evaluation Criteria in Solid Tumors (RECIST. 2000).\n* Patient compliance that allow adequate follow-up. Informed consent from patient or patient's relative.\n* Adequate hematologic (neutrophil count \\>= 1,500/uL, platelets \\>= 100,000/uL), hepatic (transaminase =\\< upper normal limit(UNL)x2.5, bilirubin level =\\< UNL x 1.5), and renal (creatinine =\\< UNL) function\n* The gene type of UGT1A1 \\*28 is 6/6 and 6/7.\n* If female: childbearing potential either terminated by surgery, radiation, or menopause, or attenuated by use of an approved contraceptive method (intrauterine device \\[IUD\\], birth control pills, or barrier device) during and for 3 months after trial. If male, use of an approved contraceptive method during the study and 3 months afterwards. Females with childbearing potential must have a urine negative HCG test within 7 days prior to the study enrollment.\n* No concomitant prescriptions including cyclosporin A, valproic acid, phenobarbital, phenytoin, ketoconazole.\n\nExclusion Criteria:\n\n* Non small cell lung cancer and carcinoid\n* Medically uncontrolled severe diarrhea in recent three weeks.\n* Inability to comply with protocol or study procedures.\n* Medically uncontrolled serious heart, lung, neurological, psychological, metabolic disease\n* Second primary malignancy that is clinically detectable at the time of consideration for study enrollment.\n* Pregnant or breast-feeding.\n* Enrollment in other study within 30 days\n* Brain metastasis with symptoms",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "TDICC",
+      "briefTitle": "Two Different Dosages of Irinotecan Combined With Cisplatin Scheme in Extensive Disease-Small Cell Lung Cancer",
+      "nctId": "NCT01977235",
+      "officialTitle": "An Open, Randomized, Parallel Control, Multiple-center Phase II Trial of Two Different Dosages of Irinotecan Combined With Cisplatin Scheme in Extensive Disease-Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "TDICC"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Third Military Medical University"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "progression-free survival",
+          "timeFrame": "The first day of treatment to the date that disease progression is reported; assessed up to 3 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "overall survival",
+          "timeFrame": "the first day of treatment to death or last survival confirm date; assesed up to 3 years"
+        },
+        {
+          "description": "the ratio between the number of responders and number of patients assessable for tumor response",
+          "measure": "Tumor response rate",
+          "timeFrame": "Up to 3 years"
+        },
+        {
+          "measure": "Toxicity",
+          "timeFrame": "the first date of treatment to 30 days after the last dose of study drug"
+        },
+        {
+          "measure": "Quality of life",
+          "timeFrame": "the day before every cycle of chemotherapy; 30 days after the last dose of study drug"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Hanna N, Bunn PA Jr, Langer C, Einhorn L, Guthrie T Jr, Beck T, Ansari R, Ellis P, Byrne M, Morrison M, Hariharan S, Wang B, Sandler A. Randomized phase III trial comparing irinotecan/cisplatin with etoposide/cisplatin in patients with previously untreated extensive-stage disease small-cell lung cancer. J Clin Oncol. 2006 May 1;24(13):2038-43. doi: 10.1200/JCO.2005.04.8595.",
+          "pmid": "16648503",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Gao J, Zhou J, Li Y, Lu M, Jia R, Shen L. UGT1A1 6/28 polymorphisms could predict irinotecan-induced severe neutropenia not diarrhea in Chinese colorectal cancer patients. Med Oncol. 2013;30(3):604. doi: 10.1007/s12032-013-0604-x. Epub 2013 May 18.",
+          "pmid": "23686699",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Zhang X, Meng X, Wang Y, Yan W, Yang J. Comprehensive analysis of UGT1A1 genetic polymorphisms in Chinese Tibetan and Han populations. Biochem Genet. 2012 Dec;50(11-12):967-77. doi: 10.1007/s10528-012-9536-y. Epub 2012 Sep 16.",
+          "pmid": "22983686",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Noda K, Nishiwaki Y, Kawahara M, Negoro S, Sugiura T, Yokoyama A, Fukuoka M, Mori K, Watanabe K, Tamura T, Yamamoto S, Saijo N; Japan Clinical Oncology Group. Irinotecan plus cisplatin compared with etoposide plus cisplatin for extensive small-cell lung cancer. N Engl J Med. 2002 Jan 10;346(2):85-91. doi: 10.1056/NEJMoa003034.",
+          "pmid": "11784874",
+          "type": "BACKGROUND"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Third Military Medical University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Third Military Medical University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2017-09",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2016-04-01",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-03-31",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2017-02",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2013-09"
+      },
+      "statusVerifiedDate": "2016-03",
+      "studyFirstPostDateStruct": {
+        "date": "2013-11-06",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2013-10-15",
+      "studyFirstSubmitQcDate": "2013-10-30"
+    }
+  }
+}

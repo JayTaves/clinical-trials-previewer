@@ -1,0 +1,299 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C490197",
+          "term": "NUF2 protein, human"
+        },
+        {
+          "id": "C410089",
+          "term": "KIF20A protein, human"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients will be vaccinated once a week for four weeks of a treatment cycle. On each vaccination day, the HLA-A\\*2402-restricted CDCA1 peptide (1mg) and KIF20A peptide(1mg) mixed with Montanide ISA 51 will be administered by subcutaneous injection.",
+          "interventionNames": [
+            "Biological: HLA-A*2402-restricted CDCA1 and KIF20A peptides"
+          ],
+          "label": "CDCA1-KIF20A-1mg",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients will be vaccinated once a week for four weeks of a treatment cycle. On each vaccination day, the HLA-A\\*2402-restricted CDCA1 peptide (2mg) and KIF20A peptide(2mg) mixed with Montanide ISA 51 will be administered by subcutaneous injection.",
+          "interventionNames": [
+            "Biological: HLA-A*2402-restricted CDCA1 and KIF20A peptides"
+          ],
+          "label": "CDCA1-KIF20A-2mg",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients will be vaccinated once a week for four weeks of a treatment cycle. On each vaccination day, the HLA-A\\*2402-restricted CDCA1 peptide (3mg) and KIF20A peptide(3mg) mixed with Montanide ISA 51 will be administered by subcutaneous injection.",
+          "interventionNames": [
+            "Biological: HLA-A*2402-restricted CDCA1 and KIF20A peptides"
+          ],
+          "label": "CDCA1-KIF20A-3mg",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "CDCA1-KIF20A-1mg",
+            "CDCA1-KIF20A-2mg",
+            "CDCA1-KIF20A-3mg"
+          ],
+          "description": "Escalating doses of every peptide will be administered by subcutaneous injection on days 1, 8, 15 and 22 of each treatment cycle. Planned doses of peptides are 1.0mg, 2.0mg and 3.0mg.",
+          "name": "HLA-A*2402-restricted CDCA1 and KIF20A peptides",
+          "otherNames": [
+            "CDCA1 and KIF20A"
+          ],
+          "type": "BIOLOGICAL"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "CDCA1",
+        "KIF20A",
+        "lung cancer",
+        "vaccine",
+        "HLA-A*2402"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Ōtsu",
+          "country": "Japan",
+          "facility": "Shiga University of Medical Science Hospital",
+          "geoPoint": {
+            "lat": 35.0,
+            "lon": 135.86667
+          },
+          "state": "Shiga",
+          "zip": "520-2192"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to evaluate the safety, tolerability, immune response and clinical efficacies of HLA-A\\*2402 restricted epitope peptides CDCA1 and KIF20A emulsified with Montanide ISA 51 for advanced small cell lung cancers.",
+      "detailedDescription": "The investigators previously identified three novel HLA-A\\*2402-restricted epitope peptides, which were derived from two cancer-testis antigens, CDCA1 and KIF20A, as targets for cancer vaccination against lung cancer. In this phase I trial, the investigators examine using a combination of these two peptides the safety, immunogenicity, and antitumor effect of vaccine treatment for HLA-A\\*2402-positive advanced small cell lung cancer patients who failed to standard therapy."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 9,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. SCLC that can not undergo curative surgery and treatment, and is refractory to standard chemotherapy and radiotherapy\n2. ECOG performance status 0-2\n3. Age between 20 to 85\n4. Clinical efficacy can be evaluated by some methods\n5. No prior chemotherapy, radiation therapy, hyperthermia or immunotherapy within 4 weeks\n6. Life expectancy \\> 3 months\n7. Laboratory values as follows 1500/mm3 \\< WBC \\< 15000/mm3 Platelet count \\> 75000/mm3 Asparate transaminase \\< 3 X cutoff value Alanine transaminase \\< 3 X cutoff value Total bilirubin \\< 3 X cutoff value Serum creatinine \\< 2X cutoff value\n8. HLA-A\\*2402\n9. Able and willing to give valid written informed consent\n\nExclusion Criteria:\n\n1. Active and uncontrolled cardiac disease (i.e. coronary syndromes, arrhythmia)\n2. Myocardial infarction within six months before entry\n3. Breastfeeding and Pregnancy (woman of child bearing potential)\n4. Active and uncontrolled infectious disease\n5. Concurrent treatment with steroids or immunosuppressing agent\n6. Other malignancy requiring treatment\n7. Non-cured traumatic wound\n8. Decision of unsuitableness by principal investigator or physician-in-charge",
+      "healthyVolunteers": false,
+      "maximumAge": "85 Years",
+      "minimumAge": "20 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Safety Study of Peptide Cancer Vaccine To Treat HLA-A*24-positive Advanced Small Cell Lung Cancer",
+      "nctId": "NCT01069653",
+      "officialTitle": "Phase I Study of Cancer Vaccine Therapy Using Epitope Peptide Restricted to HLA-A*24 (CDCA1,KIF20A) in Patients With Small Cell Lung Cancer Refractory to Standard Therapy",
+      "orgStudyIdInfo": {
+        "id": "SUMS-21-74"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Shiga University"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "UMIN",
+          "id": "UMIN000003191",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Evaluation of safety (NCI CTCAE version3): the number of adverse events of vaccination therapy.",
+          "timeFrame": "2 months"
+        },
+        {
+          "measure": "Evaluation of tolerability (maximum tolerated dose, MTD and dose limiting toxicity, DLT) for the determination of the recommended dose for next phase trial.",
+          "timeFrame": "2 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Immunological responses: Peptides specific CTL, Antigen cascade, Regulatory T cells, Cancer antigens and HLA levels.",
+          "timeFrame": "2 months (every time point(s) at which each course is completed)"
+        },
+        {
+          "measure": "Evaluation of clinical efficacy: Objective response rate (RECIST1.1), Tumor markers, Overall survival, Progression free survival.",
+          "timeFrame": "2 months (every time point(s) at which each course is completed)"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Kono K, Mizukami Y, Daigo Y, Takano A, Masuda K, Yoshida K, Tsunoda T, Kawaguchi Y, Nakamura Y, Fujii H. Vaccination with multiple peptides derived from novel cancer-testis antigens can induce specific T-cell responses and clinical responses in advanced esophageal cancer. Cancer Sci. 2009 Aug;100(8):1502-9. doi: 10.1111/j.1349-7006.2009.01200.x. Epub 2009 May 14.",
+          "pmid": "19459850",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Harao M, Hirata S, Irie A, Senju S, Nakatsura T, Komori H, Ikuta Y, Yokomine K, Imai K, Inoue M, Harada K, Mori T, Tsunoda T, Nakatsuru S, Daigo Y, Nomori H, Nakamura Y, Baba H, Nishimura Y. HLA-A2-restricted CTL epitopes of a novel lung cancer-associated cancer testis antigen, cell division cycle associated 1, can induce tumor-reactive CTL. Int J Cancer. 2008 Dec 1;123(11):2616-25. doi: 10.1002/ijc.23823.",
+          "pmid": "18770861",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Mizukami Y, Kono K, Daigo Y, Takano A, Tsunoda T, Kawaguchi Y, Nakamura Y, Fujii H. Detection of novel cancer-testis antigen-specific T-cell responses in TIL, regional lymph nodes, and PBL in patients with esophageal squamous cell carcinoma. Cancer Sci. 2008 Jul;99(7):1448-54. doi: 10.1111/j.1349-7006.2008.00844.x. Epub 2008 Apr 30.",
+          "pmid": "18452554",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Daigo Y, Nakamura Y. From cancer genomics to thoracic oncology: discovery of new biomarkers and therapeutic targets for lung and esophageal carcinoma. Gen Thorac Cardiovasc Surg. 2008 Feb;56(2):43-53. doi: 10.1007/s11748-007-0211-x. Epub 2008 Feb 24.",
+          "pmid": "18297458",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Ishikawa N, Takano A, Yasui W, Inai K, Nishimura H, Ito H, Miyagi Y, Nakayama H, Fujita M, Hosokawa M, Tsuchiya E, Kohno N, Nakamura Y, Daigo Y. Cancer-testis antigen lymphocyte antigen 6 complex locus K is a serologic biomarker and a therapeutic target for lung and esophageal carcinomas. Cancer Res. 2007 Dec 15;67(24):11601-11. doi: 10.1158/0008-5472.CAN-07-3243.",
+          "pmid": "18089789",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Suda T, Tsunoda T, Daigo Y, Nakamura Y, Tahara H. Identification of human leukocyte antigen-A24-restricted epitope peptides derived from gene products upregulated in lung and esophageal cancers as novel targets for immunotherapy. Cancer Sci. 2007 Nov;98(11):1803-8. doi: 10.1111/j.1349-7006.2007.00603.x.",
+          "pmid": "17784873",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Hayama S, Daigo Y, Kato T, Ishikawa N, Yamabuki T, Miyamoto M, Ito T, Tsuchiya E, Kondo S, Nakamura Y. Activation of CDCA1-KNTC2, members of centromere protein complex, involved in pulmonary carcinogenesis. Cancer Res. 2006 Nov 1;66(21):10339-48. doi: 10.1158/0008-5472.CAN-06-2137.",
+          "pmid": "17079454",
+          "type": "BACKGROUND"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "Human Genome Center, Institute of Medical Science, University of Tokyo"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Shiga University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Shiga University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2019-03",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2019-03-19",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2019-03-15",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2019-03",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2010-02"
+      },
+      "statusVerifiedDate": "2019-03",
+      "studyFirstPostDateStruct": {
+        "date": "2010-02-17",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2010-02-16",
+      "studyFirstSubmitQcDate": "2010-02-16"
+    }
+  }
+}

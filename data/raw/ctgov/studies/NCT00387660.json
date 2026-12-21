@@ -1,0 +1,319 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D000077146",
+          "term": "Irinotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Irinotecan 200 mg/m2, every 21 days (intravenous) + Carboplatin AUC = 5 mg/ml x min (intravenous), every 21 days for 6 cycles",
+          "interventionNames": [
+            "Drug: carboplatin",
+            "Drug: irinotecan"
+          ],
+          "label": "Metastatic SCLC",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Irinotecan 150 mg/m2 (intravenous), every 21 days + Carboplatin AUC = 5 mg/ml x min (intravenous, every 21 days for 6 cycles",
+          "interventionNames": [
+            "Drug: carboplatin",
+            "Drug: irinotecan"
+          ],
+          "label": "Relapsed SCLC",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Metastatic SCLC",
+            "Relapsed SCLC"
+          ],
+          "description": "Patients receive carboplatin IV over 15-30 minutes on day 1. Treatment repeats every 21 days for 6 courses in the absence of disease progression or unacceptable toxicity.",
+          "name": "carboplatin",
+          "otherNames": [
+            "Paraplatin",
+            "Paraplatin-AQ"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Metastatic SCLC",
+            "Relapsed SCLC"
+          ],
+          "description": "Patients receive irinotecan hydrochloride IV over 90 minutes on day 1. Treatment repeats every 21 days for 6 courses in the absence of disease progression or unacceptable toxicity.",
+          "name": "irinotecan",
+          "otherNames": [
+            "Camptosar®",
+            "Camptothecin-11",
+            "CPT-11"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer"
+      ],
+      "keywords": [
+        "extensive stage small cell lung cancer",
+        "limited stage small cell lung cancer",
+        "recurrent small cell lung cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Sacramento",
+          "country": "United States",
+          "facility": "University of California Davis Cancer Center",
+          "geoPoint": {
+            "lat": 38.58157,
+            "lon": -121.4944
+          },
+          "state": "California",
+          "zip": "95817"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "RATIONALE: Drugs used in chemotherapy, such as irinotecan and carboplatin, work in different ways to stop the growth of tumor cells, either by killing the cells or by stopping them from dividing. Giving more than one drug (combination chemotherapy) may kill more tumor cells.\n\nPURPOSE: This phase II trial is studying how well giving irinotecan together with carboplatin works in treating patients with metastatic or recurrent small cell lung cancer.",
+      "detailedDescription": "OBJECTIVES:\n\n* Determine the response rates in patients with metastatic or recurrent small cell lung cancer treated with irinotecan hydrochloride and carboplatin.\n* Determine the median survival of patients treated with this regimen.\n* Determine the toxicity of this regimen in these patients.\n\nOUTLINE: This is a multicenter study. Patients are stratified according to prior chemotherapy (yes vs no) and disease stage (metastatic vs relapsed).\n\nPatients receive irinotecan hydrochloride IV over 90 minutes and carboplatin IV over 15-30 minutes on day 1. Treatment repeats every 21 days for 6 courses in the absence of disease progression or unacceptable toxicity."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 80,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "DISEASE CHARACTERISTICS:\n\n* Histologically or cytologically confirmed small cell lung cancer, meeting 1 of the following criteria:\n\n  * Previously untreated metastatic or extensive disease\n\n    * Malignant pleural effusion or multifocal lung disease is considered metastatic or extensive disease\n    * Prior radiotherapy allowed\n  * Recurrent disease\n\n    * Limited, metastatic, or extensive disease\n    * Relapsed after prior chemotherapy, excluding irinotecan hydrochloride\n\n      * At least 90 days since prior chemotherapy\n* Measurable disease, defined as ≥ 1 unidimensionally measurable lesion ≥ 1 cm by physical examination or radiographic techniques\n* Known brain metastases allowed\n\nPATIENT CHARACTERISTICS:\n\n* ECOG performance status 0-2\n* Life expectancy ≥ 3 months\n* White Blood Cells \\> 3,000/mm³\n* Absolute neutrophil count ≥ 1,500/mm³\n* Platelet count ≥ 100,000/mm³\n* Hemoglobin ≥ 9.0 g/dL\n* Bilirubin ≤ 1.5 mg/dL\n* SGOT ≤ 2.5 times upper limit of normal (ULN) (5 times ULN if liver metastases present)\n* Not pregnant or nursing\n* Negative pregnancy test\n* Fertile patients must use effective contraception during and for 3 months after completion of study treatment\n* No medical disease that, in the opinion of the investigator, would preclude study treatment\n\nPRIOR CONCURRENT THERAPY:\n\n* See Disease Characteristics\n* At least 10 days since prior radiotherapy (including brain)\n* No prior irinotecan hydrochloride\n* At least 2 weeks since prior and no concurrent anticonvulsants\n* No concurrent radiotherapy",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Irinotecan and Carboplatin in Treating Patients With Metastatic or Recurrent Small Cell Lung Cancer",
+      "nctId": "NCT00387660",
+      "nctIdAliases": [
+        "NCT00462800"
+      ],
+      "officialTitle": "Phase II Study of Irinotecan and Carboplatin in Metastatic or Relapsed Small-Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "UCDCC-124"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "University of California, Davis"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "UC Davis",
+          "id": "200210637",
+          "type": "OTHER"
+        },
+        {
+          "domain": "Pfizer",
+          "id": "PFIZER-Z1000752",
+          "type": "OTHER_GRANT"
+        },
+        {
+          "id": "P30CA093373",
+          "link": "https://reporter.nih.gov/quickSearch/P30CA093373",
+          "type": "NIH"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Per Response Evaluation Criteria In Solid Tumors Criteria for target lesions and assessed by radiographic techniques. Complete Response (CR), Disappearance of all target lesions; Partial Response (PR), \\>=30% decrease in the sum of the longest diameter of target lesions; Overall Response (OR) = CR + PR.",
+          "measure": "Overall Response Rate",
+          "timeFrame": "Up to 36 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The length of time from the start of treatment that half of the patients in a group of patients diagnosed with the disease are still alive.",
+          "measure": "Median Survival of Patients Treated With This Regimen",
+          "timeFrame": "Up to 36 months"
+        },
+        {
+          "description": "All adverse events were graded according to the National Cancer InstituteCommon Toxicity Criteria, version 2.0. All 80 patients were assessable for toxicity at least for the first cycle.",
+          "measure": "Number of Participants With Toxicity",
+          "timeFrame": "Up to 36 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Chen G, Huynh M, Fehrenbacher L, West H, Lara PN Jr, Yavorkovsky LL, Russin M, Goldstein D, Gandara D, Lau D. Phase II trial of irinotecan and carboplatin for extensive or relapsed small-cell lung cancer. J Clin Oncol. 2009 Mar 20;27(9):1401-4. doi: 10.1200/JCO.2008.20.2127. Epub 2009 Feb 9.",
+          "pmid": "19204194",
+          "type": "RESULT"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "NIH",
+          "name": "National Cancer Institute (NCI)"
+        },
+        {
+          "class": "INDUSTRY",
+          "name": "Pfizer"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "University of California, Davis"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2009-01",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2018-01-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2018-01-05",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2008-08",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2017-05-01",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2017-01-13",
+      "resultsFirstSubmitQcDate": "2017-03-20",
+      "startDateStruct": {
+        "date": "2001-10"
+      },
+      "statusVerifiedDate": "2018-01",
+      "studyFirstPostDateStruct": {
+        "date": "2006-10-13",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2006-10-12",
+      "studyFirstSubmitQcDate": "2006-10-12"
+    }
+  }
+}

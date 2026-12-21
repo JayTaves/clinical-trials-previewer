@@ -1,0 +1,391 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "removedCountries": [
+        "China"
+      ],
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "HLX 10+chemotherapy (Carboplatin-Etoposide)",
+          "interventionNames": [
+            "Drug: HLX10",
+            "Drug: carboplatin and etoposide"
+          ],
+          "label": "A",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Placebo+chemotherapy (Carboplatin-Etoposide)",
+          "interventionNames": [
+            "Drug: carboplatin and etoposide",
+            "Drug: placebo"
+          ],
+          "label": "B",
+          "type": "PLACEBO_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "A"
+          ],
+          "description": "HLX10 is an innovative monoclonal antibody targeting PD-1，developed by Shanghai Henlius Biotech, Inc.",
+          "name": "HLX10",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "A",
+            "B"
+          ],
+          "description": "chemotherapeutics",
+          "name": "carboplatin and etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "B"
+          ],
+          "description": "placebo",
+          "name": "placebo",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive Stage Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Extensive Stage",
+        "Small Cell Lung Cancer",
+        "Anti-PD-1 Monoclonal Antibody"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "Institute for Personalized Medicine",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          }
+        },
+        {
+          "city": "Lodz",
+          "country": "Poland",
+          "facility": "Wojew. Wielospecjalistyczne Centrum Onkologii i Traumatologi",
+          "geoPoint": {
+            "lat": 51.77058,
+            "lon": 19.47395
+          }
+        },
+        {
+          "city": "Arkhangelsk",
+          "country": "Russia",
+          "facility": "Arkhangelsk Clinical Oncology Dispensary",
+          "geoPoint": {
+            "lat": 64.5461,
+            "lon": 40.55183
+          }
+        },
+        {
+          "city": "Istanbul",
+          "country": "Turkey (Türkiye)",
+          "facility": "Medipol Mega Hospital",
+          "geoPoint": {
+            "lat": 41.01384,
+            "lon": 28.94966
+          }
+        },
+        {
+          "city": "Dnipropetrovsk",
+          "country": "Ukraine",
+          "facility": "Komunalnyi zaklad Miska bahato",
+          "geoPoint": {
+            "lat": 48.46664,
+            "lon": 35.04066
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a randomized, double-blind, multicenter, phase III clinical study to compare the clinical efficacy and safety of HLX10+ Chemotherapy vs placebo+Chemotherapy in Previously Untreated Patients with Extensive Stage Small Cell Lung Cancer.\n\nEligible subjects in this study will be randomized to Arm A or Arm B at 2:1 ratio as follows:\n\nArm A (HLX10 arm): HLX10 + chemotherapy (Carboplatin-Etoposide) ; Arm B (placebo arm): Placebo + chemotherapy (Carboplatin-Etoposide); The three stratification factors for randomization include: PD-L1 expression level (negative, positive, not available), Brain metastasis (yes versus no), Age (≥ 65 years versus \\< 65 years)",
+      "detailedDescription": "After screening, subjects meeting the inclusion criteria and none of the exclusion criteria will be enrolled. Included subjects will be treated with HLX10 or placebo in combination with chemotherapy once every 3 weeks, until disease progression, death, intolerable toxicity, withdrawal of informed consent, or occurrence of other reasons specified in the protocol (whichever occurs first)."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 585,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically diagnosed with ES-SCLC (according to the Veterans Administration Lung Study Group staging system).\n* No prior systemic therapy for ES-SCLC\n* Major organs are functioning well\n* Participant must keep contraception\n\nExclusion Criteria:\n\n* Histologically or cytologically confirmed mixed SCLC.\n* Known history of severe allergy to any monoclonal antibody.\n* Known hypersensitivity to carboplatin or etoposide.\n* Pregnant or breastfeeding females.\n* Patients with a known history of psychotropic drug abuse or drug addiction.\n* Patients who have other factors that could lead to the early termination of this study based on the investigator's judgment.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Phase III Study to Investigate Efficacy and Safety of HLX10 + Chemotherapy in Patients With ES-SCLC",
+      "nctId": "NCT04063163",
+      "officialTitle": "A Randomized, Double-Blind, Multicenter, Phase III Study to Compare Efficacy and Safety of HLX10 in Combination With Chemotherapy in Previously Untreated Patients With ES-SCLC",
+      "orgStudyIdInfo": {
+        "id": "HLX10-005-SCLC301"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Shanghai Henlius Biotech"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Overall survival (OS)",
+          "measure": "OS",
+          "timeFrame": "The period from randomization through death regardless of causality (up to approximately 56 months)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "PFS is defined as a period from randomization initiation to the first documentation of PD or death regardless of causality (whichever occurs first).",
+          "measure": "Progression Free Survival (PFS) Assessed by IRRC According to RECIST 1.1",
+          "timeFrame": "From randomization initiation to the first documentation of PD or death regardless of causality, whichever occurs first (up to approximately 56 months)."
+        },
+        {
+          "description": "The ORR is defined as the proportion of subjects with a best overall response of CR or PR, according to RECIST 1.1. The best overall response will be defined as the best response across all time points in the order of CR, PR, SD, PD, and not NE.",
+          "measure": "Objective Response Rate",
+          "timeFrame": "From baseline until PR or CR, whichever occurs first (up to approximately 56 months)"
+        },
+        {
+          "description": "DOR is defined as a period from the first documentation of response (CR or PR) through the first documentation of PD or death (whichever occurs first).",
+          "measure": "Duration of Response",
+          "timeFrame": "From the first documentation of response (CR or PR) through the first documentation of PD or death, whichever occurs first (up to approximately 56 months)."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Liu J, Han L, Wu L, Chen J, Sun H, Wen G, Ji Y, Shi J, Pan Z, Shi J, Wang X, Bai Y, Pan Y, Min X, Viguro M, Li X, Zhao Y, Yang J, Makharadze T, Arkania E, Yu H, Li J, Yang X, Wang Q, Zhu J; ASTRUM-005 Study Group. First-Line Serplulimab in Extensive-Stage Small Cell Lung Cancer: Secondary Analysis of the ASTRUM-005 Phase 3 Randomized Clinical Trial. JAMA Oncol. 2026 Jun 4:e261645. doi: 10.1001/jamaoncol.2026.1645. Online ahead of print.",
+          "pmid": "42240984",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Wang K, Shen Y, Hu C, Xu F, Wang Q, Gao Y, Zhou L. Population Pharmacokinetics and Exposure-Response Analysis of Serplulimab in Small Cell Lung Cancer Patients. Clin Transl Sci. 2025 Sep;18(9):e70322. doi: 10.1111/cts.70322.",
+          "pmid": "40932107",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Zhu Y, Liu K, Qin Q, Zhu H. Serplulimab plus chemotherapy as first-line treatment for extensive-stage small-cell lung cancer: A cost-effectiveness analysis. Front Immunol. 2023 Jan 4;13:1044678. doi: 10.3389/fimmu.2022.1044678. eCollection 2022.",
+          "pmid": "36685541",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Cheng Y, Han L, Wu L, Chen J, Sun H, Wen G, Ji Y, Dvorkin M, Shi J, Pan Z, Shi J, Wang X, Bai Y, Melkadze T, Pan Y, Min X, Viguro M, Li X, Zhao Y, Yang J, Makharadze T, Arkania E, Kang W, Wang Q, Zhu J; ASTRUM-005 Study Group. Effect of First-Line Serplulimab vs Placebo Added to Chemotherapy on Survival in Patients With Extensive-Stage Small Cell Lung Cancer: The ASTRUM-005 Randomized Clinical Trial. JAMA. 2022 Sep 27;328(12):1223-1232. doi: 10.1001/jama.2022.16464.",
+          "pmid": "36166026",
+          "type": "DERIVED"
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "Effect of First-Line Serplulimab vs Placebo Added to Chemotherapy on Survival in Patients With Extensive-Stage Small Cell Lung Cancer",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9516323/"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Shanghai Henlius Biotech"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2024-05-07",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-12-09",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-12-07",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2024-05-07",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2025-12-09",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2025-04-09",
+      "resultsFirstSubmitQcDate": "2025-12-07",
+      "startDateStruct": {
+        "date": "2019-09-12",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2025-12",
+      "studyFirstPostDateStruct": {
+        "date": "2019-08-21",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-08-17",
+      "studyFirstSubmitQcDate": "2019-08-19"
+    }
+  }
+}

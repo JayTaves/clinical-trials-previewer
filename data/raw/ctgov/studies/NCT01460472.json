@@ -1,0 +1,829 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000590234",
+          "term": "racotumomab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients will receive Racotumomab and Best Support Treatment, which includes any further onco-specific therapy for progressive disease.",
+          "interventionNames": [
+            "Biological: Racotumomab"
+          ],
+          "label": "Racotumomab plus Best Support Treatment",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients will receive best support treatment for advanced NSCLC including onco-specific therapies when disease progresses.",
+          "interventionNames": [
+            "Other: Best Support Treatment"
+          ],
+          "label": "Best Support Treatment",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Racotumomab plus Best Support Treatment"
+          ],
+          "description": "Patients will receive best support treatment and vaccination with racotumomab. The vaccination schedule is as follows: 5 doses (1mg/mL each), intradermally, every 2 weeks (induction period) followed by monthly vaccinations until any criteria for discontinuation are met. If disease progression occurs and further onco-specific therapy is indicated, the patient will be able to continue in the study and vaccination will not be interrupted unless criteria for vaccine discontinuation are met.",
+          "name": "Racotumomab",
+          "otherNames": [
+            "1E10"
+          ],
+          "type": "BIOLOGICAL"
+        },
+        {
+          "armGroupLabels": [
+            "Best Support Treatment"
+          ],
+          "description": "Patients will receive best support treatment for advanced NSCLC as per each institution's standards, including onco-specific therapies when disease progresses.",
+          "name": "Best Support Treatment",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "NSCLC",
+        "Lung Cancer, Non-small Cell"
+      ],
+      "keywords": [
+        "NSCLC",
+        "Lung cancer, small-cell",
+        "advanced lung cancer",
+        "therapeutic vaccine",
+        "anti-idiotypic vaccine",
+        "1E10"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Quilmes",
+          "country": "Argentina",
+          "facility": "Instituto Médico CER",
+          "geoPoint": {
+            "lat": -34.72065,
+            "lon": -58.25454
+          },
+          "state": "Buenos Aires"
+        },
+        {
+          "city": "Córdoba",
+          "country": "Argentina",
+          "facility": "Hospital Privado de Córdoba",
+          "geoPoint": {
+            "lat": -31.40648,
+            "lon": -64.18853
+          },
+          "state": "Córdoba Province"
+        },
+        {
+          "city": "Córdoba",
+          "country": "Argentina",
+          "facility": "Instituto Oncológico de Córdoba",
+          "geoPoint": {
+            "lat": -31.40648,
+            "lon": -64.18853
+          },
+          "state": "Córdoba Province"
+        },
+        {
+          "city": "Mendoza",
+          "country": "Argentina",
+          "facility": "Fundación COIR",
+          "geoPoint": {
+            "lat": -32.88946,
+            "lon": -68.84582
+          },
+          "state": "Mendoza Province"
+        },
+        {
+          "city": "Santa Fe",
+          "country": "Argentina",
+          "facility": "ISIS Clinica Especializada",
+          "geoPoint": {
+            "lat": -31.64881,
+            "lon": -60.70868
+          },
+          "state": "Santa Fe Province"
+        },
+        {
+          "city": "Bahía Blanca",
+          "country": "Argentina",
+          "facility": "Policlínica Privada Instituto de Medicina Nuclear",
+          "geoPoint": {
+            "lat": -38.7176,
+            "lon": -62.26545
+          }
+        },
+        {
+          "city": "Córdoba",
+          "country": "Argentina",
+          "facility": "Hospital Italiano",
+          "geoPoint": {
+            "lat": -31.40648,
+            "lon": -64.18853
+          }
+        },
+        {
+          "city": "Rosario",
+          "country": "Argentina",
+          "facility": "Centro Oncológico de Rosario",
+          "geoPoint": {
+            "lat": -32.94682,
+            "lon": -60.63932
+          }
+        },
+        {
+          "city": "Fortaleza",
+          "country": "Brazil",
+          "facility": "CRIO - Centro Regional Integrado de Oncologia",
+          "geoPoint": {
+            "lat": -3.71722,
+            "lon": -38.54306
+          },
+          "state": "Ceará"
+        },
+        {
+          "city": "Salvador",
+          "country": "Brazil",
+          "facility": "NOB - Nucleo de Oncologia da Bahia",
+          "geoPoint": {
+            "lat": -12.97563,
+            "lon": -38.49096
+          },
+          "state": "Estado de Bahia"
+        },
+        {
+          "city": "Brasília",
+          "country": "Brazil",
+          "facility": "Hospital Universitário de Brasília",
+          "geoPoint": {
+            "lat": -15.77972,
+            "lon": -47.92972
+          },
+          "state": "Federal District"
+        },
+        {
+          "city": "Londrina",
+          "country": "Brazil",
+          "facility": "Pro Onco - Centro de Tratamento Oncológico",
+          "geoPoint": {
+            "lat": -23.31028,
+            "lon": -51.16278
+          },
+          "state": "Paraná"
+        },
+        {
+          "city": "Passo Fundo",
+          "country": "Brazil",
+          "facility": "Hospital da Cidade de Passo Fundo",
+          "geoPoint": {
+            "lat": -28.26278,
+            "lon": -52.40667
+          },
+          "state": "Rio Grande do Sul"
+        },
+        {
+          "city": "Pelotas",
+          "country": "Brazil",
+          "facility": "UPCO - Unidade de Pesquisas Clínicas em Oncologia",
+          "geoPoint": {
+            "lat": -31.76997,
+            "lon": -52.34101
+          },
+          "state": "Rio Grande do Sul"
+        },
+        {
+          "city": "Porto Alegre",
+          "country": "Brazil",
+          "facility": "HCPA - Hospital de Clínicas de Porto Alegre",
+          "geoPoint": {
+            "lat": -30.03283,
+            "lon": -51.23019
+          },
+          "state": "Rio Grande do Sul"
+        },
+        {
+          "city": "São José do Rio Preto",
+          "country": "Brazil",
+          "facility": "Hospital de Base de São José do Rio Preto",
+          "geoPoint": {
+            "lat": -20.81972,
+            "lon": -49.37944
+          },
+          "state": "São Paulo"
+        },
+        {
+          "city": "Brasília - DF",
+          "country": "Brazil",
+          "facility": "Hospital Universitário de Brasília"
+        },
+        {
+          "city": "Curitiba",
+          "country": "Brazil",
+          "facility": "Centro de Oncologia do Parana",
+          "geoPoint": {
+            "lat": -25.42778,
+            "lon": -49.27306
+          }
+        },
+        {
+          "city": "Fortaleza - CE",
+          "country": "Brazil",
+          "facility": "CRIO - Centro Regional Integrado de Oncologia"
+        },
+        {
+          "city": "Jaú",
+          "country": "Brazil",
+          "facility": "Hospital Amaral de Carvalho",
+          "geoPoint": {
+            "lat": -22.29639,
+            "lon": -48.55778
+          }
+        },
+        {
+          "city": "Londrina - PR",
+          "country": "Brazil",
+          "facility": "Pro Onco - Centro de Tratamento Oncológico"
+        },
+        {
+          "city": "Mogi das Cruzes",
+          "country": "Brazil",
+          "facility": "Centro Oncologico de Mogi das Cruzes",
+          "geoPoint": {
+            "lat": -23.52278,
+            "lon": -46.18833
+          }
+        },
+        {
+          "city": "Natal",
+          "country": "Brazil",
+          "facility": "Liga Norte Riograndense Contra o Cancer",
+          "geoPoint": {
+            "lat": -5.795,
+            "lon": -35.20944
+          }
+        },
+        {
+          "city": "Passo Fundo - RS",
+          "country": "Brazil",
+          "facility": "Hospital da Cidade de Passo Fundo"
+        },
+        {
+          "city": "Pelotas - RS",
+          "country": "Brazil",
+          "facility": "UPCO - Unidade de Pesquisas Clínicas em Oncologia"
+        },
+        {
+          "city": "Porto Alegre",
+          "country": "Brazil",
+          "facility": "Hospital Moinhos de Vento",
+          "geoPoint": {
+            "lat": -30.03283,
+            "lon": -51.23019
+          }
+        },
+        {
+          "city": "Porto Alegre - RS",
+          "country": "Brazil",
+          "facility": "HCPA - Hospital de Clínicas de Porto Alegre"
+        },
+        {
+          "city": "Rio de Janeiro",
+          "country": "Brazil",
+          "facility": "Oncologistas Associados",
+          "geoPoint": {
+            "lat": -22.90642,
+            "lon": -43.18223
+          }
+        },
+        {
+          "city": "Salvador - BA",
+          "country": "Brazil",
+          "facility": "NOB - Nucleo de Oncologia da Bahia"
+        },
+        {
+          "city": "Santo André",
+          "country": "Brazil",
+          "facility": "Faculdade de Medicina do ABC",
+          "geoPoint": {
+            "lat": -23.66389,
+            "lon": -46.53833
+          }
+        },
+        {
+          "city": "São José do Rio Preto",
+          "country": "Brazil",
+          "facility": "Hospital de Base de São José do Rio Preto",
+          "geoPoint": {
+            "lat": -20.81972,
+            "lon": -49.37944
+          }
+        },
+        {
+          "city": "São Paulo",
+          "country": "Brazil",
+          "facility": "GRAM - Grupo de Assistencia Medica e Prestacao de Servicos",
+          "geoPoint": {
+            "lat": -23.5475,
+            "lon": -46.63611
+          }
+        },
+        {
+          "city": "Havana",
+          "country": "Cuba",
+          "facility": "Hospital \"Hermanos Ameijeiras\"",
+          "geoPoint": {
+            "lat": 23.13302,
+            "lon": -82.38304
+          }
+        },
+        {
+          "city": "Provincia de Villa Clara",
+          "country": "Cuba",
+          "facility": "Hospital \"Celestino Hernández Robau\""
+        },
+        {
+          "city": "Versalles",
+          "country": "Cuba",
+          "facility": "Hospital Jose Ramon Lopez Tabranes",
+          "geoPoint": {
+            "lat": 23.06861,
+            "lon": -82.44833
+          }
+        },
+        {
+          "city": "Central Java",
+          "country": "Indonesia",
+          "facility": "Dr Moewardi Hospital"
+        },
+        {
+          "city": "Jakarta",
+          "country": "Indonesia",
+          "facility": "Persahabatan Hospital",
+          "geoPoint": {
+            "lat": -6.21462,
+            "lon": 106.84513
+          }
+        },
+        {
+          "city": "Jakarta",
+          "country": "Indonesia",
+          "facility": "RS Kanker 'Dharmais'",
+          "geoPoint": {
+            "lat": -6.21462,
+            "lon": 106.84513
+          }
+        },
+        {
+          "city": "Surabaya",
+          "country": "Indonesia",
+          "facility": "Dr Soetomo Hospital",
+          "geoPoint": {
+            "lat": -7.24917,
+            "lon": 112.75083
+          }
+        },
+        {
+          "city": "Yogyakarta",
+          "country": "Indonesia",
+          "facility": "Dr Sardjito Hospital",
+          "geoPoint": {
+            "lat": -7.80139,
+            "lon": 110.36472
+          }
+        },
+        {
+          "city": "Cebu City",
+          "country": "Philippines",
+          "facility": "Perpetual Succour Hospital",
+          "geoPoint": {
+            "lat": 10.31672,
+            "lon": 123.89071
+          }
+        },
+        {
+          "city": "Manila",
+          "country": "Philippines",
+          "facility": "Veterans Memorial Medical Center",
+          "geoPoint": {
+            "lat": 14.6042,
+            "lon": 120.9822
+          }
+        },
+        {
+          "city": "Singapore",
+          "country": "Singapore",
+          "facility": "Johns Hopkins Singapore International Medical Centre",
+          "geoPoint": {
+            "lat": 1.28967,
+            "lon": 103.85007
+          }
+        },
+        {
+          "city": "Chiang Mai",
+          "country": "Thailand",
+          "facility": "Chiang Mai Hospital",
+          "geoPoint": {
+            "lat": 18.79038,
+            "lon": 98.98468
+          }
+        },
+        {
+          "city": "Khon Kaen",
+          "country": "Thailand",
+          "facility": "Khon Kaen Hospital, Division of Pulmonary and Critical Care Medicine",
+          "geoPoint": {
+            "lat": 16.44671,
+            "lon": 102.833
+          }
+        },
+        {
+          "city": "Songkhla",
+          "country": "Thailand",
+          "facility": "Songklanagarind Hospital - HOCC-PSU",
+          "geoPoint": {
+            "lat": 7.19882,
+            "lon": 100.5951
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a prospective, randomized, open label, parallel-group, multicenter phase III study to evaluate the efficacy and safety of active specific immunotherapy with racotumomab plus best supportive care versus best supportive care in patients with advanced NSCLC who have achieved an Objective Response (Partial or Complete Response) or Stable Disease with standard first-line treatment. Also immunological parameters will be evaluated. Best supportive therapy will be administered to all patients in the study according to institutional standards and includes any subsequent onco-specific therapies. 1082 patients will be included in the study, with non-small cell lung cancer in stages IIIA (non-resectable), IIIB or IV."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 1082,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Voluntarily signed informed consent.\n2. Cytologic or histologically diagnosed NSCLC in stages IIIA (non-resectable) or IIIB or IV (TNM).\n3. In continuous complete or partial remission or stable disease according to Response Evaluation Criteria in Solid Tumours (RECIST) after standard first-line treatment.\n4. Imaging studies documenting the response to first-line therapy must be available for evaluation by the investigator.\n5. Time lapse of 21 to 56 days between the end of onco-specific treatment and start of vaccination. Patients must have recovered from any acute toxicity produced by previous therapy.\n6. Age greater than or equal to 18 years, either sex.\n7. Eastern Cooperative Oncology Group performance status less than 2.\n8. Adequate organ function, defined as follows:\n\n   8.1. Electrocardiogram (ECG) without significant anomalies, performed in the 7 days preceding entry\n\n   8.2. Haemoglobin greater than or equal to 90 g/L\n\n   8.3. Total white blood cell count (WBC) greater than or equal to 3.0 x 10\\^9/L\n\n   8.4. Absolute neutrophil count (ANC) greater than or equal to 1.5 x 10\\^9/L\n\n   8.5. Platelet count greater than 100 x 10\\^9/L\n\n   8.6. Total bilirubin less than or equal to 1.5 fold the maximum normal value at the place of evaluation or 2.5 fold the maximum normal value in case of liver metastases\n\n   8.7. Glutamic-oxaloacetic transaminase/aspartate aminotransferase (GOT/AST), and glutamic-pyruvic transaminase/alanine aminotransferase (GPT/ALT), less than or equal to 2.5 fold the maximum normal value at the place of evaluation (in case of liver metastasis, less than 5 fold the maximum normal value)\n\n   8.8. Creatinine less than or equal to 2 mg/dL (less than or equal to 176 µmol/L)\n9. Known hepatitis B virus carriers who have liver function tests within the accepted limits are eligible\n\nExclusion Criteria:\n\n1. Pregnant or breastfeeding patients\n2. Known hypersensitivity to any component of the formulation\n3. Fertile patients of either sex who do not use adequate contraceptive methods while on treatment\n4. Disease progression prior to randomization\n5. Recurrent NSCLC, who relapse less than one year after completing curative intent therapy\n6. Patients receiving other investigational medication (including investigational immunotherapy for NSCLC) or having received such medication within 30 days before entering the protocol\n7. Autoimmune diseases or chronic decompensated diseases\n8. Acute allergic disorders or a history of severe allergic reactions\n9. Known brain metastases\n10. History of demyelinating disease or inflammatory disease of the central nervous system or the peripheral nervous system\n11. Non-controlled intercurrent diseases, including active infections, symptomatic congestive heart failure, unstable chest angina or heart arrhythmia, as well as mentally incapable patients\n12. Other malignant diseases except non- melanoma skin cancer, in situ carcinoma of the cervix, incidental prostate cancer (T1a, Gleason less than or equal to 6, prostate specific antigen (PSA) less than 0.5 ng/ml) or any other tumour having received adequate treatment and evidencing a disease-free period greater than or equal to 5 years\n13. Receiving chronic therapy for more than 10 days at doses of prednisone greater than 10 mg/day (or equivalent) at the moment of the inclusion. Inhaled and topical corticosteroids are allowed.\n14. Active hepatitis C or positive tests for human immunodeficiency virus (HIV)",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Immunotherapy With Racotumomab in Advanced Lung Cancer",
+      "nctId": "NCT01460472",
+      "officialTitle": "A Prospective, Randomized, Multicenter, Open Label Phase III Study of Active Specific Immunotherapy With Racotumomab Plus Best Support Treatment Versus Best Support Treatment in Patients With Advanced Non-small Cell Lung Camcer.",
+      "orgStudyIdInfo": {
+        "id": "EC-AR-1E10 MAb-301"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Recombio SL"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "International Clinical Trials Register Platform (ICTRP), WHO",
+          "id": "ISRCTN47153584",
+          "type": "REGISTRY"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "A comparison of survival in the subgroup of inoperable stage IIIA and dry IIIB will be performed in 757 (approximately 70% of the study population)",
+          "measure": "Overall Survival",
+          "timeFrame": "Until date of death or last censored observation, on average upto 17 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Safety will be evaluated at each study visit according to the National Cancer Institute Common Terminology Criteria for Adverse Events (NCI CTCAE) version 3.0 and will include physical examination with vital signs, performance status as per the Eastern Cooperative Oncology Group scale(ECOG scale), laboratory tests and clinical history.",
+          "measure": "Number of Participants with Adverse events as a measure of safety and tolerability",
+          "timeFrame": "Until death, on average during 17 months"
+        },
+        {
+          "description": "Tumour evaluations will be performed every 2 months and evaluated as per Response Evaluation Criteria in Solid Tumors (RECIST).",
+          "measure": "Progression Free Survival",
+          "timeFrame": "From randomization until date of first documented progression of disease, assessed as per RECIST 1.0 during an expected average of 17 months"
+        },
+        {
+          "measure": "Determination of IgM and IgG antibody titers against N-Glycolil-GM3 ganglioside",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "Determination of IgM and IgG antibody titers against N-Glycolil-GM3 ganglioside for Racotumomab Group",
+          "timeFrame": "Month 3"
+        },
+        {
+          "measure": "Determination of IgM and IgG antibody titers against N-Glycolil-GM3 ganglioside for Racotumomab Group",
+          "timeFrame": "Month 6"
+        },
+        {
+          "measure": "Determination of IgM and IgG antibody titers against N-Glycolil-GM3 ganglioside for Racotumomab Group",
+          "timeFrame": "Month 9"
+        },
+        {
+          "measure": "Determination of IgM and IgG antibody titers against N-Glycolil-GM3 ganglioside for Racotumomab Group",
+          "timeFrame": "Month 12"
+        },
+        {
+          "measure": "Determination of IgM and IgG antibody titers against N-Glycolil-GM3 ganglioside for Racotumomab Group",
+          "timeFrame": "After the first year, every 3 months, on average for 17 months"
+        },
+        {
+          "measure": "Determination of gamma interferon by ELISPOT (enzyme-linked immunosorbent spot) assay.",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "Determination of gamma interferon by ELISPOT (enzyme-linked immunosorbent spot) assay for Racotumomab Group.",
+          "timeFrame": "Month 3"
+        },
+        {
+          "measure": "Determination of gamma interferon by ELISPOT (enzyme-linked immunosorbent spot) assay for Racotumomab Group.",
+          "timeFrame": "Month 6"
+        },
+        {
+          "measure": "Determination of gamma interferon by ELISPOT (enzyme-linked immunosorbent spot) assay for Racotumomab Group.",
+          "timeFrame": "Month 9"
+        },
+        {
+          "measure": "Determination of gamma interferon by ELISPOT (enzyme-linked immunosorbent spot) assay for Racotumomab Group.",
+          "timeFrame": "Month 12"
+        },
+        {
+          "measure": "Evaluation of the reactivity if the antibodies against X63 tumor line (mouse myeloma) for Racotumomab Group",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "Evaluation of the reactivity if the antibodies against X63 tumor line (mouse yeloma) for Racotumomab Group",
+          "timeFrame": "Month 3"
+        },
+        {
+          "measure": "Evaluation of the reactivity if the antibodies against X63 tumor line (mouse myeloma) for Racotumomab Group",
+          "timeFrame": "Month 6"
+        },
+        {
+          "measure": "Evaluation of the reactivity if the antibodies against X63 tumor line (mouse myeloma) for Racotumomab Group",
+          "timeFrame": "Month 9"
+        },
+        {
+          "measure": "Evaluation of the reactivity if the antibodies against X63 tumor line (mouse myeloma) for Racotumomab Group",
+          "timeFrame": "Month 12"
+        },
+        {
+          "measure": "Evaluation of the reactivity if the antibodies against X63 tumor line (mouse myeloma) for Best Support Treatment Group",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "Evaluation of the reactivity if the antibodies against X63 tumor line (mouse myeloma) for Best Support Treatment Group",
+          "timeFrame": "Month 4"
+        },
+        {
+          "measure": "Determination of IgM and IgG antibody titers against N-Glycolil-GM3 ganglioside for Best Support Treatment Group",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "Determination of IgM and IgG antibody titers against N-Glycolil-GM3 ganglioside for Best Support Treatment Group",
+          "timeFrame": "Month 4"
+        },
+        {
+          "measure": "Determination of gamma interferon by ELISPOT (enzyme-linked immunosorbent spot) assay for Best Support Treatment Group.",
+          "timeFrame": "Month 4"
+        },
+        {
+          "measure": "Determination of T supressor cell (Treg cell) frequency by immunostaining and flow cytometry.",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "Determination of T supressor cell (Treg cell) frequency by immunostaining and flow cytometry in the Racotumomab Group.",
+          "timeFrame": "Month 3"
+        },
+        {
+          "measure": "Determination of T supressor cell (Treg cell) frequency by immunostaining and flow cytometry in the Racotumomab Group.",
+          "timeFrame": "Month 6"
+        },
+        {
+          "measure": "Determination of T supressor cell (Treg cell) frequency by immunostaining and flow cytometry in the Racotumomab Group.",
+          "timeFrame": "Month 9"
+        },
+        {
+          "measure": "Determination of T supressor cell (Treg cell) frequency by immunostaining and flow cytometry in the Racotumomab Group.",
+          "timeFrame": "Month 12"
+        },
+        {
+          "measure": "Determination of T supressor cell (Treg cell) frequency by immunostaining and flow cytometry in the Best Support Treatment Group.",
+          "timeFrame": "Month 4"
+        },
+        {
+          "measure": "Evaluation of the reactivity of the antibodies against the patients tumoral tissue (whenever samples are available)",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "Evaluation of the reactivity of the antibodies against the patients tumoral tissue (whenever samples are available) in the Racotumomab Group.",
+          "timeFrame": "Month 3"
+        },
+        {
+          "measure": "Evaluation of the reactivity of the antibodies against the patients tumoral tissue (whenever samples are available) in the Racotumomab Group.",
+          "timeFrame": "Month 6"
+        },
+        {
+          "measure": "Evaluation of the reactivity of the antibodies against the patients tumoral tissue (whenever samples are available) in the Racotumomab Group.",
+          "timeFrame": "Month 9"
+        },
+        {
+          "measure": "Evaluation of the reactivity of the antibodies against the patients tumoral tissue (whenever samples are available) in the Racotumomab Group.",
+          "timeFrame": "Month 12"
+        },
+        {
+          "measure": "Evaluation of the reactivity of the antibodies against the patients tumoral tissue (whenever samples are available) in the Best Support Treatment Group.",
+          "timeFrame": "Month 4"
+        },
+        {
+          "measure": "Measurement of pro-inflammatory and anti-inflammatory cytokines",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "Measurement of pro-inflammatory and anti-inflammatory cytokines in the Racotumomab Group",
+          "timeFrame": "Month 3"
+        },
+        {
+          "measure": "Measurement of pro-inflammatory and anti-inflammatory cytokines in the Racotumomab Group",
+          "timeFrame": "Month 6"
+        },
+        {
+          "measure": "Measurement of pro-inflammatory and anti-inflammatory cytokines in the Racotumomab Group",
+          "timeFrame": "Month 9"
+        },
+        {
+          "measure": "Measurement of pro-inflammatory and anti-inflammatory cytokines in the Racotumomab Group",
+          "timeFrame": "Month 12"
+        },
+        {
+          "measure": "Measurement of pro-inflammatory and anti-inflammatory cytokines in the Best Support Treatment Group",
+          "timeFrame": "Month 4"
+        },
+        {
+          "measure": "Determination of anti-idiotypic IgG response",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "Determination of anti-idiotypic IgG response in the Racotumomab Group.",
+          "timeFrame": "Month 3"
+        },
+        {
+          "measure": "Determination of anti-idiotypic IgG response in the Racotumomab Group.",
+          "timeFrame": "Month 6"
+        },
+        {
+          "measure": "Determination of anti-idiotypic IgG response in the Racotumomab Group.",
+          "timeFrame": "Month 9"
+        },
+        {
+          "measure": "Determination of anti-idiotypic IgG response in the Racotumomab Group.",
+          "timeFrame": "Month 12"
+        },
+        {
+          "measure": "Determination of anti-idiotypic IgG response in the Best Support Treatment Group.",
+          "timeFrame": "Month 4"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "UNKNOWN",
+          "name": "CIMAB (Cuba)"
+        },
+        {
+          "class": "INDUSTRY",
+          "name": "Laboratorio Elea Phoenix S.A."
+        },
+        {
+          "class": "INDUSTRY",
+          "name": "Innogene Kalbiotech Pte. Ltd"
+        },
+        {
+          "class": "INDUSTRY",
+          "name": "Eurofarma Laboratorios S.A."
+        }
+      ],
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Recombio SL"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2016-09",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "ACTIVE_NOT_RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2016-07-29",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-07-28",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2016-09",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2010-09"
+      },
+      "statusVerifiedDate": "2016-07",
+      "studyFirstPostDateStruct": {
+        "date": "2011-10-26",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2011-10-23",
+      "studyFirstSubmitQcDate": "2011-10-24"
+    }
+  }
+}

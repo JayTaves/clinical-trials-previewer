@@ -1,0 +1,426 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D011878",
+          "term": "Radiotherapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        },
+        {
+          "id": "D013238",
+          "term": "Stereotaxic Techniques"
+        },
+        {
+          "id": "D019635",
+          "term": "Neurosurgical Procedures"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "C000613593",
+          "term": "durvalumab"
+        },
+        {
+          "id": "D016634",
+          "term": "Radiosurgery"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2024-11-07",
+            "type": "ACTUAL"
+          }
+        }
+      },
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Drug: Carboplatin",
+            "Drug: Cisplatin",
+            "Drug: Etoposide",
+            "Drug: Durvalumab",
+            "Radiation: Stereotactic Body Radiotherapy"
+          ],
+          "label": "Radiation + Chemo-Immunotherapy",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Radiation + Chemo-Immunotherapy"
+          ],
+          "description": "AUC = 5-6 mg/mL per min on Day 1 of each 21-day cycle, for 4 cycles",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Radiation + Chemo-Immunotherapy"
+          ],
+          "description": "75-80 mg/m2 on Day 1 of each 21-day cycle, for 4 cycles",
+          "name": "Cisplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Radiation + Chemo-Immunotherapy"
+          ],
+          "description": "80-100 mg/m2 on Day 1, Day 2, and Day 3 of each 21-day cycle, for 4 cycles",
+          "name": "Etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Radiation + Chemo-Immunotherapy"
+          ],
+          "description": "1500 mg on Day 1 of each 21-day cycle, for 4 cycles. Following this, 1500 mg once every 4 weeks until disease progression",
+          "name": "Durvalumab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Radiation + Chemo-Immunotherapy"
+          ],
+          "description": "6 Gy of radiotherapy targeting multiple sites of intrathoracic disease on Days 1-5 of cycle 1.",
+          "name": "Stereotactic Body Radiotherapy",
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Brooklyn",
+          "country": "United States",
+          "facility": "New York-Presbyterian Brooklyn Methodist Hospital",
+          "geoPoint": {
+            "lat": 40.6501,
+            "lon": -73.94958
+          },
+          "state": "New York",
+          "zip": "11215"
+        },
+        {
+          "city": "Flushing",
+          "country": "United States",
+          "facility": "New York-Presbyterian Queens",
+          "geoPoint": {
+            "lat": 40.76538,
+            "lon": -73.81736
+          },
+          "state": "New York",
+          "zip": "11355"
+        },
+        {
+          "city": "New York",
+          "country": "United States",
+          "facility": "Weill Cornell Medicine",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          },
+          "state": "New York",
+          "zip": "10065"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is for subjects with untreated Stage IV small cell lung cancer. Subjects will be given radiation therapy for five days, followed by standard of care chemo-immunotherapy (etoposide + carboplatin or cisplatin + durvalumab) for 4 cycles. Subjects may continue to receive durvalumab after 4 cycles have been completed until disease progression.",
+      "detailedDescription": "This is a non-randomized, open-label, single-arm pilot phase II study of non-ablative stereotactic body radiotherapy (SBRT) in combination with standard-of-care chemo-immunotherapy in patients with untreated, extensive-stage (Stage IV) small cell lung cancer. Subjects will be treated with etoposide plus platinum (carboplatin or cisplatin) chemotherapy together with the PD-L1 checkpoint inhibitor durvalumab, which is a standard of care in this disease setting. Subjects will also receive a total of 6 Gy of radiotherapy X 5 fractions targeting multiple sites of intrathoracic disease when feasible and starting on the first day of the first cycle of chemo-immunotherapy; no further radiation will be planned after this. The hypothesis of this study is that the addition of sub-ablative doses of radiation to combination chemotherapy and immunotherapy will be safe and feasible and result in improved outcomes for patients with treatment-naive, extensive-stage small cell lung cancer."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 6,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Adults ≥ 18 years old\n* Written informed consent from subject or from Health Care Proxy prior to performing any protocol-related procedures, including screening evaluations.\n* Pathological diagnosis of SCLC from biopsy (core biopsy or fine needle aspiration); mixed-histology (NSCLC and SCLC) allowed\n* ES-SCLC (American Joint Committee on Cancer, 8th edition, stage IV \\[T any, N any, M1a or M1b\\], or T3-4 due to multiple lung nodules that are too extensive or tumor or nodal volume that is too large to be encompassed in a tolerable radiation plan)\n* Brain metastases allowed, but must be asymptomatic without the need for systemic steroids at doses more than 10 mg/day of prednisone or its equivalent, or treated with Whole Brain Radiation Therapy (WBRT) or Stereotactic Radiosurgery (SRS)\n* Body weight \\> 30kg\n* ECOG Performance Status (PS) 0-1 at enrollment. ECOG PS 2 allowed if PS decline considered by treating study investigator to be secondary to SCLC\n* At least 1 lesion that can be accurately measured at baseline as ≥10 mm in the longest diameter (except lymph nodes, which must have a short axis ≥15 mm) with CT, PET-CT, or MRI and that is suitable for accurate repeated measurements as per Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1 guidelines.\n* No prior exposure to IO therapy including, but not limited to, anti-CTLA-4, anti-PD-1, antiPD-L1, and anti-PD-L2 antibodies\n* No prior radiation therapy in the past 3 years prior to study enrollment. Radiation treatment of brain metastases from small cell lung cancer will be permitted, as per inclusion criteria 5 above. Other specific radiotherapy treatments occurring within the past 3 years, such as electron beam therapy for skin cancers, pterygium irradiation with Sr-90 or SRS for non-malignant disease, or prior I-131 for hyperthyroidism, may not be an absolute contraindication, and will be considered on a case by case basis.\n* Life expectancy of at least 12 weeks from the start of therapy\n* Adequate baseline organ functions as defined below\n\n  1. Hemoglobin ≥8.0 g/dL.\n  2. Absolute neutrophil count ≥1.5 × 103/uL (use of granulocyte colony-stimulating factor is not permitted at screening).\n  3. Platelet count ≥75 × 103/uL.\n  4. Serum bilirubin ≤1.5 × the ULN. This will not apply to patients with confirmed Gilbert's syndrome, who will be allowed in consultation with their physician.\n  5. In patients without hepatic metastasis: ALT and AST ≤2.5 × ULN; for patients with hepatic metastases, ALT and AST ≤5 × ULN.\n  6. Measured or calculated creatinine clearance: \\>60 mL/min for patients on cisplatin and \\>45 mL/min for patients on carboplatin, as determined by Cockcroft-Gault (using actual body weight).\n* Males: Creatinine clearance (mL/min) = \\[Weight (kg) × (140 - Age)\\]/\\[72 × serum creatinine (mg/dL)\\]\n* Females: Creatinine clearance (mL/min) = \\[Weight (kg) × (140 - Age)\\]/ \\[72 × serum creatinine (mg/dL)\\] × 0.85\n* Evidence of post-menopausal status or negative urinary or serum pregnancy test for female pre-menopausal patients. Women will be considered post-menopausal if they have been amenorrhoeic for 12 months without an alternative medical cause. The following age-specific requirements apply:\n\n  1. Women \\<50 years of age would be considered post-menopausal if they have been amenorrhoeic for 12 months or more following cessation of exogenous hormonal treatments and if they have luteinizing hormone and follicle stimulating hormone levels in the post-menopausal range for the institution or underwent surgical sterilization (bilateral oophorectomy or hysterectomy).\n  2. Women ≥50 years of age would be considered post-menopausal if they have been amenorrhoeic for 12 months or more following cessation of all exogenous hormonal treatments, had radiation-induced menopause with last menses \\>1 year ago, had chemotherapy-induced menopause with last menses \\>1 year ago, or underwent surgical sterilization (bilateral oophorectomy, bilateral salpingectomy, or hysterectomy).\n\nExclusion Criteria:\n\n* Any unresolved toxicity NCI CTCAE Grade ≥2 from previous anticancer therapy with the exception of alopecia, vitiligo, and the laboratory values defined in the inclusion criteria\n\n  1. Patients with Grade ≥2 neuropathy will be evaluated on a case-by-case basis after consultation with the Study Physician.\n  2. Patients with irreversible toxicity not reasonably expected to be exacerbated by treatment with durvalumab may be included only after consultation with the Study Physician.\n* Concurrent enrollment in another clinical study, unless it is an observational (non-interventional) clinical study or the follow-up period of an interventional study.\n* Participation in another clinical study with a therapeutic investigational product during the last 4 weeks.\n* Contraindications to platinum-based chemotherapy\n* Contraindications to radiation therapy\n* Prior radiation therapy to same site as proposed SBRT site\n* Cannot tolerate radiation treatment position or immobilization\n* Any concurrent chemotherapy, investigational product, biologic, or hormonal therapy for cancer treatment. Concurrent use of hormonal therapy for non-cancer-related conditions (e.g., hormone replacement therapy) is acceptable, as is use of bisphosphonate or RANKL inhibitor therapy for prevention of skeletal-related events from bone metastases.\n* History of another primary malignancy except for:\n\n  1. Malignancy treated with curative intent and with no known active disease ≥3 years before the first dose of the investigational product and of low potential risk for recurrence.\n  2. Adequately treated nonmelanoma skin cancer or lentigo maligna without evidence of disease.\n  3. Adequately treated carcinoma in situ without evidence of disease (e.g., cervical cancer in situ).\n* History Limited-Stage SCLC treated with concurrent chemo-radiation\n* History of allogenic organ transplantation.\n* Major surgical procedure (as defined by the investigator) within 28 days prior to Cycle 1 Day1 of systemic therapy and SBRT. Local surgery of isolated lesions for palliative intent is acceptable.\n* Paraneoplastic syndrome of autoimmune nature, requiring systemic treatment (systemic steroids or immunosuppressive agents)\n* Documented, active, and uncontrolled autoimmune or inflammatory disorders (including inflammatory bowel disease, diverticulitis with the exception of diverticulosis, systemic lupus erythematosus, sarcoidosis syndrome, Wegener syndrome (granulomatosis with polyangiitis), Graves' disease, rheumatoid arthritis, hypophysitis, and uveitis, etc.). The following are exceptions to this criterion:\n\n  1. Patients with vitiligo or alopecia.\n  2. Patients with hypothyroidism (e.g., following Hashimoto syndrome) stable on hormone replacement\n  3. Any chronic skin condition that does not require systemic therapy.\n  4. Patients with celiac disease controlled by diet alone.\n  5. Patients without active disease in the last 5 years may be included but only after consultation with the medical monitor and with appropriate subspecialty consultation (e.g. with endocrinology, gastroenterology, rheumatology, etc.)\n  6. Patients whose autoimmune or inflammatory disorder is controlled with medication may be included but only after consultation with the medical monitor and with appropriate subspecialty consultation (e.g. with endocrinology, gastroenterology, rheumatology, etc.)\n* Uncontrolled intercurrent illness, including but not limited to, uncontrolled ongoing or active infection, interstitial lung disease, symptomatic congestive heart failure, uncontrolled hypertension, unstable angina pectoris, uncontrolled cardiac arrhythmia, serious chronic gastrointestinal conditions associated with diarrhea, or psychiatric illness/social situations that would limit compliance with study requirement, substantially increase risk of incurring adverse events, or compromise the ability of the patient to give written informed consent.\n* Active infection, including tuberculosis (clinical evaluation that includes clinical history, physical examination and radiographic findings, and tuberculosis testing in line with local practice), HBV (known positive HBV surface antigen result), HCV, or HIV (positive HIV 1/2 antibodies). Patients with a past or resolved HBV infection (defined as the presence of HBV core antibody and absence of HBV surface antigen) are eligible, as are patients with HBV infection controlled by antiviral medication (defined as undetectable viral load). Patients positive for HCV antibody are eligible only if polymerase chain reaction is negative for HCV ribonucleic acid.\n* Current or prior use of immunosuppressive medication within 14 days before the first dose of durvalumab. The following are exceptions to this criterion:\n\n  1. Intranasal, inhaled, topical steroids, or local steroid injections (e.g., intra-articular injection).\n  2. Systemic corticosteroids at physiologic doses not to exceed 10 mg/day of prednisone or its equivalent.\n  3. Steroids as premedication for hypersensitivity reactions (e.g., CT scan premedication). Premedication with steroids for chemotherapy is acceptable.\n* History of active primary immunodeficiency.\n* Receipt of live, attenuated vaccine within 30 days prior to the first dose of durvalumab\n* Female patients who are pregnant or breast-feeding or male or female patients of reproductive potential who are not willing to employ effective birth control from screening to 90 days after the last dose of durvalumab monotherapy.\n* Known allergy or hypersensitivity to durvalumab, etoposide, carboplatin, cisplatin, or any of their excipients.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Trial With Chemotherapy, Immunotherapy, and Radiotherapy for Patients With Newly Diagnosed Stage IV Small Cell Lung Cancer",
+      "nctId": "NCT04951115",
+      "officialTitle": "Phase II Trial of Platinum-Etoposide Chemotherapy and Durvalumab (MEDI4736) With Sub-Ablative SBRT in Patients With Newly Diagnosed Stage IV Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "20-08022492"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Weill Medical College of Cornell University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "description": "Using tumor organoids grown from tissue samples and circulating tumor cells from peripheral blood collected, the tumor cells will be characterized",
+          "measure": "Evaluation of the Tumor-immune Microenvironment in Those That Respond to Treatment vs Those That do Not Respond",
+          "timeFrame": "Through study completion (an average of 2 years)"
+        },
+        {
+          "description": "Using circulating tumor cells from peripheral blood collected, the tumor cells will be characterized",
+          "measure": "Evaluation of the Circulating Immune Cell in Those That Respond to Treatment vs Those That do Not Respond",
+          "timeFrame": "Through study completion (an average of 2 years)"
+        },
+        {
+          "description": "Using circulating tumor cells from peripheral blood collected, the tumor cells will be characterized",
+          "measure": "Evaluation of Inflammatory Protein Composition in Those That Respond to Treatment vs Those That do Not Respond",
+          "timeFrame": "Through study completion (an average of 2 years)"
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "Measured by the number of adverse of events that are deemed definitely or probably related to the treatments given while receiving study treatment",
+          "measure": "Number of Toxicities Grade 3 or Above Related to Therapy",
+          "timeFrame": "Up to 29 months"
+        },
+        {
+          "description": "Progression free survival at 12 months",
+          "measure": "Efficacy of Multi-site, Non-ablative Radiation to Standard Systemic Therapy for Patients With Extensive-stage Small Cell Lung, as Measured by a Change in Disease Response",
+          "timeFrame": "Up to 12 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Objective Response Rate, Determined by Disease Response Rate Defined by the RECIST 1.1 Criteria",
+          "timeFrame": "Through study completion (an average of 2 years)"
+        },
+        {
+          "description": "To determine the percentage of subjects that have achieved survival at the 12 month timepoint",
+          "measure": "Overall Survival, Defined as the Time From First Study Treatment to the Time of Death From Any Cause",
+          "timeFrame": "Up to 12 months"
+        },
+        {
+          "description": "Determined by the number of subjects that experienced disease progression in radiated vs. non-radiated lesions and if there were any new lesions",
+          "measure": "Pattern of Disease Progression, Defined by the Progression in Radiated Lesions vs. Non-radiated Lesions and the Rates of New Lesions as Determined by RECIST 1.1",
+          "timeFrame": "From baseline through progression of disease (approximately 12 months)"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Weill Medical College of Cornell University"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2024-01-17",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-11-26",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-11-19",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2024-01-17",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2024-11-26",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2024-10-16",
+      "resultsFirstSubmitQcDate": "2024-11-19",
+      "startDateStruct": {
+        "date": "2021-07-12",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-11",
+      "studyFirstPostDateStruct": {
+        "date": "2021-07-06",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-06-22",
+      "studyFirstSubmitQcDate": "2021-06-30",
+      "whyStopped": "The study was terminated early due to low accrual."
+    }
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000717729",
+          "term": "surufatinib"
+        },
+        {
+          "id": "C075609",
+          "term": "PE regimen"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Drug: Surufatinib,Etoposide,Cisplatin,Toripalimab"
+          ],
+          "label": "Surufatinib Combined With Toripalimab and Chemotherapy",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: Surufatinib,Etoposide,Cisplatin"
+          ],
+          "label": "Surufatinib Combined With Chemotherapy",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Surufatinib Combined With Toripalimab and Chemotherapy"
+          ],
+          "description": "In dose escalation, Surufatinib and will be administered orally (PO) once daily (QD) ,d1-21，q3w+Toripalimab 240mg,d1,q3w+Etoposide 100mg/m2,d1-3,q3w+Cisplatin 75mg/m2 , d1, q3w,4 cycles in total.\n\nAt the indication-specific expansion portion of the study, patients will receive surufatinib RP2D,d1-21，q3w+Toripalimab 240mg,d1,q3w+Etoposide 100mg/m2,d1-3,q3w+Cisplatin 75mg/m2 , d1, q3w,4 cycles in total. After the end of the first-line treatment, patients with CR, PR, and SD can continue to maintenance treatment with Surufatinib RP2D,d1-21，q3w＋Toripalimab 240mg,d1,q3w was taken orally until the disease progressed.",
+          "name": "Surufatinib,Etoposide,Cisplatin,Toripalimab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Surufatinib Combined With Chemotherapy"
+          ],
+          "description": "In dose escalation, Surufatinib and will be administered orally (PO) once daily (QD) ,d1-21，q3w+Etoposide 100mg/m2,d1-3,q3w+Cisplatin 75mg/m2 , d1, q3w,4 cycles in total.\n\nAt the indication-specific expansion portion of the study, patients will receive surufatinib RP2D,d1-21，q3w+Etoposide 100mg/m2,d1-3,q3w+Cisplatin 75mg/m2 , d1, q3w,4 cycles in total. After the end of the first-line treatment, patients with CR, PR, and SD can continue to maintenance treatment with Surufatinib RP2D,d1-21，q3w was taken orally until the disease progressed.",
+          "name": "Surufatinib,Etoposide,Cisplatin",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Carcinoma"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Guangzhou",
+          "country": "China",
+          "facility": "Sun Yat-sen University Cancer Center",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          },
+          "state": "Guangdong",
+          "status": "RECRUITING"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "To evaluates the effectiveness and safety of Surufatinib combined with chemotherapy plus Toripalimab or not for the first-line treatment of SCLC, and maintenance therapy are Surufatinib combined with Toripalimab or not."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 88,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Patients must have the ability to understand and voluntarily sign informed consent;\n2. Age: ≥18 years old;\n3. Expected survival period ≥ 3 months;\n4. Adavanced small cell lung cancer confirmed by histology ;\n5. According to the RECIST 1.1 standard, the patient has at least one target lesion with a measurable diameter;\n6. ECOG PS: 0-1;\n7. Laboratory test indicators must meet the following requirements: Hematology: white blood cells ≥4.0×10\\^9/L, neutrophils ≥2.0×10\\^9/L, platelet count ≥100×10\\^9/L, hemoglobin ≥90g/L. Liver function: serum bilirubin is lower than 1.5 times the maximum normal value; for patients without liver metastasis: ALT and AST are lower than 2.5 times the maximum normal value; for patients with liver metastasis: ALT and AST are lower than 5 times the maximum normal value ; Measured or calculated creatinine clearance: According to the Cockcroft-Gault formula (using actual body weight), patients receiving cisplatin treatment\\>60mL/min, and patients receiving carboplatin treatment\\>45mL/min;\n8. Good compliance and follow-up;\n9. The urine or serum pregnancy test results of premenopausal women were negative.\n\nExclusion Criteria:\n\n1. Patients with symptomatic brain metastases;\n2. People with hypertension who cannot be well controlled by double antihypertensive drug (systolic blood pressure≥140 mmHg, diastolic blood pressure≥90 mmHg);\n3. Urine routine test showed urine protein ≥+++ and confirmed 24-hour urine protein quantification\\>3.0g;\n\n5.Cardiovascular disease history: congestive heart failure\\> New York Heart Association (NYHA) standard II, patients with active coronary artery disease (those with myocardial infarction 6 months before enrollment can be enrolled), arrhythmia requiring treatment (Allows to take beta blockers or digoxin); 6.Active severe clinical infections (\\>NCI-CTCAE 5.0 version 2 infection criteria), including tuberculosis (clinical evaluation, including clinical history, physical examination, imaging findings and TB examination in line with local clinical practice), hepatitis B (known HBV Surface antigen \\[HbsAg\\] positive), hepatitis C or human immunodeficiency virus (HIV 1/2 antibody positive). Patients who have previously had HBV infection or have been cured (defined as the presence of hepatitis B core IgG antibodies and the absence of HBsAg) are eligible. Hepatitis C virus (HCV) antibody-positive patients are only eligible if the HCV RNA polymerase chain reaction is negative; 7.Patients with bleeding tendency or coagulation disorders, (14 days before randomization must meet: INR is within the normal range without the use of anticoagulants); 8.In the past 2 years, there are active autoimmune diseases that require systemic treatment (such as corticosteroids or immunosuppressive drugs), and related alternative treatments (such as thyroxine, insulin, or physiological corticosteroid replacement for renal or pituitary insufficiency) are allowed treatment); 9.Those who have received live vaccination within 4 weeks before the start of treatment; 10.Those who had suffered from tumors other than small cell lung cancer within 5 years before being enrolled in this study. Except: cervical carcinoma in situ, cured basal cell carcinoma, cured bladder epithelial tumor; 11.Severe unhealed wounds, ulcers or fractures; 12.Patients who are pregnant or breastfeeding ; 13.Any unstable conditions may endanger the safety of patients and affect their compliance with research; 14.Researchers think it is inappropriate to participate in this trial.",
+      "healthyVolunteers": false,
+      "maximumAge": "80 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Surufatinib Combined With Chemotherapy Plus Toripalimab or Not in the Treatment of Small Cell Lung Cancer",
+      "nctId": "NCT04996771",
+      "officialTitle": "A Phase Ⅰb/II Study of Surufatinib Combined With Chemotherapy Plus Toripalimab or Not in Patients With Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "HMPL-012-SPRING-L103"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Sun Yat-sen University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Progress Free Survival(PFS)",
+          "timeFrame": "up to 24 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Objective response rate(ORR)",
+          "timeFrame": "up to 24 months"
+        },
+        {
+          "measure": "Overall Survival(OS)",
+          "timeFrame": "up to 24 months"
+        },
+        {
+          "measure": "Disease control rate(DCR)",
+          "timeFrame": "up to 24 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Zhang Y, Huang Y, Yang Y, Zhao Y, Zhou T, Chen G, Zhao S, Zhou H, Ma Y, Hong S, Zhao H, Zhang L, Fang W. Surufatinib plus toripalimab combined with etoposide and cisplatin as first-line treatment in advanced small-cell lung cancer patients: a phase Ib/II trial. Signal Transduct Target Ther. 2024 Sep 27;9(1):255. doi: 10.1038/s41392-024-01974-2.",
+          "pmid": "39327433",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Sun Yat-sen University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Sun Yat-sen University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2024-12-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-11-14",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-11-10",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2023-12-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2021-11-09",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2022-11",
+      "studyFirstPostDateStruct": {
+        "date": "2021-08-09",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-08-05",
+      "studyFirstSubmitQcDate": "2021-08-05"
+    }
+  }
+}

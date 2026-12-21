@@ -1,0 +1,1698 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000730814",
+          "term": "Tiragolumab"
+        },
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "removedCountries": [
+        "France"
+      ],
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2025-09-15",
+            "type": "ACTUAL"
+          }
+        }
+      },
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants will receive atezolizumab on Day 1 of each 21-day cycle followed by placebo on Day 1 of each 21-day cycle. Carboplatin will be administered followed by etoposide on Day 1 for 4 cycles. Participants will also receive etoposide on Days 2 and 3.",
+          "interventionNames": [
+            "Drug: Atezolizumab",
+            "Drug: Carboplatin",
+            "Drug: Etoposide",
+            "Drug: Placebo"
+          ],
+          "label": "Placebo + Atezolizumab + CE",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Participants will receive atezolizumab on Day 1 of each 21-day cycle followed by tiragolumab on Day 1 of each 21-day cycle. Carboplatin will be administered followed by etoposide on Day 1 for 4 cycles. Participants will also receive etoposide on Days 2 and 3.",
+          "interventionNames": [
+            "Drug: Tiragolumab",
+            "Drug: Atezolizumab",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Tiragolumab + Atezolizumab + CE",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Tiragolumab + Atezolizumab + CE"
+          ],
+          "description": "Tiragolumab 600 milligrams (mg) administered by IV infusion on Day 1 of each 21-day cycle.",
+          "name": "Tiragolumab",
+          "otherNames": [
+            "MTIG7192A"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo + Atezolizumab + CE",
+            "Tiragolumab + Atezolizumab + CE"
+          ],
+          "description": "Atezolizumab 1200 mg administered by IV infusion on Day 1 of each 21-day cycle.",
+          "name": "Atezolizumab",
+          "otherNames": [
+            "Tecentriq"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo + Atezolizumab + CE",
+            "Tiragolumab + Atezolizumab + CE"
+          ],
+          "description": "Carboplatin was administered by IV infusion on Day 1 of each 21-day cycle for 4 cycles.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo + Atezolizumab + CE",
+            "Tiragolumab + Atezolizumab + CE"
+          ],
+          "description": "Etoposide 100 mg/m\\^2 administered by IV infusion on Days 1, 2 and 3 of each 21-day cycle for 4 cycles.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo + Atezolizumab + CE"
+          ],
+          "description": "Placebo administered by IV infusion on Day 1 of each 21-day cycle.",
+          "name": "Placebo",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Lone Tree",
+          "country": "United States",
+          "facility": "Rocky Mountain Cancer Centers - Lone Tree",
+          "geoPoint": {
+            "lat": 39.55171,
+            "lon": -104.8863
+          },
+          "state": "Colorado",
+          "zip": "80124"
+        },
+        {
+          "city": "Washington D.C.",
+          "country": "United States",
+          "facility": "MedStar Georgetown University Hospital (Lombardi Comprehensive Cancer Center)",
+          "geoPoint": {
+            "lat": 38.89511,
+            "lon": -77.03637
+          },
+          "state": "District of Columbia",
+          "zip": "20007"
+        },
+        {
+          "city": "Fort Myers",
+          "country": "United States",
+          "facility": "Florida Cancer Specialists",
+          "geoPoint": {
+            "lat": 26.62168,
+            "lon": -81.84059
+          },
+          "state": "Florida",
+          "zip": "33901"
+        },
+        {
+          "city": "Sarasota",
+          "country": "United States",
+          "facility": "SCRI Florida Cancer Specialists North",
+          "geoPoint": {
+            "lat": 27.33643,
+            "lon": -82.53065
+          },
+          "state": "Florida",
+          "zip": "34232"
+        },
+        {
+          "city": "Marietta",
+          "country": "United States",
+          "facility": "Northwest Georgia Oncology Centers PC - Marietta",
+          "geoPoint": {
+            "lat": 33.9526,
+            "lon": -84.54993
+          },
+          "state": "Georgia",
+          "zip": "30060"
+        },
+        {
+          "city": "Peoria",
+          "country": "United States",
+          "facility": "Illinois Cancer Care",
+          "geoPoint": {
+            "lat": 40.69365,
+            "lon": -89.58899
+          },
+          "state": "Illinois",
+          "zip": "61615"
+        },
+        {
+          "city": "Scarborough",
+          "country": "United States",
+          "facility": "New England Cancer Specialists",
+          "geoPoint": {
+            "lat": 43.57814,
+            "lon": -70.32172
+          },
+          "state": "Maine",
+          "zip": "04074"
+        },
+        {
+          "city": "Baltimore",
+          "country": "United States",
+          "facility": "Weinberg Cancer Institution at Franklin Square",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          },
+          "state": "Maryland",
+          "zip": "21237"
+        },
+        {
+          "city": "Minneapolis",
+          "country": "United States",
+          "facility": "Minnesota Oncology Hematology",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          },
+          "state": "Minnesota",
+          "zip": "55404"
+        },
+        {
+          "city": "Henderson",
+          "country": "United States",
+          "facility": "Comprehensive Cancer Centers of Nevada",
+          "geoPoint": {
+            "lat": 36.0397,
+            "lon": -114.98194
+          },
+          "state": "Nevada",
+          "zip": "89052"
+        },
+        {
+          "city": "Binghamton",
+          "country": "United States",
+          "facility": "Broome Oncology - Binghamton",
+          "geoPoint": {
+            "lat": 42.09869,
+            "lon": -75.91797
+          },
+          "state": "New York",
+          "zip": "13905"
+        },
+        {
+          "city": "New York",
+          "country": "United States",
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          },
+          "state": "New York",
+          "zip": "10065"
+        },
+        {
+          "city": "Chattanooga",
+          "country": "United States",
+          "facility": "Sarah Cannon Research Institute / Tennessee Oncology",
+          "geoPoint": {
+            "lat": 35.04563,
+            "lon": -85.30968
+          },
+          "state": "Tennessee",
+          "zip": "37404"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Sarah Cannon Research Inst.",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37203"
+        },
+        {
+          "city": "Austin",
+          "country": "United States",
+          "facility": "Texas Oncology Cancer Center",
+          "geoPoint": {
+            "lat": 30.26715,
+            "lon": -97.74306
+          },
+          "state": "Texas",
+          "zip": "78731"
+        },
+        {
+          "city": "Fairfax",
+          "country": "United States",
+          "facility": "Virginia Cancer Specialists",
+          "geoPoint": {
+            "lat": 38.84622,
+            "lon": -77.30637
+          },
+          "state": "Virginia",
+          "zip": "22031"
+        },
+        {
+          "city": "Roanoke",
+          "country": "United States",
+          "facility": "Blue Ridge Cancer Care",
+          "geoPoint": {
+            "lat": 37.27097,
+            "lon": -79.94143
+          },
+          "state": "Virginia",
+          "zip": "24014"
+        },
+        {
+          "city": "Madison",
+          "country": "United States",
+          "facility": "University of Wisconsin School of Medicine and Public Health",
+          "geoPoint": {
+            "lat": 43.07305,
+            "lon": -89.40123
+          },
+          "state": "Wisconsin",
+          "zip": "53792"
+        },
+        {
+          "city": "Camperdown",
+          "country": "Australia",
+          "facility": "Chris O'Brien Lifehouse",
+          "geoPoint": {
+            "lat": -33.88965,
+            "lon": 151.17642
+          },
+          "state": "New South Wales",
+          "zip": "2050"
+        },
+        {
+          "city": "Kingswood",
+          "country": "Australia",
+          "facility": "Nepean Hospital",
+          "geoPoint": {
+            "lat": -33.75614,
+            "lon": 150.72346
+          },
+          "state": "New South Wales",
+          "zip": "2747"
+        },
+        {
+          "city": "Birtinya",
+          "country": "Australia",
+          "facility": "Sunshine Coast University Hospital",
+          "geoPoint": {
+            "lat": -26.74322,
+            "lon": 153.11913
+          },
+          "state": "Queensland",
+          "zip": "4575"
+        },
+        {
+          "city": "Elizabeth Vale",
+          "country": "Australia",
+          "facility": "Lyell McEwin Hospital",
+          "geoPoint": {
+            "lat": -34.74857,
+            "lon": 138.66819
+          },
+          "state": "South Australia",
+          "zip": "5112"
+        },
+        {
+          "city": "Innsbruck",
+          "country": "Austria",
+          "facility": "Tiroler Landeskrankenanstalten Ges.M.B.H.",
+          "geoPoint": {
+            "lat": 47.26266,
+            "lon": 11.39454
+          },
+          "zip": "6020"
+        },
+        {
+          "city": "Vienna",
+          "country": "Austria",
+          "facility": "Klinik Penzing",
+          "geoPoint": {
+            "lat": 48.20849,
+            "lon": 16.37208
+          },
+          "zip": "1140"
+        },
+        {
+          "city": "Vienna",
+          "country": "Austria",
+          "facility": "Krankenhaus Nord - Klinik Floridsdorf",
+          "geoPoint": {
+            "lat": 48.20849,
+            "lon": 16.37208
+          },
+          "zip": "1210"
+        },
+        {
+          "city": "Mechelen",
+          "country": "Belgium",
+          "facility": "AZ St Maarten Campus Leopoldstr",
+          "geoPoint": {
+            "lat": 51.02574,
+            "lon": 4.47762
+          },
+          "zip": "2800"
+        },
+        {
+          "city": "Namur",
+          "country": "Belgium",
+          "facility": "Clinique Ste-Elisabeth",
+          "geoPoint": {
+            "lat": 50.4669,
+            "lon": 4.86746
+          },
+          "zip": "5000"
+        },
+        {
+          "city": "Roeselare",
+          "country": "Belgium",
+          "facility": "AZ Delta (Campus Rumbeke)",
+          "geoPoint": {
+            "lat": 50.94653,
+            "lon": 3.12269
+          },
+          "zip": "8800"
+        },
+        {
+          "city": "Sint-Niklaas",
+          "country": "Belgium",
+          "facility": "Vitaz",
+          "geoPoint": {
+            "lat": 51.16509,
+            "lon": 4.1437
+          },
+          "zip": "9100"
+        },
+        {
+          "city": "Fortaleza",
+          "country": "Brazil",
+          "facility": "Oncocentro Serviços Médicos e Hospitalares Ltda",
+          "geoPoint": {
+            "lat": -3.71722,
+            "lon": -38.54306
+          },
+          "state": "Ceará",
+          "zip": "60130-241"
+        },
+        {
+          "city": "Salvador",
+          "country": "Brazil",
+          "facility": "Hospital Sao Rafael - HSR",
+          "geoPoint": {
+            "lat": -12.97563,
+            "lon": -38.49096
+          },
+          "state": "Estado de Bahia",
+          "zip": "41253-190"
+        },
+        {
+          "city": "Passo Fundo",
+          "country": "Brazil",
+          "facility": "Hospital de Clínicas de Passo Fundo",
+          "geoPoint": {
+            "lat": -28.26278,
+            "lon": -52.40667
+          },
+          "state": "Rio Grande do Sul",
+          "zip": "99010-260"
+        },
+        {
+          "city": "Porto Alegre",
+          "country": "Brazil",
+          "facility": "Hospital Nossa Senhora da Conceicao",
+          "geoPoint": {
+            "lat": -30.03283,
+            "lon": -51.23019
+          },
+          "state": "Rio Grande do Sul",
+          "zip": "91350-200"
+        },
+        {
+          "city": "Blumenau",
+          "country": "Brazil",
+          "facility": "Clínica de Oncologia Reichow",
+          "geoPoint": {
+            "lat": -26.91944,
+            "lon": -49.06611
+          },
+          "state": "Santa Catarina",
+          "zip": "89010-340"
+        },
+        {
+          "city": "São Paulo",
+          "country": "Brazil",
+          "facility": "Instituto do Cancer do Estado de Sao Paulo - ICESP",
+          "geoPoint": {
+            "lat": -23.5475,
+            "lon": -46.63611
+          },
+          "state": "São Paulo",
+          "zip": "01246-000"
+        },
+        {
+          "city": "Olomouc",
+          "country": "Czechia",
+          "facility": "Fakultni nemocnice Olomouc",
+          "geoPoint": {
+            "lat": 49.59552,
+            "lon": 17.25175
+          },
+          "zip": "775 20"
+        },
+        {
+          "city": "Ostrava",
+          "country": "Czechia",
+          "facility": "Vitkovicka Nemocnice Bma, A.S.",
+          "geoPoint": {
+            "lat": 49.83465,
+            "lon": 18.28204
+          },
+          "zip": "703 84"
+        },
+        {
+          "city": "Praha 4 - Krc",
+          "country": "Czechia",
+          "facility": "Thomayerova nemocnice",
+          "zip": "140 59"
+        },
+        {
+          "city": "Berlin",
+          "country": "Germany",
+          "facility": "Helios Klinikum Emil von Behring GmbH",
+          "geoPoint": {
+            "lat": 52.52437,
+            "lon": 13.41053
+          },
+          "zip": "14165"
+        },
+        {
+          "city": "Großhansdorf",
+          "country": "Germany",
+          "facility": "LungenClinic Großhansdorf GmbH",
+          "geoPoint": {
+            "lat": 53.66528,
+            "lon": 10.28552
+          },
+          "zip": "22927"
+        },
+        {
+          "city": "Hamburg",
+          "country": "Germany",
+          "facility": "Asklepios Klinik Harburg",
+          "geoPoint": {
+            "lat": 53.55073,
+            "lon": 9.99302
+          },
+          "zip": "21075"
+        },
+        {
+          "city": "Immenhausen",
+          "country": "Germany",
+          "facility": "Fachklinik für Lungenerkrankungen",
+          "geoPoint": {
+            "lat": 51.42763,
+            "lon": 9.48017
+          },
+          "zip": "34376"
+        },
+        {
+          "city": "Lübeck",
+          "country": "Germany",
+          "facility": "Universitätsklinikum Schleswig-Holstein",
+          "geoPoint": {
+            "lat": 53.86893,
+            "lon": 10.68729
+          },
+          "zip": "23538"
+        },
+        {
+          "city": "München-Gauting",
+          "country": "Germany",
+          "facility": "Asklepios Klinik Gauting",
+          "zip": "82131"
+        },
+        {
+          "city": "Asvestochóri",
+          "country": "Greece",
+          "facility": "General Hospital \"G.Papanikolaou\"",
+          "geoPoint": {
+            "lat": 40.64125,
+            "lon": 23.02528
+          },
+          "zip": "570 10"
+        },
+        {
+          "city": "Athens",
+          "country": "Greece",
+          "facility": "Uoa Sotiria Hospital",
+          "geoPoint": {
+            "lat": 37.98376,
+            "lon": 23.72784
+          },
+          "zip": "115 27"
+        },
+        {
+          "city": "Cholargós",
+          "country": "Greece",
+          "facility": "Metropolitan General Hospital",
+          "geoPoint": {
+            "lat": 38.0,
+            "lon": 23.8
+          },
+          "zip": "155 62"
+        },
+        {
+          "city": "Heraklion",
+          "country": "Greece",
+          "facility": "Univ General Hosp Heraklion",
+          "geoPoint": {
+            "lat": 35.32787,
+            "lon": 25.14341
+          },
+          "zip": "711 10"
+        },
+        {
+          "city": "Budapest",
+          "country": "Hungary",
+          "facility": "Orszagos Koranyi TBC es Pulmonologiai Intezet",
+          "geoPoint": {
+            "lat": 47.49835,
+            "lon": 19.04045
+          },
+          "zip": "1121"
+        },
+        {
+          "city": "Szolnok",
+          "country": "Hungary",
+          "facility": "Jasz-Nagykun-Szolnok Megyei Hetenyi Geza Korhaz-Rend.Int.",
+          "geoPoint": {
+            "lat": 47.18066,
+            "lon": 20.19835
+          },
+          "zip": "5000"
+        },
+        {
+          "city": "Törökbálint",
+          "country": "Hungary",
+          "facility": "Tudogyogyintezet Torokbalint",
+          "geoPoint": {
+            "lat": 47.42931,
+            "lon": 18.91356
+          },
+          "zip": "2045"
+        },
+        {
+          "city": "Bari",
+          "country": "Italy",
+          "facility": "Irccs Ist. Tumori Giovanni Paolo Ii",
+          "geoPoint": {
+            "lat": 41.12066,
+            "lon": 16.86982
+          },
+          "state": "Apulia",
+          "zip": "70124"
+        },
+        {
+          "city": "Naples",
+          "country": "Italy",
+          "facility": "AORN Ospedali dei Colli Ospedale Monaldi",
+          "geoPoint": {
+            "lat": 40.85216,
+            "lon": 14.26811
+          },
+          "state": "Campania",
+          "zip": "80131"
+        },
+        {
+          "city": "Ravenna",
+          "country": "Italy",
+          "facility": "AUSL della Romagna",
+          "geoPoint": {
+            "lat": 44.41344,
+            "lon": 12.20121
+          },
+          "state": "Emilia-Romagna",
+          "zip": "48121"
+        },
+        {
+          "city": "Rozzano",
+          "country": "Italy",
+          "facility": "IRCCS Istituto Clinico Humanitas",
+          "geoPoint": {
+            "lat": 45.38193,
+            "lon": 9.1559
+          },
+          "state": "Lombardy",
+          "zip": "20089"
+        },
+        {
+          "city": "Orbassano",
+          "country": "Italy",
+          "facility": "Azienda Sanitaria Ospedaliera S Luigi Gonzaga",
+          "geoPoint": {
+            "lat": 45.00547,
+            "lon": 7.53813
+          },
+          "state": "Piedmont",
+          "zip": "10043"
+        },
+        {
+          "city": "Catania",
+          "country": "Italy",
+          "facility": "Azienda Ospedaliero-Universitaria ?PoliclinicoVittorio Emanuele?- P.O. G. Rodolico",
+          "geoPoint": {
+            "lat": 37.49223,
+            "lon": 15.07041
+          },
+          "state": "Sicily",
+          "zip": "95123"
+        },
+        {
+          "city": "Padova",
+          "country": "Italy",
+          "facility": "IRCCS Istituto Oncologico Veneto (IOV)",
+          "geoPoint": {
+            "lat": 45.26618,
+            "lon": 11.77208
+          },
+          "state": "Veneto",
+          "zip": "35128"
+        },
+        {
+          "city": "Chiba",
+          "country": "Japan",
+          "facility": "National Cancer Center Hospital East",
+          "geoPoint": {
+            "lat": 35.6,
+            "lon": 140.11667
+          },
+          "zip": "277-8577"
+        },
+        {
+          "city": "Fukuoka",
+          "country": "Japan",
+          "facility": "Kyushu University Hospital",
+          "geoPoint": {
+            "lat": 33.6,
+            "lon": 130.41667
+          },
+          "zip": "812-8582"
+        },
+        {
+          "city": "Niigata",
+          "country": "Japan",
+          "facility": "Niigata Cancer Center Hospital",
+          "geoPoint": {
+            "lat": 37.92259,
+            "lon": 139.04125
+          },
+          "zip": "951-8566"
+        },
+        {
+          "city": "Osaka",
+          "country": "Japan",
+          "facility": "Osaka International Cancer Institute",
+          "geoPoint": {
+            "lat": 34.69379,
+            "lon": 135.50107
+          },
+          "zip": "541-8567"
+        },
+        {
+          "city": "Osaka",
+          "country": "Japan",
+          "facility": "Kindai University Hospital",
+          "geoPoint": {
+            "lat": 34.69379,
+            "lon": 135.50107
+          },
+          "zip": "589-8511"
+        },
+        {
+          "city": "Osaka",
+          "country": "Japan",
+          "facility": "NHO Kinki-Chuo Chest Medical Center",
+          "geoPoint": {
+            "lat": 34.69379,
+            "lon": 135.50107
+          },
+          "zip": "591-8555"
+        },
+        {
+          "city": "Saitama",
+          "country": "Japan",
+          "facility": "Saitama Cancer Center",
+          "geoPoint": {
+            "lat": 35.90807,
+            "lon": 139.65657
+          },
+          "zip": "362-0806"
+        },
+        {
+          "city": "Shizuoka",
+          "country": "Japan",
+          "facility": "Shizuoka Cancer Center",
+          "geoPoint": {
+            "lat": 34.98333,
+            "lon": 138.38333
+          },
+          "zip": "411-8777"
+        },
+        {
+          "city": "Tokyo",
+          "country": "Japan",
+          "facility": "National Cancer Center Hospital",
+          "geoPoint": {
+            "lat": 35.6895,
+            "lon": 139.69171
+          },
+          "zip": "104-0045"
+        },
+        {
+          "city": "Tokyo",
+          "country": "Japan",
+          "facility": "The Cancer Institute Hospital of JFCR",
+          "geoPoint": {
+            "lat": 35.6895,
+            "lon": 139.69171
+          },
+          "zip": "135-8550"
+        },
+        {
+          "city": "Wakayama",
+          "country": "Japan",
+          "facility": "Wakayama Medical University Hospital",
+          "geoPoint": {
+            "lat": 34.23333,
+            "lon": 135.16667
+          },
+          "zip": "641-8510"
+        },
+        {
+          "city": "Maastricht",
+          "country": "Netherlands",
+          "facility": "Maastricht University Medical Center",
+          "geoPoint": {
+            "lat": 50.84833,
+            "lon": 5.68889
+          },
+          "zip": "6229 HX"
+        },
+        {
+          "city": "Rotterdam",
+          "country": "Netherlands",
+          "facility": "Erasmus MC",
+          "geoPoint": {
+            "lat": 51.9225,
+            "lon": 4.47917
+          },
+          "zip": "3015 GD"
+        },
+        {
+          "city": "Auckland",
+          "country": "New Zealand",
+          "facility": "Auckland City Hospital",
+          "geoPoint": {
+            "lat": -36.84853,
+            "lon": 174.76349
+          },
+          "zip": "1023"
+        },
+        {
+          "city": "Brzozów",
+          "country": "Poland",
+          "facility": "Szpital Specjalistyczny Podkarpacki O?rodek Onkologiczny",
+          "geoPoint": {
+            "lat": 49.69501,
+            "lon": 22.01926
+          },
+          "zip": "36-200"
+        },
+        {
+          "city": "Gdansk",
+          "country": "Poland",
+          "facility": "Uniwersyteckie Centrum Kliniczne, Klinika Onkologii i Radioterapii",
+          "geoPoint": {
+            "lat": 54.35227,
+            "lon": 18.64912
+          },
+          "zip": "80-214"
+        },
+        {
+          "city": "Krakow",
+          "country": "Poland",
+          "facility": "Krakowski Szpital Specjalistyczny im sw.Jana Pawla II",
+          "geoPoint": {
+            "lat": 50.06143,
+            "lon": 19.93658
+          },
+          "zip": "31-202"
+        },
+        {
+          "city": "Olsztyn",
+          "country": "Poland",
+          "facility": "Warminsko-Mazurskie Centrum Chorób P?uc w Olsztynie",
+          "geoPoint": {
+            "lat": 53.78376,
+            "lon": 20.49272
+          },
+          "zip": "10-357"
+        },
+        {
+          "city": "Otwock",
+          "country": "Poland",
+          "facility": "Mazowieckie Centrum Leczenia Chorob Pluc I Gruzlicy",
+          "geoPoint": {
+            "lat": 52.10577,
+            "lon": 21.26129
+          },
+          "zip": "05-400"
+        },
+        {
+          "city": "Poznan",
+          "country": "Poland",
+          "facility": "Wielkopolskie Centrum Pulmonologii i Torakochirurgii w Poznaniu",
+          "geoPoint": {
+            "lat": 52.40692,
+            "lon": 16.92993
+          },
+          "zip": "60-569"
+        },
+        {
+          "city": "Warsaw",
+          "country": "Poland",
+          "facility": "Narod.Inst.Onkol. im. M.Sklodowskiej - Curie-Panst.Inst.Bad",
+          "geoPoint": {
+            "lat": 52.22977,
+            "lon": 21.01178
+          },
+          "zip": "02-781"
+        },
+        {
+          "city": "Moscow",
+          "country": "Russia",
+          "facility": "Principal Military Clinical Hospital n.a. N.N. Burdenko",
+          "state": "Moscow Oblast",
+          "zip": "105229"
+        },
+        {
+          "city": "Moscow",
+          "country": "Russia",
+          "facility": "Blokhin Cancer Research Center",
+          "state": "Moscow Oblast"
+        },
+        {
+          "city": "Saint Petersburg",
+          "country": "Russia",
+          "facility": "Scientific Research Institute n.a. N.N. Petrov",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          },
+          "state": "Sankt-Peterburg",
+          "zip": "187758"
+        },
+        {
+          "city": "Belgrade",
+          "country": "Serbia",
+          "facility": "Clinical Center of Serbia",
+          "geoPoint": {
+            "lat": 44.80401,
+            "lon": 20.46513
+          },
+          "zip": "11000"
+        },
+        {
+          "city": "Belgrade",
+          "country": "Serbia",
+          "facility": "Clinical Hospital Center ''Bezanijska Kosa''",
+          "geoPoint": {
+            "lat": 44.80401,
+            "lon": 20.46513
+          },
+          "zip": "11080"
+        },
+        {
+          "city": "Kamenitz",
+          "country": "Serbia",
+          "facility": "Institute for Pulmonary Diseases of Vojvodina",
+          "geoPoint": {
+            "lat": 45.22334,
+            "lon": 19.84263
+          },
+          "zip": "21204"
+        },
+        {
+          "city": "Singapore",
+          "country": "Singapore",
+          "facility": "National University Hospital",
+          "geoPoint": {
+            "lat": 1.28967,
+            "lon": 103.85007
+          },
+          "zip": "119228"
+        },
+        {
+          "city": "Singapore",
+          "country": "Singapore",
+          "facility": "National Cancer Centre",
+          "geoPoint": {
+            "lat": 1.28967,
+            "lon": 103.85007
+          },
+          "zip": "168583"
+        },
+        {
+          "city": "Cheongju-si",
+          "country": "South Korea",
+          "facility": "Chungbuk National University Hospital",
+          "geoPoint": {
+            "lat": 36.63722,
+            "lon": 127.48972
+          },
+          "zip": "28644"
+        },
+        {
+          "city": "Gyeonggi-do",
+          "country": "South Korea",
+          "facility": "National Cancer Center",
+          "geoPoint": {
+            "lat": 37.58944,
+            "lon": 126.76917
+          },
+          "zip": "10408"
+        },
+        {
+          "city": "Gyeonggi-do",
+          "country": "South Korea",
+          "facility": "Seoul National University Bundang Hospital",
+          "geoPoint": {
+            "lat": 37.58944,
+            "lon": 126.76917
+          },
+          "zip": "13620"
+        },
+        {
+          "city": "Gyeongsangnam-do",
+          "country": "South Korea",
+          "facility": "Samsung Changwon Hospital",
+          "zip": "51353"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Seoul National University Hospital",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "03080"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Severance Hospital, Yonsei University Health System",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "03722"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Asan Medical Center",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "05505"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Samsung Medical Center",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "06351"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Seoul St Mary's Hospital",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "06591"
+        },
+        {
+          "city": "Ulsan",
+          "country": "South Korea",
+          "facility": "Ulsan University Hosiptal",
+          "geoPoint": {
+            "lat": 35.53917,
+            "lon": 129.31239
+          },
+          "zip": "44033"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Vall d?Hebron Institute of Oncology (VHIO), Barcelona",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "zip": "08035"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital Clinic Barcelona",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "zip": "08036"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Fundacion Jimenez Diaz",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28040"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario La Paz",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28046"
+        },
+        {
+          "city": "Málaga",
+          "country": "Spain",
+          "facility": "Hospital Clinico Universitario Virgen de la Victoria",
+          "geoPoint": {
+            "lat": 36.72016,
+            "lon": -4.42034
+          },
+          "zip": "29010"
+        },
+        {
+          "city": "Seville",
+          "country": "Spain",
+          "facility": "Hospital Universitario Virgen del Rocio",
+          "geoPoint": {
+            "lat": 37.38283,
+            "lon": -5.97317
+          },
+          "zip": "41013"
+        },
+        {
+          "city": "Valencia",
+          "country": "Spain",
+          "facility": "Hospital Clínico Universitario de Valencia",
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          },
+          "zip": "46010"
+        },
+        {
+          "city": "Zaragoza",
+          "country": "Spain",
+          "facility": "Hospital Clinico Universitario Lozano Blesa",
+          "geoPoint": {
+            "lat": 41.65606,
+            "lon": -0.87734
+          },
+          "zip": "50009"
+        },
+        {
+          "city": "Lausanne",
+          "country": "Switzerland",
+          "facility": "CHUV",
+          "geoPoint": {
+            "lat": 46.516,
+            "lon": 6.63282
+          },
+          "zip": "1011"
+        },
+        {
+          "city": "Zurich",
+          "country": "Switzerland",
+          "facility": "UniversitätsSpital Zürich",
+          "geoPoint": {
+            "lat": 47.36667,
+            "lon": 8.55
+          },
+          "zip": "8091"
+        },
+        {
+          "city": "Tainan",
+          "country": "Taiwan",
+          "facility": "National Cheng-Kung University Hospital",
+          "geoPoint": {
+            "lat": 22.99259,
+            "lon": 120.20507
+          },
+          "zip": "70401"
+        },
+        {
+          "city": "Taipei",
+          "country": "Taiwan",
+          "facility": "Taipei Veterans General Hospital",
+          "geoPoint": {
+            "lat": 25.05306,
+            "lon": 121.52639
+          },
+          "zip": "11217"
+        },
+        {
+          "city": "Taoyuan",
+          "country": "Taiwan",
+          "facility": "Chang-Gung Medical Foundation, Linkou Branch",
+          "geoPoint": {
+            "lat": 24.99368,
+            "lon": 121.29696
+          },
+          "zip": "333"
+        },
+        {
+          "city": "Zhongzheng Dist.",
+          "country": "Taiwan",
+          "facility": "National Taiwan University Hospital",
+          "zip": "10048"
+        },
+        {
+          "city": "Adana",
+          "country": "Turkey (Türkiye)",
+          "facility": "Adana Baskent University Hospital",
+          "geoPoint": {
+            "lat": 36.98615,
+            "lon": 35.32531
+          },
+          "zip": "01120"
+        },
+        {
+          "city": "Ankara",
+          "country": "Turkey (Türkiye)",
+          "facility": "Ankara University Medical Faculty",
+          "geoPoint": {
+            "lat": 39.91987,
+            "lon": 32.85427
+          },
+          "zip": "06100"
+        },
+        {
+          "city": "Ankara",
+          "country": "Turkey (Türkiye)",
+          "facility": "Gazi University Medical Faculty",
+          "geoPoint": {
+            "lat": 39.91987,
+            "lon": 32.85427
+          },
+          "zip": "06500"
+        },
+        {
+          "city": "Istanbul",
+          "country": "Turkey (Türkiye)",
+          "facility": "Istanbul University Cerrahpa?a-Cerrahpa?a Medical Faculty",
+          "geoPoint": {
+            "lat": 41.01384,
+            "lon": 28.94966
+          },
+          "zip": "34098"
+        },
+        {
+          "city": "Istanbul",
+          "country": "Turkey (Türkiye)",
+          "facility": "Medipol University Medical Faculty",
+          "geoPoint": {
+            "lat": 41.01384,
+            "lon": 28.94966
+          },
+          "zip": "34214"
+        },
+        {
+          "city": "Izm?r",
+          "country": "Turkey (Türkiye)",
+          "facility": "?zmir Medical Park",
+          "zip": "35575"
+        },
+        {
+          "city": "Edinburgh",
+          "country": "United Kingdom",
+          "facility": "NHS Lothian - Western General Hospital",
+          "geoPoint": {
+            "lat": 55.95206,
+            "lon": -3.19648
+          },
+          "zip": "EH4 2XU"
+        },
+        {
+          "city": "London",
+          "country": "United Kingdom",
+          "facility": "Guys and St Thomas Hospital",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          },
+          "zip": "SE1 9RT"
+        },
+        {
+          "city": "Manchester",
+          "country": "United Kingdom",
+          "facility": "Christie Foundation Trust",
+          "geoPoint": {
+            "lat": 53.48095,
+            "lon": -2.23743
+          },
+          "zip": "M20 4BX"
+        },
+        {
+          "city": "Truro",
+          "country": "United Kingdom",
+          "facility": "Royal Cornwall Hospital",
+          "geoPoint": {
+            "lat": 50.26526,
+            "lon": -5.05436
+          },
+          "zip": "TR1 3LQ"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study will evaluate the efficacy of tiragolumab plus atezolizumab and carboplatin and etoposide (CE) compared with placebo plus atezolizumab and CE in participants with chemotherapy-naive extensive-stage small cell lung cancer (ES-SCLC). Eligible participants will be stratified by Eastern Cooperative Oncology Group (ECOG) Performance Status (0 vs. 1), LDH (\\</= upper limit of normal \\[ULN\\] vs. \\> ULN), and presence or history of brain metastasis (yes vs. no) and randomly assigned in a 1:1 ratio to receive one of the following treatment regimens during induction phase:\n\n* Arm A: Tiragolumab plus atezolizumab plus CE\n* Arm B: Placebo plus atezolizumab plus CE\n\nFollowing the induction phase, participants will continue maintenance therapy with either atezolizumab plus tiragolumab (Arm A) or atezolizumab plus placebo (Arm B)."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 490,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically confirmed extensive-stage small cell lung cancer (ES-SCLC)\n* No prior systemic treatment for ES-SCLC\n* Eastern Cooperative Oncology Group (ECOG) Performance Status of 0 or 1\n* Measurable disease, as defined by Response Evaluation Criteria in Solid Tumors version 1.1 (RECIST v1.1)\n* Adequate hematologic and end-organ function\n* Treatment-free for at least 6 months since last chemo/radiotherapy, among those treated (with curative intent) with prior chemo/radiotherapy for limited-stage SCLC\n\nExclusion Criteria:\n\n* Symptomatic or actively progressing central nervous system (CNS) metastases\n* Malignancies other than small cell lung cancer (SCLC) within 5 years prior to randomization, with the exception of those with a negligible risk of metastasis or death treated with expected curative outcome\n* Active or history of autoimmune disease or immune deficiency\n* History of idiopathic pulmonary fibrosis, organizing pneumonia, drug-induced pneumonitis, or idiopathic pneumonitis, or evidence of active pneumonitis on screening chest computed tomography (CT) scan\n* Positive test result for human immunodeficiency virus (HIV)\n* Active hepatitis B or hepatitis C\n* Severe infection at the time of randomization\n* Treatment with any other investigational agent within 28 days prior to initiation of study treatment\n* Prior treatment with CD137 agonists or immune checkpoint blockade therapies, anti-cytotoxic T lymphocyte-associated protein 4 (anti-CTLA-4), anti-TIGIT, anti-PD-1, and anti-PD-L1 therapeutic antibodies\n* Treatment with systemic immunostimulatory agents within 4 weeks or 5 drug elimination half-lives prior to randomization",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "SKYSCRAPER-02",
+      "briefTitle": "A Study of Atezolizumab Plus Carboplatin and Etoposide With or Without Tiragolumab in Patients With Untreated Extensive-Stage Small Cell Lung Cancer",
+      "nctId": "NCT04256421",
+      "officialTitle": "A Phase III, Randomized, Double-Blind, Placebo-Controlled Study of Atezolizumab Plus Carboplatin and Etoposide With or Without Tiragolumab (Anti-Tigit Antibody) in Patients With Untreated Extensive-Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "GO41767"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Hoffmann-La Roche"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2019-003301-97",
+          "type": "EUDRACT_NUMBER"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "description": "For eligible studies, qualified researchers may request access to individual patient level clinical data. See Roche's commitment to transparency of clinical study information here: https://go.roche.com/data\\_sharing",
+      "ipdSharing": "YES"
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "description": "The EQ-5D-5L is a validated self-report health status questionnaire that was used to calculate a health status utility score for use in health economic analyses. There were two components to the EQ-5D-5L: a five-item health state profile that assessed mobility, self-care, usual activities, pain/discomfort, and anxiety/depression, as well as a visual analog scale (VAS) that measured health state. The EQ VAS records the participant's self-rated health on a vertical visual analogue scale ranging from 0 to 100. A single composite score was calculated based on the responses as an indicator of the participant's health status. The scale ranges 0-100, 0=worst health and 100=best health.",
+          "measure": "Change From Baseline in EuroQol 5-dimension, 5-level (EQ-5D-5L) Index-based and Visual Analog Scale Scores",
+          "timeFrame": "Pre-dose; Day 1 of Cycles 1, 2, 3, and 4"
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "PFS was defined as the time from randomization to the first documented PD as determined by the investigator with the use of Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST v1.1) or death from any cause, whichever occurred first. PD was defined as at least a 20% increase in the sum of diameters (SOD) of target lesions, taking as reference the smallest SOD on study (including baseline). In addition to the relative increase of 20%, the SOD must also demonstrate an absolute increase of ≥ 5 millimeters (mm).",
+          "measure": "Investigator-assessed Progression-free Survival (PFS) in the Primary Analysis Set (PAS)",
+          "timeFrame": "From randomization to the first occurrence of PD or death from any cause, whichever occurred first (up to approximately 24 months)"
+        },
+        {
+          "description": "OS was defined as the time from randomization to death from any cause.",
+          "measure": "Overall Survival (OS) in the PAS",
+          "timeFrame": "From randomization to death from any cause (up to approximately 24 months)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "PFS was defined as the time from randomization to the first documented PD as determined by the investigator with the use of RECIST v1.1 or death from any cause, whichever occurred first. PD was defined as at least a 20% increase in the SOD of target lesions, taking as reference the smallest SOD on study (including baseline). In addition to the relative increase of 20%, the SOD must also demonstrate an absolute increase of ≥ 5 mm.",
+          "measure": "PFS in the FAS",
+          "timeFrame": "From randomization to the first occurrence of PD or death from any cause, whichever occurred first (up to approximately 24 months)"
+        },
+        {
+          "description": "OS was defined as the time from randomization to death from any cause.",
+          "measure": "OS in the FAS",
+          "timeFrame": "From randomization to death from any cause (up to approximately 24 months)"
+        },
+        {
+          "description": "ORR was defined as the percentage of participants with a complete response (CR) or a partial response (PR) as determined by the investigator with the use of RECIST v1.1. CR was defined as disappearance of all target lesions or any pathological lymph nodes (whether target or non-target) must have reduction in short axis to \\< 10 mm. PR was defined as at least a 30% decrease in the SOD of all target lesions, taking as reference the baseline SOD, in the absence of CR. Percentages have been rounded off.",
+          "measure": "Investigator-assessed Confirmed Objective Response Rate (ORR) in the PAS",
+          "timeFrame": "From randomization up to approximately 24 months"
+        },
+        {
+          "description": "ORR was defined as the percentage of participants with CR or PR as determined by the investigator with the use of RECIST v1.1. CR was defined as disappearance of all target lesions or any pathological lymph nodes (whether target or non-target) must have reduction in short axis to \\< 10 mm. PR was defined as at least a 30% decrease in the SOD of all target lesions, taking as reference the baseline SOD, in the absence of CR. Percentages have been rounded off.",
+          "measure": "Investigator-assessed Confirmed ORR in the FAS",
+          "timeFrame": "From randomization up to approximately 24 months"
+        },
+        {
+          "description": "DOR was defined as the time from the first occurrence of a documented OR (CR or PR) to PD or death from any cause, whichever occurred first, as determined by the investigator with the use of RECIST v1.1. CR was defined as disappearance of all target lesions or any pathological lymph nodes (whether target or non-target) must have reduction in short axis to \\< 10 mm. PR was defined as at least a 30% decrease in the SOD of all target lesions, taking as reference the baseline SOD, in the absence of CR. PD was defined as at least a 20% increase in the SOD of target lesions, taking as reference the smallest SOD on study (including baseline). In addition to the relative increase of 20%, the SOD must also demonstrate an absolute increase of ≥ 5 mm.",
+          "measure": "Investigator-assessed Duration of Response (DOR) in the PAS",
+          "timeFrame": "From the first occurrence of a documented confirmed objective response (OR) to PD or death from any cause, whichever occurred first (up to approximately 24 months)"
+        },
+        {
+          "description": "DOR was defined as the time from the first occurrence of a documented OR (CR or PR) to PD or death from any cause, whichever occurred first, as determined by the investigator with the use of RECIST v1.1. CR was defined as disappearance of all target lesions or any pathological lymph nodes (whether target or non-target) must have reduction in short axis to \\< 10 mm. PR was defined as at least a 30% decrease in the SOD of all target lesions, taking as reference the baseline SOD, in the absence of CR. PD was defined as at least a 20% increase in the SOD of target lesions, taking as reference the smallest SOD on study (including baseline). In addition to the relative increase of 20%, the SOD must also demonstrate an absolute increase of ≥ 5 mm.",
+          "measure": "Investigator-assessed DOR in the FAS",
+          "timeFrame": "From the first occurrence of a documented confirmed OR to PD or death from any cause, whichever occurred first (up to approximately 24 months)"
+        },
+        {
+          "description": "PFS rate at 6 months and 12 months was defined as the percentage of participants who were event-free at these specific time points. Percentages have been rounded off to the nearest decimal point. A point estimate of the event-free rate was a single, numerical value used to approximate the true event-free rate of the entire population at a specific point in time. This value was calculated from ordered data (Event, Censoring) of each participant, using the Kaplan-Meier (K-M) method, accounting for censored observations (so event-free rates may not directly be calculated based only on participants remaining at risk).",
+          "measure": "Investigator-assessed PFS Rates at 6 Months and 12 Months in the PAS",
+          "timeFrame": "Month 6, Month 12"
+        },
+        {
+          "description": "PFS rate at 6 months and 12 months was defined as the percentage of participants who were event-free at these specific time points. Percentages have been rounded off to the nearest decimal point. A point estimate of the event-free rate was a single, numerical value used to approximate the true event-free rate of the entire population at a specific point in time. This value was calculated from ordered data (Event, Censoring) of each participant, using the K-M method, accounting for censored observations (so event-free rates may not directly be calculated based only on participants remaining at risk).",
+          "measure": "Investigator-assessed PFS Rates at 6 Months and 12 Months in the FAS",
+          "timeFrame": "Month 6, Month 12"
+        },
+        {
+          "description": "OS rate at 12 months and 24 months was defined as the percentage of participants who were alive at these specific time points. Percentages have been rounded off to the nearest decimal point. A point estimate of the event-free rate was a single, numerical value used to approximate the true event-free rate of the entire population at a specific point in time. This value was calculated from ordered data (Event, Censoring) of each participant, using the K-M method, accounting for censored observations (so event-free rates may not directly be calculated based only on participants remaining at risk).",
+          "measure": "OS Rates at 12 Months and 24 Months in the PAS",
+          "timeFrame": "Month 12, Month 24"
+        },
+        {
+          "description": "OS rate at 12 months and 24 months was defined as the percentage of participants who were alive at these specific time points. Percentages have been rounded off to the nearest decimal point. A point estimate of the event-free rate was a single, numerical value used to approximate the true event-free rate of the entire population at a specific point in time. This value was calculated from ordered data (Event, Censoring) of each participant, using the K-M method, accounting for censored observations (so event-free rates may not directly be calculated based only on participants remaining at risk).",
+          "measure": "OS Rates at 12 Months and 24 Months in the FAS",
+          "timeFrame": "Month 12, Month 24"
+        },
+        {
+          "description": "TTCD was the time from randomization until the first confirmed clinically meaningful deterioration in PF. TTCD was determined based on patient-reported PF (Items 1-5) as collected and measured by the EORTC QLQ-C30. The PF was measured on 4-point scale (1='Not at all' to 4='Very much'). A high score for the PF subscale represented a high/healthy level of functioning. The scale was linearly transformed so that each score ranged from 0 to 100. A score change of at least 10-point in PF subscale score was perceived by participants as clinically meaningful. Confirmed clinically meaningful deterioration was defined as a clinically meaningful decrease from baseline that was held for at least two consecutive assessments or an initial clinically meaningful decrease from baseline followed by death from any cause within 3 weeks.",
+          "measure": "Time to Confirmed Deterioration (TTCD) of European Organisation for Research and Treatment of Cancer (EORTC) Quality-of-life Questionnaire-Core 30 (QLQ-C30) Physical Functioning (PF) in the PAS",
+          "timeFrame": "From randomization until the first confirmed clinically meaningful deterioration (up to approximately 24 months)"
+        },
+        {
+          "description": "TTCD was the time from randomization until the first confirmed clinically meaningful deterioration in PF. TTCD was determined based on patient-reported PF (Items 1-5) as collected and measured by the EORTC QLQ-C30. The PF was measured on 4-point scale (1='Not at all' to 4='Very much'). A high score for the PF subscale represented a high/healthy level of functioning. The scale was linearly transformed so that each score ranged from 0 to 100. A score change of at least 10-point in PF subscale score was perceived by participants as clinically meaningful. Confirmed clinically meaningful deterioration was defined as a clinically meaningful decrease from baseline that was held for at least two consecutive assessments or an initial clinically meaningful decrease from baseline followed by death from any cause within 3 weeks.",
+          "measure": "TTCD of EORTC QLQ-C30 Physical Functioning in the FAS",
+          "timeFrame": "From randomization until the first confirmed clinically meaningful deterioration (up to approximately 24 months)"
+        },
+        {
+          "description": "TTCD was the time from randomization until the first confirmed clinically meaningful deterioration in patient-reported GHS/QoL. TTCD was determined based on patient-reported GHS/QoL (Items 29-30) as collected and measured by the EORTC QLQ-C30. GHS/QoL items were scored on a 7-point scale, ranging from \"very poor\" to \"excellent\". A high score for the GHS/QoL subscale represented a high health-related QoL. The scale was linearly transformed so that each score ranged from 0 to 100. A score change of at least 10-point in GHS/QoL subscale score was perceived by participants as clinically meaningful. Confirmed clinically meaningful deterioration was defined as a clinically meaningful decrease from baseline that was held for at least two consecutive assessments or an initial clinically meaningful decrease from baseline followed by death from any cause within 3 weeks.",
+          "measure": "TTCD of EORTC QLQ-C30 Global Health Status (GHS)/Quality-of-life (QoL) in the PAS",
+          "timeFrame": "From randomization until the first confirmed clinically meaningful deterioration (up to approximately 24 months)"
+        },
+        {
+          "description": "TTCD was the time from randomization until the first confirmed clinically meaningful deterioration in patient-reported GHS/QoL. TTCD was determined based on patient-reported GHS/QoL (Items 29-30) as collected and measured by the EORTC QLQ-C30. GHS/QoL items were scored on a 7-point scale, ranging from \"very poor\" to \"excellent\". A high score for the GHS/QoL subscale represented a high health-related QoL. The scale was linearly transformed so that each score ranged from 0 to 100. A score change of at least 10-point in GHS/QoL subscale score was perceived by participants as clinically meaningful. Confirmed clinically meaningful deterioration was defined as a clinically meaningful decrease from baseline that was held for at least two consecutive assessments or an initial clinically meaningful decrease from baseline followed by death from any cause within 3 weeks.",
+          "measure": "TTCD of EORTC QLQ-C30 GHS/QoL in the FAS",
+          "timeFrame": "From randomization until the first confirmed clinically meaningful deterioration (up to approximately 24 months)"
+        },
+        {
+          "description": "An AE was defined as any untoward medical occurrence in a participant administered a pharmaceutical product and which does not necessarily have to have a causal relationship with the treatment. An adverse event can therefore be any unfavorable and unintended sign (including an abnormal laboratory finding, for example), symptom, or disease temporally associated with the use of a pharmaceutical product, whether or not considered related to the pharmaceutical product. Pre-existing conditions which worsen during a study were also considered as AEs.",
+          "measure": "Number of Participants With Adverse Events (AEs)",
+          "timeFrame": "Up to 58 months"
+        },
+        {
+          "description": "CRS=supraphysiologic response following administration of any immune therapy that results in activation/engagement of endogenous or infused T cells and/or other immune effector cells. Symptoms may be progressive, including fever at onset, and may also include hypotension, capillary leak (hypoxia), and end-organ dysfunction. Severity of CRS was determined per ASTCT Consensus Grading Criteria, which categorizes CRS into 5 grades: Grade 1: Fever (≥38◦Celsius), with/without constitutional symptoms, in absence of hypotension \\& hypoxia; Grade 2: Fever with hypotension not requiring vasopressors and/or hypoxia requiring low-flow oxygen; Grade 3: Fever with hypotension requiring one vasopressor, with/without vasopressin, and/or hypoxia requiring high-flow oxygen; Grade 4: Fever accompanied by hypotension requiring multiple vasopressors (excluding vasopressin) and/or hypoxia requiring positive-pressure ventilation; Grade 5: death due to CRS. Only non zero values have been reported.",
+          "measure": "Number of Participants With Severity of Cytokine-release Syndrome (CRS), as Determined by the American Society for Transplantation and Cell Therapy (ASTCT) Consensus Grading Scale",
+          "timeFrame": "Up to 58 months"
+        },
+        {
+          "measure": "Minimum Serum Concentration (Cmin) of Tiragolumab",
+          "timeFrame": "At the end of Cycles 1, 2, 3, 7, 11 and 15 (approximately 11 months) (1 Cycle=21 days)"
+        },
+        {
+          "measure": "Cmin of Atezolizumab",
+          "timeFrame": "At the end of each Cycles 1, 2, 3, 7, 11 and 15 (approximately 11 months) (1 Cycle=21 days)"
+        },
+        {
+          "measure": "Maximum Serum Concentration (Cmax) of Tiragolumab",
+          "timeFrame": "Pre-dose and 30 minutes post end of infusion (EOI) on Day 1 of Cycle 1 (1 Cycle=21 days)"
+        },
+        {
+          "measure": "Cmax of Atezolizumab",
+          "timeFrame": "Pre-dose and 30 minutes post EOI on Day 1 of Cycle 1 (1 Cycle=21 days)"
+        },
+        {
+          "description": "Participants were considered to be ADA-positive if they were ADA-negative at baseline but developed an ADA response following tiragolumab administration (treatment-induced ADA response), or if they were ADA positive at baseline and the titer of one or more post-baseline samples was greater than the titer of the baseline sample by a scientifically reasonable margin such at least 0.60 titer unit (t.u.) greater than the baseline titer result (treatment-enhanced ADA response). The total number of participants who developed ADAs to tiragolumab was determined by summing the ADA-positive participants across all timepoints.",
+          "measure": "Number of Participants With Anti-drug Antibodies (ADAs) to Tiragolumab",
+          "timeFrame": "Pre-dose on Day 1 of Cycles 1, 2, 3, 4, 8,12, 16 and at treatment discontinuation (TD) visit (up to 24 months) (1 Cycle=21 days)"
+        },
+        {
+          "description": "Participants were considered to be ADA-positive if they were ADA-negative at baseline but developed an ADA response following atezolizumab administration (treatment-induced ADA response), or if they were ADA positive at baseline and the titer of one or more post-baseline samples was greater than the titer of the baseline sample by a scientifically reasonable margin such at least 0.60 t.u. greater than the baseline titer result (treatment-enhanced ADA response). The total number of participants who developed ADAs to tiragolumab was determined by summing the ADA-positive participants across all timepoints.",
+          "measure": "Number of Participants With ADAs to Atezolizumab",
+          "timeFrame": "Pre-dose on Day 1 of Cycles 1, 2, 3, 4, 8,12, 16 and at TD visit (up to 24 months) (1 Cycle=21 days)"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Rudin CM, Liu SV, Soo RA, Lu S, Hong MH, Lee JS, Bryl M, Dumoulin DW, Rittmeyer A, Chiu CH, Ozyilkan O, Johnson M, Navarro A, Novello S, Ozawa Y, Tam SH, Patil NS, Wen X, Huang M, Hoang T, Meng R, Reck M. SKYSCRAPER-02: Tiragolumab in Combination With Atezolizumab Plus Chemotherapy in Untreated Extensive-Stage Small-Cell Lung Cancer. J Clin Oncol. 2024 Jan 20;42(3):324-335. doi: 10.1200/JCO.23.01363. Epub 2023 Nov 17.",
+          "pmid": "37976444",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Hoffmann-La Roche"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2025-07-31",
+        "type": "ACTUAL"
+      },
+      "dispFirstPostDateStruct": {
+        "date": "2025-10-22",
+        "type": "ACTUAL"
+      },
+      "dispFirstSubmitDate": "2023-09-01",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-04-03",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-03-13",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2022-09-06",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2025-10-22",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2025-08-26",
+      "resultsFirstSubmitQcDate": "2025-10-07",
+      "startDateStruct": {
+        "date": "2020-02-04",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-03",
+      "studyFirstPostDateStruct": {
+        "date": "2020-02-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-01-31",
+      "studyFirstSubmitQcDate": "2020-02-03"
+    }
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants will receive HS-20093 as an intravenous (IV) infusion at dose of 8.0 mg/kg on Day 1 of each 21-day cycle until a treatment discontinuation criterion is met as specified in the protocol.",
+          "interventionNames": [
+            "Drug: HS-20093"
+          ],
+          "label": "HS-20093",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants will receive topotecan until a treatment discontinuation criterion is met as specified in the protocol.",
+          "interventionNames": [
+            "Drug: Topotecan"
+          ],
+          "label": "Topotecan",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "HS-20093"
+          ],
+          "description": "HS-20093 will be administered as an IV infusion at dose of 8.0 mg/kg on Day 1 of each 21-day cycle.",
+          "name": "HS-20093",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Topotecan"
+          ],
+          "description": "Topotecan will be administered per drug label.",
+          "name": "Topotecan",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "Beijing Cancer Hospital",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "state": "Beijing Municipality"
+        },
+        {
+          "city": "Harbin",
+          "country": "China",
+          "facility": "Harbin Medical University Cancer Hospital",
+          "geoPoint": {
+            "lat": 45.75,
+            "lon": 126.65
+          },
+          "state": "Heilongjiang"
+        },
+        {
+          "city": "Zhengzhou",
+          "country": "China",
+          "facility": "Henan Cancer Hospital",
+          "geoPoint": {
+            "lat": 34.75778,
+            "lon": 113.64861
+          },
+          "state": "Henan"
+        },
+        {
+          "city": "Changchun",
+          "country": "China",
+          "facility": "Jilin Cancer Hospital",
+          "geoPoint": {
+            "lat": 43.88,
+            "lon": 125.32278
+          },
+          "state": "Jilin"
+        },
+        {
+          "city": "Shenyang",
+          "country": "China",
+          "facility": "Shengjing Hospital of China Medical University",
+          "geoPoint": {
+            "lat": 41.79222,
+            "lon": 123.43278
+          },
+          "state": "Liaoning"
+        },
+        {
+          "city": "Jinan",
+          "country": "China",
+          "facility": "Shandong Cancer Hospital",
+          "geoPoint": {
+            "lat": 36.66833,
+            "lon": 116.99722
+          },
+          "state": "Shandong"
+        },
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai Pulmonary Hospital",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "state": "Shanghai Municipality"
+        },
+        {
+          "city": "Guangzhou",
+          "country": "China",
+          "facility": "The First Affiliate Hospital of GUANGZHOU Medical University",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          }
+        },
+        {
+          "city": "Wuhan",
+          "country": "China",
+          "facility": "Tongji Hospital",
+          "geoPoint": {
+            "lat": 30.58333,
+            "lon": 114.26667
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The main objective of this study is to compare the efficacy of HS-20093 with standard of care (SOC) on prolonging overall survival (OS) in subjects with relapsed small cell lung cancer (SCLC).",
+      "detailedDescription": "This is a phase 3, randomized, open-label, multicenter study comparing HS-20093 with topotecan in patients with limited or extensive SCLC that had disease progression on or after first-line platinum-based regimen. Subjects will be randomized by a ratio of 1:1 to receive HS-20093 or topotecan until disease progression.\n\nThe primary objective of this study is to assess whether treatment with HS-20093 prolongs OS compared with treatment of topotecan among subjects with relapsed SCLC.\n\nThe secondary objectives of the study are to further evaluate the efficacy/safety of HS-20093. The exploratory objectives are to characterize the pharmacokinetics of HS-20093, evaluate E-R relationship, immunogenicity of HS-20093, B7-H3 protein expression and soluble B7-H3 expression."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 461,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Male or female subjects ≥18 years of age.\n2. Histologically or cytologically confirmed SCLC.\n3. Subjects who progressed on or after first-line platinum-based regimens.\n4. Has at least 1 measurable lesion as defined per RECIST 1.1.\n5. Eastern Cooperative Oncology Group (ECOG) performance status of 0-1.\n6. Minimum life expectancy of more than 12 weeks.\n7. Females subjects must not be pregnant at screening or have evidence of non-childbearing potential.\n8. Men or women should be using adequate contraceptive measures throughout the study.\n9. Subject has provided informed consent/assent prior to initiation of any study specific activities/procedures.\n\nExclusion Criteria:\n\n1. Combined SCLC, any previous diagnosis of transformed SCLC or SCLC that has transformed to NSCLC.\n2. Chemotherapy-free interval ≤30 days.\n3. Has received prior treatment with anti-B7 homologue 3 (B7-H3) targeted agents.\n4. Has received prior treatment with topoisomerase I inhibitor, including ADC that consists of topoisomerase I inhibitor.\n5. Has inadequate washout period before randomization as specified in the protocol.\n6. Untreated or symptomatic brain metastases with exceptions defined in the protocol.\n7. Unresolved toxicity from prior anti-tumor therapy, defined as not having resolved to Common Terminology Criteria for Adverse Events (CTCAE) version 5.0 grade 1 with exceptions defined in the protocol.\n8. History of other malignancy with exceptions defined in the protocol.\n9. Inadequate bone marrow reserve or organ dysfunction.\n10. Evidence of cardiovascular risks.\n11. Severe, uncontrolled or active cardiovascular diseases.\n12. Severe or uncontrolled diabetes.\n13. Severe or uncontrolled high blood pressure.\n14. Clinically significant bleeding or obvious bleeding tendency within 1 month before randomization.\n15. Severe arterial or venous thromboembolic events within 3 months prior to randomization.\n16. Severe infections within 4 weeks before randomization.\n17. Receiving systemic corticosteroid therapy within 30 days prior to randomization with exceptions defined in the protocol.\n18. The presence of active infectious diseases before randomization.\n19. Current hepatic encephalopathy, hepatorenal syndrome, or Child-Pugh Grade B or more severe cirrhosis.\n20. History of interstitial lung disease, immunotherapy-induced pneumonitis, clinically moderate or severe pulmonary disease.\n21. History of severe neuropathy or mental disorders.\n22. Female subjects of childbearing potential; female subjects who are breastfeeding or who plan to breastfeed while on study; female subjects planning to become pregnant while on study.\n23. Vaccination or hypersensitivity of any level within 4 weeks before randomization.\n24. History of severe hypersensitivity reaction, severe infusion reaction or allergy to recombinant human or mouse derived proteins.\n25. Hypersensitivity to any ingredient of HS-20093, DNA topoisomerase I inhibitor or regimens of Topotecan.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "ARTEMIS-008：HS-20093 Compared With Topotecan in Subjects With Relapsed Small Cell Lung Cancer",
+      "nctId": "NCT06498479",
+      "officialTitle": "ARTEMIS-008：A Multicenter, Randomized, Open-label, Phase 3 Study of HS-20093 Compared With Topotecan in Subjects With Relapsed Small Cell Lung Cancer After Platinum-based First-line Chemotherapy",
+      "orgStudyIdInfo": {
+        "id": "HS-20093-301"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Hansoh BioMedical R&D Company"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Overall survival is defined as the time interval from randomization to death due to any cause.",
+          "measure": "Overall survival",
+          "timeFrame": "From the date of randomization to the date of death due to any cause; Up to approximately 4.5 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Confirmed ORR is defined as the sum of the complete response (CR) rate and partial response (PR) rate as per BICR and investigator per Response Evaluation Criteria In Solid Tumors (RECIST) v1.1.",
+          "measure": "Objective Response Rate (ORR) Assessed by Blinded Independent Central Review and Investigators",
+          "timeFrame": "From the date of randomization to documented progressive disease, death, lost to follow-up, or withdrawal by the participant; Up to approximately 4.5 years."
+        },
+        {
+          "description": "Disease control rate is defined as the proportion of participants who have achieved a best overall response of confirmed CR, confirmed PR, or SD (or non-CR/non-PD) per BICR and investigator assessment per RECIST v1.1.",
+          "measure": "Disease Control Rate (DCR) Assessed by Blinded Independent Central Review and Investigator",
+          "timeFrame": "From the date of randomization to documented progressive disease, death, lost to follow-up, or withdrawal by the participant; Up to approximately 4.5 years."
+        },
+        {
+          "description": "Duration of response (DoR) is defined as the time from the date of the first documentation of objective response (complete response \\[CR\\] or partial response \\[PR\\]) to the date of the first documentation of progressive disease (PD) or death.",
+          "measure": "Duration of Response Assessed by Blinded Independent Central Review and Investigator",
+          "timeFrame": "From the date of first documentation of confirmed response (CR or PR) to the first documentation of objective progression or to death due to any cause, whichever occurs first; Up to approximately 4.5 years."
+        },
+        {
+          "description": "PFS is defined as the time interval from the randomization to disease progression as per BICR and investigator assessment or death due to any cause.",
+          "measure": "Progression-free Survival Assessed by Blinded Independent Central Review and Investigator",
+          "timeFrame": "From the date of randomization to documented progressive disease, death, lost to follow-up, or withdrawal by the participant; Up to approximately 4.5 years."
+        },
+        {
+          "description": "TEAEs are assessed based on NCI CTCAE v5.0.",
+          "measure": "Incidence and Grade of Participants With Treatment-emergent Adverse Events",
+          "timeFrame": "From the date of first dose to the end of safety follow-up; Up to approximately 4.5 years."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Hansoh BioMedical R&D Company"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2026-08-20",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-15",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2026-08-20",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2024-07-04",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-05",
+      "studyFirstPostDateStruct": {
+        "date": "2024-07-12",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-07-06",
+      "studyFirstSubmitQcDate": "2024-07-06"
+    }
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D043823",
+          "term": "Taxoids"
+        },
+        {
+          "id": "D043822",
+          "term": "Cyclodecanes"
+        },
+        {
+          "id": "D003516",
+          "term": "Cycloparaffins"
+        },
+        {
+          "id": "D006840",
+          "term": "Hydrocarbons, Alicyclic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D004224",
+          "term": "Diterpenes"
+        },
+        {
+          "id": "D013729",
+          "term": "Terpenes"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D003841",
+          "term": "Deoxycytidine"
+        },
+        {
+          "id": "D003562",
+          "term": "Cytidine"
+        },
+        {
+          "id": "D011741",
+          "term": "Pyrimidine Nucleosides"
+        },
+        {
+          "id": "D011743",
+          "term": "Pyrimidines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D017239",
+          "term": "Paclitaxel"
+        },
+        {
+          "id": "D000093542",
+          "term": "Gemcitabine"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Drug: Paclitaxel",
+            "Drug: Gemcitabine"
+          ],
+          "label": "study arm",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "study arm"
+          ],
+          "description": "Paclitaxel 80mg/m2 iv on day 1 and 8, every 3 weeks until disease progression",
+          "name": "Paclitaxel",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "study arm"
+          ],
+          "description": "Gemcitabine 1000mg/m2 iv on day 1 and 8, every 3 weeks until disease progression",
+          "name": "Gemcitabine",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer"
+      ],
+      "keywords": [
+        "Small cell lung cancer",
+        "second-line therapy"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Goyang-si",
+          "country": "South Korea",
+          "facility": "National Cancer Center, Korea",
+          "geoPoint": {
+            "lat": 37.65639,
+            "lon": 126.835
+          },
+          "state": "Gyeonggi-do",
+          "zip": "411-769"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "As a single agent, paclitaxel has a response rate of 33% and 25-29% in SCLC patients with sensitive relapse and with resistant relapse, respectively. As a single agent, gemcitabine also has a response rate 16% and 6-13% in SCLC patients with sensitive relapse and with resistant relapse, respectively. Because of single-agent activity, different mechanism of action, non-overlapping toxicities, and beneficial pharmacologic interaction, paclitaxel and gemcitabine combinations are attractive for testing in clinical trials.",
+      "detailedDescription": "The treatment consists of paclitaxel 80 mg/m2 and gemcitabine 1,000 mg/m2 given intravenously on days 1 and 8 of a 21-day cycle.\n\nPatients receive treatment every 3 weeks till disease progression"
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 35,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Histologically or cytologically confirmed SCLC\n2. Clinically diagnosed metastatic or recurrent SCLC according to Sixth Edition of the AJCC Cancer Staging Manual\n3. At least 18 years old\n4. ECOG performance status 0-2\n5. Disease status must be that of measurable disease defined as RECIST:Lesions that can be accurately measured in at least one dimension \\> 10 mm with chest x-ray, spiral CT scan or physical examination\n6. Progression during or after prior first line chemotherapy or chemoradiotherapy.\n7. Before study entry, a minimum of 21 days must have elapsed since any prior chemotherapy or radiation\n8. No prior radiotherapy to measurable lesion(s) but previous surgery and/or chest radiotherapy for the primary lesion is allowed\n9. Adequate major organ function including the following:Hematologic function: WBC ≥ 3,500/mm3 or absolute neutrophil count (ANC) ≥ 1,500/mm3, platelet count ≥ 100,000/mm3Hepatic function: bilirubin ≤ 1.5 x UNL , AST/ALT levels ≤ 2.5 x UNLRenal function: serum creatinine ≤ 1.5mg/dL\n10. Patients should sign an informed consent\n11. If female: childbearing potential either terminated by surgery, radiation, or menopause, or attenuated by use of an approved contraceptive method (intrauterine device \\[IUD\\], birth control pills, or barrier device) during and for 3 months after trial. If male, use of an approved contraceptive method during the study and 3 months afterwards. Females with childbearing potential must have a urine negative hCG test within 7 days prior to the study registration.\n\nExclusion Criteria:\n\n1. MI within preceding 6 months or symptomatic heart disease including unstable angina, congestive heart failure, or uncontrolled arrhythmia\n2. Serious concurrent infection or nonmalignant illness that is uncontrolled or whose control may be jeopardized by complication of study therapy\n3. Other malignancy with the past 5 years except adequately treated cutaneous basal cell carcinoma or uterine cervix in situ cancer\n4. Pregnant or nursing women\n5. Psychiatric disorder that would preclude compliance.\n6. Major surgery other than biopsy within the past two weeks.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Weekly Paclitaxel Plus Gemcitabine as Second-line in Small Cell Lung Cancer",
+      "nctId": "NCT00453167",
+      "officialTitle": "A Phase II Study of Weekly Paclitaxel and Gemcitabine as Second-line Therapy in Patients With Metastatic or Recurrence Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "NCCCTS-05-155"
+      },
+      "organization": {
+        "class": "OTHER_GOV",
+        "fullName": "National Cancer Center, Korea"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "To evaluate the response rate of paclitaxel plus gemcitabine",
+          "timeFrame": "the ratio between the number of responders and number of patients assessable for tumor response"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "To access the toxicity",
+          "timeFrame": "the first day of the treatment to 30 days after the last dose of study drug"
+        },
+        {
+          "measure": "To estimate the time to progression",
+          "timeFrame": "the first day of treatment to the date that disease progression is reported"
+        },
+        {
+          "measure": "To examine the association between genotypes of paclitaxel biotransformation and the pharmacokinetics /",
+          "timeFrame": "before the first treatment date, each response evaluation until disease progression"
+        },
+        {
+          "measure": "To estimate the overall survival",
+          "timeFrame": "the first day of treatment to death date"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER_GOV",
+        "name": "National Cancer Center, Korea"
+      },
+      "responsibleParty": {
+        "oldOrganization": "National Cancer Center, Korea"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2010-03",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2010-07-12",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2010-07-09",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2009-12",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2005-12"
+      },
+      "statusVerifiedDate": "2010-07",
+      "studyFirstPostDateStruct": {
+        "date": "2007-03-28",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2007-03-27",
+      "studyFirstSubmitQcDate": "2007-03-27"
+    }
+  }
+}

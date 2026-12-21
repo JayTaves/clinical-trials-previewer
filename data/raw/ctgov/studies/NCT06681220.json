@@ -1,0 +1,469 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D003606",
+          "term": "Dacarbazine"
+        },
+        {
+          "id": "D014226",
+          "term": "Triazenes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D007093",
+          "term": "Imidazoles"
+        },
+        {
+          "id": "D001393",
+          "term": "Azoles"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000611123",
+          "term": "stenoparib"
+        },
+        {
+          "id": "D000077204",
+          "term": "Temozolomide"
+        },
+        {
+          "id": "C568606",
+          "term": "PM 01183"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Biomarker positive patients will be randomized 2:1 to study drug (Stenoparib at the recommended phase 2 dose +TMZ 40mg/day daily) or (Standard of Care) Lurbinectedin 3.2mg/m2 one-hour intravenous (IV) infusion each cycle x21 days until disease progression or intolerable toxicity",
+          "interventionNames": [
+            "Combination Product: Stenoparib/Temozolomide"
+          ],
+          "label": "Study Drug Combination",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Lurbinectedin 3.2mg/m2 one-hour intravenous (IV) infusion each cycle x21 days until disease progression or intolerable toxicity",
+          "interventionNames": [
+            "Drug: Lurbinectedin"
+          ],
+          "label": "Standard of Care",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Lurbinectedin 3.2mg/m2 one-hour intravenous (IV) infusion each cycle x21 days until disease progression or intolerable toxicity",
+          "interventionNames": [
+            "Drug: Lurbinectedin"
+          ],
+          "label": "Biomarker Negative Standard of Care",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Biomarker positive patients will be assigned to one of three doses of Stenoparib (200mg po qd, 200mg po BID, and 200mg in am and 400mg in pm). The initial starting dose will be the 200 mg po QD orally daily for 21 days.",
+          "interventionNames": [
+            "Combination Product: Stenoparib/Temozolomide"
+          ],
+          "label": "Safety lead-in",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Study Drug Combination"
+          ],
+          "description": "Stenoparib at the recommended phase 2 dose +Temozolomide 40mg/day daily will be given in combination x21 days each cycle",
+          "name": "Stenoparib/Temozolomide",
+          "otherNames": [
+            "Stenoparib/TEMODAR"
+          ],
+          "type": "COMBINATION_PRODUCT"
+        },
+        {
+          "armGroupLabels": [
+            "Biomarker Negative Standard of Care",
+            "Standard of Care"
+          ],
+          "description": "Lurbinectedin 3.2mg/m2 one-hour intravenous (IV) infusion x 21 days each cycle",
+          "name": "Lurbinectedin",
+          "otherNames": [
+            "Zepzelca"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Safety lead-in"
+          ],
+          "description": "Patients will be assigned to one of three doses of Stenoparib (200mg po qd, 200mg po BID, and 200mg in am and 400mg in pm). The initial starting dose will be the 200 mg po QD orally daily for 21 days.",
+          "name": "Stenoparib/Temozolomide",
+          "otherNames": [
+            "Stenoparib/TEMODAR"
+          ],
+          "type": "COMBINATION_PRODUCT"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Relapsed Small Cell Lung Cancer",
+        "Recurrent Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Phase 2",
+        "Small Cell Lung Cancer",
+        "Biomarker"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Palo Alto",
+          "country": "United States",
+          "facility": "VA Palo Alto Health Care System, Palo Alto, CA",
+          "geoPoint": {
+            "lat": 37.44188,
+            "lon": -122.14302
+          },
+          "state": "California",
+          "status": "RECRUITING",
+          "zip": "94304-1207"
+        },
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "Jesse Brown VA Medical Center, Chicago, IL",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "status": "RECRUITING",
+          "zip": "60612"
+        },
+        {
+          "city": "Indianapolis",
+          "country": "United States",
+          "facility": "Richard L. Roudebush VA Medical Center, Indianapolis, IN",
+          "geoPoint": {
+            "lat": 39.76838,
+            "lon": -86.15804
+          },
+          "state": "Indiana",
+          "status": "RECRUITING",
+          "zip": "46202-2884"
+        },
+        {
+          "city": "Louisville",
+          "country": "United States",
+          "facility": "Robley Rex VA Medical Center, Louisville, KY",
+          "geoPoint": {
+            "lat": 38.25424,
+            "lon": -85.75941
+          },
+          "state": "Kentucky",
+          "status": "RECRUITING",
+          "zip": "40206-1433"
+        },
+        {
+          "city": "Ann Arbor",
+          "country": "United States",
+          "facility": "VA Ann Arbor Healthcare System, Ann Arbor, MI",
+          "geoPoint": {
+            "lat": 42.27756,
+            "lon": -83.74088
+          },
+          "state": "Michigan",
+          "status": "RECRUITING",
+          "zip": "48105-2303"
+        },
+        {
+          "city": "Minneapolis",
+          "country": "United States",
+          "facility": "Minneapolis VA Health Care System, Minneapolis, MN",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          },
+          "state": "Minnesota",
+          "status": "RECRUITING",
+          "zip": "55417-2309"
+        },
+        {
+          "city": "Omaha",
+          "country": "United States",
+          "facility": "Omaha VA Nebraska-Western Iowa Health Care System, Omaha, NE",
+          "geoPoint": {
+            "lat": 41.25626,
+            "lon": -95.94043
+          },
+          "state": "Nebraska",
+          "status": "RECRUITING",
+          "zip": "68105-1850"
+        },
+        {
+          "city": "Salisbury",
+          "country": "United States",
+          "facility": "Salisbury W.G. (Bill) Hefner VA Medical Center, Salisbury, NC",
+          "geoPoint": {
+            "lat": 35.67097,
+            "lon": -80.47423
+          },
+          "state": "North Carolina",
+          "status": "RECRUITING",
+          "zip": "28144"
+        },
+        {
+          "city": "Philadelphia",
+          "country": "United States",
+          "facility": "Corporal Michael J. Crescenz VA Medical Center, Philadelphia, PA",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          },
+          "state": "Pennsylvania",
+          "status": "RECRUITING",
+          "zip": "19104-4551"
+        },
+        {
+          "city": "Pittsburgh",
+          "country": "United States",
+          "facility": "VA Pittsburgh Healthcare System University Drive Division, Pittsburgh, PA",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          },
+          "state": "Pennsylvania",
+          "status": "RECRUITING",
+          "zip": "15240"
+        },
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "Michael E. DeBakey VA Medical Center, Houston, TX",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "status": "RECRUITING",
+          "zip": "77030-4211"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Randomized phase 2, multicenter, biomarker directed clinical trial with a safety lead-in to assess the efficacy of Stenoparib plus Temozolomide (TMZ) in relapsed Small Cell Lung Cancer patients. Participants will receive either a combination of oral Stenoparib at the highest tolerated dose x21 days with oral Temozolomide 40mg x7days or standard of care Lurbinectedin for 21-day cycles. The Dose limiting toxicity period will be 1 cycle of 21 days. This study will explore if the biomarkers the investigators test predict sensitivity to the combination of Stenoparib plus TMZ and therefore leads to a better treatment response. There are two potential tests of biomarkers that can predict who would benefit from the oral combination of Stenoparib with Temozolomide (TMZ), but they have not been evaluated. This study will test for this sensitivity using a biomarker (found in the blood that may be related to how a person reacts to a drug). The study will include 9 participants for the safety evaluation of the Stenoparib+TMZ group and 5 participants for the standard of care Lurbinectedin safety group. We will first determine safety dose for the experiment arm which, will include 3 groups with 3 participants in each group. Three doses of Stenoparib will be evaluated for toxicity. The initial starting dose of Stenoparib will be 200mg po QD. Once the maximum tolerated dose has been determined, participants will be assigned to one of the two groups in the phase 2 portion. Group 1 will be patients that test negative for the biomarker and will receive treatment with Lurbinectedin as per standard of care guidelines. Group 2 will be patients that test positive for the biomarker that will be randomly assigned to either the combination of Stenoparib plus Temozolomide (TMZ) or Lurbinectedin.",
+      "detailedDescription": "Randomized phase 2, multicenter, biomarker directed clinical trial with a safety lead-in to assess the efficacy of Stenoparib plus Temozolomide (TMZ) in relapsed Small Cell Lung Cancer patients. Participants will receive either a combination of oral Stenoparib at the highest tolerated dose with oral Temozolomide 40mg x7 days or standard of care Lurbinectedin for 21-day cycles. The Dose limiting toxicity period will be 1 cycle of 21 days. This study will explore if the biomarkers the investigators test predict sensitivity to the combination of Stenoparib plus TMZ and therefore leads to a better treatment response. There are two potential tests of biomarkers that can predict who would benefit from the oral combination of Stenoparib with Temozolomide (TMZ), but they have not been evaluated. This study will test for this sensitivity using a biomarker (found in the blood that may be related to how a person reacts to a drug). The study will include 9 participants for the safety evaluation of the Stenoparib+TMZ group and 5 participants for the standard of care Lurbinectedin safety group. We will first determine safety dose for the experiment arm which, will include 3 groups with 3 participants in each group. Three doses of Stenoparib will be evaluated for toxicity. The initial starting dose of Stenoparib will be 200mg po QD. Once the maximum tolerated dose has been determined, participants will be assigned to one of the two groups in the phase 2 portion. Group 1 will be patients that test negative for the biomarker and will receive treatment with Lurbinectedin as per standard of care guidelines. Group 2 will be patients that test positive for the biomarker that will be randomly assigned to either the combination of Stenoparib plus Temozolomide (TMZ) or Lurbinectedin."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "interventionModelDescription": "The study will include 9 participants for the safety evaluation of the Stenoparib+TMZ group and 5 participants for the standard of care Lurbinectedin safety group. We will first determine safety dose for the experiment arm which, will include 3 groups with 3 participants in each group. Three doses of Stenoparib will be evaluated for toxicity. The initial starting dose of Stenoparib will be 200mg po QD. Once the maximum tolerated dose has been determined, participants will be assigned to one of the two groups in the phase 2 portion. Participants will receive either a combination of oral Stenoparib at the highest tolerated dose with oral Temozolomide 40mg daily or standard of care Lurbinectin for 21-day cycles.",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 166,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age 18 years or older at the time of consent\n* Histological or cytological diagnosis of extensive-stage small cell lung cancer\n* Patients must have received one prior line of systemic therapy\n\n  * Patients must have received first-line therapy with Carboplatin and Etoposide\n\n    ---If patient is re-treated with Carboplatin and Etoposide at least 6 months or more after first regimen, this will still be considered one line of treatment and they will qualify for this trial\n  * Patients could have received immunotherapy in combination with the chemotherapy regimen\n  * Patients who have received Tarlatamab as second line treatment are allowed\n* Eastern Cooperative Oncology Group (ECOG) Performance status 0-2\n* Measurable disease as per RECIST v1.1 (NOTE: Previously irradiated lesions are eligible as a target lesion only if there is documented progression of the lesion after irradiation)\n* Adequate bone marrow, liver, and renal function, as assessed by the following laboratory requirements:\n\n  * Absolute Neutrophil Count (ANC) 1.5\n  * Platelets 100 × 109/ liter (L)\n  * Hemoglobin 9 grams per deciliter (g/dL) or 5.6 millimoles per liter (mmol/L)\n  * Aspartate transaminase and alanine transaminase 2.5 × upper limit of normal (ULN), \\<5× in patients with known liver metastases\n  * Serum total bilirubin 1.5 × upper limit of normal (ULN), 1.5-3.0 × upper limit of normal (ULN) may be included appropriate starting dose adjustment to 200 milligram (mg) daily\n  * Creatinine \\<1.5 × upper limit of normal (ULN) or estimated glomerular filtration rate (GFR) 50 milliliters per minute (ml/min) by Cockcroft-Gault. Depending on scenario, glomerular filtration rate (GFR) 30-49 can be --permissible\n* Women of child-bearing potential must not be pregnant or breastfeeding and must have a negative pregnancy test within 72 hours of cycle 1 Day 1\n* Male and female subjects of child-bearing potential must agree to use a double-barrier method of birth control from the screening visit through 180 days after the last dose of study drug\n* Male subjects of child-bearing potential must agree to use a double-barrier method of birth control including use a male condom (and should also be advised of the benefit for a female partner to use a highly effective method of contraception as a condom may break or leak) and must agree to refrain from donating sperm from screening visit through at least 90 days after the last dose of study drug.\n* Previously treated or asymptomatic brain metastases are allowed\n\nExclusion Criteria:\n\n* Unstable or clinically significant concurrent medical condition, psychiatric illness or social situation that would, in the opinion of the investigator, jeopardize the safety of a subject and/or their compliance with the protocol\n* Clinically significant acute infection requiring systemic antibacterial, antifungal, or antiviral therapy. (Suppressive therapy for chronic infections allowed, for example: Subjects with HIV/AIDS with adequate antiviral therapy to control viral load would be allowed. Subjects with viral hepatitis with controlled viral load would be allowed while on suppressive antiviral therapy.)\n* Prior exposure to lurbinectedin, Temozolomide (TMZ)or stenoparib\n* Pregnant or breastfeeding\n* Clinical significant cardiovascular disease (i.e., active)\n* Subject with known hypersensitivity to Stenoparib components\n* Subject with known history of myelodysplastic syndrome (MDS) or acute myeloid leukemia (AML) are excluded\n* Subject with QTc interval 470 for females, or 450 for males per electrocardiogram (EKG) at screening",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "Relapsed SCLC",
+      "briefTitle": "Biomarker Directed Trial of Temozolomide and Stenoparib in Relapsed SCLC",
+      "nctId": "NCT06681220",
+      "officialTitle": "Biomarker Directed Trial of Temozolomide and Stenoparib in Relapsed SCLC",
+      "orgStudyIdInfo": {
+        "id": "SPLP-002-24S"
+      },
+      "organization": {
+        "class": "FED",
+        "fullName": "VA Office of Research and Development"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "VA Clinical Science Research & Development",
+          "id": "14094144",
+          "type": "OTHER_GRANT"
+        },
+        {
+          "id": "1I01CX002801-01A1",
+          "link": "https://reporter.nih.gov/quickSearch/1I01CX002801-01A1",
+          "type": "NIH"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "According to response evaluation criteria in solid tumors RECIST 1.1(imaging criteria or progression or patient death).",
+          "measure": "Progression Free Survival (PFS)",
+          "timeFrame": "Through study completion up to 2 years."
+        },
+        {
+          "description": "Defined as the recommended dose of Stenoparib for phase 2",
+          "measure": "Recommended Phase 2 dose",
+          "timeFrame": "Through end of cycle 1 (21 days)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Defined as Complete Response (CR) + Partial Response (PR) + Stable Disease (SD) per RECIST 1.1.",
+          "measure": "Disease control rate (DCR)",
+          "timeFrame": "Through study completion up to 2 years."
+        },
+        {
+          "description": "Will be measured from Day 1 of treatment until death from any cause.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "Through study completion up to 2 years."
+        },
+        {
+          "description": "Defined as complete response (CR) + partial response (PR) per RECIST 1.1 criteria.",
+          "measure": "Overall response rate (ORR)",
+          "timeFrame": "Through study completion up to 2 years."
+        },
+        {
+          "description": "As defined by National Cancer Institute Common Terminology Criteria for Adverse Events (NCI CTCAE) v5.0.",
+          "measure": "Treatment Toxicities",
+          "timeFrame": "Through study completion up to 2 years."
+        },
+        {
+          "description": "Compare PFS between biomarker positive and biomarker negative patient receiving Lurbinectedin.",
+          "measure": "Progression Free Survival (PFS)",
+          "timeFrame": "Through study completion up to 2 years."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "isUsExport": true,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "FED",
+        "name": "VA Office of Research and Development"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2030-12-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-12-04",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-30",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2029-12-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-02-23",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-11",
+      "studyFirstPostDateStruct": {
+        "date": "2024-11-08",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-11-06",
+      "studyFirstSubmitQcDate": "2024-11-06"
+    }
+  }
+}

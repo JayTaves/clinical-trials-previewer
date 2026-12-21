@@ -1,0 +1,330 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D008605",
+          "term": "Mental Health Services"
+        },
+        {
+          "id": "D004191",
+          "term": "Behavioral Disciplines and Activities"
+        },
+        {
+          "id": "D003153",
+          "term": "Community Health Services"
+        },
+        {
+          "id": "D006296",
+          "term": "Health Services"
+        },
+        {
+          "id": "D005159",
+          "term": "Health Care Facilities Workforce and Services"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D003376",
+          "term": "Counseling"
+        },
+        {
+          "id": "D061485",
+          "term": "Tobacco Use Cessation Devices"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Written self-help materials, counseling, and 6-week nicotine patch supply",
+          "interventionNames": [
+            "Other: Counseling intervention",
+            "Drug: Nicotine patch"
+          ],
+          "label": "Standard Care Group",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Written self-help materials, counseling, 6-week nicotine patch supply and 6 weeks of computer-delivered treatment",
+          "interventionNames": [
+            "Behavioral: Smoking cessation intervention",
+            "Other: Counseling intervention",
+            "Drug: Nicotine patch"
+          ],
+          "label": "Computer Treatment Group (CDT)",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Written self-help materials, counseling, 6-week nicotine patch supply and 6 weeks of computer-delivered treatment",
+          "interventionNames": [
+            "Behavioral: Smoking cessation intervention",
+            "Other: Counseling intervention",
+            "Drug: Nicotine patch"
+          ],
+          "label": "CDT Pilot",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "CDT Pilot",
+            "Computer Treatment Group (CDT)"
+          ],
+          "description": "6 weeks of computer delivered treatment for quitting smoking",
+          "name": "Smoking cessation intervention",
+          "type": "BEHAVIORAL"
+        },
+        {
+          "armGroupLabels": [
+            "CDT Pilot",
+            "Computer Treatment Group (CDT)",
+            "Standard Care Group"
+          ],
+          "description": "In-person counseling (5 sessions)",
+          "name": "Counseling intervention",
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "CDT Pilot",
+            "Computer Treatment Group (CDT)",
+            "Standard Care Group"
+          ],
+          "description": "6-week supply of the nicotine patch",
+          "name": "Nicotine patch",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer"
+      ],
+      "keywords": [
+        "non-small cell lung cancer",
+        "small cell lung cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "University of Texas MD Anderson Cancer Center",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "zip": "77030-4009"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "RATIONALE: Stop-smoking plans using a nicotine patch, in-person counseling, and computer-assisted counseling may help people stop smoking.\n\nPURPOSE: This randomized clinical trial is studying how well computer-assisted counseling helps African American smokers stop smoking.",
+      "detailedDescription": "OBJECTIVES:\n\n* Develop and evaluate the efficacy of an interactive, culturally sensitive, individualized, palmtop computer-delivered smoking cessation intervention for African American smokers.\n* Examine how hypothesized treatment mechanisms mediate the effects of computer-delivered treatment on abstinence.\n\nOUTLINE: This is a randomized study. A subset of 20 participants are assigned to arm II for pilot testing. All other participants are randomized to 1 of 2 intervention arms.\n\n* Arm I (standard care \\[SC\\]): Participants receive nicotine patch therapy on days -5 to 31. Participants also receive a Pathways to Freedom self-help guide and undergo 5 in-person counseling sessions based on the Treating Tobacco Use and Dependence Clinical Practice Guideline. The counseling sessions occur at 12 and 5 days prior to the quit smoking date and at 3, 10, and 31 days after the quit smoking date.\n* Arm II (computer-delivered treatment \\[CDT\\]): Participants receive the same intervention as in arm I. Participants also undergo CDT for 6 weeks comprising 5 modules (quitting strategies; motivation and support; general smoking information; calendars and fun stuff; and daily tips) beginning 12 days prior to the quit smoking date and continuing for 31 days after the quit smoking date.\n\nAll participants complete questionnaires at baseline, during the counseling sessions, and then at approximately 6 months after the quit smoking date.\n\nAfter completion of study intervention, participants are followed at approximately 6 months.\n\nPROJECTED ACCRUAL: A total of 500 participants will be accrued for this study."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "PREVENTION"
+      },
+      "enrollmentInfo": {
+        "count": 462,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. African American\n2. Age 21 to 65 years\n3. Current Smoker (history of at least 5 cigarettes/day for the last year)\n4. Motivated to quit within the next 14 days\n5. Participants must provide a viable home address and functioning home telephone number\n6. Can speak, read, write in English at a sixth-grade literacy level\n7. Provide viable collateral contact information\n8. Register \"8\" or more on a carbon monoxide breath test\n\nExclusion Criteria:\n\n1. Contraindication for nicotine patch use\n2. Active substance dependence (exclusive of nicotine dependence)\n3. Regular use of tobacco products other than cigarettes (cigars, pipes, smokeless)\n4. Use of bupropion or nicotine products other than nicotine patches supplied by the study\n5. Pregnancy or lactation\n6. Any active illness that precludes full participation in the study protocol\n7. Another household member enrolled in the study",
+      "healthyVolunteers": false,
+      "maximumAge": "65 Years",
+      "minimumAge": "21 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Computer-Assisted Counseling in Helping African American Smokers Stop Smoking",
+      "nctId": "NCT00310141",
+      "officialTitle": "Treatment of Nicotine Dependence Among African Americans",
+      "orgStudyIdInfo": {
+        "id": "ID01-234"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "M.D. Anderson Cancer Center"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "R01CA094826",
+          "link": "https://reporter.nih.gov/quickSearch/R01CA094826",
+          "type": "NIH"
+        },
+        {
+          "id": "P30CA016672",
+          "link": "https://reporter.nih.gov/quickSearch/P30CA016672",
+          "type": "NIH"
+        },
+        {
+          "domain": "UT MD Anderson Cancer Center",
+          "id": "MDA-ID-01234",
+          "type": "OTHER"
+        },
+        {
+          "domain": "NCI PDQ",
+          "id": "CDR0000466339",
+          "type": "REGISTRY"
+        },
+        {
+          "domain": "NCI CTRP",
+          "id": "NCI-2012-01637",
+          "type": "REGISTRY"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Abstinence measures are collected at four post cessation follow-up visits. Point prevalence serving as the primary outcome measure. Primary outcome analyses will use data from all of the follow-up visits. SRNT Abstinence Status Questionnaire (Hughes et al., 2003) surveys the tobacco use by the participant and persons within the participant's household and social surroundings. The questionnaire also collects data on the use of other tobacco products and nicotine replacement medications. The pre- and post-quit versions of this questionnaire have been adapted to specific timepoints corresponding to participant visits.",
+          "measure": "Smoking status by SRNT Smoking Status Questionnaire 6 months after treatment",
+          "timeFrame": "6 months after treatment"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The Contemplation Ladder (Biener \\& Abrams, 1991) assesses readiness to quit smoking and ranges from 0-10 with 0 being \"no thought of quitting\" and 10 being \"taking action to quit\" (e.g., cutting down, enrolling in a program).",
+          "measure": "Contemplating smoking by Contemplation Ladder 6 months after treatment",
+          "timeFrame": "6 months after treatment"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "University of Texas MD Anderson Cancer Center Official Website",
+          "url": "http://www.mdanderson.org"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "NIH",
+          "name": "National Cancer Institute (NCI)"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "M.D. Anderson Cancer Center"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2016-08-30",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2017-08-22",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2017-08-18",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2006-08-17",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2002-04-08",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2017-08",
+      "studyFirstPostDateStruct": {
+        "date": "2006-04-03",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2006-03-29",
+      "studyFirstSubmitQcDate": "2006-03-29"
+    }
+  }
+}

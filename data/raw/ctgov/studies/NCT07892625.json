@@ -1,0 +1,301 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D004333",
+          "term": "Drug Administration Routes"
+        },
+        {
+          "id": "D004358",
+          "term": "Drug Therapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D007267",
+          "term": "Injections"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "HS-20093 in combination with ZG006",
+          "interventionNames": [
+            "Drug: HS-20093 for Injection",
+            "Drug: ZG006"
+          ],
+          "label": "Cohort 1a",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "HS-20093 in combination with ZG006",
+          "interventionNames": [
+            "Drug: HS-20093 for Injection",
+            "Drug: ZG006"
+          ],
+          "label": "Cohort 1b",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "HS-20093 in combination with ZG006 and adebrelimab",
+          "interventionNames": [
+            "Drug: HS-20093 for Injection",
+            "Drug: ZG006",
+            "Drug: Adebrelimab Injection"
+          ],
+          "label": "Cohort 2a",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "HS-20093 in combination with ZG006 and adebrelimab",
+          "interventionNames": [
+            "Drug: HS-20093 for Injection",
+            "Drug: ZG006",
+            "Drug: Adebrelimab Injection"
+          ],
+          "label": "Cohort 2b",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Cohort 1a",
+            "Cohort 1b",
+            "Cohort 2a",
+            "Cohort 2b"
+          ],
+          "description": "The patient will be treated with HS-20093.",
+          "name": "HS-20093 for Injection",
+          "otherNames": [
+            "Risvutatug Rezetecan",
+            "Ris-Rez",
+            "GSK5764227"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Cohort 1a",
+            "Cohort 1b",
+            "Cohort 2a",
+            "Cohort 2b"
+          ],
+          "description": "The patient will be treated with ZG006.",
+          "name": "ZG006",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Cohort 2a",
+            "Cohort 2b"
+          ],
+          "description": "The patient will be treated with adebrelimab.",
+          "name": "Adebrelimab Injection",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive Stage Small Cell Lung Cancer (ES-SCLC)"
+      ],
+      "keywords": [
+        "Small Cell Lung Cancer",
+        "HS-20093",
+        "B7H3",
+        "Antibody-Drug Conjugates",
+        "ZG006",
+        "DLL3",
+        "PD-L1 inhibitor"
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a multicenter, open-label Phase I study evaluating the safety, tolerability, pharmacokinetic, and efficacy of Intravenous HS-20093 in combination with ZG006 with or without adebrelimab in patients with extensive-stage small cell lung cancer.",
+      "detailedDescription": "This is a multicenter, open-label Phase I study evaluating the safety, tolerability, pharmacokinetic, and efficacy of Intravenous HS-20093 in combination with ZG006 with or without adebrelimab in patients with extensive-stage small cell lung cancer.\n\nThe study involves two cohorts, Cohort 1: HS-20093 in combination with ZG006; Cohort 2: HS-20093 in combination with ZG006 and adebrelimab. Each cohort contains two dosing regimens: every two weeks (Q2W) and every three weeks (Q3W). Two phases are included in each cohort: dose exploration phase and dose expansion phase."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 338,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Be willing to participate in this clinical trial with understanding of study procedures, ability to provide written informed consent.\n2. Men or women aged more than or equal to (≥) 18 years.\n3. At least one extra-cranial measurable lesion according to RECIST 1.1.\n4. Histologically or cytologically diagnosed as ES-SCLC.\n5. Adequate organ function.\n6. Eastern Cooperative Oncology Group (ECOG) Performance Status of 0\\~1.\n7. Life expectancy \\>= 12 weeks.\n8. Men or women should be using adequate contraceptive measures throughout the study.\n9. Female participants with negative serum pregnancy test result within 7 days prior to first dose administration, or documentation of no pregnancy risk.\n\nExclusion Criteria:\n\n1. Uncontrolled pleural effusion or peritoneal effusion.\n2. Adverse reactions caused by previous treatments.\n3. History of other primary solid tumors.\n4. Severe, uncontrolled or active cardiovascular or cerebrovascular diseases.\n5. Severe or uncontrolled diabetes or hypertension.\n6. Clinically significant hemorrhage symptoms or significant hemorrhagic tendency.\n7. History of severe arterial-venous thrombosis within 3 months prior to the first administration.\n8. History of severe infection within 4 weeks prior to the first administration.\n9. Active autoimmune diseases or active infectious diseases.\n10. History of severe neurological or mental disorders.\n11. Hepatic encephalopathy, hepatorenal syndrome, or ≥ Child-Pugh class B cirrhosis.\n12. Female participants who are pregnant, breastfeeding, or planning to become pregnant during the study period.\n13. Any condition that probably endangers the safety of the participants or interferes with the study assessment.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Phase I Study of HS-20093 in Combination With ZG006 With or Without Adebrelimab in Patients With ES-SCLC",
+      "nctId": "NCT07892625",
+      "officialTitle": "A Phase I Study Evaluating the Safety, Tolerability, Pharmacokinetics and Efficacy of Intravenous HS-20093 in Combination With ZG006 With or Without Adebrelimab in Patients With Extensive Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "HS-20093-110"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Hansoh BioMedical R&D Company"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "To determine the MTD or MAD for further evaluation of HS-20093 with other anti-cancer agents in subjects with Extensive Stage Small Cell Lung Cancer",
+          "measure": "The maximum tolerated dose (MTD) or maximum applicable dose (MAD) for combination treatments",
+          "timeFrame": "Up to day 21 or 28 from the first dose"
+        },
+        {
+          "description": "To determine the incidence rate of DLT events for further evaluation of HS-20093 with other anti-cancer agents in subjects with Extensive Stage Small Cell Lung Cancer",
+          "measure": "The incidence rate of dose-limiting toxicities (DLT) events in combination treatments",
+          "timeFrame": "Up to day 21 or 28 from the first dose"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "ORR is defined as the percentage of patients with a CR or PR that is confirmed at a subsequent scan at least 4 weeks later, as assessed according to RECIST version 1.1",
+          "measure": "Objective response rate (ORR) determined by investigators",
+          "timeFrame": "up to approximately 24 months"
+        },
+        {
+          "description": "Disease control is deﬁned as the percentage of patients who have a best overall response (confirmed CR, PR, or stable disease for at least 5 weeks).",
+          "measure": "Disease control rate (DCR) determined by investigators",
+          "timeFrame": "up to approximately 24 months"
+        },
+        {
+          "description": "The duration of remission (DoR) is defined as the time period between the date of the first occurrence of remission and the date of the first disease progression or any cause of death.",
+          "measure": "Duration of response (DoR) determined by investigators",
+          "timeFrame": "up to approximately 24 months"
+        },
+        {
+          "description": "PFS is deﬁned as the time from ﬁrst dose until PD or death from any cause (whichever occurred first).",
+          "measure": "Progression-free survival (PFS) determined by investigators according to RECIST 1.1",
+          "timeFrame": "up to approximately 24 months"
+        },
+        {
+          "description": "OS is defined as time from first study treatment to death due to any cause.",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "Up to approximately 24 months."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Hansoh BioMedical R&D Company"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2029-09-15",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-23",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-18",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2028-09-15",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-11-15",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2026-10",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-23",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-08-13",
+      "studyFirstSubmitQcDate": "2026-10-18"
+    }
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D011878",
+          "term": "Radiotherapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        },
+        {
+          "id": "D013238",
+          "term": "Stereotaxic Techniques"
+        },
+        {
+          "id": "D019635",
+          "term": "Neurosurgical Procedures"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D016634",
+          "term": "Radiosurgery"
+        },
+        {
+          "id": "C000613593",
+          "term": "durvalumab"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "This arm will involve all participants in the study who have extensive small cell lung cancer that has not responded to previous treatments. All participants will receive the same treatment of study drugs and radiation treatment in \"cycles\" (a specific window of time).\n\nYou will receive up to four 21-day cycles of chemotherapy using carboplatin, etoposide and durvalumab (immunotherapy) as part of a standard care treatment plan recommended by your doctor. These drugs will be combined with ablative radiation treatment during the second cycle of chemotherapy.\n\nAfter completing these four cycles of chemotherapy (with radiation treatment added in cycle 2), you will continue to receive a fixed dose of durvalumab until your cancer progresses, you experience serious side effects, you decide to no longer be part of the study or the study doctor request to take you off the study for medical reasons.",
+          "interventionNames": [
+            "Radiation: Ablative Radiation",
+            "Drug: Durvalumab",
+            "Drug: Etoposide",
+            "Drug: Carboplatin"
+          ],
+          "label": "Participants With Extensive Small Cell Lung Cancer (All Participants)",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Participants With Extensive Small Cell Lung Cancer (All Participants)"
+          ],
+          "description": "Ablative radiation therapy is a highly focused radiation treatment that gives an intense dose of radiation concentrated on a tumor or very specific area of the body, while limiting the radiation that affects surrounding organs.",
+          "name": "Ablative Radiation",
+          "otherNames": [
+            "Stereotactic Body Radiation Therapy (SBRT)"
+          ],
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "Participants With Extensive Small Cell Lung Cancer (All Participants)"
+          ],
+          "description": "Durvalumab is an immunotherapy drug -- a drug used to help boost your immune response to fight cancer.",
+          "name": "Durvalumab",
+          "otherNames": [
+            "IMFINZI"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Participants With Extensive Small Cell Lung Cancer (All Participants)"
+          ],
+          "description": "Etoposide is a chemotherapy drug approved for different kinds of cancer, including small cell lung cancer.",
+          "name": "Etoposide",
+          "otherNames": [
+            "VP-16"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Participants With Extensive Small Cell Lung Cancer (All Participants)"
+          ],
+          "description": "Carboplatin is a chemotherapy drug approved for different kinds of cancer, including small cell lung cancer.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer",
+        "Extensive-stage Small-cell Lung Cancer",
+        "Lung Cancer"
+      ],
+      "keywords": [
+        "small cell lung cancer",
+        "extensive small lung cancer",
+        "lung cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "University of Chicago Medicine",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "zip": "60637"
+        },
+        {
+          "city": "Westwood",
+          "country": "United States",
+          "facility": "University of Kansas Cancer Center",
+          "geoPoint": {
+            "lat": 39.04056,
+            "lon": -94.6169
+          },
+          "state": "Kansas",
+          "zip": "66205"
+        },
+        {
+          "city": "Madison",
+          "country": "United States",
+          "facility": "University of Wisconsin Carbone Cancer Center",
+          "geoPoint": {
+            "lat": 43.07305,
+            "lon": -89.40123
+          },
+          "state": "Wisconsin",
+          "zip": "53792"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This this study is for individuals who have treatment-naïve extensive-stage small cell lung cancer (small cell lung cancer that wont respond to treatment). Doctors leading this study hope to learn if combining durvalumab, carboplatin and etoposide with hyofractionated ablative radiation therapy (radiation focused on certain parts of the body) will help treat your cancer and improve how long you can live with extensive-stage small cell cancer without it getting worse (progression-free survival). Your participation in this research will last about 48 months.\n\nDurvalumab along with chemotherapy has been approved by the Food and Drug Administration (FDA) for the treatment of small cell lung cancer along with chemotherapy. This study is testing the addition of radiation to durvalumab and chemotherapy."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 49,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nFor inclusion in the study patients must fulfill all of the following criteria:\n\n1. Capable of giving signed informed consent which includes compliance with the requirements and restrictions listed in the informed consent form (ICF) and in the study protocol.\n2. Age \\> 18 years at time of study entry.\n3. Have a histologic/clinically confirmed diagnosis of small cell lung cancer with known metastatic disease.\n4. Patient is suitable to receive a platinum-based chemotherapy regimen as first line treatment for extensive stage small cell lung cancer.\n5. Brain metastases must be asymptomatic or treated and stable off steroids and anti-convulsant for at least 2 weeks prior to study treatment.\n6. Eastern Cooperative Oncology Group (ECOG) performance status of 0, 1, or 2\n7. Life expectancy of at least 12 weeks\n8. Body weight \\>30 kg\n9. Adequate normal organ and marrow function as defined by lab values the study doctor will review.\n10. Patient is willing and able to comply with the protocol for the duration of the study including undergoing treatment and scheduled visits and examinations including follow up.\n11. Have measurable disease based on Response Evaluation Criteria in Solid Tumor (RECIST 1.1) including at least ONE lesion that meets criteria for ablative radiation, including 0.25 cc to 65 cc of viable tumor (i.e. primary disease or metastases) approximately 5cm in maximal dimension. Tumors larger than 65 cc can be partially treated.\n12. Female subject of childbearing potential should have a negative urine or serum pregnancy within 24 hours prior to receiving the first dose of study medication. If the urine test is positive or cannot be confirmed as negative, a serum pregnancy test will be required.\n13. Female subjects of childbearing potential should be willing to use 2 methods of birth control or be surgically sterile, or abstain from heterosexual activity for the course of the study through 120 days after the last dose of study medication. Subjects of childbearing potential are those who have not been surgically sterilized or have not been free from menses for \\> 1 year.\n14. Male subjects should agree to use an adequate method of contraception starting with the first dose of study therapy through 120 days after the last dose of study therapy.\n\nExclusion Criteria:\n\nPatients should not enter the study if any of the following exclusion criteria are fulfilled:\n\n1. Participation in another clinical study with an investigational product during the last 2 weeks.\n2. Concurrent enrollment in another clinical study, unless it is an observational (non-interventional) clinical study or during the follow-up period of an interventional study\n3. Any unresolved toxicity NCI CTCAE Grade ≥2 from previous anticancer therapy with the exception of alopecia, vitiligo, and the laboratory values defined in the inclusion criteria:\n\n   1. Patients with Grade ≥2 neuropathy will be evaluated on a case-by-case basis after consultation with the Study Physician.\n   2. Patients with irreversible toxicity not reasonably expected to be exacerbated by treatment with durvalumab may be included only after consultation with the Study Physician.\n4. Any concurrent chemotherapy, investigational product (IP), biologic, or hormonal therapy for cancer treatment, outside of those specified as part of this clinical trial. Concurrent use of hormonal therapy for non-cancer-related conditions (e.g., hormone replacement therapy) is acceptable.\n5. Radiotherapy treatment to more than 30% of the bone marrow or with a wide field of radiation within 4 weeks of the first dose of study drug\n6. Major surgical procedure (as defined by the Investigator) within 28 days prior to the first dose of IP. Note: Local surgery of isolated lesions for palliative intent is acceptable.\n7. History of allogenic organ transplantation.\n8. Active or prior documented autoimmune or inflammatory disorders (including inflammatory bowel disease \\[e.g., colitis or Crohn's disease\\], diverticulitis \\[with the exception of diverticulosis\\], systemic lupus erythematosus, Sarcoidosis syndrome, or Wegener syndrome \\[granulomatosis with polyangiitis, Graves' disease, rheumatoid arthritis, hypophysitis, uveitis, etc\\]). The following are exceptions to this criterion:\n\n   1. Patients with vitiligo or alopecia\n   2. Patients with hypothyroidism (e.g., following Hashimoto syndrome) stable on hormone replacement\n   3. Any chronic skin condition that does not require systemic therapy\n   4. Patients without active disease in the last 5 years may be included but only after consultation with the study physician\n   5. Patients with celiac disease controlled by diet alone\n9. Uncontrolled intercurrent illness, including but not limited to, ongoing or active infection, symptomatic congestive heart failure, uncontrolled hypertension, unstable angina pectoris, cardiac arrhythmia, interstitial lung disease, serious chronic gastrointestinal conditions associated with diarrhea, or psychiatric illness/social situations that would limit compliance with study requirement, substantially increase risk of incurring AEs or compromise the ability of the patient to give written informed consent\n10. History of another primary malignancy except for\n\n    1. Malignancy treated with curative intent and with no known active disease ≥5 years before the first dose of IP and of low potential risk for recurrence\n    2. Adequately treated non-melanoma skin cancer or lentigo maligna without evidence of disease\n    3. Adequately treated carcinoma in situ without evidence of disease\n11. History of leptomeningeal carcinomatosis\n12. Has a paraneoplastic syndrome (PNS) of autoimmune nature, requiring systemic treatment (systemic steroids or immunosuppressive agents) or has a clinical symptomatology suggesting worsening of PNS.\n13. All patients at screening should have an MRI (preferred) or CT each preferably with IV contrast of the brain prior to study entry. Patients whose brain metastases have been treated may participate provided they show radiographic stability (defined as 2 brain images, both of which are obtained after treatment to the brain metastases. These imaging scans should both be obtained at least two weeks apart and show no evidence of intracranial progression). In addition, any neurologic symptoms that developed either as a result of the brain metastases or their treatment must have resolved or be stable either, without the use of steroids, or are stable on a steroid dose of ≤10mg/day of prednisone or its equivalent for at least 14 days prior to the start of treatment. Brain metastases will not be recorded as RECIST Target Lesions at baseline.\n14. History of active primary immunodeficiency\n15. Active infection including tuberculosis (clinical evaluation that includes clinical history, physical examination and radiographic findings, and tuberculosis (TB) testing in line with local practice), hepatitis B (known positive HBV surface antigen (HBsAg) result), hepatitis C, or HIV. Patients with a past or resolved HBV infection (defined as the presence of hepatitis B core antibody \\[anti-HBc\\] and absence of HBsAg) are eligible. Patients positive for hepatitis C (HCV) antibody are eligible only if polymerase chain reaction is negative for hepatitis C (HCV) ribonucleic acid (RNA).\n16. Current or prior use of immunosuppressive medication within 14 days before the first dose of durvalumab. The following are exceptions to this criterion:\n\n    1. Intranasal, inhaled, topical steroids, or local steroid injections (e.g., intra articular injection)\n    2. Systemic corticosteroids at physiologic doses not to exceed 10 mg/day of prednisone or its equivalent\n    3. Steroids as premedication for hypersensitivity reactions (e.g., CT scan premedication)\n17. Receipt of live attenuated vaccine within 30 days prior to the first dose of IP. Note: Patients, if enrolled, should not receive live vaccine whilst receiving IP and up to 30 days after the last dose of IP.\n18. Female patients who are pregnant or breastfeeding or male or female patients of reproductive potential who are not willing to employ effective birth control from screening to 90 days after the last dose of durvalumab monotherapy.\n19. Known allergy or hypersensitivity to any of the study drugs or any of the study drug excipients.\n20. Prior randomisation or treatment in a previous durvalumab clinical study regardless of treatment arm assignment.\n21. Has received prior chemotherapy, immunotherapy or thoracic radiation for small cell lung cancer.\n22. Has prior exposure to anti-PD (Programmed death-ligand 1) 1/PD-L1 or anti- cytotoxic T lymphocyte-associated antigen (CTLA4) therapy.\n23. Has had prior radiation therapy (defined as \\>10% of prior prescription dose) to the area planning to be treated with trial RT.\n\nProcedures for withdrawal of incorrectly enrolled patients are presented in Section 4.3",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Durvalumab and Ablative Radiation in Small Cell Lung Cancer (DARES)",
+      "nctId": "NCT05068232",
+      "officialTitle": "A Phase II Trial of Durvalumab and Ablative Radiation in Extensive-Stage Small Cell Lung Cancer (DARES)",
+      "orgStudyIdInfo": {
+        "id": "IRB21-0776"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "University of Chicago"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "The progression-free survival (PFS) of subjects with extensive-stage small cell lung cancer treated with durvalumab, carboplatin and etoposide with hypofractionated ablative radiation therapy. Progression-free survival will be defined as the time from start of treatment until disease progression per Response Evaluation Criteria in Solid Tumors (RECISTv1.1) or death from any cause.",
+          "measure": "Progression-Free Survival of Participant Until Disease Progression or Death",
+          "timeFrame": "48 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The rate of participants with serious adverse events by organ system that occur within three months of starting radiation, according to Common Terminology Criteria for Adverse Events (CTCAE) v5.",
+          "measure": "Rate of Participants with Grade 3/4 Adverse Events After 3 Months According to the Common Terminology Criteria for Adverse Events",
+          "timeFrame": "3 months"
+        },
+        {
+          "description": "The overall survival rate of participants after treatment with chemotherapy, durvalumab, and hypofractionated ablative radiotherapy.",
+          "measure": "Overall Survival Rate of Participants After Treatment with Chemotherapy, Durvalumab and Ablative Radiation",
+          "timeFrame": "48 months"
+        },
+        {
+          "description": "Time to second-line therapy (from start of treatment until second-line therapy is needed) as assessed by clinical records.",
+          "measure": "Time to Second-Line Therapy",
+          "timeFrame": "48 months"
+        },
+        {
+          "description": "Time to development of new distant lesions as assessed clinical records.",
+          "measure": "Time to New, Distant Lesions",
+          "timeFrame": "48 months"
+        },
+        {
+          "description": "The progression-free survival (PFS) of subjects with extensive-stage small cell lung cancer treated with durvalumab, carboplatin and etoposide with hypofractionated ablative radiation therapy at 12 months. Progression-free survival will be defined as the time from start of treatment to 12 months per Response Evaluation Criteria in Solid Tumors (RECIST v1.1).",
+          "measure": "Progression Free Survival at 12 Months",
+          "timeFrame": "12 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "isUsExport": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "University of Chicago"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-10-01",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-25",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-24",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-10-01",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2022-08-19",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-11",
+      "studyFirstPostDateStruct": {
+        "date": "2021-10-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-09-24",
+      "studyFirstSubmitQcDate": "2021-09-24"
+    }
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Small cell lung cancers (SCLC) and non-small cell lung cancers (NSCLC)",
+          "label": "Lung Cancer"
+        },
+        {
+          "description": "Age and sex matched control individuals",
+          "label": "Control"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer",
+        "Lung Cancer, Nonsmall Cell",
+        "Lung Cancer, Small Cell"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Almaty",
+          "country": "Kazakhstan",
+          "facility": "Kazakh Institute of Oncology and Radiology",
+          "geoPoint": {
+            "lat": 43.25249,
+            "lon": 76.9115
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "A central challenge in the fight against lung cancers is how to detect disease in a noninvasive manner before it is detectable by imaging methods. Although inroads have been made with more sensitive imaging techniques for earlier detection of breast and lung cancers, these techniques are limited by the size of lesion that could be detected. Alternatively, several blood proteomic biomarkers have been proposed but none offer as of yet sufficient predictive power. Consequently, effective non-invasive tools as prognostic indicators and biomarkers of lung cancer is urgently needed.\n\nThe purpose of this study is to develop and test non-invasive biomarkers based on methylation changes in PBMC and circulated tumor DNA in lung cancer patients."
+    },
+    "designModule": {
+      "bioSpec": {
+        "description": "DNA extracted from PBMC",
+        "retention": "SAMPLES_WITH_DNA"
+      },
+      "designInfo": {
+        "observationalModel": "CASE_CONTROL",
+        "timePerspective": "RETROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 81,
+        "type": "ACTUAL"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histological confirmed lung cancer\n\nExclusion Criteria:\n\n* Pregnant women\n* Minors (subjects less than 18 years of age)\n* Prisoners\n* Patients with known infectious disease, such as human immunodeficiency virus (HIV), tuberculosis (TB), or hepatitis B, C\n* Patients having other than one cancer\n* Subjects unable to consent for themselves",
+      "healthyVolunteers": true,
+      "minimumAge": "18 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Patients will be assigned an ID that will be kept confidential according to hospital regulations. IDs will be randomized so that identity will not be revealed except to the approved hospital personnel. Methylation data will be returned to the hospital for follow up of progression of disease and for assessing early prediction of progression of lung cancer and will be entered into the data base. Other clinical follow up data will be entered into the electronic data base. All data will be captured in case report form."
+    },
+    "identificationModule": {
+      "briefTitle": "Lung Cancer Screening Using DNA Methylation Changes in Circulated Tumor and PBMC DNA",
+      "nctId": "NCT03499678",
+      "officialTitle": "Clinical Trials on Detection of Lung Cancer With Non-invasive Method Based on DNA Methylation of Circulated Tumor DNA, PBMC and T Cells",
+      "orgStudyIdInfo": {
+        "id": "HKG-KZ-LNG-102"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "HKGepitherapeutics"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "The outcome is the methylation score, which combines the weighted methylation values of four CpGs. A threshold methylation score that differentiates between control and cancer individuals will be calculated from the training set of 100 patients.\n\nThe model will be provided to the researchers:\n\nMethylation score=CG1\\*b1+CG2\\*b2+ CG3\\*b3+ CG4\\*b4 + e\n\nCG1 is the methylation value of the first CG b1 is the regression coefficient for the first CG and \"e\" equals the intercept. Investigators will develop the regression coefficient and intercept as well as the DNA methylation values for each patient for each CG. Investigators will first compute the polygenic methylation score for each patient. Then based on the computer threshold based on the training cohort will call the samples as lung cancer or not.",
+          "measure": "DNA methylation of circulated tumor and PBMC DNA and its Correlation to Development and prediction of lung cancer",
+          "timeFrame": "6 months to 1 year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "Kazakh Research Institute of Oncology & Radiology"
+        }
+      ],
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "HKGepitherapeutics"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2019-07-19",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2023-12-22",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-12-18",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2019-07-19",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2018-07-01",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2023-12",
+      "studyFirstPostDateStruct": {
+        "date": "2018-04-17",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-03-28",
+      "studyFirstSubmitQcDate": "2018-04-13",
+      "whyStopped": "Encountered technical issues with blood plasma samples received from the hospital."
+    }
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D011878",
+          "term": "Radiotherapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        },
+        {
+          "id": "D013238",
+          "term": "Stereotaxic Techniques"
+        },
+        {
+          "id": "D019635",
+          "term": "Neurosurgical Procedures"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        },
+        {
+          "id": "D016634",
+          "term": "Radiosurgery"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2024-11-26",
+            "type": "ACTUAL"
+          }
+        }
+      },
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Addition of SBRT, directed at liver metastases, to standard of care (SOC) treatment atezolizumab+chemotherapy in SCLC. All patients must undergo a mandatory biopsy of a liver lesion prior to chemotherapy initiation.\n\nCycle 1 of chemoimmunotherapy will be administered as per standard of care, with radiation planning to be done subsequently in anticipation of liver-directed SBRT.",
+          "interventionNames": [
+            "Drug: Carboplatin",
+            "Drug: Etoposide",
+            "Drug: Atezolizumab",
+            "Radiation: Stereotactic Body Radiation Therapy (SBRT)"
+          ],
+          "label": "Experimental: Chemotherapy+SBRT",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Experimental: Chemotherapy+SBRT"
+          ],
+          "description": "The dosage for this drug is area under the curve (AUC) 5 mg/ml/min intravenous, Day 1, every 21 days for 4 cycles. This is standard of care.",
+          "name": "Carboplatin",
+          "otherNames": [
+            "Paraplatin"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Experimental: Chemotherapy+SBRT"
+          ],
+          "description": "The dosage for this drug is 100 mg/m2 Intravenous, Days 1-3, every 21 days for 4 cycles. This is standard of care.",
+          "name": "Etoposide",
+          "otherNames": [
+            "Vepesid"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Experimental: Chemotherapy+SBRT"
+          ],
+          "description": "The dosage for this drug is 1200 mg Intravenous, Day 1, every 21 days until disease progression. This is standard of care.",
+          "name": "Atezolizumab",
+          "otherNames": [
+            "Tecentriq"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Experimental: Chemotherapy+SBRT"
+          ],
+          "description": "This radiotherapy is given within +/-3 days of cycle 2, 10 Gy 3 doses on alternating days. This is not standard of care and considered interventional.",
+          "name": "Stereotactic Body Radiation Therapy (SBRT)",
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer"
+      ],
+      "keywords": [
+        "Liver metastases",
+        "Radiation chemotherapy",
+        "Radiotherapy"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "New York",
+          "country": "United States",
+          "facility": "Columbia University Irving Medical Center, Herbert Irving Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          },
+          "state": "New York",
+          "zip": "10032"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to evaluate whether radiation treatment directed at liver metastases can be safely added to standard of care treatment for extensive stage small cell lung cancer (ES-SCLC). The current standard treatment for people who have ES-SCLC is chemotherapy including drugs called carboplatin and etoposide, that is combined with a type of immunotherapy called atezolizumab. However, patients with liver involvement of their ES-SCLC don't respond as well to this treatment. The study aims to answer whether adding radiation directed at liver metastases can improve responses to standard chemo-immunotherapy in this patient population. All study participants will get the same study intervention, which will be chemo-immunotherapy and radiation therapy.",
+      "detailedDescription": "Although the clinical evidence for the combination of radiation therapy and immunotherapy is more limited, numerous case reports, retrospective studies, early stage trials, and ongoing prospective trials highlight the potential for combining radiation with immunotherapy in augmenting the anti-tumor response.\n\nThe combination of stereotactic body radiation therapy (SBRT) of liver lesions with immunotherapy has been less well studied. Given the findings that patients with ES-SCLC and liver involvement have a poor prognosis and a limited response to chemo-immunotherapy, the investigators aim to augment the systemic anti-tumor immune response with RT targeted to liver metastases administered in addition to standard of care treatment. Preclinical data and prior clinical studies support the reasoning for these treatment approaches, and the investigators hypothesize that combination RT with chemo-immunotherapy will lead to improved local control and progression free survival in ES-SCLC patients with liver involvement."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 2,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age≥ 18 years\n2. Histologically or cytologically confirmed ES-SCLC (per the Veterans Administration Lung Study Group (VALG) staging system)\n3. No prior treatment for ES-SCLC\n4. Eastern Cooperative Oncology Group (ECOG) performance status 0 or 1\n5. Patients with a history of treated, asymptomatic CNS metastases are eligible providing they meet the following criteria\n\n   * Only supratentorial and cerebellar metastases allowed (i.e., no metastases to midbrain, pons, medulla or spinal cord)\n   * No ongoing requirement for corticosteroids as therapy for CNS disease\n   * No stereotactic brain radiation within 7 days\n   * No evidence of interim progression between the completion of CNS-directed therapy and the screening radiographic study\n   * Patients with new asymptomatic Central Nervous System (CNS) metastases detected at the screening scan must receive radiation therapy and/or surgery for CNS metastases. Following treatment, these patients may then be eligible without the need for an additional brain scan prior to randomization, if all other criteria are met.\n6. At least one liver metastasis measuring 1 cm.\n7. Measurable disease, as defined by RECIST v1.1, in addition to the liver lesion(s) to which SBRT is planned.\n8. Patients must submit a pre-treatment tumor tissue sample from a liver metastasis. Tumor tissue must be obtained prior to the start of treatment.\n9. Adequate hematologic and end organ function, defined by the following laboratory results:\n\n   * Absolute neutrophil count (ANC) ≥1500 cells/μL without granulocyte colony-stimulating factor support\n   * Lymphocyte count ≥500/μL\n   * Platelet count ≥100,000/μL without transfusion\n   * Hemoglobin ≥9.0 g/dL Patients may be transfused to meet this criterion.\n   * International Normalized Ratio (INR) or Activated Partial Thromboplastin Time (aPTT) ≤1.5×upper limit of normal (ULN) This applies only to patients who are not receiving therapeutic anticoagulation; patients receiving therapeutic anticoagulation should be on a stable dose.\n   * Aspartate aminotransferase (AST), Alanine Aminotransferase (ALT), and alkaline phosphatase ≤5×ULN\n   * Serum bilirubin ≤1.25×ULN (Patients with known Gilbert disease who have serum bilirubin level ≤3×ULN may be enrolled)\n   * Serum creatinine ≤1.5×ULN\n10. For women of childbearing potential: agreement to remain abstinent (refrain from heterosexual intercourse) or use contraceptive methods as defined below:\n\n    * Women must remain abstinent or use contraceptive methods with a failure rate of \\< 1% per year during the treatment period and for 6 months after the final dose of carboplatin and etoposide\n    * A woman is considered to be of childbearing potential if she is postmenarchal, has not reached a postmenopausal state (≥12 continuous months of amenorrhea with no identified cause other than menopause), and has not undergone surgical sterilization (removal of ovaries and/or uterus). The definition of childbearing potential may be adapted for alignment with local guidelines or requirements.\n    * Examples of contraceptive methods with a failure rate of \\< 1% per year include bilateral tubal ligation, male sterilization, hormonal contraceptives that inhibit ovulation, hormone-releasing intrauterine devices, and copper intrauterine devices.\n    * The reliability of sexual abstinence should be evaluated in relation to the duration of the clinical trial and the preferred and usual lifestyle of the patient. Periodic abstinence (e.g., calendar, ovulation, symptothermal, or postovulation methods) and withdrawal are not adequate methods of contraception\n11. For men: agreement to remain abstinent (refrain from heterosexual intercourse) or use a condom, and agreement to refrain from donating sperm, as defined below:\n\n    * With female partners of childbearing potential or pregnant female partners, men must remain abstinent or use a condom during treatment with chemotherapy (i.e., carboplatin and etoposide) and for at least 6 months after the last dose of chemotherapy to avoid exposing the embryo.\n    * The reliability of sexual abstinence should be evaluated in relation to the duration of the clinical trial and the preferred and usual lifestyle of the patient. Periodic abstinence and withdrawal are not acceptable methods of contraception.\n12. Negative HIV test at screening, with the following exception: patients with a positive HIV test at screening are eligible, provided they are stable on anti-retroviral therapy, have a CD4 count3 200/µL, and have an undetectable viral load\n13. Ability to understand and the willingness to sign a written informed consent document.\n14. Ability to comply with the study protocol, in the investigator's judgment.\n\nExclusion Criteria:\n\n1. Active or untreated CNS metastases as determined by computed tomography (CT) or magnetic resonance imaging (MRI) evaluation during screening and prior radiographic assessments\n2. Spinal cord compression not definitively treated with surgery and/or radiation or previously diagnosed and treated spinal cord compression without evidence that disease has been clinically stable for ≥1 week prior to randomization\n3. Leptomeningeal disease\n4. Prior radiation treatment of SCLC outside of the CNS\n5. Uncontrolled pleural effusion, pericardial effusion, or ascites requiring recurrent drainage procedures (once monthly or more frequently). Patients with indwelling catheters (e.g., PleurX®) are allowed.\n6. Uncontrolled or symptomatic hypercalcemia (\\>1.5 mmol/L ionized calcium or calcium \\>12 mg/dL or corrected serum calcium \\>ULN)\n7. Patients who are receiving denosumab prior to randomization must be willing and eligible to discontinue its use and replace it with a bisphosphonate while in the study.\n8. Malignancies other than SCLC within 5 years prior to randomization, with the exception of those with a negligible risk of metastasis or death (e.g., expected 5-year OS \\>90%) treated with expected curative outcome (such as adequately treated carcinoma in situ of the cervix, basal or squamous-cell skin cancer, localized prostate cancer treated surgically with curative intent, ductal carcinoma in situ treated surgically with curative intent)\n\n   a. Prior radiation for non-SCLC malignancies \\>5 years prior to randomization will be permitted, with the exception of those who underwent liver-directed treatments\n9. Child-Pugh class B cirrhosis or worse\n10. History of liver-directed ablative therapy for any indication, including radiation, chemoembolization, radiofrequency ablation, or other similar modalities\n11. Women who are pregnant, lactating, or intending to become pregnant during the study\n12. Pregnant women are excluded from this study because carboplatin and etoposide are category D agent with the potential for teratogenic or abortifacient effects. Because there is an unknown but potential risk for adverse events in nursing infants secondary to treatment of the mother with atezolizumab, breastfeeding should be discontinued if the mother is treated with atezolizumab.\n13. History of severe allergic, anaphylactic, or other hypersensitivity reactions to chimeric or humanized antibodies or fusion proteins\n14. Known hypersensitivity or allergy to biopharmaceuticals produced in Chinese hamster ovary cells or any component of the atezolizumab formulation\n15. History of autoimmune disease, including but not limited to myasthenia gravis, myositis,autoimmune hepatitis, systemic lupus erythematosus, rheumatoid arthritis, inflammatory bowel disease, vascular thrombosis associated with antiphospholipid syndrome, Wegener's granulomatosis, Sjögren's syndrome, Guillain-Barré syndrome, multiple sclerosis, vasculitis, or glomerulonephritis\n\n    1. Patients with a history of autoimmune-related hypothyroidism on a stable dose of thyroid replacement hormone may be eligible for this study.\n    2. Patients with controlled Type I diabetes mellitus on a stable dose of insulin regimen are eligible for this study.\n16. Patients with eczema, psoriasis, lichen simplex chronicus, or vitiligo with dermatologic manifestations only (e.g., patients with psoriatic arthritis would be excluded) are permitted provided that they meet the following conditions:\n\n    * Rash must cover less than 10% of body surface area\n    * Disease is well controlled at baseline and only requires low potency topical steroids\n    * No acute exacerbations of underlying condition within the last 12 months (not requiring psoralen plus ultraviolet A radiation (PUVA), methotrexate, retinoids, biologic agents, oral calcineurin inhibitors, high potency, or oral steroids)\n17. History of idiopathic pulmonary fibrosis, organizing pneumonia (e.g., bronchiolitis obliterans), drug-induced pneumonitis, idiopathic pneumonitis, or evidence of active pneumonitis on screening chest CT scan (History of radiation pneumonitis in the radiation field (fibrosis) is permitted).\n18. Patients with active hepatitis B (chronic or acute; defined as having a positive hepatitis B surface antigen (HBsAg) test at screening) or hepatitis C\n\n    * Patients with past hepatitis B virus (HBV) infection or resolved HBV infection (defined as the presence of hepatitis B core antibody (HBcAb) and absence of HBsAg) are eligible. HBV DNA must be obtained in these patients prior to randomization.\n    * Patients positive for hepatitis C virus (HCV) antibody are eligible only if polymerase chain reaction (PCR) is negative for HCV RNA.\n19. Active tuberculosis\n20. Severe infections at the time of enrollment, including but not limited to hospitalization for complications of infection, bacteremia, or severe pneumonia\n21. Significant cardiovascular disease, such as New York Heart Association cardiac disease (Class II or greater), myocardial infarction within 3 months prior to randomization, unstable arrhythmias, or unstable angina (Patients with known coronary artery disease, congestive heart failure not meeting the above criteria, or left ventricular ejection fraction \\<50% must be on a stable medical regimen that is optimized in the opinion of the treating physician, in consultation with a cardiologist if appropriate).\n22. Major surgical procedure other than for diagnosis within 28 days prior to randomization or anticipation of need for a major surgical procedure during the course of the study\n23. Prior allogeneic bone marrow transplantation or solid organ transplant\n24. Any other diseases, metabolic dysfunction, physical examination finding, or clinical laboratory finding giving reasonable suspicion of a disease or condition that contraindicates the use of an investigational drug or that may affect the interpretation of the results or render the patient at high risk for treatment complications\n25. Previous anti-cancer therapy for ES-SCLC\n26. Treatment with any other investigational agent or participation in another clinical study with therapeutic intent within 28 days prior to enrollment\n27. Administration of a live, attenuated vaccine within 4 weeks before randomization or anticipation that such a live attenuated vaccine will be required during the study\n\n    * Influenza vaccination should be given during influenza season only (approximately October through May in the Northern Hemisphere and approximately April through September in the Southern Hemisphere).\n    * Patients must agree not to receive live, attenuated influenza vaccine (e.g.,FluMist®) within 28 days prior to randomization, during treatment or within 90 days following the last dose of atezolizumab/placebo.\n28. Prior treatment with immune checkpoint blockade therapies, anti-PD-1, and anti-PD-L1therapeutic antibodies\n29. Treatment with systemic immunosuppressive medications (including, but not limited to prednisone, cyclophosphamide, azathioprine, methotrexate, thalidomide, and anti-tumor necrosis factor (anti-TNF) agents) within 2 weeks prior to randomization\n\n    * Patients who have received acute, low-dose, systemic immunosuppressant medications (e.g., a one-time dose of dexamethasone for nausea) may be enrolled in the study after discussion with and approval by the Principal Investigator\n    * The use of inhaled corticosteroids for chronic obstructive pulmonary disease, mineralocorticoids (e.g., fludrocortisone) for patients with orthostatic hypotension, and low-dose supplemental corticosteroids for adrenocortical insufficiency are allowed.\n30. History of allergic reactions to carboplatin or etoposide",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Liver Directed RT + Chemo-immunotherapy for ES-SCLC",
+      "nctId": "NCT04923776",
+      "officialTitle": "A Phase II Trial of Atezolizumab + Carboplatin + Etoposide With Liver-Directed Radiotherapy (RT) in Extensive Stage Small Cell Lung Cancer (ES-SCLC) Patients With Liver Metastases",
+      "orgStudyIdInfo": {
+        "id": "AAAT0174"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Columbia University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Progression free survival rate at 6 months will be measured to assess the efficacy of liver-directed SBRT when added to standard of care atezolizumab + chemotherapy. 6-month PFS rate will be defined as the proportion of patients that are progression free and alive at 6 months from the start of treatment.",
+          "measure": "Progression Free Survival (PFS) Rate",
+          "timeFrame": "Up to 6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Overall survival (OS) will be defined as the time from treatment start to date of death or last follow up. Patients lost to follow-up at the cut-off date will be censored in the analysis.",
+          "measure": "Overall Survival Rate",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "description": "Disease control rate (DCR) will be defined as the proportion of patients who have a partial (PR) or complete response (CR) or stable disease (SD) after beginning study treatment. Only patients who have received at least one cycle of therapy and have had their disease re-evaluated will be considered evaluable for response.",
+          "measure": "Disease Control Rate (DCR)",
+          "timeFrame": "Up to 2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "isUsExport": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Brian Henick, MD"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Columbia University",
+        "type": "SPONSOR_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2023-12-23",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-12-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-12-11",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2023-09-13",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2024-12-30",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2024-10-31",
+      "resultsFirstSubmitQcDate": "2024-12-11",
+      "startDateStruct": {
+        "date": "2021-09-20",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-12",
+      "studyFirstPostDateStruct": {
+        "date": "2021-06-11",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-06-07",
+      "studyFirstSubmitQcDate": "2021-06-07",
+      "whyStopped": "Poor enrollment"
+    }
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients enrolled during the maintenance phase of chemoimmunotherapy treatment (standard of care) according to the IMPOWER 133 scheme which is divided as follows: 1) initial chemo-immunotherapy phase with IV treatment cycles with carboplatin AUC 5 day 1 and etoposide 100 mg/m2 days 1-3 q21 followed by a maintenance phase with immunotherapy (Atezolizumab day 1 1200 mg i.v. g1 of each cycle) until progression-toxicity.\n\nIn association with immunotherapy, all patients will undergo treatment radiotherapy with 45 Gy in 15 fractions of 3 Gy administered 5 days a week on residual disease documented on CT-PET, dose 32.5Gy (2.16Gy for 15 fractions) on lymph node sites in response complete, equivalent to (EQD2 alpha beta 10) at 30 Gy in 3 fractions.",
+          "interventionNames": [
+            "Radiation: Thoracic radiotherapy",
+            "Drug: Atezolizumab 1200 mg e.v. q21"
+          ],
+          "label": "Thoracic radiotherapy-immunotherapy association in maintenance phase with atezolizumab",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Thoracic radiotherapy-immunotherapy association in maintenance phase with atezolizumab"
+          ],
+          "description": "Thoracic radiotherapy using 4D technique by irradiating the initial sites of disease (primary tumor and involved hilo-mediastinal lymph nodes). The treatments must be provided with the modulated intensity technique (IMRT or VMAT), treatments with conformal technique (3DCRT) are not permitted, where necessary, the Simultaneous Integrated Boost (SIB) technique can be used.",
+          "name": "Thoracic radiotherapy",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "Thoracic radiotherapy-immunotherapy association in maintenance phase with atezolizumab"
+          ],
+          "description": "Radiotherapy treatment associated with Atezolizumab 1200 mg i.v. q21 administered according to clinical practice",
+          "name": "Atezolizumab 1200 mg e.v. q21",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Rome",
+          "country": "Italy",
+          "facility": "\"Regina Elena\" National Cancer Institute",
+          "geoPoint": {
+            "lat": 41.89193,
+            "lon": 12.51133
+          },
+          "state": "Rome",
+          "status": "RECRUITING",
+          "zip": "00144"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Investigate the role of consolidative radiotherapy treatment at the thoraco-mediastinal level in the patient suffering from lung microcytoma - extensive disease and treated with chemo-immunotherapy with atezolizumab, in association with maintenance therapy with atezolizumab.",
+      "detailedDescription": "Prospective phase II study on patients affected by extensive-stage small cell lung cancer. The traditional treatment of lung microcytoma-extensive disease consists in platinum and etoposide-based chemotherapy. Radiotherapy of consolidation at the thoracic mediastinal level after chemotherapy may have an impact on survival and can be offered to patients in response to chemotherapy. Studies have recently shown that the addition of immunotherapy with atezolizumab to traditional chemotherapy improves survival compared to placebo. However, the use of consolidation radiotherapy was not permitted in the study thoracic level. Therefore the objective is to evaluate the efficacy and tolerance of the thoracic radiotherapy-immunotherapy association in the maintenance phase with atezolizumab of the treatment of lung microcytoma - extensive disease treated with chemo-immunotherapy."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "interventionModelDescription": "pharmacological interventional",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 37,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histological diagnosis of lung microcytoma;\n* Age ≥18 years;\n* Performance status according to ECOG 0-2;\n* Extended disease at the time of first line oncological treatment;\n* Initial staging and restaging after chemo-immunotherapy with CT, CT-PET FDG and brain MRI;\n* In at least partial response (defined according to the Recist criteria \\[18\\]) after treatment chemoimmunotherapy according to the Impower 133 scheme;\n* Haematological, respiratory toxicity ≤ G1, other toxicities ≤ G2 at the time of treatment radiotherapy;\n* Pulmonary function tests at the time of radiotherapy treatment compatible with irradiation: FEV≥1.2 l or \\>40%, DLCO≥50%;\n* Written informed consent.\n\nExclusion Criteria:\n\n* Previous radiotherapy treatment at the thoraco-mediastinal level;\n* In disease progression after chemo-immunotherapy treatment.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Association of Thoraco-mediastinal Radiotherapy With Maintenance Immunotherapy Treatment With Atezolizumab",
+      "nctId": "NCT06771518",
+      "officialTitle": "Lung Microcytoma Extensive Disease: Prospective Study of Association of Thoraco-mediastinal Radiotherapy With Maintenance Immunotherapy Treatment With Atezolizumab",
+      "orgStudyIdInfo": {
+        "id": "RS1620/21"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Regina Elena Cancer Institute"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "The local recurrence rate of the disease at one year will be evaluated, with the aim of considering a % greater than 49.9% as unacceptable, assuming that with the experimental treatment object of this study a % of local recurrences of 30% can be achieved. We will therefore test the hypothesis of a local recurrence rate \\>50% vs the hypothesis of a local control \\<30%. Assuming a power of 80% and a one-sided significance level of 5%, it will be necessary to enroll 37 patients; if 13 or fewer local recurrences are observed, the study will be considered positive.",
+          "measure": "Evaluate the efficacy of the association between radiotherapy and immunotherapy",
+          "timeFrame": "60 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The treatment will be considered feasible and non-toxic if severe toxicity values are found ≥ G3 similar or not higher than previous studies that used thoraco-mediastinal radiotherapy for consolidation after chemotherapy in the setting of small cell lung cancer - Extensive disease.\n\nIn the present study, considering the use of modern radiotherapy techniques (IMRT or VMAT), the association of immunotherapy with thoracic radiotherapy in the maintenance phase will be considered feasible if an overall toxicity rate ≥ G3 \\< 20%, a respiratory toxicity grade ≥ G2 \\<10%, a respiratory toxicity grade ≥ G3 \\<5% is found. Toxicity will be evaluated according to the CTCAE V5.0 scale.",
+          "measure": "Measuring the tolerability",
+          "timeFrame": "60 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "isUsExport": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Regina Elena Cancer Institute"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2026-12-15",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-06-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-06-04",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2026-12-15",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2021-12-15",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-06",
+      "studyFirstPostDateStruct": {
+        "date": "2025-01-13",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-02-23",
+      "studyFirstSubmitQcDate": "2025-01-10"
+    }
+  }
+}

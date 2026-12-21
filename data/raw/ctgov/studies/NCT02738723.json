@@ -1,0 +1,260 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "SBRT plus EP",
+          "interventionNames": [
+            "Radiation: SBRT",
+            "Drug: EP"
+          ],
+          "label": "GROUP 1",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "IMRT plus EP",
+          "interventionNames": [
+            "Radiation: IMRT",
+            "Drug: EP"
+          ],
+          "label": "GROUP 2",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "GROUP 1"
+          ],
+          "description": "40 Gy for each patient. Patients receiving once-daily therapy ,4 Gy daily in 10 treatments over a period of two weeks.",
+          "name": "SBRT",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "GROUP 2"
+          ],
+          "description": "45 Gy for each patient，Accelerated twice-daily thoracic radiotherapy involved the administration of 1.5 Gy in 30 treatments over a period of three weeks.",
+          "name": "IMRT",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "GROUP 1",
+            "GROUP 2"
+          ],
+          "description": "Etoposide 75mg/m2/iv over 90min through day 1 to day 4 and cisplatin 25mg/m2/iv over 30min through day 1 to day 3, repeat Q 3weeks. Continuous administration to six cycles or to disease progression, unacceptable toxicity or patients' refusal.",
+          "name": "EP",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Limited-stage small cell lung cancer",
+        "Stereotactic body radiation therapy",
+        "Intensity modulated radiation therapy",
+        "Radiation",
+        "Chemotherapy"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Chongqing",
+          "country": "China",
+          "facility": "Daping Hospital, Third Military Medical University",
+          "geoPoint": {
+            "lat": 29.56026,
+            "lon": 106.55771
+          },
+          "state": "Chongqing Municipality",
+          "status": "RECRUITING",
+          "zip": "400042"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "As stereotactic radiotherapy (SBRT) has been widely used in clinical practice at present, the aim of this study is to evaluate the efficacy and safety of stereotactic body radiation therapy compared with intensity modulated radiation therapy (IMRT) concurrently with EP regimen(cisplatin plus etoposide) in treating patients with limited-stage small cell lung cancer"
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 50,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologic or cytologic diagnosis of SCLC\n* limited-stage disease is defined as disease confined to the ipsilateral hemithorax, which can be safely encompassed within a radiation field\n* No prior chemotherapy, or radiotherapy\n* Performance status of 0, 1, 2 on the ECOG criteria.\n* At least one unidimensional measurable lesion meeting Response Evaluation Criteria in Solid Tumors (RECIST. 2000).\n* Adequate hematologic (neutrophil count \\>= 1,500/uL, platelets \\>= 100,000/uL), hepatic (transaminase =\\< upper normal limit(UNL)x2.5, bilirubin level =\\< UNLx1.5), and renal (creatinine =\\< UNL) function\n* If female: childbearing potential either terminated by surgery, radiation, or menopause, or attenuated by use of an approved contraceptive method (intrauterine device \\[IUD\\], birth control pills, or barrier device) during and for 3 months after trial. If male, use of an approved contraceptive method during the study and 3 months afterwards. Females with childbearing potential must have a urine negative HCG test within 7 days prior to the study enrollment.\n\nExclusion Criteria:\n\n* Non small cell lung cancer and carcinoid\n* Supraclavicular lymphadenopathy\n* Inability to comply with protocol or study procedures.\n* Moderate and severe ventilation dysfunction\n* Medically uncontrolled serious heart, lung, neurological, psychological, metabolic disease\n* Second primary malignancy that is clinically detectable at the time of consideration for study enrollment.\n* Pregnant or breast-feeding.\n* Enrollment in other study within 30 days",
+      "healthyVolunteers": false,
+      "maximumAge": "70 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "SBRT Compared With IMRT Concurrently With Chemotherapy in Treating Patients With LS-SCLC",
+      "nctId": "NCT02738723",
+      "officialTitle": "Stereotactic Body Radiation Therapy Compared With Intensity Modulated Radiation Therapy Concurrently With Chemotherapy in Treating Patients With Limited-Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "STIM"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Third Military Medical University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "progression-free survival",
+          "timeFrame": "From date of randomization until the date of first documented progression or date of death from any cause, whichever came first，assessed up to 3 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Overall survival",
+          "timeFrame": "From date of randomization until last survival confirm date or date of death from any cause, whichever came first, assessed up to 3 years"
+        },
+        {
+          "description": "Number of participants with treatment-related adverse events as assessed by CTCAE v4.0",
+          "measure": "Incidence of Treatment-Emergent Adverse Events [Safety and Tolerability]",
+          "timeFrame": "the first date of treatment to 3 months after the last dose of study drug"
+        },
+        {
+          "measure": "Tumor response rate",
+          "timeFrame": "the ratio between the number of responders and number of patients assessable for tumor response，assessed up to 1 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Li C, Xiong Y, Zhou Z, Peng Y, Huang H, Xu M, Kang H, Peng B, Wang D, Yang X. Stereotactic body radiotherapy with concurrent chemotherapy extends survival of patients with limited stage small cell lung cancer: a single-center prospective phase II study. Med Oncol. 2014 Dec;31(12):369. doi: 10.1007/s12032-014-0369-x. Epub 2014 Nov 22.",
+          "pmid": "25416052",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Turrisi AT 3rd, Kim K, Blum R, Sause WT, Livingston RB, Komaki R, Wagner H, Aisner S, Johnson DH. Twice-daily compared with once-daily thoracic radiotherapy in limited small-cell lung cancer treated concurrently with cisplatin and etoposide. N Engl J Med. 1999 Jan 28;340(4):265-71. doi: 10.1056/NEJM199901283400403.",
+          "pmid": "9920950",
+          "type": "BACKGROUND"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Third Military Medical University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Third Military Medical University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2020-01",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2016-04-14",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-04-10",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2019-01",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2016-01"
+      },
+      "statusVerifiedDate": "2016-04",
+      "studyFirstPostDateStruct": {
+        "date": "2016-04-14",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2016-03-25",
+      "studyFirstSubmitQcDate": "2016-04-10"
+    }
+  }
+}

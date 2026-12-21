@@ -1,0 +1,1317 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D018288",
+          "term": "Carcinoma, Small Cell"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        },
+        {
+          "id": "C098534",
+          "term": "EC regimen"
+        },
+        {
+          "id": "C568606",
+          "term": "PM 01183"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "BL-M14D1: Administered on days 1 of every 21 days Atezolizumab: Administered dose on days 1 of every 21 days",
+          "interventionNames": [
+            "Drug: BL-M14D1 and Atezolizumab"
+          ],
+          "label": "Arm A",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "BL-M14D1: Administered on days 1 of every 21 days Atezolizumab: Administered dose on days 1 of every 21 days",
+          "interventionNames": [
+            "Drug: BL-M14D1 and Atezolizumab"
+          ],
+          "label": "Arm B",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Medications used in the Control Arm should be administered per local label or institutional guidelines.\n\nInduction therapy (4 cycles):\n\nCarboplatin (AUC of 5 mg/mL\\*min IV) on Day 1 of each 21-day cycle Etoposide (100 mg/m2 IV) on Days 1 through 3 of each 21-day cycle Atezolizumab (1200 mg) IV on Day 1 of each 21-day cycle\n\nMaintenance therapy (continues until discontinuation criteria are met):\n\nAtezolizumab (1200 mg) IV on Day 1 of each 21-day cycle Lurbinectedin (3.2 mg/m2) IV on Day 1 of each 21-day cycle (to be added only if approved in region and as per PI discretion)",
+          "interventionNames": [
+            "Drug: Carboplatin+ Etoposide + Atezolizumab followed by Atezolizumab and Lurbinectedin"
+          ],
+          "label": "Arm C",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm A",
+            "Arm B"
+          ],
+          "description": "BL-M14D1 administered in combination with atezolizumab. BL-M14D1 will be given intravenously at the protocol-specified dose and schedule. Atezolizumab will be administered intravenously according to the approved dosing regimen.",
+          "name": "BL-M14D1 and Atezolizumab",
+          "otherNames": [
+            "BL-M14D1",
+            "Atezolizumab"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm C"
+          ],
+          "description": "Carboplatin and etoposide will be administered intravenously in combination with atezolizumab for induction therapy, followed by maintenance treatment with atezolizumab with or without lurbinectedin per protocol.",
+          "name": "Carboplatin+ Etoposide + Atezolizumab followed by Atezolizumab and Lurbinectedin",
+          "otherNames": [
+            "Etoposide",
+            "Atezolizumab",
+            "Lurbinectedin",
+            "Carboplatin"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer Extensive Stage",
+        "Small-cell Lung Cancer",
+        "Small Cell Carcinoma",
+        "Sclc",
+        "SCLC,Extensive Stage",
+        "Lung Cancer",
+        "Lung Cancer Metastatic",
+        "Lung Cancer Stage IV"
+      ],
+      "keywords": [
+        "DLL3",
+        "First Line"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Springdale",
+          "country": "United States",
+          "facility": "Highlands Oncology Group",
+          "geoPoint": {
+            "lat": 36.18674,
+            "lon": -94.12881
+          },
+          "state": "Arkansas",
+          "status": "RECRUITING",
+          "zip": "72762"
+        },
+        {
+          "city": "Glendale",
+          "country": "United States",
+          "facility": "OPN Healthcare",
+          "geoPoint": {
+            "lat": 34.14251,
+            "lon": -118.25508
+          },
+          "state": "California",
+          "status": "RECRUITING",
+          "zip": "91203"
+        },
+        {
+          "city": "Long Beach",
+          "country": "United States",
+          "facility": "MemorialCare Todd Cancer Institute",
+          "geoPoint": {
+            "lat": 33.76696,
+            "lon": -118.18923
+          },
+          "state": "California",
+          "status": "RECRUITING",
+          "zip": "90806"
+        },
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "Valkyrie Clinical Trials",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "status": "RECRUITING",
+          "zip": "90067"
+        },
+        {
+          "city": "Miami",
+          "country": "United States",
+          "facility": "Total Health and Research Center",
+          "geoPoint": {
+            "lat": 25.77427,
+            "lon": -80.19366
+          },
+          "state": "Florida",
+          "status": "RECRUITING",
+          "zip": "33176"
+        },
+        {
+          "city": "East Brunswick",
+          "country": "United States",
+          "facility": "Astera Cancer Care",
+          "geoPoint": {
+            "lat": 40.42788,
+            "lon": -74.41598
+          },
+          "state": "New Jersey",
+          "status": "RECRUITING",
+          "zip": "08816"
+        },
+        {
+          "city": "Fairfax",
+          "country": "United States",
+          "facility": "Virginia Cancer Specialists",
+          "geoPoint": {
+            "lat": 38.84622,
+            "lon": -77.30637
+          },
+          "state": "Virginia",
+          "status": "RECRUITING",
+          "zip": "22031"
+        },
+        {
+          "city": "Garran",
+          "country": "Australia",
+          "facility": "Canberra Hospital",
+          "geoPoint": {
+            "lat": -35.34206,
+            "lon": 149.10846
+          },
+          "state": "Australian Capital Territory",
+          "status": "NOT_YET_RECRUITING",
+          "zip": "2605"
+        },
+        {
+          "city": "Southport",
+          "country": "Australia",
+          "facility": "Tasman Oncology",
+          "geoPoint": {
+            "lat": -27.96724,
+            "lon": 153.39796
+          },
+          "state": "Queensland",
+          "status": "NOT_YET_RECRUITING",
+          "zip": "4215"
+        },
+        {
+          "city": "Bedford Park",
+          "country": "Australia",
+          "facility": "Flinders Medical Centre",
+          "geoPoint": {
+            "lat": -35.02204,
+            "lon": 138.56815
+          },
+          "state": "South Australia",
+          "status": "NOT_YET_RECRUITING",
+          "zip": "5042"
+        },
+        {
+          "city": "Nedlands",
+          "country": "Australia",
+          "facility": "One Clinical Research",
+          "geoPoint": {
+            "lat": -31.98184,
+            "lon": 115.8073
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "6009"
+        },
+        {
+          "city": "Gabrovo",
+          "country": "Bulgaria",
+          "facility": "MHAT Dr. Tota Venkova",
+          "geoPoint": {
+            "lat": 42.87419,
+            "lon": 25.31823
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "5300"
+        },
+        {
+          "city": "Pleven",
+          "country": "Bulgaria",
+          "facility": "MHAT Heart and Brain",
+          "geoPoint": {
+            "lat": 43.41791,
+            "lon": 24.61666
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "5800"
+        },
+        {
+          "city": "Plovdiv",
+          "country": "Bulgaria",
+          "facility": "Medical Centre FutureMeds",
+          "geoPoint": {
+            "lat": 42.15387,
+            "lon": 24.75001
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "1431"
+        },
+        {
+          "city": "Plovdiv",
+          "country": "Bulgaria",
+          "facility": "Complex Oncology Center",
+          "geoPoint": {
+            "lat": 42.15387,
+            "lon": 24.75001
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "4000"
+        },
+        {
+          "city": "Plovdiv",
+          "country": "Bulgaria",
+          "facility": "MHAT Pulmed",
+          "geoPoint": {
+            "lat": 42.15387,
+            "lon": 24.75001
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "4002"
+        },
+        {
+          "city": "Sofia",
+          "country": "Bulgaria",
+          "facility": "UMHAT Sveti Ivan Rilski",
+          "geoPoint": {
+            "lat": 42.69751,
+            "lon": 23.32415
+          },
+          "status": "SUSPENDED",
+          "zip": "1431"
+        },
+        {
+          "city": "Sofia",
+          "country": "Bulgaria",
+          "facility": "MHAT Serdikamed",
+          "geoPoint": {
+            "lat": 42.69751,
+            "lon": 23.32415
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "1632"
+        },
+        {
+          "city": "Calgary",
+          "country": "Canada",
+          "facility": "Arthur Child Cancer Centre",
+          "geoPoint": {
+            "lat": 51.05011,
+            "lon": -114.08529
+          },
+          "state": "Alberta",
+          "status": "NOT_YET_RECRUITING",
+          "zip": "T2N 5G2"
+        },
+        {
+          "city": "Greenfield Park",
+          "country": "Canada",
+          "facility": "University of Sherbrooke",
+          "geoPoint": {
+            "lat": 45.48649,
+            "lon": -73.46223
+          },
+          "state": "Quebec",
+          "status": "NOT_YET_RECRUITING",
+          "zip": "J4V 2H1"
+        },
+        {
+          "city": "České Budějovice",
+          "country": "Czechia",
+          "facility": "Nemocnice České Budějovice, a.s.",
+          "geoPoint": {
+            "lat": 48.97447,
+            "lon": 14.47434
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "370 01"
+        },
+        {
+          "city": "Ostrava",
+          "country": "Czechia",
+          "facility": "Nemocnice Agel Vítkovice",
+          "geoPoint": {
+            "lat": 49.83465,
+            "lon": 18.28204
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "703 00"
+        },
+        {
+          "city": "Ostrava-Poruba",
+          "country": "Czechia",
+          "facility": "Fakultní nemocnice Ostrava (FN Ostrava)",
+          "status": "NOT_YET_RECRUITING",
+          "zip": "708 52"
+        },
+        {
+          "city": "Prague",
+          "country": "Czechia",
+          "facility": "General University Hospital in Prague",
+          "geoPoint": {
+            "lat": 50.08804,
+            "lon": 14.42076
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "128 08"
+        },
+        {
+          "city": "Créteil",
+          "country": "France",
+          "facility": "Organization Centre Hospitalier Intercommunal de Creteil (CHIC) - Centre de Recherche Clinique (CRC) (Clinical Research Center)",
+          "geoPoint": {
+            "lat": 48.79266,
+            "lon": 2.46569
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "94010"
+        },
+        {
+          "city": "Lyon",
+          "country": "France",
+          "facility": "CLB - Centre Léon Bérard",
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "69008"
+        },
+        {
+          "city": "Marseille",
+          "country": "France",
+          "facility": "IPC - lnstitut Paoli-Calmettes",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "13273"
+        },
+        {
+          "city": "Paris",
+          "country": "France",
+          "facility": "Universite Pierre et Marie Curie (UPMC) - Center de Recherche des Cordeliers (CRC)",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "75005"
+        },
+        {
+          "city": "Saint-Herblain",
+          "country": "France",
+          "facility": "ICO - L'Institut de Cancérologie de L'Ouest",
+          "geoPoint": {
+            "lat": 47.21154,
+            "lon": -1.651
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "44805"
+        },
+        {
+          "city": "Villejuif",
+          "country": "France",
+          "facility": "Gustave Roussy",
+          "geoPoint": {
+            "lat": 48.7939,
+            "lon": 2.35992
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "94805"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "LTD High Technology Hospital Medcenter",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "status": "RECRUITING",
+          "zip": "0114"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "Ltd New Hospitals",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "status": "RECRUITING",
+          "zip": "0114"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "Pineo Medical Ecosystem LtD",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "status": "RECRUITING",
+          "zip": "0114"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "LLC Todua Clinic",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "status": "RECRUITING",
+          "zip": "0119"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "The First Medical Clinic LLC",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "status": "RECRUITING",
+          "zip": "0180"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "Caucasus Medical Centre",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "status": "RECRUITING",
+          "zip": "0186"
+        },
+        {
+          "city": "Cologne",
+          "country": "Germany",
+          "facility": "Lungenklinik/Lungenkrebszentrum Köln-Merheim",
+          "geoPoint": {
+            "lat": 50.93333,
+            "lon": 6.95
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "51109"
+        },
+        {
+          "city": "Essen",
+          "country": "Germany",
+          "facility": "KEM | Evangelische Kliniken Essen Mitte gGmbH",
+          "geoPoint": {
+            "lat": 51.45657,
+            "lon": 7.01228
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "45136"
+        },
+        {
+          "city": "Halle",
+          "country": "Germany",
+          "facility": "Krankenhaus Martha-Maria Halle-Dölau",
+          "geoPoint": {
+            "lat": 51.48158,
+            "lon": 11.97947
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "06120"
+        },
+        {
+          "city": "Athens",
+          "country": "Greece",
+          "facility": "Henry Dunant Hospital Center",
+          "geoPoint": {
+            "lat": 37.98376,
+            "lon": 23.72784
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "11526"
+        },
+        {
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "facility": "Theageneio Anticancer Hospital",
+          "geoPoint": {
+            "lat": 40.64072,
+            "lon": 22.93493
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "54639"
+        },
+        {
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "facility": "St Luke's Hospital",
+          "geoPoint": {
+            "lat": 40.64072,
+            "lon": 22.93493
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "55236"
+        },
+        {
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "facility": "European Interbalkan Medical Center",
+          "geoPoint": {
+            "lat": 40.64072,
+            "lon": 22.93493
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "57001"
+        },
+        {
+          "city": "Budapest",
+          "country": "Hungary",
+          "facility": "Semmelweis University Department of Pulmonology",
+          "geoPoint": {
+            "lat": 47.49835,
+            "lon": 19.04045
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "1083"
+        },
+        {
+          "city": "Gyöngyös",
+          "country": "Hungary",
+          "facility": "Mátrai Gyógyintézet",
+          "geoPoint": {
+            "lat": 47.78257,
+            "lon": 19.928
+          },
+          "status": "SUSPENDED",
+          "zip": "7151"
+        },
+        {
+          "city": "Kecskemét",
+          "country": "Hungary",
+          "facility": "Bács-Kiskun Vármegyei Oktatókórház, Oncoradiology Center",
+          "geoPoint": {
+            "lat": 46.90618,
+            "lon": 19.69128
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "6000"
+        },
+        {
+          "city": "Törökbálint",
+          "country": "Hungary",
+          "facility": "Református Pulmonológiai Intézet",
+          "geoPoint": {
+            "lat": 47.42931,
+            "lon": 18.91356
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "2045"
+        },
+        {
+          "city": "Bangalore",
+          "country": "India",
+          "facility": "Fortis Hospital Bangalore",
+          "geoPoint": {
+            "lat": 12.97194,
+            "lon": 77.59369
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "560076"
+        },
+        {
+          "city": "Erode",
+          "country": "India",
+          "facility": "Erode Cancer Center",
+          "geoPoint": {
+            "lat": 11.3428,
+            "lon": 77.72741
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "638012"
+        },
+        {
+          "city": "Faridabad",
+          "country": "India",
+          "facility": "Sarvodaya Hospital and Research Institute",
+          "geoPoint": {
+            "lat": 28.41124,
+            "lon": 77.31316
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "121006"
+        },
+        {
+          "city": "Kannur",
+          "country": "India",
+          "facility": "Malabar Cancer Centre",
+          "geoPoint": {
+            "lat": 11.86752,
+            "lon": 75.35763
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "670103"
+        },
+        {
+          "city": "Kolkata",
+          "country": "India",
+          "facility": "IPGMER and SSKM Hospital",
+          "geoPoint": {
+            "lat": 22.56263,
+            "lon": 88.36304
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "700020"
+        },
+        {
+          "city": "Pune",
+          "country": "India",
+          "facility": "Vendant Multispeciality Hospital",
+          "geoPoint": {
+            "lat": 18.51957,
+            "lon": 73.85535
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "411019"
+        },
+        {
+          "city": "Pune",
+          "country": "India",
+          "facility": "Noble Hospital Private Limited",
+          "geoPoint": {
+            "lat": 18.51957,
+            "lon": 73.85535
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "411040"
+        },
+        {
+          "city": "Surat",
+          "country": "India",
+          "facility": "Nirmal Hospital Private Limited",
+          "geoPoint": {
+            "lat": 21.19594,
+            "lon": 72.83023
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "395002"
+        },
+        {
+          "city": "Vidyānagar",
+          "country": "India",
+          "facility": "Karnataka Medical College and Research Institute",
+          "geoPoint": {
+            "lat": 27.60778,
+            "lon": 78.03341
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "580021"
+        },
+        {
+          "city": "Aviano",
+          "country": "Italy",
+          "facility": "Centro di Riferimento Oncologico",
+          "geoPoint": {
+            "lat": 46.07056,
+            "lon": 12.59472
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "33081"
+        },
+        {
+          "city": "Palermo",
+          "country": "Italy",
+          "facility": "Policlinico Paolo Giaccone University Hospital",
+          "geoPoint": {
+            "lat": 38.1166,
+            "lon": 13.3636
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "90127"
+        },
+        {
+          "city": "Roma",
+          "country": "Italy",
+          "facility": "Regina Elena Institute for Cancer Research",
+          "geoPoint": {
+            "lat": 44.99364,
+            "lon": 11.10642
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "00144"
+        },
+        {
+          "city": "Roma",
+          "country": "Italy",
+          "facility": "Fondazione Policlinico Universitario A. Gemelli IRCCS",
+          "geoPoint": {
+            "lat": 44.99364,
+            "lon": 11.10642
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "00168"
+        },
+        {
+          "city": "Siena",
+          "country": "Italy",
+          "facility": "AOUS Le Scotte, UOC Immunoterapia Oncologica",
+          "geoPoint": {
+            "lat": 43.31822,
+            "lon": 11.33064
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "53100"
+        },
+        {
+          "city": "Bialystok",
+          "country": "Poland",
+          "facility": "Uniwersytecki Szpital Kliniczny w Bialymstoku, II Klinika Chorob Pluc, Raka Pluca i Chorob Wewnetrznych",
+          "geoPoint": {
+            "lat": 53.13333,
+            "lon": 23.16433
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "15-540"
+        },
+        {
+          "city": "Gdynia",
+          "country": "Poland",
+          "facility": "Szpitale Pomorskie Spolka z ograniczona odpowiedzialnoscia, Oddzial Onkologii i Radioterapii - Dzial Onkologii Klinicznej",
+          "geoPoint": {
+            "lat": 54.51889,
+            "lon": 18.53188
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "81-519"
+        },
+        {
+          "city": "Katowice",
+          "country": "Poland",
+          "facility": "Oddzial Onkologii Klinicznej",
+          "geoPoint": {
+            "lat": 50.2597,
+            "lon": 19.02173
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "40-514"
+        },
+        {
+          "city": "Lodz",
+          "country": "Poland",
+          "facility": "Instytut \"Centrum Zdrowia Matki Polki\", Klinika Onkologii",
+          "geoPoint": {
+            "lat": 51.77058,
+            "lon": 19.47395
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "93-338"
+        },
+        {
+          "city": "Prabuty",
+          "country": "Poland",
+          "facility": "Szpital Specjalistyczny w Prabutach Spolka z ograniczona odpowiedzialnoscia, Oddzial pulmonologii",
+          "geoPoint": {
+            "lat": 53.755,
+            "lon": 19.20547
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "82-550"
+        },
+        {
+          "city": "Belgrade",
+          "country": "Serbia",
+          "facility": "University Clinical Centre of Serbia, Clinic for pulmonology",
+          "geoPoint": {
+            "lat": 44.80401,
+            "lon": 20.46513
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "11000"
+        },
+        {
+          "city": "Belgrade",
+          "country": "Serbia",
+          "facility": "University Hospital Medical Center Bezanijska Kosa",
+          "geoPoint": {
+            "lat": 44.80401,
+            "lon": 20.46513
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "11000"
+        },
+        {
+          "city": "Kragujevac",
+          "country": "Serbia",
+          "facility": "University Clinical Center Kragujevac",
+          "geoPoint": {
+            "lat": 44.01667,
+            "lon": 20.91667
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "34000"
+        },
+        {
+          "city": "Novi Sad",
+          "country": "Serbia",
+          "facility": "Institute for pulmonary diseases of Vojvodina",
+          "geoPoint": {
+            "lat": 45.25167,
+            "lon": 19.83694
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "21208"
+        },
+        {
+          "city": "Goyang-si",
+          "country": "South Korea",
+          "facility": "National Cancer Center",
+          "geoPoint": {
+            "lat": 37.65639,
+            "lon": 126.835
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "10408"
+        },
+        {
+          "city": "Gyeonggi-do",
+          "country": "South Korea",
+          "facility": "Cha University Bundang Medical Center",
+          "geoPoint": {
+            "lat": 37.58944,
+            "lon": 126.76917
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "59"
+        },
+        {
+          "city": "Jeongnam",
+          "country": "South Korea",
+          "facility": "Chonnam National University Hwasun Hospital",
+          "geoPoint": {
+            "lat": 34.99377,
+            "lon": 126.95597
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "500"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Severance Hospital, Yonsei University Health System",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "06230"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Korea University Guro Hospital",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "08308"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "The Catholic University of Korea Seoul St. Mary's Hospital",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "222"
+        },
+        {
+          "city": "Suwon",
+          "country": "South Korea",
+          "facility": "St. Vincent's Hospital, The Catholic University in Korea",
+          "geoPoint": {
+            "lat": 37.27818,
+            "lon": 127.03164
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "16247"
+        },
+        {
+          "city": "A Coruña",
+          "country": "Spain",
+          "facility": "Complejo Hospitalario Universitario A Coruna (CHUAC) - Hospital Teresa Herrera",
+          "geoPoint": {
+            "lat": 43.37135,
+            "lon": -8.396
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "15006"
+        },
+        {
+          "city": "Badajoz",
+          "country": "Spain",
+          "facility": "Hospital Universitario de Badajoz",
+          "geoPoint": {
+            "lat": 38.87789,
+            "lon": -6.97061
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "06080"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Vall d'Hebron Institute of Oncology",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "08035"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital de la Santa Creu i Sant Pau",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "08041"
+        },
+        {
+          "city": "Las Palmas de Gran Canaria",
+          "country": "Spain",
+          "facility": "Hospital Universitario Insular de Gran Canaria",
+          "geoPoint": {
+            "lat": 28.10178,
+            "lon": -15.41573
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "35016"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Clinico San Carlos",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "28040"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Centro de Investigación Oncológica Clara Campal",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "28050"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The objective of the study is to evaluate the efficacy and safety of BL-M14D1 in combination with Atezolizumab compared to Standard-of-Care Therapy in adult participants with previously untreated extensive-stage small cell lung cancer (ES-SCLC).",
+      "detailedDescription": "This study is a Global Phase 3, open-label, multicenter study designed to evaluate the efficacy and safety of BL-M14D1 in combination with atezolizumab compared with standard-of-care therapy in adult participants with previously untreated extensive-stage small cell lung cancer (ES-SCLC). Standard-of-care therapy consists of carboplatin plus etoposide chemotherapy and atezolizumab, followed by maintenance treatment with atezolizumab with or without lurbinectedin."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "maskingDescription": "Blinded Independent Central Review (BICR)",
+          "whoMasked": [
+            "OUTCOMES_ASSESSOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 550,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically confirmed first-line (1L), extensive-stage (ES) small cell lung cancer (SCLC)\n* Must be eligible to receive a platinum-based chemotherapy regimen in combination with an anti-PD-L1 inhibitor.\n* At least one measurable lesion based on RECIST v1.1 per investigator assessment.\n* An Eastern Cooperative Oncology Group performance status (ECOG PS) of 0 to 1.\n* Adequate organ function\n\nExclusion Criteria:\n\n* Received any kind of platinum or etoposide treatment for limited stage (LS) SCLC within 6 months prior to enrollment.\n* Participants who have received prior topoisomerase inhibitor-based ADC therapy.\n* Participants with history of severe heart disease\n* Participants with active autoimmune diseases and inflammatory diseases,\n* Participants with other prior or concurrent malignancies except for basal cell carcinoma of the skin, squamous cell carcinoma of the skin and/or carcinoma in situ after adequate resection, or other malignancy treated with curative intent with a disease-free interval of at least 3 years\n* Other protocol-defined inclusion/exclusion criteria apply.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "BL-M14D1 Plus Atezolizumab vs Standard of Care in First-Line Extensive-Stage Small Cell Lung Cancer (BrenDeLL-Lung01)",
+      "nctId": "NCT07625644",
+      "officialTitle": "A Phase 3 Open-Label, Randomized Controlled Trial of BL-M14D1 and Atezolizumab vs. Standard-of-Care Therapy in Patients With First-Line Extensive-Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "BL-M14D1-LC-301"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "SystImmune Inc."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Progression-free survival (PFS) is defined as the time from randomization to the first documented disease progression, as assessed by blinded independent central review (BICR) according to RECIST v1.1, or death from any cause, whichever occurs first.",
+          "measure": "Progression-Free Survival (PFS) per Blinded Independent Central Review (BICR)",
+          "timeFrame": "Up to approximately 2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Overall survival (OS) is defined as the time from randomization to death from any cause.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "description": "Measuring the number of participants with serious adverse events (SAEs)",
+          "measure": "Participants with Serious Adverse Events (SAEs)",
+          "timeFrame": "Up to approximately 5 years"
+        },
+        {
+          "description": "Measuring the number of participants with Treatment-emergent adverse events (TEAEs) leading to discontinuation",
+          "measure": "Participants with treatment-emergent adverse events (TEAEs)",
+          "timeFrame": "Up to approximately 5 years"
+        },
+        {
+          "description": "Death",
+          "measure": "Evaluate the safety of BL-M14D1 in combination with atezolizumab",
+          "timeFrame": "Up to approximately 5 years"
+        },
+        {
+          "description": "Measure number of participants with abnormal laboratory results",
+          "measure": "Participants with abnormal lab results",
+          "timeFrame": "Up to approximately 5 years"
+        },
+        {
+          "description": "Participant Reported Outcome (PRO) using 2 European Organization for Research and Treatment of Cancer (EORTC) Quality of Life Questionnaires (QLQ)",
+          "measure": "To compare and quantify the impact of BL-M14D1 in combination with atezolizumab on participants' quality of life and functional status",
+          "timeFrame": "Up to 5 years"
+        },
+        {
+          "description": "To assess the clinical efficacy of BL-M14D1 as measured by ORR using RECIST criteria v 1.1 per BICR and investigator",
+          "measure": "Overall Response Rate (ORR)",
+          "timeFrame": "Up to 5 years"
+        },
+        {
+          "description": "To assess the clinical efficacy of BL-M14D1 as measured by DCR using RECIST criteria v 1.1 per BICR and investigator",
+          "measure": "Disease Control Rate (DCR)",
+          "timeFrame": "Up to 5 years"
+        },
+        {
+          "description": "To assess the clinical efficacy of BL-M14D1 as measured by DOR using RECIST criteria v 1.1 per BICR and investigator or death from any cause, whichever occur first",
+          "measure": "Duration Of Response (DOR)",
+          "timeFrame": "Up to 5 years"
+        },
+        {
+          "description": "To assess the clinical efficacy of BL-M14D1 as measured by TTR using RECIST criteria v 1.1 per BICR and investigator",
+          "measure": "Time To Response (TTR)",
+          "timeFrame": "Up to 5 years"
+        },
+        {
+          "description": "To assess the clinical efficacy of BL-M14D1 as measured by PFS using RECIST criteria v 1.1 by investigator or death from any cause, whichever occurs first",
+          "measure": "Progression Free Survival (PFS)",
+          "timeFrame": "Up to 5 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "SystImmune Inc."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2031-06",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-11",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2030-01",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-08-04",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-11",
+      "studyFirstPostDateStruct": {
+        "date": "2026-06-04",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-05-21",
+      "studyFirstSubmitQcDate": "2026-05-28"
+    }
+  }
+}

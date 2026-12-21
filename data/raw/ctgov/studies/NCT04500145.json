@@ -1,0 +1,237 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "patients received radiotherapy using IMRT or VMAT，60Gy is given to the field of tumor and metastatic lymph nodes and 50Gy given to CR lesion and high-risk area.concurrent or sequential with 4-6 circles of chemotherapy of EP.",
+          "interventionNames": [
+            "Radiation: SIB-IMRT"
+          ],
+          "label": "SIB-IMRT",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "patients received IMRT or VMAT，with the prescription of 60Gy/2Gy/30F to the planning tumor volume ，concurrent or sequential with EP chemotherapy",
+          "interventionNames": [
+            "Radiation: routine IMRT"
+          ],
+          "label": "routine",
+          "type": "OTHER"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "SIB-IMRT"
+          ],
+          "description": "60Gy given to the tumor area，50Gy to the CR lesion or high-risk field at the same time",
+          "name": "SIB-IMRT",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "routine"
+          ],
+          "description": "patients received IMRT or VMAT，with the prescription of 60Gy/2Gy/30F to the planning tumor volume ，concurrent or sequential with EP chemotherapy",
+          "name": "routine IMRT",
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer"
+      ],
+      "keywords": [
+        "Limited-stage small-cell lung cancer",
+        "radiotherapy",
+        "simultaneous integrated boost"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "Department of Radiation Oncology, Cancer Hospital, Chinese Academy of Medical Sciences",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "state": "Beijing Municipality",
+          "status": "RECRUITING",
+          "zip": "100021"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Thoracic radiotherapy concurrent with chemotherapy stands for the standard regime for limited staged small cell lung cancer. Involved node radiation（INF） replaced elective node irradiation（ENI） as the more popular since several trails compared the two regimes. simultaneous integrated boost IMRT becomes mature with advancing in IMRT and VMAT. The investigator hypothesis that SIB-IMRT can confine the dose for organs at risk to reduce the toxicities compared with routine IMRT in limited disease small-cell lung cancer.",
+      "detailedDescription": "All patients recruited divided into two arms：SIB-IMRT or routine IMRT，in the routine arm，the prescription dose was 60Gy/2Gy/30f，and in the SIB arm ，60Gy was given to the field of the tumor and metastatic lymph nodes，50Gy was given to CR lesion and high-risk prevention. The physical advantages of SIB-IMRT are to reduce the radiation dose of organs that are at risk in the lungs, esophagus, and heart ensuring the adequate dose for tumor area at the same time. The investigators are carrying out this trial to compare the efficacy, safety, side effects, and type of failure of the two radiotherapy techniques, which will provide a new choice and reliable basis for the future dose-segmentation study of limited-stage small-cell lung cancer."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 350,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 18-70 years old,KPS≥80\n* pathological small cell lung cancer\n* staged as limited disease SCLC（contralateral hilar invasion not included）\n* receive radiotherapy concurrent or sequential with chemotherapy，if induction chemotherapy，got PR or SD\n* no other tumors\n* No serious medical diseases and dysfunction of major organs\n* understand this study，able to complete the treatment，accept the following up and sign the informed consent\n* Contraception in women of childbearing age.\n\nExclusion Criteria:\n\n* other malignant tumor（historically or simultaneously）curable non-melanoma skin cancer and cervical carcinoma in situ not included\n* Uncontrolled heart disease or myocardial infarction within 6 months\n* History of mental illness\n* Pregnancy or Lactation\n* uncontrolled diabetes、hypertension",
+      "healthyVolunteers": true,
+      "maximumAge": "70 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Simultaneous Integrated Boost vs. Routine IMRT in Limited-stage Small-cell Lung Cancer",
+      "nctId": "NCT04500145",
+      "officialTitle": "A Randomized Phase III Study of Comparison Between Simultaneous Integrated Boost (SIB) Intensity-modulated Radiation Therapy (IMRT) Versus Routine IMRT/VMAT in LD-SCLC",
+      "orgStudyIdInfo": {
+        "id": "CH-L-072"
+      },
+      "organization": {
+        "class": "UNKNOWN",
+        "fullName": "ChineseAMS"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "the rate of patients survival from the treatment to death or progress",
+          "measure": "progress-free survival",
+          "timeFrame": "2 year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "rate of patients survival in 2 years",
+          "measure": "overall survival",
+          "timeFrame": "2 year"
+        },
+        {
+          "description": "recurrence rate of local field in 2 years",
+          "measure": "local control rate",
+          "timeFrame": "2 year"
+        },
+        {
+          "description": "the rate of radiation pneumatic、oesophagitis、haematological toxicity",
+          "measure": "side-effects",
+          "timeFrame": "3-6months after radiation"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Chinese Academy of Medical Sciences"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Chinese Academy of Medical Sciences",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2021-10-20",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-02-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-01-27",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2021-07-20",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2017-07-20",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2021-01",
+      "studyFirstPostDateStruct": {
+        "date": "2020-08-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-08-03",
+      "studyFirstSubmitQcDate": "2020-08-03"
+    }
+  }
+}

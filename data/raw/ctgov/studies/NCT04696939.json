@@ -1,0 +1,365 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Neoadjuvant therapy: Atezolizumab, 1200 milligrams(mg) on Day 1 of every 21-day cycle, 2 cycles; Carboplatin, 75 mg per square meter(mg/m\\^2) on Day 1 of every 21-day cycle, 2 cycles; Etoposide, 100 mg/m\\^2 on Day 1 of every 3-day cycle, 2 cycles.\n\nSurgery: patients will receive surgery.",
+          "interventionNames": [
+            "Drug: Atezolizumab",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Atezolizumab + Carboplatin +Etoposide +surgery",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Neoadjuvant therapy: Carboplatin, 75 mg/m\\^2 on Day 1 of every 21-day cycle, 2 cycles; Etoposide, 100 mg/m\\^2 on Day 1 of every 3-day cycle, 2 cycles.\n\nSurgery: patients will receive surgery.",
+          "interventionNames": [
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Carboplatin +Etoposide +surgery",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Atezolizumab + Carboplatin +Etoposide +surgery"
+          ],
+          "description": "Atezolizumab intravenous infusion was administered at a dose of 1200mg on Day 1 of each 21-day cycle.",
+          "name": "Atezolizumab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Atezolizumab + Carboplatin +Etoposide +surgery",
+            "Carboplatin +Etoposide +surgery"
+          ],
+          "description": "Carboplatin intravenous infusion was administered at a dose of 75mg/m\\^2 on Day 1 of each 21-day cycle.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Atezolizumab + Carboplatin +Etoposide +surgery",
+            "Carboplatin +Etoposide +surgery"
+          ],
+          "description": "Etoposide intravenous infusion was administered at a dose of 100 mg/m\\^2 on Day 1 of every 3-day cycle.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer",
+        "Neoadjuvant Therapy"
+      ],
+      "keywords": [
+        "Limited-Stage Small Cell Lung Cancer",
+        "Atezolizumab",
+        "Immunotherapy",
+        "Carboplatin",
+        "Etoposide"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai Pulmonary Hospital",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "state": "Shanghai Municipality",
+          "zip": "200433"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This Phase II study was designed to evaluate the safety and efficacy of Atezolizumab in combination with Chemotherapy compared with treatment with Chemotherapy alone in previously untreated Limited-Stage Small Cell Lung Cancer patients.",
+      "detailedDescription": "This Phase II study was designed to evaluate the safety and efficacy of Atezolizumab in combination with Chemotherapy (Carboplatin plus Etoposide) compared with treatment with Chemotherapy (Carboplatin plus Etoposide) alone in previously untreated Limited-Stage Small Cell Lung Cancer patients. Participants will be divided in a 1:1 ratio to receive either Atezolizumab + Carboplatin + Etoposide or Carboplatin + Etoposide followed by radical surgery."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 100,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Patients must be volunteered to participate in the clinical trial. Patients must sign the informed Consent form (ICF) and be willing to follow and able to complete all test procedures.\n2. Histologically or cytologically confirmed stage IIb-IIIb SCLC.\n3. Patients with good physical condition and good organ function.\n4. Previously untreated patients.\n5. Patients must have measurable disease based on Response Evaluation Criteria in Solid Tumors (RECIST) 1.1\n6. Patients can tolerate chemotherapy, immunotherapy, and surgery.\n\nExclusion Criteria:\n\n1. Unclear diagnosis of SCLC.\n2. Contraindicated chemotherapy, immunotherapy, and surgery.\n3. Undergoing other active malignancies within 5 years or at the same time.Patients with localized curable tumors, such as basal cell carcinoma, squamous cell carcinoma, superficial bladder carcinoma, prostate carcinoma in situ, cervical carcinoma in situ, or breast carcinoma in situ, will not be excluded.\n4. Positive test result for human immunodeficiency virus (HIV).\n5. Positive test result for active tuberculosis.\n6. Pregnant or lactating women\n7. A history of psychotropic substance abuse, drug abuse, or alcoholism.\n8. Other factors assessed by the sponsors.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Combined Atezolizumab and Chemotherapy (Carboplatin Plus Etoposide) in Neoadjuvant Treating Limited-Stage Small Cell Lung Cancer Patients",
+      "nctId": "NCT04696939",
+      "officialTitle": "Clinical Study of Programmed Cell Death Ligand-1(PD-L1) Antibody (Atezolizumab) Plus Chemotherapy (Carboplatin Plus Etoposide) for Previously Untreated Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "2020LY032"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Shanghai Pulmonary Hospital, Shanghai, China"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "To assess disease free survival（DFS）after surgery.",
+          "measure": "Disease free survival（DFS）",
+          "timeFrame": "12 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "To assess disease control rate (DCR) after treatment.",
+          "measure": "Disease control rate (DCR)",
+          "timeFrame": "3 months"
+        },
+        {
+          "description": "To estimate overall survival (OS) of patients with ES-SCLC.",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "24 months"
+        },
+        {
+          "description": "To evaluate objective response rate (ORR)after treatment.",
+          "measure": "Objective response rate (ORR)",
+          "timeFrame": "3 months"
+        },
+        {
+          "description": "To evaluate duration of response (DOR) after treatment.",
+          "measure": "Duration of response (DOR)",
+          "timeFrame": "3 months"
+        },
+        {
+          "description": "To evaluate major pathological response (MPR) after treatment.",
+          "measure": "Major pathological response (MPR)",
+          "timeFrame": "3 months"
+        },
+        {
+          "description": "To evaluate complete pathological response (CPR）after treatment.",
+          "measure": "Complete pathological response (CPR）",
+          "timeFrame": "3 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Paz-Ares L, Dvorkin M, Chen Y, Reinmuth N, Hotta K, Trukhin D, Statsenko G, Hochmair MJ, Ozguroglu M, Ji JH, Voitko O, Poltoratskiy A, Ponce S, Verderame F, Havel L, Bondarenko I, Kazarnowicz A, Losonczy G, Conev NV, Armstrong J, Byrne N, Shire N, Jiang H, Goldman JW; CASPIAN investigators. Durvalumab plus platinum-etoposide versus platinum-etoposide in first-line treatment of extensive-stage small-cell lung cancer (CASPIAN): a randomised, controlled, open-label, phase 3 trial. Lancet. 2019 Nov 23;394(10212):1929-1939. doi: 10.1016/S0140-6736(19)32222-6. Epub 2019 Oct 4.",
+          "pmid": "31590988",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Horn L, Mansfield AS, Szczesna A, Havel L, Krzakowski M, Hochmair MJ, Huemer F, Losonczy G, Johnson ML, Nishio M, Reck M, Mok T, Lam S, Shames DS, Liu J, Ding B, Lopez-Chavez A, Kabbinavar F, Lin W, Sandler A, Liu SV; IMpower133 Study Group. First-Line Atezolizumab plus Chemotherapy in Extensive-Stage Small-Cell Lung Cancer. N Engl J Med. 2018 Dec 6;379(23):2220-2229. doi: 10.1056/NEJMoa1809064. Epub 2018 Sep 25.",
+          "pmid": "30280641",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Yang CJ, Chan DY, Shah SA, Yerokun BA, Wang XF, D'Amico TA, Berry MF, Harpole DH Jr. Long-term Survival After Surgery Compared With Concurrent Chemoradiation for Node-negative Small Cell Lung Cancer. Ann Surg. 2018 Dec;268(6):1105-1112. doi: 10.1097/SLA.0000000000002287.",
+          "pmid": "28475559",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Yang CJ, Chan DY, Speicher PJ, Gulack BC, Tong BC, Hartwig MG, Kelsey CR, D'Amico TA, Berry MF, Harpole DH. Surgery Versus Optimal Medical Management for N1 Small Cell Lung Cancer. Ann Thorac Surg. 2017 Jun;103(6):1767-1772. doi: 10.1016/j.athoracsur.2017.01.043. Epub 2017 Apr 25.",
+          "pmid": "28385378",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Faivre-Finn C, Snee M, Ashcroft L, Appel W, Barlesi F, Bhatnagar A, Bezjak A, Cardenal F, Fournel P, Harden S, Le Pechoux C, McMenemin R, Mohammed N, O'Brien M, Pantarotto J, Surmont V, Van Meerbeeck JP, Woll PJ, Lorigan P, Blackhall F; CONVERT Study Team. Concurrent once-daily versus twice-daily chemoradiotherapy in patients with limited-stage small-cell lung cancer (CONVERT): an open-label, phase 3, randomised, superiority trial. Lancet Oncol. 2017 Aug;18(8):1116-1125. doi: 10.1016/S1470-2045(17)30318-2. Epub 2017 Jun 20.",
+          "pmid": "28642008",
+          "type": "BACKGROUND"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Shanghai Pulmonary Hospital, Shanghai, China"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Shanghai Pulmonary Hospital, Shanghai, China",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2023-10",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "NOT_YET_RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-01-06",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-01-04",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2022-08",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2021-01",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2021-01",
+      "studyFirstPostDateStruct": {
+        "date": "2021-01-06",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-01-04",
+      "studyFirstSubmitQcDate": "2021-01-04"
+    }
+  }
+}

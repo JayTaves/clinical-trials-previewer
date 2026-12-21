@@ -1,0 +1,268 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Tissue and blood samples are analyzed via next generation sequencing and whole exome sequencing.",
+          "interventionNames": [
+            "Other: cytology specimen collection procedure",
+            "Other: laboratory biomarker analysis"
+          ],
+          "label": "Ancillary-Correlative (comprehensive genomic analysis)"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Ancillary-Correlative (comprehensive genomic analysis)"
+          ],
+          "description": "Undergo tissue and blood sample collection",
+          "name": "cytology specimen collection procedure",
+          "otherNames": [
+            "cytologic sampling"
+          ],
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "Ancillary-Correlative (comprehensive genomic analysis)"
+          ],
+          "description": "Correlative studies",
+          "name": "laboratory biomarker analysis",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Non-small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "USC Norris Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90033"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Dana-Farber Cancer Institute",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02115"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This research trial studies genomic analysis in tissue and blood samples from young patients with lung cancer. Identifying specific gene mutations (changes in deoxyribonucleic acid \\[DNA\\]) may help doctors tailor treatment to target the specific mutations and help plan effective treatment.",
+      "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. To perform comprehensive genomic analysis of young lung cancer patients' samples to facilitate delivery of targeted therapies and clinical trial enrollment.\n\nII. To characterize the impact of young age at lung cancer diagnosis on the genomic landscape of primary lung cancer.\n\nIII. To establish a prospective registry of young lung cancer patients for both tumor and germline next generation sequencing.\n\nOUTLINE:\n\nTissue and blood samples are analyzed via next generation sequencing and whole exome sequencing.\n\nAfter completion of study, patients are followed up every 3 months for up to 3 years."
+    },
+    "designModule": {
+      "bioSpec": {
+        "description": "Blood and tissue",
+        "retention": "SAMPLES_WITH_DNA"
+      },
+      "designInfo": {
+        "observationalModel": "CASE_ONLY",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 40,
+        "type": "ACTUAL"
+      },
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* COHORT 1: LUNG CANCER PATIENTS\n* Pathologically confirmed bronchogenic lung carcinoma (small cell lung cancer \\[SCLC\\] or non-small cell lung cancer \\[NSCLC\\] of any stage) at any treatment time point\n* For individuals diagnosed with advanced disease (stage IV or recurrent) enrollment must occur within 2 years of diagnosis\n* For appropriate patients (stage IV non-squamous NSCLC) epidermal growth factor receptor (EGFR ) and anaplastic lymphoma kinase (ALK) genotyping performed by a Clinical Laboratory Improvement Amendments (CLIA) certified laboratory is recommended prior to participation\n* Provision of written informed consent\n* Willingness to undergo a single blood draw\n* Individuals who are under 18 are eligible for study if they meet the defined criteria for cohort 1; in addition, consent for participation must be given by a legal guardian or parent\n\n  * NOTE: to be eligible for genomics, availability of 10 unstained slides (plus hematoxylin and eosin \\[H\\&E\\] slide) or an adequate formalin-fixed paraffin-embedded (FFPE) tumor block from clinically indicated interventional procedures is required\n* COHORT 2: DECEASED INDIVIDUALS\n* Deceased individuals diagnosed with lung cancer at any age less than 40 may be studied on a case by case basis depending upon Institutional Review Board (IRB) approval at a participating institution; inclusion will require availability of adequate archived FFPE tissue and release of tissue and records by next of kin, if available\n\nExclusion Criteria:\n\n* Compromise of patient diagnosis or staging if tissue is used for research",
+      "healthyVolunteers": false,
+      "maximumAge": "39 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "CHILD",
+        "ADULT"
+      ],
+      "studyPopulation": "Subjects will be recruited at Dana Farber Institute and USC Norris Cancer Center."
+    },
+    "identificationModule": {
+      "briefTitle": "Comprehensive Genomic Analysis in Tissue and Blood Samples From Young Patients With Lung Cancer",
+      "nctId": "NCT02273336",
+      "officialTitle": "Genomics of Young Lung Cancer Study",
+      "orgStudyIdInfo": {
+        "id": "ALCMI-003"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "University of Southern California"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "CTRP (Clinical Trial Reporting Program)",
+          "id": "NCI-2014-02098",
+          "type": "REGISTRY"
+        },
+        {
+          "id": "2L-14-1"
+        },
+        {
+          "domain": "USC Norris Comprehensive Cancer Center",
+          "id": "ALCMI-003",
+          "type": "OTHER"
+        },
+        {
+          "id": "P30CA014089",
+          "link": "https://reporter.nih.gov/quickSearch/P30CA014089",
+          "type": "NIH"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Will compare this population with the historical experience of the Lung Cancer Mutation Consortium. For this specific comparison, the prevalence of mutations in EGFR, ALK, v-raf murine sarcoma viral oncogene homolog B1 (BRAF), human epidermal growth factor receptor 2 (HER2), v-ros avian UR2 sarcoma virus oncogene homolog 1 (ROS1), and met proto-oncogene (MET) will be calculated.",
+          "measure": "Prevalence of targetable mutations, defined as any alteration in a drive oncogene for which Food and Drug Administration-approved therapy exists, for which an off-label therapy exists, or for which a clinical trial exists",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "Proportion of young lung cancer patients that enroll onto clinical trials",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "Proportion of patients that received targeted therapies based on their clinical genotyping results",
+          "timeFrame": "Baseline"
+        },
+        {
+          "description": "All data summaries based on next generation sequencing of tumor and blood deoxyribonucleic acid/ribonucleic acid will be descriptive, with the goal of discovering novel tumor suppressor genes that may be deactivated leading to the development of NSCLC in individuals less than 40 years.",
+          "measure": "Acquired deactivating mutations",
+          "timeFrame": "Baseline"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Foundation Medicine"
+        },
+        {
+          "class": "OTHER",
+          "name": "Addario Lung Cancer Medical Institute"
+        },
+        {
+          "class": "NIH",
+          "name": "National Cancer Institute (NCI)"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "University of Southern California"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2020-09-08",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2021-11-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-11-16",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2020-08-08",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2014-07-22",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2021-11",
+      "studyFirstPostDateStruct": {
+        "date": "2014-10-23",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2014-10-21",
+      "studyFirstSubmitQcDate": "2014-10-21"
+    }
+  }
+}

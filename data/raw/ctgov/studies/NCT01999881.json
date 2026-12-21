@@ -1,0 +1,334 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients and their support persons undergo a supervised combined aerobic exercise comprising walking, cycling, or video-based aerobics and strength training using resistance bands for 40 minutes 2 days a week at the UWHC and 3 days a week at home over 8 weeks.",
+          "interventionNames": [
+            "Behavioral: exercise intervention",
+            "Procedure: quality-of-life assessment",
+            "Other: laboratory biomarker analysis"
+          ],
+          "label": "Arm A (aerobic and exercise training)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients and their support persons undergo the usual care over 8 weeks.",
+          "interventionNames": [
+            "Procedure: standard follow-up care",
+            "Procedure: quality-of-life assessment",
+            "Other: laboratory biomarker analysis"
+          ],
+          "label": "Arm II (usual care)",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm A (aerobic and exercise training)"
+          ],
+          "description": "Receive aerobic and exercise intervention",
+          "name": "exercise intervention",
+          "type": "BEHAVIORAL"
+        },
+        {
+          "armGroupLabels": [
+            "Arm II (usual care)"
+          ],
+          "description": "Receive usual care",
+          "name": "standard follow-up care",
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A (aerobic and exercise training)",
+            "Arm II (usual care)"
+          ],
+          "description": "Ancillary studies",
+          "name": "quality-of-life assessment",
+          "otherNames": [
+            "quality of life assessment"
+          ],
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A (aerobic and exercise training)",
+            "Arm II (usual care)"
+          ],
+          "description": "Correlative studies",
+          "name": "laboratory biomarker analysis",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive Stage Small Cell Lung Cancer",
+        "Healthy, no Evidence of Disease",
+        "Limited Stage Small Cell Lung Cancer",
+        "Recurrent Non-small Cell Lung Cancer",
+        "Recurrent Small Cell Lung Cancer",
+        "Stage IA Non-small Cell Lung Cancer",
+        "Stage IB Non-small Cell Lung Cancer",
+        "Stage IIA Non-small Cell Lung Cancer",
+        "Stage IIB Non-small Cell Lung Cancer",
+        "Stage IIIA Non-small Cell Lung Cancer",
+        "Stage IIIB Non-small Cell Lung Cancer",
+        "Stage IV Non-small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Madison",
+          "country": "United States",
+          "facility": "UW Health Oncology - 1 South Park",
+          "geoPoint": {
+            "lat": 43.07305,
+            "lon": -89.40123
+          },
+          "state": "Wisconsin",
+          "zip": "53715"
+        },
+        {
+          "city": "Madison",
+          "country": "United States",
+          "facility": "University of Wisconsin, Madison",
+          "geoPoint": {
+            "lat": 43.07305,
+            "lon": -89.40123
+          },
+          "state": "Wisconsin",
+          "zip": "53792"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This randomized pilot clinical trial studies exercise intervention in improving quality of life and exercise capacity and reducing inflammation and oxidative stress in patients with lung cancer and their support persons. Exercise therapy may help improve quality of life, may increase exercise capacity, and may reduce inflammation and oxidative stress in patients with lung cancer and their supporters.",
+      "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. Determine the effect of an eight-week exercise intervention on biomarkers of inflammation, oxidative stress, exercise capacity, and quality of life in lung cancer patients.\n\nSECONDARY OBJECTIVES:\n\nI. Determine the effect of an eight-week exercise intervention on markers of stress and quality of life in the support person of lung cancer patients.\n\nOUTLINE: Participants are randomized to 1 of 2 arms.\n\nARM A: Patients and their support persons undergo a supervised combined aerobic exercise comprising walking, cycling, or video-based aerobics and strength training using resistance bands for 40 minutes 2 days a week at the University of Wisconsin Hospital and Clinic (UWHC) and 3 days a week at home over 8 weeks.\n\nARM B: Patients and their support persons undergo the usual care over 8 weeks."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "SUPPORTIVE_CARE"
+      },
+      "enrollmentInfo": {
+        "count": 21,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* LUNG CANCER PATIENTS: A confirmed diagnosis of any stage lung cancer (non-small cell lung cancer \\[NSCLC\\] or small cell lung cancer \\[SCLC\\])\n* LUNG CANCER PATIENTS: Can be receiving any type of treatment (chemotherapy, radiation therapy, both or neither) are eligible\n* LUNG CANCER PATIENTS: Able to understand and read in English sufficiently to adequately complete informed consent to participate and to complete the questionnaires\n* LUNG CANCER PATIENTS: For patients treated with curative intent, and who have not relapsed, they must be within 1 year of their diagnosis of lung cancer (determined by date of diagnostic pathology sample)\n* SUPPORT PERSONS: Able to understand and read in English sufficiently to adequately complete informed consent to participate and to complete the questionnaires\n\nExclusion Criteria:\n\n* LUNG CANCER PATIENTS: Symptomatic heart disease including congestive heart failure or arrhythmia\n* LUNG CANCER PATIENTS: Documented myocardial infarction in the last three months\n* LUNG CANCER PATIENTS: Central nervous system (CNS) metastases that results in impaired ability to participate in an exercise program at the discretion of the study physician\n* LUNG CANCER PATIENTS: Any psychological or physical disease that would impair or prevent participation in an exercise program at the discretion of the study physician\n* LUNG CANCER PATIENTS: Cognitive or reading impairments that would preclude them from completing questionnaires\n* LUNG CANCER PATIENTS: Current participation in an exercise program\n* SUPPORT PERSONS: Symptomatic heart disease including congestive heart failure or arrhythmia\n* SUPPORT PERSONS: Documented myocardial infarction in the last three months\n* SUPPORT PERSONS: Cognitive or reading impairments that would preclude them from completing questionnaires",
+      "healthyVolunteers": true,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Impacts of Exercise on Prognostic Biomarkers in Lung Cancer Patients",
+      "nctId": "NCT01999881",
+      "officialTitle": "Impacts of Exercise on Prognostic Biomarkers in Lung Cancer Patients",
+      "orgStudyIdInfo": {
+        "id": "UW13034"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "University of Wisconsin, Madison"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "NCI Trial ID",
+          "id": "NCI-2013-02185",
+          "type": "REGISTRY"
+        },
+        {
+          "domain": "Institutional Review Board",
+          "id": "2013-0752",
+          "type": "OTHER"
+        },
+        {
+          "domain": "University of Wisconsin Carbone Cancer Center",
+          "id": "UW13034",
+          "type": "OTHER"
+        },
+        {
+          "id": "P30CA014520",
+          "link": "https://reporter.nih.gov/quickSearch/P30CA014520",
+          "type": "NIH"
+        },
+        {
+          "domain": "UW Madison",
+          "id": "A534260",
+          "type": "OTHER"
+        },
+        {
+          "domain": "UW Madison",
+          "id": "SMPH\\MEDICINE\\HEM-ONC",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Descriptive statistics will be calculated and compared between the two treatment groups at baseline using unpaired t-tests and Chi-Square analyses. A two-way analysis of variance will be used to examine the effects of the treatment over time.",
+          "measure": "Change in biomarkers of inflammation",
+          "timeFrame": "Baseline up to 8 weeks"
+        },
+        {
+          "description": "Descriptive statistics will be calculated and compared between the two treatment groups at baseline using unpaired t-tests and Chi-Square analyses. A two-way analysis of variance will be used to examine the effects of the treatment over time.",
+          "measure": "Change in oxidative damage as indicated by serum 8-hydroxydeoxyguanosine (8-oh-dG)",
+          "timeFrame": "Baseline up to 8 weeks"
+        },
+        {
+          "description": "Descriptive statistics will be calculated and compared between the two treatment groups at baseline using unpaired t-tests and Chi-Square analyses. A two-way analysis of variance will be used to examine the effects of the treatment over time.",
+          "measure": "Change in time to walk 400 m",
+          "timeFrame": "Baseline up to 8 weeks"
+        },
+        {
+          "description": "Descriptive statistics will be calculated and compared between the two treatment groups at baseline using unpaired t-tests and Chi-Square analyses. A two-way analysis of variance will be used to examine the effects of the treatment over time.",
+          "measure": "Change in physical well-being scores on the Functional Assessment of Cancer Therapy-Lung (FACT-L)",
+          "timeFrame": "Baseline up to 8 weeks"
+        },
+        {
+          "description": "Descriptive statistics will be calculated and compared between the two treatment groups at baseline using unpaired t-tests and Chi-Square analyses. A two-way analysis of variance will be used to examine the effects of the treatment over time.",
+          "measure": "Change in functional well-being scores on the FACT-L",
+          "timeFrame": "Baseline up to 8 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Descriptive statistics will be calculated and compared between the two treatment groups at baseline using unpaired t-tests and Chi-Square analyses. A two-way analysis of variance will be used to examine the effects of the treatment over time.",
+          "measure": "Change in stress scores on the SF-36",
+          "timeFrame": "Baseline up to 8 weeks"
+        },
+        {
+          "description": "Descriptive statistics will be calculated and compared between the two treatment groups at baseline using unpaired t-tests and Chi-Square analyses. A two-way analysis of variance will be used to examine the effects of the treatment over time.",
+          "measure": "Change in quality-of-life scores on the SF-36",
+          "timeFrame": "Baseline up to 8 weeks"
+        }
+      ]
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "University of Wisconsin Carbone Cancer Center",
+          "url": "https://cancer.wisc.edu/"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "NIH",
+          "name": "National Cancer Institute (NCI)"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "University of Wisconsin, Madison"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2016-02",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2019-11-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2019-11-14",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2015-07",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2013-12"
+      },
+      "statusVerifiedDate": "2016-02",
+      "studyFirstPostDateStruct": {
+        "date": "2013-12-03",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2013-11-25",
+      "studyFirstSubmitQcDate": "2013-11-25"
+    }
+  }
+}

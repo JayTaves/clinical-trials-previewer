@@ -1,0 +1,845 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C579429",
+          "term": "lorvotuzumab mertansine"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "C061400",
+          "term": "etoposide phosphate"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients will receive IMGN901 along with carboplatin and etoposide for up to 6 cycles and then be able to continue on IMGN901 alone until no further benefit or toxicity.",
+          "interventionNames": [
+            "Drug: IMGN901"
+          ],
+          "label": "IMGN901 with carboplatin and etoposide",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients will receive Carboplatin and etoposide for up to 6 cycles.",
+          "interventionNames": [
+            "Drug: Carboplatin and Etoposide"
+          ],
+          "label": "Carboplatin and Etoposide",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "IMGN901 with carboplatin and etoposide"
+          ],
+          "description": "Phase 2 regimen is IMGN901, Carboplatin, and Etoposide. IMGN901 to be given on days 1 and 8 every 21 days.",
+          "name": "IMGN901",
+          "otherNames": [
+            "BB-10901, Lorvotuzumab mertansine"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Carboplatin and Etoposide"
+          ],
+          "description": "Patients assigned to Arm 2 were to receive carboplatin at the same AUC as utilized in Arm 1",
+          "name": "Carboplatin and Etoposide",
+          "otherNames": [
+            "Toposar®, VePesid®, Etopophos®"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Immunogen",
+        "Lung",
+        "Small Cell Lung Cancer",
+        "Carboplatin",
+        "ADC"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Tucson",
+          "country": "United States",
+          "facility": "Arizona Cancer Center @ UMC North",
+          "geoPoint": {
+            "lat": 32.22174,
+            "lon": -110.92648
+          },
+          "state": "Arizona",
+          "zip": "85719"
+        },
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "UCLA Oncology Center",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90095"
+        },
+        {
+          "city": "Orange",
+          "country": "United States",
+          "facility": "St. Joseph's Hospital",
+          "geoPoint": {
+            "lat": 33.78779,
+            "lon": -117.85311
+          },
+          "state": "California",
+          "zip": "92868"
+        },
+        {
+          "city": "Pasadena",
+          "country": "United States",
+          "facility": "UCLA Hematology",
+          "geoPoint": {
+            "lat": 34.14778,
+            "lon": -118.14452
+          },
+          "state": "California",
+          "zip": "91105"
+        },
+        {
+          "city": "Santa Monica",
+          "country": "United States",
+          "facility": "UCLA Oncology Clinic",
+          "geoPoint": {
+            "lat": 34.01949,
+            "lon": -118.49138
+          },
+          "state": "California",
+          "zip": "90404"
+        },
+        {
+          "city": "Valencia",
+          "country": "United States",
+          "facility": "UCLA Santa Clarita Valley Cancer Center",
+          "geoPoint": {
+            "lat": 34.44361,
+            "lon": -118.60953
+          },
+          "state": "California",
+          "zip": "91355"
+        },
+        {
+          "city": "Westlake Village",
+          "country": "United States",
+          "facility": "UCLA Oncology Center",
+          "geoPoint": {
+            "lat": 34.14584,
+            "lon": -118.80565
+          },
+          "state": "California",
+          "zip": "91361"
+        },
+        {
+          "city": "New Haven",
+          "country": "United States",
+          "facility": "Yale Medical Center",
+          "geoPoint": {
+            "lat": 41.30815,
+            "lon": -72.92816
+          },
+          "state": "Connecticut",
+          "zip": "06510"
+        },
+        {
+          "city": "Washington D.C.",
+          "country": "United States",
+          "facility": "Sibley Memorial Hospital",
+          "geoPoint": {
+            "lat": 38.89511,
+            "lon": -77.03637
+          },
+          "state": "District of Columbia",
+          "zip": "20016"
+        },
+        {
+          "city": "Fort Lauderdale",
+          "country": "United States",
+          "facility": "Holy Cross Hospital Bienes Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 26.12231,
+            "lon": -80.14338
+          },
+          "state": "Florida",
+          "zip": "33308"
+        },
+        {
+          "city": "Gainesville",
+          "country": "United States",
+          "facility": "University of Florida",
+          "geoPoint": {
+            "lat": 29.65163,
+            "lon": -82.32483
+          },
+          "state": "Florida",
+          "zip": "32608"
+        },
+        {
+          "city": "Annapolis",
+          "country": "United States",
+          "facility": "Anne Arundel Medical Center",
+          "geoPoint": {
+            "lat": 38.97859,
+            "lon": -76.49184
+          },
+          "state": "Maryland",
+          "zip": "21401"
+        },
+        {
+          "city": "Baltimore",
+          "country": "United States",
+          "facility": "Greater Baltimore Medical Center",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          },
+          "state": "Maryland",
+          "zip": "21204"
+        },
+        {
+          "city": "Baltimore",
+          "country": "United States",
+          "facility": "Bayview Medical Center",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          },
+          "state": "Maryland",
+          "zip": "21224"
+        },
+        {
+          "city": "Baltimore",
+          "country": "United States",
+          "facility": "Johns Hopkins University",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          },
+          "state": "Maryland",
+          "zip": "21287"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Massachusetts General Hospital",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02114-2696"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Beth Israel Deaconess Medical Center",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02215"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Dana Farber Cancer Institute",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02215"
+        },
+        {
+          "city": "Detroit",
+          "country": "United States",
+          "facility": "Barbara Ann Karmanos Cancer Institute",
+          "geoPoint": {
+            "lat": 42.33143,
+            "lon": -83.04575
+          },
+          "state": "Michigan",
+          "zip": "48201"
+        },
+        {
+          "city": "Hackensack",
+          "country": "United States",
+          "facility": "Johnson Therurer Cancer Center at Hackensack",
+          "geoPoint": {
+            "lat": 40.88593,
+            "lon": -74.04347
+          },
+          "state": "New Jersey",
+          "zip": "07601"
+        },
+        {
+          "city": "Cleveland",
+          "country": "United States",
+          "facility": "University Hospitals of Cleveland",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          },
+          "state": "Ohio",
+          "zip": "44106"
+        },
+        {
+          "city": "Oklahoma City",
+          "country": "United States",
+          "facility": "Oklahoma University",
+          "geoPoint": {
+            "lat": 35.46756,
+            "lon": -97.51643
+          },
+          "state": "Oklahoma",
+          "zip": "73104-5417"
+        },
+        {
+          "city": "Portland",
+          "country": "United States",
+          "facility": "Oregon Health and Science University",
+          "geoPoint": {
+            "lat": 45.52345,
+            "lon": -122.67621
+          },
+          "state": "Oregon",
+          "zip": "97239"
+        },
+        {
+          "city": "Monroeville",
+          "country": "United States",
+          "facility": "UPMC Cancer Centers East, Oxford Drive",
+          "geoPoint": {
+            "lat": 40.42118,
+            "lon": -79.7881
+          },
+          "state": "Pennsylvania",
+          "zip": "15146"
+        },
+        {
+          "city": "Pittsburgh",
+          "country": "United States",
+          "facility": "UPMC Cancer Center St. Margaret",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          },
+          "state": "Pennsylvania",
+          "zip": "15215"
+        },
+        {
+          "city": "Pittsburgh",
+          "country": "United States",
+          "facility": "Univeristy of Pittsburg Medical Center",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          },
+          "state": "Pennsylvania",
+          "zip": "15232"
+        },
+        {
+          "city": "Pittsburgh",
+          "country": "United States",
+          "facility": "UPMC Cancer Center at UPMC Passavant (HOA)",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          },
+          "state": "Pennsylvania",
+          "zip": "15237"
+        },
+        {
+          "city": "Columbia",
+          "country": "United States",
+          "facility": "South Carolina Oncology Associates",
+          "geoPoint": {
+            "lat": 34.00071,
+            "lon": -81.03481
+          },
+          "state": "South Carolina",
+          "zip": "29210"
+        },
+        {
+          "city": "Knoxville",
+          "country": "United States",
+          "facility": "University of Tennessee Medical Center Cancer Institute",
+          "geoPoint": {
+            "lat": 35.96064,
+            "lon": -83.92074
+          },
+          "state": "Tennessee",
+          "zip": "37920"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Sarah Cannon Research Institute",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37203"
+        },
+        {
+          "city": "San Antonio",
+          "country": "United States",
+          "facility": "UTHSC at San Antonio",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          },
+          "state": "Texas",
+          "zip": "78229"
+        },
+        {
+          "city": "Tacoma",
+          "country": "United States",
+          "facility": "Northwest Medical Specialties",
+          "geoPoint": {
+            "lat": 47.25288,
+            "lon": -122.44429
+          },
+          "state": "Washington",
+          "zip": "98405"
+        },
+        {
+          "city": "Hamilton",
+          "country": "Canada",
+          "facility": "Juravinski Cancer Center",
+          "geoPoint": {
+            "lat": 43.25011,
+            "lon": -79.84963
+          },
+          "state": "Ontario",
+          "zip": "L8V 5C2"
+        },
+        {
+          "city": "Montreal",
+          "country": "Canada",
+          "facility": "Montreal General Hospital",
+          "geoPoint": {
+            "lat": 45.50884,
+            "lon": -73.58781
+          },
+          "state": "Quebec",
+          "zip": "H3G 1A4"
+        },
+        {
+          "city": "Montreal",
+          "country": "Canada",
+          "facility": "Jewish General Hospital",
+          "geoPoint": {
+            "lat": 45.50884,
+            "lon": -73.58781
+          },
+          "state": "Quebec",
+          "zip": "H3T 1E2"
+        },
+        {
+          "city": "Montreal",
+          "country": "Canada",
+          "facility": "St. Mary's Hospital",
+          "geoPoint": {
+            "lat": 45.50884,
+            "lon": -73.58781
+          },
+          "state": "Quebec",
+          "zip": "H3T 1M5"
+        },
+        {
+          "city": "Montreal",
+          "country": "Canada",
+          "facility": "Royal Victoria",
+          "geoPoint": {
+            "lat": 45.50884,
+            "lon": -73.58781
+          },
+          "state": "Quebec",
+          "zip": "QC H3G"
+        },
+        {
+          "city": "Sabadell",
+          "country": "Spain",
+          "facility": "Corporacio Sanitaria Parc Tauli",
+          "geoPoint": {
+            "lat": 41.54329,
+            "lon": 2.10942
+          },
+          "state": "Barcelona"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital Vall d'Hebron",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "zip": "08035"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital de la Santa Creu y Sand Pau",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "zip": "08041"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario 12 de Octubre",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28041"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28222"
+        },
+        {
+          "city": "Seville",
+          "country": "Spain",
+          "facility": "Hospital Universitario Virgen del Rocio",
+          "geoPoint": {
+            "lat": 37.38283,
+            "lon": -5.97317
+          },
+          "zip": "41013"
+        },
+        {
+          "city": "Brighton",
+          "country": "United Kingdom",
+          "facility": "Royal Sussex Hospital",
+          "geoPoint": {
+            "lat": 50.82838,
+            "lon": -0.13947
+          },
+          "state": "East Sussex",
+          "zip": "BN2 5BE"
+        },
+        {
+          "city": "London",
+          "country": "United Kingdom",
+          "facility": "University College of London",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          },
+          "state": "England",
+          "zip": "NM12BU"
+        },
+        {
+          "city": "Withington",
+          "country": "United Kingdom",
+          "facility": "The Christie Hospital",
+          "geoPoint": {
+            "lat": 52.71667,
+            "lon": -2.6
+          },
+          "state": "Manchester",
+          "zip": "M20 4BX"
+        },
+        {
+          "city": "Sutton",
+          "country": "United Kingdom",
+          "facility": "Royal Marsden",
+          "geoPoint": {
+            "lat": 51.35,
+            "lon": -0.2
+          },
+          "state": "Surrey",
+          "zip": "SM2 5PT"
+        },
+        {
+          "city": "London",
+          "country": "United Kingdom",
+          "facility": "Royal Marsden, London",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          },
+          "zip": "SW3 6JJ"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to test safety and efficacy of this combination treatment (IMGN901, carboplatin and etoposide) in patients with solid tumors and extensive stage small cell lung cancer.",
+      "detailedDescription": "Small-Cell Lung Cancer (SCLC) is a neuroendocrine cancer of the lung that is typically caused by smoking. Patients generally present with symptoms of cough, dyspnea, pain and weakness, and often have extensive disease at that time. It is estimated that 13% of lung cancers are SCLC in origin1. Approximately 28,530 new cases of SCLC were expected in 2009 based on an estimate of 219,440 new cases of any cancer of the lung in the US in 20092.\n\nThere are 2 stages of the disease: limited-stage disease (LD) and extensive-stage disease (ED). SCLC-LD is confined to a region of the chest (the hemithorax and mediastinum) that is more amenable to radiation therapy. Thirty percent (30%) of patients present with SCLC-LD. The remaining patients (70%) present with SCLC-ED, in which the disease has progressed outside this region of the chest. Common sites of metastatic disease include the contralateral lung, liver, adrenal glands, brain, bones and/or bone marrow3. Recurrence after therapy is typical. In the rare patient who has longer-term survival, secondary malignancies (new SCLC tumors and other malignancies) are common because of long-term exposure to carcinogens.\n\nSCLC is very responsive to chemotherapy and radiation therapy, having response rates of up to 80%4-7. In limited stage disease, the standard treatment is 'combined-modality therapy' consisting of combination chemotherapy such as cisplatin plus etoposide followed by thoracic radiation therapy. Surgery is rarely used.\n\nDespite high response rates, therapy is rarely curative due to high rates of recurrence and metastasis. Overall 5-year survival for SCLC patients is 4%5. SCLC-LD patients typically achieve median survival of 14 to 24 months after therapy, with a 2-year survival rate of 40% to 50%. This survival rate drops to about 20% at 5 years4-7. SCLC-ED patients achieve a median survival of 8 to 12 months on therapy8.\n\nPatients will typically have recurrent disease after therapy. While many of these patients may be eligible for further chemotherapy, survival at this stage is usually less than 6 months.\n\nNo treatment modality has a significant impact on overall survival. Studies utilizing regimens with greater numbers of chemotherapeutic agents or longer therapy duration have not improved survival. Thus, a new therapy that can improve survival is needed.\n\nIMGN901 is an antibody drug conjugate which is anticipated to result in lower systemic toxicity and greater efficacy than currently available therapies based on its specific and high affinity binding to its target antigen, CD56. This antigen has been shown to be present in almost all cases of SCLC (\\~ 95% based on in-house data). In in vivo studies, IMGN901 has demonstrated potent anti-tumor activity against CD56-positive carcinomas including xenograft models of SCLC as well as complete regressions when combined with cisplatin/etoposide. Preliminary clinical activity of single agent IMGN901 based on data from two Phase 1 studies shows a disease control rate (PR and SD, defined as non-progression for at least 75 days) estimated to be 24% in a heterogeneous population of patients with pretreated and drug resistant SCLC. Additional data supportive of the potential activity of IMGN901 includes complete responses and clinically relevant stable disease in patients with MCC (clinical benefit rate = 39%). Further, the tolerability profile demonstrating minimal myelosuppression with administration of IMGN901 is supportive of exploring its use in combination with established chemotherapy regimens.\n\nIMGN901 is supportive of exploring its use in combination with established chemotherapy regimens.\n\nTherefore, the Phase 1 portion of this study is designed to first determine the MTD, presumably the recommended Phase 2 dose, of IMGN901 when administered in combination with carboplatin/etoposide treatment and to characterize the safety, tolerability, PK, pharmacodynamics, immunogenicity, and preliminary anti-tumor activity of this triplet combination.\n\nImprovement in disease control and survival of patients with SCLC-ED remains a major therapeutic challenge. New agents with better activity and tolerability are needed for this population. However, because large-scale clinical studies often are necessary to demonstrate the safety and effectiveness of these new agents, it is desirable to first evaluate some measure of relative effectiveness in a Phase 2 study.\n\nTherefore the Phase 2 portion of the study will utilize a Simon two-stage design in which the activity of IMGN901 will be assessed by comparing the PFS rate at six months in the IMGN901 experimental arm (triplet combination) against the historical 6 month PFS rate of 0.44 (equivalently a median PFS = 5 months). In this study, an improvement of 2.5 months in median PFS will be deemed clinically relevant and correlates to a PFS rate of 0.58 (HR = 0.667). The control arm will be used primarily to reliably assess the safety of IMGN901 and will further serve as an informal validation of the historical data."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 181,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients must be 18 years old\n* Patients must have been diagnosed with small-cell lung cancer (SCLC) and extensive disease\n* ECOG performance status of 0, 1, or 2\n* No prior systemic chemotherapy for the treatment of SCLC\n\nExclusion Criteria:\n\n\\- Pregnant or lactating females",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study of IMGN901 for Patients With Advanced Solid Tumors and Extensive Stage Small Cell Lung Cancer",
+      "nctId": "NCT01237678",
+      "officialTitle": "A Phase 1/2 Study to Assess the Safety and Efficacy of Lorvotuzumab Mertansine in Combination With Carboplatin/Etoposide in Patients With Advanced Solid Tumors Including Extensive Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "Immunogen 0007"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "ImmunoGen, Inc."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "The primary outcome measure for Phase I was to determine the maximum tolerated dose (MTD) and characterize the dose limiting toxicities (DLT) of IMGN901 when administered in combination with carboplatin/etoposide chemotherapy followed by IMGN901 alone in patients with solid tumors. For the purposes of dose escalation and determination of MTD, DLTs were defined as AEs or abnormal laboratory values related to study treatment which occurred in Cycle 1 of the Dose Escalation phase, including any AEs that resulted in failure to meet the criteria for re-treatment. The following events were considered DLTs (using the most current version of CTCAE): febrile neutropenia; Grade 4 thrombocytopenia or Grade 3 thrombocytopenia with bleeding; ≥ Grade 3 peripheral neuropathy; ≥ Grade 3 vomiting, nausea, or diarrhea that persisted despite the use of optimal therapy; other ≥ grade 3 non-hematologic toxicity (with the exception of brief fatigue i.e. ≤ 72 hours and alopecia)",
+          "measure": "Occurrence of Dose Limiting Toxicities (DLT)",
+          "timeFrame": "21 days (Cycle 1)"
+        },
+        {
+          "description": "The primary outcome measure for Phase II was to determine the efficacy of IMGN901 in combination with carboplatin/etoposide chemotherapy as first-line treatment for patients with extensive stage small cell lung cancer. PFS was defined as the time from enrollment until objective tumor progression according to RECIST 1.1 or death on study due to any cause, whichever occurred first. Only the results from the experimental arm (IMGN901 + carboplatin + etoposide) are presented as the primary objective of this phase of the study was to compare PFS in the experimental arm (triplet combination) against historical PFS rates for carboplatin and etoposide. The control arm was planned primarily to reliably assess the safety of IMGN901 and to demonstrate whether the or not the historical assumptions regarding efficacy were confirmed.",
+          "measure": "Progression Free Survival (PFS) in Phase II",
+          "timeFrame": "From randomization to objective tumor progression or death (up to post-treatment follow-up 28 days after last dose, up to 22 months)"
+        },
+        {
+          "description": "A primary outcome measure for Phase I was to determine the maximum tolerated dose (MTD) of IMGN901 when administered in combination with carboplatin/etoposide chemotherapy followed by IMGN901 alone in patients with solid tumors. The MTD was determined based on DLTs that occurred during Cycle 1.",
+          "measure": "Maximum Tolerated Dose (MTD) of IMGN901",
+          "timeFrame": "21 days (Cycle 1)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "To assess the type and frequency of Adverse Events (AEs) and Serious Adverse Events (SAEs). An AE was defined as any noxious, pathologic, or unintended change un anatomical, physiologic, or metabolic function as indicated by physical signs, symptoms, or laboratory changes occurring in any phase of the study, whether or not deemed study drug-related. An SAE was any AE resulting in death, life-threatening experience, initial or prolonged in-patient hospitalization, persistent or significant disability/incapacity, or congenital defect. All AEs were reported from the time of the first dose of study treatment until 28 days after the final dose of study drug. the severity of AEs were graded by the Investigator using National cancer Institute (NCI) Common Terminology Criteria for AEs (CTCAE) version 4.0.",
+          "measure": "Overview of Treatment-Emergent Adverse Events (TEAEs) and Serious Adverse Events (SAEs)",
+          "timeFrame": "From the first dose of study drug on Cycle 1, Day 1 until 28 days after the last study treatment (up to 22 months)"
+        },
+        {
+          "description": "The trial was not empowered to permit a statistically informative comparison of the randomized treatment groups with respect to PFS. The activity of IMGN901 was assessed by comparing the PFS rate at 6 months in the IMGN901 experimental arm against the historical 6-month PFS rate of 0.44 (equivalently a median PFS = 5 months). Only the results from the experimental arm (IMGN901 + carboplatin + etoposide) are presented as the objective was to compare PFS at 6 months in the experimental arm (triplet combination) against the historical PFS rate of 0.44 (equivalently a median PFS = 5 months) for carboplatin and etoposide. The control arm was planned primarily to reliably assess the safety of IMGN901 and to demonstrate whether the or not the historical assumptions regarding efficacy were confirmed.",
+          "measure": "Progression Free Survival (PFS) Rate at 6 Months",
+          "timeFrame": "6 months"
+        },
+        {
+          "description": "A secondary outcome measure for Phase II was to determine the overall survival of patients treated with IMGN901 in combination with carboplatin/etoposide chemotherapy versus carboplatin/etoposide chemotherapy alone as first-line treatment for patients with extensive stage small cell lung cancer.",
+          "measure": "Median Overall Survival (OS) in Phase II",
+          "timeFrame": "From the time of enrollment until death on study due to any cause (up to post-treatment follow-up 28 days after last dose, up to 22 months)"
+        },
+        {
+          "description": "OS was analyzed based on a binary definition of the number of patients dead or censored prior to 12 months and the number of patients alive at 12 months. The primary objective of this phase of the study was to compare PFS in the experimental arm (triplet combination) against historical PFS rates. The control arm was primarily planned to demonstrate whether the or not the historical assumptions regarding efficacy were confirmed. Further, the trial was not empowered to permit a statistically informative comparison of the randomized treatment groups with respect to OS and no determination of the OS rate at 12 months for the control arm was performed; therefore only the results from the experimental arm (IMGN901 + carboplatin + etoposide) are presented.",
+          "measure": "Overall Survival (OS) Rate at 12 Months",
+          "timeFrame": "12 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "ImmunoGen, Inc."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2015-05",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2018-01-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2017-12-19",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2015-05",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2018-01-18",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2016-04-01",
+      "resultsFirstSubmitQcDate": "2017-12-19",
+      "startDateStruct": {
+        "date": "2010-11"
+      },
+      "statusVerifiedDate": "2017-12",
+      "studyFirstPostDateStruct": {
+        "date": "2010-11-09",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2010-11-08",
+      "studyFirstSubmitQcDate": "2010-11-08",
+      "whyStopped": "Study was stopped early due to lack of efficacy signal and safety concerns"
+    }
+  }
+}

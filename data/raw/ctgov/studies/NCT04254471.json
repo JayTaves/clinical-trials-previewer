@@ -1,0 +1,307 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D053799",
+          "term": "2-Pyridinylmethylsulfinylbenzimidazoles"
+        },
+        {
+          "id": "D013454",
+          "term": "Sulfoxides"
+        },
+        {
+          "id": "D013457",
+          "term": "Sulfur Compounds"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011725",
+          "term": "Pyridines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D001562",
+          "term": "Benzimidazoles"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D064750",
+          "term": "Rabeprazole"
+        },
+        {
+          "id": "C000595232",
+          "term": "E-3810"
+        },
+        {
+          "id": "C098534",
+          "term": "EC regimen"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Phase II:Participants will receive AL3810 orally in combination with carboplatin and etoposide during the Cycles 1-4 . AL3810 dose escalated form 5mg to 10mg step-up to determine the recommended dose of AL3810 in combination with carboplatin plus (+) etoposide in untreated participants with ES-SCLC.",
+          "interventionNames": [
+            "Drug: AL3810",
+            "Drug: carboplatin + etoposide"
+          ],
+          "label": "Dose escalation (AL3810 + carboplatin + etoposide)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Phase III:Participants will receive AL3810(recommended dose will be determined by safety monitoring committee (SMC) in Phase II) orally in combination with carboplatin and etoposide during the Cycles 1-4. Thereafter, participants will receive maintenance AL3810 until persistent radiographic PD, intolerable toxicity or withdrawal of consent, investigator's consideration, lost follow up, death ,study termination by the sponsor.whichever occurs first.",
+          "interventionNames": [
+            "Drug: AL3810",
+            "Drug: carboplatin + etoposide"
+          ],
+          "label": "AL3810+ carboplatin + etoposide",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Phase III:Participants will receive placebo orally in combination with carboplatin and etoposide during the induction Cycles 1-4. Thereafter, participants will receive maintenance placebo until persistent radiographic PD, intolerable toxicity or withdrawal of consent, investigator's consideration, lost follow up, death ,study termination by the sponsor.whichever occurs first.",
+          "interventionNames": [
+            "Drug: carboplatin + etoposide",
+            "Drug: Placebo"
+          ],
+          "label": "Placebo+ carboplatin + etoposide",
+          "type": "PLACEBO_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "AL3810+ carboplatin + etoposide",
+            "Dose escalation (AL3810 + carboplatin + etoposide)"
+          ],
+          "description": "5mgQD, 7.5mgQD, 10mgQD",
+          "name": "AL3810",
+          "otherNames": [
+            "Lucitanib",
+            "E3810",
+            "E-3810"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "AL3810+ carboplatin + etoposide",
+            "Dose escalation (AL3810 + carboplatin + etoposide)",
+            "Placebo+ carboplatin + etoposide"
+          ],
+          "description": "Carboplatin and etoposide are background treatment.",
+          "name": "carboplatin + etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo+ carboplatin + etoposide"
+          ],
+          "description": "Placebo",
+          "name": "Placebo",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai Chest Hospital",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "status": "RECRUITING"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Phase II Study is to Evaluate the Safety and tolerability of AL3810 in combination with carboplatin plus (+) etoposide in untreated participants with ES-SCLC.\n\nPhase III Study is to Evaluate the efficacy of AL3810 in combination with carboplatin plus (+) etoposide in untreated participants with ES-SCLC."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 313,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Signed Informed Consent Form\n* Male or female, 18 \\~75years of age\n* Eastern Cooperative Oncology Group(ECOG) performance status of 0 or 1\n* Histologically or cytologically confirmed ES-SCLC\n* No prior treatment for ES-SCLC\n* Measurable disease, as defined by RECIST v1.1\n* Adequate hematologic and end organ function.\n* Serum pregnancy test in screening period for women of childbearing potential should be negative.Except for women who have a history of sterilization or are postmenopausal.Men or woman subjects of reproductive age and their partners must agree to use effective contraception for at least 6 months from the date of signing the Informed Consent Form(ICF) until the last dose of the investigational therapy.\n\nexclusion criteria: main exclusion criteria\n\n* Histologically confirmed mixed small cell lung cancer.\n* Symptoms related to central nervous system(CNS) metastasis, unstable CNS metastasis, or CNS diseases needed the increase of steroid dosage to control.\n* Uncontrolled hypertension.",
+      "genderBased": true,
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "This Phase II/III, Multicenter Study is Designed to Evaluate the Safety and Clinical Activity of AL3810 in Patients",
+      "nctId": "NCT04254471",
+      "officialTitle": "Multicenter, Phase II/III Study of Carboplatin Plus Etoposide With AL3810 in Participants With Untreated Extensive-Stage (ES) Small Cell Lung Cancer (SCLC)",
+      "orgStudyIdInfo": {
+        "id": "AL3810-301"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Haihe Biopharma Co., Ltd."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "AE/SAE to find the recommended dose of AL3810",
+          "measure": "Phase II:adverse event(AE)/serious adverse event(SAE)",
+          "timeFrame": "From the date of enrollment until the date of first documented progression or date of death from any cause, whichever came first, assessed up to 24 months"
+        },
+        {
+          "description": "1\\. Duration of Progression-Free Survival (PFS) as Assessed by the Independent Review Committee Using RECIST v1.1",
+          "measure": "Phase III:1.PFS",
+          "timeFrame": "From the date of randomization until the date of first documented progression or date of death from any cause, whichever came first, assessed up to 56 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Haihe Biopharma Co., Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2022-11-22",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-02-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-02-03",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2022-05-22",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2019-11-14",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2020-01",
+      "studyFirstPostDateStruct": {
+        "date": "2020-02-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-01-16",
+      "studyFirstSubmitQcDate": "2020-02-03"
+    }
+  }
+}

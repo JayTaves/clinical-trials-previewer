@@ -1,0 +1,287 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D045506",
+          "term": "Therapeutic Uses"
+        },
+        {
+          "id": "D020228",
+          "term": "Pharmacologic Actions"
+        },
+        {
+          "id": "D020164",
+          "term": "Chemical Actions and Uses"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000970",
+          "term": "Antineoplastic Agents"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "200/Atezolizumab combined with EC regimen Atezolizumab:1200 mg Q3w",
+          "interventionNames": [
+            "Drug: Chemotherapy Drugs, Cancer"
+          ],
+          "label": "Arm A"
+        },
+        {
+          "description": "100/Atezolizumab combined with chemotherapy Atezolizumab:1200mg Q3w",
+          "interventionNames": [
+            "Drug: Chemotherapy Drugs, Cancer"
+          ],
+          "label": "Arm B"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm A",
+            "Arm B"
+          ],
+          "description": "Other chemotherapy:Irinotecan;topotecan;Enrotinib;Bevacil",
+          "name": "Chemotherapy Drugs, Cancer",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "1L ES-SCLC"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "Peking union medical college hospital，",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "state": "Beijing Municipality",
+          "status": "RECRUITING",
+          "zip": "110000"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The study is a prospective,multi-center,single arm,real world study to evaluate safety and performance of Atezolizumab plus chemotherapy in patients with extensive-stage small-cell lung cancer,and also to explore potential biomarkers for Immune-related Adverse Events.",
+      "detailedDescription": "In 2018,the results of IMpower 133 were reported on WCLC.Meanwhile,the data was published in NEJM.Atezolizumab combined with carboplatin and etoposide for extensive stage small cell lung cancer was recommended as the first by NCCN guidelines quickly.\n\nAtezolizumab plus chemotherapy was approved by NMPA on Feb 13,2020,making Atezolizumab for 1L ES-SCLC in China.\n\nReal world study can reflect the efficacy and safety of treatment in clinical practice.Based on the research of public database,the prospective cohort study had been reported,but the study based on Chinese patients still left weak point."
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 300,
+        "type": "ESTIMATED"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically confirmed ES-SCLC (per the Veterans Administration Lung Study Group \\[VALG\\] staging system)\n* No prior systemic treatment for ES-SCLC\n* 18-80 years old, or more than 10 months of expected natural survival;\n* Eastern Cooperative Oncology Group performance status of 0 or 1 or 2\n* Measurable disease, as defined by RECIST v1.1 Adequate hematologic and end organ function\n* Treatment-free for at least 6 months since last chemo/radiotherapy, among those treated (with curative intent) with prior chemo/radiotherapy for limited-stage SCLC\n* The subject must be willing and able to participate in the study procedures and to understand and sign the informed consent\n\nExclusion Criteria:\n\n* Pregnancy or breastfeeding, or intention of becoming pregnant during study treatment or within 5 months after the final dose of atezolizumab or 6 months after the final dose chemotherapy. Women of childbearing potential must have a negative serum pregnancy test result within 14 days prior to initiation of study treatment.\n\nPatients or family members cannot understand the conditions and goals of this study.\n\nThe subject has an estimated life expectancy of less than 10 months The subject is unable or unwilling to comply with the study requirements or follow-up schedule",
+      "maximumAge": "80 Years",
+      "minimumAge": "18 Years",
+      "samplingMethod": "PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "This study is a prospective, multi-center, single-arm, real-world study to evaluate safety and performance of Atezolizumab plus chemotherapy in patients with extensive-stage small-cell lung cancer, and also to explore potential biomarkers for Immune-related Adverse Events.\n\nPeople with ES-SCLC will be included in the study according to the eligibility criteria."
+    },
+    "identificationModule": {
+      "briefTitle": "Real World Study of Efficacy and Safety of Atezolizumab Plus Chemotherapy in Chinese Patients With ES-SCLC",
+      "nctId": "NCT04663438",
+      "officialTitle": "First-line Atezolizumab Plus Chemotherapy in Patients With Extensive-stage Small-cell Lung Cancer:a Real World,Single Arm,Multicenter,Prospective Study in China",
+      "orgStudyIdInfo": {
+        "id": "ZS-2407"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Peking Union Medical College Hospital"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Duration of overall survival",
+          "measure": "OS",
+          "timeFrame": "Baseline until death from any cause(up to approximately 23 months)"
+        },
+        {
+          "description": "Percentage of participants with Immune-related",
+          "measure": "irAE",
+          "timeFrame": "Baseline until up to 90 days after end of treatment(up to approximately 46 months) and related biomarkers"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Duration of Progression-Free Survival as assessed by the Investigator using Recist v1.1",
+          "measure": "PFS",
+          "timeFrame": "Baseline until PD or death,whichever occurs first(up to approximately 23months)]"
+        },
+        {
+          "description": "Biomarkers:CD 4+,CD28+,PD L1,TMB etc.",
+          "measure": "Treatment related biomarkers",
+          "timeFrame": "Baseline until PD or death,whichever occurs during this period(up to approximately 23months)]"
+        },
+        {
+          "description": "QL as assessed by using EORTC",
+          "measure": "Quality of Life (QL)",
+          "timeFrame": "Baseline until PD or death,whichever occurs during this period(up to approximately 23months)]"
+        },
+        {
+          "description": "QLQ C30 Score and EORTC QLQ Lung cancer module (LC13)Score",
+          "measure": ") Score",
+          "timeFrame": "Baseline until PD or death,whichever occurs during this period(up to approximately 23months)]"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Jemal A, Bray F, Center MM, Ferlay J, Ward E, Forman D. Global cancer statistics. CA Cancer J Clin. 2011 Mar-Apr;61(2):69-90. doi: 10.3322/caac.20107. Epub 2011 Feb 4.",
+          "pmid": "21296855",
+          "type": "RESULT"
+        },
+        {
+          "citation": "Govindan R, Page N, Morgensztern D, Read W, Tierney R, Vlahiotis A, Spitznagel EL, Piccirillo J. Changing epidemiology of small-cell lung cancer in the United States over the last 30 years: analysis of the surveillance, epidemiologic, and end results database. J Clin Oncol. 2006 Oct 1;24(28):4539-44. doi: 10.1200/JCO.2005.04.4859.",
+          "pmid": "17008692",
+          "type": "RESULT"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER_GOV",
+          "name": "Beijing Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "China-Japan Friendship Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "Beijing Chest Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "Beijing Chao Yang Hospital"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Peking Union Medical College Hospital"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Peking Union Medical College Hospital",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2021-05-30",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-12-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-12-04",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2020-12-30",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2020-06-30",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2020-12",
+      "studyFirstPostDateStruct": {
+        "date": "2020-12-11",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-12-04",
+      "studyFirstSubmitQcDate": "2020-12-04"
+    }
+  }
+}

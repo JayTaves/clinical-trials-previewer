@@ -1,0 +1,363 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D003841",
+          "term": "Deoxycytidine"
+        },
+        {
+          "id": "D003562",
+          "term": "Cytidine"
+        },
+        {
+          "id": "D011741",
+          "term": "Pyrimidine Nucleosides"
+        },
+        {
+          "id": "D011743",
+          "term": "Pyrimidines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D061067",
+          "term": "Antibodies, Monoclonal, Humanized"
+        },
+        {
+          "id": "D000911",
+          "term": "Antibodies, Monoclonal"
+        },
+        {
+          "id": "D000906",
+          "term": "Antibodies"
+        },
+        {
+          "id": "D007136",
+          "term": "Immunoglobulins"
+        },
+        {
+          "id": "D007162",
+          "term": "Immunoproteins"
+        },
+        {
+          "id": "D001798",
+          "term": "Blood Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D012712",
+          "term": "Serum Globulins"
+        },
+        {
+          "id": "D005916",
+          "term": "Globulins"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000093542",
+          "term": "Gemcitabine"
+        },
+        {
+          "id": "D000077594",
+          "term": "Nivolumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2021-09-20",
+            "type": "ACTUAL"
+          }
+        }
+      },
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants receive gemcitabine IV over 30 minutes and nivolumab IV over 60 minutes on day 1. Treatment repeats every 2 weeks for up to 4 courses in the absence of disease progression or unacceptable toxicity",
+          "interventionNames": [
+            "Drug: Gemcitabine",
+            "Biological: Nivolumab"
+          ],
+          "label": "Treatment (gemcitabine, nivolumab)",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Treatment (gemcitabine, nivolumab)"
+          ],
+          "description": "Given IV",
+          "name": "Gemcitabine",
+          "otherNames": [
+            "dFdC",
+            "dFdCyd",
+            "Difluorodeoxycytidine"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (gemcitabine, nivolumab)"
+          ],
+          "description": "Given IV",
+          "name": "Nivolumab",
+          "otherNames": [
+            "BMS-936558",
+            "MDX-1106",
+            "NIVO",
+            "ONO-4538",
+            "Opdivo"
+          ],
+          "type": "BIOLOGICAL"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Carcinoma",
+        "Stage IV Lung Cancer AJCC v8",
+        "Stage IVA Lung Cancer AJCC v8",
+        "Stage IVB Lung Cancer AJCC v8"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Winston-Salem",
+          "country": "United States",
+          "facility": "Wake Forest University Health Sciences",
+          "geoPoint": {
+            "lat": 36.09986,
+            "lon": -80.24422
+          },
+          "state": "North Carolina",
+          "zip": "27157"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II pilot trial studies how well gemcitabine and nivolumab work in treating participants with small cell lung cancer that has spread to other parts of the body after other treatments have failed. Drugs used in chemotherapy, such as gemcitabine, work in different ways to stop the growth of tumor cells, either by killing the cells, by stopping them from dividing, or by stopping them from spreading. Monoclonal antibodies, such as nivolumab, may interfere with the ability of tumor cells to grow and spread. Giving second-line gemcitabine and nivolumab may work better in treating participants with small cell lung cancer.",
+      "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. To compare response rate (RR) of gemcitabine and nivolumab (G+N) after 4 cycles (8 weeks) to historical controls treated with nivolumab alone.\n\nSECONDARY OBJECTIVES:\n\nI. To compare median overall survival (OS) of G+N to historical controls treated with nivolumab alone.\n\nII. To compare median progression-free survival (PFS) of G+N to historical controls treated with nivolumab alone.\n\nIII. To evaluate for tolerability of G+N at each treatment cycle and then every 8 weeks after treatment is completed.\n\nEXPLORATORY OBJECTIVES:\n\nI. To correlate immunophenotypic changes among lymphocytes (quantitative measurements of CD4 and CD8 T-cells) with radiographic response and overall survival before treatment, after treatment and between 8-12 weeks after treatment.\n\nII. Among those patients with tumor mutation burden (TMB) status available, to describe the association between TMB (low, medium, or high) and RR, OS, and PFS.\n\nIII. Assess the patient perspective of symptomatic adverse events using self-reported items from the National Cancer Institute (NCI) Patient Reported Outcomes-Common Terminology Criteria for Adverse Events (PRO-CTCAE).\n\nOUTLINE:\n\nParticipants receive gemcitabine intravenously (IV) over 30 minutes and nivolumab IV over 60 minutes on day 1. Treatment repeats every 2 weeks for up to 4 courses in the absence of disease progression or unacceptable toxicity.\n\nAfter completion of study treatment, participants are followed up at 30 days, 6-10 weeks, and every 8 weeks thereafter."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 14,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients must have histologically or cytologically confirmed incurable SCLC and have had prior treatment with platinum-based chemotherapy. High-grade neuroendocrine tumors that are suspected to be of bronchopulmonary origin can be enrolled if they have had prior treatment with a SCLC chemotherapy regimen (e.g. platinum plus etoposide).\n* Patients should not be demonstrating end-organ damage due to rapid progression of disease based on the most recent assessment of the treating physician.\n* Patients must have radiographically measurable metastatic disease by Response Evaluation Criteria in Solid Tumors (RECIST) criteria.\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0-2.\n* Absolute neutrophil count \\>= 1,500/mcL.\n* Platelets \\>= 100,000/mcL.\n* Chemotherapy agents are known to be teratogenic, therefore women of child-bearing potential and men must agree to use adequate contraception (hormonal or barrier method of birth control) prior to study entry and for the duration of study participation. Should a woman become pregnant or suspect she is pregnant while participating in this study, she should inform her treating physician immediately.\n* Ability to understand and the willingness to sign an Institutional Review Board (IRB)-approved informed consent document.\n\nExclusion Criteria:\n\n* Patients who have previously received either gemcitabine or an immune checkpoint inhibitor can be enrolled.\n* Emergent need for palliative radiation.\n* Patients may not be receiving any other investigational agents for the treatment of nonsmall cell lung cancer.\n* History of allergic reaction to gemcitabine.\n* Uncontrolled intercurrent illness including, but not limited to ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements.\n* Pregnant women are excluded from this study because of the potential for teratogenic or abortifacient effects with chemotherapy. Because there is an unknown but potential risk for adverse events in nursing infants secondary to treatment of the mother with chemotherapy, breastfeeding should be discontinued.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Subsequent Line Gemcitabine and Nivolumab in Treating Participants With Metastatic Small Cell Lung Cancer",
+      "nctId": "NCT03662074",
+      "officialTitle": "Phase II Pilot Study of Subsequent Line Gemcitabine and Nivolumab for Advanced SCLC",
+      "orgStudyIdInfo": {
+        "id": "IRB00051024"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Wake Forest University Health Sciences"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "CTRP (Clinical Trial Reporting Program)",
+          "id": "NCI-2018-01803",
+          "type": "REGISTRY"
+        },
+        {
+          "domain": "Wake Forest University Health Sciences",
+          "id": "CCCWFU 62418",
+          "type": "OTHER"
+        },
+        {
+          "id": "P30CA012197",
+          "link": "https://reporter.nih.gov/quickSearch/P30CA012197",
+          "type": "NIH"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Objective RR (complete response \\[CR\\] + partial response \\[PR\\]) will be compared between this study sample and a historical benchmark value of 10%. For this comparison we will use a one-sample test of proportion.\n\n* Complete Response (CR): Disappearance of all target lesions.\n* Partial Response (PR): Decrease by ≥ 30% in sum of longest diameter of target lesions.\n* Stable Disease (SD): Not meeting criteria for CR, PR, or PD.\n* Progressive Disease (PD): Increase by ≥ 20% in sum of longest diameter of target lesions or the appearance of one or more new lesions.\n\nThe response in non-target lesions is defined as follows:\n\n* Complete Response (CR): Complete disappearance of all non-target lesions.\n* Stable Disease (SD): Persistence of one or more non-target lesion(s).\n* Progressive Disease (PD): Appearance of one or more new lesions and/or unequivocal progression of existing non-target lesions.",
+          "measure": "Number of Participants With Positive Responses to Therapy Per Response Evaluation Criteria in Solid Tumors (RECIST)",
+          "timeFrame": "Up to 8 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "OS will be estimated using standard Kaplan Meier survival analysis methods.",
+          "measure": "Overall Survival (OS) - Number of Participants",
+          "timeFrame": "Duration of time from the start of treatment to date of death, assessed up to 2 years"
+        },
+        {
+          "description": "A median value (months) of overall survival will be estimated using standard Kaplan Meier survival analysis methods.",
+          "measure": "Overall Survival (OS) - Months",
+          "timeFrame": "Duration of time from the start of treatment to date of death, assessed up to 2 years"
+        },
+        {
+          "description": "Progression-free survival will be estimated using standard Kaplan Meier survival analysis methods. Progression-Free Survival (PFS) is defined as the duration of time from the start of treatment to the time of investigator assessed progression or death. Progressive Disease (PD): Increase by ≥ 20% in sum of longest diameter of target lesions or the appearance of one or more new lesions",
+          "measure": "Progression-free Survival (PFS) - Number of Participants",
+          "timeFrame": "Duration of time from the start of treatment to the time of investigator assessed progression or death, assessed up to 2 years"
+        },
+        {
+          "description": "A median value (months) of progressive-free survival will be estimated using standard Kaplan Meier survival analysis methods. Progressive Disease (PD): Increase by ≥ 20% in sum of longest diameter of target lesions or the appearance of one or more new lesions",
+          "measure": "Progression-free Survival (PFS) - Months",
+          "timeFrame": "Duration of time from the start of treatment to the time of investigator assessed progression or death, assessed up to 2 years"
+        },
+        {
+          "description": "Toxicity rates will be estimated by responder status and presented overall and by body site per Common Terminology Criteria for Adverse Events (CTCAE) version 5.0",
+          "measure": "Number of Adverse Events",
+          "timeFrame": "Up to 2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "isUsExport": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "NIH",
+          "name": "National Cancer Institute (NCI)"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Wake Forest University Health Sciences"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2022-02-03",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-03",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-07-30",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2020-10-07",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2021-11-12",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2021-08-18",
+      "resultsFirstSubmitQcDate": "2021-10-15",
+      "startDateStruct": {
+        "date": "2018-11-07",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-07",
+      "studyFirstPostDateStruct": {
+        "date": "2018-09-07",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-09-05",
+      "studyFirstSubmitQcDate": "2018-09-05",
+      "whyStopped": "After interim analysis decided not to move forward with continuing the trial."
+    }
+  }
+}

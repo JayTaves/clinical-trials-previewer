@@ -1,0 +1,343 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012120",
+          "term": "Respiration Disorders"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D012818",
+          "term": "Signs and Symptoms, Respiratory"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D004417",
+          "term": "Dyspnea"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D004151",
+          "term": "Dipeptides"
+        },
+        {
+          "id": "D009842",
+          "term": "Oligopeptides"
+        },
+        {
+          "id": "D010455",
+          "term": "Peptides"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D017706",
+          "term": "Lisinopril"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Beginning within 7 days of beginning radiation therapy, patients receive lisinopril PO QD on days 1-7.",
+          "interventionNames": [
+            "Drug: lisinopril"
+          ],
+          "label": "Arm I (lisinopril)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Beginning within 7 days of beginning radiation therapy, patients receive placebo PO QD on days 1-7.",
+          "interventionNames": [
+            "Drug: placebo"
+          ],
+          "label": "Arm II (placebo)",
+          "type": "PLACEBO_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm I (lisinopril)"
+          ],
+          "description": "Given PO",
+          "name": "lisinopril",
+          "otherNames": [
+            "Prinivil",
+            "Zestril"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm II (placebo)"
+          ],
+          "description": "Given PO",
+          "name": "placebo",
+          "otherNames": [
+            "PLCB"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Dyspnea",
+        "Non-small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Scottsdale",
+          "country": "United States",
+          "facility": "Mayo Clinic in Arizona",
+          "geoPoint": {
+            "lat": 33.50921,
+            "lon": -111.89903
+          },
+          "state": "Arizona",
+          "zip": "85259"
+        },
+        {
+          "city": "Rochester",
+          "country": "United States",
+          "facility": "Mayo Clinic",
+          "geoPoint": {
+            "lat": 44.02163,
+            "lon": -92.4699
+          },
+          "state": "Minnesota",
+          "zip": "55905"
+        },
+        {
+          "city": "Omaha",
+          "country": "United States",
+          "facility": "University of Nebraska Medical Center",
+          "geoPoint": {
+            "lat": 41.25626,
+            "lon": -95.94043
+          },
+          "state": "Nebraska",
+          "zip": "68198"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This pilot clinical trial studies lisinopril in reducing shortness of breath caused by radiation therapy in patients with lung cancer. Lisinopril may decrease the side effects caused by radiation therapy in patients with lung cancer.",
+      "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. To explore the adverse event profile of lisinopril, during and after external beam radiation therapy (RT) to the lung.\n\nSECONDARY OBJECTIVES:\n\nI. To explore the level of patient-reported acute respiratory distress (dyspnea) during and after external beam RT.\n\nII. To explore the level of patient-reported symptoms during and after external beam RT.\n\nIII. To explore the impact of lisinopril treatment on patient quality of life (QOL) during and after external beam RT.\n\nOUTLINE: Patients are randomized to 1 of 2 treatment arms.\n\nARM I: Beginning within 7 days of beginning radiation therapy, patients receive lisinopril orally (PO) once daily (QD) on days 1-7.\n\nARM II: Beginning within 7 days of beginning radiation therapy, patients receive placebo PO QD on days 1-7.\n\nIn both arms, treatment repeats every 7 days for until 3 months after completion of radiation therapy in the absence of disease progression or unacceptable toxicity."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        },
+        "primaryPurpose": "SUPPORTIVE_CARE"
+      },
+      "enrollmentInfo": {
+        "count": 23,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histological confirmation of small cell and non-small cell carcinoma of the lung receiving thoracic radiotherapy \\> 45 Gy, with volume of lung receiving 20 Gy or more (V20Gy) \\>= 20%\n* Eastern Cooperative Oncology Group (ECOG) performance status (PS) 0, 1 or 2\n* Absolute neutrophil count (ANC) \\>= 1500/mm\\^3\n* Platelet count \\>= 100,000/mm\\^3\n* Hemoglobin \\> 9.0 g/dL\n* Creatinine clearance \\>= 30 mL/min as calculated using actual body weight and Cockroft Gault formula\n* Initial physical exam with systolic blood pressure (BP) of \\> 100 mmHg and diastolic BP of \\> 60 mmHg\n* Potassium within institutional normal limits\n* Sodium within institutional normal limits\n* Negative pregnancy test done =\\< 14 days prior to registration, for women of childbearing potential only\n* Ability to complete questionnaire(s) by themselves or with assistance\n* Provide informed written consent\n* Willing to return to enrolling institution for follow-up (during the active monitoring phase of the study)\n* Willing to provide blood samples for correlative research purposes\n\nExclusion Criteria:\n\n* Co-morbid systemic illnesses or other severe concurrent disease which, in the judgment of the investigator, would make the patient inappropriate for entry into this study or interfere significantly with the proper assessment of safety and toxicity of the prescribed regimens\n* Uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements\n* Other active malignancy =\\< 3 years prior to registration; EXCEPTIONS: Non-melanotic skin cancer or carcinoma-in-situ of the cervix; NOTE: If there is a history or prior malignancy, they must not be receiving other specific treatment (e.g., maintenance or adjuvant chemotherapy or hormonal therapy) for their cancer\n* History of myocardial infarction =\\< 6 months prior to registration, or congestive heart failure requiring use of ongoing maintenance therapy for life-threatening ventricular arrhythmias\n* History of prior radiation therapy treatment to the lungs or thorax\n* Existing contraindications to angiotensin-converting enzyme (ACE) inhibitors such as hypersensitivity to ACE inhibitors, bilateral renal artery stenosis, angioedema, or previously documented adverse drug reaction to ACE inhibitors\n* Any of the following:\n\n  * Pregnant women\n  * Nursing women\n  * Men or women of childbearing potential who are unwilling to employ adequate contraception\n* Use of ACE inhibitors (including lisinopril) or ACE receptor blockers (ARB) of any kind =\\< 90 days prior to registration",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Lisinopril in Reducing Shortness of Breath Caused by Radiation Therapy in Patients With Lung Cancer",
+      "nctId": "NCT01880528",
+      "officialTitle": "A Double-Blind Pilot Study to Measure the Effect of Lisinopril vs. Placebo on Pulmonary Distress in Patients Receiving External Beam Radiotherapy to the Lung",
+      "orgStudyIdInfo": {
+        "id": "MC1221"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Mayo Clinic"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "CTRP (Clinical Trial Reporting Program)",
+          "id": "NCI-2013-01139",
+          "type": "REGISTRY"
+        },
+        {
+          "id": "12-008062"
+        },
+        {
+          "id": "P30CA015083",
+          "link": "https://reporter.nih.gov/quickSearch/P30CA015083",
+          "type": "NIH"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Incidence of grade 3 or higher hypotension, acute kidney injury, allergic reaction, or anaphylaxis, as measured using the National Cancer Institute Common Terminology Criteria for Adverse Events (NCI CTCAE) version 4.0. Descriptive statistics of frequency (percentage) will be used to summarize adverse event (AE) incidence and severity in the lisinopril and placebo arms separately.",
+          "measure": "Incidence of Grade 3 or Higher Hypotension, Acute Kidney Injury, Allergic Reaction, or Anaphylaxis, as Measured Using the National Cancer Institute Common Terminology Criteria for Adverse Events (NCI CTCAE) Version 4.0",
+          "timeFrame": "Up to 3 months post-radiation therapy"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Acute respiratory distress (dyspnea), measured using of the maximum score, at any time, of the shortness of breath question (Item #4 \"How much shortness of breath do you have?\") on the Lung Cancer Symptom Scale (LCSS) (Worst Dyspnea Score). The LCSS tool contains 6 major symptoms associated with lung malignancies and their effect on overall symptomatic distress, functional activities, and global quality of life (QOL). The item scale ranges from 0-10 (0 = None; 10 = As much as it could be) where the LCSS scoring algorithm is applied to convert to a 0-100 point scale where 100 is best quality of life (QOL), for comparability. Patient scores range from 0 to 100, where 100 was best QOL (i.e. less pulmonary distress).",
+          "measure": "Acute Respiratory Distress (Dyspnea), Measured Using of the Maximum Score, at Any Time, of the Shortness of Breath Question (Item #4) on the LCSS (Worst Dyspnea Score)",
+          "timeFrame": "Up to 3 months post-radiation therapy"
+        },
+        {
+          "description": "Experience shortness of breath during exercise as measured using Item #3 (\"Over the past week, did you experience shortness of breath when you exercise or exert yourself?\") on the Symptom Experience Questionnaire (SEQ) at Baseline. The item scale ranges from 0-10 (0 = Not at all; 10 = As bad as it can be) where the SEQ scoring algorithm is applied to convert to a 0-100 point scale where 100 is best quality of life (QOL), for comparability.",
+          "measure": "Experience Shortness of Breath During Exercise as Measured Using Item #3 on the Symptom Experience Questionnaire (SEQ) at Week 4",
+          "timeFrame": "At Week 4"
+        },
+        {
+          "description": "Dyspnea when climbing as measured using item #5 (\"Were you short of breath when you climbed stairs?\") of the EORTC-QLQ-LC13 at Week 4. The item scale ranges from 1-4 (1 = Not at all; 4 = Very Much) where the EORTC-QLQ-LC13 scoring algorithm is applied to convert to a 0-100 point scale where 100 is best quality of life (QOL), for comparability.",
+          "measure": "Quality of Life (Dyspnea When Climbing Stairs) Assessed Using Item #5 of the European Organization for Research on the Treatment of Cancer Lung Cancer Module Survey (EORTC-QLQ-LC13) at Week 4",
+          "timeFrame": "At Week 4"
+        },
+        {
+          "description": "Total LCSS score as measured using the Lung Cancer Symptom Scale (LCSS) at Week 4. The item scale ranges from 0-10 (0 = None; 10 = As much as it could be) where the LCSS scoring algorithm is applied to convert to a 0-100 point scale where 100 is best quality of life (QOL), for comparability.",
+          "measure": "Total LCSS Score as Measure by the Lung Cancer Symptom Scale (LCSS) at Week 4",
+          "timeFrame": "At Week 4"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "NIH",
+          "name": "National Cancer Institute (NCI)"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Mayo Clinic"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2019-01-29",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2020-01-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2019-12-23",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2013-06-05",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2019-09-17",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2019-08-28",
+      "resultsFirstSubmitQcDate": "2019-08-28",
+      "startDateStruct": {
+        "date": "2013-05-31",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2019-12",
+      "studyFirstPostDateStruct": {
+        "date": "2013-06-19",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2013-06-15",
+      "studyFirstSubmitQcDate": "2013-06-18"
+    }
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D013713",
+          "term": "Teniposide"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "teniposide Injection, cisplatin for injection, serplulimab injection.",
+          "interventionNames": [
+            "Drug: Teniposide",
+            "Drug: serplulimab",
+            "Drug: cisplatin"
+          ],
+          "label": "teniposide, cisplatin and serplulimab",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "etoposide capsule, cisplatin for injection, serplulimab injection.",
+          "interventionNames": [
+            "Drug: Etoposide",
+            "Drug: serplulimab",
+            "Drug: cisplatin"
+          ],
+          "label": "etoposide, cisplatin and serplulimab",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "teniposide, cisplatin and serplulimab"
+          ],
+          "description": "To evaluate the efficacy and safety of teniposide regimen",
+          "name": "Teniposide",
+          "otherNames": [
+            "T"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "etoposide, cisplatin and serplulimab"
+          ],
+          "description": "For comparison",
+          "name": "Etoposide",
+          "otherNames": [
+            "E"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "etoposide, cisplatin and serplulimab",
+            "teniposide, cisplatin and serplulimab"
+          ],
+          "description": "Fixed regimen",
+          "name": "serplulimab",
+          "otherNames": [
+            "S"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "etoposide, cisplatin and serplulimab",
+            "teniposide, cisplatin and serplulimab"
+          ],
+          "description": "Fixed regimen",
+          "name": "cisplatin",
+          "otherNames": [
+            "P"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Guangzhou",
+          "country": "China",
+          "facility": "SUN-YAT-SEN University Cancer Center",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          },
+          "state": "Guangdong",
+          "status": "RECRUITING"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "To compare the efficacy and safety between teniposide, cisplatin and serplulimab regimen and etoposide, cisplatin and serplulimab regimen in the treatment of extensive stage small lung cancer",
+      "detailedDescription": "Two arms trial, PFS for outcome, for patients in extensive stage of SCLC"
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 90,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Has not received systematic treatment for extensive stage small cell lung cancer in the past\n* Extensive stage small cell lung cancer patients who have been pathologically proven to be intolerant to synchronous radiotherapy and chemotherapy\n* Patients who have previously received radiotherapy and chemotherapy for limited stage SCLC and have had an untreatable interval of at least 6 months from the end of systemic treatment to SCLC recurrence\n* Lesions can only be considered measurable if there is clear progression of a previously irradiated lesion after radiotherapy, and the previously irradiated lesion is not the only one\n* Age≥18 years\n* ECOG: 0-1\n* Expected survival time exceeds 3 months\n* Hb≥100g/L; ANC≥1.5×109/L; PLT≥100×109/L; WBC≥3.0×109/L; ALT and AST≤2.5×ULN(with tumor liver metastases, ≤5×ULN); TBIL≤1.5×ULN(with tumor liver metastases,≤3×ULN); Cr≤1.5×ULN or EGFR≥50ml/min; APTT, INR, PT≤1.5×ULN; LVEF≥50%\n* Women of childbearing age should agree to use contraceptive measures during the study period and within 6 months after the end of the study. Serum pregnancy test negative within 28 days prior to enrollment in the study, and must be a non lactating subject. Men should be subjects who agree to use contraception during the study period and within 6 months after the end of the study period\n* The subjects should sign an informed consent form and had good compliance\n\nExclusion Criteria:\n\n* Patients with unstable or clinically symptomatic brain metastases, including those with central symptoms, brain edema, and those requiring radiation therapy\n* Active autoimmune diseases that require systemic treatment (such as the use of disease relieving drugs, corticosteroids, or immunosuppressants) within the two years prior to enrollment\n* Diagnosed with immunodeficiency or receiving systemic glucocorticoid therapy or any other form of immunosuppressive therapy (dose\\>10mg/day prednisone or other effective hormones), and continuing to use within 2 weeks prior to enrollment\n* Within 5 years, the subject has previously or simultaneously suffered from other malignant tumors that have not been cured\n* With multiple factors that affect oral medication, such as inability to swallow, postoperative gastrointestinal resection, chronic diarrhea, and intestinal obstruction\n* Uncontrollable pleural effusion, pericardial effusion, or ascites that require repeated drainage\n* Spinal cord compression that cannot be cured or relieved by surgery and/or radiotherapy, or previously diagnosed spinal cord compression with no clinical evidence of disease stabilization for ≥ 1 week before enrollment after treatment\n* Within 2 weeks prior to enrollment, there was significant hemoptysis\n* Subjects who did not recover to ≤ CTCAE v5.0 level 1 due to adverse events caused by previous treatment (excluding hair loss)\n* Received significant surgical treatment or significant traumatic injury within 28 days prior to enrollment\n* Serious arterial/venous thrombotic events, such as cerebrovascular accidents, deep vein thrombosis, and pulmonary embolism, occurred within the 6 months prior to enrollment\n* Individuals with a history of psychiatric drug abuse who are unable to quit or have mental disorders\n* Subjects with poor blood pressure control (systolic blood pressure ≥ 140 mmHg or diastolic blood pressure ≥ 90 mmHg) (excluding patients who were able to control blood pressure with dual drugs before enrollment); 2) Suffering from grade I or above myocardial ischemia or infarction, arrhythmia (including male QTc ≥ 450ms (male), QTc ≥ 470ms (female)), and ≥ grade 2 congestive heart failure (New York Heart Association (NYHA) classification); 3) Active or uncontrolled severe infection (≥ CTCAE v5.0 level 2 infection); 4) Cirrhosis, active hepatitis \\[known carriers of hepatitis B virus (HBV) must exclude active HBV infection, i.e. HBV DNA positive (\\>1 × 104 copies/mL or\\>2000 IU/ml); Known hepatitis C virus infection (HCV) and HCV RNA positivity (\\>1 × 103 copies/mL, or other types of hepatitis or cirrhosis; 5) HIV test positive; 6) Urine routine indicates that urine protein is ≥ 3+, and it is confirmed that 24-hour urine protein quantification is greater than 3.0g;\n* No blood transfusion, albumin therapy, recombinant human thrombopoietin or colony stimulating factor (CSF) treatment was performed within 14 days prior to the first dose in this study\n* According to the researcher's judgment, there are accompanying diseases that seriously endanger the safety of the subjects or affect the completion of the study by the patients",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Teniposide, Cisplatin and Serplulimab for Treatment of ES-SCLC, a Randomized Controlled Study",
+      "nctId": "NCT07583511",
+      "officialTitle": "Comparison of Teniposide, Cisplatin and Serplulimab Regimen With Etoposide, Cisplatin and Serplulimab Regimen for Treatment of Extensive Stage Small Lung Cancer, a Random, Open Label, Positive Control, Multicenter Study",
+      "orgStudyIdInfo": {
+        "id": "TNBG-IIT001"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Sun Yat-sen University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Baseline tumor evaluation is conducted according to the RECIST 1.1 standard. Completed within 4 weeks before administration. Imaging (CT or MRI) examinations of the chest, abdomen, and head are performed. If necessary, appropriate methods (CT scan or MRI) can be used to examine any other known or suspected disease site (such as the pelvic cavity).",
+          "measure": "Progression Free Survival",
+          "timeFrame": "1 year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "isUsExport": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Sun Yat-sen University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Sun Yat-sen University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-12-01",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-05-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-05-07",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-05-01",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2024-02-01",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-05",
+      "studyFirstPostDateStruct": {
+        "date": "2026-05-13",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-07-23",
+      "studyFirstSubmitQcDate": "2026-05-07"
+    }
+  }
+}

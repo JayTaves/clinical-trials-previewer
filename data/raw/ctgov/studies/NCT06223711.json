@@ -1,0 +1,296 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000613593",
+          "term": "durvalumab"
+        },
+        {
+          "id": "D004358",
+          "term": "Drug Therapy"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Thoracic Radiochemotherapy concomitant 2 cycles of etoposide/platinum + durvalumab\n\nStereotactic radiotherapy of further tumor locations + durvalumab maintenance",
+          "interventionNames": [
+            "Radiation: Thoracic Radiochemotherapy",
+            "Drug: durvalumab",
+            "Radiation: Stereotactic radiotherapy of further tumor locations",
+            "Drug: Chemotherapy"
+          ],
+          "label": "Treatment",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Treatment"
+          ],
+          "description": "Radiotherapy to the primary tumor including mediastinal lymph node metastases is delivered in single fractions of 1.8Gy once daily up to a cumulative dose of 63.0Gy by intensity modulated radiation therapy (IMRT) or volumetric modulated arc therapy (VMAT).",
+          "name": "Thoracic Radiochemotherapy",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment"
+          ],
+          "description": "Durvalumab is administered in fixed dose 1500mg in q3w cycles concomitant to chemotherapy and q4w cycles during maintenance treatment",
+          "name": "durvalumab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment"
+          ],
+          "description": "Stereotactic radiotherapy is delivered to the up to four further tumor locations during durvalumab maintenance therapy and will be performed according to local standards with established dose and fractionation schemes in ablative doses depending on the affected organ system.",
+          "name": "Stereotactic radiotherapy of further tumor locations",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment"
+          ],
+          "description": "Concomitant chemotherapy consists of further two cycles platinum/etoposide q3w (summarized cycle 3-4).",
+          "name": "Chemotherapy",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small-cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Augsburg",
+          "country": "Germany",
+          "facility": "University Hospital Augsburg, Radiation Oncology",
+          "geoPoint": {
+            "lat": 48.37154,
+            "lon": 10.89851
+          },
+          "state": "Bavaria",
+          "status": "RECRUITING",
+          "zip": "86156"
+        },
+        {
+          "city": "Erlangen",
+          "country": "Germany",
+          "facility": "University Hospital Erlangen, Radiation Oncology",
+          "geoPoint": {
+            "lat": 49.59099,
+            "lon": 11.00783
+          },
+          "state": "Bavaria",
+          "status": "RECRUITING",
+          "zip": "91054"
+        },
+        {
+          "city": "Regensburg",
+          "country": "Germany",
+          "facility": "University Hospital Regensburg, Clinic and Polyclinic for Radiotherapy",
+          "geoPoint": {
+            "lat": 49.01513,
+            "lon": 12.10161
+          },
+          "state": "Bavaria",
+          "status": "RECRUITING",
+          "zip": "93053"
+        },
+        {
+          "city": "Mönchengladbach",
+          "country": "Germany",
+          "facility": "Kliniken Maria Hilf",
+          "geoPoint": {
+            "lat": 51.18539,
+            "lon": 6.44172
+          },
+          "state": "North Rhine-Westphalia",
+          "status": "RECRUITING",
+          "zip": "41063"
+        },
+        {
+          "city": "Homburg",
+          "country": "Germany",
+          "facility": "Saarland University Medical Center and Saarland University Faculty of Medicine, Clinic for Radiotherapy and Radiooncology",
+          "geoPoint": {
+            "lat": 49.32637,
+            "lon": 7.33867
+          },
+          "state": "Saarland",
+          "status": "RECRUITING",
+          "zip": "66421"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Open-label, single-arm, prospective multicenter phase II clinical trial to determine the efficacy of immunotherapy with durvalumab concomitant with radiochemotherapy, followed by durvalumab maintenance therapy in combination with stereotactic radiotherapy in extensive stage SCLC",
+      "detailedDescription": "This is an open-label, prospective, multi-center single-arm phase II trial. Patients with oligometastatic extensive stage SCLC will be enrolled in the trial. In this trial oligometastatic disease is defined as up to five tumor lesions, whereas the primary tumor including mediastinal lymph node metastases counts as one tumor lesion. The primary tumor including lymph node metastases must be suitable for radiochemotherapy and all distant metastases for stereotactic radiotherapy. Patients must have completed systemic therapy with two cycles of platinum/etoposide/durvalumab and have stable disease or partial response according to RECIST 1.1 criteria. After study inclusion, patients receive radiochemotherapy with concomitant durvalumab (MEDI4736). Concomitant chemotherapy consists of further two cycles platinum/etoposide q3w (summarized cycle 3-4). Dosing of chemotherapy is etoposide 90mg/m² body surface area (BSA) day 1-3 in combination with cisplatin 75mg/m² BSA on day 1 or carboplatin area under the curve (AUC) 5 mg/ml per minute on day 1. Split dose of platinum chemotherapy to 2-3 days is an allowed treatment option. Durvalumab is administered in fixed dose 1500mg in q3w cycles concomitant to chemotherapy and q4w cycles during maintenance treatment. Radiotherapy to the primary tumor including mediastinal lymph node metastases is delivered in single fractions of 1.8Gy once daily up to a cumulative dose of 63.0Gy by intensity modulated radiation therapy (IMRT) or volumetric modulated arc therapy (VMAT). In the following, stereotactic radiotherapy is delivered to the up to four further tumor locations during durvalumab maintenance therapy. Sequencing of radiotherapy of the primary tumor and metastases may be changed if radiotherapy of brain, vertebral or other symptomatic metastases is urgently necessary. Stereotactic radiotherapy will be performed according to local standards with established dose and fractionation schemes in ablative doses depending on the affected organ system."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 43,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nFor inclusion in the study patients must fulfill all of the following criteria:\n\n1. Histologically confirmed first diagnosis of ES-SCLC according to the Veterans Administration Lung Study Group (VALG) Staging System for SCLC1 (disease extension that cannot be treated within one radiation field).\n2. Oligometastatic disease defined as follows:\n\n   * Primary tumor with or without mediastinal or supraclavicular lymph node metastases (counts as one lesion if it can be treated within one radiation field).\n   * Up to four distant tumor lesions/metastases that can be treated with stereotactic radiotherapy (stereotactic radiotherapy of lung metastases in addition to radiochemotherapy of primary tumor should previously be discussed with the principal investigator).\n   * No cytologically confirmed malignant pleural effusion (in case of suspected malignant pleural effusion in imaging, pleurocentesis for cytological assessment is required).\n3. Stable disease (SD) or partial response (PR) according to RECIST 1.1 criteria after previous treatment with two cycles of platinum/etoposide/durvalumab.\n4. Adequate lung function defined as forced expiratory volume in the first second (FEV1) ≥1.3 liter in spirometry.\n5. Capable of giving signed informed consent which includes compliance with the requirements and restrictions listed in the informed consent form (ICF) and in this protocol. Written informed consent including European Union Data Privacy Directive obtained from the patient prior to performing any protocol-related procedures, including screening evaluations.\n6. Age \\> 18 years at time of study entry.\n7. Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.\n8. Body weight \\>30 kg.\n9. Adequate normal organ and marrow function as defined below:\n\n   * Hemoglobin ≥9.0 g/dL\n   * White Blood Cells (WBC) ≥ 3,000 per mm3\n   * Platelet count \\>100,000 per mm3\n   * Serum bilirubin ≤1.5 x institutional upper limit of normal (ULN). This will not apply to patients with confirmed Gilbert's syndrome (persistent or recurrent hyperbilirubinemia that is predominantly unconjugated in the absence of hemolysis or hepatic pathology), who will be allowed only in consultation with their physician.\n   * AST (SGOT)/ALT (SGPT) ≤2.5 x institutional upper limit of normal unless liver metastases are present, in which case it must be ≤5x ULN\n   * Calculated creatinine CL\\>40 mL/min by the Cockcroft-Gault formula\n10. Patient is willing and able to comply with the protocol for the duration of the study including undergoing treatment and scheduled visits and examinations including follow-up.\n11. Must have a life expectancy of at least 12 weeks.\n\nExclusion Criteria:\n\nPatients should not enter the study if any of the following exclusion criteria are fulfilled:\n\n1. Participation in another clinical study with an investigational product during the last 4 weeks.\n2. Concurrent enrolment in another clinical study, unless it is an observational (non-interventional) clinical study or during the follow-up period of an interventional study.\n3. Prior systemic anticancer therapy (chemotherapy, immunotherapy, targeted therapy), apart from two cycles of etoposide/platinum + durvalumab (prior chemotherapy/ immunotherapy/ targeted therapy for other malignancy treated with curative intent ≥5 years ago is no exclusion criterion).\n4. Any unresolved toxicity NCI CTCAE Grade ≥2 from previous chemo-immunotherapy (2 cycles of platinum/etoposide + durvalumab) with the exception of alopecia, vitiligo, and the laboratory values defined in the inclusion criteria\n\n   1. Patients with Grade ≥2 neuropathy will be evaluated on a case-by-case basis after consultation with the Study Physician.\n   2. Patients with irreversible toxicity not reasonably expected to be exacerbated by treatment with durvalumab may be included only after consultation with the Study Physician.\n5. Any concurrent chemotherapy, IP, biologic, or hormonal therapy for cancer treatment. Concurrent use of hormonal therapy for non-cancer-related conditions (e.g., hormone replacement therapy) is acceptable.\n6. Radiotherapy treatment to more than 30% of the bone marrow or with a wide field of radiation within 4 weeks of the first dose of study drug.\n7. Major surgical procedure (as defined by the investigator) within 28 days prior to the first dose of IP. Note: Local surgery of isolated lesions for palliative intent is acceptable.\n8. History of allogenic organ transplantation.\n9. Active or prior documented autoimmune or inflammatory disorders (including inflammatory bowel disease (e.g., colitis or Crohn's disease), diverticulitis (with the exception of diverticulosis), systemic lupus erythematosus, Sarcoidosis syndrome, or Wegener syndrome (granulomatosis with polyangiitis, Graves' disease, rheumatoid arthritis, hypophysitis, uveitis, etc.). The following are exceptions to this criterion:\n\n   1. Patients with vitiligo or alopecia\n   2. Patients with hypothyroidism (e.g., following Hashimoto syndrome) stable on hormone replacement\n   3. Any chronic skin condition that does not require systemic therapy\n   4. Patients without active disease in the last 5 years may be included but only after consultation with the study physician\n   5. Patients with celiac disease controlled by diet alone\n10. Uncontrolled intercurrent illness, including but not limited to, ongoing or active symptomatic infection, symptomatic congestive heart failure, uncontrolled hypertension, unstable angina pectoris, cardiac arrhythmia, QTcF (QT interval on ECG corrected using the Frederica's formula) \\>470 ms, interstitial lung disease, serious chronic gastrointestinal conditions associated with diarrhea, or psychiatric illness/social situations that would limit compliance with study requirement, substantially increase risk of incurring AEs or compromise the ability of the patient to give written informed consent.\n11. History of another primary malignancy except for\n\n    1. Malignancy treated with curative intent and with no known active disease ≥5 years before the first dose of IP and of low potential risk for recurrence\n    2. Adequately treated non-melanoma skin cancer or lentigo maligna without evidence of disease\n    3. Adequately treated carcinoma in situ without evidence of disease\n12. History of leptomeningeal carcinomatosis.\n13. History of active primary immunodeficiency.\n14. Known active hepatitis infection, positive hepatitis C virus (HCV) antibody, hepatitis B virus (HBV) surface antigen (HBsAg) or HBV core antibody (anti-HBc), at screening. Participants with a past or resolved HBV infection (defined as the presence of anti HBc and absence of HBsAg) are eligible. Participants positive for HCV antibody are eligible only if polymerase chain reaction is negative for HCV RNA.\n15. Known to have tested positive for human immunodeficiency virus (HIV) (positive HIV 1/2 antibodies) or active tuberculosis infection (clinical evaluation that may include clinical history, physical examination and radiographic findings).\n16. Current or prior use of immunosuppressive medication within 14 days before the first dose of durvalumab. The following are exceptions to this criterion:\n\n    1. Intranasal, inhaled, topical steroids, or local steroid injections (e.g., intra articular injection)\n    2. Systemic corticosteroids at physiologic doses not to exceed 10 mg/day of prednisone or its equivalent\n    3. Steroids as premedication for hypersensitivity reactions (e.g., CT scan premedication)\n17. Receipt of live attenuated vaccine within 30 days prior to the first dose of IP. Note: Patients, if enrolled, should not receive live vaccine whilst receiving IP and up to 30 days after the last dose of IP.\n18. Female patients who are pregnant or breastfeeding or male or female patients of reproductive potential who are not willing to employ effective birth control from screening to 90 days after the last dose of durvalumab monotherapy.\n19. Known allergy or hypersensitivity to any of the study drugs or any of the study drug excipients.\n20. Prior randomization or treatment in a previous durvalumab clinical study regardless of treatment arm assignment.\n21. Judgment by the investigator that the patient is unsuitable to participate in the study and the patient is unlikely to comply with study procedures, restrictions and requirements.\n22. Known allergy or hypersensitivity to IP or any excipient.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Durvalumab With Consolidative Radiochemotherapy and Ablative Stereotactic Radiotherapy in Oligometastatic ES-SCLC",
+      "nctId": "NCT06223711",
+      "officialTitle": "Durvalumab (MEDI4736) in Combination With Consolidative Radiochemotherapy and Ablative Stereotactic Radiotherapy in Extensive Stage SCLC",
+      "orgStudyIdInfo": {
+        "id": "DuCoRa-SCLC"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Universität des Saarlandes"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Efficacy of a treatment scheme consisting of thoracic radiotherapy concomitant to platinum/etoposide/durvalumab therapy followed by stereotactic radiotherapy concomitant to durvalumab maintenance to improve the one year PFS rate using investigator assessments according to RECIST 1.1",
+          "measure": "Progression-free survival (PFS) rate",
+          "timeFrame": "12 month"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "One-year OS rate",
+          "measure": "overall survival (OS)",
+          "timeFrame": "12 month"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Universität des Saarlandes"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-12",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-04-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-04-04",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-03",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2023-10-06",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-04",
+      "studyFirstPostDateStruct": {
+        "date": "2024-01-25",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2023-12-01",
+      "studyFirstSubmitQcDate": "2024-01-16"
+    }
+  }
+}

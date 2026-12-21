@@ -1,0 +1,478 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000613593",
+          "term": "durvalumab"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients will start with an induction phase (part 1). Patients with CR; PR or SD after the induction phase, will transfer to the maintenance phase (part 2). Patients with PD after the induction phase will transfer to the follow-up phase.\n\nInduction phase (part 1):\n\nPatients will receive durvalumab in combination with carboplatin and etoposide for 4 cycles of 21 days:\n\nMaintenance phase (part 2):\n\nPatients will receive durvalumab treatment up to PD or max. 2 years, i.e. 26 maintenance cycles, in combination with tRT:\n\nFollow up phase:\n\nPatients will be followed up for 24 months, every 8 weeks.",
+          "interventionNames": [
+            "Drug: Durvalumab",
+            "Drug: carboplatin",
+            "Drug: etoposide",
+            "Radiation: Thoracic radiotherapy"
+          ],
+          "label": "Durvalumab & thoratic radiotherapy",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Durvalumab & thoratic radiotherapy"
+          ],
+          "description": "Durvalumab: 1500 mg iv",
+          "name": "Durvalumab",
+          "otherNames": [
+            "MEDI4736"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Durvalumab & thoratic radiotherapy"
+          ],
+          "description": "Carboplatin: AUC 5 mg/mL/min iv",
+          "name": "carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Durvalumab & thoratic radiotherapy"
+          ],
+          "description": "Etoposide: 100 mg/m2 iv",
+          "name": "etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Durvalumab & thoratic radiotherapy"
+          ],
+          "description": "Thoracic radiotherapy: 39 Gy in 13 fractions, starting 3-8 weeks after day 1 of last cycle of induction treatment, over 2.5 weeks Prophylactic cranial irradiation (PCI) is allowed but optional: according to local practice, starting 3-8 weeks after day 1 of last cycle of induction treatment Follow up phase Patients will be followed up for 24 months, every 8 weeks.",
+          "name": "Thoracic radiotherapy",
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer",
+        "Lung Cancer"
+      ],
+      "keywords": [
+        "small cell lung cancer",
+        "lung cancer",
+        "ED-SCLC",
+        "Thoracic radiotherapy",
+        "Durvalumab",
+        "extensive-stage disease small cell lung cancer",
+        "Prospective",
+        "multicenter",
+        "single-arm",
+        "phase II trial",
+        "open-label",
+        "Carboplatin",
+        "Etoposide"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Aarau",
+          "country": "Switzerland",
+          "facility": "Kantonsspital Aarau",
+          "geoPoint": {
+            "lat": 47.39254,
+            "lon": 8.04422
+          },
+          "zip": "CH-5001"
+        },
+        {
+          "city": "Basel",
+          "country": "Switzerland",
+          "facility": "Universitaetsspital Basel",
+          "geoPoint": {
+            "lat": 47.55839,
+            "lon": 7.57327
+          },
+          "zip": "4031"
+        },
+        {
+          "city": "Bellinzona",
+          "country": "Switzerland",
+          "facility": "IOSI Ospedale Regionale di Bellinzona e Valli",
+          "geoPoint": {
+            "lat": 46.19278,
+            "lon": 9.01703
+          },
+          "zip": "6500"
+        },
+        {
+          "city": "Bern",
+          "country": "Switzerland",
+          "facility": "Inselspital Bern",
+          "geoPoint": {
+            "lat": 46.94809,
+            "lon": 7.44744
+          },
+          "zip": "3010"
+        },
+        {
+          "city": "Chur",
+          "country": "Switzerland",
+          "facility": "Kantonsspital Graubuenden",
+          "geoPoint": {
+            "lat": 46.84986,
+            "lon": 9.53287
+          },
+          "zip": "CH-7000"
+        },
+        {
+          "city": "Geneva",
+          "country": "Switzerland",
+          "facility": "Hôpitaux Universitaires de Genève",
+          "geoPoint": {
+            "lat": 46.20222,
+            "lon": 6.14569
+          },
+          "zip": "1211"
+        },
+        {
+          "city": "Männedorf",
+          "country": "Switzerland",
+          "facility": "Klinik Hirslanden",
+          "geoPoint": {
+            "lat": 47.25686,
+            "lon": 8.69893
+          },
+          "zip": "8708"
+        },
+        {
+          "city": "Männedorf",
+          "country": "Switzerland",
+          "facility": "Spital Männedorf",
+          "geoPoint": {
+            "lat": 47.25686,
+            "lon": 8.69893
+          },
+          "zip": "8708"
+        },
+        {
+          "city": "Olten",
+          "country": "Switzerland",
+          "facility": "Kantonsspital Olten",
+          "geoPoint": {
+            "lat": 47.34999,
+            "lon": 7.90329
+          },
+          "zip": "CH-4600"
+        },
+        {
+          "city": "Sankt Gallen",
+          "country": "Switzerland",
+          "facility": "Kantonsspital - St. Gallen",
+          "geoPoint": {
+            "lat": 47.42391,
+            "lon": 9.37477
+          },
+          "zip": "CH-9007"
+        },
+        {
+          "city": "Thun",
+          "country": "Switzerland",
+          "facility": "Regionalspital Thun",
+          "geoPoint": {
+            "lat": 46.75118,
+            "lon": 7.62166
+          },
+          "zip": "3600"
+        },
+        {
+          "city": "Villars-sur-Glâne",
+          "country": "Switzerland",
+          "facility": "HFR Freiburg - Kantonsspital",
+          "geoPoint": {
+            "lat": 46.79054,
+            "lon": 7.11717
+          },
+          "zip": "1752"
+        },
+        {
+          "city": "Winterthur",
+          "country": "Switzerland",
+          "facility": "Kantonsspital Winterthur",
+          "geoPoint": {
+            "lat": 47.50564,
+            "lon": 8.72413
+          },
+          "zip": "8401"
+        },
+        {
+          "city": "Zurich",
+          "country": "Switzerland",
+          "facility": "UniversitätsSpital Zürich",
+          "geoPoint": {
+            "lat": 47.36667,
+            "lon": 8.55
+          },
+          "zip": "8091"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Standard of care for Extensive-Stage Disease (ED) Small Cell Lung Cancer (SCLC) as first-line treatment is 4 to 6 cycles of platinum based chemotherapy (carboplatin or cisplatin) in combination with etoposide. However, the outcome of the disease remains poor with a median overall survival of approximately 10 months, mainly caused by rapid development of drug resistance. The risk of intrathoracic recurrences can be reduced and an improved 2-year survival can be achieved with the addition of thoracic radiotherapy (tRT).\n\nThe main objective of the trial is to evaluate the efficacy of tRT combined with maintenance durvalumab in SCLC after chemoimmunotherapy. Secondary objective is to evaluate the safety of tRT combined with maintenance durvalumab in SCLC after chemo-immunotherapy.\n\nFor this trial durvalumab is the IMP. Patients will start with an induction phase (part 1): Patients will receive durvalumab in combination with carboplatin and etoposide for 4 cycles of 21 days.\n\nPatients with CR; PR or SD after the induction phase, will transfer to the maintenance phase (part 2): Patients will receive durvalumab treatment up to PD or max. 2 years, i.e. 26 maintenance cycles, in combination with tRT.\n\nPatients with PD after the induction phase will transfer to the follow-up phase: Patients will be followed up for 24 months, every 8 weeks.",
+      "detailedDescription": "The prognosis of patients with advanced small cell lung cancer is poor. Despite chemotherapy and immunotherapy, median survival is only 12 months. The trial SAKK 15/19 is investigating whether thoracic radiotherapy and the administration of durvalumab can slow down the progression of the disease.\n\nIn patients with advanced small cell lung cancer, the standard therapy consists of 4-6 cycles of platinum-based chemotherapy plus etoposide with or without Atezolizumab. Nevertheless, the median overall survival of these patients is only 10-12 months, because resistance to the therapy usually develops rapidly.\n\nRadiotherapy and maintenance therapy with Durvalumab to activate the immune system The risk of intrathoracic progression of small cell lung cancer can be reduced by additional thoracic radiotherapy. It is assumed that the radiation not only has a direct cytotoxic effect on the tumor cells, but also stimulates an antitumor immune response.\n\nIn the trial SAKK 15/19, it is being investigated whether the combination of the monoclonal anti-PD-L1 antibody durvalumab with thoracic radiotherapy in patients with advanced small cell lung cancer can cause an even stronger activation of the immune system with an improved antitumoral immune response. The trial therapy (thoracic radiotherapy + durvalumab) is based on chemo-immunotherapy with carboplatin, etoposide and durvalumab. The primary endpoint of the trial is the progression-free rate after 12 months, secondary endpoints include progression-free survival, median overall survival and objective response rate.\n\nWhich patients can participate? The trial is open to patients with advanced small-cell lung cancer who have either metastases (stage IV) or whose lung tumor volume is so large that radiation therapy with curative intent is not possible as a first-line therapy (stage III-IV). Patients who have already received systemic therapy or thoracic radiotherapy because of the small cell lung carcinoma cannot participate.\n\nConduct of the trial\n\nParticipation in the trial is carried out in three phases for patients:\n\n* Induction therapy: Patients receive four cycles of chemo-immunotherapy with carboplatin, etoposide and durvalumab. One cycle lasts 21 days. In those patients who show a response or stable disease situation after completion of induction therapy, maintenance therapy follows. Maintenance therapy is not performed in patients whose disease has progressed further under induction therapy.\n* Maintenance therapy: Thoracic radiotherapy for 2.5-3 weeks (13 fractions of 3 Gray each) and administration of Durvalumab every 28 days for a maximum of two years.\n* Follow-up for two years."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "interventionModelDescription": "This is a prospective, multicenter, open-label, single-arm, phase II trial",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 46,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Written informed consent according to Swiss law and ICH-GCP E6(R2) regulations before registration and prior to any trial specific procedures\n* Histologically or cytologically1 confirmed extensive disease stage IV SCLC (T any, N any, M1 a/b) or T3-4 due to multiple lung nodules that are too extensive or have tumor/nodal volume that is too large to be encompassed in a tolerable radiation plan (according to American Joint Committee on Cancer Stage (8th edition)\n* Patients must be considered suitable to receive carboplatin with etoposide as 1st line treatment for the ED-SCLC\n* Patients with brain metastases are also eligible provided they are asymptomatic or treated central nervous system metastases and meet the following criteria:\n\n  * No ongoing requirement for corticosteroids at least 2 weeks prior to trial treatment\n  * No leptomeningeal disease\n* Patients with a prior malignancy other than SCLC and treated with curative intention are eligible, if all treatment of that malignancy was completed at least 2 years before registration and the patient has no evidence of disease at registration. Less than 2 years is acceptable for malignancies with low risk of recurrence and/or no late recurrence, after consultation with the Coordinating Investigator\n* Measurable disease per RECIST v1.1\n* Age ≥ 18 years\n* WHO performance status 0-1\n* Adequate pulmonary function: forced expiratory volume in one second FEV (1) ≥ 1.0 liter\n* Adequate bone marrow function:\n\n  * Absolute neutrophil count ≥ 1.5 x 109/L1\n  * Platelet count ≥ 100 x 109/L\n  * Hemoglobin ≥ 90 g/L\n* Adequate hepatic function:\n\n  * Total bilirubin ≤ 1.5 x ULN (except for patients with Gilbert's disease ≤ 3.0 x ULN)\n  * AST and/or ALT ≤ 2.5 x ULN (in patients with hepatic metastasis: AST and/or ALT ≤ 5.0 x ULN)\n* Adequate renal function measured (by the CKD-EPI formula) or calculated creatinine clearance ≥ 45 mL/min (by the Cockcroft-Gault formula)\n* Women of childbearing potential must use highly effective contraception, are not pregnant or lactating and agree not to become pregnant during trial treatment and until 90 days after the last dose of investigational drug. A negative serum pregnancy test performed within 7 days before registration is required for all women of childbearing potential\n* Men agree not to donate sperm or to father a child during trial treatment and until 90 days after the last dose of investigational drug\n\nExclusion criteria:\n\n* Spinal cord compression not definitively treated with surgery and/or radiation or previously diagnosed and treated spinal cord compression without evidence that disease has been clinically stable for ≥ 1 week prior to registration\n* Prior chemotherapy treatment for ED-SCLC\n* Any history of radiotherapy to the chest. Radiation therapy outside of the chest for palliative care (i.e., bone metastasis) is allowed but must be completed before first dose of -\n* Prior systemic treatment including immune checkpoint inhibitors against SCLC\n* Concomitant treatment within 30 days of registration with any other experimental drug and/or enrollment in another clinical trial\n* Concomitant use of other anti-cancer drugs or radiotherapy. Except surgery for local pain control\n* Severe or uncontrolled cardiovascular disease\n\n  * Congestive heart failure NYHA III or IV;\n  * Unstable angina pectoris\n  * History of myocardial infarction within the last 3 months\n  * Serious arrhythmias requiring medication (with exception of atrial fibrillation or paroxysmal supraventricular tachycardia)\n  * Uncontrolled hypertension\n* Uncontrolled or symptomatic hypercalcemia, i.e.\n\n  * \\> 1.5 mmol/L ionized calcium\n  * \\> 12 mg/dL or \\> 3 mmol/L corrected serum calcium\n* Known interstitial lung disease\n* Body weight ≤ 30 kg\n* Major surgical procedure (defined by the investigator) within 28 days prior to the first dose of durvalumab or anticipation of need for a major surgical procedure during the course of the trial\n* Known history of active primary immunodeficiency\n* Known history of human immunodeficiency virus (HIV) or active chronic Hepatitis C or Hepatitis B Virus infection or any uncontrolled active systemic infection requiring intravenous antimicrobial treatment\n* Known history of allogeneic organ transplantation\n* Active or prior documented autoimmune or inflammatory disorders including:\n\n  * Inflammatory bowel disease (e.g., colitis or Crohn's disease)\n  * Systemic lupus erythematosus\n  * Wegener syndrome (granulomatosis with polyangiitis, Graves' disease, rheumatoid arthritis, hypophysitis, uveitis, etc.)\n* Patients with eczema, psoriasis, lichen simplex chronicus are not permitted, except they are with dermatologic manifestations only (e.g., patients with psoriatic arthritis would be excluded) and meet the following conditions:\n\n  * Rash must cover less than 10% of body surface area\n  * Disease is well controlled at baseline and only requires low potency topical steroids\n  * No acute exacerbations of underlying condition within the last 12 months (not requiring psoralen plus ultraviolet A radiation \\[PUVA\\], methotrexate, retinoids, biologic agents, oral calcineurin inhibitors, high potency, or oral steroids)\n* Patients with a paraneoplastic syndrome (PNS) of autoimmune nature, requiring systemic treatment (systemic steroids or immunosuppressive agents) or has a clinical symptomatology suggesting worsening of PNS\n* History of idiopathic pulmonary fibrosis, organizing pneumonia (e.g., bronchiolitis obliterans), drug-induced pneumonitis, idiopathic pneumonitis, or evidence of active pneumonitis on screening thorax CT scan\n* Receipt of live attenuated vaccine within 30 days prior to the first dose of durvalumab\n* Concomitant or prior use, i.e. within 14 days before the first dose of durvalumab, of immunosuppressive medication including immunosuppressant, such as methotrexate, azathioprine and tumor necrosis factor (TNF)-α blockers, with the exceptions of:\n\n  * Intranasal, inhaled, topical steroids, or local steroid injections (e.g., intra articular injection)\n  * Systemic corticosteroids at physiological doses not to exceed 10 mg/day of prednisone or an equivalent corticosteroid\n  * Steroids as premedication for hypersensitivity reactions (e.g., CT scan premedication) and premedication for chemotherapy\n* Known hypersensitivity to the drugs used in this trial (carboplatin, etoposide, durvalumab)\n* Any other serious underlying medical, psychiatric, psychological, familial or geographical condition, which in the judgment of the investigator may interfere with the planned staging, treatment and follow-up, affect patient compliance or place the patient at high risk from treatment-related complications.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Thoracic Radiotherapy Plus Maintenance Durvalumab After First Line Carboplatin and Etoposide Plus Durvalumab in Extensive-stage Disease Small Cell Lung Cancer (ED-SCLC).",
+      "nctId": "NCT04472949",
+      "officialTitle": "Thoracic Radiotherapy Plus Maintenance Durvalumab After First Line Carboplatin and Etoposide Plus Durvalumab in Extensive-stage Disease Small Cell Lung Cancer (ED-SCLC). A Multicenter Single Arm Open Label Phase II Trial.",
+      "orgStudyIdInfo": {
+        "id": "SAKK 15/19"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Swiss Cancer Institute"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "PFR (RECIST v.1.1) at 12 months after registration, defined by the Kaplan-Meier estimator for progression-free survival (RECIST v.1.1) at 12 months (+ 4 weeks as we allow 4 weeks delay in the tumor assessment at 12 months).",
+          "measure": "Progression-free rate (PFR) (RECIST v.1.1)",
+          "timeFrame": "at 12 months after registration"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "PFS (RECIST v.1.1), defined as the time from registration until progression according to RECIST v1.1 or death from any cause, whichever occurs first. Patients without an event at the time of analysis and patients starting a new anticancer therapy in the absence of an event will be censored at the date of the last tumor assessment before the start of the new therapy, if any.",
+          "measure": "Progression-free survival (PFS) (RECIST v.1.1)",
+          "timeFrame": "From the date of registration until the date of progressive disease according to RECIST v1.1 or death, whichever occurs first, assessed up to 4 years after registration."
+        },
+        {
+          "description": "PFS (RECIST v.1.1) outside the brain, defined as progression-free survival, except that relapses in the brain will be censored.",
+          "measure": "Progression-free survival (PFS) (RECIST v.1.1) outside the brain",
+          "timeFrame": "From the date of registration until the date of progressive disease according to RECIST v1.1 or death, whichever occurs first, assessed up to 4 years after registration"
+        },
+        {
+          "description": "PFS-IND defined as the time from completion of induction chemotherapy until progression according to RECIST v1.1 or death from any cause, whichever occurs first. Patients without an event at the time of analysis and patients starting a new anticancer therapy in the absence of an event will be censored at the date of the last tumor assessment before the start of the new therapy, if any. PFS-IND will only be analyzed in patients who had CR, PR or SD after induction chemotherapy and started radiotherapy maintenance.",
+          "measure": "Progression-free survival (RECIST v.1.1) after induction chemotherapy (PFS-IND)",
+          "timeFrame": "From the date of completion of induction chemotherapy until the date of progressive disease according to RECIST v1.1 or death, whichever occurs first, assessed up to 4 years after registration"
+        },
+        {
+          "description": "OS defined as the time from registration until death from any cause. Patients without an event at the time of analysis will be censored at the date they were last known to be alive.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "From the date of registration until the date of death, assessed up to 4 years after registration"
+        },
+        {
+          "description": "ORR defined as proportion of patients achieving complete response (CR) or partial response (PR) according to RECIST v1.1 during trial treatment.",
+          "measure": "Objective response rate (ORR)",
+          "timeFrame": "From the date of registration until the date of progressive disease according to RECIST v1.1 or death, whichever occurs first, assessed up to 4 years after registration"
+        },
+        {
+          "description": "DOR defined as time from the date when a patient first meets the criteria for CR or PR according to RECIST v1.1, until documented progression, relapse or death due to disease progression, whichever occurs first. Patients without an event at the time of analysis and patients starting a new anticancer therapy in the absence of an event will be censored at the date of the last tumor assessment before the start of the new therapy, if any. DOR will only be analyzed in patients achieving CR or PR during trial treatment.",
+          "measure": "Duration of response (DOR)",
+          "timeFrame": "From the date of first CR or PR according to RECIST v1.1 until the date of progressive disease according to RECIST v1.1, relapse or death, whichever occurs first, assessed up to 4 years after registration"
+        },
+        {
+          "description": "AEs assessed according to NCI CTCAE 5.0.",
+          "measure": "Adverse events (AEs)",
+          "timeFrame": "From the date of registration to 90 days after last trial treatment"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Swiss Cancer Institute"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-12",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-20",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-12",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2021-06-25",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-10",
+      "studyFirstPostDateStruct": {
+        "date": "2020-07-16",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-07-10",
+      "studyFirstSubmitQcDate": "2020-07-10"
+    }
+  }
+}

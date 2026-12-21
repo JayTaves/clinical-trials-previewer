@@ -1,0 +1,283 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D011878",
+          "term": "Radiotherapy"
+        },
+        {
+          "id": "D004358",
+          "term": "Drug Therapy"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Radiation: Radiation Therapy",
+            "Drug: Chemotherapy"
+          ],
+          "label": "Standard Thoracic Radiotherapy",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "interventionNames": [
+            "Radiation: Hypofractionated Radiation Therapy",
+            "Drug: Chemotherapy"
+          ],
+          "label": "Hypofractionated Accelerated Thoracic Radiotherapy",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Standard Thoracic Radiotherapy"
+          ],
+          "description": "Standard RT using VMAT or IMRT. Accepted standard-of-care fractionation schedules include:\n\n* 60-66 Gy in 30-33 daily fractions\n* 40-45 Gy in 15 daily fractions\n* 45 Gy in 30 twice-daily fractions Radiotherapy will begin as early as feasible, preferably during chemotherapy cycle 1 or 2, and no later than cycle 3.",
+          "name": "Radiation Therapy",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "Hypofractionated Accelerated Thoracic Radiotherapy"
+          ],
+          "description": "Hypofractionated radiotherapy using VMAT or IMRT, prescribed to a total dose of 35 Gy in 5 fractions, with a SIB to 40 Gy for GTV where feasible. Radiotherapy will begin as early as feasible, preferably during chemotherapy cycle 1 or 2, and no later than cycle 3. Radiation will be delivered between chemotherapy cycles, ideally on days 15-20 of the respective cycle to avoid the anticipated chemotherapy nadir, and will not be administered on chemotherapy treatment days.",
+          "name": "Hypofractionated Radiation Therapy",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "Hypofractionated Accelerated Thoracic Radiotherapy",
+            "Standard Thoracic Radiotherapy"
+          ],
+          "description": "4-6 cycles of intravenous (IV) cisplatin (75 mg/m2) or carboplatin (area under the curve of 5-6 mg/mL × min) given on day 1 or day 1-3 and etoposide (100 mg/m2) on days 1 to 3 every 3 weeks. Oral etoposide (200 mg/m²) is permitted in urgent situations and/or when IV etoposide is not feasible, at the treating clinician's discretion.",
+          "name": "Chemotherapy",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Limited Stage Small-Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Radiotherapy",
+        "Small Cell Lung Cancer",
+        "LS-SCLC",
+        "Thoracic Radiotherapy",
+        "Hypofractionated Radiotherapy",
+        "Accelerated Radiotherapy",
+        "Progression-Free Survival",
+        "Radiation Dose Fractionation"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "London",
+          "country": "Canada",
+          "facility": "London Health Sciences Centre, Verspeeten Family Cancer Centre",
+          "geoPoint": {
+            "lat": 42.98339,
+            "lon": -81.23304
+          },
+          "state": "Ontario",
+          "zip": "N6A 5W9"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study aims to determine whether an abbreviated course of thoracic radiotherapy, delivered in five fractions over one week between chemotherapy cycles, improves progression-free survival compared with standard radiotherapy delivered concurrently with chemotherapy in patients with newly diagnosed limited-stage small cell lung cancer (LS-SCLC).",
+      "detailedDescription": "This is a multicentre, randomized clinical trial comparing two thoracic radiation therapy (RT) approaches for patients with newly diagnosed limited-stage small cell lung cancer (LS-SCLC).\n\nStandard treatment for LS-SCLC involves chemotherapy combined with thoracic radiation therapy. Conventional radiation schedules require daily or twice-daily treatments over several weeks. This study will investigate whether a shorter, accelerated course of radiotherapy can improve progression-free survival while reducing treatment burden.\n\nThe primary outcome is progression-free survival, defined as the time from randomization to disease progression or death. Secondary outcomes include overall survival, treatment-related toxicity, patient-reported quality of life, and treatment burden.\n\nThe study also includes exploratory translational research involving blood samples and radiation dosimetric analyses to better understand the biological effects of different radiation schedules.\n\nParticipants will be followed for up to five years after randomization to assess short- and long-term outcomes."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 150,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* New diagnosis of Limited-stage small cell lung cancer (LS-SCLC), eligible for curative intent concurrent chemoradiotherapy\n\n  \\-- Planned for immunotherapy and prophylactic cranial irradiation is allowed and encouraged\n* Eastern Cooperative Oncology Group (ECOG) performance status 0-2\n* Age 18 years or older\n* Life expectancy \\> 3 months\n* Willingness and ability to provide informed consent\n\nExclusion Criteria:\n\n* Prior thoracic radiation therapy (RT) which, in the opinion of the treating radiation oncologist, precludes the delivery of further thoracic RT\n\n  * If there has been prior thoracic RT, a composite of all RT plans must be created, and the dose constraints herein must still be met\n  * An allowance for 10% repair is permitted if at least 12 months have passed between the prior RT and the trial protocol specified RT\n* Serious medical comorbidities which, in the opinion of the treating radiation oncologist, preclude the delivery of RT\n\n  \\-- This includes interstitial lung disease\n* Patients who have started systemic treatment for LS-SCLC but are unable to start radiation with cycle 3 or earlier (delaying scheduled chemotherapy without clinical indication) is not permitted\n* Pregnant or lactating women\n* Inability to attend the full course of RT or planed follow-up visits",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "SHARP SCLC",
+      "briefTitle": "A Randomized Trial of Standard vs. Hypofractionated Accelerated Radiotherapy for Progression-Free Survival in Limited-Stage Small Cell Lung Cancer",
+      "nctId": "NCT07920549",
+      "officialTitle": "A Randomized Trial of Standard vs. Hypofractionated Accelerated Radiotherapy for Progression-Free Survival in Limited-Stage Small Cell Lung Cancer (SHARP-SCLC)",
+      "orgStudyIdInfo": {
+        "id": "ReDA 17092"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Progression-free survival (PFS) is defined as the time from randomization to the first occurrence of disease progression or death from any cause, whichever occurs first. Disease progression will be assessed using RECIST version 1.1 criteria. Participants without documented progression or death will be censored at the date of their last adequate disease assessment.",
+          "measure": "Progression-free survival",
+          "timeFrame": "From randomization to disease progression or death, assessed for up to 60 months."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Changes in quality of life as reported by the participant on the Functional Assessment of Cancer Therapy: Lung (FACT-L) and EuroQol 5-Dimension 5-Level (EQ-5D-5L) questionnaires",
+          "measure": "Changes in Quality of Life Measured by the Functional Assessment of Cancer Therapy: Lung (FACT-L), and EuroQol 5-Dimension 5-Level (EQ-5D-5L) Questionnaires",
+          "timeFrame": "From randomization to 60 months post-randomization"
+        },
+        {
+          "description": "Severity and grade of side effects of treatment as reported by the physician as grade 2 or greater, using the Common Terminology Criteria for Adverse Events (CTCAE) version 5.0.",
+          "measure": "Acute and Chronic Physician-Reported Toxicity Using Common Terminology Criteria for Adverse Events (CTCAE) Version 5.0",
+          "timeFrame": "From randomization to 60 months post-randomization"
+        },
+        {
+          "description": "Overall survival defined as time from randomization to death from any cause, or last follow-up, whichever occurs first",
+          "measure": "Overall Survival",
+          "timeFrame": "From randomization to 60 months post-randomization"
+        },
+        {
+          "description": "Freedom From Intrathoracic Progression defined as time from randomization to disease progression with the thorax, or last follow-up, whichever occurs first.",
+          "measure": "Freedom From Intrathoracic Progression",
+          "timeFrame": "From randomization to 60 months post-enrollment"
+        },
+        {
+          "description": "Freedom From Intracranial Progression defined as time from randomization to disease progression intracranially, or last follow-up, whichever occurs first.",
+          "measure": "Freedom From Intracranial Progression",
+          "timeFrame": "From randomization to 60 months post-randomization"
+        },
+        {
+          "description": "Patient-level data on survival, disease progression, treatment-related toxicity, healthcare utilization, and health-related quality of life (EQ-5D-5L) will inform a cost-effectiveness analysis, based on modelled costs and quality-adjusted life years.",
+          "measure": "Cost-Effectiveness Analysis",
+          "timeFrame": "From randomization to 60 months post-randomization"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2036-09",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-19",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-16",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2036-09",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-11",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2026-11",
+      "studyFirstPostDateStruct": {
+        "date": "2026-11-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-10-13",
+      "studyFirstSubmitQcDate": "2026-11-02"
+    }
+  }
+}

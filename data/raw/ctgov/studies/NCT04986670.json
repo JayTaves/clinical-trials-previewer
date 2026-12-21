@@ -1,0 +1,463 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D009748",
+          "term": "Nutrition Disorders"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D044342",
+          "term": "Malnutrition"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D003625",
+          "term": "Data Collection"
+        },
+        {
+          "id": "D004812",
+          "term": "Epidemiologic Methods"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        },
+        {
+          "id": "D017531",
+          "term": "Health Care Evaluation Mechanisms"
+        },
+        {
+          "id": "D011787",
+          "term": "Quality of Health Care"
+        },
+        {
+          "id": "D017530",
+          "term": "Health Care Quality, Access, and Evaluation"
+        },
+        {
+          "id": "D015991",
+          "term": "Epidemiologic Measurements"
+        },
+        {
+          "id": "D011634",
+          "term": "Public Health"
+        },
+        {
+          "id": "D004778",
+          "term": "Environment and Public Health"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D015596",
+          "term": "Nutrition Assessment"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "The oncology care team will provide participants with nutrition toolkit involving printed educational materials, a nutrition prescription, referral to registered dietitians (RDs) for remotely-delivered medical nutrition therapy counseling, and home-delivery of medically tailored meals.",
+          "interventionNames": [
+            "Behavioral: Nutritional Counseling",
+            "Other: Medically Tailored Meals (MTMs)",
+            "Behavioral: Nutrition Prescription",
+            "Other: Nutrition Assessment",
+            "Behavioral: Nutrition Toolkit",
+            "Behavioral: Monthly Emails"
+          ],
+          "label": "NutriCare",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "The oncology care team will provide participants with a nutrition toolkit involving printed educational materials.",
+          "interventionNames": [
+            "Behavioral: Nutrition Toolkit",
+            "Behavioral: Monthly Emails"
+          ],
+          "label": "NutriTool",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "NutriCare"
+          ],
+          "description": "Medical oncology providers will refer participants to oncology RDs for remotely delivered medical nutrition therapy counseling. For cohort 1, participants will receive nutrition counseling for 8 months. The counseling will be provided on a weekly basis during the first 6 months and every other week during the last 2 months (for cohort 1 only). For cohort 2, participants will receive nutrition counseling for 6 months. The ultimate frequency of nutrition counseling being provided to each participant will also be adjusted according to the participant's preference and needs.",
+          "name": "Nutritional Counseling",
+          "type": "BEHAVIORAL"
+        },
+        {
+          "armGroupLabels": [
+            "NutriCare"
+          ],
+          "description": "Medically tailored meals will be provided to participants in the intervention group for a total of 24 weeks for both cohorts. During the first 8 weeks of the intervention, 3 meals/day will be provided each week for a total of 168 meals per participant. It will be followed by less frequent meal provision during the subsequent 16 weeks following this schedule: 3 meals/day will be provided every other week for the next 8 weeks (a total of 84 meals per participant); and 3 meals/day will be provided every four weeks during the last 8 weeks (a total of 42 meals per participant). The number of meals provided to each participant may be adjusted according to participant's preference and needs.",
+          "name": "Medically Tailored Meals (MTMs)",
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "NutriCare"
+          ],
+          "description": "Oncology providers will advise participants with lung cancer to follow evidence-based nutrition recommendations using a Nutrition Prescription. The Nutrition Prescription aims to enhance providers' role in communicating basic nutrition advice to participants with lung cancer. It contains seven recommendations, adapted from the newly released Cancer Prevention Recommendations by WCRF/AICR with strong evidence-base.",
+          "name": "Nutrition Prescription",
+          "type": "BEHAVIORAL"
+        },
+        {
+          "armGroupLabels": [
+            "NutriCare"
+          ],
+          "description": "Oncology care providers will assess the nutritional status of patients with lung cancer using PG-SGA Short Form (the Scored Patient-Generated Subjective Global Assessment). PG-SGA is an interdisciplinary patient assessment in oncology and other chronic catabolic conditions. The short form contains four patient generated historical components (weight history, food intake symptoms, and activities and function).",
+          "name": "Nutrition Assessment",
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "NutriCare",
+            "NutriTool"
+          ],
+          "description": "Patients will receive a printed copy of a Nutrition Toolkit from providers. Evidence-based nutrition recommendations have been compiled for cancer survivors from 4 sources into a Nutrition Toolkit. The sources include: (1) AmericanCancer Society (ACS) Nutrition and Physical Activity Guidelines for Cancer Survivors; (2)World Cancer Research Fund / American Institute for Cancer Research (WFRF/AICR) Cancer Nutrition Guide; (3) National Cancer Institute (NCI) Eating Hints; and (4) National Comprehensive Cancer Network (NCCN) Guidelines for Cancer Survivors. The Nutrition Toolkit outlines topics about the impact of cancer treatment on dietary intake patterns and quality, strategies to manage treatment-related eating issues, maintaining a healthy weight post treatment, and evidence-based recommendations and practical. Nutrition Toolkit strategies for improving diet quality and maintaining an optimal weight for cancer survivors.",
+          "name": "Nutrition Toolkit",
+          "type": "BEHAVIORAL"
+        },
+        {
+          "armGroupLabels": [
+            "NutriCare",
+            "NutriTool"
+          ],
+          "description": "Monthly emails will be sent to participants to encourage the use of the toolkit with healthy recipes and general nutrition information.",
+          "name": "Monthly Emails",
+          "type": "BEHAVIORAL"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer, Small Cell",
+        "Lung Cancer Metastatic",
+        "Lung Cancer Recurrent",
+        "Treatment Side Effects",
+        "Lung Cancer, Non-small Cell",
+        "Nutritional Imbalance"
+      ],
+      "keywords": [
+        "lung cancer",
+        "malnutrition",
+        "vulnerability",
+        "medically tailored meals",
+        "nutrition counseling"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Tufts Medical Center",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02111"
+        },
+        {
+          "city": "Columbus",
+          "country": "United States",
+          "facility": "The James Cancer Hospital",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          },
+          "state": "Ohio",
+          "zip": "43210"
+        },
+        {
+          "city": "Philadelphia",
+          "country": "United States",
+          "facility": "Fox Chase Cancer Center",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          },
+          "state": "Pennsylvania",
+          "zip": "19111"
+        },
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "MD Anderson Cancer Center",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "zip": "77030"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The NutriCare study aims to develop, implement, and evaluate the efficacy of an innovative intervention strategy (medically tailored meals plus nutrition counseling) to integrate nutrition into the standard of care for oncology to improve outcomes of vulnerable patients with lung cancer. The NutriCare study evaluates the efficacy of the intervention on optimizing nutritional status, reducing treatment-related toxicities, and improving the quality of life of patients with lung cancer who are economically disadvantaged, uninsured, racial and ethnic minorities, elderly, and/or rural residents from four major medical centers in diverse regions of the United States (U.S.). There will be two cohorts for NutriCare with cohort 1 recruiting 150 patients completing an 8-month intervention and cohort 2 recruiting 120 patients completing a 6-month intervention."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "For the proposed study, we will randomize participants into two groups at a 1:1 ratio to an intervention or an enhanced control group. For participants randomized to the enhanced control group, the NutriTool, the oncology care team will provide participants with a nutrition toolkit involving printed educational materials. For participants randomized to the intervention group, the NutriCare, the oncology care team will additionally provide participants with home-delivery of medically tailored meals and referral to registered dietitians (RDs) for remotely-delivered nutrition counseling.",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "SUPPORTIVE_CARE"
+      },
+      "enrollmentInfo": {
+        "count": 299,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Adults (18+ years of age)\n2. Newly diagnosed patients with lung cancer (non-small cell and small cell lung cancer):\n\n   * Patients with stages I-III lung cancer:\n\n     1\\) starting multimodality therapy including chemoradiation (either concurrent or sequential), systemic treatment, or radiation alone; and may be followed by surgery; or 2) starting adjuvant therapy after lung resection ((chemotherapy alone, radiation alone, or chemoradiation (either concurrent or sequential))\n   * Patients with stage IV lung cancer or recurrent/metastatic:\n\n   Eligible at diagnosis and for up to 3 months after starting treatment\n\n   o Eastern Cooperative Oncology Group (ECOG) Performance Status (PS) 0-3\n3. Vulnerable patients who meet at least one of the following criteria:\n\n   * Economically disadvantaged (household gross monthly income at or below 130% of the Federal Poverty Level)\n   * Racial and ethnic minorities (African Americans, American Indians and Alaska Natives, Asians and Pacific Islanders, and Hispanics)\n   * No health insurance\n   * Elderly patients (ages 65 years or older)\n   * Reside in rural areas (non-metropolitan counties with less than 50,000 people)\n4. Voluntarily provide consent, HIPPA authorization form, and consent from treating oncologist.\n5. Able to speak and read English themselves or with minimal help.\n6. Able to receive medically-tailored meals for the course of the study if being assigned to the intervention arm, and willing to sign the MTM agreement.\n\nExclusion Criteria:\n\n1. Cognitively unable to consent or have physical or mental limitations that would prevent full participation in the program.\n2. Have medical conditions that significantly impact digestion, metabolism, or food intake (e.g., surgical loss of esophagus, stomach, or colon; pancreas dysfunction; brain surgery that alters cognition; severe food allergies; etc.) or have active metabolic or digestive illnesses (i.e., Celiac disease, IBS, renal insufficiency, hepatic insufficiency).\n3. Pregnant or planning to become pregnant during the study.\n4. Unable to receive medically-tailored meals for the course of the study if being assigned to the intervention arm, including lack of a permanent address to which meals can be delivered (a friend or home address is acceptable given it is used on a consistent basis), not having a fully functioning kitchen with a microwave or oven for cooking, not having a standard-sized refrigerator with a freezer with storage capacity to hold one week's worth of meals; or unwilling to sign the MTM agreement.",
+      "healthyVolunteers": false,
+      "maximumAge": "100 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "NutriCare Plus a Medically Tailored Meal Intervention Among Patients With Lung Cancer",
+      "nctId": "NCT04986670",
+      "officialTitle": "NutriCare Intervention on Optimizing Nutritional Status, Reducing Treatment-Related Toxicities, and Improving Quality of Life Among Vulnerable Patients With Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "STUDY00000203"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Tufts University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "description": "Nutrition counseling adherence (rate of attendance)",
+          "measure": "MTM Program Implementation",
+          "timeFrame": "From consent through study completion, 6 months [for cohort 2] or 8 months [for cohort 1]"
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "Change in diet quality and intake of key food groups and nutrients as assessed by the National Cancer Institute Diet History Questionnaire (DHQ III)",
+          "measure": "Nutritional Intake",
+          "timeFrame": "Baseline, 3-month, and 6 months [for cohort 2] or 8 months [for cohort 1]"
+        },
+        {
+          "description": "Change in weight measured in the clinic",
+          "measure": "Weight",
+          "timeFrame": "Recorded at each clinical visit. From date of beginning baseline until the date of completing the final (6 or 8 month) study visit, an average of 3-4 clinic visits dependent on course of treatment."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Change in food insecurity measured by the U.S. Department of Agriculture (USDA) Household Food Security Survey",
+          "measure": "Food Insecurity",
+          "timeFrame": "Baseline, 3-month, and 6 months [for cohort 2] or 8 months [for cohort 1]"
+        },
+        {
+          "description": "Change in patient-reported symptoms (fatigue, pain, nausea, vomiting, appetite loss, and sleep disturbance) as assessed by a Patient-Reported Outcomes version of the CTCAE (PRO-CTCAE)",
+          "measure": "Patient-reported Symptoms",
+          "timeFrame": "Baseline, 3-month, and 6 months [for cohort 2] or 8 months [for cohort 1]"
+        },
+        {
+          "description": "Change in patient-reported functional outcomes (physical, social, and cognitive functioning) assessed by General Anxiety Disorder-7 (GAD-7). The total score for the seven items ranges from 0 to 21 (0-4: minimal anxiety. 5-9: mild anxiety. 10-14: moderate anxiety. 15-21: severe anxiety).",
+          "measure": "Patient-reported Functional Outcomes - Anxiety",
+          "timeFrame": "Baseline, 3-month, and 6 months [for cohort 2] or 8 months [for cohort 1]"
+        },
+        {
+          "description": "Change in patient-reported functional outcomes (physical, social, and cognitive functioning) assessed by Patient Health Questionnaire-9 (PHQ-9). The total score for the nine items ranges from 0 to 27 (0-4: no depression, 5-9: mild depression, 10-14: moderate depression, 15-19: moderately severe depression, 20-27: severe depression).",
+          "measure": "Patient-reported Functional Outcomes - Depression",
+          "timeFrame": "Baseline, 3-month, and 6 months [for cohort 2] or 8 months [for cohort 1]"
+        },
+        {
+          "description": "Change in quality of life as assessed by the European Organisation for Research and Treatment of Cancer (EORTC) quality of life questionnaire (EORTC-QLQ-30). All of the scales and single-item measures range in score from 0 to100. A high scale score represents a higher response level. Thus a high score for a functional scale represents a high/healthy level of functioning, a high score for the global health status/QoL represents a high QoL, but a high score for a symptom scale/item represents a high level of symptomatology/problems.",
+          "measure": "Health-Related Quality of Life in Cancer Patients",
+          "timeFrame": "Baseline, 3-month, and 6 months [for cohort 2] or 8 months [for cohort 1]"
+        },
+        {
+          "description": "Change in quality of life as assessed by the European Organisation for Research and Treatment of Cancer (EORTC) quality of life questionnaire lung cancer module (EORTC-QLQ-LC13). All of the scales and single-item measures range in score from 0 to 100. A high score for the scales and single items represents a high level of symptomatology or problems.",
+          "measure": "Quality of Life in Lung Cancer Patients",
+          "timeFrame": "Baseline, 3-month, and 6 months [for cohort 2] or 8 months [for cohort 1]"
+        },
+        {
+          "description": "Rate of hospitalizations will assessed by medical record review and linkage with discharge data",
+          "measure": "Hospitalizations",
+          "timeFrame": "From baseline until the date of completing the 6 months [for cohort 2] or 8 months [for cohort 1] study visit."
+        },
+        {
+          "description": "Rate of ED visits assessed by medical record review and linkage with discharge data",
+          "measure": "ED visits",
+          "timeFrame": "From baseline until the date of completing the 6 months [for cohort 2] or 8 months [for cohort 1] study visit."
+        },
+        {
+          "description": "Rate of treatment-related toxicities assessed by the treating medical oncologist using the National Cancer Institute (NCI) Common Toxicity Criteria for Adverse Events (CTCAE)",
+          "measure": "Treatment-related Toxicities",
+          "timeFrame": "From baseline until the date of completing the 6 months [for cohort 2] or 8 months [for cohort 1] study visit."
+        },
+        {
+          "description": "Treatment completion (dose reductions and treatment delays) assessed by the treating medical oncologist",
+          "measure": "Treatment Compliance",
+          "timeFrame": "Recorded at each clinical visit. From date of beginning baseline until the date of completing the final (6 or 8 month) study visit, an average of 3-4 clinic visits dependent on course of treatment."
+        },
+        {
+          "description": "Change in gut microbiome via metagenomic whole shotgun sequencing (mWGS)",
+          "measure": "Gut Microbial Composition",
+          "timeFrame": "Baseline, 3-month, and 6 months [for cohort 2] or 8 months [for cohort 1]"
+        },
+        {
+          "description": "National Death Index search performed approximately 5 years after the final patient is enrolled.",
+          "measure": "Cancer Mortality",
+          "timeFrame": "5-8 Years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "NutriCare Study Website",
+          "url": "https://tuftsfoodismedicine.org/project/nutricare/"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "Fox Chase Cancer Center"
+        },
+        {
+          "class": "OTHER",
+          "name": "M.D. Anderson Cancer Center"
+        },
+        {
+          "class": "OTHER",
+          "name": "Ohio State University"
+        },
+        {
+          "class": "OTHER",
+          "name": "Tufts Medical Center"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Tufts University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Tufts University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2026-12-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-09-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-09-24",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2024-12-31",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2020-11-24",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2025-09",
+      "studyFirstPostDateStruct": {
+        "date": "2021-08-03",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-07-13",
+      "studyFirstSubmitQcDate": "2021-07-30"
+    }
+  }
+}

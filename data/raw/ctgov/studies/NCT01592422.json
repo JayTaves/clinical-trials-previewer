@@ -1,0 +1,226 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Subjects receive autologous cytokine-induced killer cell infusion every month",
+          "interventionNames": [
+            "Biological: Autologous cytokine-induced killer cell"
+          ],
+          "label": "Immunotherapy",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Best Supportive Care",
+          "interventionNames": [
+            "Other: Best Supportive Care"
+          ],
+          "label": "Best Supportive Care",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Immunotherapy"
+          ],
+          "description": "Subjects receive autologous cytokine-induced killer cell infusion every month in the absence of disease progression or unacceptable toxicity.",
+          "name": "Autologous cytokine-induced killer cell",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "armGroupLabels": [
+            "Best Supportive Care"
+          ],
+          "description": "Best Supportive Care in the absence of disease progression",
+          "name": "Best Supportive Care",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Small cell lung cancer",
+        "Maintenance therapy",
+        "Immunotherapy",
+        "Autologous cytokine-induced killer cell"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Nanning",
+          "country": "China",
+          "facility": "The people's Hospital of the Guangxi Zhuang Autonomous Region",
+          "geoPoint": {
+            "lat": 22.81667,
+            "lon": 108.31667
+          },
+          "state": "Guangxi",
+          "status": "RECRUITING",
+          "zip": "530021"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The role of maintenance therapy in the management of Small Cell Lung Cancer (SCLC) has not been confirmed. Many treatment modalities like chemotherapy, interferons and other biological agents have been tested as maintenance therapy in SCLC, but the results are disappointing. A marginal survival advantage is seen in maintenance with chemotherapy and interferon-alpha, however, the functioning status and immune system may get worse, which subsequently has a negative impact on patient's quality-of-life. Immunotherapy with autologous cytokine-induced killer (CIK) cells can activate the antitumor defense mechanism through stimulating immune response and altering the interaction between tumor and its host. This effect may result in improved tumor control and survival, as well as a better quality of life. To test the hypothesis, a randomized controlled study was conducted to compare CIK cells with best supportive care as maintenance therapy for SCLC."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 60,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically proven small cell lung cancer\n* Patients currently receiving 4-6 cycles of chemotherapy regimen with VP-16 and a platinum-based drug as first-line therapy in the absence of disease progression\n* Age between 18-75\n* Performance status ≤2\n* No uncontrolled metabolic disease, infection, and neurological disorders\n* No congestive heart failure, severe arrhythmia, and coronal atherosclerosis heart disease\n* Life expectancy more than three months.\n* Without contraindication of immunotherapy with autologous cytokine-induced killer cells\n* No other malignancies\n* Signed study-specific consent form prior to study entry\n\nExclusion Criteria:\n\n* Patients receiving other anti-tumor therapy (like thermotherapy)\n* Pregnant or lactating women\n* Allergy or unacceptable toxicity of immunotherapy with autologous cytokine-induced killer cells\n* Uncontrolled mental disorder\n* Patient having acute hepatitis virus infection, active tuberculosis, or other acute infectious diseases",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Maintenance Therapy With Autologous Cytokine-induced Killer Cells for Small Cell Lung Cancer",
+      "nctId": "NCT01592422",
+      "officialTitle": "Maintenance Immunotherapy With Autologous Cytokine-induced Killer Cells for Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "CIKSCLC-2012"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "People's Hospital of Guangxi Zhuang Autonomous Region"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Progression-free survival",
+          "timeFrame": "One year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Overall survival",
+          "timeFrame": "Two years"
+        },
+        {
+          "measure": "Quality-of-life",
+          "timeFrame": "2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "People's Hospital of Guangxi Zhuang Autonomous Region"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "People's Hospital of Guangxi Zhuang Autonomous Region",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2015-09",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2012-07-03",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2012-07-02",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2015-07",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2012-07"
+      },
+      "statusVerifiedDate": "2012-07",
+      "studyFirstPostDateStruct": {
+        "date": "2012-05-07",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2012-04-26",
+      "studyFirstSubmitQcDate": "2012-05-03"
+    }
+  }
+}

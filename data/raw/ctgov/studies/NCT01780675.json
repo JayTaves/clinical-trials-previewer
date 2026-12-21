@@ -1,0 +1,320 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-18"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Radiation. Prophylactic Cranial Irradiation: 10 times 2.5 Gy (total 25 Gy)",
+          "interventionNames": [
+            "Radiation: Radiation Prophylactic Cranial Irradiation"
+          ],
+          "label": "Prophylactic Cranial Irradiation",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Radiation. Hippocampal Avoidance PCI. 10 times 2.5 Gy (total 25 Gy).",
+          "interventionNames": [
+            "Radiation: Radiation Hippocampal Avoidance PCI"
+          ],
+          "label": "Hippocampal Avoidance PCI",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Prophylactic Cranial Irradiation"
+          ],
+          "name": "Radiation Prophylactic Cranial Irradiation",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "Hippocampal Avoidance PCI"
+          ],
+          "name": "Radiation Hippocampal Avoidance PCI",
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer",
+        "Lung Cancer"
+      ],
+      "keywords": [
+        "Prophylactic Cranial Irradiation",
+        "Hippocampal Avoidance Prophylactic Cranial Irradiation"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Antwerp",
+          "country": "Belgium",
+          "facility": "Universitair Ziekenhuis Antwerpen",
+          "geoPoint": {
+            "lat": 51.22047,
+            "lon": 4.40026
+          },
+          "zip": "B-2650"
+        },
+        {
+          "city": "Ghent",
+          "country": "Belgium",
+          "facility": "Universitair Ziekenhuis Gent",
+          "geoPoint": {
+            "lat": 51.05,
+            "lon": 3.71667
+          },
+          "zip": "B-9000"
+        },
+        {
+          "city": "Leuven",
+          "country": "Belgium",
+          "facility": "Universitair Ziekenhuis Leuven",
+          "geoPoint": {
+            "lat": 50.87959,
+            "lon": 4.70093
+          },
+          "zip": "B-3000"
+        },
+        {
+          "city": "Amsterdam",
+          "country": "Netherlands",
+          "facility": "The Netherlands Cancer Institute",
+          "geoPoint": {
+            "lat": 52.37403,
+            "lon": 4.88969
+          },
+          "zip": "1066CX"
+        },
+        {
+          "city": "Amsterdam",
+          "country": "Netherlands",
+          "facility": "Academisch Medisch Centrum",
+          "geoPoint": {
+            "lat": 52.37403,
+            "lon": 4.88969
+          },
+          "zip": "1105 AZ"
+        },
+        {
+          "city": "Eindhoven",
+          "country": "Netherlands",
+          "facility": "Catharina Ziekenhuis",
+          "geoPoint": {
+            "lat": 51.44083,
+            "lon": 5.47778
+          },
+          "zip": "5623EJ"
+        },
+        {
+          "city": "Groningen",
+          "country": "Netherlands",
+          "facility": "Universitair Medisch Centrum Groningen",
+          "geoPoint": {
+            "lat": 53.21917,
+            "lon": 6.56667
+          },
+          "zip": "9700RB"
+        },
+        {
+          "city": "Rotterdam",
+          "country": "Netherlands",
+          "facility": "Erasmus MC Cancer Centre",
+          "geoPoint": {
+            "lat": 51.9225,
+            "lon": 4.47917
+          },
+          "zip": "3075 EA"
+        },
+        {
+          "city": "Tilburg",
+          "country": "Netherlands",
+          "facility": "Instituut Verbeeten",
+          "geoPoint": {
+            "lat": 51.55551,
+            "lon": 5.0913
+          },
+          "zip": "5042 SB"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Using Intensity Modulated radiotherapy it is possible to treat the entire brain to standard dosages of whole-brain radiation, while keeping the radiation dose to the hippocampus low. However, a clear relationship between radiation dose and damage to the hippocampal stem cells has not been established yet.\n\nThis study is initiated to investigate the early and delayed neurotoxicity of PCI and to assess in a randomised design the benefits and risks of sparing the hippocampus in Small Cell Lung Cancer patients who receive PCI."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "PARTICIPANT"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 168,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* \\- Small Cell Lung Cancer patients (stage I-III or stage IV without clinical or radiological evidence of brain metastases) candidate for PCI, i.e. without progressive disease after chemo-radiotherapy in stage I-III or after a remission after chemotherapy in stage IV\n* Sufficient proficiency in Dutch\n\nExclusion Criteria:\n\n* Prior radiotherapy to the brain\n* Clinical evidence for brain metastases or primary brain tumors- Evidence of progressive extracranial metastatic disease\n* Previous malignancy \\< 2 years ago except for adequately treated basal cell carcinoma of the skin and carcinoma in situ of the cervix\n* Any systemic anticancer treatment during PCI or within 3 weeks before start PCI\n* Pregnancy or lactation",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "HA-PCI",
+      "briefTitle": "Hippocampus Avoidance PCI vs PCI",
+      "nctId": "NCT01780675",
+      "officialTitle": "Prophylactic Cranial Irradiation With or Without Hippocampal Avoidance in SCLC a Randomized Phase III Trial",
+      "orgStudyIdInfo": {
+        "id": "M12PHA"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "The Netherlands Cancer Institute"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Each patient's total recall score recorded at 4 months will be compared to baseline and dichotomized into success (decline less or equal 5 points) or failure (decline more than 5 points). The difference between the groups, in terms of dichotomized decline will be tested by means of the Fisher's exact test. A p-value less than 0.049 will be considered significant. The primary analysis will be based on an intention-to-treat principle.",
+          "measure": "neurocognitive decline",
+          "timeFrame": "4 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Brain metastases Time from randomization to the occurrence of brain metastases will be calculated and depicted in a cumulative incidence plot. Sensitivity analysis will be performed to assess the value of PCI vs HA-PCI treatment once considering patients dying without distant brain metastases to be censored and once using competing risk analysis considering distant metastases and death as separate events",
+          "measure": "safety",
+          "timeFrame": "2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Zeng H, Schagen SB, Hendriks LEL, Sanchez-Benavides G, Jaspers JPM, Manero RM, Lievens Y, Murcia-Mejia M, Kuenen M, Rico-Oses M, Albers EAC, Samper P, Houben R, de Ruiter MB, Dieleman EMT, Lopez-Guerra JL, De Jaeger K, Counago F, Lambrecht M, Calvo-Crespo P, Belderbos JSA, De Ruysscher DKM, Rodriguez de Dios N. Impact of HA-PCI on self-reported cognitive functioning and brain metastases in small-cell lung cancer: Pooled findings of NCT01780675 and PREMER trials. Lung Cancer. 2025 Jan;199:108036. doi: 10.1016/j.lungcan.2024.108036. Epub 2024 Nov 23.",
+          "pmid": "39615412",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Ishibashi A, Kurosaki H, Miura K, Utsumi N, Sakurai H. Influence of Modulation Factor on Treatment Plan Quality and Irradiation Time in Hippocampus-Sparing Whole-Brain Radiotherapy Using Tomotherapy. Technol Cancer Res Treat. 2021 Jan-Dec;20:15330338211045497. doi: 10.1177/15330338211045497.",
+          "pmid": "34632876",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "Dutch Cancer Society"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "The Netherlands Cancer Institute"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2022-01",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2022-01-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-01-20",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2019-04-01",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2013-04"
+      },
+      "statusVerifiedDate": "2022-01",
+      "studyFirstPostDateStruct": {
+        "date": "2013-01-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2013-01-29",
+      "studyFirstSubmitQcDate": "2013-01-29"
+    }
+  }
+}
