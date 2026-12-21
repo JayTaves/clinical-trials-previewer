@@ -26,6 +26,7 @@ describe("StudyView", () => {
     );
     const ids = screen.getByRole("region", { name: "Other IDs" });
     expect(within(ids).getByRole("link", { name: /NCI-2019-05338/ }).getAttribute("href")).toContain("cancer.gov");
+    expect(within(ids).getByRole("link", { name: /NCI-2019-05338/ })).toHaveAccessibleName(/opens in a new tab/);
     expect(within(ids).queryByRole("link", { name: /U10CA180888/ })).toBeNull();
     expect(within(ids).queryByRole("link", { name: /S1827/ })).toBeNull();
   });
@@ -38,6 +39,20 @@ describe("StudyView", () => {
     );
     expect(screen.getByRole("heading", { name: "Earlier stage" })).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "Further along" })).toBeInTheDocument();
+  });
+
+  it("has no axe violations for a cached study without AI output, with empty states", async () => {
+    const p = processed("NCT03556228");
+    expect(p.enrichment).toBeNull();
+    const { container } = render(
+      <MemoryRouter>
+        <StudyView processed={{ ...p, related: [] }} live={false} />
+      </MemoryRouter>,
+    );
+    expect(screen.getByText("AI summary not available for this study.")).toBeInTheDocument();
+    expect(screen.getByText(/Structured criteria aren't available/)).toBeInTheDocument();
+    expect(screen.getByText("No other cached studies are related to this one.")).toBeInTheDocument();
+    expect(await axe(container)).toHaveNoViolations();
   });
 
   it("has no axe violations for a live study, and says it is live", async () => {
@@ -121,6 +136,12 @@ describe("IndexPage", () => {
     expect(n).toBeGreaterThan(0);
     expect(await screen.findByText(`Showing ${n} of ${index.studies.length}`)).toBeInTheDocument();
     expect(screen.getByRole("button", { name: /SWOG Cancer Research Network/ })).toHaveAttribute("aria-pressed", "true");
+  });
+
+  it("shows an unknown sponsor key as-is with the empty state", async () => {
+    renderIndex("/?sponsor=no+such+sponsor");
+    expect(await screen.findByText(/no such sponsor/)).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /reset|clear/i })).toBeInTheDocument();
   });
 
   it("removing a chip clears its param", async () => {

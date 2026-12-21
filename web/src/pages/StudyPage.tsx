@@ -227,6 +227,7 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
                   {href ? (
                     <a href={href} target="_blank" rel="noreferrer">
                       {s.id}
+                      <span className="visually-hidden"> (opens in a new tab)</span>
                     </a>
                   ) : (
                     s.id

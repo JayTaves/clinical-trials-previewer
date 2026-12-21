@@ -293,3 +293,8 @@ table.criteria-table .criterion-concepts { display: flex; flex-wrap: wrap; gap: 
 .related-list li { line-height: 1.35; }
 .related-why { display: block; color: var(--muted); }
 @media (max-width: 40rem) { .related-columns { grid-template-columns: 1fr; } }
+
+/* In the scrolling sidebar a floating popover would be clipped, so help tips open inline under their heading. */
+.study-sidebar .sidebar-head { flex-wrap: wrap; }
+.study-sidebar .helptip { display: contents; }
+.study-sidebar .helptip-pop { position: static; flex-basis: 100%; width: auto; margin: 0.25rem 0 0.5rem; box-shadow: none; }

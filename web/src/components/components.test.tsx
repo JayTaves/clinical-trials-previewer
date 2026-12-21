@@ -347,6 +347,11 @@ describe("TopicsTable", () => {
     expect(rows(container)).toHaveLength(12);
   });
 
+  it("says when there are no topics", () => {
+    withRouter(<TopicsTable terms={[]} />);
+    expect(screen.getByText("No topics beyond small cell lung cancer itself.")).toBeInTheDocument();
+  });
+
   it("leaves drugs out", () => {
     const { container } = withRouter(<TopicsTable terms={[term({ key: "drug:rxcui:1", label: "carboplatin", kind: "drug", sources: [], intervention: "carboplatin" })]} />);
     expect(rows(container)).toHaveLength(0);
