@@ -1,10 +1,9 @@
 import { useId, type ReactNode } from "react";
 import { Link } from "react-router-dom";
-import type { ConceptSummary, DisplayCriterion } from "../../data/types";
+import type { ConceptMap } from "../../data/load";
+import type { DisplayCriterion } from "../../data/types";
 import { capitalize, plural } from "../../lib/format";
 import { units } from "./group";
-
-export type ConceptMap = Map<string, ConceptSummary>;
 
 const OPS: Record<string, string> = { ">=": "≥", "<=": "≤", ">": ">", "<": "<", "=": "=" };
 const BEFORE: Record<string, string> = { history: "history of", clinically_significant: "clinically significant" };

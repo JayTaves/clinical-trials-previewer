@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { AiSummary } from "../components/AiSummary";
-import { Eligibility, type ConceptMap } from "../components/Eligibility";
+import { Eligibility } from "../components/Eligibility";
 import { RelatedColumns } from "../components/RelatedColumns";
 import { idLink } from "../data/idLinks";
 import { StudySidebar } from "../components/StudySidebar";
@@ -9,7 +9,7 @@ import { HelpTip } from "../components/HelpTip";
 import { InterventionList } from "../components/InterventionList";
 import { TopicsTable } from "../components/TopicsTable";
 import { fetchLive } from "../data/live";
-import { loadAggregates, loadConcepts, loadStudy } from "../data/load";
+import { loadAggregates, loadConceptMap, loadStudy, type ConceptMap } from "../data/load";
 import type { Aggregates, EnrollmentBucket, ProcessedStudy, Study } from "../data/types";
 import { humanize } from "../lib/format";
 
@@ -111,8 +111,8 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
   useEffect(() => {
     if (!processed.enrichment?.eligibility) return;
     let cancelled = false;
-    loadConcepts()
-      .then((f) => !cancelled && setConcepts(new Map(f.concepts.map((c) => [c.id, c]))))
+    loadConceptMap()
+      .then((m) => !cancelled && setConcepts(m))
       .catch(() => undefined); // concept links are optional
     return () => {
       cancelled = true;

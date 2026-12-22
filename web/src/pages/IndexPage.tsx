@@ -6,8 +6,8 @@ import { PhaseFilter } from "../components/PhaseFilter";
 import { SearchBox } from "../components/SearchBox";
 import { PHASE_CHOICES, phaseMatches } from "../data/phases";
 import { buildVocabulary, limitKey, type Suggestion } from "../data/search";
-import { loadAggregates, loadConcepts, loadIndex, loadTerms } from "../data/load";
-import type { Aggregates, ConceptSummary, IndexFile, IndexRow, TermSummary } from "../data/types";
+import { loadAggregates, loadConceptMap, loadIndex, loadTerms, type ConceptMap } from "../data/load";
+import type { Aggregates, IndexFile, IndexRow, TermSummary } from "../data/types";
 
 function options(rows: IndexRow[], key: "status_group", order: string[]): FilterOption[] {
   const counts = new Map<string, number>();
@@ -16,7 +16,7 @@ function options(rows: IndexRow[], key: "status_group", order: string[]): Filter
 }
 
 /** Free text: every typed word appears in the study's ID, title, summary, sponsor, or its topic, drug and requirement names (with synonyms such as ECOG). */
-function matches(row: IndexRow, q: string, termLabels: Map<string, string>, concepts: Map<string, ConceptSummary>): boolean {
+function matches(row: IndexRow, q: string, termLabels: Map<string, string>, concepts: ConceptMap): boolean {
   if (!q) return true;
   const names = [...row.terms.map((k) => termLabels.get(k) ?? ""), ...row.concepts.flatMap((c) => [concepts.get(c)?.label ?? "", ...(concepts.get(c)?.synonyms ?? [])])];
   const hay = `${row.nct_id} ${row.title} ${row.summary ?? ""} ${row.sponsor ?? ""} ${names.join(" ")}`.toLowerCase();
@@ -26,7 +26,7 @@ function matches(row: IndexRow, q: string, termLabels: Map<string, string>, conc
 export function IndexPage() {
   const [index, setIndex] = useState<IndexFile | null>(null);
   const [aggregates, setAggregates] = useState<Aggregates | null>(null);
-  const [concepts, setConcepts] = useState<Map<string, ConceptSummary>>(new Map());
+  const [concepts, setConcepts] = useState<ConceptMap>(new Map());
   const [terms, setTerms] = useState<TermSummary[]>([]);
   const termLabels = useMemo(() => new Map(terms.map((t) => [t.key, t.label])), [terms]);
   const [error, setError] = useState<string | null>(null);
@@ -40,8 +40,8 @@ export function IndexPage() {
         setAggregates(a);
       })
       .catch((e: unknown) => setError(e instanceof Error ? e.message : String(e)));
-    loadConcepts()
-      .then((f) => setConcepts(new Map(f.concepts.map((c) => [c.id, c]))))
+    loadConceptMap()
+      .then(setConcepts)
       .catch(() => undefined); // only labels the concept filter
     loadTerms()
       .then((f) => setTerms(f.terms))

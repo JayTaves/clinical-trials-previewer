@@ -2,11 +2,10 @@ import { useState } from "react";
 import type { AiEligibility, Study } from "../data/types";
 import { humanize, plural } from "../lib/format";
 import { AiLabel } from "./AiLabel";
-import { CriteriaTable, limit, requirement, type ConceptMap } from "./eligibility/CriteriaTable";
+import type { ConceptMap } from "../data/load";
+import { CriteriaTable, limit, requirement } from "./eligibility/CriteriaTable";
 import { groupCriteria, initiallyOpen, rowCount } from "./eligibility/group";
 import { HelpTip } from "./HelpTip";
-
-export type { ConceptMap };
 
 /**
  * Criteria are grouped by what they do, not by the registry heading they sat under: "No brain metastases" listed

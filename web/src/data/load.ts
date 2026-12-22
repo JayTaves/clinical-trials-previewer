@@ -1,4 +1,6 @@
-import type { Aggregates, ConceptsFile, IndexFile, ProcessedStudy, Taxonomy, TermsFile } from "./types";
+import type { Aggregates, ConceptsFile, ConceptSummary, IndexFile, ProcessedStudy, Taxonomy, TermsFile } from "./types";
+
+export type ConceptMap = Map<string, ConceptSummary>;
 
 /** URL of a data file, relative to the site's base path (works on GitHub Pages and in dev). */
 function dataUrl(path: string): string {
@@ -41,7 +43,9 @@ async function required<T>(path: string): Promise<T> {
 export const loadIndex = () => required<IndexFile>("index.json");
 export const loadAggregates = () => required<Aggregates>("aggregates.json");
 export const loadTaxonomy = () => required<Taxonomy>("taxonomy.json");
-export const loadConcepts = () => required<ConceptsFile>("concepts.json");
+/** The eligibility concepts by id. */
+export const loadConceptMap = async (): Promise<ConceptMap> =>
+  new Map((await required<ConceptsFile>("concepts.json")).concepts.map((c) => [c.id, c]));
 export const loadTerms = () => required<TermsFile>("terms.json");
 
 /** The processed record for a cached study, or null when the study isn't in the cached sample. */

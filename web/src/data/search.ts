@@ -1,5 +1,6 @@
 import { PHASE_CHOICES, phaseMatches } from "./phases";
-import type { ConceptSummary, IndexLimit, IndexRow, TermSummary } from "./types";
+import type { ConceptMap } from "./load";
+import type { IndexLimit, IndexRow, TermSummary } from "./types";
 
 /** A structured filter the search box can suggest; picking it sets `param=value` on the study list's URL. */
 export type Suggestion = {
@@ -30,7 +31,7 @@ const TYPED_OPS: Record<string, string> = { "≤": "<=", "=<": "<=", "≥": ">="
 /** `concept~operator~value~unit`: limits that differ only in unit (mg/dL vs × ULN) stay apart. */
 export const limitKey = (l: IndexLimit) => `${l.concept_id}~${l.operator}~${l.value}~${l.unit ?? ""}`;
 
-export function limitLabel(l: IndexLimit, concepts: Map<string, ConceptSummary>): string {
+export function limitLabel(l: IndexLimit, concepts: ConceptMap): string {
   const name = concepts.get(l.concept_id)?.label ?? l.concept_id;
   return `${name} ${OPS[l.operator] ?? l.operator} ${l.value}${l.unit ? ` ${l.unit}` : ""}`;
 }
@@ -39,7 +40,7 @@ const words = (text: string) =>
   text.toLowerCase().replace(/[≤≥<>=]/g, " ").split(/[^\p{L}\p{N}.+]+/u).filter((w) => w && w !== ".");
 
 /** Every suggestion the sample supports, each with how many studies it would keep; empty ones are left out. */
-export function buildVocabulary(rows: IndexRow[], concepts: Map<string, ConceptSummary>, terms: TermSummary[]): Suggestion[] {
+export function buildVocabulary(rows: IndexRow[], concepts: ConceptMap, terms: TermSummary[]): Suggestion[] {
   const out: Suggestion[] = [];
   const count = (test: (r: IndexRow) => boolean) => rows.filter(test).length;
   const names = (id: string) => {
