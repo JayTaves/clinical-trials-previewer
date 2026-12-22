@@ -327,7 +327,7 @@ details.crit-group[open] > summary { border-bottom: 1px solid var(--line); }
 .band { display: flex; flex-direction: column; gap: 2px; flex-basis: 0; min-width: 14px; }
 .band-lines { display: flex; gap: 2px; height: 3rem; }
 .band-line { display: flex; flex-basis: 0; min-width: 14px; }
-.seg { position: relative; flex: 1 1 0; min-width: 14px; height: 3rem; padding: 0 0.5rem; border: 0; border-radius: 4px; cursor: pointer; text-align: left; overflow: hidden; color: var(--text); background: var(--accent-soft); font: inherit; font-size: 0.85rem; }
+.seg { position: relative; flex: 1 1 0; min-width: 14px; height: 3rem; padding: 0 0.4rem; border: 0; border-radius: 4px; cursor: pointer; text-align: left; overflow: hidden; color: var(--text); background: var(--accent-soft); font: inherit; font-size: 0.85rem; }
 .seg-stage { flex: none; width: 100%; }
 .band-line .seg { width: 100%; }
 .seg-line { color: #fff; }
@@ -338,9 +338,11 @@ details.crit-group[open] > summary { border-bottom: 1px solid var(--line); }
 .seg-relapsed { background: var(--line-relapsed); color: #0b2b24; }
 .seg-more_than_one { background: var(--line-multi); }
 .seg-not_stated { background: var(--line-unstated); }
-.seg-label { white-space: nowrap; }
-.seg-count { font-weight: 600; }
-.seg-narrow .seg-label { visibility: hidden; }
+.seg-label { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.2; }
+.seg-count { font-weight: 600; display: block; }
+/* A label shows only where its segment is wide enough to hold it; the button's name and title still carry it. */
+.seg { container-type: inline-size; }
+@container (max-width: 44px) { .seg-label, .seg-count { visibility: hidden; } }
 .seg:hover { filter: brightness(1.08); }
 .seg[aria-pressed="true"] { outline: 3px solid var(--text); outline-offset: -3px; }
 .seg:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
@@ -383,4 +385,9 @@ details.crit-group[open] > summary { border-bottom: 1px solid var(--line); }
   .history-axis .history-label { display: none; }
   .legend { margin-left: 0; }
   .class-bars li { grid-template-columns: 1fr 5rem 2rem; }
+  /* Phones: one stage per row, full width, with its lines beneath, instead of five bands side by side. */
+  .funnel { grid-template-columns: 1fr; }
+  .funnel-axes { display: none; }
+  .funnel-bands { flex-direction: column; gap: 0.5rem; }
+  .band { flex-basis: auto; }
 }

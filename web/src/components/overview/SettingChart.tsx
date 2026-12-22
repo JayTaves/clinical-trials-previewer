@@ -18,7 +18,7 @@ import { plural } from "../../lib/format";
 type Selection = { stage: Stage; line?: Line };
 
 /** Under this share of all studies a segment's label is left to its button name, the panel and the table. */
-const LABEL_SHARE = 0.08;
+const LABEL_SHARE = 0.05;
 
 const filtersOf = (s: Selection): OverviewFilters =>
   ({ stages: [s.stage], lines: s.line ? [s.line] : [], classes: [], years: [], wider: false });
@@ -64,7 +64,7 @@ export function SettingChart({ rows }: { rows: IndexRow[] }) {
     >
       <span className="seg-fill" aria-hidden="true" />
       <span className="seg-label" aria-hidden="true">
-        {s.line ? LINE_LABELS[s.line] : STAGE_LABELS[s.stage]} <span className="seg-count">{count.toLocaleString("en-US")}</span>
+        <span className="seg-count">{count.toLocaleString("en-US")}</span> {s.line ? LINE_LABELS[s.line] : STAGE_LABELS[s.stage]}
       </span>
     </button>
   );

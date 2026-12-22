@@ -446,7 +446,7 @@ describe("StudySidebar", () => {
 
   it("renders for a live study", () => {
     const study = rawFixture("NCT06590857");
-    const p = { study, enrichment: null, terms: [], related: [], enrollment_bucket: null, sponsor_study_count: 0, in_universe: true };
+    const p = { study, enrichment: null, terms: [], related: [], enrollment_bucket: null, sponsor_study_count: 0, in_universe: true, drug_classes: [] };
     render(<MemoryRouter><StudySidebar processed={p} buckets={[]} today={today} /></MemoryRouter>);
     expect(screen.queryByText(/studies in this sample/)).not.toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "Who runs it" })).toBeInTheDocument();

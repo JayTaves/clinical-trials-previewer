@@ -65,9 +65,10 @@ describe("StudyView", () => {
     expect(screen.getByText("Not a small cell lung cancer study.")).toBeInTheDocument();
   });
 
-  it("has no axe violations for a cached study without AI output, with empty states", async () => {
-    const p = processed("NCT03556228");
-    expect(p.enrichment).toBeNull();
+  it("has no axe violations for a cached study without an AI summary or criteria, with empty states", async () => {
+    const p = processed("NCT03556228"); // AI-read stage and line only, as every small cell lung cancer study has
+    expect(p.enrichment?.summary ?? null).toBeNull();
+    expect(p.enrichment?.eligibility ?? null).toBeNull();
     const { container } = render(
       <MemoryRouter>
         <StudyView processed={{ ...p, related: [] }} live={false} />
@@ -83,7 +84,7 @@ describe("StudyView", () => {
     const study = rawFixture("NCT07853703");
     const { container } = render(
       <MemoryRouter>
-        <StudyView processed={{ study, enrichment: null, terms: [], related: [], enrollment_bucket: null, sponsor_study_count: 0, in_universe: true }} live />
+        <StudyView processed={{ study, enrichment: null, terms: [], related: [], enrollment_bucket: null, sponsor_study_count: 0, in_universe: true, drug_classes: [] }} live />
       </MemoryRouter>,
     );
     expect(screen.getByText(/shown live from ClinicalTrials.gov/)).toBeInTheDocument();
