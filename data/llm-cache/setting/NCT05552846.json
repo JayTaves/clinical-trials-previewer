@@ -1,0 +1,42 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "5b191405d08eeb4ee990458bc92363f5f5d27fa384b34dcbacc1c1df7a639a23",
+  "output": {
+    "applies": "treatment",
+    "applies_evidence": null,
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "Previous chemo-, immuno- or radiotherapy for SCLC",
+        "note": "Exclusion of prior therapy contradicts the description requiring no progression after 6 cycles of chemo-immunotherapy."
+      }
+    ],
+    "line": "maintenance",
+    "line_evidence": "did not have PD (determined as per the RECIST v1.1) after 6 cycle",
+    "lines": [],
+    "stage": "extensive",
+    "stage_evidence": "Extensive-stage Small-cell Lung Cancer"
+  },
+  "output_chars": [
+    0
+  ],
+  "provenance": {
+    "generated_at": "2026-12-22T01:17:45+00:00",
+    "input_hash": "5b191405d08eeb4ee990458bc92363f5f5d27fa384b34dcbacc1c1df7a639a23",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "setting_v1",
+    "validation_status": "flagged"
+  },
+  "repair_errors": [],
+  "repairs": 0,
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

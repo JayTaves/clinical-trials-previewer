@@ -1,0 +1,42 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "87ed9dadb16c6c5fc211cf97c2d4d667453ca0061f853969e0900478ee2ec601",
+  "output": {
+    "applies": "treatment",
+    "applies_evidence": null,
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "except the Part B doublet cohort",
+        "note": "One Phase 2 cohort is exempt from the no-prior-therapy rule, but the record does not say which line it enrolls."
+      }
+    ],
+    "line": "first_line",
+    "line_evidence": "no prior systemic therapy for ES-SCLC",
+    "lines": [],
+    "stage": "extensive",
+    "stage_evidence": "extensive-stage small cell lung cancer"
+  },
+  "output_chars": [
+    0
+  ],
+  "provenance": {
+    "generated_at": "2026-12-22T01:17:46+00:00",
+    "input_hash": "87ed9dadb16c6c5fc211cf97c2d4d667453ca0061f853969e0900478ee2ec601",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "setting_v1",
+    "validation_status": "flagged"
+  },
+  "repair_errors": [],
+  "repairs": 0,
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "978656951ac948f5f5b90925120efc22098e3061a9b27727a1aa2f4f6b458e38",
+  "output": {
+    "applies": "treatment",
+    "applies_evidence": null,
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "Recurrent disease following prior therapy and/or be ineligible for, or refuse, alternative standard therapy",
+        "note": "The 'and/or' could admit untreated people who cannot have standard therapy."
+      }
+    ],
+    "line": "relapsed",
+    "line_evidence": "treating patients with recurrent lung cancer",
+    "lines": [],
+    "stage": "not_stated",
+    "stage_evidence": null
+  },
+  "output_chars": [
+    0
+  ],
+  "provenance": {
+    "generated_at": "2026-12-22T01:17:45+00:00",
+    "input_hash": "978656951ac948f5f5b90925120efc22098e3061a9b27727a1aa2f4f6b458e38",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "setting_v1",
+    "validation_status": "flagged"
+  },
+  "repair_errors": [],
+  "repairs": 0,
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

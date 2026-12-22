@@ -1,0 +1,42 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "a32cdd9605da64a67191acdc280b5ecf4b3c434c9011901294c811674cc0febd",
+  "output": {
+    "applies": "treatment",
+    "applies_evidence": null,
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "recurrent or advanced cancer (small-cell lung cancer and other advanced cancers) for whom standard therapy offers no curative potential",
+        "note": "No curative standard therapy is not a failure route, and up to 2 prior regimens are allowed without requiring any."
+      }
+    ],
+    "line": "not_stated",
+    "line_evidence": null,
+    "lines": [],
+    "stage": "extensive",
+    "stage_evidence": "recurrent or advanced cancer"
+  },
+  "output_chars": [
+    0
+  ],
+  "provenance": {
+    "generated_at": "2026-12-22T01:17:45+00:00",
+    "input_hash": "a32cdd9605da64a67191acdc280b5ecf4b3c434c9011901294c811674cc0febd",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "setting_v1",
+    "validation_status": "flagged"
+  },
+  "repair_errors": [],
+  "repairs": 0,
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

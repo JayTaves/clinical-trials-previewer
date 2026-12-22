@@ -1,0 +1,42 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "3a6a5ba316fc5a2d6de86e9f8bce13d3b6451fd8f2eae9f277237aa732ff8ff9",
+  "output": {
+    "applies": "treatment",
+    "applies_evidence": null,
+    "fit_issues": [
+      {
+        "issue": "multiple_fit",
+        "item": "Maintenance of Extensive Small Cell Lung Cancer After First-line Induction",
+        "note": "The title stresses maintenance, but enrolment is of untreated patients who receive the induction on study."
+      }
+    ],
+    "line": "first_line",
+    "line_evidence": "had not received any systemic treatment for ES-SCLC",
+    "lines": [],
+    "stage": "extensive",
+    "stage_evidence": "extensive stage small cell lung cancer"
+  },
+  "output_chars": [
+    0
+  ],
+  "provenance": {
+    "generated_at": "2026-12-22T01:17:46+00:00",
+    "input_hash": "3a6a5ba316fc5a2d6de86e9f8bce13d3b6451fd8f2eae9f277237aa732ff8ff9",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "setting_v1",
+    "validation_status": "flagged"
+  },
+  "repair_errors": [],
+  "repairs": 0,
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

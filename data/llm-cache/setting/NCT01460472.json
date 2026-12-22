@@ -1,0 +1,42 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "292ddfab91c772af90e2aefd2bd06195b727bcd71e1f77d64ad120aa7e067e45",
+  "output": {
+    "applies": "not_applicable",
+    "applies_evidence": "Patients With Advanced Non-small Cell Lung Camcer",
+    "fit_issues": [
+      {
+        "issue": "no_good_fit",
+        "item": "Patients With Advanced Non-small Cell Lung Camcer",
+        "note": "The trial enrolls only non-small cell lung cancer, so no SCLC stage or line applies."
+      }
+    ],
+    "line": "not_applicable",
+    "line_evidence": null,
+    "lines": [],
+    "stage": "not_applicable",
+    "stage_evidence": null
+  },
+  "output_chars": [
+    0
+  ],
+  "provenance": {
+    "generated_at": "2026-12-22T01:17:45+00:00",
+    "input_hash": "292ddfab91c772af90e2aefd2bd06195b727bcd71e1f77d64ad120aa7e067e45",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "setting_v1",
+    "validation_status": "flagged"
+  },
+  "repair_errors": [],
+  "repairs": 0,
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

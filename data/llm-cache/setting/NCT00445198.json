@@ -1,0 +1,45 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "192d13eb278d901a9d6fc54602f09992cfec48a67bffef748d43e25494770f6e",
+  "output": {
+    "applies": "treatment",
+    "applies_evidence": null,
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "is chemotherapy naïve(US only) has experienced progressive disease",
+        "note": "The Phase 2a criterion appears to be missing an 'or' between untreated and previously treated patients."
+      }
+    ],
+    "line": "more_than_one",
+    "line_evidence": "is chemotherapy naïve(US only) has experienced progressive disease following at least one chemotherapy regimen",
+    "lines": [
+      "first_line",
+      "relapsed"
+    ],
+    "stage": "extensive",
+    "stage_evidence": "Extensive-stage SCLC"
+  },
+  "output_chars": [
+    0
+  ],
+  "provenance": {
+    "generated_at": "2026-12-22T01:17:45+00:00",
+    "input_hash": "192d13eb278d901a9d6fc54602f09992cfec48a67bffef748d43e25494770f6e",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "setting_v1",
+    "validation_status": "flagged"
+  },
+  "repair_errors": [],
+  "repairs": 0,
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

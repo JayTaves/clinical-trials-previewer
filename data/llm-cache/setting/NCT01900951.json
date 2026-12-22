@@ -1,0 +1,42 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "42b9399404ad0818ba825f11d55afe07c6e879e0a45657bed785b3aaac4097fc",
+  "output": {
+    "applies": "treatment",
+    "applies_evidence": null,
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "Subjects will receive standard of care treatment for SCLC with added treatment of maintenance temozolomide.",
+        "note": "Eligibility does not say whether patients enrol before or after induction."
+      }
+    ],
+    "line": "maintenance",
+    "line_evidence": "Maintenance Therapy After Initial Induction Chemotherapy",
+    "lines": [],
+    "stage": "extensive",
+    "stage_evidence": "small-cell lung cancer with extensive-stage disease"
+  },
+  "output_chars": [
+    0
+  ],
+  "provenance": {
+    "generated_at": "2026-12-22T01:17:45+00:00",
+    "input_hash": "42b9399404ad0818ba825f11d55afe07c6e879e0a45657bed785b3aaac4097fc",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "setting_v1",
+    "validation_status": "flagged"
+  },
+  "repair_errors": [],
+  "repairs": 0,
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

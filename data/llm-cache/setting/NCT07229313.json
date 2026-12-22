@@ -1,0 +1,42 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "aa87b839822e4df9cc29098ca5bf9da2f44b131b176f987d3fd1a9d77215a211",
+  "output": {
+    "applies": "treatment",
+    "applies_evidence": null,
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "resistant to standard therapy or for which no standard therapy is available",
+        "note": "The alternative clause could admit untreated people, though SCLC has a standard therapy."
+      }
+    ],
+    "line": "relapsed",
+    "line_evidence": "resistant to standard therapy",
+    "lines": [],
+    "stage": "both",
+    "stage_evidence": "Locally Advanced or Metastatic Solid Tumors"
+  },
+  "output_chars": [
+    0
+  ],
+  "provenance": {
+    "generated_at": "2026-12-22T01:17:46+00:00",
+    "input_hash": "aa87b839822e4df9cc29098ca5bf9da2f44b131b176f987d3fd1a9d77215a211",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "setting_v1",
+    "validation_status": "flagged"
+  },
+  "repair_errors": [],
+  "repairs": 0,
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

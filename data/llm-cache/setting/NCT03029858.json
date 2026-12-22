@@ -1,0 +1,42 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "7f371bb4c2344f3f249e464e95b7a95af688818f02db396a3ac265825e4a3d1f",
+  "output": {
+    "applies": "treatment",
+    "applies_evidence": null,
+    "fit_issues": [
+      {
+        "issue": "no_good_fit",
+        "item": "Advanced Non-small Cell Lung Cancer (NSCLC) Patients",
+        "note": "The study is about non-small cell lung cancer despite listing SCLC as a condition."
+      }
+    ],
+    "line": "not_stated",
+    "line_evidence": null,
+    "lines": [],
+    "stage": "not_stated",
+    "stage_evidence": null
+  },
+  "output_chars": [
+    0
+  ],
+  "provenance": {
+    "generated_at": "2026-12-22T01:17:45+00:00",
+    "input_hash": "7f371bb4c2344f3f249e464e95b7a95af688818f02db396a3ac265825e4a3d1f",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "setting_v1",
+    "validation_status": "flagged"
+  },
+  "repair_errors": [],
+  "repairs": 0,
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

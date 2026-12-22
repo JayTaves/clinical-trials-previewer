@@ -1,0 +1,42 @@
+{
+  "cost_usd": 0.0,
+  "errors": [],
+  "flags": [
+    "1 fit issue(s) reported"
+  ],
+  "input_hash": "0c14e50104beddb775813826ec7f52bb60c60fc5bf82b5486b5dc083aff468b1",
+  "output": {
+    "applies": "treatment",
+    "applies_evidence": null,
+    "fit_issues": [
+      {
+        "issue": "ambiguous",
+        "item": "relapsed extensive stage SCLC",
+        "note": "The summary says extensive stage but eligibility says either prior assessment is allowed."
+      }
+    ],
+    "line": "relapsed",
+    "line_evidence": "disease progression following at least one",
+    "lines": [],
+    "stage": "both",
+    "stage_evidence": "Patients are eligible irrespective of prior assessment of limited or extensive disease"
+  },
+  "output_chars": [
+    0
+  ],
+  "provenance": {
+    "generated_at": "2026-12-22T01:17:45+00:00",
+    "input_hash": "0c14e50104beddb775813826ec7f52bb60c60fc5bf82b5486b5dc083aff468b1",
+    "model": "claude-opus-5-5 (Claude Code session, no API)",
+    "prompt_version": "setting_v1",
+    "validation_status": "flagged"
+  },
+  "repair_errors": [],
+  "repairs": 0,
+  "usage": {
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}
