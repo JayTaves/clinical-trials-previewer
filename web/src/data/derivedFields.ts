@@ -2,7 +2,7 @@
  * Every field the pipeline adds or changes, shown on the Data processing page. A test checks that
  * every schema property marked "x-derived" is listed here, so this page can't fall out of date.
  */
-export interface DerivedField {
+interface DerivedField {
   key: string; // "<Model>.<field>" in the JSON Schema
   field: string; // where it appears in a study record
   how: string;

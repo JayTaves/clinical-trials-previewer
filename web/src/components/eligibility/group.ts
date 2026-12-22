@@ -1,13 +1,13 @@
 import type { DisplayCriterion, Study } from "../../data/types";
 
-export interface TypeGroup {
+interface TypeGroup {
   key: string;
   label: string;
   criteria: DisplayCriterion[];
 }
 
 /** Display order and plain-language headings. Lab thresholds and organ function share one group. */
-export const GROUP_ORDER: [string, string][] = [
+const GROUP_ORDER: [string, string][] = [
   ["age_sex", "Age and sex"],
   ["condition", "Condition"],
   ["disease_stage", "Disease stage"],
@@ -27,10 +27,10 @@ export const GROUP_ORDER: [string, string][] = [
 const LABELS = new Map(GROUP_ORDER);
 const ALIAS: Record<string, string> = { lab_threshold: "lab", organ_function: "lab", age: "age_sex", sex: "age_sex" };
 
-export const LOGISTICS_TYPES = new Set(["consent", "administrative"]);
-export const LOGISTICS_CONCEPTS = new Set(["informed_consent", "protocol_compliance", "other_clinical_trial"]);
+const LOGISTICS_TYPES = new Set(["consent", "administrative"]);
+const LOGISTICS_CONCEPTS = new Set(["informed_consent", "protocol_compliance", "other_clinical_trial"]);
 
-export function isLogistics(c: DisplayCriterion): boolean {
+function isLogistics(c: DisplayCriterion): boolean {
   return LOGISTICS_TYPES.has(c.type) || c.concept_ids.some((id) => LOGISTICS_CONCEPTS.has(id));
 }
 

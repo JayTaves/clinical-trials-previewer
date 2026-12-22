@@ -1,7 +1,7 @@
 import type { Aggregates, ConceptsFile, IndexFile, ProcessedStudy, Taxonomy, TermsFile } from "./types";
 
 /** URL of a data file, relative to the site's base path (works on GitHub Pages and in dev). */
-export function dataUrl(path: string): string {
+function dataUrl(path: string): string {
   return `${import.meta.env.BASE_URL}data/${path}`;
 }
 
