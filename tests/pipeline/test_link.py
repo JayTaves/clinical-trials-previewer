@@ -80,3 +80,22 @@ def test_drug_names_are_every_specific_drug_and_its_other_names():
 def test_the_drugs_command_is_registered():
     from pipeline.__main__ import COMMANDS
     assert COMMANDS["drugs"][1] == "pipeline.drugs"
+
+
+def test_a_failed_lookup_keeps_the_others_and_is_retried_next_run(tmp_path):
+    import urllib.error
+
+    answers = {
+        "rxcui.json?name=durvalumab": {"idGroup": {}},
+        "term=durvalumab": {"concepts": [{"code": "C103194"}]},
+    }
+    def get(url):
+        if "topotecan" in url:
+            raise urllib.error.URLError("connection reset")
+        return fake_get(answers)(url)
+
+    path = tmp_path / "codes.json"
+    update_drug_codes(["topotecan", "durvalumab"], path, get)
+    saved = json.loads(path.read_text())
+    assert saved["durvalumab"]["ncit"] == "C103194"
+    assert "topotecan" not in saved  # not cached as "resolves nowhere", so the next run asks again

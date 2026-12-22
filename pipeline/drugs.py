@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import sys
 import urllib.parse
 from pathlib import Path
 from typing import Callable
@@ -81,11 +82,17 @@ def load_drug_codes(path: Path = DRUG_CODES_PATH) -> dict[str, DrugCodes]:
 
 
 def update_drug_codes(names: list[str], path: Path = DRUG_CODES_PATH, get: Get = urllib_get) -> list[str]:
-    """Resolve names not yet cached; returns the ones that resolved nowhere."""
+    """Resolve names not yet cached; returns the ones that resolved nowhere.
+
+    A lookup that fails on the network is skipped, not cached, so the next run asks again.
+    """
     cache = load_drug_codes(path)
     for name in sorted({n.strip().lower() for n in names if n.strip()}):
         if name not in cache:
-            cache[name] = resolve(name, get)
+            try:
+                cache[name] = resolve(name, get)
+            except (OSError, ValueError) as error:  # URLError and HTTPError are OSErrors; bad JSON is a ValueError
+                print(f"{name}: lookup failed ({error}); will retry next run", file=sys.stderr)
     path.write_text(json.dumps({k: v.model_dump() for k, v in sorted(cache.items())}, indent=1) + "\n")
     return [k for k, v in cache.items() if not (v.rxcui or v.ncit)]
 
