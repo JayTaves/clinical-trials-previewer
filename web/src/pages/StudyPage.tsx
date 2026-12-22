@@ -32,7 +32,7 @@ function asProcessed(study: Study, aggregates: Aggregates | null): ProcessedStud
   return {
     study, enrichment: null, terms: [], related: [], enrollment_bucket: bucketFor(study.enrollment.count, aggregates),
     sponsor_study_count: 0,
-    in_universe: study.condition_mesh.some((m) => m.term === "Small Cell Lung Carcinoma"),
+    in_universe: true, // unread: the not-small-cell notice is only for cached studies
   };
 }
 
@@ -53,8 +53,7 @@ export function StudyPage() {
       try {
         const cached = await loadStudy(id);
         if (cached) return set({ kind: "ready", processed: cached, live: false });
-        const aggregates = await loadAggregates().catch(() => null);
-        const live = await fetchLive(id);
+        const [aggregates, live] = await Promise.all([loadAggregates().catch(() => null), fetchLive(id)]);
         if (live.kind === "ok") set({ kind: "ready", processed: asProcessed(live.study, aggregates), live: true });
         else if (live.kind === "not_found") set({ kind: "not_found" });
         else set({ kind: "error", message: live.message });
@@ -163,90 +162,92 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
       <div className="study-layout">
         <StudySidebar processed={processed} buckets={buckets} />
         <div className="study-main">
-      <AiSummary summary={live ? null : enrichment?.summary} registrySummary={study.brief_summary} />
+          <AiSummary summary={enrichment?.summary} registrySummary={study.brief_summary} />
 
-      <section aria-labelledby="treat-h">
-        <h2 id="treat-h">What's being studied</h2>
-        <InterventionList interventions={study.interventions} terms={terms} />
-        {!live && (
-          <>
-            <div className="heading-row">
-              <h3>Topics</h3>
-              <HelpTip label="topics">
-                <p>
-                  Condition terms the registry assigns from MeSH (the National Library of Medicine's vocabulary), tags
-                  an AI assigned from this site's tag list, and keywords the sponsor listed. The evidence column shows
-                  what each rests on; the last column links to other studies in this sample with the same topic.
-                </p>
-              </HelpTip>
-            </div>
-            <TopicsTable terms={terms} />
-          </>
-        )}
-      </section>
+          <section aria-labelledby="treat-h">
+            <h2 id="treat-h">What's being studied</h2>
+            <InterventionList interventions={study.interventions} terms={terms} />
+            {!live && (
+              <>
+                <div className="heading-row">
+                  <h3>Topics</h3>
+                  <HelpTip label="topics">
+                    <p>
+                      Condition terms the registry assigns from MeSH (the National Library of Medicine's vocabulary),
+                      tags an AI assigned from this site's tag list, and keywords the sponsor listed. The evidence
+                      column shows what each rests on; the last column links to other studies in this sample with the
+                      same topic.
+                    </p>
+                  </HelpTip>
+                </div>
+                <TopicsTable terms={terms} />
+              </>
+            )}
+          </section>
 
-      {study.detailed_description && (
-        <section aria-labelledby="desc-h">
-          <h2 id="desc-h">Detailed description</h2>
-          <details open>
-            <summary>Read the registry's detailed description</summary>
-            <div className="prose">{study.detailed_description}</div>
-          </details>
-        </section>
-      )}
+          {study.detailed_description && (
+            <section aria-labelledby="desc-h">
+              <h2 id="desc-h">Detailed description</h2>
+              <details open>
+                <summary>Read the registry's detailed description</summary>
+                <div className="prose">{study.detailed_description}</div>
+              </details>
+            </section>
+          )}
 
-      <section aria-labelledby="elig-h">
-        <h2 id="elig-h">Eligibility</h2>
-        <Eligibility study={study} ai={enrichment?.eligibility} concepts={concepts} />
-      </section>
+          <section aria-labelledby="elig-h">
+            <h2 id="elig-h">Eligibility</h2>
+            <Eligibility study={study} ai={enrichment?.eligibility} concepts={concepts} />
+          </section>
 
-      {!live && (
-        <section aria-labelledby="rel-h">
-          <div className="heading-row">
-            <h2 id="rel-h">Related studies</h2>
-            <HelpTip label="related studies">
-              <p>
-                Other studies in this sample with the same sponsor, a shared topic or drug, or similar AI-extracted
-                eligibility. "Earlier stage" studies are at an earlier phase than this one; "Further along" studies are
-                at a later phase. Studies related in several ways are listed first.
-              </p>
-            </HelpTip>
-          </div>
-          {related.length ? <RelatedColumns related={related} /> : <p className="muted">No other cached studies are related to this one.</p>}
-        </section>
-      )}
+          {!live && (
+            <section aria-labelledby="rel-h">
+              <div className="heading-row">
+                <h2 id="rel-h">Related studies</h2>
+                <HelpTip label="related studies">
+                  <p>
+                    Other studies in this sample with the same sponsor, a shared topic or drug, or similar
+                    AI-extracted eligibility. "Earlier stage" studies are at an earlier phase than this one; "Further
+                    along" studies are at a later phase. Studies related in several ways are listed first.
+                  </p>
+                </HelpTip>
+              </div>
+              {related.length ? <RelatedColumns related={related} /> : <p className="muted">No other cached studies are related to this one.</p>}
+            </section>
+          )}
 
-      {study.secondary_ids.length > 0 && (
-        <section aria-labelledby="ids-h">
-          <div className="heading-row">
-            <h2 id="ids-h">Other IDs</h2>
-            <HelpTip label="other IDs">
-              <p>
-                The same study in other registries, its grant numbers, or the sponsor's own protocol number. IDs from
-                registries with a public record page are linked; sponsor and review-board codes have nowhere to link to.
-              </p>
-            </HelpTip>
-          </div>
-          <ul className="small">
-            {study.secondary_ids.map((s) => {
-              const href = idLink(s);
-              return (
-                <li key={`${s.id}-${s.domain ?? ""}-${s.type ?? ""}`}>
-                  {href ? (
-                    <a href={href} target="_blank" rel="noreferrer">
-                      {s.id}
-                      <span className="visually-hidden"> (opens in a new tab)</span>
-                    </a>
-                  ) : (
-                    s.id
-                  )}
-                  {s.domain || s.type ? <span className="muted"> ({s.domain ?? humanize(s.type)})</span> : null}
-                </li>
-              );
-            })}
-          </ul>
-        </section>
-      )}
+          {study.secondary_ids.length > 0 && (
+            <section aria-labelledby="ids-h">
+              <div className="heading-row">
+                <h2 id="ids-h">Other IDs</h2>
+                <HelpTip label="other IDs">
+                  <p>
+                    The same study in other registries, its grant numbers, or the sponsor's own protocol number. IDs
+                    from registries with a public record page are linked; sponsor and review-board codes have nowhere
+                    to link to.
+                  </p>
+                </HelpTip>
+              </div>
+              <ul className="small">
+                {study.secondary_ids.map((s) => {
+                  const href = idLink(s);
+                  return (
+                    <li key={`${s.id}-${s.domain ?? ""}-${s.type ?? ""}`}>
+                      {href ? (
+                        <a href={href} target="_blank" rel="noreferrer">
+                          {s.id}
+                          <span className="visually-hidden"> (opens in a new tab)</span>
+                        </a>
+                      ) : (
+                        s.id
+                      )}
+                      {s.domain || s.type ? <span className="muted"> ({s.domain ?? humanize(s.type)})</span> : null}
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          )}
         </div>
       </div>
     </article>
