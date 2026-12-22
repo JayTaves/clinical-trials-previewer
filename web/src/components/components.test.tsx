@@ -597,16 +597,26 @@ describe("PhaseFilter", () => {
     expect(screen.getByRole("group", { name: "Phase" })).toBeInTheDocument();
     const buttons = screen.getAllByRole("button");
     expect(buttons).toHaveLength(7);
-    expect(buttons.map((b) => b.getAttribute("aria-label")!.split(",")[0]))
-      .toEqual(["Any phase", "Early Phase 1", "Phase 1", "Phase 2", "Phase 3", "Phase 4", "No phase"]);
+    expect(buttons.map((b) => b.getAttribute("aria-label")))
+      .toEqual(["Any, 291 studies (any phase)", "E1, 2 studies (Early Phase 1)", "1, 60 studies (Phase 1)", "2, 105 studies (Phase 2)",
+        "3, 40 studies (Phase 3)", "4, 3 studies (Phase 4)", "No phase, 80 studies"]);
     expect(buttons.filter((b) => b.getAttribute("aria-pressed") === "true").map((b) => b.getAttribute("aria-label")))
-      .toEqual(["Phase 1, 60 studies", "Phase 3, 40 studies"]);
+      .toEqual(["1, 60 studies (Phase 1)", "3, 40 studies (Phase 3)"]);
+  });
+
+  it("each square's spoken name starts with its visible text, so voice control can say what it sees", () => {
+    render(<PhaseFilter counts={{ ...counts, any: 1239 }} selected={[]} onToggle={() => undefined} onClear={() => undefined} />);
+    for (const b of screen.getAllByRole("button")) {
+      const visible = b.textContent!; // what a voice-control user reads off the square, as one string
+      const words = (t: string) => t.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+      expect(words(b.getAttribute("aria-label")!).slice(0, words(visible).length)).toEqual(words(visible));
+    }
   });
 
   it("Any is pressed when nothing is selected, and clears the selection", async () => {
     const onClear = vi.fn();
     render(<PhaseFilter counts={counts} selected={[]} onToggle={() => undefined} onClear={onClear} />);
-    const any = screen.getByRole("button", { name: /^Any phase,/ });
+    const any = screen.getByRole("button", { name: /^Any,/ });
     expect(any).toHaveAttribute("aria-pressed", "true");
     await userEvent.click(any);
     expect(onClear).toHaveBeenCalled();
@@ -615,7 +625,7 @@ describe("PhaseFilter", () => {
   it("clicking a square toggles that phase", async () => {
     const onToggle = vi.fn();
     render(<PhaseFilter counts={counts} selected={["2"]} onToggle={onToggle} onClear={() => undefined} />);
-    await userEvent.click(screen.getByRole("button", { name: /^Phase 2,/ }));
+    await userEvent.click(screen.getByRole("button", { name: /^2,/ }));
     expect(onToggle).toHaveBeenLastCalledWith("2");
     await userEvent.click(screen.getByRole("button", { name: /^No phase,/ }));
     expect(onToggle).toHaveBeenLastCalledWith("none");

@@ -27,6 +27,15 @@ function nameOf(s: Selection): string {
   return s.line ? `${STAGE_LABELS[s.stage]}, ${LINE_LABELS[s.line].toLowerCase()}` : STAGE_LABELS[s.stage];
 }
 
+/**
+ * A segment's spoken name starts with what it shows ("52 First-line"), so voice control users can say what they see,
+ * then names the stage a line segment sits in. The title and the table keep the full wording.
+ */
+function spokenName(s: Selection, count: number): string {
+  const n = count.toLocaleString("en-US");
+  return s.line ? `${n} ${LINE_LABELS[s.line]}, ${STAGE_LABELS[s.stage].toLowerCase()}` : `${n} ${STAGE_LABELS[s.stage]}`;
+}
+
 /** The note that the "wider" link adds: trials open to either stage, more than one line, or both. */
 function widerText(s: Selection): string | null {
   const stage = s.stage === "limited" || s.stage === "extensive";
@@ -58,7 +67,7 @@ export function SettingChart({ rows }: { rows: IndexRow[] }) {
       style={{ flexGrow: count }}
       aria-pressed={isOn(s)}
       aria-controls={panelId}
-      aria-label={`${nameOf(s)}: ${plural(count, "study", "studies")}`}
+      aria-label={spokenName(s, count)}
       title={`${nameOf(s)}: ${plural(count, "study", "studies")}`}
       onClick={() => select(s)}
     >

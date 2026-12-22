@@ -26,6 +26,17 @@ const ROWS: IndexRow[] = [
 const renderIn = (ui: React.ReactElement) => render(<MemoryRouter>{ui}</MemoryRouter>);
 
 describe("SettingChart", () => {
+  it("each segment's spoken name starts with its visible text", () => {
+    const { container } = renderIn(<SettingChart rows={ROWS} />);
+    const words = (t: string) => t.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+    const segs = [...container.querySelectorAll<HTMLButtonElement>("button.seg")];
+    expect(segs.length).toBeGreaterThan(5);
+    for (const b of segs) {
+      const visible = words(b.querySelector(".seg-label")!.textContent!);
+      expect(words(b.getAttribute("aria-label")!).slice(0, visible.length)).toEqual(visible);
+    }
+  });
+
   it("has one button per non-empty stage and line segment, and a table row for each", async () => {
     renderIn(<SettingChart rows={ROWS} />);
     const chart = screen.getByRole("group", { name: /Who the trials are for/ });
@@ -41,7 +52,7 @@ describe("SettingChart", () => {
 
   it("selecting a segment shows its drug classes and a link to exactly its studies", async () => {
     renderIn(<SettingChart rows={ROWS} />);
-    await userEvent.click(screen.getByRole("button", { name: "Extensive only, first-line: 3 studies" }));
+    await userEvent.click(screen.getByRole("button", { name: "3 First-line, extensive only" }));
     const panel = screen.getByRole("region", { name: /Extensive only, first-line/ });
     expect(within(panel).getByRole("link", { name: "Show these 3 studies" })).toHaveAttribute("href", "/?stage=extensive&line=first_line");
     expect(within(panel).getByText("Checkpoint inhibitor")).toBeInTheDocument();
@@ -50,7 +61,7 @@ describe("SettingChart", () => {
 
   it("offers trials open to either stage when there are some", async () => {
     renderIn(<SettingChart rows={ROWS} />);
-    await userEvent.click(screen.getByRole("button", { name: "Extensive only, relapsed: 6 studies" }));
+    await userEvent.click(screen.getByRole("button", { name: "6 Relapsed, extensive only" }));
     const panel = screen.getByRole("region", { name: /Extensive only, relapsed/ });
     expect(within(panel).getByRole("link", { name: "Include the 2 open to either stage or more than one line" })).toHaveAttribute(
       "href", "/?stage=extensive&line=relapsed&wider=1");
@@ -59,7 +70,7 @@ describe("SettingChart", () => {
   it("a segment with 1 study out of 1,000 is still a focusable button and a table row", async () => {
     const rows = [...many(999, { stage: "extensive", line: "relapsed" }), row({ stage: "limited", line: "maintenance" })];
     renderIn(<SettingChart rows={rows} />);
-    const tiny = screen.getByRole("button", { name: "Limited only, maintenance: 1 study" });
+    const tiny = screen.getByRole("button", { name: "1 Maintenance, limited only" });
     tiny.focus();
     expect(tiny).toHaveFocus();
     await userEvent.click(screen.getByRole("button", { name: "Show as table" }));

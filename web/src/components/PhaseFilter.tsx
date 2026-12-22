@@ -2,6 +2,15 @@ import { PHASE_CHOICES } from "../data/phases";
 import { plural } from "../lib/format";
 
 /**
+ * A square's spoken name starts with what it shows ("E1", then the count), so someone using voice control can say
+ * what they see; the full phase name follows when it adds something.
+ */
+function spokenName(short: string, name: string, count: number): string {
+  const base = `${short}, ${plural(count, "study", "studies")}`;
+  return name === short ? base : `${base} (${short === "Any" ? name.toLowerCase() : name})`;
+}
+
+/**
  * Phase squares as toggles: any combination can be on, and clicking a lit square turns it off. "Any" clears them
  * and is lit when none is on.
  */
@@ -23,12 +32,13 @@ export function PhaseFilter({ counts, selected, onToggle, onClear }: {
               key={c}
               type="button"
               aria-pressed={on}
-              aria-label={`${name}, ${plural(count, "study", "studies")}`}
+              aria-label={spokenName(short, name, count)}
               className="phase-choice"
               onClick={() => (c === "any" ? onClear() : onToggle(c))}
             >
               <span className="phase-choice-square" aria-hidden="true">{short}</span>
-              <span className="phase-choice-count" aria-hidden="true">{count}</span>
+              {" " /* so the visible text reads "E1 10", not "E110" */}
+              <span className="phase-choice-count" aria-hidden="true">{count.toLocaleString("en-US")}</span>
             </button>
           );
         })}

@@ -47,26 +47,29 @@ export function DataProcessing() {
         locations are kept.
       </p>
 
-      <h2>Fields this site adds</h2>
+      <h2 id="derived-fields">Fields this site adds</h2>
       <p>Everything else is the registry's own data, reformatted. These fields are computed:</p>
-      <table className="derived">
-        <thead>
-          <tr>
-            <th scope="col">Field</th>
-            <th scope="col">How it's computed</th>
-          </tr>
-        </thead>
-        <tbody>
-          {DERIVED_FIELDS.map((f) => (
-            <tr key={f.key}>
-              <td>
-                <code>{f.field}</code>
-              </td>
-              <td>{f.how}</td>
+      {/* Its own scroll box: on a narrow screen the table scrolls, not the page. */}
+      <div className="table-scroll" role="region" aria-labelledby="derived-fields" tabIndex={0}>
+        <table className="derived">
+          <thead>
+            <tr>
+              <th scope="col">Field</th>
+              <th scope="col">How it's computed</th>
             </tr>
-          ))}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {DERIVED_FIELDS.map((f) => (
+              <tr key={f.key}>
+                <td>
+                  <code>{f.field}</code>
+                </td>
+                <td>{f.how}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
 
       <h2>AI-generated content</h2>
       <p>

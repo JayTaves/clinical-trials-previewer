@@ -166,15 +166,15 @@ describe("IndexPage", () => {
     expect(await screen.findByText(`Showing ${fmt(total)} of ${fmt(total)}`)).toBeInTheDocument();
     const inPhase = (codes: string[]) => index.studies.filter((r: { phases: string[] }) => r.phases.some((p) => codes.includes(p))).length;
     const loc = () => screen.getByTestId("location").textContent;
-    await userEvent.click(screen.getByRole("button", { name: /^Phase 1,/ }));
+    await userEvent.click(screen.getByRole("button", { name: /^1,/ }));
     expect(loc()).toBe("?phase=1");
     expect(screen.getByText(`Showing ${fmt(inPhase(["PHASE1"]))} of ${fmt(total)}`)).toBeInTheDocument();
-    await userEvent.click(screen.getByRole("button", { name: /^Phase 3,/ }));
+    await userEvent.click(screen.getByRole("button", { name: /^3,/ }));
     expect(loc()).toBe("?phase=1&phase=3");
     expect(screen.getByText(`Showing ${fmt(inPhase(["PHASE1", "PHASE3"]))} of ${fmt(total)}`)).toBeInTheDocument();
-    await userEvent.click(screen.getByRole("button", { name: /^Phase 1,/ }));
+    await userEvent.click(screen.getByRole("button", { name: /^1,/ }));
     expect(loc()).toBe("?phase=3");
-    await userEvent.click(screen.getByRole("button", { name: /^Any phase,/ }));
+    await userEvent.click(screen.getByRole("button", { name: /^Any,/ }));
     expect(loc()).toBe("");
     expect(screen.getByText(`Showing ${fmt(total)} of ${fmt(total)}`)).toBeInTheDocument();
   });
@@ -356,6 +356,12 @@ describe("OverviewPage", () => {
 });
 
 describe("DataProcessing", () => {
+  it("puts the derived-fields table in its own keyboard-scrollable box, so narrow screens don't scroll sideways", () => {
+    render(<MemoryRouter initialEntries={["/data-processing"]}><Routes><Route path="/data-processing" element={<DataProcessing />} /></Routes></MemoryRouter>);
+    const box = screen.getByRole("region", { name: "Fields this site adds" });
+    expect(box).toHaveAttribute("tabindex", "0");
+    expect(box.querySelector("table.derived")).not.toBeNull();
+  });
   it("scrolls to the requested section", async () => {
     const scroll = vi.fn();
     Element.prototype.scrollIntoView = scroll;
