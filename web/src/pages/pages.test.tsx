@@ -6,6 +6,7 @@ import { axe } from "vitest-axe";
 import { processed, rawFixture, readJson } from "../test/fixtures";
 import { DataProcessing } from "./DataProcessing";
 import { IndexPage } from "./IndexPage";
+import { OverviewPage } from "./OverviewPage";
 import { matchesOverview, readOverviewFilters } from "../data/overview";
 
 const fmt = (n: number) => n.toLocaleString("en-US");
@@ -328,6 +329,26 @@ describe("IndexPage", () => {
   it("has no axe violations", async () => {
     const { container } = renderIndex("?ai=1");
     await screen.findAllByText("AI summary");
+    expect(await axe(container)).toHaveNoViolations();
+  });
+});
+
+describe("OverviewPage", () => {
+  const index = readJson("index.json");
+  const aggregates = readJson("aggregates.json");
+  beforeEach(() => {
+    vi.stubGlobal("fetch", vi.fn(async (url: string) =>
+      new Response(JSON.stringify(url.endsWith("index.json") ? index : aggregates), { headers: { "content-type": "application/json" } })));
+  });
+  afterEach(() => vi.unstubAllGlobals());
+
+  it("shows both charts, links back to the list, and has no accessibility violations", async () => {
+    const { container } = render(<MemoryRouter><OverviewPage /></MemoryRouter>);
+    expect(await screen.findByRole("heading", { level: 1, name: /How small cell lung cancer trials split up/ })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 2, name: "Who the trials are for" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 2, name: "What the trials test, by start year" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /Browse all studies/ })).toHaveAttribute("href", "/");
+    expect(document.title).toMatch(/^Overview · /);
     expect(await axe(container)).toHaveNoViolations();
   });
 });

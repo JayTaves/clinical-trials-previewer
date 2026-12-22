@@ -4,6 +4,7 @@ import { Footer } from "./components/Footer";
 import { loadAggregates } from "./data/load";
 import { DataProcessing } from "./pages/DataProcessing";
 import { IndexPage } from "./pages/IndexPage";
+import { OverviewPage } from "./pages/OverviewPage";
 import { StudyPage } from "./pages/StudyPage";
 
 function Lookup() {
@@ -51,6 +52,7 @@ export default function App() {
           <NavLink to="/" end>
             Studies
           </NavLink>
+          <NavLink to="/overview">Overview</NavLink>
           <NavLink to="/data-processing">Data processing</NavLink>
         </nav>
         <Lookup />
@@ -59,6 +61,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<IndexPage />} />
           <Route path="/study/:nct" element={<StudyPage />} />
+          <Route path="/overview" element={<OverviewPage />} />
           <Route path="/data-processing" element={<DataProcessing />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
