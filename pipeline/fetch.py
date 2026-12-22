@@ -4,10 +4,11 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from pipeline.ctgov import CtgovClient, select_cached_sample
+from pipeline.ctgov import CtgovClient, CtgovNotFound, select_cached_sample
 from pipeline.privacy import strip_contacts
 
 # Select by MeSH condition term. A free-text `query.cond=small cell lung cancer`
@@ -39,6 +40,18 @@ def _write_json(path: Path, data: object) -> None:
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False, sort_keys=True) + "\n")
 
 
+def added_ids(raw: Path) -> list[str]:
+    """Studies added to the sample by hand, listed in ``added.json``."""
+    added = raw / "added.json"
+    return json.loads(added.read_text())["ids"] if added.exists() else []
+
+
+def cached_ids(raw: Path) -> list[str]:
+    """The stratified sample from the manifest, then any studies added by hand."""
+    ids = json.loads((raw / "manifest.json").read_text())["cached_ids"]
+    return list(dict.fromkeys([*ids, *added_ids(raw)]))
+
+
 def run_fetch(
     out_dir: Path = DEFAULT_OUT,
     client: CtgovClient | None = None,
@@ -49,13 +62,22 @@ def run_fetch(
     fetched_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
     version = client.version()
 
+    # Everything is downloaded before anything is written, so a failure leaves the previous data as it was.
     universe = list(client.search(SCLC_FILTER, UNIVERSE_FIELDS))
-    _write_json(out_dir / "universe.json", {"filter": SCLC_FILTER, "fields": UNIVERSE_FIELDS, "studies": universe})
+    sample = select_cached_sample(universe, n=n_cached, seed=seed)
+    studies: dict[str, dict] = {}
+    for nct in dict.fromkeys([*sample, *added_ids(out_dir)]):
+        try:
+            studies[nct] = strip_contacts(client.study(nct))
+        except CtgovNotFound:
+            print(f"{nct}: not found (withdrawn from the registry?); skipped", file=sys.stderr)
 
-    cached_ids = select_cached_sample(universe, n=n_cached, seed=seed)
+    _write_json(out_dir / "universe.json", {"filter": SCLC_FILTER, "fields": UNIVERSE_FIELDS, "studies": universe})
     studies_dir = out_dir / "studies"
-    for nct in cached_ids:
-        _write_json(studies_dir / f"{nct}.json", strip_contacts(client.study(nct)))
+    for stale in set(studies_dir.glob("*.json")) - {studies_dir / f"{n}.json" for n in studies}:
+        stale.unlink()
+    for nct, study in studies.items():
+        _write_json(studies_dir / f"{nct}.json", study)
 
     manifest = {
         "filter": SCLC_FILTER,
@@ -64,7 +86,7 @@ def run_fetch(
         "dataTimestamp": version.get("dataTimestamp"),
         "universe_count": len(universe),
         "sample_seed": seed,
-        "cached_ids": cached_ids,
+        "cached_ids": [n for n in sample if n in studies],
     }
     _write_json(out_dir / "manifest.json", manifest)
     return manifest

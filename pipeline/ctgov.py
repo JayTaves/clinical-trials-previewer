@@ -5,6 +5,7 @@ Network access is injected through ``http_get`` so tests never touch the network
 
 from __future__ import annotations
 
+import http.client
 import json
 import random
 import time
@@ -59,6 +60,7 @@ class CtgovClient:
             if wait > 0:
                 self._sleep(wait)
             self._last_request = time.monotonic()
+            retry_after = 0.0
             try:
                 return json.loads(self._http_get(url))
             except urllib.error.HTTPError as err:
@@ -67,10 +69,13 @@ class CtgovClient:
                 if err.code not in RETRYABLE_STATUS:
                     raise CtgovError(f"HTTP {err.code} for {url}") from err
                 last_error = err
-            except (urllib.error.URLError, TimeoutError) as err:
+                retry_after = _seconds(err.headers.get("Retry-After") if err.headers else None)
+            # Network errors (URLError and timeouts are OSErrors), a body cut short, or a body that isn't JSON
+            # (an HTML error page): all are usually transient.
+            except (OSError, http.client.HTTPException, ValueError) as err:
                 last_error = err
             if attempt < self._retries - 1:
-                self._sleep(self._backoff ** attempt)
+                self._sleep(max(retry_after, self._backoff ** attempt))
         raise CtgovError(f"giving up after {self._retries} attempts: {url}") from last_error
 
     def search(self, filter_advanced: str, fields: Iterable[str], page_size: int = 1000) -> Iterator[dict]:
@@ -93,6 +98,14 @@ class CtgovClient:
 
     def version(self) -> dict:
         return self._get_json("/version", {})
+
+
+def _seconds(retry_after: str | None) -> float:
+    """A Retry-After header given in seconds; 0 if absent or given as a date."""
+    try:
+        return float(retry_after) if retry_after else 0.0
+    except ValueError:
+        return 0.0
 
 
 def nct_id(study: dict) -> str:

@@ -20,6 +20,7 @@ from pipeline.concepts import ConceptList, load_concepts, load_variants
 from pipeline.criteria import split_criteria
 from pipeline.display import from_v2, link_all, merge_duplicates
 from pipeline.drugs import load_drug_codes
+from pipeline.fetch import cached_ids
 from pipeline.aggregate import (
     bucket_for, enrollment_buckets, histograms, label_aliases, light_universe, related, sponsor_key, study_terms,
     term_study_counts,
@@ -99,14 +100,6 @@ def load_enrichment(nct: str, taxonomy: Taxonomy, cache: Path = CACHE, study: St
     if enrichment.summary is None and enrichment.eligibility is None and enrichment.tags is None:
         return None
     return enrichment
-
-
-def cached_ids(raw: Path) -> list[str]:
-    """The stratified sample from the manifest, then any studies added by hand in ``added.json``."""
-    ids = json.loads((raw / "manifest.json").read_text())["cached_ids"]
-    added = raw / "added.json"
-    extra = json.loads(added.read_text())["ids"] if added.exists() else []
-    return list(dict.fromkeys([*ids, *extra]))
 
 
 def concept_summaries(concepts: ConceptList, used: dict[str, set[str]]) -> list[ConceptSummary]:

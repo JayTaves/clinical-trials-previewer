@@ -1,4 +1,6 @@
+import io
 import json
+import urllib.error
 
 from pipeline.ctgov import CtgovClient
 from pipeline.fetch import SCLC_FILTER, run_fetch
@@ -71,3 +73,39 @@ def test_fetch_strips_contacts_before_writing(tmp_path):
     manifest = run_fetch(tmp_path, client=CtgovClient(http_get=ContactHttp(), sleep=lambda s: None), n_cached=2, seed=1)
     for nct in manifest["cached_ids"]:
         assert "desk@example.org" not in (tmp_path / "studies" / f"{nct}.json").read_text()
+
+
+def test_a_failed_fetch_leaves_the_previous_data_alone(tmp_path):
+    import pytest
+    from pipeline.ctgov import CtgovError
+
+    run_fetch(tmp_path, client=CtgovClient(http_get=RoutingHttp(), sleep=lambda s: None), n_cached=2, seed=1)
+    before = {p.name: p.read_text() for p in tmp_path.rglob("*.json")}
+
+    class Broken(RoutingHttp):
+        def __call__(self, url):
+            if "/studies/NCT" in url:
+                raise CtgovError("down")
+            if url.split("?")[0].endswith("/studies"):  # the registry has changed since the last fetch
+                return json.dumps({"studies": [_study(n) for n in ("NCT01", "NCT02", "NCT03", "NCT04")]}).encode()
+            return super().__call__(url)
+
+    with pytest.raises(CtgovError):
+        run_fetch(tmp_path, client=CtgovClient(http_get=Broken(), sleep=lambda s: None), n_cached=3, seed=1)
+    assert {p.name: p.read_text() for p in tmp_path.rglob("*.json")} == before
+
+
+def test_fetch_refreshes_added_studies_skips_withdrawn_ones_and_removes_stale_files(tmp_path):
+    (tmp_path / "studies").mkdir(parents=True)
+    (tmp_path / "studies" / "NCT99.json").write_text("{}")  # no longer in the sample
+    (tmp_path / "added.json").write_text(json.dumps({"ids": ["NCT50", "NCT404"]}))
+
+    class Http(RoutingHttp):
+        def __call__(self, url):
+            if "/studies/NCT404" in url:
+                raise urllib.error.HTTPError(url, 404, "gone", {}, io.BytesIO(b""))
+            return super().__call__(url)
+
+    run_fetch(tmp_path, client=CtgovClient(http_get=Http(), sleep=lambda s: None), n_cached=2, seed=1)
+    files = sorted(p.stem for p in (tmp_path / "studies").glob("*.json"))
+    assert "NCT50" in files and "NCT99" not in files and "NCT404" not in files and len(files) == 3

@@ -1,3 +1,4 @@
+import http.client
 import io
 import json
 import urllib.error
@@ -113,3 +114,17 @@ def test_sample_is_stratified_and_reproducible():
 def test_sample_returns_everything_when_n_exceeds_universe():
     universe = _universe()[:10]
     assert len(select_cached_sample(universe, n=250, seed=1)) == 10
+
+
+@pytest.mark.parametrize("error", [ConnectionResetError("reset"), http.client.IncompleteRead(b"{"), b"<html>busy</html>"])
+def test_dropped_connections_and_unreadable_bodies_are_retried(error):
+    http_get = FakeHttp([error, json.dumps({"dataTimestamp": "2026-12-20T09:00:00"}).encode()])
+    assert CtgovClient(http_get=http_get, sleep=lambda s: None).version()["dataTimestamp"] == "2026-12-20T09:00:00"
+
+
+def test_a_429_waits_as_long_as_the_server_asks():
+    waits = []
+    busy = urllib.error.HTTPError("https://x", 429, "busy", {"Retry-After": "7"}, io.BytesIO(b""))
+    client = CtgovClient(http_get=FakeHttp([busy, b"{}"]), sleep=waits.append, min_interval=0)
+    client.version()
+    assert 7.0 in waits
