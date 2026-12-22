@@ -6,12 +6,23 @@ keeps no ids. ``pipeline.link`` also has a model-backed step for those, not yet 
 
 from __future__ import annotations
 
-import re
+from typing import NamedTuple
 
-from pipeline.concepts import ConceptList
-from pipeline.drugs import DrugCodes
+from pipeline.concepts import ConceptList, load_concepts, load_variants
+from pipeline.drugs import DrugCodes, load_drug_codes, norm
 from pipeline.link import link_exact
 from pipeline.models import CriterionV2, DisplayCriterion
+
+
+class Vocab(NamedTuple):
+    """What criteria are linked against: the concept list, every spelling seen before, and drug codes."""
+    concepts: ConceptList
+    variants: dict[str, list[str]]
+    drugs: dict[str, DrugCodes]
+
+    @classmethod
+    def load(cls) -> Vocab:
+        return cls(load_concepts(), load_variants(), load_drug_codes())
 
 
 def from_v2(c: CriterionV2) -> DisplayCriterion:
@@ -34,7 +45,7 @@ def link_all(criteria: list[DisplayCriterion], concepts: ConceptList, variants: 
 
 
 def _key(c: DisplayCriterion) -> tuple:
-    concept = tuple(c.concept_ids) or re.sub(r"\s+", " ", c.concept.strip().lower())
+    concept = tuple(sorted(c.concept_ids)) or norm(c.concept)
     return (c.effect, c.type, concept, c.operator, c.value, c.unit, c.time_window, c.applies_to, tuple(sorted(c.qualifiers)))
 
 

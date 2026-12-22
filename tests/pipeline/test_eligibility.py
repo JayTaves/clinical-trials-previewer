@@ -108,7 +108,8 @@ def test_build_shows_v3_criteria_with_their_line_text(tmp_path):
         "provenance": {"model": "claude-opus-5-5", "prompt_version": "eligibility_v3", "input_hash": "x",
                        "generated_at": "2026-12-21T00:00:00+00:00", "validation_status": "passed"},
     }))
-    e = load_enrichment("NCT06590857", load_taxonomy(), cache=tmp_path, study=study()).eligibility
+    from pipeline.display import Vocab
+    e = load_enrichment(study(), load_taxonomy(), Vocab.load(), cache=tmp_path).eligibility
     assert e.provenance.prompt_version == "eligibility_v3"
     brain = next(c for c in e.criteria if c.concept == "brain metastases")
     assert brain.source_text == LINES[2].text

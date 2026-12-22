@@ -67,3 +67,15 @@ def test_groups_mixing_linked_and_unlinked_members_merge():
                 shown(lines=[lines[1]], concept="leptomeningeal disease", operator=None, value=None, unit=None, any_of_group=n)]
     out = merge_duplicates(g([5, 6], 1) + g([44, 45], 2), COHORTS)
     assert [c.lines for c in out] == [[5, 44], [6, 45]]
+
+
+def test_criteria_linked_to_the_same_concepts_in_another_order_merge():
+    from pipeline.display import merge_duplicates
+    from pipeline.models import DisplayCriterion
+
+    def crit(line, ids):
+        return DisplayCriterion(lines=[line], section="exclusion", effect="excluded", type="prior_therapy",
+                                concept=f"spelling {line}", concept_ids=ids, source_text="x")
+
+    merged = merge_duplicates([crit(1, ["pd1", "pdl1"]), crit(9, ["pdl1", "pd1"])], {})
+    assert [c.lines for c in merged] == [[1, 9]]

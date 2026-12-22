@@ -16,10 +16,9 @@ import shutil
 from datetime import datetime, timezone
 from pathlib import Path
 
-from pipeline.concepts import ConceptList, load_concepts, load_variants
+from pipeline.concepts import ConceptList
 from pipeline.criteria import split_criteria
-from pipeline.display import from_v2, link_all, merge_duplicates
-from pipeline.drugs import load_drug_codes
+from pipeline.display import Vocab, from_v2, link_all, merge_duplicates
 from pipeline.fetch import cached_ids
 from pipeline.aggregate import (
     Corpus, bucket_for, enrollment_buckets, histograms, label_aliases, lead_sponsor_key, light_universe, related,
@@ -46,18 +45,8 @@ def _cached(task: str, nct: str, cache: Path) -> dict | None:
     return record if record and record["provenance"]["validation_status"] in SHOWN else None
 
 
-_VOCAB: tuple | None = None
-
-
-def _vocab() -> tuple:
-    """Concept list, seen variants and drug codes, loaded once per build."""
-    global _VOCAB
-    if _VOCAB is None:
-        _VOCAB = (load_concepts(), load_variants(), load_drug_codes())
-    return _VOCAB
-
-
-def load_enrichment(nct: str, taxonomy: Taxonomy, cache: Path = CACHE, study: Study | None = None) -> Enrichment | None:
+def load_enrichment(study: Study, taxonomy: Taxonomy, vocab: Vocab, cache: Path = CACHE) -> Enrichment | None:
+    nct, by_id = study.nct_id, taxonomy.by_id()
     enrichment = Enrichment()
     if (s := _cached("summary", nct, cache)) is not None:
         judge = _cached("judge", nct, cache)
@@ -67,7 +56,7 @@ def load_enrichment(nct: str, taxonomy: Taxonomy, cache: Path = CACHE, study: St
             judge_faithful=judge["output"]["faithful"] if judge else None,
             judge_notes=(judge["output"]["notes"] or None) if judge else None,
         )
-    split = split_criteria(study.eligibility.criteria_text) if study else []
+    split = split_criteria(study.eligibility.criteria_text)
     text_of = {l.index: l.text for l in split}
     if (found := read_eligibility(cache, nct, SHOWN)) is not None:
         task, e = found
@@ -78,21 +67,19 @@ def load_enrichment(nct: str, taxonomy: Taxonomy, cache: Path = CACHE, study: St
             shown = [from_v2(CriterionV2(**c)) for c in e["output"]["criteria"]]
         cohort_of = {l.index: l.cohort for l in split if l.cohort}
         enrichment.eligibility = AiEligibility(
-            criteria=merge_duplicates(link_all(shown, *_vocab()), cohort_of),
+            criteria=merge_duplicates(link_all(shown, *vocab), cohort_of),
             unsectioned_lines=[l.index for l in split if l.section == "unsectioned"],
             status=e["provenance"]["validation_status"], provenance=Provenance(**e["provenance"]),
             cohort_count=len(set(cohort_of.values())),
         )
     if (t := _cached("tagging", nct, cache)) is not None:
-        by_id = taxonomy.by_id()
         enrichment.tags = AiTags(
             tags=[AiTag(id=a["tag_id"], label=by_id[a["tag_id"]].label, type=by_id[a["tag_id"]].type,
                         evidence_text=a["evidence_text"]) for a in t["output"]["tags"] if a["tag_id"] in by_id],
             status=t["provenance"]["validation_status"], provenance=Provenance(**t["provenance"]),
         )
-    if enrichment.tags is not None and study is not None:
+    if enrichment.tags is not None:
         have = {t.id for t in enrichment.tags.tags}
-        by_id = taxonomy.by_id()
         enrichment.tags.tags += [AiTag(id=tid, label=by_id[tid].label, type=by_id[tid].type, evidence_text=drug,
                                        source="treatment")
                                  for tid, drug in implied_tags(study.interventions, taxonomy) if tid not in have]
@@ -163,7 +150,8 @@ def run_build(raw: Path = RAW, cache: Path = CACHE, out: Path = OUT, web: Path |
     taxonomy = load_taxonomy()
     studies = [normalize(json.loads((raw / "studies" / f"{nct}.json").read_text())) for nct in cached_ids(raw)]
     universe_ids = {r["protocolSection"]["identificationModule"]["nctId"] for r in universe}
-    enrichments = {s.nct_id: load_enrichment(s.nct_id, taxonomy, cache, s) for s in studies}
+    vocab = Vocab.load()
+    enrichments = {s.nct_id: load_enrichment(s, taxonomy, vocab, cache) for s in studies}
     tags = {n: [t.id for t in e.tags.tags] for n, e in enrichments.items() if e and e.tags}
     criteria = {n: e.eligibility.criteria for n, e in enrichments.items() if e and e.eligibility}
 
@@ -175,8 +163,7 @@ def run_build(raw: Path = RAW, cache: Path = CACHE, out: Path = OUT, web: Path |
         shutil.rmtree(out)
     (out / "studies").mkdir(parents=True)
     tag_labels = {t.id: t.label for t in taxonomy.tags}
-    drugs = _vocab()[2]
-    corpus = Corpus.build(studies, tags, criteria, tag_labels, drugs, label_aliases(studies, tag_labels))
+    corpus = Corpus.build(studies, tags, criteria, tag_labels, vocab.drugs, label_aliases(studies, tag_labels))
     sponsors = collections.Counter(lead_sponsor_key(s) for s in studies)
     rows = []
     summaries: dict[str, TermSummary] = {}
@@ -206,7 +193,7 @@ def run_build(raw: Path = RAW, cache: Path = CACHE, out: Path = OUT, web: Path |
     )
     (out / "aggregates.json").write_text(aggregates.model_dump_json(indent=1) + "\n")
     (out / "taxonomy.json").write_text(json.dumps(taxonomy.model_dump(), indent=1) + "\n")
-    concepts = load_concepts()
+    concepts = vocab.concepts
     used: dict[str, set[str]] = {}
     for row in rows:
         for cid in row.concepts:
