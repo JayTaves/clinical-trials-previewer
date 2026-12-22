@@ -73,7 +73,7 @@ Goals: readers download only precomputed files, and nothing is generated when a 
 One Step Functions workflow runs each weekday morning:
 
 1. **Fetch** studies whose `LastUpdatePostDate` is on or after the watermark. Strip contacts and write them to the raw bucket. Stop early if `/version`'s `dataTimestamp` hasn't changed.
-2. **Enrich** each changed study and task (summary, judge, eligibility, tags). If the input hash matches the cache, skip it. Otherwise call Bedrock, then validate, repair and store the result with provenance.
+2. **Enrich** each changed study and task (summary, judge, eligibility, tags, stage and line). If the input hash matches the cache, skip it. Otherwise call Bedrock, then validate, repair and store the result with provenance.
 3. **Build:** CodeBuild runs `python -m pipeline build` against S3 and writes a new dataset version.
 4. **Validate** the whole candidate dataset. If it fails, stop.
 5. **Publish:** point `data/current.json` at the new version and invalidate that path in CloudFront.
@@ -149,7 +149,7 @@ One IAM role per step, scoped to named resources:
 
 - Every bucket blocks public access. The site bucket policy allows reads only from our distribution (OAC with `aws:SourceArn`). No one outside these roles can write.
 - **No secrets.** ClinicalTrials.gov, RxNav and EVS need no keys, and Bedrock uses IAM. CodePipeline reaches GitHub through AWS CodeConnections, not a stored token. If we used the Anthropic API directly, its key would go in Secrets Manager.
-- People sign in through IAM Identity Center and get read-only access by default. Changes go out through CI.
+- People sign in through IAM Identity Center and get read-only access by default. Changes go out through CI: production deploys run as a CloudFormation execution role that only CodePipeline can assume, so no one deploys to production from a laptop.
 
 ## 8. Failure handling
 
@@ -173,7 +173,34 @@ SNS alarms: a failed execution, a non-empty DLQ, a dataset older than 48 hours, 
 - Per-run metrics: studies fetched, tasks run vs. cached, counts by status, repairs, and tokens and cost per task. One dashboard.
 - Each run's manifest and review report are kept in S3. CloudTrail records management events and writes to the site bucket.
 
-## 10. Cost estimate (per month, rough)
+### AI quality over time
+
+The checks on each answer catch broken output: a quote that isn't in the record, a unit not on the list, invalid JSON. They can't catch output that is valid but slowly getting worse, so quality is tracked separately:
+
+- **A fixed evaluation set.** About 100 studies with answers checked by a domain expert, seeded from the studies reviewed during the PoC. Every prompt or model change runs on it in staging and is scored against the version it replaces: tag precision and recall, stage and line agreement, criteria matched to the expert's, and the judge's pass rate. A score that drops by more than an agreed margin needs a sign-off in the pull request.
+- **A weekly sample.** Each week the reviewer checks about 20 new results per task, as with the PoC's spot check of 20 stage and line labels. Disagreements are logged, and the clear ones join the evaluation set.
+- **Trends by prompt version and model**, on the dashboard: rates of judge flags, repairs, failures, refusals and fit issues, the share of "not stated" stage and line, and how many new tags are proposed. An alarm fires when a rate doubles against its four-week average, which often means the registry's text changed, not the model.
+- **Models are pinned.** Each task names an exact model version, so a new model is never picked up silently; it goes through the evaluation set like a prompt change. When a model is retired, its results stay until their study changes, and a planned batch run moves the rest.
+
+## 10. Environments and releases
+
+**Infrastructure as code.** Every resource in this plan is defined in one AWS CDK app (TypeScript, in an `infra/` folder of the same repo), with one stack per environment. A pipeline change and the infrastructure it needs ship in the same pull request, `cdk diff` shows the change in review, and nothing is created by hand in the console. CDK suits this because the Step Functions workflow and the IAM roles in section 7 are easier to write and unit-test as code. Terraform would be the choice if we also managed non-AWS resources, such as the GitHub repository.
+
+**Two environments, in two AWS accounts.** Staging and production sit in separate accounts under one AWS Organization, so they have separate permissions, Bedrock quotas and budgets. Staging runs the same weekday workflow on a small fixed set, today's 1,218 small cell lung cancer studies, with a low spend cap. Its site is reachable only from the team's network (WAF) and is not indexed. Every prompt, model or config change is tried there first: a full enrichment of the staging set, the evaluation set and the review report, before it reaches production.
+
+**Code releases and data releases are separate paths.**
+
+| | Code release | Data release |
+|---|---|---|
+| What changes | Web app, pipeline code, prompts, config, infrastructure | Registry records, AI results and the dataset built from them |
+| Started by | A merge to `main` | The weekday schedule, or a targeted re-run after a config merge |
+| Path | CodePipeline: tests, deploy to staging, smoke tests on the staging site, a manual approval, deploy to production | Step Functions: fetch, enrich, build, validate, publish (section 2) |
+| Goes live by | New web assets uploaded under hashed names, then `index.html` replaced | `data/current.json` pointed at the new dataset version |
+| Rollback | Re-deploy the previous release's artifacts | Point `current.json` at an earlier version |
+
+The two meet at the data format. Each dataset version records the schema version it was built with, and the validate step refuses to publish a dataset the live web app can't read. A change to the format ships in two steps: first a code release whose app reads both the old and the new format, then the pipeline change that writes the new one. Today GitHub Actions builds the code and the data together on every push, so they can't drift apart; the split is needed once data changes daily.
+
+## 11. Cost estimate (per month, rough)
 
 Model costs are measured, at **Anthropic list prices**: **$0.132 a study** with Claude Opus 5.5 for the summary and eligibility, and Claude Sonnet 5.6 for tagging and the judge (a 4-study test, $0.53). The first run, on Opus alone, cost $0.252 a study (25 studies, $6.31). Eligibility is 79% of the cost, so it is where the next savings are. Study counts are the ClinicalTrials.gov API's `totalCount` on 2026-12-21 (all studies, and `AREA[StudyFirstPostDate]RANGE[2013-01-01,MAX]`). **Bedrock sets its own Claude prices**, so treat these as a guide.
 
@@ -188,6 +215,7 @@ Model costs are measured, at **Anthropic list prices**: **$0.132 a study** with 
 | Lambda, Step Functions, SQS, SNS | Small daily runs | < $5 |
 | CodeBuild | ~30 min a day | ~$10 |
 | CloudWatch, WAF, Route 53 | Logs, alarms, one web ACL | ~$20 |
+| Staging account | SCLC set (a few changed studies a day), four 100-study evaluation runs at ~$13 each, small infrastructure | ~$70 |
 
 Infrastructure costs tens of dollars a month; nearly all the rest is model calls. The PoC already cut the per-study cost by about half:
 
@@ -196,9 +224,9 @@ Infrastructure costs tens of dollars a month; nearly all the rest is model calls
 - **Cheaper repairs:** a failed check re-sends only the lines it names.
 - **A model per task:** tagging and the judge run on Sonnet, which gave nearly the same tags at half the price.
 
-Still to do: run anything non-urgent in batch (half price), measure each task's model choice on a hand-labeled set, and keep fields that change often out of the model input (section 12).
+Still to do: run anything non-urgent in batch (half price), measure each task's model choice on a hand-labeled set, and keep fields that change often out of the model input (section 13).
 
-## 11. Security and privacy
+## 12. Security and privacy
 
 - **Contacts are stripped at fetch** (`pipeline/privacy.py`): central contacts, officials, site contacts, investigator names, the results section, and email addresses in free text. Personal data never reaches storage.
 - The site has no accounts, cookies or third-party scripts. CloudFront logs hold IP addresses and are deleted after 30 days.
@@ -206,9 +234,11 @@ Still to do: run anything non-urgent in batch (half price), measure each task's 
 - HSTS and a strict CSP via a CloudFront response-headers policy, WAF rate limits, and SSE-S3 encryption.
 - AI fields are labeled and link to the official record.
 
-## 12. What changes from the PoC
+## 13. What changes from the PoC
 
 - Data moves from git to S3, and the scope grows from SCLC to the whole registry.
+- Infrastructure is defined in CDK. The GitHub Actions workflow becomes CodePipeline for code and the Step Functions workflow for data, and a staging account runs both first (section 10).
+- The PoC's reviewed studies grow into an expert-labeled evaluation set that every prompt or model change is scored on (section 9).
 - Fetch becomes incremental, uses paged search instead of one request per study, and gains the weekly removal check.
 - `llm.py` already takes an injected client; swap in the Bedrock client.
 - The summary and tagging inputs include status and enrollment, so a status change re-runs them today. Move those fields out of the model input.
@@ -218,15 +248,16 @@ Still to do: run anything non-urgent in batch (half price), measure each task's 
 
 How the files are laid out today, and why: [How the data is organized](data-model.md).
 
-## 13. Open questions
+## 14. Open questions
 
 - Does Bedrock offer the structured-output and server-side fallback features `llm.py` uses, for our models? If not, we'd use tool use with a JSON schema; we validate locally either way.
 - Enrich all 617k, or start with recruiting and not-yet-recruiting studies? The backfill costs tens of thousands of dollars.
 - When a record's text changes, show the old AI fields with a "record changed" note, or hide them until they're re-run?
 - Is ClinicalTrials.gov's bulk download a better first backfill source than paging the API?
 - Is a report plus PRs enough for review at this volume, or do we need a review app?
+- Who is the domain expert who labels the evaluation set and checks the weekly sample, and how many hours a week does that take?
 
-## 14. Path to scale
+## 15. Path to scale
 
 | | PoC (today) | Production v1 | Production v2 |
 |---|---|---|---|

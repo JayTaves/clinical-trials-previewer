@@ -24,7 +24,7 @@ flowchart LR
 | Reviewed config | `pipeline/config/` | People, through pull requests | Someone edits the tag list, concept list, units or drug codes | Yes |
 | 3. Site files | `data/processed/` (40 MB), copied to `web/public/data/` | `pipeline build` | Any of the above changes | No: CI rebuilds them on every push |
 
-Raw records and AI results are committed so that a build never calls ClinicalTrials.gov or Claude. CI stays fast and free, and every change to the data shows up as a reviewable diff. In production the same layout moves from git to S3 (see [the production plan](README.md#12-what-changes-from-the-poc)).
+Raw records and AI results are committed so that a build never calls ClinicalTrials.gov or Claude. CI stays fast and free, and every change to the data shows up as a reviewable diff. In production the same layout moves from git to S3 (see [the production plan](README.md#13-what-changes-from-the-poc)).
 
 ## Layer 1: raw records
 
@@ -125,4 +125,4 @@ The rule is to show a gap as a gap: missing values are counted and labeled, neve
 - **Nothing runs when a page loads.** Every page reads precomputed files from a CDN, so there is no server to secure, scale or keep up.
 - **The data set is small enough.** 1,239 studies fit in a 1.5 MB index that the browser filters instantly.
 - **Changes are reviewable.** Each study is its own file, so a pull request shows exactly which records and AI results changed.
-- **Production keeps the same shape.** The full registry (617,096 studies) needs the index split into shards and search on OpenSearch, but study files, cache keys and provenance stay the same. See [the production plan](README.md#14-path-to-scale).
+- **Production keeps the same shape.** The full registry (617,096 studies) needs the index split into shards and search on OpenSearch, but study files, cache keys and provenance stay the same. See [the production plan](README.md#15-path-to-scale).
