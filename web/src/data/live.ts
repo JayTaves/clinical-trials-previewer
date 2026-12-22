@@ -8,10 +8,10 @@ export const LIVE_FIELDS = "protocolSection,derivedSection,hasResults";
 export type LiveResult = { kind: "ok"; study: Study } | { kind: "not_found" } | { kind: "error"; message: string };
 
 /** Fetch one study straight from ClinicalTrials.gov (it allows cross-origin requests) and normalize it. */
-export async function fetchLive(nct: string, fetchFn: typeof fetch = fetch): Promise<LiveResult> {
+export async function fetchLive(nct: string): Promise<LiveResult> {
   let response: Response;
   try {
-    response = await fetchFn(`${API}/studies/${encodeURIComponent(nct)}?fields=${encodeURIComponent(LIVE_FIELDS)}`);
+    response = await fetch(`${API}/studies/${encodeURIComponent(nct)}?fields=${encodeURIComponent(LIVE_FIELDS)}`);
   } catch {
     return { kind: "error", message: "Couldn't reach ClinicalTrials.gov. Check your connection and try again." };
   }
