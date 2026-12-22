@@ -242,8 +242,29 @@ export interface Eligibility {
  */
 export interface Enrichment {
   eligibility: AiEligibility | null;
+  setting: Setting | null;
   summary: AiSummary | null;
   tags: AiTags | null;
+}
+/**
+ * Who a study is for: stage and line of treatment, each with the quote it rests on (AI, checked by code).
+ *
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "Setting".
+ */
+export interface Setting {
+  applies: "treatment" | "not_applicable";
+  applies_evidence: string | null;
+  line: "first_line" | "maintenance" | "relapsed" | "more_than_one" | "not_stated" | "not_applicable";
+  line_evidence: string | null;
+  /**
+   * The lines, when line is more_than_one.
+   */
+  lines: ("first_line" | "maintenance" | "relapsed")[];
+  provenance: Provenance;
+  stage: "limited" | "extensive" | "both" | "not_stated" | "not_applicable";
+  stage_evidence: string | null;
+  status: "passed" | "flagged" | "failed" | "refused";
 }
 /**
  * This interface was referenced by `SiteData`'s JSON-Schema
@@ -298,6 +319,15 @@ export interface IndexRow {
    */
   concepts: string[];
   conditions: string[];
+  /**
+   * Kinds of treatment the study tests, from drug codes and registry terms.
+   */
+  drug_classes: (
+    "platinum" | "other_chemo" | "checkpoint" | "dll3" | "other_targeted" | "radiation" | "other_drug" | "none"
+  )[];
+  /**
+   * Has an AI summary or AI-structured eligibility.
+   */
   enriched: boolean;
   enrollment_bucket: string | null;
   enrollment_count: number | null;
@@ -310,6 +340,14 @@ export interface IndexRow {
    * Numeric limits stated as requirements to join, from AI-extracted criteria.
    */
   limits: IndexLimit[];
+  /**
+   * Line of treatment (AI, quoted on the study page).
+   */
+  line: "first_line" | "maintenance" | "relapsed" | "more_than_one" | "not_stated" | "not_applicable";
+  /**
+   * The single lines a study covers: [line], or several for more_than_one.
+   */
+  lines: ("first_line" | "maintenance" | "relapsed")[];
   nct_id: string;
   phase_label: string;
   phase_rank: number | null;
@@ -322,7 +360,15 @@ export interface IndexRow {
    * Lowercased, single-spaced sponsor name, for the sponsor filter.
    */
   sponsor_key: string | null;
+  /**
+   * SCLC stage the study enrolls (AI, quoted on the study page).
+   */
+  stage: "limited" | "extensive" | "both" | "not_stated" | "not_applicable";
   start: string | null;
+  /**
+   * Year the study started or is expected to start.
+   */
+  start_year: number | null;
   status: string;
   status_group: string;
   status_label: string;
@@ -405,6 +451,12 @@ export interface PhaseInfo {
  * via the `definition` "ProcessedStudy".
  */
 export interface ProcessedStudy {
+  /**
+   * Kinds of treatment the study tests, from drug codes and registry terms.
+   */
+  drug_classes: (
+    "platinum" | "other_chemo" | "checkpoint" | "dll3" | "other_targeted" | "radiation" | "other_drug" | "none"
+  )[];
   enrichment: Enrichment | null;
   /**
    * Size bucket relative to all SCLC studies.
@@ -467,6 +519,10 @@ export interface Study {
   enrollment: Enrollment;
   has_results: boolean;
   intervention_mesh: MeshTerm[];
+  /**
+   * Broader MeSH terms above the intervention terms, e.g. Platinum Compounds.
+   */
+  intervention_mesh_ancestors: MeshTerm[];
   interventions: Intervention[];
   keywords: string[];
   lead_sponsor: Sponsor | null;

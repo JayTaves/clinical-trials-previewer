@@ -33,6 +33,7 @@ function asProcessed(study: Study, aggregates: Aggregates | null): ProcessedStud
     study, enrichment: null, terms: [], related: [], enrollment_bucket: bucketFor(study.enrollment.count, aggregates),
     sponsor_study_count: 0,
     in_universe: true, // unread: the not-small-cell notice is only for cached studies
+    drug_classes: [], // unread: drug classes are shown only on the Overview page
   };
 }
 

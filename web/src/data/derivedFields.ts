@@ -10,6 +10,26 @@ interface DerivedField {
 
 export const DERIVED_FIELDS: DerivedField[] = [
   {
+    key: "ProcessedStudy.drug_classes",
+    field: "drug_classes",
+    how: "The kinds of treatment a study tests (platinum chemotherapy, a checkpoint inhibitor, a DLL3-targeted drug, radiation…), from each drug's standard codes (RxNorm and ATC), the tag list's drug lists and the registry's own drug terms. No AI. A study with no drug or radiation is \"No drug or radiation listed\".",
+  },
+  {
+    key: "IndexRow.drug_classes",
+    field: "drug_classes (study list)",
+    how: "The same drug classes, for the Overview page's drug history and the study list's drug class filter.",
+  },
+  {
+    key: "IndexRow.lines",
+    field: "lines (study list)",
+    how: "The lines of treatment a study covers: its one line, or each line of a study open to more than one.",
+  },
+  {
+    key: "IndexRow.start_year",
+    field: "start_year (study list)",
+    how: "The year of the study's start date (actual or expected), for the Overview page and the start year filter.",
+  },
+  {
     key: "DisplayCriterion.concept_ids",
     field: "enrichment.eligibility.criteria[].concept_ids",
     how: "Each AI-extracted criterion linked to the site's concept list, by matching its wording against the list's names, synonyms and every wording seen before, or a named drug through its standard drug class. Different wordings of the same requirement link to the same concept.",
