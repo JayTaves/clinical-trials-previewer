@@ -12,7 +12,7 @@ function Lookup() {
   const submit = (e: FormEvent) => {
     e.preventDefault();
     const id = value.trim().toUpperCase();
-    if (id) navigate(`/study/${id}`);
+    if (id) navigate(`/study/${encodeURIComponent(id)}`); // the study page says if it isn't a valid ID
     setValue("");
   };
   return (
@@ -22,6 +22,13 @@ function Lookup() {
       <button type="submit">Open</button>
     </form>
   );
+}
+
+function NotFound() {
+  useEffect(() => {
+    document.title = "Page not found · Clinical Trials Previewer";
+  }, []);
+  return <p>Page not found. <Link to="/">Back to all studies</Link></p>;
 }
 
 export default function App() {
@@ -53,7 +60,7 @@ export default function App() {
           <Route path="/" element={<IndexPage />} />
           <Route path="/study/:nct" element={<StudyPage />} />
           <Route path="/data-processing" element={<DataProcessing />} />
-          <Route path="*" element={<p>Page not found. <Link to="/">Back to all studies</Link></p>} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
       <Footer dataTimestamp={dataTimestamp} />

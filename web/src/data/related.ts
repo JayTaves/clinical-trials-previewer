@@ -1,12 +1,6 @@
 import type { Related } from "./types";
 
-export interface RankedStudy {
-  nct_id: string;
-  title: string;
-  phase_label: string;
-  status_label: string;
-  reasons: string[];
-}
+export type RankedStudy = Pick<Related, "nct_id" | "title" | "phase_label" | "status_label"> & { reasons: string[] };
 
 const STRENGTH: Record<Related["relation"], number> = { similar_eligibility: 0, shared_term: 1, same_sponsor: 2 };
 
@@ -15,13 +9,13 @@ const STRENGTH: Record<Related["relation"], number> = { similar_eligibility: 0, 
  * their strongest relation (similar eligibility, then a shared topic or drug, then the same sponsor).
  */
 export function rankRelated(related: Related[], perColumn = 5): { earlier: RankedStudy[]; further: RankedStudy[]; other: RankedStudy[] } {
-  const by = new Map<string, { study: RankedStudy; relations: Set<string>; best: number; direction: Related["direction"] }>();
+  const by = new Map<string, { study: RankedStudy; relations: Set<Related["relation"]>; best: number; direction: Related["direction"] }>();
   for (const r of related) {
     let e = by.get(r.nct_id);
     if (!e) {
       e = {
         study: { nct_id: r.nct_id, title: r.title, phase_label: r.phase_label, status_label: r.status_label, reasons: [] },
-        relations: new Set(), best: 9, direction: r.direction,
+        relations: new Set(), best: STRENGTH[r.relation], direction: r.direction,
       };
       by.set(r.nct_id, e);
     }

@@ -1,13 +1,13 @@
 import type { DisplayCriterion, Study } from "../../data/types";
 
-export interface TypeGroup {
+interface TypeGroup {
   key: string;
   label: string;
   criteria: DisplayCriterion[];
 }
 
 /** Display order and plain-language headings. Lab thresholds and organ function share one group. */
-export const GROUP_ORDER: [string, string][] = [
+const GROUP_ORDER: [string, string][] = [
   ["age_sex", "Age and sex"],
   ["condition", "Condition"],
   ["disease_stage", "Disease stage"],
@@ -27,10 +27,10 @@ export const GROUP_ORDER: [string, string][] = [
 const LABELS = new Map(GROUP_ORDER);
 const ALIAS: Record<string, string> = { lab_threshold: "lab", organ_function: "lab", age: "age_sex", sex: "age_sex" };
 
-export const LOGISTICS_TYPES = new Set(["consent", "administrative"]);
-export const LOGISTICS_CONCEPTS = new Set(["informed_consent", "protocol_compliance", "other_clinical_trial"]);
+const LOGISTICS_TYPES = new Set(["consent", "administrative"]);
+const LOGISTICS_CONCEPTS = new Set(["informed_consent", "protocol_compliance", "other_clinical_trial"]);
 
-export function isLogistics(c: DisplayCriterion): boolean {
+function isLogistics(c: DisplayCriterion): boolean {
   return LOGISTICS_TYPES.has(c.type) || c.concept_ids.some((id) => LOGISTICS_CONCEPTS.has(id));
 }
 
@@ -58,10 +58,13 @@ export function units(criteria: DisplayCriterion[]): DisplayCriterion[][] {
   return out;
 }
 
-export function groupCriteria(
-  criteria: DisplayCriterion[],
-  study: Study,
-): { required: TypeGroup[]; excluded: TypeGroup[]; logistics: DisplayCriterion[] } {
+export interface Grouped {
+  required: TypeGroup[];
+  excluded: TypeGroup[];
+  logistics: DisplayCriterion[];
+}
+
+export function groupCriteria(criteria: DisplayCriterion[], study: Study): Grouped {
   const logistics: DisplayCriterion[] = [];
   const byEffect: Record<"required" | "excluded", Map<string, DisplayCriterion[]>> = { required: new Map(), excluded: new Map() };
   for (const unit of units(criteria.filter((c) => !hidden(c, study)))) {
@@ -88,10 +91,12 @@ export function rowCount(criteria: DisplayCriterion[]): number {
  * Groups that start unfolded: any group with one row (folding it hides as much as it shows), and the only group in
  * its section. The consent and logistics group stays folded unless it has one row.
  */
-export function initiallyOpen(sections: { effect: string; groups: TypeGroup[] }[], logisticsRows: number): Set<string> {
+export function initiallyOpen(grouped: Grouped): Set<string> {
   const open = new Set<string>();
-  for (const s of sections)
-    for (const g of s.groups) if (s.groups.length === 1 || rowCount(g.criteria) === 1) open.add(`${s.effect}-${g.key}`);
-  if (logisticsRows === 1) open.add("logistics");
+  for (const effect of ["required", "excluded"] as const) {
+    const groups = grouped[effect];
+    for (const g of groups) if (groups.length === 1 || rowCount(g.criteria) === 1) open.add(`${effect}-${g.key}`);
+  }
+  if (rowCount(grouped.logistics) === 1) open.add("logistics");
   return open;
 }

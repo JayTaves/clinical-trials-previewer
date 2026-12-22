@@ -1,32 +1,31 @@
 import { useId, type ReactNode } from "react";
 import { Link } from "react-router-dom";
-import type { ConceptSummary, DisplayCriterion } from "../../data/types";
-import { humanize, plural } from "../../lib/format";
+import { listUrl } from "../../data/keys";
+import type { ConceptMap } from "../../data/load";
+import type { DisplayCriterion } from "../../data/types";
+import { capitalize, plural } from "../../lib/format";
 import { units } from "./group";
 
-export type ConceptMap = Map<string, ConceptSummary>;
-
-const OPS: Record<string, string> = { ">=": "≥", "<=": "≤", ">": ">", "<": "<", "=": "=" };
+const OPS: Record<string, string> = { ">=": "≥", "<=": "≤" };
 const BEFORE: Record<string, string> = { history: "history of", clinically_significant: "clinically significant" };
 const AFTER: Record<string, string> = { requiring_treatment: "requiring treatment" };
 
-const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
-
 /** The concept with its qualifiers: "Untreated brain metastases", "History of X requiring treatment". */
-export function requirement(c: DisplayCriterion): string {
+function requirement(c: DisplayCriterion): string {
   const before = c.qualifiers.filter((q) => !(q in AFTER)).map((q) => BEFORE[q] ?? q.replaceAll("_", " "));
   const after = c.qualifiers.filter((q) => q in AFTER).map((q) => AFTER[q]);
-  return capital([...before, c.concept, ...after].join(" "));
+  return capitalize([...before, c.concept, ...after].join(" "));
 }
 
-export function limit(c: DisplayCriterion): string | null {
+function limit(c: DisplayCriterion): string | null {
   if (!c.operator) return null;
   return `${OPS[c.operator] ?? c.operator} ${c.value ?? ""}${c.unit ? ` ${c.unit}` : ""}`.trim();
 }
 
+/** Who a rule is for, in lowercase: "some participants", "women of childbearing potential"; null when it's everyone. */
 function forWhom(c: DisplayCriterion): string | null {
   if (c.applies_to === "all") return null;
-  return c.applies_to === "other" ? "Some participants" : capital(humanize(c.applies_to).toLowerCase());
+  return c.applies_to === "other" ? "some participants" : c.applies_to.replaceAll("_", " ").toLowerCase();
 }
 
 /** Cohort names, only when the row applies to some cohorts but not all of them. */
@@ -48,7 +47,7 @@ function ConceptLink({ id, concepts, children, className }: { id: string; concep
   const count = plural(c.study_count, "study", "studies");
   return (
     <>
-      <Link className={className} to={`/?concept=${encodeURIComponent(id)}`} aria-describedby={uid} title={`${c.label}: ${count} in this sample`}>
+      <Link className={className} to={listUrl("concept", id)} aria-describedby={uid} title={`${c.label}: ${count} in this sample`}>
         {children ?? c.label}
         <span className="visually-hidden"> · {count}</span>
       </Link>
@@ -68,7 +67,7 @@ function What({ c, concepts, wording }: { c: DisplayCriterion; concepts?: Concep
   return (
     <>
       <span className="criterion-concept">
-        {merged ? <ConceptLink id={merged} concepts={concepts!} className="concept-link merged">{text}</ConceptLink> : text}
+        {merged ? <ConceptLink id={merged} concepts={concepts!} className="concept-link">{text}</ConceptLink> : text}
       </span>
       {l && <span className="criterion-limit"> {l}</span>}
       {ids.filter((id) => id !== merged).map((id) => (
@@ -90,7 +89,7 @@ const Meta = ({ children }: { children: ReactNode }) => (
 );
 
 /** One line per requirement, no column headers; timing, who it's for and cohort appear only on rows that have them. */
-export function CriteriaTable({ criteria, wording, cohortCount, concepts, showEffect = false }: {
+export function CriteriaList({ criteria, wording, cohortCount, concepts, showEffect = false }: {
   criteria: DisplayCriterion[];
   wording: boolean;
   cohortCount: number;
@@ -106,12 +105,12 @@ export function CriteriaTable({ criteria, wording, cohortCount, concepts, showEf
         const who = cohort && first.applies_to === "other" ? null : forWhom(first);
         return (
           <li key={`${first.lines[0]}-${i}`} title={unit.map((c) => `“${c.source_text}”`).join(" / ")}>
-            {showEffect && <span className={`criterion-rule ${first.effect}`}>{first.effect === "required" ? "Needed" : "Rules out"}</span>}
+            {showEffect && <span className="criterion-rule">{first.effect === "required" ? "Needed" : "Rules out"}</span>}
             {unit.length > 1 ? (
               <>
                 <span className="criterion-type">Any one of: </span>
                 {unit.map((c, j) => (
-                  <span key={j} className="alternative">
+                  <span key={j}>
                     {j > 0 && <span className="muted"> or </span>}
                     <What c={c} concepts={concepts} wording={wording} />
                   </span>
@@ -121,7 +120,7 @@ export function CriteriaTable({ criteria, wording, cohortCount, concepts, showEf
               <What c={first} concepts={concepts} wording={wording} />
             )}
             {first.time_window && <Meta>{first.time_window}</Meta>}
-            {who && <Meta>for {who.charAt(0).toLowerCase() + who.slice(1)}</Meta>}
+            {who && <Meta>for {who}</Meta>}
             {cohort && <Meta>{cohort}</Meta>}
           </li>
         );

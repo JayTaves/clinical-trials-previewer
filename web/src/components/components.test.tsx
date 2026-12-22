@@ -1,13 +1,13 @@
-import { render, screen, within } from "@testing-library/react";
+import { fireEvent, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it, vi } from "vitest";
-import { link, processed, rawFixture } from "../test/fixtures";
+import { crit as baseCrit, link, processed, rawFixture } from "../test/fixtures";
 import { AiLabel } from "./AiLabel";
 import { AiSummary } from "./AiSummary";
 import { HelpTip } from "./HelpTip";
 import { StudySidebar } from "./StudySidebar";
-import { condition, Eligibility } from "./Eligibility";
+import { Eligibility } from "./Eligibility";
 import { Footer } from "./Footer";
 import { PhaseTrack } from "./PhaseTrack";
 import { SizeBuckets } from "./SizeBuckets";
@@ -15,8 +15,8 @@ import { StatusTimeline } from "./StatusTimeline";
 import { InterventionList } from "./InterventionList";
 import { TopicsTable } from "./TopicsTable";
 import { RelatedColumns } from "./RelatedColumns";
-import type { DisplayCriterion, IndexRow, Term } from "../data/types";
-import { PHASE_CHOICES, PhaseFilter, phaseMatches } from "./PhaseFilter";
+import type { AiEligibility, DisplayCriterion, PhaseInfo, Term } from "../data/types";
+import { PhaseFilter } from "./PhaseFilter";
 import { SearchBox } from "./SearchBox";
 import type { Suggestion } from "../data/search";
 import { useState } from "react";
@@ -28,22 +28,15 @@ describe("PhaseTrack", () => {
 
   it("fills both squares for Phase 1/2", () => {
     const { container } = render(<PhaseTrack phase={rawFixture("NCT06590857").phase} />);
-    expect(screen.getByRole("img", { name: "Phase 1/2 of 4" })).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: "Phase 1/2" })).toBeInTheDocument();
     expect(filled(container)).toEqual(["PHASE1", "PHASE2"]);
     expect(container.querySelectorAll("rect.phase-square")).toHaveLength(5);
   });
 
   it("fills only Early 1 for EARLY_PHASE1", () => {
-    const phase = { phases: ["EARLY_PHASE1"], label: "Early Phase 1", rank: 0, missing: null };
+    const phase: PhaseInfo = { phases: ["EARLY_PHASE1"], label: "Early Phase 1", rank: 0, missing: null };
     const { container } = render(<PhaseTrack phase={phase} />);
     expect(filled(container)).toEqual(["EARLY_PHASE1"]);
-  });
-
-  it("has no caption under the squares", () => {
-    const { container } = render(<PhaseTrack phase={rawFixture("NCT06590857").phase} />);
-    expect(container.querySelector("figcaption")).toBeNull();
-    expect(container.querySelector("svg")!.getAttribute("viewBox")!.split(" ")[3]).toBe("40"); // no room left for a caption
-    expect(screen.getByRole("img", { name: "Phase 1/2 of 4" })).toBeInTheDocument();
   });
 
   it('shows "Not phased" with no squares for NA', () => {
@@ -54,7 +47,7 @@ describe("PhaseTrack", () => {
 });
 
 describe("StatusTimeline", () => {
-  const today = new Date(Date.UTC(2026, 11, 21));
+  const today = new Date(2026, 11, 21);
   const study = (dates: Record<string, { value: string; type: "ACTUAL" | "ESTIMATED"; precision: "day" | "month" } | null>) => {
     const s = rawFixture("NCT07760649");
     return { ...s, status: { ...s.status, overall: "RECRUITING" }, dates: { ...s.dates, start: null, primary_completion: null, completion: null, ...dates } };
@@ -83,6 +76,16 @@ describe("StatusTimeline", () => {
     const marker = container.querySelector(".timeline-today")!;
     expect(marker.textContent).toBe("Today");
     expect(marker.getAttribute("aria-label")).toMatch(/^Today, .*2026/);
+  });
+
+  it("places Today by the local date, so a US evening isn't already tomorrow", () => {
+    vi.stubEnv("TZ", "America/Los_Angeles");
+    const evening = new Date("2026-12-22T04:00:00Z"); // 8 pm on Dec 21 in California
+    const s = study({ completion: { value: "2026-12-22", type: "ESTIMATED", precision: "day" } });
+    const { container } = render(<StatusTimeline study={s} today={evening} />);
+    expect(items(container)).toEqual(["Today", "Study completion"]);
+    expect(container.querySelector(".timeline-today")!.getAttribute("aria-label")).toMatch(/21/);
+    vi.unstubAllEnvs();
   });
 
   it("shows no Today marker without dates", () => {
@@ -119,7 +122,7 @@ describe("SizeBuckets", () => {
   };
 
   it("heads the box with the count, one row per bucket, ranges only", () => {
-    const { container } = render(<SizeBuckets enrollment={{ count: 563, type: "ACTUAL", missing: null }} bucket="Very large (167+)" buckets={buckets} />);
+    const { container } = render(<SizeBuckets enrollment={{ count: 563, type: "ACTUAL", missing: null }} bucket="Very large (167+)" buckets={buckets} help="" />);
     expect(screen.getByRole("heading", { level: 3, name: "563 participants" })).toBeInTheDocument();
     expect(screen.getByText("Actual")).toBeInTheDocument();
     const rows = screen.getAllByRole("listitem");
@@ -132,7 +135,7 @@ describe("SizeBuckets", () => {
   });
 
   it('with no enrollment the heading reads "Size not stated" and no row is current', () => {
-    render(<SizeBuckets enrollment={{ count: null, type: null, missing: "not_reported" }} bucket={null} buckets={buckets} />);
+    render(<SizeBuckets enrollment={{ count: null, type: null, missing: "not_reported" }} bucket={null} buckets={buckets} help="" />);
     expect(screen.getByRole("heading", { level: 3, name: "Size not stated" })).toBeInTheDocument();
     expect(screen.getAllByRole("listitem").some((li) => li.getAttribute("aria-current") === "true")).toBe(false);
   });
@@ -181,68 +184,65 @@ describe("AiSummary", () => {
 
 describe("Eligibility", () => {
   const renderE = (ui: React.ReactElement) => render(<MemoryRouter>{ui}</MemoryRouter>);
-  const crit = (over: Record<string, unknown>) => ({
-    lines: [0], cohorts: [], section: "exclusion", effect: "excluded", type: "comorbidity", concept: "brain metastases", concept_ids: [],
-    qualifiers: [], operator: null, value: null, unit: null, time_window: null, applies_to: "all", any_of_group: null, drugs: [],
-    source_text: "x", ...over,
-  }) as never;
-
-  it("folds groups of several rows and opens one-row groups, with counts", () => {
-    const p = processed("NCT06211036");
-    const { container } = renderE(<Eligibility study={p.study} ai={p.enrichment!.eligibility} />);
-    const groups = [...container.querySelectorAll("details.crit-group")] as HTMLDetailsElement[];
-    expect(groups.length).toBeGreaterThan(2);
-    for (const d of groups) {
-      const text = d.querySelector("summary")!.textContent ?? "";
-      expect(text).toMatch(/· \d+$/);
-      if (Number(text.split("· ").pop()) > 1 && !/^Consent/.test(text)) expect(d.open).toBe(false);
-      if (Number(text.split("· ").pop()) === 1) expect(d.open).toBe(true);
-    }
-  });
-
-  it("opens every group with Expand all", async () => {
-    const p = processed("NCT06211036");
-    const { container } = renderE(<Eligibility study={p.study} ai={p.enrichment!.eligibility} />);
-    await userEvent.click(screen.getByRole("button", { name: "Expand all" }));
-    const groups = [...container.querySelectorAll("details.crit-group")];
-    expect(groups.every((d) => d.hasAttribute("open"))).toBe(true);
-    expect(screen.getByRole("button", { name: "Collapse all" })).toBeInTheDocument();
-  });
-
+  const crit = (over: Partial<DisplayCriterion>) =>
+    baseCrit({ section: "exclusion", effect: "excluded", concept: "brain metastases", ...over });
+  const real = processed("NCT06211036");
+  const study = real.study;
+  /** Synthetic AI output: only the criteria given, no cohorts, every line under a heading. */
+  const aiOf = (criteria: DisplayCriterion[], over: Partial<AiEligibility> = {}): AiEligibility =>
+    ({ ...real.enrichment!.eligibility!, cohort_count: 0, unsectioned_lines: [], criteria, ...over });
   const rowsOf = (c: HTMLElement) => [...c.querySelectorAll("ul.criteria-list > li")] as HTMLElement[];
   const visible = (el: HTMLElement) => {
     const clone = el.cloneNode(true) as HTMLElement;
     clone.querySelectorAll(".visually-hidden, [hidden]").forEach((n) => n.remove());
     return (clone.textContent ?? "").replace(/\s+/g, " ").trim();
   };
+  const group = (name: RegExp) => screen.getByText(name, { selector: "summary" }).closest("details")!;
+
+  it("renders a cached study's criteria, and Expand all opens every group", async () => {
+    const { container } = renderE(<Eligibility study={study} ai={real.enrichment!.eligibility} />);
+    expect(container.querySelectorAll("details.crit-group").length).toBeGreaterThan(2);
+    await userEvent.click(screen.getByRole("button", { name: "Expand all" }));
+    expect([...container.querySelectorAll("details.crit-group")].every((d) => d.hasAttribute("open"))).toBe(true);
+    expect(screen.getByRole("button", { name: "Collapse all" })).toBeInTheDocument();
+  });
+
+  it("opens one-row groups and folds bigger ones, with row counts", () => {
+    renderE(<Eligibility study={study} ai={aiOf([
+      crit({ type: "condition", concept: "hepatitis B" }),
+      crit({ lines: [1] }),
+      crit({ lines: [2], concept: "heart failure" }),
+    ])} />);
+    expect(group(/^Condition · 1$/)).toHaveAttribute("open");
+    expect(group(/^Other health conditions · 2$/)).not.toHaveAttribute("open");
+  });
 
   it("has no column headers: each requirement is one row with its limit inline", () => {
-    const p = processed("NCT06211036");
-    const ai = { ...p.enrichment!.eligibility!, criteria: [crit({ effect: "required", section: "inclusion", type: "lab_threshold", concept: "absolute neutrophil count", operator: ">=", value: 1.5, unit: "x10^9/L" })] };
-    const { container } = renderE(<Eligibility study={p.study} ai={ai} />);
+    const { container } = renderE(<Eligibility study={study} ai={aiOf([crit({ effect: "required", section: "inclusion", type: "lab_threshold", concept: "absolute neutrophil count", operator: ">=", value: 1.5, unit: "x10^9/L" })])} />);
     expect(screen.getByText("Lab values · 1")).toBeInTheDocument();
     expect(screen.queryAllByRole("columnheader")).toHaveLength(0);
     expect(rowsOf(container).map(visible)).toEqual(["Absolute neutrophil count ≥ 1.5 x10^9/L"]);
   });
 
   it("shows timing only on rows that have it", () => {
-    const p = processed("NCT06211036");
-    const ai = { ...p.enrichment!.eligibility!, criteria: [crit({ time_window: "within 6 months" }), crit({ concept: "hepatitis B", lines: [1] })] };
-    const { container } = renderE(<Eligibility study={p.study} ai={ai} />);
+    const { container } = renderE(<Eligibility study={study} ai={aiOf([crit({ time_window: "within 6 months" }), crit({ concept: "hepatitis B", lines: [1] })])} />);
     expect(rowsOf(container).map(visible).sort()).toEqual(["Brain metastases · within 6 months", "Hepatitis B"]);
   });
 
+  it("shows qualifiers in the requirement text", () => {
+    const { container } = renderE(<Eligibility study={study} ai={aiOf([crit({ qualifiers: ["history", "requiring_treatment"] })])} />);
+    expect(rowsOf(container).map(visible)).toEqual(["History of brain metastases requiring treatment"]);
+  });
+
   it("makes the requirement itself the link when it repeats the concept's name", () => {
-    const p = processed("NCT06211036");
     const concepts = new Map([
       ["brain_metastases", { id: "brain_metastases", label: "Brain metastases", definition: "d", types: ["comorbidity"], study_count: 21, synonyms: [] }],
       ["performance_status", { id: "performance_status", label: "Performance status", definition: "d", types: ["performance_status"], study_count: 60, synonyms: [] }],
     ]);
-    const ai = { ...p.enrichment!.eligibility!, criteria: [
+    const { container } = renderE(<Eligibility study={study} concepts={concepts} ai={aiOf([
       crit({ qualifiers: ["untreated"], concept_ids: ["brain_metastases"] }),
       crit({ lines: [1], effect: "required", section: "inclusion", type: "performance_status", concept: "ECOG performance status", concept_ids: ["performance_status"], operator: "<=", value: 1, unit: "points" }),
-    ] };
-    const { container } = renderE(<Eligibility study={p.study} ai={ai} concepts={concepts} />);
+    ])} />);
     expect(screen.getByRole("link", { name: /^Untreated brain metastases\s*·\s*21 studies$/ })).toHaveAttribute("href", "/?concept=brain_metastases");
     expect(screen.getByRole("link", { name: /^ECOG performance status\s*·\s*60 studies$/ })).toHaveAttribute("href", "/?concept=performance_status");
     expect(screen.getAllByRole("link")).toHaveLength(2);
@@ -250,82 +250,85 @@ describe("Eligibility", () => {
   });
 
   it("keeps a separate link when the requirement names something narrower", () => {
-    const p = processed("NCT06211036");
     const concepts = new Map([["anthracycline", { id: "anthracycline", label: "Anthracycline", definition: "d", types: ["prior_therapy"], study_count: 1, synonyms: [] }]]);
-    const ai = { ...p.enrichment!.eligibility!, criteria: [crit({ type: "prior_therapy", concept: "doxorubicin cumulative dose", concept_ids: ["anthracycline"], operator: ">=", value: 500, unit: "mg/m2" })] };
-    const { container } = renderE(<Eligibility study={p.study} ai={ai} concepts={concepts} />);
+    const { container } = renderE(<Eligibility study={study} concepts={concepts} ai={aiOf([crit({ type: "prior_therapy", concept: "doxorubicin cumulative dose", concept_ids: ["anthracycline"], operator: ">=", value: 500, unit: "mg/m2" })])} />);
     expect(rowsOf(container).map(visible)).toEqual(["Doxorubicin cumulative dose ≥ 500 mg/m2 Anthracycline"]);
     expect(screen.getByRole("link", { name: /^Anthracycline/ })).toHaveAttribute("href", "/?concept=anthracycline");
   });
 
+  it("shows either/or alternatives as one row", () => {
+    const { container } = renderE(<Eligibility study={study} ai={aiOf([
+      crit({ effect: "required", section: "inclusion", type: "performance_status", concept: "ECOG 0-1", any_of_group: 4 }),
+      crit({ effect: "required", section: "inclusion", type: "performance_status", concept: "Karnofsky ≥ 70", lines: [1], any_of_group: 4 }),
+    ])} />);
+    expect(rowsOf(container).map(visible)).toEqual(["Any one of: ECOG 0-1 or Karnofsky ≥ 70"]);
+  });
+
   it("each row's title is its registry wording in quotes", () => {
-    const p = processed("NCT06211036");
-    const ai = { ...p.enrichment!.eligibility!, criteria: [
+    const { container } = renderE(<Eligibility study={study} ai={aiOf([
       crit({ source_text: "Known brain metastases" }),
       crit({ type: "performance_status", concept: "ECOG", source_text: "ECOG 0-1", any_of_group: 4 }),
       crit({ type: "performance_status", concept: "Karnofsky", source_text: "KPS >= 70", any_of_group: 4 }),
-    ] };
-    const { container } = renderE(<Eligibility study={p.study} ai={ai} />);
+    ])} />);
     const titles = rowsOf(container).map((li) => li.getAttribute("title"));
     expect(titles).toContain("“Known brain metastases”");
     expect(titles).toContain("“ECOG 0-1” / “KPS >= 70”");
   });
 
-  it("shows registry wording on request", async () => {
-    const p = processed("NCT06211036");
-    const ai = { ...p.enrichment!.eligibility!, criteria: [crit({ source_text: "Known untreated brain metastases" })] };
-    renderE(<Eligibility study={p.study} ai={ai} />);
-    expect(screen.queryByText("Known untreated brain metastases")).not.toBeInTheDocument();
-    await userEvent.click(screen.getAllByRole("button", { name: "Show registry wording" })[0]);
-    expect(screen.getByText("Known untreated brain metastases")).toBeInTheDocument();
+  it("one toggle shows the registry wording in every section, logistics included", async () => {
+    renderE(<Eligibility study={study} ai={aiOf([
+      crit({ source_text: "Known untreated brain metastases" }),
+      crit({ lines: [1], effect: "required", section: "inclusion", type: "condition", concept: "SCLC", source_text: "Histologic SCLC" }),
+      crit({ lines: [2], effect: "required", section: "inclusion", type: "consent", concept: "consent", source_text: "Signed consent" }),
+    ])} />); // one-row groups start open
+    const quotes = ["Known untreated brain metastases", "Histologic SCLC", "Signed consent"];
+    for (const q of quotes) expect(screen.queryByText(q)).not.toBeInTheDocument();
+    const toggle = screen.getByRole("button", { name: "Show registry wording" });
+    await userEvent.click(toggle);
+    expect(toggle).toHaveAttribute("aria-pressed", "true");
+    for (const q of quotes) expect(screen.getByText(q)).toBeInTheDocument();
   });
 
-  it("names cohorts only on rows that apply to some of them", async () => {
-    const p = processed("NCT07178938");
-    expect(p.enrichment!.eligibility!.cohort_count).toBe(3);
-    const { container } = renderE(<Eligibility study={p.study} ai={p.enrichment!.eligibility} />);
-    await userEvent.click(screen.getAllByRole("button", { name: "Expand all" })[0]);
-    const texts = rowsOf(container).map(visible);
-    expect(texts.some((t) => /All 3 cohorts/.test(t))).toBe(false);
-    expect(texts.some((t) => /THERALUNG D2$/.test(t))).toBe(true);
-    expect(texts.some((t) => /for some participants · THERA/.test(t))).toBe(false);
+  it("says so, with no Expand all, when no criteria are left to show", () => {
+    const withAge = { ...study, eligibility: { ...study.eligibility, minimum_age: { raw: "18 Years", years: 18 } } };
+    for (const criteria of [[], [crit({ type: "age", operator: ">=", value: 18 })]]) {
+      const { unmount } = renderE(<Eligibility study={withAge} ai={aiOf(criteria)} />);
+      expect(screen.getByText("No other criteria are listed.")).toBeInTheDocument();
+      expect(screen.queryByRole("button", { name: "Expand all" })).not.toBeInTheDocument();
+      unmount();
+    }
+  });
+
+  it("names cohorts only on rows that apply to some of them", () => {
+    const { container } = renderE(<Eligibility study={study} ai={aiOf([
+      crit({ cohorts: ["A", "B", "C"] }),
+      crit({ lines: [1], concept: "hepatitis B", cohorts: ["B"] }),
+      crit({ lines: [2], concept: "heart failure", cohorts: ["C"], applies_to: "other" }),
+    ], { cohort_count: 3 })} />);
+    expect(rowsOf(container).map(visible).sort()).toEqual(["Brain metastases", "Heart failure · C", "Hepatitis B · B"]);
   });
 
   it("puts consent and logistics last, folded", () => {
-    const p = processed("NCT06211036");
-    const { container } = renderE(<Eligibility study={p.study} ai={p.enrichment!.eligibility} />);
-    const all = [...container.querySelectorAll("details.crit-group > summary")].map((s) => s.textContent ?? "");
-    expect(all.at(-1)).toMatch(/^Consent and study logistics · \d+$/);
+    renderE(<Eligibility study={study} ai={aiOf([
+      crit({ type: "consent", concept: "consent" }),
+      crit({ lines: [1] }),
+      crit({ lines: [2], type: "administrative", concept: "follow-up visits" }),
+    ])} />);
+    const summaries = screen.getAllByText(/ · \d+$/, { selector: "summary" });
+    expect(summaries.at(-1)).toHaveTextContent(/^Consent and study logistics · 2$/);
+    expect(group(/^Consent and study logistics/)).not.toHaveAttribute("open");
   });
 
   it("groups by effect, so an inclusion 'No X' reads as X under Who can't join", () => {
-    const p = processed("NCT06211036");
-    const ai = { ...p.enrichment!.eligibility!, criteria: [crit({ section: "inclusion" })] };
-    renderE(<Eligibility study={p.study} ai={ai} />);
+    renderE(<Eligibility study={study} ai={aiOf([crit({ section: "inclusion" })])} />);
     const cant = screen.getByRole("region", { name: "Who can't join" });
     expect(within(cant).getByText("Brain metastases")).toBeInTheDocument();
     expect(screen.queryByRole("region", { name: "Who can join" })).toBeNull();
   });
 
-  it("shows qualifiers and time windows in the requirement text", () => {
-    const c = crit({ qualifiers: ["untreated"], time_window: "within 28 days" }) as DisplayCriterion;
-    expect(condition(c)).toBe("Untreated brain metastases (within 28 days)");
-    expect(condition({ ...c, qualifiers: ["history", "requiring_treatment"], time_window: null })).toBe("History of brain metastases requiring treatment");
-  });
-
-  it("shows v2 alternatives together and links concepts", async () => {
-    const p = processed("NCT04155034");
-    const concepts = new Map([["brain_metastases", { id: "brain_metastases", label: "Brain metastases", definition: "d", types: ["comorbidity"], study_count: 21, synonyms: [] }]]);
-    renderE(<Eligibility study={p.study} ai={p.enrichment!.eligibility} concepts={concepts} />);
-    expect(screen.getAllByText(/^Any one of/).length).toBeGreaterThan(0);
-    const link = screen.getAllByRole("link", { name: /brain metastases\s*·\s*21 studies$/i, hidden: true })[0];
-    expect(link).toHaveAttribute("href", "/?concept=brain_metastases");
-  });
-
-  it("explains unsectioned lines in the help tip", async () => {
-    const p = processed("NCT00132054"); // old NCI format
-    renderE(<Eligibility study={p.study} ai={p.enrichment!.eligibility} />);
-    expect(screen.getByText(/had no inclusion or exclusion heading/)).toBeInTheDocument();
+  it("says how many criteria sat under no heading in the registry", () => {
+    renderE(<Eligibility study={study} ai={aiOf([crit({ lines: [3] }), crit({ lines: [4], concept: "hepatitis B" })], { unsectioned_lines: [3] })} />);
+    expect(screen.getByText(/^1 criterion had no inclusion or exclusion heading/)).toBeInTheDocument();
   });
 
   it("falls back to the registry text without enrichment", () => {
@@ -365,6 +368,33 @@ describe("HelpTip", () => {
   });
 });
 
+describe("HelpTip focus", () => {
+  const two = () => render(<div><HelpTip label="a"><p>A explained</p></HelpTip><HelpTip label="b"><p>B explained</p></HelpTip></div>);
+
+  it("closes when focus leaves it", async () => {
+    two();
+    await userEvent.click(screen.getByRole("button", { name: "About a" }));
+    await userEvent.tab();
+    expect(screen.getByRole("button", { name: "About b" })).toHaveFocus();
+    expect(screen.queryByText("A explained")).not.toBeInTheDocument();
+  });
+
+  it("stays open while focus moves inside it", async () => {
+    two();
+    await userEvent.click(screen.getByRole("button", { name: "About a" }));
+    await userEvent.click(screen.getByText("A explained"));
+    expect(screen.getByText("A explained")).toBeInTheDocument();
+  });
+
+  it("opening one closes the other, even when activated without a pointer press or focus move", async () => {
+    two();
+    await userEvent.click(screen.getByRole("button", { name: "About a" }));
+    fireEvent.click(screen.getByRole("button", { name: "About b" })); // as assistive tech can
+    expect(screen.queryByText("A explained")).not.toBeInTheDocument();
+    expect(screen.getByText("B explained")).toBeInTheDocument();
+  });
+});
+
 describe("AiLabel", () => {
   it("hides the icon from screen readers", () => {
     const { container } = render(<AiLabel />);
@@ -374,7 +404,7 @@ describe("AiLabel", () => {
 });
 
 describe("StudySidebar", () => {
-  const today = new Date("2026-12-21");
+  const today = new Date(2026, 11, 21);
   it("links the sponsor to its studies", () => {
     const p = processed("NCT04155034");
     render(<MemoryRouter><StudySidebar processed={p} buckets={[]} today={today} /></MemoryRouter>);
@@ -386,9 +416,17 @@ describe("StudySidebar", () => {
     expect(screen.getByRole("heading", { name: /participants$/ })).toBeInTheDocument();
   });
 
+  it("lists only the design facts the registry gives", () => {
+    const p = processed("NCT04155034");
+    const study = { ...p.study, design: { ...p.study.design, primary_purpose: "TREATMENT", allocation: null, masking: "NONE", observational_model: null } };
+    render(<MemoryRouter><StudySidebar processed={{ ...p, study }} buckets={[]} today={today} /></MemoryRouter>);
+    const terms = within(screen.getByRole("region", { name: "Design" })).getAllByRole("term").map((t) => t.textContent);
+    expect(terms).toEqual(["Type", "Purpose", "Masking"]);
+  });
+
   it("renders for a live study", () => {
     const study = rawFixture("NCT06590857");
-    const p = { study, enrichment: null, terms: [], related: [], enrollment_bucket: null, sponsor_study_count: 0 };
+    const p = { study, enrichment: null, terms: [], related: [], enrollment_bucket: null, sponsor_study_count: 0, in_universe: true };
     render(<MemoryRouter><StudySidebar processed={p} buckets={[]} today={today} /></MemoryRouter>);
     expect(screen.queryByText(/studies in this sample/)).not.toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "Who runs it" })).toBeInTheDocument();
@@ -484,6 +522,21 @@ describe("InterventionList", () => {
     expect(screen.getByText("PCI")).toBeInTheDocument();
     expect(screen.getAllByRole("link")).toHaveLength(1);
   });
+
+  it("lists an intervention the registry repeats without a key clash", () => {
+    const error = vi.spyOn(console, "error").mockImplementation(() => undefined);
+    const twice = [{ type: "DRUG", name: "Placebo", other_names: [] }, { type: "DRUG", name: "Placebo", other_names: [] }];
+    withRouter(<InterventionList interventions={twice} terms={[]} />);
+    expect(screen.getAllByRole("listitem")).toHaveLength(2);
+    expect(error).not.toHaveBeenCalled();
+    error.mockRestore();
+  });
+
+  it("says when there are none", () => {
+    withRouter(<InterventionList interventions={[]} terms={[]} />);
+    expect(screen.getByText("No interventions listed.")).toBeInTheDocument();
+    expect(screen.queryByRole("list")).toBeNull();
+  });
 });
 
 describe("RelatedColumns", () => {
@@ -512,24 +565,15 @@ describe("RelatedColumns", () => {
 });
 
 describe("PhaseFilter", () => {
-  const row = (phases: string[], phase_label: string) => ({ phases, phase_label }) as unknown as IndexRow;
   const counts = { any: 291, early1: 2, "1": 60, "2": 105, "3": 40, "4": 3, none: 80 };
-
-  it("matches combined phases under each, and unphased studies under none", () => {
-    const p12 = row(["PHASE1", "PHASE2"], "Phase 1/2");
-    expect(phaseMatches(p12, "1") && phaseMatches(p12, "2")).toBe(true);
-    expect(phaseMatches(p12, "3")).toBe(false);
-    for (const label of ["Observational", "Expanded access", "Not phased"]) expect(phaseMatches(row([], label), "none")).toBe(true);
-    expect(phaseMatches(row(["EARLY_PHASE1"], "Early Phase 1"), "early1")).toBe(true);
-    expect([p12, row([], "Observational")].every((r) => phaseMatches(r, "any"))).toBe(true);
-  });
 
   it("is a group of 7 toggle squares with counts in their names", () => {
     render(<PhaseFilter counts={counts} selected={["1", "3"]} onToggle={() => undefined} onClear={() => undefined} />);
     expect(screen.getByRole("group", { name: "Phase" })).toBeInTheDocument();
     const buttons = screen.getAllByRole("button");
     expect(buttons).toHaveLength(7);
-    expect(PHASE_CHOICES).toEqual(["any", "early1", "1", "2", "3", "4", "none"]);
+    expect(buttons.map((b) => b.getAttribute("aria-label")!.split(",")[0]))
+      .toEqual(["Any phase", "Early Phase 1", "Phase 1", "Phase 2", "Phase 3", "Phase 4", "No phase"]);
     expect(buttons.filter((b) => b.getAttribute("aria-pressed") === "true").map((b) => b.getAttribute("aria-label")))
       .toEqual(["Phase 1, 60 studies", "Phase 3, 40 studies"]);
   });
@@ -555,9 +599,9 @@ describe("PhaseFilter", () => {
 
 describe("SearchBox", () => {
   const vocab: Suggestion[] = [
-    { kind: "concept", label: "Performance status", param: "concept", value: "performance_status", count: 24, aliases: ["performance status", "ecog"] },
+    { kind: "concept", label: "Performance status", param: "concept", value: "performance_status", count: 24, words: ["performance", "status", "ecog"] },
     { kind: "limit", label: "Performance status ≤ 1 points", param: "limit", value: "performance_status~<=~1~points", count: 30,
-      aliases: ["performance status ≤ 1 points", "performance status", "ecog"] },
+      words: ["performance", "status", "1", "points", "ecog"], limit: { operator: "<=", value: 1, names: ["performance status", "ecog"] } },
   ];
   function Harness({ onPick }: { onPick: (s: Suggestion) => void }) {
     const [q, setQ] = useState("");

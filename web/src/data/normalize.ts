@@ -1,15 +1,14 @@
 /**
- * Line-by-line port of pipeline/normalize.py and pipeline/privacy.py, used for studies fetched live
- * from ClinicalTrials.gov. normalize.parity.test.ts holds it to the Python golden outputs.
+ * Line-by-line port of pipeline/normalize.py, used for studies fetched live from ClinicalTrials.gov, with the part
+ * of pipeline/privacy.py that can reach its output. normalize.parity.test.ts holds it to the Python golden outputs.
  */
 import type { Age, FlexDate, MeshTerm, PhaseInfo, Study } from "./types";
 
-/* eslint-disable @typescript-eslint/no-explicit-any */
 type Raw = Record<string, any>;
 
 const PHASE_RANK: Record<string, number> = { EARLY_PHASE1: 0, PHASE1: 1, PHASE2: 2, PHASE3: 3, PHASE4: 4 };
 
-export const STATUS_LABELS: Record<string, string> = {
+const STATUS_LABELS: Record<string, string> = {
   NOT_YET_RECRUITING: "Not yet recruiting",
   RECRUITING: "Recruiting",
   ENROLLING_BY_INVITATION: "Enrolling by invitation",
@@ -26,7 +25,7 @@ export const STATUS_LABELS: Record<string, string> = {
   WITHHELD: "Withheld",
 };
 
-export const STATUS_GROUPS: Record<string, string> = {
+const STATUS_GROUPS: Record<string, string> = {
   NOT_YET_RECRUITING: "Not yet recruiting",
   RECRUITING: "Recruiting",
   ENROLLING_BY_INVITATION: "Recruiting",
@@ -55,38 +54,38 @@ const AGE_UNITS_IN_YEARS: Record<string, number> = {
 const MARKDOWN_ESCAPE = /\\([\\`*_{}[\]()#+\-.!<>=~|])/g;
 const EMAIL = /[\p{L}\p{N}_.+-]+@[\p{L}\p{N}_-]+(?:\.[\p{L}\p{N}_-]+)+/gu;
 
-export function unescape(text: string | null | undefined): string | null {
-  if (text === null || text === undefined) return null;
+function unescape(text: string | null | undefined): string | null {
+  if (text == null) return null;
   return text.replace(MARKDOWN_ESCAPE, "$1");
 }
 
-export function phaseInfo(phases: string[] | null | undefined, studyType: string): PhaseInfo {
-  const list = phases ?? [];
+function phaseInfo(phases: string[] | null | undefined, studyType: string): PhaseInfo {
+  const list = (phases ?? []) as PhaseInfo["phases"];
   const ranked = list.filter((p) => p in PHASE_RANK).map((p) => PHASE_RANK[p]);
   if (ranked.length) {
     const label =
       list.length === 1 && list[0] === "EARLY_PHASE1"
         ? "Early Phase 1"
         : "Phase " + list.filter((p) => p.startsWith("PHASE")).map((p) => p.slice("PHASE".length)).join("/");
-    return { phases: list as PhaseInfo["phases"], rank: Math.max(...ranked), label, missing: null };
+    return { phases: list, rank: Math.max(...ranked), label, missing: null };
   }
   if (list.length === 1 && list[0] === "NA")
-    return { phases: list as PhaseInfo["phases"], rank: null, label: "Not phased", missing: "not_applicable" };
+    return { phases: list, rank: null, label: "Not phased", missing: "not_applicable" };
   if (studyType === "OBSERVATIONAL")
-    return { phases: list as PhaseInfo["phases"], rank: null, label: "Observational", missing: "not_applicable" };
+    return { phases: list, rank: null, label: "Observational", missing: "not_applicable" };
   if (studyType === "EXPANDED_ACCESS")
-    return { phases: list as PhaseInfo["phases"], rank: null, label: "Expanded access", missing: "not_applicable" };
-  return { phases: list as PhaseInfo["phases"], rank: null, label: "Phase not reported", missing: "not_reported" };
+    return { phases: list, rank: null, label: "Expanded access", missing: "not_applicable" };
+  return { phases: list, rank: null, label: "Phase not reported", missing: "not_reported" };
 }
 
-export function parseDate(struct: Raw | null | undefined): FlexDate | null {
-  if (!struct || !struct.date) return null;
+function parseDate(struct: Raw | null | undefined): FlexDate | null {
+  if (!struct?.date) return null;
   const value: string = struct.date;
   const precision = ({ 1: "year", 2: "month", 3: "day" } as const)[value.split("-").length as 1 | 2 | 3];
   return { value, precision, type: struct.type ?? null };
 }
 
-export function parseAge(raw: string | null | undefined): Age {
+function parseAge(raw: string | null | undefined): Age {
   if (!raw) return { raw: null, years: null };
   const match = /^\s*(\d+(?:\.\d+)?)\s+([A-Za-z]+?)s?\s*$/.exec(raw);
   if (!match || !(match[2].toLowerCase() in AGE_UNITS_IN_YEARS)) return { raw, years: null };
@@ -94,7 +93,7 @@ export function parseAge(raw: string | null | undefined): Age {
 }
 
 function mesh(browse: Raw | null | undefined): MeshTerm[] {
-  return ((browse ?? {}).meshes ?? []).map((m: Raw) => ({ id: m.id, term: m.term }));
+  return (browse?.meshes ?? []).map((m: Raw) => ({ id: m.id, term: m.term }));
 }
 
 function redactEmails(value: unknown): unknown {
@@ -105,19 +104,13 @@ function redactEmails(value: unknown): unknown {
   return value;
 }
 
-export function stripContacts(raw: Raw): Raw {
-  const cleaned: Raw = structuredClone(raw);
-  const protocol = cleaned.protocolSection ?? {};
-  const contacts = protocol.contactsLocationsModule;
-  if (contacts) {
-    delete contacts.centralContacts;
-    delete contacts.overallOfficials;
-    for (const location of contacts.locations ?? []) delete location.contacts;
-  }
-  const party = protocol.sponsorCollaboratorsModule?.responsibleParty;
-  if (party) for (const field of ["investigatorFullName", "investigatorTitle", "oldNameTitle"]) delete party[field];
-  delete cleaned.resultsSection;
-  return redactEmails(cleaned) as Raw;
+/**
+ * privacy.strip_contacts, as far as it can change the output: normalize never reads the contacts, officials,
+ * investigator names or results that the Python version deletes, so only emails in the text it keeps are removed.
+ * Returns a copy.
+ */
+function stripContacts(raw: Raw): Raw {
+  return redactEmails(raw) as Raw;
 }
 
 function capitalize(s: string): string {
@@ -134,7 +127,7 @@ export function normalize(input: unknown): Study {
   const design = p.designModule ?? {};
   const arms = p.armsInterventionsModule ?? {};
   const elig = p.eligibilityModule ?? {};
-  const locations: Raw[] = (p.contactsLocationsModule ?? {}).locations ?? [];
+  const locations: Raw[] = p.contactsLocationsModule?.locations ?? [];
   const descr = p.descriptionModule ?? {};
   const derived = raw.derivedSection ?? {};
 
@@ -171,7 +164,7 @@ export function normalize(input: unknown): Study {
     enrollment: {
       count: enrollment.count ?? null,
       type: enrollment.type ?? null,
-      missing: enrollment.count !== undefined && enrollment.count !== null ? null : "not_reported",
+      missing: enrollment.count != null ? null : "not_reported",
     },
     lead_sponsor: lead ? { name: lead.name, sponsor_class: lead.class ?? null } : null,
     collaborators: (sponsors.collaborators ?? []).map((c: Raw) => c.name),
@@ -193,7 +186,7 @@ export function normalize(input: unknown): Study {
       allocation: designInfo.allocation ?? null,
       intervention_model: designInfo.interventionModel ?? null,
       primary_purpose: designInfo.primaryPurpose ?? null,
-      masking: (designInfo.maskingInfo ?? {}).masking ?? null,
+      masking: designInfo.maskingInfo?.masking ?? null,
       observational_model: designInfo.observationalModel ?? null,
       time_perspective: designInfo.timePerspective ?? null,
       patient_registry: design.patientRegistry ?? null,
@@ -217,6 +210,6 @@ export function normalize(input: unknown): Study {
       type: s.type ?? null,
       domain: s.domain ?? null,
     })),
-    has_results: Boolean(raw.hasResults ?? false),
+    has_results: Boolean(raw.hasResults),
   };
 }

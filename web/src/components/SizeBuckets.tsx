@@ -5,21 +5,24 @@ import { Meeple } from "./Meeple";
 
 const range = (b: EnrollmentBucket) => (b.max === null ? `${b.min}+` : `${b.min}–${b.max}`);
 
-/** The participant count as the heading, then one line per size group: its pawns and range; the study's row is highlighted. */
+/**
+ * The sidebar's Size box: the participant count as the heading, then one line per size group, its pawns and range;
+ * the study's row is highlighted.
+ */
 export function SizeBuckets({ enrollment, bucket, buckets, help }: {
   enrollment: Enrollment;
   bucket: string | null;
   buckets: EnrollmentBucket[];
-  help?: ReactNode;
+  help: ReactNode;
 }) {
   const kind = enrollment.type === "ESTIMATED" ? "Estimated" : enrollment.type === "ACTUAL" ? "Actual" : null;
   const heading = enrollment.count === null ? "Size not stated" : `${enrollment.count.toLocaleString("en-US")} participants`;
   return (
-    <div className="size">
+    <section className="sidebar-item" aria-label="Size">
       <div className="sidebar-head">
         <h3>{heading}</h3>
-        {kind && <span className="size-kind small muted">{kind}</span>}
-        {help && <HelpTip label="study size">{help}</HelpTip>}
+        {kind && <span className="small muted">{kind}</span>}
+        <HelpTip label="study size">{help}</HelpTip>
       </div>
       {buckets.length > 0 && (
         <ol className="size-buckets">
@@ -32,13 +35,13 @@ export function SizeBuckets({ enrollment, bucket, buckets, help }: {
                     <Meeple key={j} filled={here} />
                   ))}
                 </span>
-                <span className="size-range small">{range(b)}</span>
+                <span className="small">{range(b)}</span>
                 <span className="visually-hidden">{b.label}{here ? ", this study" : ""}</span>
               </li>
             );
           })}
         </ol>
       )}
-    </div>
+    </section>
   );
 }

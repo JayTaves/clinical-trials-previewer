@@ -1,12 +1,11 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import type { AiEligibility, Study } from "../data/types";
 import { humanize, plural } from "../lib/format";
 import { AiLabel } from "./AiLabel";
-import { CriteriaTable, limit, requirement, type ConceptMap } from "./eligibility/CriteriaTable";
+import type { ConceptMap } from "../data/load";
+import { CriteriaList } from "./eligibility/CriteriaList";
 import { groupCriteria, initiallyOpen, rowCount } from "./eligibility/group";
 import { HelpTip } from "./HelpTip";
-
-export type { ConceptMap };
 
 /**
  * Criteria are grouped by what they do, not by the registry heading they sat under: "No brain metastases" listed
@@ -17,11 +16,6 @@ const SECTIONS = [
   { effect: "required", title: "Who can join" },
   { effect: "excluded", title: "Who can't join" },
 ] as const;
-
-/** The criterion as one line of text: qualifiers, concept, limit and time window. */
-export function condition(c: Parameters<typeof requirement>[0]): string {
-  return [requirement(c), limit(c), c.time_window ? `(${c.time_window})` : null].filter(Boolean).join(" ");
-}
 
 function ages(study: Study): string {
   const { minimum_age: min, maximum_age: max } = study.eligibility;
@@ -42,15 +36,11 @@ function Group({ id, label, children, open, onToggle, count }: {
   );
 }
 
-
 export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligibility | null | undefined; concepts?: ConceptMap }) {
   const text = study.eligibility.criteria_text;
-  const [wording, setWording] = useState<Set<string>>(new Set());
-  const [open, setOpen] = useState<Set<string>>(() => {
-    if (!ai) return new Set();
-    const g = groupCriteria(ai.criteria, study);
-    return initiallyOpen(SECTIONS.map((sec) => ({ effect: sec.effect, groups: g[sec.effect] })), rowCount(g.logistics));
-  });
+  const grouped = useMemo(() => (ai ? groupCriteria(ai.criteria, study) : null), [ai, study]);
+  const [wording, setWording] = useState(false);
+  const [open, setOpen] = useState<Set<string>>(() => (grouped ? initiallyOpen(grouped) : new Set()));
   const headline = (
     <dl className="kv">
       <dt>Ages</dt>
@@ -61,7 +51,7 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
       <dd>{study.eligibility.healthy_volunteers === null ? "Not stated" : study.eligibility.healthy_volunteers ? "Accepted" : "Not accepted"}</dd>
     </dl>
   );
-  if (!ai) {
+  if (!ai || !grouped) {
     return (
       <div className="eligibility">
         {headline}
@@ -77,12 +67,26 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
     );
   }
 
-  const grouped = groupCriteria(ai.criteria, study);
   const ids = [
     ...SECTIONS.flatMap((s) => grouped[s.effect].map((g) => `${s.effect}-${g.key}`)),
     ...(grouped.logistics.length ? ["logistics"] : []),
   ];
-  const allOpen = ids.length > 0 && ids.every((id) => open.has(id));
+  const original = text && (
+    <details>
+      <summary>Original criteria text from the registry</summary>
+      <div className="criteria-text">{text}</div>
+    </details>
+  );
+  if (!ids.length) {
+    return (
+      <div className="eligibility">
+        {headline}
+        <p className="muted">No other criteria are listed.</p>
+        {original}
+      </div>
+    );
+  }
+  const allOpen = ids.every((id) => open.has(id));
   const toggle = (id: string, isOpen: boolean) =>
     setOpen((prev) => {
       if (prev.has(id) === isOpen) return prev;
@@ -101,13 +105,16 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
         <AiLabel text="AI-extracted" />
         <HelpTip label="AI-extracted criteria">
           <p>
-            Each criterion was pulled out of the registry text by {ai.provenance.model}, which must quote the exact words
-            it came from. Criteria are grouped by what they do ("Who can join" or "Who can't join") and by topic. Age and
-            sex appear once, above, when the registry states them. Links under a requirement open the other studies with
-            the same requirement, however each study words it.
+            Each criterion was pulled out of the registry text by {ai.provenance.model}, and code checks it against the
+            line it came from. Criteria are grouped by what they do ("Who can join" or "Who can't join") and by topic.
+            Age and sex appear once, above, when the registry states them. A requirement's name, or the arrow link after
+            it, opens the other studies with the same requirement, however each study words it.
           </p>
           {ai.cohort_count > 1 && <p>This study's criteria are listed per cohort; rules shared by every cohort are shown once.</p>}
         </HelpTip>
+        <button type="button" className="link-button" aria-pressed={wording} onClick={() => setWording((w) => !w)}>
+          Show registry wording
+        </button>
         <button type="button" className="link-button" onClick={() => setOpen(allOpen ? new Set() : new Set(ids))}>
           {allOpen ? "Collapse all" : "Expand all"}
         </button>
@@ -121,25 +128,14 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
       {SECTIONS.map((s) => {
         const groups = grouped[s.effect];
         if (!groups.length) return null;
-        const showWording = wording.has(s.effect);
         return (
           <section key={s.effect} aria-label={s.title}>
-            <div className="heading-row">
-              <h3>{s.title}</h3>
-              <button
-                type="button"
-                className="link-button small"
-                aria-pressed={showWording}
-                onClick={() => setWording((w) => (w.has(s.effect) ? new Set([...w].filter((x) => x !== s.effect)) : new Set([...w, s.effect])))}
-              >
-                Show registry wording
-              </button>
-            </div>
+            <h3>{s.title}</h3>
             {groups.map((g) => {
               const id = `${s.effect}-${g.key}`;
               return (
                 <Group key={id} id={id} label={g.label} count={rowCount(g.criteria)} open={open.has(id)} onToggle={toggle}>
-                  <CriteriaTable criteria={g.criteria} wording={showWording} cohortCount={ai.cohort_count} concepts={concepts} />
+                  <CriteriaList criteria={g.criteria} wording={wording} cohortCount={ai.cohort_count} concepts={concepts} />
                 </Group>
               );
             })}
@@ -154,15 +150,10 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
           open={open.has("logistics")}
           onToggle={toggle}
         >
-          <CriteriaTable criteria={grouped.logistics} wording={wording.size > 0} cohortCount={ai.cohort_count} concepts={concepts} showEffect />
+          <CriteriaList criteria={grouped.logistics} wording={wording} cohortCount={ai.cohort_count} concepts={concepts} showEffect />
         </Group>
       )}
-      {text && (
-        <details>
-          <summary>Original criteria text from the registry</summary>
-          <div className="criteria-text">{text}</div>
-        </details>
-      )}
+      {original}
     </div>
   );
 }
