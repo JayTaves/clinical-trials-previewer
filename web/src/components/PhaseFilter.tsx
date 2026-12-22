@@ -24,7 +24,7 @@ export function PhaseFilter({ counts, selected, onToggle, onClear }: {
               type="button"
               aria-pressed={on}
               aria-label={`${name}, ${plural(count, "study", "studies")}`}
-              className={`phase-choice${c === "any" || c === "none" ? " wide" : ""}`}
+              className="phase-choice"
               onClick={() => (c === "any" ? onClear() : onToggle(c))}
             >
               <span className="phase-choice-square" aria-hidden="true">{short}</span>

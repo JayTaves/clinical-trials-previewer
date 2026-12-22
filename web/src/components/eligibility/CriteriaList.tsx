@@ -67,7 +67,7 @@ function What({ c, concepts, wording }: { c: DisplayCriterion; concepts?: Concep
   return (
     <>
       <span className="criterion-concept">
-        {merged ? <ConceptLink id={merged} concepts={concepts!} className="concept-link merged">{text}</ConceptLink> : text}
+        {merged ? <ConceptLink id={merged} concepts={concepts!} className="concept-link">{text}</ConceptLink> : text}
       </span>
       {l && <span className="criterion-limit"> {l}</span>}
       {ids.filter((id) => id !== merged).map((id) => (
@@ -105,12 +105,12 @@ export function CriteriaList({ criteria, wording, cohortCount, concepts, showEff
         const who = cohort && first.applies_to === "other" ? null : forWhom(first);
         return (
           <li key={`${first.lines[0]}-${i}`} title={unit.map((c) => `“${c.source_text}”`).join(" / ")}>
-            {showEffect && <span className={`criterion-rule ${first.effect}`}>{first.effect === "required" ? "Needed" : "Rules out"}</span>}
+            {showEffect && <span className="criterion-rule">{first.effect === "required" ? "Needed" : "Rules out"}</span>}
             {unit.length > 1 ? (
               <>
                 <span className="criterion-type">Any one of: </span>
                 {unit.map((c, j) => (
-                  <span key={j} className="alternative">
+                  <span key={j}>
                     {j > 0 && <span className="muted"> or </span>}
                     <What c={c} concepts={concepts} wording={wording} />
                   </span>

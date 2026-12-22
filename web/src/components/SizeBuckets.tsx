@@ -21,7 +21,7 @@ export function SizeBuckets({ enrollment, bucket, buckets, help }: {
     <section className="sidebar-item" aria-label="Size">
       <div className="sidebar-head">
         <h3>{heading}</h3>
-        {kind && <span className="size-kind small muted">{kind}</span>}
+        {kind && <span className="small muted">{kind}</span>}
         <HelpTip label="study size">{help}</HelpTip>
       </div>
       {buckets.length > 0 && (
@@ -35,7 +35,7 @@ export function SizeBuckets({ enrollment, bucket, buckets, help }: {
                     <Meeple key={j} filled={here} />
                   ))}
                 </span>
-                <span className="size-range small">{range(b)}</span>
+                <span className="small">{range(b)}</span>
                 <span className="visually-hidden">{b.label}{here ? ", this study" : ""}</span>
               </li>
             );

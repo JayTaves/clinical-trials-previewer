@@ -36,7 +36,7 @@ export function AiLabel({ text = "AI-generated", iconOnly = false, to, descripti
     );
   }
   return (
-    <span className={`badge badge-ai ai-label${iconOnly ? " ai-icon" : ""}`}>
+    <span className="badge badge-ai ai-label">
       <Sparkle />
       {words}
     </span>

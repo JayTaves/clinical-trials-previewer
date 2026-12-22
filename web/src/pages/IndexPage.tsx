@@ -159,7 +159,7 @@ export function IndexPage() {
     ...(sponsor ? [{ key: "sponsor", value: sponsor, label: index.studies.find((r) => r.sponsor_key === sponsor)?.sponsor ?? sponsor, kind: "Sponsor" }] : []),
   ];
   return (
-    <div className="index">
+    <div>
       <h1>Small cell lung cancer trials</h1>
       <p className="lead">
         ClinicalTrials.gov lists {aggregates.universe_count.toLocaleString("en-US")} studies of small cell lung cancer.

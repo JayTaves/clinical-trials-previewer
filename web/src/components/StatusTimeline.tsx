@@ -41,7 +41,7 @@ export function StatusTimeline({ study, today: fixedToday }: { study: Study; tod
   const item = (p: Point) => (
     <li
       key={p.key}
-      className={`vt-point ${p.date.type === "ESTIMATED" ? "estimated" : "actual"} ${p.key === "end" && stopped ? "stopped" : ""}`}
+      className={`vt-point${p.date.type === "ESTIMATED" ? " estimated" : ""}${p.key === "end" && stopped ? " stopped" : ""}`}
     >
       <span className="vt-label">{p.label}</span>{" "}
       <span className="vt-date">
@@ -52,7 +52,7 @@ export function StatusTimeline({ study, today: fixedToday }: { study: Study; tod
   );
 
   return (
-    <div className="timeline">
+    <div>
       <ol className="vtimeline">
         {past.map(item)}
         <li className="timeline-today" aria-label={`Today, ${todayText}`}>

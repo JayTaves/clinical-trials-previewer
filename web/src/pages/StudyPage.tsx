@@ -119,7 +119,7 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
   }, [processed]);
   const { study, enrichment, related, terms } = processed;
   return (
-    <article className="study">
+    <article>
       <p>
         <Link to="/">← All studies</Link>
       </p>
@@ -161,7 +161,7 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
 
       <div className="study-layout">
         <StudySidebar processed={processed} buckets={buckets} />
-        <div className="study-main">
+        <div>
           <AiSummary summary={enrichment?.summary} registrySummary={study.brief_summary} />
 
           <section aria-labelledby="treat-h">

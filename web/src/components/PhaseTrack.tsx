@@ -12,8 +12,8 @@ const NO_PHASE: Record<string, string> = {
 export function PhaseTrack({ phase }: { phase: PhaseInfo }) {
   if (phase.rank === null) {
     return (
-      <div className="phase-none">
-        <p className="phase-none-label">{phase.label}</p>
+      <div>
+        <p>{phase.label}</p>
         <p className="muted small">{NO_PHASE[phase.label] ?? ""}</p>
       </div>
     );
