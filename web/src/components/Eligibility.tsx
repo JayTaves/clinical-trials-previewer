@@ -3,7 +3,7 @@ import type { AiEligibility, Study } from "../data/types";
 import { humanize, plural } from "../lib/format";
 import { AiLabel } from "./AiLabel";
 import type { ConceptMap } from "../data/load";
-import { CriteriaTable, limit, requirement } from "./eligibility/CriteriaTable";
+import { CriteriaList } from "./eligibility/CriteriaList";
 import { groupCriteria, initiallyOpen, rowCount } from "./eligibility/group";
 import { HelpTip } from "./HelpTip";
 
@@ -16,11 +16,6 @@ const SECTIONS = [
   { effect: "required", title: "Who can join" },
   { effect: "excluded", title: "Who can't join" },
 ] as const;
-
-/** The criterion as one line of text: qualifiers, concept, limit and time window. */
-export function condition(c: Parameters<typeof requirement>[0]): string {
-  return [requirement(c), limit(c), c.time_window ? `(${c.time_window})` : null].filter(Boolean).join(" ");
-}
 
 function ages(study: Study): string {
   const { minimum_age: min, maximum_age: max } = study.eligibility;
@@ -138,7 +133,7 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
               const id = `${s.effect}-${g.key}`;
               return (
                 <Group key={id} id={id} label={g.label} count={rowCount(g.criteria)} open={open.has(id)} onToggle={toggle}>
-                  <CriteriaTable criteria={g.criteria} wording={showWording} cohortCount={ai.cohort_count} concepts={concepts} />
+                  <CriteriaList criteria={g.criteria} wording={showWording} cohortCount={ai.cohort_count} concepts={concepts} />
                 </Group>
               );
             })}
@@ -153,7 +148,7 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
           open={open.has("logistics")}
           onToggle={toggle}
         >
-          <CriteriaTable criteria={grouped.logistics} wording={wording.size > 0} cohortCount={ai.cohort_count} concepts={concepts} showEffect />
+          <CriteriaList criteria={grouped.logistics} wording={wording.size > 0} cohortCount={ai.cohort_count} concepts={concepts} showEffect />
         </Group>
       )}
       {text && (

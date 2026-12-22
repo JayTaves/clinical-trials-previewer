@@ -7,7 +7,7 @@ import { AiLabel } from "./AiLabel";
 import { AiSummary } from "./AiSummary";
 import { HelpTip } from "./HelpTip";
 import { StudySidebar } from "./StudySidebar";
-import { condition, Eligibility } from "./Eligibility";
+import { Eligibility } from "./Eligibility";
 import { Footer } from "./Footer";
 import { PhaseTrack } from "./PhaseTrack";
 import { SizeBuckets } from "./SizeBuckets";
@@ -314,10 +314,10 @@ describe("Eligibility", () => {
     expect(screen.queryByRole("region", { name: "Who can join" })).toBeNull();
   });
 
-  it("shows qualifiers and time windows in the requirement text", () => {
-    const c = crit({ qualifiers: ["untreated"], time_window: "within 28 days" });
-    expect(condition(c)).toBe("Untreated brain metastases (within 28 days)");
-    expect(condition({ ...c, qualifiers: ["history", "requiring_treatment"], time_window: null })).toBe("History of brain metastases requiring treatment");
+  it("shows qualifiers in the requirement text", () => {
+    const ai = { ...processed("NCT06211036").enrichment!.eligibility!, criteria: [crit({ qualifiers: ["history", "requiring_treatment"] })] };
+    const { container } = renderE(<Eligibility study={processed("NCT06211036").study} ai={ai} />);
+    expect(rowsOf(container).map(visible)).toEqual(["History of brain metastases requiring treatment"]);
   });
 
   it("shows v2 alternatives together and links concepts", async () => {

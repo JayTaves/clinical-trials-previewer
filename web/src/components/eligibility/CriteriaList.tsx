@@ -1,22 +1,23 @@
 import { useId, type ReactNode } from "react";
 import { Link } from "react-router-dom";
+import { listUrl } from "../../data/keys";
 import type { ConceptMap } from "../../data/load";
 import type { DisplayCriterion } from "../../data/types";
 import { capitalize, plural } from "../../lib/format";
 import { units } from "./group";
 
-const OPS: Record<string, string> = { ">=": "≥", "<=": "≤", ">": ">", "<": "<", "=": "=" };
+const OPS: Record<string, string> = { ">=": "≥", "<=": "≤" };
 const BEFORE: Record<string, string> = { history: "history of", clinically_significant: "clinically significant" };
 const AFTER: Record<string, string> = { requiring_treatment: "requiring treatment" };
 
 /** The concept with its qualifiers: "Untreated brain metastases", "History of X requiring treatment". */
-export function requirement(c: DisplayCriterion): string {
+function requirement(c: DisplayCriterion): string {
   const before = c.qualifiers.filter((q) => !(q in AFTER)).map((q) => BEFORE[q] ?? q.replaceAll("_", " "));
   const after = c.qualifiers.filter((q) => q in AFTER).map((q) => AFTER[q]);
   return capitalize([...before, c.concept, ...after].join(" "));
 }
 
-export function limit(c: DisplayCriterion): string | null {
+function limit(c: DisplayCriterion): string | null {
   if (!c.operator) return null;
   return `${OPS[c.operator] ?? c.operator} ${c.value ?? ""}${c.unit ? ` ${c.unit}` : ""}`.trim();
 }
@@ -46,7 +47,7 @@ function ConceptLink({ id, concepts, children, className }: { id: string; concep
   const count = plural(c.study_count, "study", "studies");
   return (
     <>
-      <Link className={className} to={`/?concept=${encodeURIComponent(id)}`} aria-describedby={uid} title={`${c.label}: ${count} in this sample`}>
+      <Link className={className} to={listUrl("concept", id)} aria-describedby={uid} title={`${c.label}: ${count} in this sample`}>
         {children ?? c.label}
         <span className="visually-hidden"> · {count}</span>
       </Link>
@@ -88,7 +89,7 @@ const Meta = ({ children }: { children: ReactNode }) => (
 );
 
 /** One line per requirement, no column headers; timing, who it's for and cohort appear only on rows that have them. */
-export function CriteriaTable({ criteria, wording, cohortCount, concepts, showEffect = false }: {
+export function CriteriaList({ criteria, wording, cohortCount, concepts, showEffect = false }: {
   criteria: DisplayCriterion[];
   wording: boolean;
   cohortCount: number;
