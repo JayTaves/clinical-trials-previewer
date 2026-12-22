@@ -43,6 +43,7 @@ ATC_CLASSES: list[tuple[str, DrugClass]] = [  # longest prefix first
 KEYWORD_CLASSES: list[tuple[str, DrugClass]] = [
     ("platin", "platinum"), ("etoposide", "other_chemo"), ("topotecan", "other_chemo"),
     ("irinotecan", "other_chemo"), ("chemotherapy", "other_chemo"),
+    ("pd-1", "checkpoint"), ("pd-l1", "checkpoint"), ("ctla-4", "checkpoint"), ("radiotherapy", "radiation"),
 ]
 # International nonproprietary name stems, for investigational drugs with no ATC code. Checked in order:
 # antibody-drug conjugates before the "-tecan" chemotherapy stem their payload names share, and the checkpoint
@@ -51,11 +52,11 @@ STEM_CLASSES: list[tuple[re.Pattern[str], DrugClass]] = [(re.compile(p), c) for 
     (r"(deruxtecan|govitecan|vedotin|tesirine|mertansine|emtansine)\b", "other_targeted"),
     (r"(limab|lizumab|lumab|limumab)\b", "checkpoint"),
     (r"mab\b", "other_targeted"),
-    (r"(tinib|ciclib|parib|lisib|rafenib|zomib|toclax|sertib)\b", "other_targeted"),
+    (r"(tinib|anib|ciclib|parib|lisib|rafenib|zomib|toclax|sertib)\b", "other_targeted"),
     (r"(taxel|rubicin|tecan|trexed|citabine|ectedin|temozolomide|vincristine|vinorelbine|phosphamide|fosfamide|"
      r"mitomycin|bendamustine|methotrexate|fluorouracil)\b", "other_chemo"),
 ]]
-# Short names for platinum doublets: etoposide with cisplatin or carboplatin, irinotecan with cisplatin.
+# Short names for platinum doublets (etoposide or irinotecan with cisplatin or carboplatin): both classes.
 REGIMEN_ABBREVIATIONS = {"ep", "pe", "ec", "ce", "ip"}
 _FORM_WORDS = re.compile(r"\b(hydrochloride|mesylate|maleate|citrate|tartrate|sodium|for injection|injection|"
                          r"tablets?|capsules?)\b|\([^)]*\)")
@@ -70,11 +71,14 @@ MESH_CLASSES: dict[str, DrugClass] = {
     "platinum compounds": "platinum", "cisplatin": "platinum", "carboplatin": "platinum",
     "immune checkpoint inhibitors": "checkpoint",
 }
-_SPLIT = re.compile(r"\s*(?:/|\+|,|\band\b|\bwith\b)\s*", re.IGNORECASE)
+# Separators between drugs in one intervention name, and a hyphen between two drug words ("platinum-etoposide"),
+# but not a short prefix ("nab-paclitaxel") or "-based".
+_SPLIT = re.compile(r"\s*(?:/|\+|,|;|；|\band\b|\bwith\b|\bplus\b|\bvs\b\.?|\bversus\b|\bor\b)\s*"
+                    r"|(?<=[a-z]{4})-(?=[a-z]{4})(?!based\b)", re.IGNORECASE)
 
 
 def split_combination(name: str) -> list[str]:
-    """ "Cisplatin/Etoposide" -> ["Cisplatin", "Etoposide"]; also splits on +, commas, "and" and "with"."""
+    """ "Cisplatin/Etoposide" -> ["Cisplatin", "Etoposide"]; also +, commas, semicolons, and, with, plus, or, vs."""
     return [p for p in _SPLIT.split(name.strip()) if p]
 
 
@@ -102,6 +106,8 @@ def _class_of(part: str, codes: dict[str, DrugCodes], lists: list[tuple[set[str]
     for pattern, cls in STEM_CLASSES:
         if pattern.search(bare):
             return cls
+    if n in codes and (resolved := norm(codes[n].name)) != n:  # a code name ("SHR-1316") looked up to its drug
+        return _class_of(resolved, {}, lists)
     return None
 
 
@@ -123,6 +129,9 @@ def drug_classes(study: Study, codes: dict[str, DrugCodes], taxonomy: Taxonomy) 
         elif i.type not in DRUG_TYPES:
             continue
         for p in parts:
+            if _bare(norm(p)) in REGIMEN_ABBREVIATIONS:
+                found.update(("platinum", "other_chemo"))
+                continue
             cls = _class_of(p, codes, lists)
             if cls is None:  # try the intervention's other names before giving up
                 cls = next((c for o in i.other_names if (c := _class_of(o, codes, lists))), None)

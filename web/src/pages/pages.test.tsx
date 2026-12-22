@@ -377,6 +377,7 @@ describe("DataProcessing", () => {
     expect(await screen.findByRole("heading", { name: "Stage, line of treatment and drug class" })).toHaveAttribute("id", "setting");
     expect(screen.getByText(/quote from the record/)).toBeInTheDocument();
     expect(screen.getByText(/WHO drug classification/)).toBeInTheDocument();
+    expect(screen.getByText(/stems drug names are built from/)).toBeInTheDocument(); // most trial drugs have no WHO code
     vi.unstubAllGlobals();
   });
 });

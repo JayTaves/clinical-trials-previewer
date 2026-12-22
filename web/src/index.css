@@ -12,7 +12,8 @@
   --warn-line: #e8c46a;
   --stop: #b3402e;
   --radius: 10px;
-  --line-first: #257de0;
+  --line-first: #1f6fd1;
+  --line-first-text: #fff;
   --line-maint: #f47230;
   --line-relapsed: #00b894;
   --line-multi: #f2a600;
@@ -39,6 +40,7 @@
     --warn-line: #8a6d2a;
     --stop: #f08a76;
     --line-first: #338ced;
+    --line-first-text: #1d2330; /* white is 3.4:1 on this blue */
     --line-maint: #e76624;
     --line-relapsed: #00a888;
     --line-multi: #d28e05;
@@ -333,7 +335,7 @@ details.crit-group[open] > summary { border-bottom: 1px solid var(--line); }
 .seg-line { color: #fff; }
 .seg-line.seg-multi, .seg-more_than_one, .seg-maintenance { color: #1d2330; }
 .seg-not_stated { color: var(--text); }
-.seg-first_line { background: var(--line-first); }
+.seg-first_line { background: var(--line-first); color: var(--line-first-text); }
 .seg-maintenance { background: var(--line-maint); }
 .seg-relapsed { background: var(--line-relapsed); color: #0b2b24; }
 .seg-more_than_one { background: var(--line-multi); }

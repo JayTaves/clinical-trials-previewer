@@ -231,3 +231,13 @@ def test_concept_summaries_carry_synonyms_and_skip_deprecated():
     ])
     out = concept_summaries(cl, {"performance_status": {"A", "B"}})
     assert [(c.id, c.synonyms, c.study_count) for c in out] == [("performance_status", ["ECOG"], 2)]
+
+
+def test_stage_and_line_tags_make_no_related_links_but_stay_topics():
+    # Every small cell lung cancer study has a stage and a line, so "Both involve Extensive stage" links say nothing.
+    me, other = _study("ME"), _study("O1")
+    corpus = Corpus.build([me, other], tags={"ME": ["extensive_stage", "checkpoint_inhibitor"],
+                                             "O1": ["extensive_stage", "checkpoint_inhibitor"]}, criteria={})
+    assert "tag:extensive_stage" in [t.key for t in corpus.terms["ME"]]
+    shared = {l.term for l in related(me, corpus) if l.relation == "shared_term"}
+    assert {t for t in shared if t.startswith("tag:")} == {"tag:checkpoint_inhibitor"}

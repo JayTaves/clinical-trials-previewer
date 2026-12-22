@@ -117,10 +117,13 @@ export function DataProcessing() {
         line: a trial that enrols untreated people and later moves them to maintenance counts as first-line.
       </p>
       <p>
-        Drug classes are not AI: each listed drug is matched to the WHO drug classification (ATC codes) and the
-        registry's own drug terms, then grouped into platinum chemotherapy, other chemotherapy, checkpoint
-        inhibitors, DLL3-targeted drugs, other targeted drugs or antibodies, radiation, and other drugs. A study
-        that tests several kinds counts in each. Combination names such as "cisplatin/etoposide" are split into
+        Drug classes are not AI. Each listed drug is matched, in order, to the tag list's drug lists, the WHO drug
+        classification (ATC codes, from RxNorm), keywords such as "platinum", and the stems drug names are built from
+        ("-tinib" for kinase inhibitors, "-limab" for checkpoint antibodies, "-tecan" for chemotherapy). Most drugs
+        in these trials are investigational and have no WHO code yet, so the stems place many of them. The classes
+        are platinum chemotherapy, other chemotherapy, checkpoint inhibitors, DLL3-targeted drugs, other targeted
+        drugs or antibodies, radiation, and other drugs, which includes supportive care such as anti-nausea drugs. A
+        study that tests several kinds counts in each. Combination names such as "cisplatin/etoposide" are split into
         their drugs first.
       </p>
 

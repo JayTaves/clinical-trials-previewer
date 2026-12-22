@@ -12,7 +12,7 @@ export const DERIVED_FIELDS: DerivedField[] = [
   {
     key: "ProcessedStudy.drug_classes",
     field: "drug_classes",
-    how: "The kinds of treatment a study tests (platinum chemotherapy, a checkpoint inhibitor, a DLL3-targeted drug, radiation…), from each drug's standard codes (RxNorm and ATC), the tag list's drug lists and the registry's own drug terms. No AI. A study with no drug or radiation is \"No drug or radiation listed\".",
+    how: "The kinds of treatment a study tests (platinum chemotherapy, a checkpoint inhibitor, a DLL3-targeted drug, radiation…), from the tag list's drug lists, each drug's standard codes (RxNorm and ATC), keywords and drug-name stems (-tinib, -limab, -tecan), and the registry's own drug terms. No AI. A study with no drug or radiation is \"No drug or radiation listed\".",
   },
   {
     key: "IndexRow.drug_classes",

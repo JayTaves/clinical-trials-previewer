@@ -79,3 +79,9 @@ def test_run_setting_uses_its_task_and_prompt(tmp_path):
     result = run_setting(LlmRunner(client, cache_dir=tmp_path), study)
     assert result.task == "setting" and result.status == "passed"
     assert SETTING_VERSION == "setting_v1" and "stage" in client.calls[0]["system"][0]["text"]
+
+
+def test_setting_tag_ids_match_the_related_exclusions():
+    from pipeline.aggregate import NO_RELATED_TAGS
+    from pipeline.tasks.setting import SETTING_TAG_IDS
+    assert NO_RELATED_TAGS == {f"tag:{t}" for t in SETTING_TAG_IDS}

@@ -159,6 +159,12 @@ def _link(me: Study, other: Study, relation: str, reason: str, term: str | None 
     )
 
 
+# Stage and line of treatment: every small cell lung cancer study has them, so they link to the filtered list from
+# the topics table, not to related studies. (The same ids as pipeline.tasks.setting.SETTING_TAG_IDS.)
+NO_RELATED_TAGS = {f"tag:{t}" for t in ("limited_stage", "extensive_stage", "first_line", "maintenance",
+                                        "relapsed_refractory")}
+
+
 def related(me: Study, corpus: Corpus, top_n: int = 10) -> list[Related]:
     """Up to ``top_n`` links per relation (per term, for shared terms), each with a plain-language reason.
 
@@ -178,7 +184,7 @@ def related(me: Study, corpus: Corpus, top_n: int = 10) -> list[Related]:
 
     # Per term: up to top_n other studies that share it, so each term chip on the page can list them.
     for t in corpus.terms[me.nct_id]:
-        if not t.key.startswith("kw:"):
+        if not t.key.startswith("kw:") and t.key not in NO_RELATED_TAGS:
             links += [_link(me, s, "shared_term", f"Both involve {t.label}", term=t.key) for s in ranked(corpus.sharing[t.key])]
 
     if (mine := corpus.criteria.get(me.nct_id)) is not None:

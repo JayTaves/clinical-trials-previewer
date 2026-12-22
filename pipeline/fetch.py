@@ -110,8 +110,11 @@ def configure(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)
     parser.add_argument("--n-cached", type=int, default=DEFAULT_N_CACHED)
     parser.add_argument("--seed", type=int, default=DEFAULT_SEED)
+    parser.add_argument("--sample", action="store_false", dest="cache_all",
+                        help="cache a random sample of --n-cached studies instead of every study (deletes the rest)")
     parser.add_argument("--all", action="store_true", dest="cache_all",
-                        help="cache every study in the universe; keep records already cached")
+                        help="cache every study in the universe, keeping records already cached (the default)")
+    parser.set_defaults(cache_all=True)
 
 
 def run(args: argparse.Namespace) -> int:

@@ -102,7 +102,6 @@ def test_unresolved_drug_names_counts_studies():
     ("Gemcitabine Hydrochloride", "other_chemo"),
     ("Belotecan", "other_chemo"),
     ("Lurbinectedin", "other_chemo"),
-    ("EP", "platinum"),                              # etoposide-platinum, the regimen's usual short name
 ])
 def test_drug_naming_stems_classify_drugs_without_codes(name, cls):
     assert drug_classes(study_with(("DRUG", name)), {}, TAX) == [cls]
@@ -110,3 +109,21 @@ def test_drug_naming_stems_classify_drugs_without_codes(name, cls):
 
 def test_supportive_drugs_stay_other():
     assert drug_classes(study_with(("DRUG", "Dexamethasone"), ("BIOLOGICAL", "Filgrastim")), {}, TAX) == ["other_drug"]
+
+
+@pytest.mark.parametrize("name, classes", [
+    ("carboplatin/cisplatin-etoposide", ["platinum", "other_chemo"]),
+    ("etoposide plus cisplatin", ["platinum", "other_chemo"]),
+    ("Durvalumab+Anlotinib+Platinum-etoposide", ["platinum", "other_chemo", "checkpoint", "other_targeted"]),
+    ("SHR-1316; Carboplatin; Etoposide；Radiotherapy", ["platinum", "other_chemo", "checkpoint", "radiation"]),
+    ("Carboplatin plus Irinotecan vs Carboplatin plus Etoposide", ["platinum", "other_chemo"]),
+    ("Cisplatin or Carboplatin", ["platinum"]),
+    ("EP", ["platinum", "other_chemo"]),            # etoposide with a platinum drug
+    ("nab-Paclitaxel", ["other_chemo"]),            # a short prefix is not a second drug
+    ("Platinum-based chemotherapy", ["platinum"]),  # "-based" is not a second drug
+    ("PD-L1 inhibitor", ["checkpoint"]),
+    ("Pazopanib", ["other_targeted"]),
+])
+def test_real_combination_names(name, classes):
+    codes = {"shr-1316": DrugCodes(name="adebrelimab")}
+    assert drug_classes(study_with(("DRUG", name)), codes, TAX) == classes

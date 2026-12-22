@@ -66,7 +66,7 @@ uv run pytest
 **Refresh the data and re-run the AI enrichment:**
 
 ```bash
-uv run python -m pipeline fetch              # re-download from ClinicalTrials.gov (about 3 minutes)
+uv run python -m pipeline fetch              # cache any new study in the set from ClinicalTrials.gov
 uv run python -m pipeline enrich --dry-run   # cost estimate; makes no calls
 uv run python -m pipeline enrich             # Claude API: summaries, eligibility, tags for the sample
 uv run python -m pipeline review             # Markdown report of flags, fit issues and proposed tags

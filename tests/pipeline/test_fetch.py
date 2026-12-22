@@ -131,3 +131,14 @@ def test_cache_all_skips_withdrawn_study(tmp_path):
 
     manifest = run_fetch(tmp_path, client=CtgovClient(http_get=Http(), sleep=lambda s: None), cache_all=True)
     assert manifest["cached_ids"] == ["NCT01", "NCT02"]
+
+
+def test_plain_fetch_caches_everything_and_sample_is_opt_in():
+    # A plain `fetch` must never shrink the site back to a sample and delete the other cached records.
+    import argparse
+
+    from pipeline.fetch import configure
+    parser = argparse.ArgumentParser()
+    configure(parser)
+    assert parser.parse_args([]).cache_all is True
+    assert parser.parse_args(["--sample"]).cache_all is False
