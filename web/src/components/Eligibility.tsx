@@ -100,10 +100,10 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
         <AiLabel text="AI-extracted" />
         <HelpTip label="AI-extracted criteria">
           <p>
-            Each criterion was pulled out of the registry text by {ai.provenance.model}, which must quote the exact words
-            it came from. Criteria are grouped by what they do ("Who can join" or "Who can't join") and by topic. Age and
-            sex appear once, above, when the registry states them. Links under a requirement open the other studies with
-            the same requirement, however each study words it.
+            Each criterion was pulled out of the registry text by {ai.provenance.model}, and code checks it against the
+            line it came from. Criteria are grouped by what they do ("Who can join" or "Who can't join") and by topic.
+            Age and sex appear once, above, when the registry states them. A requirement's name, or the arrow link after
+            it, opens the other studies with the same requirement, however each study words it.
           </p>
           {ai.cohort_count > 1 && <p>This study's criteria are listed per cohort; rules shared by every cohort are shown once.</p>}
         </HelpTip>

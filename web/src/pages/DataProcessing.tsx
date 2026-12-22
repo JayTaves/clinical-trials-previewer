@@ -67,30 +67,31 @@ export function DataProcessing() {
 
       <h2>AI-generated content</h2>
       <p>
-        For {aggregates ? aggregates.enriched_count : "a sample of"} studies, Claude (model <code>claude-opus-5-5</code>)
-        wrote three things, each labeled on the study page with the model, prompt version and date:
+        For {aggregates ? aggregates.enriched_count : "a sample of"} studies, Claude wrote three things, each labeled on
+        the study page as AI output:
       </p>
       <ul>
         <li>
-          <strong>A one-question summary</strong> in plain language. Code checks length, overclaiming words (such as
-          “cure” or “breakthrough”) and unexplained acronyms; a second call scores it for faithfulness to the record.
+          <strong>A one-question summary</strong> in plain language, by <code>claude-opus-5-5</code>. Code checks
+          length, overclaiming words (such as “cure” or “breakthrough”) and unexplained acronyms; a second call, to{" "}
+          <code>claude-sonnet-5-6</code>, scores it for faithfulness to the record.
         </li>
         <li>
-          <strong>Structured eligibility criteria.</strong> The registry text is split into lines by code; the model
-          turns each into a typed criterion and must quote the exact words it came from, which code verifies. Each
-          criterion is then linked to a shared concept list (about 170 requirements such as “brain metastases” or
+          <strong>Structured eligibility criteria</strong>, by <code>claude-opus-5-5</code>. The registry text is split
+          into lines by code, and the model turns each into a typed criterion tied to its line: it either quotes the
+          line's exact words, which code checks, or, in the newest format, names the line and code fills in its text.
+          Each criterion is then linked to a shared concept list (about 170 requirements such as “brain metastases” or
           “absolute neutrophil count”), so the same requirement groups across studies however it is worded; specific
-          drugs are linked to standard drug ids (RxNorm or the NCI Thesaurus) rather than listed by hand. Three studies
-          show a newer extraction format that also records qualifiers (such as “untreated”), time windows, who a rule
-          applies to and either/or alternatives.
+          drugs are linked to standard drug ids (RxNorm or the NCI Thesaurus) rather than listed by hand. Criteria also
+          record qualifiers (such as “untreated”), time windows, who a rule applies to and either/or alternatives.
         </li>
         <li>
-          <strong>Tags</strong> from a fixed list (below), each with a quote as evidence. The model can propose new
-          tags, which a person reviews before any are added.
+          <strong>Tags</strong> from a fixed list (below), by <code>claude-sonnet-5-6</code>, each with a quote as
+          evidence. The model can propose new tags, which a person reviews before any are added.
         </li>
       </ul>
       <p>
-        When a check fails, the model gets one or two chances to fix its answer; results that still fail aren't
+        When a check fails, the model gets up to two chances to fix its answer; results that still fail aren't
         shown. Results the model marked as uncertain are shown but flagged for human review. AI output can be wrong:
         the official record is always linked.
       </p>
@@ -100,18 +101,18 @@ export function DataProcessing() {
         Each summary is written by Claude from the registry's title, brief summary and detailed description, as one
         question a patient might ask about the study. Code then checks it for length, overclaiming words and
         unexplained jargon, and a second model call scores how faithful it is to the record, from 1 to 5. A summary
-        that fails a check is retried once with the specific problem; one that still fails isn't shown. On each study
-        page the summary's help tip gives the model, the date it was written and its faithfulness score, and a switch
-        shows the registry's own summary instead. The summary can still be wrong: the official record is the source of
-        truth.
+        that fails a check gets up to two chances to fix the specific problem; one that still fails isn't shown. On
+        each study page the summary's help tip gives the model, the date it was written and its faithfulness score,
+        and a switch shows the registry's own summary instead. The summary can still be wrong: the official record is
+        the source of truth.
       </p>
 
       <h2>Known gaps in the source data</h2>
       <ul>
         <li>
           About one in nine cached records (mostly 1997–2012) use an older format with headings such as “DISEASE
-          CHARACTERISTICS” instead of inclusion and exclusion lists. Their criteria are shown as “Section not stated
-          in the registry”.
+          CHARACTERISTICS” instead of inclusion and exclusion lists. For those, the AI chose whether each criterion
+          lets people join or rules them out, and the study page says how many criteria that applies to.
         </li>
         <li>
           Studies with status “Unknown” haven't been confirmed by their sponsor in over two years; their dates and
