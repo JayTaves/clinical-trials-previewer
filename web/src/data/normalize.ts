@@ -96,21 +96,65 @@ function mesh(browse: Raw | null | undefined): MeshTerm[] {
   return (browse?.meshes ?? []).map((m: Raw) => ({ id: m.id, term: m.term }));
 }
 
-function redactEmails(value: unknown): unknown {
-  if (Array.isArray(value)) return value.map(redactEmails);
+function redact(value: unknown, names: RegExp | null): unknown {
+  if (Array.isArray(value)) return value.map((v) => redact(v, names));
   if (value && typeof value === "object")
-    return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, redactEmails(v)]));
-  if (typeof value === "string") return value.replace(EMAIL, "[email removed]");
+    return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, redact(v, names)]));
+  if (typeof value === "string") {
+    const text = value.replace(EMAIL, "[email removed]");
+    return names ? text.replace(names, "[name removed]") : text;
+  }
   return value;
+}
+
+const words = (name: string) => new Set(name.toLowerCase().match(/[\p{L}\p{N}_]+/gu) ?? []);
+/** True when every word of the investigator's name is in the "affiliation": some affiliations are the person. */
+const isPerson = (investigator: string, affiliation: string | undefined) =>
+  !!affiliation && [...words(investigator)].every((w) => words(affiliation).has(w));
+
+/** The lead sponsor's name when it is a person: a sponsor-investigator not yet replaced by their institution. */
+function sponsorInvestigator(protocol: Raw): string | null {
+  const sponsors = protocol.sponsorCollaboratorsModule ?? {};
+  const party = sponsors.responsibleParty ?? {};
+  const lead: string | undefined = sponsors.leadSponsor?.name;
+  if (party.type !== "SPONSOR_INVESTIGATOR" || !lead) return null;
+  return lead === "Sponsor-investigator" || lead === party.investigatorAffiliation ? null : lead;
+}
+
+/** Names of the people the record lists, without degrees ("Ann Smith, MD" -> "Ann Smith"), longest first. */
+function personNames(protocol: Raw, investigator: string | null): string[] {
+  const contacts = protocol.contactsLocationsModule ?? {};
+  const party = protocol.sponsorCollaboratorsModule?.responsibleParty ?? {};
+  const found: (string | undefined)[] = [
+    ...[...(contacts.centralContacts ?? []), ...(contacts.overallOfficials ?? [])].map((c: Raw) => c.name),
+    ...(contacts.locations ?? []).flatMap((l: Raw) => (l.contacts ?? []).map((c: Raw) => c.name)),
+    party.investigatorFullName,
+    investigator ?? undefined,
+  ];
+  const names = new Set(found.filter((n): n is string => !!n).map((n) => n.split(",")[0].trim()));
+  if (investigator && isPerson(investigator, party.investigatorAffiliation)) names.add(party.investigatorAffiliation);
+  return [...names].filter((n) => n.split(/\s+/).length >= 2).sort((a, b) => b.length - a.length);
 }
 
 /**
  * privacy.strip_contacts, as far as it can change the output: normalize never reads the contacts, officials,
- * investigator names or results that the Python version deletes, so only emails in the text it keeps are removed.
+ * investigator names or results that the Python version deletes, so what remains is to remove emails and those
+ * people's names from the text it keeps, and to name a sponsor-investigator's institution as the lead sponsor.
  * Returns a copy.
  */
 function stripContacts(raw: Raw): Raw {
-  return redactEmails(raw) as Raw;
+  const protocol = raw.protocolSection ?? {};
+  const investigator = sponsorInvestigator(protocol);
+  const names = personNames(protocol, investigator);
+  const escape = (n: string) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const cleaned = redact(raw, names.length ? new RegExp(names.map(escape).join("|"), "g") : null) as Raw;
+  const sponsors = cleaned.protocolSection?.sponsorCollaboratorsModule;
+  if (investigator && sponsors?.leadSponsor) {
+    // The lead sponsor is the investigator, by name: name their institution instead.
+    const affiliation: string | undefined = protocol.sponsorCollaboratorsModule.responsibleParty.investigatorAffiliation;
+    sponsors.leadSponsor.name = affiliation && !isPerson(investigator, affiliation) ? affiliation : "Sponsor-investigator";
+  }
+  return cleaned;
 }
 
 function capitalize(s: string): string {

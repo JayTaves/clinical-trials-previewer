@@ -77,10 +77,6 @@ export interface AiEligibility {
    * Criteria lines with no inclusion/exclusion header in the registry; the AI assigned their section.
    */
   unsectioned_lines: number[];
-  /**
-   * Extraction schema version that produced these criteria.
-   */
-  version: "v1" | "v2";
 }
 /**
  * One extracted criterion as the site shows it, from either extraction version.
@@ -590,7 +586,6 @@ export interface Tag {
   drugs: string[];
   id: string;
   label: string;
-  mesh_id: string | null;
   status: "active" | "candidate" | "deprecated";
   synonyms: string[];
   type: "setting" | "treatment" | "biomarker" | "population" | "scope" | "design";
