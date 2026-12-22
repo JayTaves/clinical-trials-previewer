@@ -108,3 +108,26 @@ def test_fetch_refreshes_added_studies_skips_withdrawn_ones_and_removes_stale_fi
     run_fetch(tmp_path, client=CtgovClient(http_get=Http(), sleep=lambda s: None), n_cached=2, seed=1)
     files = sorted(p.stem for p in (tmp_path / "studies").glob("*.json"))
     assert "NCT50" in files and "NCT99" not in files and "NCT404" not in files and len(files) == 3
+
+
+def test_cache_all_fetches_only_missing_and_keeps_existing(tmp_path):
+    (tmp_path / "studies").mkdir(parents=True)
+    sentinel = '{"kept": true}\n'
+    (tmp_path / "studies" / "NCT02.json").write_text(sentinel)
+    http = RoutingHttp()
+    manifest = run_fetch(tmp_path, client=CtgovClient(http_get=http, sleep=lambda s: None), cache_all=True)
+    assert manifest["cached_ids"] == ["NCT01", "NCT02", "NCT03"]
+    fetched = [u.split("/studies/")[1].split("?")[0] for u in http.urls if "/studies/" in u]
+    assert fetched == ["NCT01", "NCT03"]
+    assert (tmp_path / "studies" / "NCT02.json").read_text() == sentinel
+
+
+def test_cache_all_skips_withdrawn_study(tmp_path):
+    class Http(RoutingHttp):
+        def __call__(self, url):
+            if "/studies/NCT03" in url:
+                raise urllib.error.HTTPError(url, 404, "gone", {}, io.BytesIO(b""))
+            return super().__call__(url)
+
+    manifest = run_fetch(tmp_path, client=CtgovClient(http_get=Http(), sleep=lambda s: None), cache_all=True)
+    assert manifest["cached_ids"] == ["NCT01", "NCT02"]

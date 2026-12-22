@@ -57,27 +57,41 @@ def run_fetch(
     client: CtgovClient | None = None,
     n_cached: int = DEFAULT_N_CACHED,
     seed: int = DEFAULT_SEED,
+    cache_all: bool = False,
 ) -> dict:
+    """Download the universe and cache full records: a stratified sample, or with ``cache_all`` every study.
+
+    With ``cache_all``, records already on disk are kept as they are and only missing ones are fetched.
+    """
     client = client or CtgovClient()
     fetched_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
     version = client.version()
 
     # Everything is downloaded before anything is written, so a failure leaves the previous data as it was.
     universe = list(client.search(SCLC_FILTER, UNIVERSE_FIELDS))
-    sample = select_cached_sample(universe, n=n_cached, seed=seed)
+    studies_dir = out_dir / "studies"
+    if cache_all:
+        sample = [r["protocolSection"]["identificationModule"]["nctId"] for r in universe]
+    else:
+        sample = select_cached_sample(universe, n=n_cached, seed=seed)
     studies: dict[str, dict] = {}
+    kept: set[str] = set()
     for nct in dict.fromkeys([*sample, *added_ids(out_dir)]):
+        if cache_all and (studies_dir / f"{nct}.json").exists():
+            kept.add(nct)
+            studies[nct] = {}
+            continue
         try:
             studies[nct] = strip_contacts(client.study(nct))
         except CtgovNotFound:
             print(f"{nct}: not found (withdrawn from the registry?); skipped", file=sys.stderr)
 
     _write_json(out_dir / "universe.json", {"filter": SCLC_FILTER, "fields": UNIVERSE_FIELDS, "studies": universe})
-    studies_dir = out_dir / "studies"
     for stale in set(studies_dir.glob("*.json")) - {studies_dir / f"{n}.json" for n in studies}:
         stale.unlink()
     for nct, study in studies.items():
-        _write_json(studies_dir / f"{nct}.json", study)
+        if nct not in kept:
+            _write_json(studies_dir / f"{nct}.json", study)
 
     manifest = {
         "filter": SCLC_FILTER,
@@ -96,10 +110,12 @@ def configure(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)
     parser.add_argument("--n-cached", type=int, default=DEFAULT_N_CACHED)
     parser.add_argument("--seed", type=int, default=DEFAULT_SEED)
+    parser.add_argument("--all", action="store_true", dest="cache_all",
+                        help="cache every study in the universe; keep records already cached")
 
 
 def run(args: argparse.Namespace) -> int:
-    manifest = run_fetch(args.out, n_cached=args.n_cached, seed=args.seed)
+    manifest = run_fetch(args.out, n_cached=args.n_cached, seed=args.seed, cache_all=args.cache_all)
     print(
         f"universe: {manifest['universe_count']} studies; cached: {len(manifest['cached_ids'])}; "
         f"dataTimestamp: {manifest['dataTimestamp']}"
