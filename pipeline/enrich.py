@@ -10,27 +10,28 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 from pipeline.criteria import split_criteria
-from pipeline.llm import DEFAULT_MODEL, PRICES, LlmRunner, TaskResult
+from pipeline.llm import DEFAULT_MODEL, LlmRunner, TaskResult, Usage, cost, price
 from pipeline.models import Study
 from pipeline.normalize import normalize
-from pipeline.tags import load_taxonomy
+from pipeline.tags import Taxonomy, load_taxonomy
 from pipeline.tasks import eligibility, summary, tagging
 
 SAMPLE_FILE = Path("pipeline/config/enrich_sample.txt")
 STUDIES_DIR = Path("data/raw/ctgov/studies")
 CACHE_DIR = Path("data/llm-cache")
-# Expected output tokens per call, including ~300 thinking (see the cost estimate).
-# Output tokens per call, measured on the cost test (eligibility includes its line-only repairs).
+# Output tokens per call, thinking included, measured on the cost test (eligibility includes its line-only repairs).
 EXPECTED_OUTPUT = {"summary": 130, "judge": 210, "eligibility": 3950, "tagging": 680}
 
 
-# Tagging and the judge give the same answers on Sonnet 5.6 (24 of 27 tags agreed on the cost test) at half the
+# Tagging and the judge give nearly the same answers on Sonnet 5.6 (24 of 27 tags agreed on the cost test) at half the
 # price, and a different model judging Opus's summaries is the better check. Summaries and eligibility stay on Opus.
 TASK_MODELS = {"tagging": "claude-sonnet-5-6", "judge": "claude-sonnet-5-6"}
 
 
 def make_runner(client, args: argparse.Namespace) -> LlmRunner:
     """--model given: every task on that model. Otherwise Opus, with TASK_MODELS for tagging and the judge."""
+    if args.model:
+        price(args.model)  # an unknown model fails here, before any call
     models = {} if args.model else dict(TASK_MODELS)
     return LlmRunner(client, cache_dir=args.cache_dir, default_model=args.model or DEFAULT_MODEL, models=models)
 
@@ -48,14 +49,13 @@ def load_study(nct: str, studies_dir: Path = STUDIES_DIR) -> Study:
     return normalize(json.loads((studies_dir / f"{nct}.json").read_text()))
 
 
-def input_chars(study: Study) -> dict[str, int]:
-    taxonomy = load_taxonomy()
+def input_chars(study: Study, taxonomy: Taxonomy) -> dict[str, int]:
     record = summary.study_input(study)
     lines = split_criteria(study.eligibility.criteria_text)
     prompts = summary.PROMPTS
     return {
         "summary": len((prompts / f"{summary.SUMMARY_VERSION}.md").read_text()) + len(record),
-        "judge": len((prompts / f"{summary.JUDGE_VERSION}.md").read_text()) + len(record) + 200,
+        "judge": len((prompts / f"{summary.JUDGE_VERSION}.md").read_text()) + len(record) + EXPECTED_OUTPUT["summary"] * 4,  # plus the summary it judges
         "eligibility": len((prompts / f"{eligibility.ELIGIBILITY_VERSION}.md").read_text())
         + len(eligibility.eligibility_input(study, lines)),
         "tagging": len((prompts / f"{tagging.TAGGING_VERSION}.md").read_text())
@@ -70,10 +70,10 @@ def estimate(chars_per_study: list[dict[str, int]], model: str, task_models: dic
     dollars = 0.0
     for chars in chars_per_study:
         for task, c in chars.items():
-            price_in, price_out = PRICES.get((task_models or {}).get(task, model), PRICES[DEFAULT_MODEL])
-            tokens_in += c // 4
-            tokens_out += EXPECTED_OUTPUT[task]
-            dollars += (c // 4 * price_in + EXPECTED_OUTPUT[task] * price_out) / 1_000_000
+            usage = Usage(input_tokens=c // 4, output_tokens=EXPECTED_OUTPUT[task])
+            tokens_in += usage.input_tokens
+            tokens_out += usage.output_tokens
+            dollars += cost((task_models or {}).get(task, model), usage)
     return {"input_tokens": tokens_in, "output_tokens": tokens_out, "cost_usd": dollars}
 
 
@@ -136,7 +136,8 @@ def configure(parser: argparse.ArgumentParser) -> None:
 def run(args: argparse.Namespace) -> int:
     ids = read_sample_ids(args.ids)
     if args.dry_run:
-        est = estimate([input_chars(load_study(nct)) for nct in ids], args.model or DEFAULT_MODEL,
+        taxonomy = load_taxonomy()
+        est = estimate([input_chars(load_study(nct), taxonomy) for nct in ids], args.model or DEFAULT_MODEL,
                        None if args.model else TASK_MODELS)
         print(f"{len(ids)} studies x 4 calls on {args.model or f'{DEFAULT_MODEL} (tagging and judge on Sonnet)'}: ~{est['input_tokens']:,} input + "
               f"~{est['output_tokens']:,} output tokens = ~${est['cost_usd']:.2f} (list prices, no caching)")

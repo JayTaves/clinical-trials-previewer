@@ -13,7 +13,8 @@ from pipeline.models import FitIssue, Model, Study
 PROMPTS = Path(__file__).parent / "prompts"
 SUMMARY_VERSION = "summary_v1"
 JUDGE_VERSION = "judge_v1"
-MAX_WORDS = 35
+TARGET_WORDS = 30  # what the prompt asks for
+MAX_WORDS = TARGET_WORDS + 5  # what the check allows before asking for a repair
 # Acronyms readers may know; anything else in capitals outside parentheses is flagged as jargon.
 KNOWN_ACRONYMS = {"HIV", "COVID", "US", "UK", "EU", "DNA", "MRI", "CT", "PET"}
 MAX_DESCRIPTION_CHARS = 6000
@@ -55,7 +56,7 @@ def check_summary(out: SummaryOut, study: Study) -> list[str]:
     errors = []
     n = len(text.split())
     if n > MAX_WORDS:
-        errors.append(f"summary has {n} words; use at most {MAX_WORDS - 5}")
+        errors.append(f"summary has {n} words; use at most {TARGET_WORDS}")
     if not text.endswith("?"):
         errors.append("summary must be phrased as a question ending with '?'")
     if len(re.findall(r"[.!?](?:\s|$)", text)) > 1:

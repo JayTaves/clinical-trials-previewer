@@ -24,19 +24,23 @@ from pipeline.models import Provenance, ValidationStatus
 DEFAULT_MODEL = "claude-opus-5-5"
 FALLBACK_BETA = "server-side-fallback-2026-07-01"
 
-# Anthropic list prices, $ per million tokens (input, output). Bedrock prices differ.
-PRICES: dict[str, tuple[float, float]] = {
-    "claude-opus-5-5": (4.0, 20.0),
-    "claude-sonnet-5-5": (2.0, 10.0),
-    "claude-sonnet-5-6": (2.0, 10.0),
-    "claude-opus-5-6": (4.0, 20.0),
-    "claude-haiku-5-5": (0.10, 0.50),
+# Anthropic list prices: $ per million input and output tokens, and a cache read as a multiple of the input price.
+# Bedrock prices differ.
+PRICES: dict[str, tuple[float, float, float]] = {
+    "claude-opus-5-5": (4.0, 20.0, 0.05),
+    "claude-opus-5-6": (4.0, 20.0, 0.05),
+    "claude-sonnet-5-5": (2.0, 10.0, 0.05),
+    "claude-sonnet-5-6": (2.0, 10.0, 0.05),
+    "claude-haiku-5-5": (0.10, 0.50, 0.10),
 }
+CACHE_WRITE = 1.25  # a 5-minute cache write, as a multiple of the input price
 
-# Prompt caching, as multiples of the input price: a 5-minute cache write, and a cache read.
-CACHE_WRITE = 1.25
-CACHE_READ: dict[str, float] = {"claude-opus-5-5": 0.05, "claude-opus-5-6": 0.05, "claude-sonnet-5-5": 0.05,
-                                 "claude-sonnet-5-6": 0.05, "claude-haiku-5-5": 0.10}
+
+def price(model: str) -> tuple[float, float, float]:
+    try:
+        return PRICES[model]
+    except KeyError:
+        raise ValueError(f"no price for {model}: add it to PRICES") from None
 
 Check = Callable[[Any], list[str]]
 
@@ -100,6 +104,12 @@ def read_eligibility(cache: Path, nct: str, statuses: set[str] | None = None) ->
 
 
 def input_hash(system: str, user: str, prompt_version: str, model: str, schema: type[BaseModel]) -> str:
+    """The cache key. A cached result is reused only while all of these are unchanged.
+
+    The schema is hashed whole, so renaming a schema class or editing a field description re-bills every study.
+    The task's checks are not hashed: a task whose checks change must say so in its prompt_version (eligibility
+    adds ``+checks{N}``), or results that the new checks would fail keep being reused.
+    """
     payload = json.dumps(
         {"system": system, "user": user, "prompt_version": prompt_version, "model": model,
          "schema": schema.model_json_schema()},
@@ -109,8 +119,7 @@ def input_hash(system: str, user: str, prompt_version: str, model: str, schema: 
 
 
 def cost(model: str, usage: Usage) -> float:
-    price_in, price_out = PRICES.get(model, PRICES[DEFAULT_MODEL])
-    read = CACHE_READ.get(model, 0.10)
+    price_in, price_out, read = price(model)
     return (usage.input_tokens * price_in + usage.cache_creation_input_tokens * price_in * CACHE_WRITE
             + usage.cache_read_input_tokens * price_in * read + usage.output_tokens * price_out) / 1_000_000
 

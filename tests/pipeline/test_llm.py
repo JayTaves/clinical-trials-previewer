@@ -3,7 +3,7 @@ import json
 import pytest
 from pydantic import BaseModel
 
-from pipeline.llm import PRICES, LlmRunner, PartialRepair, input_hash
+from pipeline.llm import LlmRunner, PartialRepair, input_hash
 from tests.pipeline.fakes import FakeAnthropic, response
 
 
@@ -103,7 +103,22 @@ def test_flags_mark_flagged(tmp_path):
 def test_cost_from_usage(tmp_path):
     runner, _ = _runner(tmp_path, [response(Out(answer="ok"), input_tokens=1000, output_tokens=500)])
     assert _run(runner).cost_usd == pytest.approx(0.014)
-    assert PRICES["claude-opus-5-5"] == (4.0, 20.0)
+
+
+def test_an_unpriced_model_is_an_error_not_priced_as_opus():
+    from pipeline.enrich import estimate
+    from pipeline.llm import Usage, cost
+    with pytest.raises(ValueError, match="claude-typo"):
+        cost("claude-typo", Usage(input_tokens=1))
+    with pytest.raises(ValueError, match="claude-typo"):
+        estimate([{"summary": 400}], "claude-typo")
+
+
+def test_the_cache_key_changes_with_the_answer_schema():
+    class Other(Out):
+        extra: str = ""
+
+    assert input_hash("s", "u", "v1", "m", Out) != input_hash("s", "u", "v1", "m", Other)
 
 
 def test_cost_prices_cache_writes_and_reads(tmp_path):
@@ -164,11 +179,6 @@ def test_default_model_can_be_changed(tmp_path):
     runner = LlmRunner(fake, cache_dir=tmp_path, default_model="claude-sonnet-5-6")
     runner.run(task="other", nct_id="NCT1", prompt_version="v1", system="s", user="u", schema=Out, validate=lambda o: [])
     assert fake.calls[0]["model"] == "claude-sonnet-5-6"
-
-
-def test_sonnet_5_6_prices():
-    from pipeline.llm import CACHE_READ
-    assert PRICES["claude-sonnet-5-6"] == (2.0, 10.0) and CACHE_READ["claude-sonnet-5-6"] == 0.05
 
 
 def test_a_truncated_answer_is_not_resent_unchanged(tmp_path):
