@@ -21,6 +21,8 @@ describe("ConditionTreePage", () => {
     await userEvent.click(within(screen.getByRole("navigation", { name: "Main" })).getByRole("link", { name: "Condition tree" }));
     expect(await screen.findByRole("heading", { name: "Where small cell lung cancer fits in" })).toBeInTheDocument();
     expect(screen.getByText(/21% of trials/)).toBeInTheDocument();
+    expect(screen.getByText(/^Question:/).parentElement).toHaveTextContent(
+      "Question: How big a share of all registered trials is small cell lung cancer, and what sits next to it?");
     expect(await axe(container)).toHaveNoViolations();
   });
 

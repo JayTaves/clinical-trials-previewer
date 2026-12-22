@@ -14,6 +14,8 @@ I'm sure there are many good test subsets, but SCLC seemed to have rich data and
 
 ### Screenshots
 
+![Overview chart: small cell lung cancer trials split by stage and line of treatment; selecting a part shows what those trials test and links to exactly those studies](screenshots/5-overview-chart.png)
+
 ![Study page: AI summary, drug links, topics with AI and rule-based tags, and study size against the registry](screenshots/1-study-page.png)
 
 ![Eligibility: criteria structured by Claude, merged duplicates, standard units and shared requirement names](screenshots/2-eligibility.png)

@@ -44,6 +44,10 @@ export function ConditionTreePage() {
   return (
     <div>
       <h1>Where small cell lung cancer fits in</h1>
+      <p className="chart-question">
+        <strong>Question:</strong> How big a share of all registered trials is small cell lung cancer, and what sits
+        next to it?
+      </p>
       <p className="lead">
         While building a clinical trial explorer for small cell lung cancer (SCLC), I was curious how it fits into the
         bigger picture. This tree groups the trials on ClinicalTrials.gov by condition, from broad categories down to

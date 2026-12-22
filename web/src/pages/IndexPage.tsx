@@ -223,6 +223,12 @@ export function IndexPage() {
                 </li>
               ))}
             </ul>
+            {(conceptIds.length > 0 || limitKeys.length > 0) && (
+              <p className="small muted filter-note">
+                Eligibility filters only check the {enrichedCount} studies whose eligibility AI has structured; the
+                other {(index.studies.length - enrichedCount).toLocaleString("en-US")} may also qualify.
+              </p>
+            )}
           </fieldset>
         )}
       </form>

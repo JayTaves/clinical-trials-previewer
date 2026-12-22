@@ -18,6 +18,9 @@ export function DrugHistoryChart({ rows }: { rows: IndexRow[] }) {
   return (
     <section className="chart" aria-labelledby={headingId}>
       <h2 id={headingId}>What the trials test, by start year</h2>
+      <p className="chart-question">
+        <strong>Question:</strong> Which kinds of treatment are trials testing, and how has that changed over time?
+      </p>
       <p className="chart-intro">
         How many studies starting each year test each kind of treatment. Each row has its own scale, so read a row's
         shape, not its height against other rows. Select a bar to see those studies.

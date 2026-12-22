@@ -228,6 +228,20 @@ describe("IndexPage", () => {
     expect(screen.getByRole("link", { name: row.title })).toBeInTheDocument();
   });
 
+  it("says eligibility filters only check the studies AI has structured", async () => {
+    renderIndex("?concept=performance_status");
+    const enriched = index.studies.filter((r: { enriched: boolean }) => r.enriched).length;
+    const note = await screen.findByText(/^Eligibility filters only check/);
+    expect(note).toHaveTextContent(`Eligibility filters only check the ${enriched} studies whose eligibility AI has structured`);
+    expect(note).toHaveTextContent(`the other ${(index.studies.length - enriched).toLocaleString("en-US")} may also qualify`);
+  });
+
+  it("shows no coverage note without an eligibility filter", async () => {
+    renderIndex("?q=ecog");
+    await screen.findByText(/^Showing/);
+    expect(screen.queryByText(/^Eligibility filters only check/)).not.toBeInTheDocument();
+  });
+
   it("splits small cell lung cancer studies from other cancers and labels the others", async () => {
     renderIndex("?set=other");
     const other = index.studies.filter((r: { in_universe: boolean }) => !r.in_universe).length;
@@ -352,6 +366,16 @@ describe("OverviewPage", () => {
     expect(screen.getByRole("link", { name: "how" })).toHaveAttribute("href", "/data-processing?section=setting");
     expect(document.title).toMatch(/^Overview · /);
     expect(await axe(container)).toHaveNoViolations();
+  });
+
+  it("states the question each chart answers", async () => {
+    render(<MemoryRouter><OverviewPage /></MemoryRouter>);
+    const who = await screen.findByRole("region", { name: "Who the trials are for" });
+    expect(within(who).getByText(/^Question:/).parentElement).toHaveTextContent(
+      "Question: Which patients do these trials enroll: limited or extensive stage, first treatment or after a relapse?");
+    const what = screen.getByRole("region", { name: "What the trials test, by start year" });
+    expect(within(what).getByText(/^Question:/).parentElement).toHaveTextContent(
+      "Question: Which kinds of treatment are trials testing, and how has that changed over time?");
   });
 });
 

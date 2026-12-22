@@ -84,6 +84,10 @@ export function SettingChart({ rows }: { rows: IndexRow[] }) {
   return (
     <section className="chart" aria-labelledby={headingId}>
       <h2 id={headingId}>Who the trials are for</h2>
+      <p className="chart-question">
+        <strong>Question:</strong> Which patients do these trials enroll: limited or extensive stage, first treatment
+        or after a relapse?
+      </p>
       <p className="chart-intro">
         Small cell lung cancer trials are organized by stage and by line of treatment. Each bar is split in proportion
         to the number of studies. Select a part to see what those trials test.
