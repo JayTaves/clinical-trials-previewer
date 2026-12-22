@@ -66,3 +66,28 @@ def test_review_reads_the_eligibility_version_the_site_shows(tmp_path):
     assert results["eligibility"]["NCT1"]["provenance"]["prompt_version"] == "eligibility_v2_v1"
     assert results["eligibility"]["NCT2"]["provenance"]["prompt_version"] == "eligibility_v3_v1"
     assert "missing eligibility" not in render_review(results, ids=["NCT1", "NCT2"])
+
+
+def test_setting_review_has_counts_failures_disagreements_sample_and_unresolved(tmp_path):
+    import collections
+
+    from pipeline.review import render_setting_review
+
+    ids = [f"NCT{i:02d}" for i in range(30)]
+    for nct in ids[:28]:
+        _write(tmp_path, "setting", nct, output={
+            "applies": "treatment", "applies_evidence": None, "stage": "extensive", "stage_evidence": f"ES quote {nct}",
+            "line": "relapsed", "lines": [], "line_evidence": "after platinum", "fit_issues": []})
+    _write(tmp_path, "setting", ids[28], status="failed", output={})
+    _write(tmp_path, "tagging", ids[0], output={"tags": [{"tag_id": "limited_stage", "evidence_text": "LS"}]})
+    report = render_setting_review(ids, tmp_path, collections.Counter({"xyz-123": 4}))
+    for heading in ("## Counts", "## Failed or missing", "## Disagreements with tags", "## Sample for spot check",
+                    "## Unresolved drug names"):
+        assert heading in report
+    assert "extensive 28" in report and "relapsed 28" in report
+    failed = report.split("## Failed or missing")[1].split("##")[0]
+    assert "NCT28" in failed and "NCT29" in failed
+    assert "NCT00" in report.split("## Disagreements with tags")[1].split("##")[0]
+    sample = report.split("## Sample for spot check")[1].split("##")[0]
+    assert sum(1 for line in sample.splitlines() if line.startswith("| NCT")) == 20 and "ES quote" in sample
+    assert "xyz-123 | 4" in report

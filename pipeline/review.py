@@ -103,12 +103,68 @@ def render_review(results: dict[str, dict[str, dict]], ids: list[str]) -> str:
     return "\n".join(lines)
 
 
+def render_setting_review(ids: list[str], cache_dir: Path, unresolved: collections.Counter, seed: int = 20261221) -> str:
+    """Report on the setting task: counts, what failed, where it disagrees with tagging, a sample to spot-check,
+    and the drug names that resolve nowhere (the gaps in "Other or unclassified drug")."""
+    import random
+
+    from pipeline.tasks.setting import SETTING_TAG_IDS, SettingOut, setting_tags
+
+    shown, missing = {}, []
+    for nct in ids:
+        r = read_result(cache_dir, "setting", nct)
+        if r and r["provenance"]["validation_status"] in ("passed", "flagged"):
+            shown[nct] = SettingOut(**r["output"])
+        else:
+            missing.append(f"{nct} ({r['provenance']['validation_status'] if r else 'no result'})")
+    lines = [f"# Setting review ({len(shown)} of {len(ids)} studies)", "", "## Counts", ""]
+    for field in ("applies", "stage", "line"):
+        c = collections.Counter(getattr(o, field) for o in shown.values())
+        lines.append(f"- {field}: " + " · ".join(f"{k} {v}" for k, v in c.most_common()))
+    lines += ["", "## Failed or missing", "", *(f"- {m}" for m in missing), ""]
+    lines += ["## Disagreements with tags", "", "| Study | Tagging said | Setting says |", "|---|---|---|"]
+    for nct, o in shown.items():
+        t = read_result(cache_dir, "tagging", nct)
+        if not t:
+            continue
+        before = sorted({x["tag_id"] for x in (t.get("output") or {}).get("tags", [])} & set(SETTING_TAG_IDS))
+        after = sorted({tid for tid, _ in setting_tags(o)})
+        if before != after:
+            lines.append(f"| {nct} | {', '.join(before) or '-'} | {', '.join(after) or '-'} |")
+    lines += ["", "## Sample for spot check", "", "| Study | Stage | Stage quote | Line | Line quote |", "|---|---|---|---|---|"]
+    for nct in sorted(random.Random(seed).sample(sorted(shown), min(20, len(shown)))):
+        o = shown[nct]
+        lines.append(f"| {nct} | {o.stage} | {o.stage_evidence or o.applies_evidence or ''} | "
+                     f"{o.line}{' (' + ', '.join(o.lines) + ')' if o.lines else ''} | {o.line_evidence or ''} |")
+    lines += ["", "## Unresolved drug names", "", "| Name | Studies |", "|---|---|",
+              *(f"| {n} | {c} |" for n, c in unresolved.most_common(50)), ""]
+    return "\n".join(lines)
+
+
 def configure(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--ids", type=Path, default=SAMPLE_FILE)
     parser.add_argument("--out", type=Path, default=Path("reports"))
+    parser.add_argument("--setting", action="store_true", help="report on the setting task over the SCLC set")
 
 
 def run(args: argparse.Namespace) -> int:
+    if args.setting:
+        import json
+
+        from pipeline.drug_classes import unresolved_drug_names
+        from pipeline.drugs import load_drug_codes
+        from pipeline.enrich import load_study
+
+        raw = Path("data/raw/ctgov")
+        universe = {r["protocolSection"]["identificationModule"]["nctId"]
+                    for r in json.loads((raw / "universe.json").read_text())["studies"]}
+        ids = [n for n in json.loads((raw / "manifest.json").read_text())["cached_ids"] if n in universe]
+        report = render_setting_review(ids, CACHE_DIR, unresolved_drug_names([load_study(n) for n in ids], load_drug_codes()))
+        args.out.mkdir(parents=True, exist_ok=True)
+        path = args.out / "setting-review.md"
+        path.write_text(report)
+        print(f"wrote {path}")
+        return 0
     ids = read_sample_ids(args.ids)
     report = render_review(load_results(ids), ids)
     args.out.mkdir(parents=True, exist_ok=True)

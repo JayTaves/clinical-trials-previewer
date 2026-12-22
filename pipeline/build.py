@@ -29,12 +29,14 @@ from pipeline.aggregate import (
 )
 from pipeline.models import (
     Aggregates, AiEligibility, AiSummary, AiTag, AiTags, ConceptsFile, ConceptSummary, CriterionV2, DisplayCriterion,
-    Enrichment, IndexLimit,
+    DrugClass, Enrichment, IndexLimit, Setting,
     IndexFile, IndexRow, ProcessedStudy, Provenance, Study, Term, TermsFile, TermSummary, export_schemas,
 )
 from pipeline.llm import read_eligibility, read_result
 from pipeline.normalize import normalize
+from pipeline.drug_classes import drug_classes
 from pipeline.tags import Taxonomy, implied_tags, load_taxonomy
+from pipeline.tasks.setting import SETTING_TAG_IDS, SettingOut, setting_tags
 
 RAW = Path("data/raw/ctgov")
 CACHE = Path("data/llm-cache")
@@ -78,15 +80,29 @@ def load_enrichment(study: Study, taxonomy: Taxonomy, vocab: Vocab, cache: Path 
             status=e["provenance"]["validation_status"], provenance=Provenance(**e["provenance"]),
             cohort_count=len(set(cohort_of.values())),
         )
-    if (t := _cached("tagging", nct, cache)) is not None:
-        def tag(tid: str, evidence: str, source: str = "ai") -> AiTag:
-            return AiTag(id=tid, label=by_id[tid].label, type=by_id[tid].type, evidence_text=evidence, source=source)
+    def tag(tid: str, evidence: str, source: str = "ai") -> AiTag:
+        return AiTag(id=tid, label=by_id[tid].label, type=by_id[tid].type, evidence_text=evidence, source=source)
 
-        tags = [tag(a["tag_id"], a["evidence_text"]) for a in t["output"]["tags"] if a["tag_id"] in by_id]
+    # Stage and line come from the setting task alone: the tagging task's copies of those tags are dropped.
+    st = _cached("setting", nct, cache)
+    setting_out = SettingOut(**st["output"]) if st else None
+    if st is not None:
+        enrichment.setting = Setting(**setting_out.model_dump(exclude={"fit_issues"}),
+                                     status=st["provenance"]["validation_status"], provenance=Provenance(**st["provenance"]))
+    from_setting = [tag(tid, ev) for tid, ev in setting_tags(setting_out) if tid in by_id] if setting_out else []
+    t = _cached("tagging", nct, cache)
+    if t is not None:
+        tags = [tag(a["tag_id"], a["evidence_text"]) for a in t["output"]["tags"]
+                if a["tag_id"] in by_id and (st is None or a["tag_id"] not in SETTING_TAG_IDS)]
+        tags += [x for x in from_setting if x.id not in {y.id for y in tags}]
         have = {x.id for x in tags}
         tags += [tag(tid, drug, "treatment") for tid, drug in implied_tags(study.interventions, taxonomy) if tid not in have]
         enrichment.tags = AiTags(tags=tags, status=t["provenance"]["validation_status"], provenance=Provenance(**t["provenance"]))
-    if enrichment.summary is None and enrichment.eligibility is None and enrichment.tags is None:
+    elif from_setting:
+        enrichment.tags = AiTags(tags=from_setting, status=st["provenance"]["validation_status"],
+                                 provenance=Provenance(**st["provenance"]))
+    if enrichment.summary is None and enrichment.eligibility is None and enrichment.tags is None \
+            and enrichment.setting is None:
         return None
     return enrichment
 
@@ -104,10 +120,23 @@ def index_limits(criteria: list[DisplayCriterion]) -> list[IndexLimit]:
     return [IndexLimit(concept_id=cid, operator=op, value=v, unit=u) for cid, op, v, u in sorted(seen, key=repr)]
 
 
+def _lines(setting: Setting | None) -> list[str]:
+    if setting is None or setting.line in ("not_stated", "not_applicable"):
+        return []
+    return list(setting.lines) if setting.line == "more_than_one" else [setting.line]
+
+
 def index_row(study: Study, enrichment: Enrichment | None, bucket: str | None, terms: list[str] | None = None,
-              in_universe: bool = True) -> IndexRow:
+              in_universe: bool = True, drug_classes: list[DrugClass] | None = None) -> IndexRow:
+    setting = enrichment.setting if enrichment else None
+    start = study.dates.start.value if study.dates.start else None
     return IndexRow(
         in_universe=in_universe,
+        stage=setting.stage if setting else "not_stated",
+        line=setting.line if setting else "not_stated",
+        lines=_lines(setting),
+        drug_classes=drug_classes or ["none"],
+        start_year=int(start[:4]) if start else None,
         nct_id=study.nct_id,
         title=study.brief_title,
         summary=enrichment.summary.text if enrichment and enrichment.summary else None,
@@ -128,7 +157,7 @@ def index_row(study: Study, enrichment: Enrichment | None, bucket: str | None, t
         tags=[t.id for t in enrichment.tags.tags] if enrichment and enrichment.tags else [],
         concepts=sorted({i for c in enrichment.eligibility.criteria for i in c.concept_ids})
         if enrichment and enrichment.eligibility else [],
-        enriched=enrichment is not None,
+        enriched=enrichment is not None and (enrichment.summary is not None or enrichment.eligibility is not None),
         phases=[p for p in study.phase.phases if p != "NA"],
         limits=index_limits(enrichment.eligibility.criteria) if enrichment and enrichment.eligibility else [],
     )
@@ -175,13 +204,16 @@ def run_build(raw: Path = RAW, cache: Path = CACHE, out: Path = OUT, web: Path |
         bucket = bucket_for(s.enrollment.count, buckets)
         terms = _with_evidence(corpus.terms[s.nct_id], e)
         skey = lead_sponsor_key(s)
+        classes = drug_classes(s, vocab.drugs, taxonomy)
         processed = ProcessedStudy(
+            drug_classes=classes,
             study=s, enrichment=e, terms=terms, related=related(s, corpus),
             enrollment_bucket=bucket, sponsor_study_count=sponsors[skey] if skey else 0,
             in_universe=s.nct_id in universe_ids,
         )
         (out / "studies" / f"{s.nct_id}.json").write_text(processed.model_dump_json(indent=1) + "\n")
-        rows.append(index_row(s, e, bucket, [t.key for t in terms], in_universe=s.nct_id in universe_ids))
+        rows.append(index_row(s, e, bucket, [t.key for t in terms], in_universe=s.nct_id in universe_ids,
+                              drug_classes=classes))
         for t in terms:
             summaries.setdefault(t.key, TermSummary(key=t.key, label=t.label, kind=KIND_OF_KEY[t.key.split(":")[0]],
                                                      study_count=len(corpus.sharing[t.key])))
@@ -193,7 +225,7 @@ def run_build(raw: Path = RAW, cache: Path = CACHE, out: Path = OUT, web: Path |
     hist = histograms(light)
     aggregates = Aggregates(
         generated_at=now, data_timestamp=manifest.get("dataTimestamp"), cached_count=len(studies),
-        enriched_count=sum(1 for e in enrichments.values() if e), enrollment_buckets=buckets, **hist,
+        enriched_count=sum(1 for r in rows if r.enriched), enrollment_buckets=buckets, **hist,
     )
     (out / "aggregates.json").write_text(aggregates.model_dump_json(indent=1) + "\n")
     (out / "taxonomy.json").write_text(json.dumps(taxonomy.model_dump(), indent=1) + "\n")

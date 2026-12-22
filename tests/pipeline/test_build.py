@@ -98,3 +98,76 @@ def test_run_build_writes_files_that_agree_with_each_other(tmp_path):
     for t in terms.terms:  # counts match the index, and a key's kind follows the key
         assert t.study_count == sum(t.key in r.terms for r in index.studies), t.key
         assert t.kind == {"mesh": "condition", "tag": "tag", "kw": "keyword", "drug": "drug"}[t.key.split(":")[0]], t.key
+
+
+FULL_TAX = None
+
+
+def _full_tax():
+    from pipeline.tags import load_taxonomy
+
+    global FULL_TAX
+    FULL_TAX = FULL_TAX or load_taxonomy()
+    return FULL_TAX
+
+
+def _write(cache, task, output, nct="NCT1"):
+    d = cache / task
+    d.mkdir(parents=True, exist_ok=True)
+    (d / f"{nct}.json").write_text(json.dumps({"provenance": PROV, "output": output}))
+
+
+SETTING = {"applies": "treatment", "applies_evidence": None, "stage": "limited", "stage_evidence": "limited-stage",
+           "line": "relapsed", "lines": [], "line_evidence": "after platinum", "fit_issues": []}
+
+
+def test_setting_replaces_tagging_setting_tags(tmp_path):
+    _write(tmp_path, "tagging", {"tags": [{"tag_id": "extensive_stage", "evidence_text": "extensive"},
+                                          {"tag_id": "sclc_focused", "evidence_text": "small cell"}],
+                                 "proposals": [], "fit_issues": []})
+    _write(tmp_path, "setting", SETTING)
+    e = load_enrichment(_study(), _full_tax(), VOCAB, tmp_path)
+    tags = {t.id: t.evidence_text for t in e.tags.tags}
+    assert tags == {"sclc_focused": "small cell", "limited_stage": "limited-stage", "relapsed_refractory": "after platinum"}
+    assert e.setting.stage == "limited" and e.setting.line_evidence == "after platinum"
+
+
+def test_setting_only_study_is_not_enriched(tmp_path):
+    from pipeline.build import index_row
+
+    _write(tmp_path, "setting", {**SETTING, "stage": "extensive", "stage_evidence": "extensive"})
+    e = load_enrichment(_study(), _full_tax(), VOCAB, tmp_path)
+    assert [t.id for t in e.tags.tags] == ["extensive_stage", "relapsed_refractory"]
+    row = index_row(_study(), e, None)
+    assert (row.stage, row.line, row.lines, row.enriched) == ("extensive", "relapsed", ["relapsed"], False)
+
+
+def test_more_than_one_line_lists_its_lines(tmp_path):
+    from pipeline.build import index_row
+
+    _write(tmp_path, "setting", {**SETTING, "line": "more_than_one", "lines": ["first_line", "relapsed"]})
+    row = index_row(_study(), load_enrichment(_study(), _full_tax(), VOCAB, tmp_path), None)
+    assert (row.line, row.lines) == ("more_than_one", ["first_line", "relapsed"])
+
+
+def test_no_setting_result_is_not_stated():
+    from pipeline.build import index_row
+
+    row = index_row(_study(), None, None)
+    assert (row.stage, row.line, row.lines) == ("not_stated", "not_stated", [])
+
+
+def test_failed_setting_result_is_not_shown(tmp_path):
+    d = tmp_path / "setting"
+    d.mkdir()
+    (d / "NCT1.json").write_text(json.dumps({"provenance": {**PROV, "validation_status": "failed"}, "output": SETTING}))
+    assert load_enrichment(_study(), _full_tax(), VOCAB, tmp_path) is None
+
+
+def test_start_year_and_drug_classes_on_row():
+    from pipeline.build import index_row
+
+    study = _study()
+    row = index_row(study, None, None, drug_classes=["platinum", "other_chemo"])
+    assert row.start_year == int(study.dates.start.value[:4]) and row.drug_classes == ["platinum", "other_chemo"]
+    assert index_row(study, None, None).drug_classes == ["none"]

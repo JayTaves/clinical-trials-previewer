@@ -380,6 +380,8 @@ class ProcessedStudy(Model):
     enrollment_bucket: str | None = derived("Size bucket relative to all SCLC studies.")
     sponsor_study_count: int = derived("Cached studies with the same lead sponsor, this one included.", default=0)
     in_universe: bool = derived("In the small cell lung cancer set that the overview counts cover.", default=True)
+    drug_classes: list[DrugClass] = derived("Kinds of treatment the study tests, from drug codes and registry terms.",
+                                            default_factory=lambda: ["none"])
 
 
 class IndexLimit(Model):
@@ -414,8 +416,15 @@ class IndexRow(Model):
                                 default_factory=list)
     limits: list[IndexLimit] = derived("Numeric limits stated as requirements to join, from AI-extracted criteria.",
                                        default_factory=list)
-    enriched: bool
+    enriched: bool = Field(description="Has an AI summary or AI-structured eligibility.")
     in_universe: bool = derived("In the small cell lung cancer set that the overview counts cover.", default=True)
+    stage: Stage = Field("not_stated", description="SCLC stage the study enrolls (AI, quoted on the study page).")
+    line: Line = Field("not_stated", description="Line of treatment (AI, quoted on the study page).")
+    lines: list[SingleLine] = derived("The single lines a study covers: [line], or several for more_than_one.",
+                                      default_factory=list)
+    drug_classes: list[DrugClass] = derived("Kinds of treatment the study tests, from drug codes and registry terms.",
+                                            default_factory=lambda: ["none"])
+    start_year: int | None = derived("Year the study started or is expected to start.", default=None)
 
 
 class IndexFile(Model):
