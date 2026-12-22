@@ -96,7 +96,7 @@ def test_enrollment_buckets_cover_all_counts():
 
 
 def test_aggregates_counts_match_universe():
-    universe = json.loads(Path("data/raw/ctgov/universe.json").read_text())["studies"]
+    universe = json.loads((Path(__file__).resolve().parents[2] / "data/raw/ctgov/universe.json").read_text())["studies"]
     light = light_universe(universe)
     agg = histograms(light)
     assert sum(cell["count"] for cell in agg["phase_status"]) == len(universe) == agg["universe_count"]

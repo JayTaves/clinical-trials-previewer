@@ -36,11 +36,9 @@ def from_v2(c: CriterionV2) -> DisplayCriterion:
 def link_all(criteria: list[DisplayCriterion], concepts: ConceptList, variants: dict[str, list[str]],
              drugs: dict[str, DrugCodes]) -> list[DisplayCriterion]:
     linked, _ = link_exact([c.concept for c in criteria] + [d for c in criteria for d in c.drugs], concepts, variants, drugs)
-    for c in criteria:
-        ids = list(linked[c.concept].ids) if c.concept in linked else []
-        for d in c.drugs:  # a named drug adds its class
-            ids += [i for i in (linked[d].ids if d in linked else []) if i not in ids]
-        c.concept_ids = ids
+    ids = lambda text: linked[text].ids if text in linked else []  # noqa: E731
+    for c in criteria:  # a named drug adds its class
+        c.concept_ids = list(dict.fromkeys([*ids(c.concept), *(i for d in c.drugs for i in ids(d))]))
     return criteria
 
 

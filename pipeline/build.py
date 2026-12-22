@@ -4,7 +4,10 @@ Outputs (in ``data/processed/``, copied to ``web/public/data/``):
   index.json          one row per cached study, for the list, filters and search
   aggregates.json     counts over all SCLC studies, for the overview chart
   studies/{NCT}.json  one full record per cached study, with enrichment and related links
-  schema/*.json       JSON Schemas of the above
+  taxonomy.json       the tag list
+  concepts.json       the eligibility concept list, with how many studies link to each
+  terms.json          every topic and drug key, with its label and study count
+  schema/             the JSON Schema of all of these, for the web app's types (not copied to the site)
 """
 
 from __future__ import annotations
@@ -19,6 +22,7 @@ from pathlib import Path
 from pipeline.concepts import ConceptList
 from pipeline.criteria import split_criteria
 from pipeline.display import Vocab, from_v2, link_all, merge_duplicates
+from pipeline.drugs import norm
 from pipeline.fetch import cached_ids
 from pipeline.aggregate import (
     Corpus, bucket_for, enrollment_buckets, histograms, label_aliases, lead_sponsor_key, light_universe, related,
@@ -38,6 +42,8 @@ OUT = Path("data/processed")
 WEB = Path("web/public/data")
 # Only results that passed or were flagged for review are shown; failed and refused ones are not.
 SHOWN = {"passed", "flagged"}
+# A key's kind across studies: a keyword or tag that matches a MeSH term joins it as a condition.
+KIND_OF_KEY = {"mesh": "condition", "tag": "tag", "kw": "keyword", "drug": "drug"}
 
 
 def _cached(task: str, nct: str, cache: Path) -> dict | None:
@@ -73,16 +79,13 @@ def load_enrichment(study: Study, taxonomy: Taxonomy, vocab: Vocab, cache: Path 
             cohort_count=len(set(cohort_of.values())),
         )
     if (t := _cached("tagging", nct, cache)) is not None:
-        enrichment.tags = AiTags(
-            tags=[AiTag(id=a["tag_id"], label=by_id[a["tag_id"]].label, type=by_id[a["tag_id"]].type,
-                        evidence_text=a["evidence_text"]) for a in t["output"]["tags"] if a["tag_id"] in by_id],
-            status=t["provenance"]["validation_status"], provenance=Provenance(**t["provenance"]),
-        )
-    if enrichment.tags is not None:
-        have = {t.id for t in enrichment.tags.tags}
-        enrichment.tags.tags += [AiTag(id=tid, label=by_id[tid].label, type=by_id[tid].type, evidence_text=drug,
-                                       source="treatment")
-                                 for tid, drug in implied_tags(study.interventions, taxonomy) if tid not in have]
+        def tag(tid: str, evidence: str, source: str = "ai") -> AiTag:
+            return AiTag(id=tid, label=by_id[tid].label, type=by_id[tid].type, evidence_text=evidence, source=source)
+
+        tags = [tag(a["tag_id"], a["evidence_text"]) for a in t["output"]["tags"] if a["tag_id"] in by_id]
+        have = {x.id for x in tags}
+        tags += [tag(tid, drug, "treatment") for tid, drug in implied_tags(study.interventions, taxonomy) if tid not in have]
+        enrichment.tags = AiTags(tags=tags, status=t["provenance"]["validation_status"], provenance=Provenance(**t["provenance"]))
     if enrichment.summary is None and enrichment.eligibility is None and enrichment.tags is None:
         return None
     return enrichment
@@ -95,7 +98,7 @@ def concept_summaries(concepts: ConceptList, used: dict[str, set[str]]) -> list[
 
 
 def index_limits(criteria: list[DisplayCriterion]) -> list[IndexLimit]:
-    """Distinct numeric requirements to join, one per linked concept."""
+    """Distinct numeric requirements to join: one per concept, operator, value and unit."""
     seen = {(cid, c.operator, c.value, c.unit) for c in criteria
             if c.effect == "required" and c.operator and c.value is not None for cid in c.concept_ids}
     return [IndexLimit(concept_id=cid, operator=op, value=v, unit=u) for cid, op, v, u in sorted(seen, key=repr)]
@@ -135,9 +138,9 @@ def _with_evidence(terms: list[Term], enrichment: Enrichment | None) -> list[Ter
     """Tag rows carry the quote their AI tag rests on; tags implied by a listed treatment say so instead."""
     tags = enrichment.tags.tags if enrichment and enrichment.tags else []
     by_key = {f"tag:{t.id}": t for t in tags}
-    by_label = {t.label.lower(): t for t in tags}
+    by_label = {norm(t.label): t for t in tags}  # a tag that joined a MeSH term's row, as label_aliases matched it
     for t in terms:
-        if "tag" in t.sources and (tag := by_key.get(t.key) or by_label.get(t.label.lower())):
+        if "tag" in t.sources and (tag := by_key.get(t.key) or by_label.get(norm(t.label))):
             t.evidence = tag.evidence_text
             if tag.source == "treatment":
                 t.sources = ["treatment" if s == "tag" else s for s in t.sources]
@@ -180,7 +183,8 @@ def run_build(raw: Path = RAW, cache: Path = CACHE, out: Path = OUT, web: Path |
         (out / "studies" / f"{s.nct_id}.json").write_text(processed.model_dump_json(indent=1) + "\n")
         rows.append(index_row(s, e, bucket, [t.key for t in terms], in_universe=s.nct_id in universe_ids))
         for t in terms:
-            summaries.setdefault(t.key, TermSummary(key=t.key, label=t.label, kind=t.kind, study_count=len(corpus.sharing[t.key])))
+            summaries.setdefault(t.key, TermSummary(key=t.key, label=t.label, kind=KIND_OF_KEY[t.key.split(":")[0]],
+                                                     study_count=len(corpus.sharing[t.key])))
 
     index = IndexFile(generated_at=now, data_timestamp=manifest.get("dataTimestamp"),
                       taxonomy_version=taxonomy.version, studies=rows)

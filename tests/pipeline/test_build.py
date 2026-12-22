@@ -1,4 +1,5 @@
 import json
+from pathlib import Path
 
 from pipeline.build import _with_evidence, load_enrichment
 from pipeline.display import Vocab
@@ -58,3 +59,42 @@ def test_index_row_carries_whether_the_study_is_in_the_universe():
 
     assert index_row(_study(), None, None).in_universe is True
     assert index_row(_study(), None, None, in_universe=False).in_universe is False
+
+
+def test_run_build_writes_files_that_agree_with_each_other(tmp_path):
+    from pipeline.build import run_build
+    from pipeline.models import Aggregates, ConceptsFile, IndexFile, ProcessedStudy, TermsFile
+
+    fixtures = Path(__file__).resolve().parents[1] / "fixtures" / "raw"
+    raw = tmp_path / "raw"
+    (raw / "studies").mkdir(parents=True)
+    records = [json.loads(f.read_text()) for f in sorted(fixtures.glob("*.json"))]
+    # The first study names, as a keyword, a MeSH term only a later study has: the key's kind must not depend on order.
+    mesh = lambda r: {m["term"] for m in r["derivedSection"]["conditionBrowseModule"].get("meshes", [])}  # noqa: E731
+    later = next(t for r in records[1:] for t in sorted(mesh(r) - mesh(records[0])) if t != "Small Cell Lung Carcinoma")
+    records[0]["protocolSection"].setdefault("conditionsModule", {}).setdefault("keywords", []).append(later)
+    for r in records:
+        (raw / "studies" / f"{r['protocolSection']['identificationModule']['nctId']}.json").write_text(json.dumps(r))
+    ids = [r["protocolSection"]["identificationModule"]["nctId"] for r in records]
+    (raw / "manifest.json").write_text(json.dumps({"cached_ids": ids, "dataTimestamp": "2026-12-18"}))
+    (raw / "universe.json").write_text(json.dumps({"studies": records}))
+    cache = tmp_path / "cache"
+    (cache / "summary").mkdir(parents=True)
+    failed = {**PROV, "validation_status": "failed"}
+    (cache / "summary" / f"{ids[0]}.json").write_text(json.dumps({"provenance": PROV, "output": {"summary": "Shown."}}))
+    (cache / "summary" / f"{ids[1]}.json").write_text(json.dumps({"provenance": failed, "output": {"summary": "Hidden."}}))
+
+    stats = run_build(raw=raw, cache=cache, out=tmp_path / "out", web=None)
+    out = tmp_path / "out"
+    index = IndexFile.model_validate_json((out / "index.json").read_text())
+    terms = TermsFile.model_validate_json((out / "terms.json").read_text())
+    Aggregates.model_validate_json((out / "aggregates.json").read_text())
+    ConceptsFile.model_validate_json((out / "concepts.json").read_text())
+    assert stats == {"studies": len(ids), "enriched": 1, "universe": len(ids)}
+    rows = {r.nct_id: r for r in index.studies}
+    assert rows[ids[0]].summary == "Shown." and rows[ids[1]].summary is None  # failed results aren't shown
+    study = ProcessedStudy.model_validate_json((out / "studies" / f"{ids[0]}.json").read_text())
+    assert study.enrichment.summary.status == "flagged"  # no judge result
+    for t in terms.terms:  # counts match the index, and a key's kind follows the key
+        assert t.study_count == sum(t.key in r.terms for r in index.studies), t.key
+        assert t.kind == {"mesh": "condition", "tag": "tag", "kw": "keyword", "drug": "drug"}[t.key.split(":")[0]], t.key
