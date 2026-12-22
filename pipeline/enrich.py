@@ -14,13 +14,13 @@ from pipeline.llm import DEFAULT_MODEL, LlmRunner, TaskResult, Usage, cost, pric
 from pipeline.models import Study
 from pipeline.normalize import normalize
 from pipeline.tags import Taxonomy, load_taxonomy
-from pipeline.tasks import eligibility, summary, tagging
+from pipeline.tasks import eligibility, setting, summary, tagging
 
 SAMPLE_FILE = Path("pipeline/config/enrich_sample.txt")
 STUDIES_DIR = Path("data/raw/ctgov/studies")
 CACHE_DIR = Path("data/llm-cache")
 # Output tokens per call, thinking included, measured on the cost test (eligibility includes its line-only repairs).
-EXPECTED_OUTPUT = {"summary": 130, "judge": 210, "eligibility": 3950, "tagging": 680}
+EXPECTED_OUTPUT = {"summary": 130, "judge": 210, "eligibility": 3950, "tagging": 680, "setting": 150}  # setting: estimated, not yet measured
 
 
 # Tagging and the judge give nearly the same answers on Sonnet 5.6 (24 of 27 tags agreed on the cost test) at half the
@@ -60,6 +60,7 @@ def input_chars(study: Study, taxonomy: Taxonomy) -> dict[str, int]:
         + len(eligibility.eligibility_input(study, lines)),
         "tagging": len((prompts / f"{tagging.TAGGING_VERSION}.md").read_text())
         + len(tagging.taxonomy_prompt(taxonomy)) + len(tagging.tagging_input(study)),
+        "setting": len((prompts / f"{setting.SETTING_VERSION}.md").read_text()) + len(setting.setting_input(study)),
     }
 
 
@@ -83,7 +84,8 @@ def run_enrich(ids: list[str], runner: LlmRunner, max_cost: float = 10.0, worker
     def jobs_for(s):
         return [lambda s=s: list(summary.run_summary(runner, s)),
                 lambda s=s: [eligibility.run_eligibility(runner, s)],
-                lambda s=s: [tagging.run_tagging(runner, s, taxonomy)]]
+                lambda s=s: [tagging.run_tagging(runner, s, taxonomy)],
+                lambda s=s: [setting.run_setting(runner, s)]]
 
     results: list[TaskResult] = []
     spent = 0.0

@@ -22,11 +22,12 @@ def test_first_study_finishes_before_the_rest_start_so_their_prompts_hit_the_cac
     monkeypatch.setattr(enrich.summary, "run_summary", fake("summary"))
     monkeypatch.setattr(enrich.eligibility, "run_eligibility", fake("eligibility_v3"))
     monkeypatch.setattr(enrich.tagging, "run_tagging", fake("tagging"))
+    monkeypatch.setattr(enrich.setting, "run_setting", fake("setting"))
     enrich.run_enrich(["A", "B", "C"], runner=None, workers=4)
     last_a_end = max(i for i, e in enumerate(events) if e[0] == "end" and e[1] == "A")
     first_other_start = min(i for i, e in enumerate(events) if e[0] == "start" and e[1] != "A")
     assert last_a_end < first_other_start
-    assert {e[2] for e in events} == {"summary", "eligibility_v3", "tagging"}
+    assert {e[2] for e in events} == {"summary", "eligibility_v3", "tagging", "setting"}
 
 
 def test_spending_is_totalled_and_the_cap_stops_new_work(monkeypatch):
@@ -49,8 +50,9 @@ def test_spending_is_totalled_and_the_cap_stops_new_work(monkeypatch):
     monkeypatch.setattr(enrich.summary, "run_summary", paid("summary"))
     monkeypatch.setattr(enrich.eligibility, "run_eligibility", paid("eligibility_v3"))
     monkeypatch.setattr(enrich.tagging, "run_tagging", paid("tagging"))
+    monkeypatch.setattr(enrich.setting, "run_setting", paid("setting"))
     results = enrich.run_enrich(["A", "B"], runner=None, max_cost=2.5, workers=1)
-    assert len(results) == 3  # A's three calls cost $3, over the cap, so B never starts
+    assert len(results) == 4  # A's four calls cost $4, over the cap, so B never starts
     assert {c[0] for c in calls} == {"A"}
 
 
@@ -72,3 +74,13 @@ def test_a_job_that_raises_stops_new_work_and_keeps_what_was_done(monkeypatch, c
         enrich.run_enrich(["A", "B", "C", "D"], runner=None, workers=1)
     assert calls == ["A"]  # the first study's failure stops the queued studies from running and billing
     assert "API down" in capsys.readouterr().err
+
+
+def test_input_chars_include_the_setting_task():
+    import json
+    from pathlib import Path
+    from pipeline.normalize import normalize
+    from pipeline.tags import load_taxonomy
+    raw = Path(__file__).resolve().parents[1] / "fixtures" / "raw" / "NCT06590857.json"
+    chars = enrich.input_chars(normalize(json.loads(raw.read_text())), load_taxonomy())
+    assert chars["setting"] > 0 and "setting" in enrich.EXPECTED_OUTPUT

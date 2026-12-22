@@ -159,6 +159,10 @@ class Study(Model):
 
 DrugClass = Literal["platinum", "other_chemo", "checkpoint", "dll3", "other_targeted", "radiation", "other_drug", "none"]
 
+Stage = Literal["limited", "extensive", "both", "not_stated", "not_applicable"]
+Line = Literal["first_line", "maintenance", "relapsed", "more_than_one", "not_stated", "not_applicable"]
+SingleLine = Literal["first_line", "maintenance", "relapsed"]
+
 ValidationStatus = Literal["passed", "flagged", "failed", "refused"]
 
 
@@ -317,10 +321,24 @@ class AiTags(Model):
     provenance: Provenance
 
 
+class Setting(Model):
+    """Who a study is for: stage and line of treatment, each with the quote it rests on (AI, checked by code)."""
+    applies: Literal["treatment", "not_applicable"]
+    applies_evidence: str | None = None
+    stage: Stage
+    stage_evidence: str | None = None
+    line: Line
+    lines: list[SingleLine] = Field(default_factory=list, description="The lines, when line is more_than_one.")
+    line_evidence: str | None = None
+    status: ValidationStatus
+    provenance: Provenance
+
+
 class Enrichment(Model):
     summary: AiSummary | None = None
     eligibility: AiEligibility | None = None
     tags: AiTags | None = None
+    setting: Setting | None = None
 
 
 TermKind = Literal["condition", "tag", "keyword", "drug"]
