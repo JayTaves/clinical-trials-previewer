@@ -54,7 +54,7 @@ describe("PhaseTrack", () => {
 });
 
 describe("StatusTimeline", () => {
-  const today = new Date(Date.UTC(2026, 11, 21));
+  const today = new Date(2026, 11, 21);
   const study = (dates: Record<string, { value: string; type: "ACTUAL" | "ESTIMATED"; precision: "day" | "month" } | null>) => {
     const s = rawFixture("NCT07760649");
     return { ...s, status: { ...s.status, overall: "RECRUITING" }, dates: { ...s.dates, start: null, primary_completion: null, completion: null, ...dates } };
@@ -83,6 +83,16 @@ describe("StatusTimeline", () => {
     const marker = container.querySelector(".timeline-today")!;
     expect(marker.textContent).toBe("Today");
     expect(marker.getAttribute("aria-label")).toMatch(/^Today, .*2026/);
+  });
+
+  it("places Today by the local date, so a US evening isn't already tomorrow", () => {
+    vi.stubEnv("TZ", "America/Los_Angeles");
+    const evening = new Date("2026-12-22T04:00:00Z"); // 8 pm on Dec 21 in California
+    const s = study({ completion: { value: "2026-12-22", type: "ESTIMATED", precision: "day" } });
+    const { container } = render(<StatusTimeline study={s} today={evening} />);
+    expect(items(container)).toEqual(["Today", "Study completion"]);
+    expect(container.querySelector(".timeline-today")!.getAttribute("aria-label")).toMatch(/21/);
+    vi.unstubAllEnvs();
   });
 
   it("shows no Today marker without dates", () => {
@@ -371,7 +381,7 @@ describe("AiLabel", () => {
 });
 
 describe("StudySidebar", () => {
-  const today = new Date("2026-12-21");
+  const today = new Date(2026, 11, 21);
   it("links the sponsor to its studies", () => {
     const p = processed("NCT04155034");
     render(<MemoryRouter><StudySidebar processed={p} buckets={[]} today={today} /></MemoryRouter>);

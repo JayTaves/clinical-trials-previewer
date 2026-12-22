@@ -1,7 +1,7 @@
 import { useId, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import type { ConceptSummary, DisplayCriterion } from "../../data/types";
-import { humanize, plural } from "../../lib/format";
+import { capitalize, plural } from "../../lib/format";
 import { units } from "./group";
 
 export type ConceptMap = Map<string, ConceptSummary>;
@@ -10,13 +10,11 @@ const OPS: Record<string, string> = { ">=": "≥", "<=": "≤", ">": ">", "<": "
 const BEFORE: Record<string, string> = { history: "history of", clinically_significant: "clinically significant" };
 const AFTER: Record<string, string> = { requiring_treatment: "requiring treatment" };
 
-const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
-
 /** The concept with its qualifiers: "Untreated brain metastases", "History of X requiring treatment". */
 export function requirement(c: DisplayCriterion): string {
   const before = c.qualifiers.filter((q) => !(q in AFTER)).map((q) => BEFORE[q] ?? q.replaceAll("_", " "));
   const after = c.qualifiers.filter((q) => q in AFTER).map((q) => AFTER[q]);
-  return capital([...before, c.concept, ...after].join(" "));
+  return capitalize([...before, c.concept, ...after].join(" "));
 }
 
 export function limit(c: DisplayCriterion): string | null {
@@ -24,9 +22,10 @@ export function limit(c: DisplayCriterion): string | null {
   return `${OPS[c.operator] ?? c.operator} ${c.value ?? ""}${c.unit ? ` ${c.unit}` : ""}`.trim();
 }
 
+/** Who a rule is for, in lowercase: "some participants", "women of childbearing potential"; null when it's everyone. */
 function forWhom(c: DisplayCriterion): string | null {
   if (c.applies_to === "all") return null;
-  return c.applies_to === "other" ? "Some participants" : capital(humanize(c.applies_to).toLowerCase());
+  return c.applies_to === "other" ? "some participants" : c.applies_to.replaceAll("_", " ").toLowerCase();
 }
 
 /** Cohort names, only when the row applies to some cohorts but not all of them. */
@@ -121,7 +120,7 @@ export function CriteriaTable({ criteria, wording, cohortCount, concepts, showEf
               <What c={first} concepts={concepts} wording={wording} />
             )}
             {first.time_window && <Meta>{first.time_window}</Meta>}
-            {who && <Meta>for {who.charAt(0).toLowerCase() + who.slice(1)}</Meta>}
+            {who && <Meta>for {who}</Meta>}
             {cohort && <Meta>{cohort}</Meta>}
           </li>
         );

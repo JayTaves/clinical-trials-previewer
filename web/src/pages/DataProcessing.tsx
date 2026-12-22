@@ -3,7 +3,7 @@ import { useSearchParams } from "react-router-dom";
 import { DERIVED_FIELDS } from "../data/derivedFields";
 import { loadAggregates, loadTaxonomy } from "../data/load";
 import type { Aggregates, Taxonomy } from "../data/types";
-import { formatTimestamp } from "../lib/format";
+import { capitalize, formatTimestamp } from "../lib/format";
 
 export function DataProcessing() {
   const [aggregates, setAggregates] = useState<Aggregates | null>(null);
@@ -128,7 +128,7 @@ export function DataProcessing() {
           <h2>Tag list (version {taxonomy.version})</h2>
           {types.map((type) => (
             <section key={type}>
-              <h3>{type.charAt(0).toUpperCase() + type.slice(1)}</h3>
+              <h3>{capitalize(type)}</h3>
               <dl className="kv taxonomy">
                 {taxonomy.tags
                   .filter((t) => t.type === type && t.status === "active")
