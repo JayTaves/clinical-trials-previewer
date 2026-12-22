@@ -278,13 +278,31 @@ describe("Eligibility", () => {
     expect(titles).toContain("“ECOG 0-1” / “KPS >= 70”");
   });
 
-  it("shows registry wording on request", async () => {
+  it("one toggle shows the registry wording in every section, logistics included", async () => {
     const p = processed("NCT06211036");
-    const ai = { ...p.enrichment!.eligibility!, criteria: [crit({ source_text: "Known untreated brain metastases" })] };
-    renderE(<Eligibility study={p.study} ai={ai} />);
-    expect(screen.queryByText("Known untreated brain metastases")).not.toBeInTheDocument();
-    await userEvent.click(screen.getAllByRole("button", { name: "Show registry wording" })[0]);
-    expect(screen.getByText("Known untreated brain metastases")).toBeInTheDocument();
+    const ai = { ...p.enrichment!.eligibility!, criteria: [
+      crit({ source_text: "Known untreated brain metastases" }),
+      crit({ lines: [1], effect: "required", section: "inclusion", type: "condition", concept: "SCLC", source_text: "Histologic SCLC" }),
+      crit({ lines: [2], effect: "required", section: "inclusion", type: "consent", concept: "consent", source_text: "Signed consent" }),
+    ] };
+    renderE(<Eligibility study={p.study} ai={ai} />); // one-row groups start open
+    const quotes = ["Known untreated brain metastases", "Histologic SCLC", "Signed consent"];
+    for (const q of quotes) expect(screen.queryByText(q)).not.toBeInTheDocument();
+    const toggle = screen.getByRole("button", { name: "Show registry wording" });
+    await userEvent.click(toggle);
+    expect(toggle).toHaveAttribute("aria-pressed", "true");
+    for (const q of quotes) expect(screen.getByText(q)).toBeInTheDocument();
+  });
+
+  it("says so, with no Expand all, when no criteria are left to show", () => {
+    const p = processed("NCT06211036");
+    const study = { ...p.study, eligibility: { ...p.study.eligibility, minimum_age: { raw: "18 Years", years: 18 } } };
+    for (const criteria of [[], [crit({ type: "age", operator: ">=", value: 18 })]]) {
+      const { unmount } = renderE(<Eligibility study={study} ai={{ ...p.enrichment!.eligibility!, criteria }} />);
+      expect(screen.getByText("No other criteria are listed.")).toBeInTheDocument();
+      expect(screen.queryByRole("button", { name: "Expand all" })).not.toBeInTheDocument();
+      unmount();
+    }
   });
 
   it("names cohorts only on rows that apply to some of them", async () => {

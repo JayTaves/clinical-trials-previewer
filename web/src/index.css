@@ -277,7 +277,7 @@ table.topics td.evidence { color: var(--muted); }
 .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin: 0.75rem 0 0.25rem; }
 .link-button { border: 0; background: none; padding: 0; color: var(--accent); cursor: pointer; font-size: 0.9rem; text-decoration: underline; }
 .link-button[aria-pressed="true"] { font-weight: 600; }
-.toolbar .link-button { margin-left: auto; }
+.toolbar > .link-button:first-of-type { margin-left: auto; }
 details.crit-group { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); margin: 0.35rem 0; }
 details.crit-group > summary { padding: 0.4rem 0.75rem; color: var(--text); font-weight: 600; font-size: 0.9rem; }
 details.crit-group[open] > summary { border-bottom: 1px solid var(--line); }

@@ -36,11 +36,10 @@ function Group({ id, label, children, open, onToggle, count }: {
   );
 }
 
-
 export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligibility | null | undefined; concepts?: ConceptMap }) {
   const text = study.eligibility.criteria_text;
   const grouped = useMemo(() => (ai ? groupCriteria(ai.criteria, study) : null), [ai, study]);
-  const [wording, setWording] = useState<Set<string>>(new Set());
+  const [wording, setWording] = useState(false);
   const [open, setOpen] = useState<Set<string>>(() => (grouped ? initiallyOpen(grouped) : new Set()));
   const headline = (
     <dl className="kv">
@@ -72,7 +71,22 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
     ...SECTIONS.flatMap((s) => grouped[s.effect].map((g) => `${s.effect}-${g.key}`)),
     ...(grouped.logistics.length ? ["logistics"] : []),
   ];
-  const allOpen = ids.length > 0 && ids.every((id) => open.has(id));
+  const original = text && (
+    <details>
+      <summary>Original criteria text from the registry</summary>
+      <div className="criteria-text">{text}</div>
+    </details>
+  );
+  if (!ids.length) {
+    return (
+      <div className="eligibility">
+        {headline}
+        <p className="muted">No other criteria are listed.</p>
+        {original}
+      </div>
+    );
+  }
+  const allOpen = ids.every((id) => open.has(id));
   const toggle = (id: string, isOpen: boolean) =>
     setOpen((prev) => {
       if (prev.has(id) === isOpen) return prev;
@@ -98,6 +112,9 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
           </p>
           {ai.cohort_count > 1 && <p>This study's criteria are listed per cohort; rules shared by every cohort are shown once.</p>}
         </HelpTip>
+        <button type="button" className="link-button" aria-pressed={wording} onClick={() => setWording((w) => !w)}>
+          Show registry wording
+        </button>
         <button type="button" className="link-button" onClick={() => setOpen(allOpen ? new Set() : new Set(ids))}>
           {allOpen ? "Collapse all" : "Expand all"}
         </button>
@@ -111,25 +128,14 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
       {SECTIONS.map((s) => {
         const groups = grouped[s.effect];
         if (!groups.length) return null;
-        const showWording = wording.has(s.effect);
         return (
           <section key={s.effect} aria-label={s.title}>
-            <div className="heading-row">
-              <h3>{s.title}</h3>
-              <button
-                type="button"
-                className="link-button small"
-                aria-pressed={showWording}
-                onClick={() => setWording((w) => (w.has(s.effect) ? new Set([...w].filter((x) => x !== s.effect)) : new Set([...w, s.effect])))}
-              >
-                Show registry wording
-              </button>
-            </div>
+            <h3>{s.title}</h3>
             {groups.map((g) => {
               const id = `${s.effect}-${g.key}`;
               return (
                 <Group key={id} id={id} label={g.label} count={rowCount(g.criteria)} open={open.has(id)} onToggle={toggle}>
-                  <CriteriaList criteria={g.criteria} wording={showWording} cohortCount={ai.cohort_count} concepts={concepts} />
+                  <CriteriaList criteria={g.criteria} wording={wording} cohortCount={ai.cohort_count} concepts={concepts} />
                 </Group>
               );
             })}
@@ -144,15 +150,10 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
           open={open.has("logistics")}
           onToggle={toggle}
         >
-          <CriteriaList criteria={grouped.logistics} wording={wording.size > 0} cohortCount={ai.cohort_count} concepts={concepts} showEffect />
+          <CriteriaList criteria={grouped.logistics} wording={wording} cohortCount={ai.cohort_count} concepts={concepts} showEffect />
         </Group>
       )}
-      {text && (
-        <details>
-          <summary>Original criteria text from the registry</summary>
-          <div className="criteria-text">{text}</div>
-        </details>
-      )}
+      {original}
     </div>
   );
 }
