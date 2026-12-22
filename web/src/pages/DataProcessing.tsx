@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useSearchParams } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { DERIVED_FIELDS } from "../data/derivedFields";
 import { loadAggregates, loadTaxonomy } from "../data/load";
 import type { Aggregates, Taxonomy } from "../data/types";
@@ -105,6 +105,25 @@ export function DataProcessing() {
         each study page the summary's help tip gives the model, the date it was written and its faithfulness score,
         and a switch shows the registry's own summary instead. The summary can still be wrong: the official record is
         the source of truth.
+      </p>
+
+      <h2 id="setting">Stage, line of treatment and drug class</h2>
+      <p>
+        The <Link to="/overview">Overview</Link> charts and the study list's stage and line filters come from one AI
+        step run on every small cell lung cancer study. Claude reads the title, conditions, keywords, summary and
+        eligibility criteria and says which stage the trial enrols (limited, extensive, either, or not stated) and
+        which line of treatment (first-line, maintenance, relapsed, more than one, or not stated). Every label
+        carries a quote from the record, and code checks that the quote is really there. Studies that don't treat
+        or follow treatment of the cancer, such as screening or tissue-only studies, are counted as "Not a treatment
+        study". When the record doesn't say, the label is "not stated" rather than a guess. Who can enrol decides the
+        line: a trial that enrols untreated people and later moves them to maintenance counts as first-line.
+      </p>
+      <p>
+        Drug classes are not AI: each listed drug is matched to the WHO drug classification (ATC codes) and the
+        registry's own drug terms, then grouped into platinum chemotherapy, other chemotherapy, checkpoint
+        inhibitors, DLL3-targeted drugs, other targeted drugs or antibodies, radiation, and other drugs. A study
+        that tests several kinds counts in each. Combination names such as "cisplatin/etoposide" are split into
+        their drugs first.
       </p>
 
       <h2>Known gaps in the source data</h2>

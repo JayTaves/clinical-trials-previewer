@@ -21,9 +21,12 @@ You read one clinical trial record from ClinicalTrials.gov and say who the trial
 
 - "Metastatic", "stage IV", "advanced" or "extensive" SCLC → `extensive`. "Locally advanced", or stage I–III treated with chemoradiation or surgery → `limited`.
 - "Any stage", or separate limited and extensive cohorts → `both`.
+- "Locally advanced or metastatic" → `both` (locally advanced is limited stage; metastatic is extensive).
 - A relapsed or recurrent trial that names no stage → stage `not_stated` (most are extensive in practice, but the record doesn't say).
 - A basket trial ("advanced solid tumours including SCLC") → stage `extensive` only if the record says advanced or metastatic, else `not_stated`.
 - "Previously treated", "after at least one prior regimen", "progressed on platinum" → `relapsed`. "Untreated", "treatment-naive", "first-line", "newly diagnosed" → `first_line`. Consolidation after chemoradiation, or continuing after first treatment controlled the cancer → `maintenance`.
+- Who can enrol decides the line, not what happens later in the trial. A trial that enrols untreated people for induction and then continues into a maintenance phase → `first_line`. `maintenance` only when enrolment requires that first treatment has already controlled the cancer (e.g. "no progression after 4 cycles of platinum-etoposide").
+- "Failed, refractory to or intolerant of standard therapy", including "or for which no standard therapy exists" or "or ineligible for it" → `relapsed`: prior treatment is the main way in. Only "ineligible for" or "refused" standard therapy, with no failure route → `not_stated`.
 - `more_than_one`: the record has separate cohorts for different lines, or eligibility is open to any line (e.g. "untreated or previously treated").
 - When unsure, `not_stated`. A wrong label is worse than a missing one.
 

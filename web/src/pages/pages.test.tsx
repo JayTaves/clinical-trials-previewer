@@ -348,6 +348,7 @@ describe("OverviewPage", () => {
     expect(screen.getByRole("heading", { level: 2, name: "Who the trials are for" })).toBeInTheDocument();
     expect(screen.getByRole("heading", { level: 2, name: "What the trials test, by start year" })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /Browse all studies/ })).toHaveAttribute("href", "/");
+    expect(screen.getByRole("link", { name: "how" })).toHaveAttribute("href", "/data-processing?section=setting");
     expect(document.title).toMatch(/^Overview · /);
     expect(await axe(container)).toHaveNoViolations();
   });
@@ -367,6 +368,14 @@ describe("DataProcessing", () => {
     );
     expect(await screen.findByRole("heading", { name: "How AI summaries are made" })).toBeInTheDocument();
     expect(scroll).toHaveBeenCalledTimes(1);
+    vi.unstubAllGlobals();
+  });
+  it("explains stage, line and drug class, and the Overview page links to it", async () => {
+    vi.stubGlobal("fetch", vi.fn(async () => new Response("{}", { status: 404 })));
+    render(<MemoryRouter initialEntries={["/data-processing?section=setting"]}><DataProcessing /></MemoryRouter>);
+    expect(await screen.findByRole("heading", { name: "Stage, line of treatment and drug class" })).toHaveAttribute("id", "setting");
+    expect(screen.getByText(/quote from the record/)).toBeInTheDocument();
+    expect(screen.getByText(/WHO drug classification/)).toBeInTheDocument();
     vi.unstubAllGlobals();
   });
 });

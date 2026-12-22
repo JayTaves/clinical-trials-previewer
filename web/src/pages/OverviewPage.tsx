@@ -29,7 +29,7 @@ export function OverviewPage() {
       <p className="lead">
         These charts count all {sclc.toLocaleString("en-US")} small cell lung cancer studies on this site, the whole
         set ClinicalTrials.gov lists. Stage and line of treatment are read from each record by AI, with a quote as
-        evidence (<Link to="/data-processing#setting">how</Link>); drug classes come from standard drug codes. Every
+        evidence (<Link to="/data-processing?section=setting">how</Link>); drug classes come from standard drug codes. Every
         number links to the studies it counts. <Link to="/">Browse all studies →</Link>
       </p>
       <SettingChart rows={rows} />
