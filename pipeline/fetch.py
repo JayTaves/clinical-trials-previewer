@@ -24,7 +24,6 @@ UNIVERSE_FIELDS = [
     "EnrollmentType",
     "StartDate",
     "PrimaryCompletionDate",
-    "LeadSponsorName",
     "ConditionMeshTerm",
     "InterventionMeshTerm",
     "InterventionType",

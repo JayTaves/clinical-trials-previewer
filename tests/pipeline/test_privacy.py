@@ -65,3 +65,49 @@ def test_strip_contacts_redacts_emails_in_free_text():
     text = json.dumps(cleaned)
     assert "@" not in text
     assert "Requests to [email removed] within 6 months." == cleaned["protocolSection"]["ipdSharingStatementModule"]["description"]
+
+
+def test_a_sponsor_investigator_is_named_by_their_institution():
+    raw = {"protocolSection": {"sponsorCollaboratorsModule": {
+        "leadSponsor": {"name": "Jane Doe, MD", "class": "OTHER"},
+        "responsibleParty": {"type": "SPONSOR_INVESTIGATOR", "investigatorFullName": "Jane Doe",
+                             "investigatorAffiliation": "Example University"}}}}
+    module = strip_contacts(raw)["protocolSection"]["sponsorCollaboratorsModule"]
+    assert module["leadSponsor"]["name"] == "Example University"
+    assert "Jane Doe" not in json.dumps(module)
+
+
+def test_a_sponsor_investigator_with_no_affiliation_is_not_named():
+    raw = {"protocolSection": {"sponsorCollaboratorsModule": {
+        "leadSponsor": {"name": "Jane Doe"}, "responsibleParty": {"type": "SPONSOR_INVESTIGATOR"}}}}
+    assert strip_contacts(raw)["protocolSection"]["sponsorCollaboratorsModule"]["leadSponsor"]["name"] == "Sponsor-investigator"
+
+
+def test_names_of_stripped_people_are_removed_from_free_text_too():
+    raw = {"protocolSection": {
+        "contactsLocationsModule": {"overallOfficials": [{"name": "Ann Smith, MD", "role": "PRINCIPAL_INVESTIGATOR"}]},
+        "sponsorCollaboratorsModule": {"leadSponsor": {"name": "Jane Doe"},
+                                       "responsibleParty": {"type": "SPONSOR_INVESTIGATOR", "investigatorAffiliation": "U"}},
+        "ipdSharingStatementModule": {"description": "Requests may be directed to: Jane Doe, PhD. Dr. Ann Smith leads it."}}}
+    text = strip_contacts(raw)["protocolSection"]["ipdSharingStatementModule"]["description"]
+    assert "Jane Doe" not in text and "Ann Smith" not in text and "[name removed]" in text
+
+
+def _sponsor_investigator(lead, affiliation):
+    return {"protocolSection": {
+        "sponsorCollaboratorsModule": {"leadSponsor": {"name": lead},
+                                       "responsibleParty": {"type": "SPONSOR_INVESTIGATOR", "investigatorAffiliation": affiliation}},
+        "descriptionModule": {"briefSummary": f"Run at {affiliation} by {lead}."}}}
+
+
+def test_stripping_twice_changes_nothing_more():
+    once = strip_contacts(_sponsor_investigator("Meng Rui", "Union Hospital, Tongji Medical College"))
+    assert once["protocolSection"]["sponsorCollaboratorsModule"]["leadSponsor"]["name"] == "Union Hospital, Tongji Medical College"
+    assert strip_contacts(once) == once
+
+
+def test_an_affiliation_that_is_the_person_is_not_used():
+    once = strip_contacts(_sponsor_investigator("Antonio Calles Blanco", "Blanco, Dr Antonio Calles MD"))
+    assert "Calles" not in json.dumps(once)
+    assert once["protocolSection"]["sponsorCollaboratorsModule"]["leadSponsor"]["name"] == "Sponsor-investigator"
+    assert strip_contacts(once) == once
