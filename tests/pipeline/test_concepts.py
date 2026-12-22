@@ -33,3 +33,24 @@ def test_key_ignores_case_and_punctuation():
     assert key("anticoagulants") == key("anticoagulant")
     table = matcher(load_concepts(), load_variants())
     assert table.get(key("CNS metastases")) == ["brain_metastases"]
+
+
+def test_no_name_points_to_two_concepts_and_every_label_reaches_its_own_concept():
+    from collections import defaultdict
+    from pipeline.concepts import key, load_concepts, matcher, load_variants
+    concepts = load_concepts()
+    owners = defaultdict(set)
+    for c in concepts.concepts:
+        if c.status != "deprecated":
+            for name in [c.id.replace("_", " "), c.label, *c.synonyms]:
+                owners[key(name)].add(c.id)
+    assert {k: ids for k, ids in owners.items() if len(ids) > 1} == {}
+    table = matcher(concepts, load_variants())
+    assert [c.id for c in concepts.concepts if c.status != "deprecated" and table[key(c.label)] != [c.id]] == []
+
+
+def test_every_seen_variant_can_apply():
+    from pipeline.concepts import key, load_concepts, load_variants, matcher
+    variants = load_variants()
+    table = matcher(load_concepts(), variants)
+    assert {t: ids for t, ids in variants.items() if table[key(t)] != ids} == {}
