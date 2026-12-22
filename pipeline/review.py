@@ -10,6 +10,7 @@ from datetime import date
 from pathlib import Path
 
 from pipeline.enrich import CACHE_DIR, SAMPLE_FILE, read_sample_ids
+from pipeline.llm import read_eligibility, read_result
 
 TASKS = ("summary", "judge", "eligibility", "tagging")
 STATUSES = ("passed", "flagged", "failed", "refused")
@@ -19,15 +20,12 @@ ESTIMATE_PER_STUDY = 0.132  # measured on the cost test: Opus summary + eligibil
 def load_results(ids: list[str], cache_dir: Path = CACHE_DIR) -> dict[str, dict[str, dict]]:
     """{task: {nct: cached record}} for every cached result of the given studies."""
     out: dict[str, dict[str, dict]] = {t: {} for t in TASKS}
-    for task in TASKS:
-        for nct in ids:
-            path = cache_dir / task / f"{nct}.json"
-            if path.exists():
-                out[task][nct] = json.loads(path.read_text())
-    for nct in ids:  # eligibility v3 (what enrich runs now) replaces v1 where a study has it
-        path = cache_dir / "eligibility_v3" / f"{nct}.json"
-        if path.exists():
-            out["eligibility"][nct] = json.loads(path.read_text())
+    for nct in ids:
+        for task in TASKS:
+            found = read_eligibility(cache_dir, nct) if task == "eligibility" else read_result(cache_dir, task, nct)
+            record = found[1] if task == "eligibility" and found else found
+            if record:
+                out[task][nct] = record
     return out
 
 

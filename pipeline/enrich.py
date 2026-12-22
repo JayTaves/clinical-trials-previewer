@@ -14,7 +14,7 @@ from pipeline.llm import DEFAULT_MODEL, PRICES, LlmRunner, TaskResult
 from pipeline.models import Study
 from pipeline.normalize import normalize
 from pipeline.tags import load_taxonomy
-from pipeline.tasks import eligibility, eligibility_v3, summary, tagging
+from pipeline.tasks import eligibility, summary, tagging
 
 SAMPLE_FILE = Path("pipeline/config/enrich_sample.txt")
 STUDIES_DIR = Path("data/raw/ctgov/studies")
@@ -56,7 +56,7 @@ def input_chars(study: Study) -> dict[str, int]:
     return {
         "summary": len((prompts / f"{summary.SUMMARY_VERSION}.md").read_text()) + len(record),
         "judge": len((prompts / f"{summary.JUDGE_VERSION}.md").read_text()) + len(record) + 200,
-        "eligibility": len((prompts / f"{eligibility_v3.ELIGIBILITY_V3_VERSION}.md").read_text())
+        "eligibility": len((prompts / f"{eligibility.ELIGIBILITY_VERSION}.md").read_text())
         + len(eligibility.eligibility_input(study, lines)),
         "tagging": len((prompts / f"{tagging.TAGGING_VERSION}.md").read_text())
         + len(tagging.taxonomy_prompt(taxonomy)) + len(tagging.tagging_input(study)),
@@ -82,7 +82,7 @@ def run_enrich(ids: list[str], runner: LlmRunner, max_cost: float = 10.0, worker
     taxonomy = load_taxonomy()
     def jobs_for(s):
         return [lambda s=s: list(summary.run_summary(runner, s)),
-                lambda s=s: [eligibility_v3.run_eligibility_v3(runner, s)],
+                lambda s=s: [eligibility.run_eligibility(runner, s)],
                 lambda s=s: [tagging.run_tagging(runner, s, taxonomy)]]
 
     results: list[TaskResult] = []

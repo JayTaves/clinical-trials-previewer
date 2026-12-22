@@ -20,7 +20,7 @@ def test_first_study_finishes_before_the_rest_start_so_their_prompts_hit_the_cac
     monkeypatch.setattr(enrich, "load_study", lambda nct: nct)
     monkeypatch.setattr(enrich, "load_taxonomy", lambda: None)
     monkeypatch.setattr(enrich.summary, "run_summary", fake("summary"))
-    monkeypatch.setattr(enrich.eligibility_v3, "run_eligibility_v3", fake("eligibility_v3"))
+    monkeypatch.setattr(enrich.eligibility, "run_eligibility", fake("eligibility_v3"))
     monkeypatch.setattr(enrich.tagging, "run_tagging", fake("tagging"))
     enrich.run_enrich(["A", "B", "C"], runner=None, workers=4)
     last_a_end = max(i for i, e in enumerate(events) if e[0] == "end" and e[1] == "A")
@@ -47,7 +47,7 @@ def test_spending_is_totalled_and_the_cap_stops_new_work(monkeypatch):
     monkeypatch.setattr(enrich, "load_study", lambda nct: nct)
     monkeypatch.setattr(enrich, "load_taxonomy", lambda: None)
     monkeypatch.setattr(enrich.summary, "run_summary", paid("summary"))
-    monkeypatch.setattr(enrich.eligibility_v3, "run_eligibility_v3", paid("eligibility_v3"))
+    monkeypatch.setattr(enrich.eligibility, "run_eligibility", paid("eligibility_v3"))
     monkeypatch.setattr(enrich.tagging, "run_tagging", paid("tagging"))
     results = enrich.run_enrich(["A", "B"], runner=None, max_cost=2.5, workers=1)
     assert len(results) == 3  # A's three calls cost $3, over the cap, so B never starts
@@ -66,7 +66,7 @@ def test_a_job_that_raises_stops_new_work_and_keeps_what_was_done(monkeypatch, c
     monkeypatch.setattr(enrich, "load_study", lambda nct: nct)
     monkeypatch.setattr(enrich, "load_taxonomy", lambda: None)
     monkeypatch.setattr(enrich.summary, "run_summary", boom)
-    monkeypatch.setattr(enrich.eligibility_v3, "run_eligibility_v3", lambda r, s: None)
+    monkeypatch.setattr(enrich.eligibility, "run_eligibility", lambda r, s: None)
     monkeypatch.setattr(enrich.tagging, "run_tagging", lambda r, s, t: None)
     with pytest.raises(RuntimeError):
         enrich.run_enrich(["A", "B", "C", "D"], runner=None, workers=1)

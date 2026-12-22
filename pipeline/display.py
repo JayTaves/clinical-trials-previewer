@@ -1,9 +1,7 @@
-"""Turn either extraction version into the criteria the site shows, linked to the concept list.
+"""Turn extracted criteria into the ones the site shows, linked to the concept list and merged where repeated.
 
-v1 said "no" three ways and inconsistently; the mapping below reads its exclusion section as "excluded", and an
-inclusion criterion as "excluded" only when it is negated or requires absence. v2 states the effect directly.
-Linking here is the free part of the link step (labels, synonyms, seen variants, drug ATC classes): unmatched
-concepts keep no ids until the model-backed link call runs with the paid re-extraction.
+Linking here is free matching only (labels, synonyms, seen variants, drug ATC classes); a concept that matches none
+keeps no ids. ``pipeline.link`` also has a model-backed step for those, not yet run.
 """
 
 from __future__ import annotations
@@ -13,17 +11,7 @@ import re
 from pipeline.concepts import ConceptList
 from pipeline.drugs import DrugCodes
 from pipeline.link import link_exact
-from pipeline.models import Criterion, CriterionV2, DisplayCriterion
-
-
-def from_v1(c: Criterion) -> DisplayCriterion:
-    excluded = c.section == "exclusion" or c.negated or c.operator == "absent"
-    numeric = c.operator if c.operator not in (None, "present", "absent") else None
-    return DisplayCriterion(
-        lines=[c.line], section=c.section, effect="excluded" if excluded else "required", type=c.type, concept=c.concept,
-        operator=numeric, value=c.value if numeric else None, unit=c.unit if numeric else None,
-        time_window=c.time_window, source_text=c.source_text,
-    )
+from pipeline.models import CriterionV2, DisplayCriterion
 
 
 def from_v2(c: CriterionV2) -> DisplayCriterion:

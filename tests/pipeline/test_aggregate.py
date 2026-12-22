@@ -9,7 +9,7 @@ from pipeline.aggregate import (
 )
 from pipeline.build import index_row
 from pipeline.drugs import DrugCodes, drug_key
-from pipeline.models import Criterion, Enrollment, PhaseInfo, StatusInfo
+from pipeline.models import DisplayCriterion
 from pipeline.normalize import normalize
 
 FIXTURES = Path(__file__).resolve().parents[1] / "fixtures" / "raw"
@@ -74,9 +74,11 @@ def test_related_by_sponsor_and_term_excludes_self_and_caps():
 
 
 def test_criteria_similarity_only_for_enriched():
-    a = [Criterion(line=0, section="inclusion", type="performance_status", concept="ECOG", source_text="x"),
-         Criterion(line=1, section="exclusion", type="comorbidity", concept="Brain metastases", source_text="y")]
-    b = [Criterion(line=0, section="inclusion", type="performance_status", concept="ecog", source_text="x")]
+    def crit(line, section, type, concept):
+        return DisplayCriterion(lines=[line], section=section, effect="required", type=type, concept=concept, source_text="x")
+
+    a = [crit(0, "inclusion", "performance_status", "ECOG"), crit(1, "exclusion", "comorbidity", "Brain metastases")]
+    b = [crit(0, "inclusion", "performance_status", "ecog")]
     assert eligibility_similarity(a, b) == pytest.approx(0.5)
     me, other = _study("ME"), _study("O1")
     links = related(me, [me, other], tags={}, criteria={"ME": a, "O1": b}, top_n=10)

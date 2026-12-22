@@ -6,7 +6,7 @@ import collections
 import re
 
 from pipeline.drugs import DrugCodes, drug_key, norm
-from pipeline.models import Criterion, EnrollmentBucket, Related, Study, Term
+from pipeline.models import DisplayCriterion, EnrollmentBucket, Related, Study, Term
 from pipeline.normalize import STATUS_GROUPS, STATUS_ORDER, phase_info
 
 # Every study in the dataset has this condition, so it links nothing.
@@ -125,19 +125,18 @@ def _sponsor_key(name: str | None) -> str:
     return sponsor_key(name) or ""
 
 
-def _criteria_set(criteria: list) -> set[tuple[str, str]]:
+def _criteria_set(criteria: list[DisplayCriterion]) -> set[tuple[str, str]]:
     """Concept-list ids where a criterion is linked (so spellings don't matter), else its type and concept text."""
     out: set[tuple[str, str]] = set()
     for c in criteria:
-        ids = getattr(c, "concept_ids", None)
-        if ids:
-            out |= {("concept", i) for i in ids}
+        if c.concept_ids:
+            out |= {("concept", i) for i in c.concept_ids}
         elif c.type != "other":
             out.add((c.type, re.sub(r"\s+", " ", c.concept.strip().lower())))
     return out
 
 
-def eligibility_similarity(a: list, b: list) -> float:
+def eligibility_similarity(a: list[DisplayCriterion], b: list[DisplayCriterion]) -> float:
     """Jaccard similarity of the studies' linked concepts (see _criteria_set)."""
     sa, sb = _criteria_set(a), _criteria_set(b)
     return len(sa & sb) / len(sa | sb) if sa | sb else 0.0
@@ -155,7 +154,7 @@ def related(
     me: Study,
     studies: list[Study],
     tags: dict[str, list[str]],
-    criteria: dict[str, list[Criterion]],
+    criteria: dict[str, list[DisplayCriterion]],
     top_n: int = 10,
     tag_labels: dict[str, str] | None = None,
     drugs: dict[str, DrugCodes] | None = None,

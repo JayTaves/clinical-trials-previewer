@@ -8,6 +8,7 @@ from typing import Literal
 
 from pydantic import Field, create_model
 
+from pipeline.criteria import squash
 from pipeline.llm import LlmRunner, TaskResult
 from pipeline.models import FitIssue, Model, Study
 from pipeline.tags import TagType, Taxonomy, load_taxonomy
@@ -56,19 +57,15 @@ def taxonomy_prompt(taxonomy: Taxonomy) -> str:
     return f"Allowed tags (taxonomy version {taxonomy.version}):\n" + "\n".join(rows)
 
 
-def _squash(text: str) -> str:
-    return re.sub(r"\s+", " ", text).strip()
-
-
 def check_tagging(out: Model, taxonomy: Taxonomy, input_text: str) -> list[str]:
     errors = []
-    haystack = _squash(input_text)
+    haystack = squash(input_text)
     seen: set[str] = set()
     for t in out.tags:
         if t.tag_id in seen:
             errors.append(f"tag '{t.tag_id}' is assigned more than once")
         seen.add(t.tag_id)
-        quote = _squash(t.evidence_text)
+        quote = squash(t.evidence_text)
         if not quote or quote not in haystack:
             errors.append(f"evidence for '{t.tag_id}' is not an exact quote from the record: '{t.evidence_text}'")
     if len(out.tags) > MAX_TAGS:
@@ -83,7 +80,7 @@ def check_tagging(out: Model, taxonomy: Taxonomy, input_text: str) -> list[str]:
         existing = names.get(re.sub(r"[^a-z0-9]", "", p.label.lower()))
         if existing:
             errors.append(f"proposal '{p.label}' duplicates existing tag '{existing}'; assign that tag instead")
-        quote = _squash(p.evidence_text)
+        quote = squash(p.evidence_text)
         if not quote or quote not in haystack:
             errors.append(f"evidence for proposal '{p.label}' is not an exact quote from the record: '{p.evidence_text}'")
     return errors

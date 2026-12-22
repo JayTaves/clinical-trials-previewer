@@ -67,6 +67,11 @@ def clean_text(s: str) -> str:
     return "\n".join(re.sub(r"[ \t]+", " ", line).strip() for line in s.split("\n"))
 
 
+def squash(s: str) -> str:
+    """clean_text on one line: for comparing a model's quote with the record's text."""
+    return re.sub(r"\s+", " ", clean_text(s)).strip()
+
+
 def split_criteria(text: str | None) -> list[CriterionLine]:
     if not text or not text.strip():
         return []

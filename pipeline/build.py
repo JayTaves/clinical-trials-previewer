@@ -18,17 +18,18 @@ from pathlib import Path
 
 from pipeline.concepts import ConceptList, load_concepts, load_variants
 from pipeline.criteria import split_criteria
-from pipeline.display import merge_duplicates, from_v1, from_v2, link_all
+from pipeline.display import from_v2, link_all, merge_duplicates
 from pipeline.drugs import load_drug_codes
 from pipeline.aggregate import (
     bucket_for, enrollment_buckets, histograms, label_aliases, light_universe, related, sponsor_key, study_terms,
     term_study_counts,
 )
 from pipeline.models import (
-    Aggregates, AiEligibility, AiSummary, AiTag, AiTags, ConceptsFile, ConceptSummary, Criterion, CriterionV2, DisplayCriterion,
+    Aggregates, AiEligibility, AiSummary, AiTag, AiTags, ConceptsFile, ConceptSummary, CriterionV2, DisplayCriterion,
     Enrichment, IndexLimit,
     IndexFile, IndexRow, ProcessedStudy, Provenance, Study, Term, TermsFile, TermSummary, export_schemas,
 )
+from pipeline.llm import read_eligibility, read_result
 from pipeline.normalize import normalize
 from pipeline.tags import Taxonomy, implied_tags, load_taxonomy
 
@@ -41,11 +42,8 @@ SHOWN = {"passed", "flagged"}
 
 
 def _cached(task: str, nct: str, cache: Path) -> dict | None:
-    path = cache / task / f"{nct}.json"
-    if not path.exists():
-        return None
-    record = json.loads(path.read_text())
-    return record if record["provenance"]["validation_status"] in SHOWN else None
+    record = read_result(cache, task, nct)
+    return record if record and record["provenance"]["validation_status"] in SHOWN else None
 
 
 _VOCAB: tuple | None = None
@@ -71,18 +69,15 @@ def load_enrichment(nct: str, taxonomy: Taxonomy, cache: Path = CACHE, study: St
         )
     split = split_criteria(study.eligibility.criteria_text) if study else []
     text_of = {l.index: l.text for l in split}
-    v3 = _cached("eligibility_v3", nct, cache) if study else None  # v3 names lines, so it needs the study's text
-    v2 = v3 or _cached("eligibility_v2", nct, cache)
-    if (e := v2 or _cached("eligibility", nct, cache)) is not None:
-        if v3:
-            shown = [from_v2(CriterionV2(**c, source_text=text_of.get(c["line"], ""))) for c in e["output"]["criteria"]]
-        elif v2:
-            shown = [from_v2(CriterionV2(**c)) for c in e["output"]["criteria"]]
+    if (found := read_eligibility(cache, nct, SHOWN)) is not None:
+        task, e = found
+        if task == "eligibility_v3":  # v3 names its line: fill in that line's text, and drop lines that no longer exist
+            shown = [from_v2(CriterionV2(**c, source_text=text_of[c["line"]]))
+                     for c in e["output"]["criteria"] if c["line"] in text_of]
         else:
-            shown = [from_v1(Criterion(**c)) for c in e["output"]["criteria"]]
+            shown = [from_v2(CriterionV2(**c)) for c in e["output"]["criteria"]]
         cohort_of = {l.index: l.cohort for l in split if l.cohort}
         enrichment.eligibility = AiEligibility(
-            version="v2" if v2 else "v1",
             criteria=merge_duplicates(link_all(shown, *_vocab()), cohort_of),
             unsectioned_lines=[l.index for l in split if l.section == "unsectioned"],
             status=e["provenance"]["validation_status"], provenance=Provenance(**e["provenance"]),

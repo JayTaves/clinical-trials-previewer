@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 
 from pipeline.normalize import normalize
-from pipeline.tasks.summary import JudgeOut, SummaryOut, check_summary, combined_status, judge_flags, run_summary, study_input, summary_flags
+from pipeline.tasks.summary import JudgeOut, SummaryOut, check_summary, judge_flags, run_summary, study_input, summary_flags
 from tests.pipeline.fakes import FakeAnthropic, response
 from pipeline.llm import LlmRunner
 
@@ -71,14 +71,6 @@ def test_low_judge_score_flags():
     assert judge_flags(good.model_copy(update={"faithful": 3}))
     assert judge_flags(good.model_copy(update={"overclaims": True}))
     assert judge_flags(good.model_copy(update={"covers_design": False}))
-
-
-def test_combined_status():
-    assert combined_status("passed", "passed") == "passed"
-    assert combined_status("passed", "flagged") == "flagged"
-    assert combined_status("flagged", "passed") == "flagged"
-    assert combined_status("passed", "failed") == "flagged"  # judge broke: review it
-    assert combined_status("failed", None) == "failed"
 
 
 def test_study_input_contains_key_fields():

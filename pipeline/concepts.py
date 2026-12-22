@@ -71,7 +71,3 @@ def matcher(concepts: ConceptList, variants: dict[str, list[str]]) -> dict[str, 
     for text, ids in variants.items():
         table.setdefault(key(text), ids)
     return table
-
-
-def link_exact(text: str, table: dict[str, list[str]]) -> list[str] | None:
-    return table.get(key(text))

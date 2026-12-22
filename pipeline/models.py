@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
-from typing import Any, Literal
+from typing import Any, Literal, get_args
 
 from pydantic import BaseModel, ConfigDict, Field
 
@@ -177,33 +177,8 @@ class Provenance(Model):
     validation_status: ValidationStatus
 
 
-# --- structured eligibility -------------------------------------------------
-
-CriterionType = Literal[
-    "age", "sex", "condition", "disease_stage", "lab_threshold", "organ_function", "performance_status",
-    "prior_therapy", "washout", "concurrent_medication", "comorbidity", "pregnancy", "consent",
-    "screening_instrument", "other",
-]
-Operator = Literal[">=", "<=", ">", "<", "=", "present", "absent"]
-NUMERIC_OPERATORS = {">=", "<=", ">", "<", "="}
-
-
-class Criterion(Model):
-    line: int = Field(description="Number of the line this comes from.")
-    section: Literal["inclusion", "exclusion"]
-    type: CriterionType
-    concept: str
-    operator: Operator | None = None
-    value: float | None = None
-    unit: str | None = None
-    time_window: str | None = None
-    negated: bool = False
-    source_text: str = Field(description="Exact words from the line, copied character for character.")
-
-
-# --- structured eligibility, v2 ---------------------------------------------------
-# v1 said "no" three ways (section, negated, operator "absent") and let concepts join two things with "or".
-# v2: one positive concept per criterion, one effect field, qualifiers and time windows as structure, and
+# --- structured eligibility ----------------------------------------------------------
+# One positive concept per criterion, one effect field, qualifiers and time windows as structure, and
 # non-criteria lines listed apart from real fit problems. Concept ids are added afterwards by the link step.
 
 CriterionTypeV2 = Literal[
@@ -212,6 +187,7 @@ CriterionTypeV2 = Literal[
     "pregnancy", "consent", "required_test", "screening_instrument", "administrative", "other",
 ]
 Comparison = Literal[">=", "<=", ">", "<", "="]
+NUMERIC_OPERATORS = frozenset(get_args(Comparison))
 Qualifier = Literal[
     "active", "history", "untreated", "treated", "stable", "symptomatic", "asymptomatic", "uncontrolled",
     "clinically_significant", "requiring_treatment", "known", "suspected", "severe", "chronic", "recurrent",
@@ -303,7 +279,6 @@ class DisplayCriterion(Model):
 
 
 class AiEligibility(Model):
-    version: Literal["v1", "v2"] = Field(description="Extraction schema version that produced these criteria.")
     criteria: list[DisplayCriterion]
     unsectioned_lines: list[int] = derived(
         "Criteria lines with no inclusion/exclusion header in the registry; the AI assigned their section."

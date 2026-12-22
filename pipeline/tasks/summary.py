@@ -101,15 +101,6 @@ def judge_flags(out: JudgeOut) -> list[str]:
     return flags
 
 
-def combined_status(summary: ValidationStatus, judge: ValidationStatus | None) -> ValidationStatus:
-    """A summary is only 'passed' if the judge also passed it; a judge problem means review."""
-    if summary in ("failed", "refused"):
-        return summary
-    if judge is None or judge == "passed":
-        return summary
-    return "flagged"
-
-
 def study_input(study: Study) -> str:
     def join(items: list[str]) -> str:
         return "; ".join(items) if items else "(none listed)"

@@ -80,6 +80,25 @@ class TaskResult:
     output_chars: list[int] = field(default_factory=list)  # size of each attempt's raw JSON answer
 
 
+# Eligibility results, newest format first. Older formats are only read: enrich writes the first.
+ELIGIBILITY_TASKS = ("eligibility_v3", "eligibility_v2")
+
+
+def read_result(cache: Path, task: str, nct: str) -> dict | None:
+    """A cached result as saved, or None."""
+    path = cache / task / f"{nct}.json"
+    return json.loads(path.read_text()) if path.exists() else None
+
+
+def read_eligibility(cache: Path, nct: str, statuses: set[str] | None = None) -> tuple[str, dict] | None:
+    """(task, record) for the newest eligibility result, optionally only one whose status is in ``statuses``."""
+    for task in ELIGIBILITY_TASKS:
+        record = read_result(cache, task, nct)
+        if record and (statuses is None or record["provenance"]["validation_status"] in statuses):
+            return task, record
+    return None
+
+
 def input_hash(system: str, user: str, prompt_version: str, model: str, schema: type[BaseModel]) -> str:
     payload = json.dumps(
         {"system": system, "user": user, "prompt_version": prompt_version, "model": model,

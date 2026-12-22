@@ -26,7 +26,7 @@ def test_review_counts_and_cost(tmp_path):
         _write(tmp_path, "summary", nct, output={"summary": "Is it safe?", "fit_issues": []})
         _write(tmp_path, "judge", nct, output={"faithful": 5, "overclaims": False, "covers_population": True,
                                                "covers_intervention": True, "covers_design": True, "notes": ""})
-    _write(tmp_path, "eligibility", "NCT1", status="flagged", flags=["1 fit issue(s) reported"], repairs=1,
+    _write(tmp_path, "eligibility_v3", "NCT1", status="flagged", flags=["1 fit issue(s) reported"], repairs=1,
            output={"criteria": [], "fit_issues": [{"item": "Note: other criteria apply", "issue": "no_good_fit", "note": "Not a criterion."}]})
     _write(tmp_path, "tagging", "NCT1", status="failed", cost=0.03,
            output={"tags": [], "proposals": [{"label": "Radioligand", "type": "treatment", "parent_id": None, "evidence_text": "x"}], "fit_issues": []})
@@ -52,17 +52,17 @@ def test_estimate_is_positive_and_scales():
     assert 0 < small["cost_usd"] < big["cost_usd"]
 
 
-def test_review_prefers_v3_eligibility_and_falls_back_to_v1(tmp_path):
-    _write(tmp_path, "eligibility", "NCT1", cost=0.5)
-    _write(tmp_path, "eligibility", "NCT2", cost=0.5)
-    _write(tmp_path, "eligibility_v3", "NCT2", cost=0.1)
-    results = load_results(["NCT1", "NCT2"], cache_dir=tmp_path)
-    assert results["eligibility"]["NCT1"]["cost_usd"] == 0.5 and results["eligibility"]["NCT2"]["cost_usd"] == 0.1
-
-
 def test_estimate_prices_each_task_on_its_own_model():
     from pipeline.enrich import TASK_MODELS
-    from pipeline.review import ESTIMATE_PER_STUDY
     chars = [{"summary": 4000, "judge": 4000, "eligibility": 4000, "tagging": 8000}]
     assert estimate(chars, "claude-opus-5-5", TASK_MODELS)["cost_usd"] < estimate(chars, "claude-opus-5-5")["cost_usd"]
-    assert ESTIMATE_PER_STUDY == 0.132
+
+
+def test_review_reads_the_eligibility_version_the_site_shows(tmp_path):
+    _write(tmp_path, "eligibility_v2", "NCT1", output={"criteria": [], "fit_issues": []})
+    _write(tmp_path, "eligibility_v2", "NCT2", output={"criteria": [], "fit_issues": []})
+    _write(tmp_path, "eligibility_v3", "NCT2", status="flagged", output={"criteria": [], "fit_issues": []})
+    results = load_results(["NCT1", "NCT2"], tmp_path)
+    assert results["eligibility"]["NCT1"]["provenance"]["prompt_version"] == "eligibility_v2_v1"
+    assert results["eligibility"]["NCT2"]["provenance"]["prompt_version"] == "eligibility_v3_v1"
+    assert "missing eligibility" not in render_review(results, ids=["NCT1", "NCT2"])
