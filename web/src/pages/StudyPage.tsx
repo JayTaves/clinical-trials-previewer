@@ -13,7 +13,7 @@ import { loadAggregates, loadConceptMap, loadStudy, type ConceptMap } from "../d
 import type { Aggregates, EnrollmentBucket, ProcessedStudy, Study } from "../data/types";
 import { humanize } from "../lib/format";
 
-export const NCT_PATTERN = /^NCT\d{8}$/;
+const NCT_PATTERN = /^NCT\d{8}$/;
 
 type State =
   | { kind: "loading" }
