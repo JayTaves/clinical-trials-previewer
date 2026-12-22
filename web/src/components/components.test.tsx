@@ -1,4 +1,4 @@
-import { render, screen, within } from "@testing-library/react";
+import { fireEvent, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it, vi } from "vitest";
@@ -387,6 +387,33 @@ describe("HelpTip", () => {
     await userEvent.click(screen.getByRole("button", { name: "About size" }));
     await userEvent.click(screen.getByText("outside"));
     expect(screen.queryByText("Size explained")).not.toBeInTheDocument();
+  });
+});
+
+describe("HelpTip focus", () => {
+  const two = () => render(<div><HelpTip label="a"><p>A explained</p></HelpTip><HelpTip label="b"><p>B explained</p></HelpTip></div>);
+
+  it("closes when focus leaves it", async () => {
+    two();
+    await userEvent.click(screen.getByRole("button", { name: "About a" }));
+    await userEvent.tab();
+    expect(screen.getByRole("button", { name: "About b" })).toHaveFocus();
+    expect(screen.queryByText("A explained")).not.toBeInTheDocument();
+  });
+
+  it("stays open while focus moves inside it", async () => {
+    two();
+    await userEvent.click(screen.getByRole("button", { name: "About a" }));
+    await userEvent.click(screen.getByText("A explained"));
+    expect(screen.getByText("A explained")).toBeInTheDocument();
+  });
+
+  it("opening one closes the other, even when activated without a pointer press or focus move", async () => {
+    two();
+    await userEvent.click(screen.getByRole("button", { name: "About a" }));
+    fireEvent.click(screen.getByRole("button", { name: "About b" })); // as assistive tech can
+    expect(screen.queryByText("A explained")).not.toBeInTheDocument();
+    expect(screen.getByText("B explained")).toBeInTheDocument();
   });
 });
 

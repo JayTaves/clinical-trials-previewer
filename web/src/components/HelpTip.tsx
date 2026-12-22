@@ -1,6 +1,9 @@
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 
-/** A "?" button that toggles a short explanation. Escape or a click outside closes it. */
+/** Closes the help tip that is open, if any: only one is open at a time. */
+let closeOpenTip: (() => void) | null = null;
+
+/** A "?" button that toggles a short explanation. Escape, a click outside or moving focus away closes it. */
 export function HelpTip({ label, children }: { label: string; children: ReactNode }) {
   const [open, setOpen] = useState(false);
   const id = useId();
@@ -9,6 +12,9 @@ export function HelpTip({ label, children }: { label: string; children: ReactNod
 
   useEffect(() => {
     if (!open) return;
+    closeOpenTip?.();
+    const close = () => setOpen(false);
+    closeOpenTip = close;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
         setOpen(false);
@@ -21,13 +27,20 @@ export function HelpTip({ label, children }: { label: string; children: ReactNod
     document.addEventListener("keydown", onKey);
     document.addEventListener("mousedown", onPointer);
     return () => {
+      if (closeOpenTip === close) closeOpenTip = null;
       document.removeEventListener("keydown", onKey);
       document.removeEventListener("mousedown", onPointer);
     };
   }, [open]);
 
   return (
-    <div className="helptip" ref={root}>
+    <div
+      className="helptip"
+      ref={root}
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false);
+      }}
+    >
       <button
         ref={button}
         type="button"
@@ -40,7 +53,8 @@ export function HelpTip({ label, children }: { label: string; children: ReactNod
         ?
       </button>
       {open && (
-        <div id={id} className="helptip-pop small">
+        // Focusable, so a click inside it keeps focus in the tip and doesn't close it.
+        <div id={id} className="helptip-pop small" tabIndex={-1}>
           {children}
         </div>
       )}
