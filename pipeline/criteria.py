@@ -18,8 +18,12 @@ _HEADER = re.compile(
     r"^(?:\*\*|__)?\s*(?:the\s+)?(?:(?:key|main|major|general)\s+)?(?P<kind>inclusion|exclusion)(?:\s+criteria)?\b(?P<rest>.*)$",
     re.IGNORECASE,
 )
+# "Medical exclusion criteria", "Study Participant Inclusion Criteria": up to three words first, then "criteria"
+_LED_HEADER = re.compile(
+    r"^(?:\*\*|__)?\s*(?:[\w-]+\s+){1,3}?(?P<kind>inclusion|exclusion)\s+criteria\b(?P<rest>.*)$", re.IGNORECASE
+)
 _MARKER = re.compile(r"^(\s*)(?:[*\-•]|\d+[.)])\s+")
-_BARE_REST = re.compile(r"[*_:\s]*")                    # "Inclusion Criteria:", "**Exclusion**"
+_BARE_REST = re.compile(r"[*_:.\s]*")                   # "Inclusion Criteria:", "**Exclusion**", "CRITERIA."
 _INLINE_REST = re.compile(r"\s*:\s*(?P<inline>.*\S)")  # "Inclusion: Age 18 or over"
 _QUALIFIED_REST = re.compile(                            # "(THERABREAST D1)", "at the time of registration:"
     r"\s*\([^)]*\)[*_:\s]*|\s+(?:at|for|in|during)\b[^:]{0,80}:[*_\s]*", re.IGNORECASE
@@ -35,7 +39,7 @@ def _cohort(rest: str) -> str | None:
 
 def _header(line: str) -> tuple[Section, str | None, str | None] | None:
     """If ``line`` (not a bullet) is a section header: its section, any text to keep as a line, and its cohort."""
-    match = _HEADER.match(line)
+    match = _HEADER.match(line) or _LED_HEADER.match(line)
     if not match:
         return None
     kind: Section = match.group("kind").lower()  # type: ignore[assignment]

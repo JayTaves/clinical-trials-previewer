@@ -137,3 +137,23 @@ def test_cohort_label_from_qualified_header():
 def test_time_qualifier_is_not_a_cohort():
     lines = split_criteria("Inclusion Criteria at the time of registration:\n- Age 18")
     assert all(l.cohort is None for l in lines)
+
+
+def test_headers_with_leading_words_or_a_full_stop():
+    # Seen in NCT04507919 and NCT05337735: without these, the exclusions that follow were read as inclusions.
+    text = "\n".join([
+        "Study Participant Inclusion Criteria",
+        "* Adults",
+        "Medical exclusion criteria",
+        "* Pregnancy",
+        "INCLUSION CRITERIA.",
+        "* ECOG 0-1",
+        "Patients meeting the exclusion criteria will be withdrawn.",
+    ])
+    got = [(l.section, l.text) for l in split_criteria(text)]
+    assert got == [
+        ("inclusion", "Adults"),
+        ("exclusion", "Pregnancy"),
+        ("inclusion", "ECOG 0-1"),
+        ("inclusion", "Patients meeting the exclusion criteria will be withdrawn."),  # prose, not a header
+    ]
