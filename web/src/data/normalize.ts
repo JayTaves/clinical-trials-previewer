@@ -92,8 +92,8 @@ function parseAge(raw: string | null | undefined): Age {
   return { raw, years: Number(match[1]) * AGE_UNITS_IN_YEARS[match[2].toLowerCase()] };
 }
 
-function mesh(browse: Raw | null | undefined): MeshTerm[] {
-  return (browse?.meshes ?? []).map((m: Raw) => ({ id: m.id, term: m.term }));
+function mesh(browse: Raw | null | undefined, key: "meshes" | "ancestors" = "meshes"): MeshTerm[] {
+  return (browse?.[key] ?? []).map((m: Raw) => ({ id: m.id, term: m.term }));
 }
 
 function redact(value: unknown, names: RegExp | null): unknown {
@@ -221,6 +221,7 @@ export function normalize(input: unknown): Study {
       other_names: i.otherNames ?? [],
     })),
     intervention_mesh: mesh(derived.interventionBrowseModule),
+    intervention_mesh_ancestors: mesh(derived.interventionBrowseModule, "ancestors"),
     arms: (arms.armGroups ?? []).map((a: Raw) => ({
       label: a.label,
       type: a.type ?? null,

@@ -144,6 +144,7 @@ class Study(Model):
     keywords: list[str] = Field(default_factory=list)
     interventions: list[Intervention] = Field(default_factory=list)
     intervention_mesh: list[MeshTerm] = Field(default_factory=list)
+    intervention_mesh_ancestors: list[MeshTerm] = Field(default_factory=list, description="Broader MeSH terms above the intervention terms, e.g. Platinum Compounds.")
     arms: list[Arm] = Field(default_factory=list)
     design: Design
     eligibility: Eligibility
@@ -155,6 +156,8 @@ class Study(Model):
 
 
 # --- LLM enrichment --------------------------------------------------------
+
+DrugClass = Literal["platinum", "other_chemo", "checkpoint", "dll3", "other_targeted", "radiation", "other_drug", "none"]
 
 ValidationStatus = Literal["passed", "flagged", "failed", "refused"]
 

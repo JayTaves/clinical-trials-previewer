@@ -105,3 +105,8 @@ def test_escaped_markdown_unescaped():
 def test_golden_fixtures(raw_path):
     expected = json.loads((FIXTURES / "normalized" / raw_path.name).read_text())
     assert normalize(json.loads(raw_path.read_text())).model_dump(mode="json") == expected
+
+
+def test_intervention_mesh_ancestors_kept():
+    s = normalize(_raw("NCT00993538"))
+    assert len(s.intervention_mesh_ancestors) == 7 and s.intervention_mesh_ancestors[0].term

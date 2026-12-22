@@ -122,8 +122,8 @@ def parse_age(raw: str | None) -> Age:
     return Age(raw=raw, years=float(match.group(1)) * AGE_UNITS_IN_YEARS[match.group(2).lower()])
 
 
-def _mesh(browse: dict | None) -> list[MeshTerm]:
-    return [MeshTerm(id=m["id"], term=m["term"]) for m in (browse or {}).get("meshes", [])]
+def _mesh(browse: dict | None, key: str = "meshes") -> list[MeshTerm]:
+    return [MeshTerm(id=m["id"], term=m["term"]) for m in (browse or {}).get(key, [])]
 
 
 def normalize(raw: dict) -> Study:
@@ -185,6 +185,7 @@ def normalize(raw: dict) -> Study:
             for i in arms.get("interventions", [])
         ],
         intervention_mesh=_mesh(derived.get("interventionBrowseModule")),
+        intervention_mesh_ancestors=_mesh(derived.get("interventionBrowseModule"), "ancestors"),
         arms=[
             Arm(label=a["label"], type=a.get("type"), intervention_names=a.get("interventionNames", []))
             for a in arms.get("armGroups", [])
