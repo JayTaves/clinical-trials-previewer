@@ -39,7 +39,7 @@
 body { margin: 0; }
 a { color: var(--accent); }
 h1 { font-size: 1.75rem; line-height: 1.25; margin: 0.25rem 0 0.5rem; }
-h2 { font-size: 1.2rem; margin: 2rem 0 0.5rem; }
+h2 { font-size: 1.2rem; margin: 1.5rem 0 0.5rem; }
 h3 { font-size: 1rem; margin: 0 0 0.5rem; }
 .eligibility h3 { margin-top: 1rem; }
 code { font-size: 0.9em; }
@@ -125,7 +125,8 @@ button:hover { border-color: var(--accent); }
 .notice { padding: 0.75rem 1rem; border: 1px solid var(--warn-line); background: var(--warn-soft); border-radius: var(--radius); }
 .message { max-width: 36rem; }
 
-.ai-summary { margin: 1.25rem 0 1.5rem; }
+.ai-summary { margin: 0 0 1.25rem; }
+.back-link { margin: 0 0 0.5rem; }
 .ai-summary .prose { margin-top: 0.5rem; }
 a.ai-link { text-decoration: none; }
 a.ai-link:hover, a.ai-link:focus-visible { text-decoration: underline; }
@@ -230,9 +231,12 @@ table.topics th, table.topics td { text-align: left; vertical-align: top; paddin
 table.topics thead th { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
 table.topics tbody th { font-weight: 600; }
 table.topics td.evidence { color: var(--muted); }
+table.topics .count { white-space: nowrap; }
 @media (max-width: 40rem) {
   table.topics thead { display: none; }
-  table.topics tr { display: grid; padding: 0.4rem 0; border-bottom: 1px solid var(--line); }
+  /* Topic and count on the first line, evidence under them. */
+  table.topics tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 0.75rem; padding: 0.4rem 0; border-bottom: 1px solid var(--line); }
+  table.topics td.evidence { grid-column: 1 / -1; grid-row: 2; }
   table.topics th, table.topics td { border: 0; padding: 0.1rem 0; }
 }
 
@@ -250,6 +254,8 @@ details.crit-group[open] > summary { border-bottom: 1px solid var(--line); }
 .related-columns h3 { margin-top: 0.25rem; }
 .related-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; }
 .related-list li { line-height: 1.35; }
+/* Long titles stop at two lines; the full title is the link's hover text and its accessible name. */
+.related-title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
 .related-why { display: block; color: var(--muted); }
 @media (max-width: 40rem) { .related-columns { grid-template-columns: 1fr; } }
 

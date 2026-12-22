@@ -120,7 +120,7 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
   const { study, enrichment, related, terms } = processed;
   return (
     <article>
-      <p>
+      <p className="back-link">
         <Link to="/">← All studies</Link>
       </p>
       <header className="study-header">

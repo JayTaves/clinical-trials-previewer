@@ -488,7 +488,12 @@ describe("TopicsTable", () => {
   it("links other studies to the filtered list, or says none", () => {
     withRouter(<TopicsTable terms={[term({ other_count: 3 }), term({ key: "kw:a", label: "A", kind: "keyword", sources: ["keyword"] })]} />);
     expect(screen.getByRole("link", { name: "3 other studies" }).getAttribute("href")).toBe("/?term=mesh%3AD1");
-    expect(screen.getByText("None in this sample")).toBeInTheDocument();
+    expect(screen.getByText("No others")).toHaveAttribute("title", "No other study in this sample has this topic");
+  });
+
+  it("keeps each other-studies count on one line", () => {
+    const { container } = withRouter(<TopicsTable terms={[term({ other_count: 37 })]} />);
+    for (const cell of container.querySelectorAll("table.topics tr > :last-child")) expect(cell).toHaveClass("count");
   });
 
   it('collapses more than 10 topics behind "Show all N topics"', () => {
@@ -570,7 +575,7 @@ describe("RelatedColumns", () => {
   it("shows at most two reasons per study", () => {
     const reasons = ["Both involve a", "Both involve b", "Both involve c"];
     withRouter(<RelatedColumns related={reasons.map((r, i) => link("NCT00000001", "earlier_stage", { relation: "shared_term", reason: r, term: `t${i}` }))} />);
-    expect(screen.getByText("Both involve a; Both involve b; and 1 more")).toBeInTheDocument();
+    expect(screen.getByText(/ · Both involve a; Both involve b; and 1 more$/)).toBeInTheDocument(); // after phase · status
   });
 
   it("says when a column is empty", () => {

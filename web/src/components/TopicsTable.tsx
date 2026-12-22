@@ -32,11 +32,11 @@ function Row({ t }: { t: Term }) {
       <td className="evidence">
         <Evidence t={t} />
       </td>
-      <td>
+      <td className="count">
         {t.other_count > 0 ? (
           <Link to={listUrl("term", t.key)}>{plural(t.other_count, "other study", "other studies")}</Link>
         ) : (
-          <span className="muted">None in this sample</span>
+          <span className="muted" title="No other study in this sample has this topic">No others</span>
         )}
       </td>
     </tr>
@@ -50,7 +50,7 @@ function Table({ rows }: { rows: Term[] }) {
         <tr>
           <th scope="col">Topic</th>
           <th scope="col">Evidence</th>
-          <th scope="col">Other studies</th>
+          <th scope="col" className="count">Other studies</th>
         </tr>
       </thead>
       <tbody>

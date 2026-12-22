@@ -7,13 +7,9 @@ function List({ studies }: { studies: RankedStudy[] }) {
     <ul className="related-list">
       {studies.map((s) => (
         <li key={s.nct_id}>
-          <Link to={`/study/${s.nct_id}`}>{s.title}</Link>
-          <span className="small muted">
-            {" "}
-            {s.phase_label} · {s.status_label}
-          </span>
+          <Link className="related-title" to={`/study/${s.nct_id}`} title={s.title}>{s.title}</Link>
           <span className="related-why small">
-            {s.reasons.slice(0, 2).join("; ")}
+            {s.phase_label} · {s.status_label} · {s.reasons.slice(0, 2).join("; ")}
             {s.reasons.length > 2 && `; and ${s.reasons.length - 2} more`}
           </span>
         </li>
