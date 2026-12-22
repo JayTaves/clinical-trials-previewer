@@ -39,7 +39,7 @@ export function limitLabel(l: IndexLimit, concepts: ConceptMap): string {
 const words = (text: string) =>
   text.toLowerCase().replace(/[≤≥<>=]/g, " ").split(/[^\p{L}\p{N}.+]+/u).filter((w) => w && w !== ".");
 
-/** Every suggestion the sample supports, each with how many studies it would keep; empty ones are left out. */
+/** Every suggestion the cached studies support, each with how many studies it would keep; empty ones are left out. */
 export function buildVocabulary(rows: IndexRow[], concepts: ConceptMap, terms: TermSummary[]): Suggestion[] {
   const out: Suggestion[] = [];
   const count = (test: (r: IndexRow) => boolean) => rows.filter(test).length;

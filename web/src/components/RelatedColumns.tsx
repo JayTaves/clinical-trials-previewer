@@ -26,11 +26,11 @@ export function RelatedColumns({ related }: { related: Related[] }) {
       <div className="related-columns">
         <section aria-labelledby="rel-earlier">
           <h3 id="rel-earlier">Earlier stage</h3>
-          {earlier.length ? <List studies={earlier} /> : <p className="muted small">No earlier-stage studies in this sample are related.</p>}
+          {earlier.length ? <List studies={earlier} /> : <p className="muted small">No earlier-stage studies on this site are related.</p>}
         </section>
         <section aria-labelledby="rel-further">
           <h3 id="rel-further">Further along</h3>
-          {further.length ? <List studies={further} /> : <p className="muted small">No further-along studies in this sample are related.</p>}
+          {further.length ? <List studies={further} /> : <p className="muted small">No further-along studies on this site are related.</p>}
         </section>
       </div>
       {other.length > 0 && (

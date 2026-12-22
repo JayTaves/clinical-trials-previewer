@@ -71,7 +71,7 @@ export function StudySidebar({ processed, buckets, today }: { processed: Process
           <p>
             <Link to={listUrl("sponsor", key)}>{sponsor}</Link>
             <br />
-            <span className="small muted">{plural(processed.sponsor_study_count, "study", "studies")} in this sample</span>
+            <span className="small muted">{plural(processed.sponsor_study_count, "study", "studies")} on this site</span>
           </p>
         ) : (
           <p>{sponsor ?? "Not stated"}</p>

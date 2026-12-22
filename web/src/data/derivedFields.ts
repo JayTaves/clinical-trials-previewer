@@ -57,12 +57,12 @@ export const DERIVED_FIELDS: DerivedField[] = [
   {
     key: "Term.other_count",
     field: "terms[].other_count",
-    how: "How many other studies in this sample share the topic or drug.",
+    how: "How many other studies on this site share the topic or drug.",
   },
   {
     key: "TermSummary.study_count",
     field: "terms.json: study_count",
-    how: "How many studies in this sample have the topic or drug.",
+    how: "How many studies on this site have the topic or drug.",
   },
   {
     key: "IndexRow.terms",
@@ -87,7 +87,7 @@ export const DERIVED_FIELDS: DerivedField[] = [
   {
     key: "ProcessedStudy.sponsor_study_count",
     field: "sponsor_study_count",
-    how: "How many studies in this sample have the same lead sponsor, this one included.",
+    how: "How many studies on this site have the same lead sponsor, this one included.",
   },
   {
     key: "ProcessedStudy.in_universe",

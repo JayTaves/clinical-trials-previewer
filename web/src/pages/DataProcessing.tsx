@@ -29,10 +29,8 @@ export function DataProcessing() {
         Every study comes from the ClinicalTrials.gov API (version 2){aggregates ? `, as of ${formatTimestamp(aggregates.data_timestamp)}` : ""}.
         The set is every study whose conditions map to the MeSH term “Small Cell Lung Carcinoma”
         {aggregates ? ` (${aggregates.universe_count.toLocaleString("en-US")} studies)` : ""}. Counts on the overview
-        use all of them. Full records are cached for a sample
-        {aggregates ? ` of ${aggregates.cached_count}` : ""}, drawn at random within each phase and status so that rare
-        combinations are included. A few studies were added by hand on top of that sample, among them studies of
-        other cancers that test a treatment also studied in small cell lung cancer. Those are labelled “Not small cell
+        use all of them, and every one of them is cached here in full. A few studies were added by hand on top of that
+        set: studies of other cancers that test a treatment also studied in small cell lung cancer. Those are labelled “Not small cell
         lung cancer” and left out of the overview counts. Any other study ID is fetched live from ClinicalTrials.gov
         when you open it.
       </p>
@@ -67,7 +65,7 @@ export function DataProcessing() {
 
       <h2>AI-generated content</h2>
       <p>
-        For {aggregates ? aggregates.enriched_count : "a sample of"} studies, Claude wrote three things, each labeled on
+        For {aggregates ? aggregates.enriched_count : "a selection of"} studies, Claude wrote three things, each labeled on
         the study page as AI output:
       </p>
       <ul>

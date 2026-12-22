@@ -430,7 +430,7 @@ describe("StudySidebar", () => {
     render(<MemoryRouter><StudySidebar processed={p} buckets={[]} today={today} /></MemoryRouter>);
     const link = screen.getByRole("link", { name: /SWOG Cancer Research Network/ });
     expect(link.getAttribute("href")).toContain("?sponsor=swog+cancer+research+network");
-    expect(screen.getByText(`${p.sponsor_study_count} studies in this sample`)).toBeInTheDocument();
+    expect(screen.getByText(`${p.sponsor_study_count} studies on this site`)).toBeInTheDocument();
     for (const h of ["Phase", "Timeline", "Who runs it", "Design"]) expect(screen.getByRole("heading", { name: h })).toBeInTheDocument();
     expect(screen.queryByRole("heading", { name: "Size" })).toBeNull();
     expect(screen.getByRole("heading", { name: /participants$/ })).toBeInTheDocument();
@@ -448,7 +448,7 @@ describe("StudySidebar", () => {
     const study = rawFixture("NCT06590857");
     const p = { study, enrichment: null, terms: [], related: [], enrollment_bucket: null, sponsor_study_count: 0, in_universe: true, drug_classes: [] };
     render(<MemoryRouter><StudySidebar processed={p} buckets={[]} today={today} /></MemoryRouter>);
-    expect(screen.queryByText(/studies in this sample/)).not.toBeInTheDocument();
+    expect(screen.queryByText(/studies on this site/)).not.toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "Who runs it" })).toBeInTheDocument();
   });
 });
@@ -488,7 +488,7 @@ describe("TopicsTable", () => {
   it("links other studies to the filtered list, or says none", () => {
     withRouter(<TopicsTable terms={[term({ other_count: 3 }), term({ key: "kw:a", label: "A", kind: "keyword", sources: ["keyword"] })]} />);
     expect(screen.getByRole("link", { name: "3 other studies" }).getAttribute("href")).toBe("/?term=mesh%3AD1");
-    expect(screen.getByText("No others")).toHaveAttribute("title", "No other study in this sample has this topic");
+    expect(screen.getByText("No others")).toHaveAttribute("title", "No other study on this site has this topic");
   });
 
   it("keeps each other-studies count on one line", () => {
@@ -580,7 +580,7 @@ describe("RelatedColumns", () => {
 
   it("says when a column is empty", () => {
     withRouter(<RelatedColumns related={[link("NCT00000002", "further_along")]} />);
-    expect(screen.getByText("No earlier-stage studies in this sample are related.")).toBeInTheDocument();
+    expect(screen.getByText("No earlier-stage studies on this site are related.")).toBeInTheDocument();
   });
 
   it("lists not-comparable studies in a disclosure", () => {

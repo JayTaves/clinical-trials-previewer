@@ -36,7 +36,7 @@ function Row({ t }: { t: Term }) {
         {t.other_count > 0 ? (
           <Link to={listUrl("term", t.key)}>{plural(t.other_count, "other study", "other studies")}</Link>
         ) : (
-          <span className="muted" title="No other study in this sample has this topic">No others</span>
+          <span className="muted" title="No other study on this site has this topic">No others</span>
         )}
       </td>
     </tr>

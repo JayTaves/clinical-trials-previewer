@@ -48,5 +48,5 @@ export const loadConceptMap = async (): Promise<ConceptMap> =>
   new Map((await required<ConceptsFile>("concepts.json")).concepts.map((c) => [c.id, c]));
 export const loadTerms = () => required<TermsFile>("terms.json");
 
-/** The processed record for a cached study, or null when the study isn't in the cached sample. */
+/** The processed record for a cached study, or null when the study isn't cached. */
 export const loadStudy = (nct: string) => cached<ProcessedStudy>(`studies/${nct}.json`);

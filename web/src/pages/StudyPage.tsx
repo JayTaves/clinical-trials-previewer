@@ -141,7 +141,7 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
 
       {live && (
         <p className="notice" role="note">
-          This study isn't in this site's cached sample, so it's shown live from ClinicalTrials.gov. AI summaries,
+          This study isn't one of the small cell lung cancer studies cached on this site, so it's shown live from ClinicalTrials.gov. AI summaries,
           structured eligibility, tags and related studies are only available for cached studies.
         </p>
       )}
@@ -176,7 +176,7 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
                     <p>
                       Condition terms the registry assigns from MeSH (the National Library of Medicine's vocabulary),
                       tags an AI assigned from this site's tag list, and keywords the sponsor listed. The evidence
-                      column shows what each rests on; the last column links to other studies in this sample with the
+                      column shows what each rests on; the last column links to other studies on this site with the
                       same topic.
                     </p>
                   </HelpTip>
@@ -207,7 +207,7 @@ export function StudyView({ processed, live }: { processed: ProcessedStudy; live
                 <h2 id="rel-h">Related studies</h2>
                 <HelpTip label="related studies">
                   <p>
-                    Other studies in this sample with the same sponsor, a shared topic or drug, or similar
+                    Other studies on this site with the same sponsor, a shared topic or drug, or similar
                     AI-extracted eligibility. "Earlier stage" studies are at an earlier phase than this one; "Further
                     along" studies are at a later phase. Studies related in several ways are listed first.
                   </p>

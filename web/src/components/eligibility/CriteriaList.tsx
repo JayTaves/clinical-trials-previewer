@@ -48,7 +48,7 @@ function ConceptLink({ id, concepts, children, className }: { id: string; concep
   const count = plural(c.study_count, "study", "studies");
   return (
     <>
-      <Link className={className} to={listUrl("concept", id)} aria-describedby={uid} title={`${c.label}: ${count} in this sample`}>
+      <Link className={className} to={listUrl("concept", id)} aria-describedby={uid} title={`${c.label}: ${count} on this site`}>
         {children ?? c.label}
         <span className="visually-hidden"> · {count}</span>
       </Link>
