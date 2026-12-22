@@ -129,7 +129,7 @@ describe("SizeBuckets", () => {
   };
 
   it("heads the box with the count, one row per bucket, ranges only", () => {
-    const { container } = render(<SizeBuckets enrollment={{ count: 563, type: "ACTUAL", missing: null }} bucket="Very large (167+)" buckets={buckets} />);
+    const { container } = render(<SizeBuckets enrollment={{ count: 563, type: "ACTUAL", missing: null }} bucket="Very large (167+)" buckets={buckets} help="" />);
     expect(screen.getByRole("heading", { level: 3, name: "563 participants" })).toBeInTheDocument();
     expect(screen.getByText("Actual")).toBeInTheDocument();
     const rows = screen.getAllByRole("listitem");
@@ -142,7 +142,7 @@ describe("SizeBuckets", () => {
   });
 
   it('with no enrollment the heading reads "Size not stated" and no row is current', () => {
-    render(<SizeBuckets enrollment={{ count: null, type: null, missing: "not_reported" }} bucket={null} buckets={buckets} />);
+    render(<SizeBuckets enrollment={{ count: null, type: null, missing: "not_reported" }} bucket={null} buckets={buckets} help="" />);
     expect(screen.getByRole("heading", { level: 3, name: "Size not stated" })).toBeInTheDocument();
     expect(screen.getAllByRole("listitem").some((li) => li.getAttribute("aria-current") === "true")).toBe(false);
   });
@@ -409,6 +409,14 @@ describe("StudySidebar", () => {
     for (const h of ["Phase", "Timeline", "Who runs it", "Design"]) expect(screen.getByRole("heading", { name: h })).toBeInTheDocument();
     expect(screen.queryByRole("heading", { name: "Size" })).toBeNull();
     expect(screen.getByRole("heading", { name: /participants$/ })).toBeInTheDocument();
+  });
+
+  it("lists only the design facts the registry gives", () => {
+    const p = processed("NCT04155034");
+    const study = { ...p.study, design: { ...p.study.design, primary_purpose: "TREATMENT", allocation: null, masking: "NONE", observational_model: null } };
+    render(<MemoryRouter><StudySidebar processed={{ ...p, study }} buckets={[]} today={today} /></MemoryRouter>);
+    const terms = within(screen.getByRole("region", { name: "Design" })).getAllByRole("term").map((t) => t.textContent);
+    expect(terms).toEqual(["Type", "Purpose", "Masking"]);
   });
 
   it("renders for a live study", () => {
