@@ -1,0 +1,874 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "C565324",
+          "term": "Parkinson Disease 4, Autosomal Dominant Lewy Body"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C531958",
+          "term": "lenvatinib"
+        },
+        {
+          "id": "C582435",
+          "term": "pembrolizumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants receive pembrolizumab/quavonlimab (coformulation of pembrolizumab 400 mg and quavonlimab 25 mg) administered by intravenous (IV) infusion once every 6 weeks (Q6W) for up to 18 infusions (up to approximately 2 years) or until progressive disease or discontinuation.",
+          "interventionNames": [
+            "Biological: coformulation pembrolizumab/quavonlimab"
+          ],
+          "label": "Coformulation Pembrolizumab/Quavonlimab",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants receive pembrolizumab/quavonlimab (coformulation of pembrolizumab 400 mg and quavonlimab 25 mg) PLUS lenvatinib 20 mg. Pembrolizumab/quavonlimab will be administered by intravenous (IV) infusion once every 6 weeks (Q6W) for up to 18 infusions (up to approximately 2 years) or until progressive disease or discontinuation. Lenvatinib will be administered orally once-daily (QD) until progressive disease or discontinuation.",
+          "interventionNames": [
+            "Biological: coformulation pembrolizumab/quavonlimab",
+            "Drug: lenvatinib"
+          ],
+          "label": "Coformulation Pembrolizumab/Quavonlimab + Lenvatinib",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants receive pembrolizumab/quavonlimab (coformulation of pembrolizumab 400 mg and quavonlimab 25 mg) PLUS MK-4830 800 mg. Pembrolizumab/quavonlimab will be administered by intravenous (IV) infusion once every 6 weeks (Q6W) for up to 18 infusions (up to approximately 2 years) or until progressive disease or discontinuation. MK-4830 will be administered by IV infusion once every 3 weeks (Q3W) for up to 36 infusions (up to approximately 2 years) or until progressive disease or discontinuation.",
+          "interventionNames": [
+            "Biological: coformulation pembrolizumab/quavonlimab",
+            "Biological: MK-4830"
+          ],
+          "label": "Coformulation Pembrolizumab/Quavonlimab + MK-4830",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants receive favezelimab/pembrolizumab (coformulation of favezelimab 800 mg and pembrolizumab 200 mg) administered by intravenous (IV) infusion once every 3 weeks (Q3W) for up to 36 infusions (up to approximately 2 years) or until progressive disease or discontinuation.",
+          "interventionNames": [
+            "Biological: coformulation favezelimab/pembrolizumab"
+          ],
+          "label": "Coformulation Favezelimab/Pembrolizumab",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants receive 5.6 mg/kg R-DXd via IV infusion every three weeks (Q3W) until progressive disease or discontinuation.",
+          "interventionNames": [
+            "Biological: R-DXd"
+          ],
+          "label": "R-DXd",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Coformulation Pembrolizumab/Quavonlimab",
+            "Coformulation Pembrolizumab/Quavonlimab + Lenvatinib",
+            "Coformulation Pembrolizumab/Quavonlimab + MK-4830"
+          ],
+          "description": "Intravenous (IV) infusion",
+          "name": "coformulation pembrolizumab/quavonlimab",
+          "otherNames": [
+            "MK-1308A"
+          ],
+          "type": "BIOLOGICAL"
+        },
+        {
+          "armGroupLabels": [
+            "Coformulation Pembrolizumab/Quavonlimab + Lenvatinib"
+          ],
+          "description": "Oral administration",
+          "name": "lenvatinib",
+          "otherNames": [
+            "LENVIMA®",
+            "KISPLYX®",
+            "MK-7902",
+            "E7080"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Coformulation Pembrolizumab/Quavonlimab + MK-4830"
+          ],
+          "description": "IV infusion",
+          "name": "MK-4830",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "armGroupLabels": [
+            "Coformulation Favezelimab/Pembrolizumab"
+          ],
+          "description": "IV infusion",
+          "name": "coformulation favezelimab/pembrolizumab",
+          "otherNames": [
+            "MK-4280A"
+          ],
+          "type": "BIOLOGICAL"
+        },
+        {
+          "armGroupLabels": [
+            "R-DXd"
+          ],
+          "description": "IV Infusion",
+          "name": "R-DXd",
+          "type": "BIOLOGICAL"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Carcinoma"
+      ],
+      "keywords": [
+        "Programmed Cell Death Receptor 1 (PD-1)",
+        "Programmed Cell Death Receptor Ligand 1 (PD-L1)",
+        "Programmed Cell Death Receptor Ligand 2 (PD-L2)",
+        "PD-1",
+        "PDL1",
+        "PD-L1",
+        "PD-L2"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Gilbert",
+          "country": "United States",
+          "facility": "Banner MD Anderson Cancer Center ( Site 0152)",
+          "geoPoint": {
+            "lat": 33.35283,
+            "lon": -111.78903
+          },
+          "state": "Arizona",
+          "zip": "85234"
+        },
+        {
+          "city": "Atlanta",
+          "country": "United States",
+          "facility": "Northside Hospital-Northside Hospital Oncology Network ( Site 0156)",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          },
+          "state": "Georgia",
+          "zip": "30342"
+        },
+        {
+          "city": "Fort Wayne",
+          "country": "United States",
+          "facility": "Parkview Research Center at Parkview Regional Medical Center ( Site 0180)",
+          "geoPoint": {
+            "lat": 41.1306,
+            "lon": -85.12886
+          },
+          "state": "Indiana",
+          "zip": "46845"
+        },
+        {
+          "city": "Lexington",
+          "country": "United States",
+          "facility": "Baptist Health Lexington-Research ( Site 0158)",
+          "geoPoint": {
+            "lat": 37.98869,
+            "lon": -84.47772
+          },
+          "state": "Kentucky",
+          "zip": "40503"
+        },
+        {
+          "city": "Lexington",
+          "country": "United States",
+          "facility": "University of Kentucky Chandler Medical Center-Medical Oncology ( Site 0157)",
+          "geoPoint": {
+            "lat": 37.98869,
+            "lon": -84.47772
+          },
+          "state": "Kentucky",
+          "zip": "40536"
+        },
+        {
+          "city": "Baltimore",
+          "country": "United States",
+          "facility": "MFSMC-HJWCI-Oncology Research ( Site 0178)",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          },
+          "state": "Maryland",
+          "zip": "21237"
+        },
+        {
+          "city": "Omaha",
+          "country": "United States",
+          "facility": "Oncology Hematology West, PC dba Nebraska Cancer Specialists ( Site 0172)",
+          "geoPoint": {
+            "lat": 41.25626,
+            "lon": -95.94043
+          },
+          "state": "Nebraska",
+          "zip": "68130"
+        },
+        {
+          "city": "Omaha",
+          "country": "United States",
+          "facility": "Oncology Hematology West, PC dba Nebraska Cancer Specialists ( Site 0179)",
+          "geoPoint": {
+            "lat": 41.25626,
+            "lon": -95.94043
+          },
+          "state": "Nebraska",
+          "zip": "68130"
+        },
+        {
+          "city": "Cleveland",
+          "country": "United States",
+          "facility": "Cleveland Clinic-Taussig Cancer Center ( Site 0166)",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          },
+          "state": "Ohio",
+          "zip": "44195"
+        },
+        {
+          "city": "Pittsburgh",
+          "country": "United States",
+          "facility": "UPMC Hillman Cancer Center ( Site 0177)",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          },
+          "state": "Pennsylvania",
+          "zip": "15232"
+        },
+        {
+          "city": "Greenville",
+          "country": "United States",
+          "facility": "St Francis Cancer Center-Research Office ( Site 0167)",
+          "geoPoint": {
+            "lat": 34.85262,
+            "lon": -82.39401
+          },
+          "state": "South Carolina",
+          "zip": "29607"
+        },
+        {
+          "city": "Richmond",
+          "country": "United States",
+          "facility": "Virginia Cancer Institute ( Site 0169)",
+          "geoPoint": {
+            "lat": 37.55376,
+            "lon": -77.46026
+          },
+          "state": "Virginia",
+          "zip": "23229"
+        },
+        {
+          "city": "Westmead",
+          "country": "Australia",
+          "facility": "Westmead Hospital-Department of Medical Oncology ( Site 4004)",
+          "geoPoint": {
+            "lat": -33.80383,
+            "lon": 150.98768
+          },
+          "state": "New South Wales",
+          "zip": "2145"
+        },
+        {
+          "city": "Brisbane",
+          "country": "Australia",
+          "facility": "The Prince Charles Hospital-Oncology Clinical Trials ( Site 4003)",
+          "geoPoint": {
+            "lat": -27.46794,
+            "lon": 153.02809
+          },
+          "state": "Queensland",
+          "zip": "4032"
+        },
+        {
+          "city": "Clayton",
+          "country": "Australia",
+          "facility": "Monash Health-Oncology Research ( Site 4005)",
+          "geoPoint": {
+            "lat": -37.91667,
+            "lon": 145.11667
+          },
+          "state": "Victoria",
+          "zip": "3168"
+        },
+        {
+          "city": "Perth",
+          "country": "Australia",
+          "facility": "Hollywood Private Hospital-Medical Oncology ( Site 4001)",
+          "geoPoint": {
+            "lat": -31.95224,
+            "lon": 115.8614
+          },
+          "state": "Western Australia",
+          "zip": "6009"
+        },
+        {
+          "city": "Vienna",
+          "country": "Austria",
+          "facility": "Standort Penzing der Klinik Ottakring-Abteilung für Atemwegs-und Lungenkrankheiten ( Site 3101)",
+          "geoPoint": {
+            "lat": 48.20849,
+            "lon": 16.37208
+          },
+          "zip": "1140"
+        },
+        {
+          "city": "Vienna",
+          "country": "Austria",
+          "facility": "Klinik Floridsdorf-Abteilung für Innere Medizin und Pneumologie ( Site 3100)",
+          "geoPoint": {
+            "lat": 48.20849,
+            "lon": 16.37208
+          },
+          "zip": "1210"
+        },
+        {
+          "city": "Edmonton",
+          "country": "Canada",
+          "facility": "Cross Cancer Institute ( Site 3004)",
+          "geoPoint": {
+            "lat": 53.55014,
+            "lon": -113.46871
+          },
+          "state": "Alberta",
+          "zip": "T6G 1Z2"
+        },
+        {
+          "city": "Toronto",
+          "country": "Canada",
+          "facility": "Princess Margaret Cancer Centre ( Site 3003)",
+          "geoPoint": {
+            "lat": 43.65333,
+            "lon": -79.38389
+          },
+          "state": "Ontario",
+          "zip": "M5G 2M9"
+        },
+        {
+          "city": "Montreal",
+          "country": "Canada",
+          "facility": "St. Marys Hospital Center ( Site 3000)",
+          "geoPoint": {
+            "lat": 45.50884,
+            "lon": -73.58781
+          },
+          "state": "Quebec",
+          "zip": "H3T 1M5"
+        },
+        {
+          "city": "Szolnok",
+          "country": "Hungary",
+          "facility": "Jász-Nagykun-Szolnok Megyei Hetényi Géza Kórház-Onkologiai Kozpont ( Site 3800)",
+          "geoPoint": {
+            "lat": 47.18066,
+            "lon": 20.19835
+          },
+          "state": "Jász-Nagykun-Szolnok",
+          "zip": "5004"
+        },
+        {
+          "city": "Haifa",
+          "country": "Israel",
+          "facility": "Rambam Health Care Campus-Oncology ( Site 3600)",
+          "geoPoint": {
+            "lat": 32.81303,
+            "lon": 34.99928
+          },
+          "zip": "3109601"
+        },
+        {
+          "city": "Jerusalem",
+          "country": "Israel",
+          "facility": "Shaare Zedek Medical Center-Oncology ( Site 3602)",
+          "geoPoint": {
+            "lat": 31.76904,
+            "lon": 35.21633
+          },
+          "zip": "9103102"
+        },
+        {
+          "city": "Kfar Saba",
+          "country": "Israel",
+          "facility": "Meir Medical Center. ( Site 3601)",
+          "geoPoint": {
+            "lat": 32.175,
+            "lon": 34.90694
+          },
+          "zip": "4428164"
+        },
+        {
+          "city": "Petah Tikva",
+          "country": "Israel",
+          "facility": "Rabin Medical Center-Oncology ( Site 3604)",
+          "geoPoint": {
+            "lat": 32.0888,
+            "lon": 34.88666
+          },
+          "zip": "4941492"
+        },
+        {
+          "city": "Ramat Gan",
+          "country": "Israel",
+          "facility": "Sheba Medical Center-ONCOLOGY ( Site 3603)",
+          "geoPoint": {
+            "lat": 32.08227,
+            "lon": 34.81065
+          },
+          "zip": "5265601"
+        },
+        {
+          "city": "Rozzano",
+          "country": "Italy",
+          "facility": "Humanitas-U.O di Oncologia medica ed Ematologia ( Site 3301)",
+          "geoPoint": {
+            "lat": 45.38193,
+            "lon": 9.1559
+          },
+          "state": "Milano",
+          "zip": "20089"
+        },
+        {
+          "city": "Siena",
+          "country": "Italy",
+          "facility": "ospedale le scotte-U.O.C. Immunoterapia Oncologica ( Site 3300)",
+          "geoPoint": {
+            "lat": 43.31822,
+            "lon": 11.33064
+          },
+          "state": "Tuscany",
+          "zip": "53100"
+        },
+        {
+          "city": "Milan",
+          "country": "Italy",
+          "facility": "Ospedale San Raffaele-Oncologia Medica ( Site 3303)",
+          "geoPoint": {
+            "lat": 42.78235,
+            "lon": 12.59836
+          },
+          "zip": "20132"
+        },
+        {
+          "city": "Milan",
+          "country": "Italy",
+          "facility": "Istituto Europeo di Oncologia IRCCS-Divisione di Oncologia Toracica ( Site 3304)",
+          "geoPoint": {
+            "lat": 42.78235,
+            "lon": 12.59836
+          },
+          "zip": "20141"
+        },
+        {
+          "city": "Warsaw",
+          "country": "Poland",
+          "facility": "Narodowy Instytut Onkologii im. Marii Sklodowskiej-Curie - P-Klinika Nowotworow Pluca i Klatki Pier ( Site 3900)",
+          "geoPoint": {
+            "lat": 52.22977,
+            "lon": 21.01178
+          },
+          "state": "Masovian Voivodeship",
+          "zip": "02-781"
+        },
+        {
+          "city": "Olsztyn",
+          "country": "Poland",
+          "facility": "Warminsko-Mazurskie Centrum Chorob Płuc w Olsztynie ( Site 3903)",
+          "geoPoint": {
+            "lat": 53.78376,
+            "lon": 20.49272
+          },
+          "state": "Warmian-Masurian Voivodeship",
+          "zip": "10-357"
+        },
+        {
+          "city": "Krasnoyarsk",
+          "country": "Russia",
+          "facility": "Krasnoyarsk Regional Oncology Dispensary, Named after Krizhanovsky ( Site 3708)",
+          "geoPoint": {
+            "lat": 56.03742,
+            "lon": 92.93136
+          },
+          "state": "Krasnoyarsk Krai",
+          "zip": "660133"
+        },
+        {
+          "city": "Saint Petersburg",
+          "country": "Russia",
+          "facility": "Saint-Petersburg City Clinical Oncology Dispensary-Department of chemotherapy ( Site 3702)",
+          "state": "Leningradskaya Oblast'",
+          "zip": "198255"
+        },
+        {
+          "city": "Saint Petersburg",
+          "country": "Russia",
+          "facility": "GBUZ LOKB-Oncology department #1 ( Site 3701)",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          },
+          "state": "Sankt-Peterburg",
+          "zip": "194291"
+        },
+        {
+          "city": "Saint Petersburg",
+          "country": "Russia",
+          "facility": "GBUZ \"SPb CRPCstmc(o)\" ( Site 3705)",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          },
+          "state": "Sankt-Peterburg",
+          "zip": "197758"
+        },
+        {
+          "city": "Saint Petersburg",
+          "country": "Russia",
+          "facility": "N.N.Petrov Research Institute of Oncology-Department of Chemotherapy and Innovative Technologies ( Site 3703)",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          },
+          "state": "Sankt-Peterburg",
+          "zip": "197758"
+        },
+        {
+          "city": "Saint Petersburg",
+          "country": "Russia",
+          "facility": "Scientific research institution of oncology named after N.N. Petrov-Thoracic oncology ( Site 3704)",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          },
+          "zip": "197758"
+        },
+        {
+          "city": "Seongnam",
+          "country": "South Korea",
+          "facility": "Seoul National University Bundang Hospital-Medical Oncology ( Site 4104)",
+          "geoPoint": {
+            "lat": 35.54127,
+            "lon": 127.39683
+          },
+          "state": "Kyonggi-do",
+          "zip": "13620"
+        },
+        {
+          "city": "Cheongju-si",
+          "country": "South Korea",
+          "facility": "Chungbuk National University Hospital ( Site 4106)",
+          "geoPoint": {
+            "lat": 36.63722,
+            "lon": 127.48972
+          },
+          "state": "North Chungcheong",
+          "zip": "28644"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Seoul National University Hospital ( Site 4101)",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "03080"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Asan Medical Center-Lung Cancer Center ( Site 4103)",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "05505"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Samsung Medical Center ( Site 4100)",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "06351"
+        },
+        {
+          "city": "L'Hospitalet de Llobregat",
+          "country": "Spain",
+          "facility": "Instituto Catalan de Oncologia - Hospital Duran i Reynals ( Site 3403)",
+          "geoPoint": {
+            "lat": 41.35967,
+            "lon": 2.10028
+          },
+          "state": "Catalonia",
+          "zip": "08908"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital Universitari Vall d'Hebron-Oncology ( Site 3401)",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "zip": "08035"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital Clinic de Barcelona ( Site 3404)",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "zip": "08036"
+        },
+        {
+          "city": "Sankt Gallen",
+          "country": "Switzerland",
+          "facility": "Cantonal Hospital St.Gallen-Oncology & Hematology ( Site 3502)",
+          "geoPoint": {
+            "lat": 47.42391,
+            "lon": 9.37477
+          },
+          "state": "Canton of St. Gallen",
+          "zip": "9000"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is a rolling arm study of investigational agents as monotherapy or in combination with pembrolizumab in participants with anti-programmed cell death 1 (PD-1)/ programmed cell death ligand 1 (PD-L1) refractory ES-SCLC in need of second-line treatment. This study will have 2 parts: an initial safety lead-in to determine safety and tolerability for experimental combinations of investigational agents without an established recommended phase 2 dose (RP2D) followed by an efficacy evaluation.\n\nInvestigational agents will initiate directly in or be added to the efficacy evaluation after an initial evaluation of safety and tolerability of the investigational agent has been completed in a separate study or in the safety lead-in of this study. If an RP2D for a combination being evaluated in the safety lead-in is established from another study, then the efficacy evaluation may begin at the determined RP2D.\n\nThere will be no hypothesis testing in this study."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 110,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nThe main inclusion criteria include but are not limited to the following:\n\n* Arms A-E:\n\n  * Has histologically or cytologically confirmed diagnosis of ES-SCLC in need of second-line therapy\n  * Has progressed on or after treatment with an anti-programmed cell death 1 (PD-1)/ programmed cell death ligand 1 (PD-L1) monoclonal antibody (mAb) administered as part of first-line platinum-based systemic therapy for ES-SCLC\n  * Has ES-SCLC defined as Stage IV (T any, N any, M1a/b/c) by the American Joint Committee on Cancer, Eighth Edition\n  * Has received 1 prior line of systemic therapy for small cell lung cancer (SCLC)\n  * If a woman of childbearing potential (WOCBP), participant must have a negative highly sensitive pregnancy test within 24 hours (for a urine test) or 72 hours (for a serum test) before the first dose of study treatment\n  * Has measurable disease per RECIST 1.1 as assessed by local site investigator/radiology and verified by BICR\n  * Has submitted an archival tumor tissue sample or newly obtained core, incisional, or excisional biopsy of a tumor lesion not previously irradiated\n  * Has an Eastern Cooperative Oncology Group (ECOG) performance status of 0 to 1 assessed within 7 days before allocation/randomization\n  * Participants who are Hepatitis B surface antigen (HBsAg) positive are eligible if they have received Hepatitis B virus (HBV) antiviral therapy for at least 4 weeks and have undetectable HBV viral load before randomization\n  * Participants with history of Hepatitis C virus (HCV) infection are eligible if HCV viral load is undetectable at screening\n  * Has a predicted life expectancy of \\>3 months\n* Arms A-D:\n\n  * Male participants must be abstinent from heterosexual intercourse or agree to use contraception during treatment for at least 7 days after the last dose of lenvatinib. No contraception is required if the participant is receiving pembrolizumab, pembrolizumab/quavonlimab, MK-4830, or favezelimab/pembrolizumab\n  * Female participants are not pregnant or breastfeeding and are not a WOCBP or if are a WOCBP, are abstinent from heterosexual intercourse or are using contraception during the intervention period and for at least 120 days after the last dose of pembrolizumab, pembrolizumab/quavonlimab, MK-4830, or favezelimab/pembrolizumab or 30 days after the last dose of lenvatinib, whichever occurs last\n  * Female participants must abstain from breastfeeding during the intervention period and for at least 120 days after the last dose of pembrolizumab, pembrolizumab/quavonlimab, MK-4830, or favezelimab/pembrolizumab or 7 days after the last dose of lenvatinib, whichever occurs last\n* Has adequately controlled blood pressure (BP) with or without antihypertensive medications, defined as BP ≤150/90 millimeters of mercury (mm Hg) with no change in antihypertensive medications within 1 week before allocation/randomization\n* Arm E:\n\n  * If capable of producing sperm, the participant agrees to refrain from donating sperm and abstain from penile-vaginal intercourse or use a penile/external condom when having penile-vaginal intercourse with a nonparticipant of childbearing potential who is not currently pregnant. The length of time required to continue contraception for the study intervention R-Dx-d is 150 days\n  * If a person of childbearing potential (POCBP) must use a contraceptive method that is highly effective (with a failure rate of \\<1% per year), with low user dependency, or if they adhere to penile-vaginal intercourse abstinence as their preferred and usual lifestyle (abstinent on a long-term and persistent basis), during the intervention period and for at least the time needed to eliminate the study intervention after the last dose of study intervention. In addition, the participant agrees not to donate eggs (ova, oocytes) to others or freeze/store eggs during this period for the purpose of reproduction. The length of time required to continue contraception for the study intervention R-Dx-d is 210 days after the last dose\n\nExclusion Criteria:\n\nThe main exclusion criteria include but are not limited to the following:\n\n* Arms A-E:\n\n  * Has received prior systemic anticancer therapy including investigational agents within 4 weeks before start of study treatment\n  * Has received prior radiotherapy within 2 weeks of start of study treatment\n  * Has received lung radiation therapy \\>30 Gray (Gy) within 6 months before the first dose of study treatment\n  * Has received a live or live attenuated vaccine within 30 days before the first dose of study treatment\n* Has a known additional malignancy that is progressing or has required active treatment within the past 3 years\n* Has known active central nervous system (CNS) metastases and/or carcinomatous meningitis. Participants with brain metastases may participate only if they satisfy all of the following: completed treatment (e.g., whole brain radiation treatment, stereotactic radiosurgery, or equivalent) ≥14 days before the first dose of study intervention; have no evidence of new or enlarging brain metastases confirmed by post-treatment repeat brain imaging (using the same modality) performed ≥4 weeks after pretreatment brain imaging; and are neurologically stable without the need for steroids for ≥7 days before the first dose of study intervention as per local site assessment. Participants with untreated brain metastases will be allowed if they are asymptomatic, the investigator determines there is no immediate CNS-specific treatment required, there is no significant surrounding edema, and the brain metastases are of 5 millimeter (mm) or less in size and 3 or less in number.\n* Has a history of severe hypersensitivity reaction (≥Grade 3) to any study treatment and/or any of its excipients\n* Has an active autoimmune disease that has required systemic treatment in past 2 years except replacement therapy (eg, thyroxine, insulin, or physiologic corticosteroid)\n* Has an active infection requiring systemic therapy\n* Arms A-D:\n\n  * Has had major surgery within 3 weeks before first dose of study treatment\n  * Has a preexisting ≥Grade 3 gastrointestinal or non-gastrointestinal fistula\n  * Has clinically significant cardiovascular disease or major arterial thromboembolic event within 12 months before first dose of study intervention, including New York Heart Association Class III or IV congestive heart failure, unstable angina, myocardial infarction, cerebral vascular accident, or cardiac arrhythmia associated with hemodynamic instability\n  * Has active hemoptysis (bright red blood of at least 0.5 teaspoon) within 3 weeks before the first dose of study treatment\n  * Has gastrointestinal malabsorption or any other condition that might affect oral study intervention absorption\n  * Has serious nonhealing wound, ulcer, or bone fracture within 28 days before the start of study treatment\n  * Has any major hemorrhage or venous thromboembolic events within 3 months before the start of study treatment\n  * Has a history of inflammatory bowel disease\n  * Has a history of a gastrointestinal perforation within 6 months before the start of study treatment\n  * Has a known history of, or active, neurologic paraneoplastic syndrome\n  * Has received prior therapy with a receptor tyrosine kinase (RTK) inhibitor or anti-cytotoxic T-lymphocyte-associated protein 4 (CTLA-4), anti-immunoglobulin-like transcript (ILT)-4, or anti-lymphocyte-activation gene 3 (LAG-3) agents\n  * Has received prior therapy with an anti-PD-1/L1 agent and was permanently discontinued from that treatment due to a treatment-related adverse event\n  * Has received an investigational agent or has used an investigational device within 4 weeks prior to study intervention administration\n  * Has radiographic evidence of encasement or invasion of a major blood vessel, or of intratumoral cavitation\n  * Has symptomatic ascites, pleural effusion, or pericardial effusion\n  * Has a diagnosis of immunodeficiency or is receiving chronic systemic steroid therapy (in dosing exceeding 10 mg daily of prednisone equivalent) or any other form of immunosuppressive therapy within 7 days prior the first dose of study treatment\n  * Has a known history of Human Immunodeficiency Virus (HIV) infection\n  * Has concurrent active HBV or HCV\n  * Has progressive disease as initial response to first-line systemic chemotherapy in combination with PD-1/L1 inhibitor for ES-SCLC\n  * Has had an allogenic tissue/solid organ transplant\n  * Has a history of (noninfectious) pneumonitis/interstitial lung disease that required steroids or has current pneumonitis/interstitial lung disease\n* Arm E:\n\n  * Received prior treatment with a CDH6-targeted agent or an ADC that consists of an exatecan derivative that is a topoisomerase I inhibitor (eg, trastuzumab deruxtecan, datopotamab deruxtecan)\n  * Has received an investigational agent or has used an investigational device within 4 weeks (or 5 half-lives, whichever is shorter) prior to study intervention administration\n  * Has Chronic steroid treatment (\\>10 mg/day prednisone \\[or equivalent\\] per day), except for inhaled steroids for asthma or COPD, mineralocorticoids (e.g., fludrocortisone) for participants with orthostatic hypotension, topical steroids for mild skin conditions, low-dose supplemental corticosteroids for adrenocortical insufficiency, Premedication for treatment groups and/or premedication in case of any hypersensitivity, or intra-articular steroid injections\n  * Is an HIV-infected participants with a history of Kaposi's sarcoma and/or Multicentric Castleman's Disease\n  * Any history of pneumonitis/interstitial lung disease (ILD) irrespective of prior steroid use, current ILD, or suspected ILD, or ILD that cannot be ruled out at screening",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Safety and Efficacy Study of Investigational Agents as Monotherapy or in Combination With Pembrolizumab (MK-3475) for the Treatment of Extensive-Stage Small Cell Lung Cancer (ES-SCLC) in Need of Second-Line Therapy (MK-3475-B98/KEYNOTE-B98)",
+      "nctId": "NCT04938817",
+      "officialTitle": "A Phase 1b/2 Study to Evaluate the Efficacy and Safety of Investigational Agents as Monotherapy or in Combination With Pembrolizumab for the Treatment of Participants With PD-1/L1-refractory Extensive-Stage Small Cell Lung Cancer in Need of Second-Line Therapy (KEYNOTE-B98)",
+      "orgStudyIdInfo": {
+        "id": "3475-B98"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Merck Sharp & Dohme LLC"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "MSD",
+          "id": "MK-3475-B98",
+          "type": "OTHER"
+        },
+        {
+          "domain": "MSD",
+          "id": "KEYNOTE-B98",
+          "type": "OTHER"
+        },
+        {
+          "domain": "EU CT",
+          "id": "2023-507687-38-00",
+          "type": "REGISTRY"
+        },
+        {
+          "domain": "UTN",
+          "id": "U1111-1296-5646",
+          "type": "REGISTRY"
+        },
+        {
+          "id": "2020-005628-12",
+          "type": "EUDRACT_NUMBER"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "description": "https://trialstransparency.msdclinicaltrials.com/pdf/ProcedureAccessClinicalTrialData.pdf",
+      "ipdSharing": "YES",
+      "url": "https://externaldatasharing-msd.com/"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "DLTs = ≥1 of the following treatment-related toxicities: Grade (G)4 nonhematologic toxicity; G4 hematologic toxicity lasting \\>7 days OR G4 platelet count decreased OR G3 platelet count decreased if associated with bleeding; G3 nonhematologic toxicity including G3 fatigue (lasting \\>3 days), G3 diarrhea, nausea, vomiting lasting ≥72 hours, G3 rash ≥7 days despite treatment, G3 uncontrolled hypertension; G3/4 nonhematologic laboratory abnormality if requires medical intervention, hospitalization, or persists for \\>1 week; G 3/4 febrile neutropenia, alanine aminotransferase, aspartate aminotransferase and/or bilirubin increase; drug-induced liver injury meeting the Hy's law; G4 creatinine increase; G4 electrolyte abnormalities; treatment related adverse event causing study intervention discontinuation during the first 21 days or administration delay \\>14 days during the first 21 days; G5 toxicity. The number of participants with ≥1 DLTs in the safety lead-in phase will be presented.",
+          "measure": "Number of Participants Experiencing Dose-Limiting Toxicities (DLTs)",
+          "timeFrame": "Up to 21 days in Cycle 1 (Cycle 1 = 21 days)"
+        },
+        {
+          "description": "An AE is any untoward medical occurrence in a clinical study participant, temporally associated with the use of study intervention, whether or not considered related to the study intervention. AE can therefore be any unfavorable and unintended sign (including an abnormal laboratory finding), symptom, or disease (new or exacerbated) temporally associated with the use of a study intervention. The number of participants who experience at least one AE will be presented.",
+          "measure": "Number of Participants Who Experience at Least One Adverse Event (AE)",
+          "timeFrame": "Up to approximately 60 months"
+        },
+        {
+          "description": "An AE is any untoward medical occurrence in a clinical study participant, temporally associated with the use of study intervention, whether or not considered related to the study intervention. AE can therefore be any unfavorable and unintended sign (including an abnormal laboratory finding), symptom, or disease (new or exacerbated) temporally associated with the use of a study intervention. The number of participants who discontinue study treatment due to an AE will be presented.",
+          "measure": "Number of Participants Who Discontinue Study Treatment Due to an Adverse Event (AE)",
+          "timeFrame": "Up to approximately 60 months"
+        },
+        {
+          "description": "ORR is defined as the percentage of participants with Complete Response (CR: disappearance of all target lesions) or Partial Response (PR: at least a 30% decrease in the sum of diameters of target lesions) per RECIST 1.1 that has been modified for this study to include a maximum of 10 target lesions and a maximum of 5 target lesions per organ. The percentage of participants who experience CR or PR as assessed by Blinded Independent Central Review (BICR) will be presented.",
+          "measure": "Objective Response Rate (ORR) Per Response Evaluation Criteria In Solid Tumors Version 1.1 (RECIST 1.1)",
+          "timeFrame": "Up to approximately 60 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "PFS is defined as the time from randomization to the first radiographic disease progression (PD) or death due to any cause, whichever occurs first. PD is defined as at least a 20% increase in the sum of diameters (SOD) of target lesions. In addition to the relative increase of 20%, the sum must also demonstrate an absolute increase of at least 5 mm. The appearance of one or more new lesions is also considered PD. RECIST 1.1 has been modified for this study to include a maximum of 10 target lesions and a maximum of 5 target lesions per organ. PFS as assessed by blinded independent central review (BICR) will be presented.",
+          "measure": "Progression-free Survival (PFS) Per Response Evaluation Criteria In Solid Tumors Version 1.1 (RECIST 1.1)",
+          "timeFrame": "Up to approximately 60 months"
+        },
+        {
+          "description": "For participants who demonstrate a confirmed Complete Response (CR: disappearance of all target lesions) or Partial Response (PR: at least a 30% decrease in the sum of diameters of target lesions), DOR is defined as the time from first documented evidence of CR or PR until progressive disease (PD) or death due to any cause, whichever occurs first. Per RECIST 1.1, PD is defined as at least a 20% increase in the sum of diameters (SOD) of target lesions. In addition to the relative increase of 20%, the sum must also demonstrate an absolute increase of at least 5 mm. The appearance of one or more new lesions is also considered PD. RECIST 1.1 has been modified for this study to include a maximum of 10 target lesions and a maximum of 5 target lesions per organ. DOR as assessed by Blinded Independent Central Review (BICR) will be presented.",
+          "measure": "Duration of Response (DOR) Per Response Evaluation Criteria In Solid Tumors Version 1.1 (RECIST 1.1)",
+          "timeFrame": "Up to approximately 60 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Merck Clinical Trials Information",
+          "url": "http://merckclinicaltrials.com"
+        },
+        {
+          "label": "Plain Language Summary",
+          "url": "https://msd.trialsummaries.com/Study/StudyDetails?id=26347&tenant=MT_MSD_9011"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Daiichi Sankyo"
+        }
+      ],
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Merck Sharp & Dohme LLC"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2029-12-10",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-06-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-05-28",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2029-12-10",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2021-08-19",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-05",
+      "studyFirstPostDateStruct": {
+        "date": "2021-06-24",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-06-21",
+      "studyFirstSubmitQcDate": "2021-06-21"
+    }
+  }
+}

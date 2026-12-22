@@ -1,0 +1,484 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "3D conformal thoracic radiotherapy at a total dose of 45 Gy in 30 fractions, 2 fractions per day, 5 days a week",
+          "interventionNames": [
+            "Radiation: 45 Gy in 30 fractions"
+          ],
+          "label": "A",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "3D conformal thoracic radiotherapy at a total dose of 60 Gy in 40 fractions, 2 fractions per day, 5 days a week",
+          "interventionNames": [
+            "Radiation: 60 Gy in 40 fractions"
+          ],
+          "label": "B",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "A"
+          ],
+          "description": "3D conformal thoracic radiotherapy at a total dose of 45 Gy in 30 fractions, 2 fractions per day, 5 days a week",
+          "name": "45 Gy in 30 fractions",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "B"
+          ],
+          "description": "3D conformal thoracic radiotherapy at a total dose of 60 Gy in 40 fractions, 2 fractions per day, 5 days a week. If doses to organs at risk exceed normal tissue tolerance, the dose may be lowered to a minimum of 54 Gy.",
+          "name": "60 Gy in 40 fractions",
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Carcinoma"
+      ],
+      "keywords": [
+        "Radiotherapy",
+        "Radiotherapy dosage",
+        "Dose fractionation",
+        "Radiotherapy, image-guided",
+        "Thorax"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Copenhagen",
+          "country": "Denmark",
+          "facility": "Rigshospitalet København",
+          "geoPoint": {
+            "lat": 55.67594,
+            "lon": 12.56553
+          }
+        },
+        {
+          "city": "Odense",
+          "country": "Denmark",
+          "facility": "Odense University Hospital",
+          "geoPoint": {
+            "lat": 55.39594,
+            "lon": 10.38831
+          }
+        },
+        {
+          "city": "Ålesund",
+          "country": "Norway",
+          "facility": "Ålesund sykehus",
+          "geoPoint": {
+            "lat": 62.47225,
+            "lon": 6.15492
+          }
+        },
+        {
+          "city": "Bergen",
+          "country": "Norway",
+          "facility": "Haukeland Universitetssykehus",
+          "geoPoint": {
+            "lat": 60.39299,
+            "lon": 5.32415
+          }
+        },
+        {
+          "city": "Drammen",
+          "country": "Norway",
+          "facility": "Vestre Viken HF, Drammen Sykehus",
+          "geoPoint": {
+            "lat": 59.74389,
+            "lon": 10.20449
+          }
+        },
+        {
+          "city": "Førde",
+          "country": "Norway",
+          "facility": "Førde Sentralsykehus",
+          "geoPoint": {
+            "lat": 61.45217,
+            "lon": 5.85717
+          }
+        },
+        {
+          "city": "Gjøvik",
+          "country": "Norway",
+          "facility": "Sykehuset Innlandet Gjøvik",
+          "geoPoint": {
+            "lat": 60.79574,
+            "lon": 10.69155
+          }
+        },
+        {
+          "city": "Haugesund",
+          "country": "Norway",
+          "facility": "Haugesund sykehus",
+          "geoPoint": {
+            "lat": 59.41378,
+            "lon": 5.268
+          }
+        },
+        {
+          "city": "Levanger",
+          "country": "Norway",
+          "facility": "Sykehuset Levanger",
+          "geoPoint": {
+            "lat": 63.74644,
+            "lon": 11.29963
+          }
+        },
+        {
+          "city": "Namsos",
+          "country": "Norway",
+          "facility": "Sykehuset Namsos",
+          "geoPoint": {
+            "lat": 64.46624,
+            "lon": 11.49572
+          }
+        },
+        {
+          "city": "Oslo",
+          "country": "Norway",
+          "facility": "Akershus Universitetssykehus",
+          "geoPoint": {
+            "lat": 59.91273,
+            "lon": 10.74609
+          }
+        },
+        {
+          "city": "Oslo",
+          "country": "Norway",
+          "facility": "Oslo Universitetssykehus, Radiumhospitalet",
+          "geoPoint": {
+            "lat": 59.91273,
+            "lon": 10.74609
+          }
+        },
+        {
+          "city": "Sarpsborg",
+          "country": "Norway",
+          "facility": "Sykehuset Østfold (Kalnes/Sarpsborg)",
+          "geoPoint": {
+            "lat": 59.28391,
+            "lon": 11.10962
+          }
+        },
+        {
+          "city": "Stavanger",
+          "country": "Norway",
+          "facility": "Universitetssjukehuset i Stavanger",
+          "geoPoint": {
+            "lat": 58.97005,
+            "lon": 5.73332
+          }
+        },
+        {
+          "city": "Tromsø",
+          "country": "Norway",
+          "facility": "University Hospital of North Norway, Pulmonology Department",
+          "geoPoint": {
+            "lat": 69.6489,
+            "lon": 18.95508
+          }
+        },
+        {
+          "city": "Trondheim",
+          "country": "Norway",
+          "facility": "Cancer Clinic at St. Olavs Hospital",
+          "geoPoint": {
+            "lat": 63.43049,
+            "lon": 10.39506
+          }
+        },
+        {
+          "city": "Gävle",
+          "country": "Sweden",
+          "facility": "Gävle Sjukhus",
+          "geoPoint": {
+            "lat": 60.67452,
+            "lon": 17.14174
+          }
+        },
+        {
+          "city": "Gothenburg",
+          "country": "Sweden",
+          "facility": "Sahlgrenska Sjukehuset",
+          "geoPoint": {
+            "lat": 57.70716,
+            "lon": 11.96679
+          }
+        },
+        {
+          "city": "Lund",
+          "country": "Sweden",
+          "facility": "Skånes universitetssjukhus",
+          "geoPoint": {
+            "lat": 55.70584,
+            "lon": 13.19321
+          }
+        },
+        {
+          "city": "Örebro",
+          "country": "Sweden",
+          "facility": "Universitetssjukehuset i Ôrebro",
+          "geoPoint": {
+            "lat": 59.27412,
+            "lon": 15.2066
+          }
+        },
+        {
+          "city": "Stockholm",
+          "country": "Sweden",
+          "facility": "Karolinska University Hospital",
+          "geoPoint": {
+            "lat": 59.32938,
+            "lon": 18.06871
+          }
+        },
+        {
+          "city": "Umeå",
+          "country": "Sweden",
+          "facility": "Norrlands Universitetssjukehus",
+          "geoPoint": {
+            "lat": 63.82842,
+            "lon": 20.25972
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The majority of patients with limited disease small cell lung cancer (SCLC) experience recurrent disease despite receiving concurrent chemoradiotherapy. New agents and dose-escalation of chemotherapy have not provided a survival benefit. Local failure accounts for high proportion of recurrences. Improved thoracic radiotherapy (TRT) might increase local control and thus reduce the recurrence rate and prolong survival. Positron emission tomography (PET CT) is better for staging of SCLC than computer tomography (CT) and bone scan. More precise localization of tumors leads to more accurate definition of target volumes for TRT and reduce the radiation dose to normal tissue. A large proportion of patients relapse and die within one and two year after therapy. Few patients survive longer than three years. Thus, two-year survival is considered a clinically highly relevant measure of efficacy.\n\nThe aim of this study is to compare two schedules of TRT with respect to local control, progression free survival, overall survival, toxicity and health-related quality of life. In addition patients who have the best outcomes and tolerate chemoradiotherapy will be characterized (e.g. clinical characteristics, blood biomarkers, body composition)."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 177,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically confirmed small-cell lung cancer (SCLC)\n* Limited disease (stage II-III)\n* Stage I if ineligible for surgery\n* Eastern Cooperative Oncology Group (ECOG) Performance 0-2\n* Measureable disease according to the Response Evaluation Criteria In Solid Tumors (RECIST) 1.1\n* Adequate organ function defined as: (a) Serum serum alanine transaminase (ALT) ≤ 3 x upper limit of normal (ULN); (b) Total serum bilirubin ≤ 1.5 x ULN; (c) Absolute neutrophil count (ANC) ≥ 1.5 x 109/L; (d) Platelets ≥ 100 x 109/L; (e) Creatinine \\< 100 µmol/L and calculated creatinine-clearance \\> 50 ml/min. If calculated creatinine-clearance is \\< 50 ml/min, an ethylene diamine tetra-acetic acid (EDTA) clearance should be performed.\n* Pulmonary function: Forced Expiratory Volume in One Second (FEV1) \\> 1 l or 30 % of predicted value and diffusing capacity of the lungs for carbon monoxide (DLCO) \\> 30 % of predicted value\n* All fertile patients should use safe contraception\n* Written informed consent\n\nExclusion Criteria:\n\n* prior systemic therapy for small-cell lung cancer\n* Previous radiotherapy to the thorax\n* malignant cells in pericardial or pleural fluid (at least one sample should be analysed if pleural fluid is present\n* serious concomitant systemic disorders (for example active infection, unstable cardiovascular disease) that in the opinion of the investigator would compromise the patient's ability to complete the study or interfere with the evaluation of the efficacy and safety of the study treatment\n* conditions - medical, social, psychological - which could prevent adequate information and follow-up\n* clinically active cancer other than SCLC. Hormonal therapy for prostate cancer or breast cancer and basocellular carcinoma of the skin is allowed\n* pregnancy, lactation",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "THORA",
+      "briefTitle": "Two Schedules of Hyperfractionated Thoracic Radiotherapy in Limited Disease Small Cell Lung Cancer",
+      "nctId": "NCT02041845",
+      "officialTitle": "A Randomized Phase II Study Comparing Two Schedules of Hyperfractionated Thoracic Radiotherapy in Limited Disease Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "2013/2163"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Norwegian University of Science and Technology"
+      }
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "description": "All patients will be included in these analyses. Blood will be collected, the study group will define which markers to analyze when all patients have been enrolled.",
+          "measure": "Exploratory analyses of associations between characteristics and blood biomarkers - and outcomes of therapy",
+          "timeFrame": "3 years"
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "measured for all patients from the date of the first day of the first course of chemotherapy until the date of death from any cause (or last contact/observation if lost to follow-up - or the follow-up is completed before all patients die).",
+          "measure": "survival",
+          "timeFrame": "2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "measured for all patients from the date of the first day of the first course of PE to the first date of objective progression (according to RECIST 1.1) of disease or of death from any cause. For each patient who has not died or has non-progression at the cut-off date for the analysis, PFS will be censored at the date of the patient's last tumor assessment prior to the cut-off date. Statistical survival analyses will be done with Kaplan Meier. Log rank test will be used for comparing groups.",
+          "measure": "progression free survival (PFS)",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "Proportion of all patients who experience disease recurrence within radiotherapy fields assessed by comparing dose plans and follow-up CT scans.",
+          "measure": "Local control",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "measured for all patients from the date of the first day of the first course of chemotherapy until the date of death from any cause (or last contact/observation if lost to follow-up - or the follow-up is completed before all patients die).",
+          "measure": "overall survival",
+          "timeFrame": "3 years"
+        },
+        {
+          "description": "assessed for all patients receiving at least one course of chemotherapy from reported blood values and adverse event. Classified and graded according to CTCAE 4.0. Compared using Pearson's Chi-square and Fischer's exact tests.",
+          "measure": "toxicity",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "assessed from completed questionnaires. Patients will report HRQoL on the European Organisation for Research and Treatment of Cancer (EORTC) Quality of Life Questionnaire (QLQ) C30 and the lung cancer specific module LC13. The QLQ-C30 measures fundamental aspects of HRQoL and symptoms commonly reported by cancer patients in general, the LC13 measures symptoms commonly associated with lung cancer and its treatment.\n\nAll HRQoL scores will be transformed to a scale from 0 to 100 according to the EORTC scoring manual. A difference in mean scores of \\>10 is considered clinically relevant. For group comparisons of baseline scores during and after chemotherapy, and changes in scores from baseline, the Mann-Whitney test will be used. Primary HRQoL-endpoints are dysphagia and dyspnea.",
+          "measure": "health related quality of life (HRQoL)",
+          "timeFrame": "From baseline, before and after radiotherapy and then at follow-up every 3 months until 24 months after start of chemotherapy. Then every 6 months until 5 year after start of therapy"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Gronberg BH, Killingberg KT, Flotten O, Brustugun OT, Hornslien K, Madebo T, Langer SW, Schytte T, Nyman J, Risum S, Tsakonas G, Engleson J, Halvorsen TO. High-dose versus standard-dose twice-daily thoracic radiotherapy for patients with limited stage small-cell lung cancer: an open-label, randomised, phase 2 trial. Lancet Oncol. 2021 Mar;22(3):321-331. doi: 10.1016/S1470-2045(20)30742-7.",
+          "pmid": "33662285",
+          "type": "RESULT"
+        },
+        {
+          "citation": "Gronberg BH, Killingberg KT, Flotten O, Bjaanaes MM, Brustugun OT, Madebo T, Langer SW, Risumlund SL, Schytte T, Helbekkmo N, Neumann K, Yksnoy O, Engleson J, Fluge S, Naustdal T, Giske LE, Nyman J, Tsakonas G, Halvorsen TO. High-Dose Versus Standard-Dose Twice-Daily Thoracic Radiotherapy in Limited-Stage SCLC: Final Survival Data, Long-Term Toxicity, and Relapse Patterns in a Randomized, Open-Label, Phase II Trial. J Thorac Oncol. 2025 Aug;20(8):1108-1119. doi: 10.1016/j.jtho.2025.04.007. Epub 2025 Apr 19.",
+          "pmid": "40258573",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Taranova E, Aanerud M, Halvorsen TO, Killingberg KT, Slaaen M, Gronberg BH. Associations Between Patient-Reported Nutritional Status, Toxicity, and Survival in Limited-Stage SCLC. JTO Clin Res Rep. 2024 Nov 12;6(1):100764. doi: 10.1016/j.jtocrr.2024.100764. eCollection 2025 Jan.",
+          "pmid": "39802818",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Killingberg KT, Gronberg BH, Slaaen M, Kirkevold O, Halvorsen TO. Treatment Outcomes of Older Participants in a Randomized Trial Comparing Two Schedules of Twice-Daily Thoracic Radiotherapy in Limited-Stage SCLC. J Thorac Oncol. 2023 Jun;18(6):803-812. doi: 10.1016/j.jtho.2023.01.012. Epub 2023 Jan 27.",
+          "pmid": "36716960",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Killingberg KT, Halvorsen TO, Flotten O, Brustugun OT, Langer SW, Nyman J, Hornslien K, Madebo T, Schytte T, Risum S, Tsakonas G, Engleson J, Gronberg BH. Patient-reported health-related quality of life from a randomized phase II trial comparing standard-dose with high-dose twice daily thoracic radiotherapy in limited stage small-cell lung cancer. Lung Cancer. 2022 Apr;166:49-57. doi: 10.1016/j.lungcan.2022.02.002. Epub 2022 Feb 8.",
+          "pmid": "35183991",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "St. Olavs Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "Oslo University Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "University Hospital of North Norway"
+        },
+        {
+          "class": "OTHER_GOV",
+          "name": "Sorlandet Hospital HF"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Norwegian University of Science and Technology"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2033-12-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-14",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-13",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2020-07-29",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2014-07-08",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-10",
+      "studyFirstPostDateStruct": {
+        "date": "2014-01-22",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2014-01-14",
+      "studyFirstSubmitQcDate": "2014-01-18"
+    }
+  }
+}

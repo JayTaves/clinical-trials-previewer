@@ -1,0 +1,295 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D017239",
+          "term": "Paclitaxel"
+        },
+        {
+          "id": "D043823",
+          "term": "Taxoids"
+        },
+        {
+          "id": "D043822",
+          "term": "Cyclodecanes"
+        },
+        {
+          "id": "D003516",
+          "term": "Cycloparaffins"
+        },
+        {
+          "id": "D006840",
+          "term": "Hydrocarbons, Alicyclic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D004224",
+          "term": "Diterpenes"
+        },
+        {
+          "id": "D013729",
+          "term": "Terpenes"
+        },
+        {
+          "id": "D000418",
+          "term": "Albumins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000068196",
+          "term": "Albumin-Bound Paclitaxel"
+        },
+        {
+          "id": "C000632826",
+          "term": "sintilimab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "IBI308 Combined with Albumin-Bound Paclitaxe",
+          "interventionNames": [
+            "Drug: Paclitaxel/Albumin-Bound Paclitaxel",
+            "Drug: IBI308"
+          ],
+          "label": "IBI308 + Paclitaxel/Albumin-Bound Paclitaxel",
+          "type": "OTHER"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "IBI308 + Paclitaxel/Albumin-Bound Paclitaxel"
+          ],
+          "description": "Paclitaxel 175mg/m2 IV on day 1of 21 days cycle ;Number of Cycles: 4-6; or Albumin-bound paclitaxel 130mg/m2 IV on day 1 and 8 of 21 days cycle ;Number of Cycles: 4-6;",
+          "name": "Paclitaxel/Albumin-Bound Paclitaxel",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "IBI308 + Paclitaxel/Albumin-Bound Paclitaxel"
+          ],
+          "description": "IBI308 200mg IV infusion, every 3 weeks,until disease progress or intolerable toxicity,used up to 1 year (or 16 cycles)",
+          "name": "IBI308",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-Stage Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "SCLC"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "[name removed]",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "state": "Beijing Municipality",
+          "status": "RECRUITING",
+          "zip": "100021"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial studies how well IBI308 combined with paclitaxel/albumin-bound paclitaxel work in treating participants with small cell lung cancer after failing to platinum-etoposide chemotherapy.",
+      "detailedDescription": "Primary objective :\n\nTo estimate progression free survival (PFS) probability of patient who recurrent SCLC treated with IBI308 combined with paclitaxel/abumin-bound paclitaxel following progression on platinum-etoposide chemotherapy.\n\nSecondary Objectives:\n\nI.To evaluate the objective remission rate (ORR), disease control rate. (DCR),durative time of remission ( DoR）and overall survival (OS) of IBI308 combined with paclitaxel/abumin-bound paclitaxel following progression on platinum-etoposide chemotherapy.\n\nII.To evaluate the safety of IBI308 combined with paclitaxel/abumin-bound paclitaxel following progression on platinum-etoposide chemotherapy.\n\nExploratory Objectives To evaluate the correlation of biomarkers with efficacy and toxicity."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "interventionModelDescription": "SCLC patients who have failed platinum-etoposide chemotherapy",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Signed informed consent;\n2. Over 18 years old and below 70 years old;\n3. Histologically confirmed small-cell lung cancer;\n4. Extensive disease(ED) according to the criteria of the Veteran's Administration Lung Cancer Group: (disease extended is defined as a disease beyond hemi thorax and supraclavicular lymph node areas.);\n5. ED-SCLC treated with platinum-etoposide chemotherapy ,followed by disease progression or recurrence.\n6. Availability of a biomarker detection tissue biopsy is required;\n7. Eastern Cooperative Oncology Group (ECOG) performance status 0\\~1;\n8. Life expectancy of greater than 12 weeks;\n9. Participants may have evaluable or measurable disease, defined as at least one lesion（no previous radiotherapy）that can be accurately measured in at least one dimension with spiral CT scan, MRI within the past 28 days;\n10. Women of child-bearing potential and men must agree to use adequate contraception prior to initiation of therapy and until to 6 month after this study;\n11. White blood cell ≥ 3.5 × 109/L, absolute neutrophil count ≥1.5 × 109/L, platelet ≥100× 109/L and hemoglobin ≥9.0 g/dL;\n12. Aspartate transferase,alanine aminotransferase ≤ 2.5 x ULN except in case of liver metastases (5 x ULN); Total bilirubin ≤1.5 x ULN except in case of Gilbert syndrome (3.0 mg/dL); Albumin≥3 g/dL;\n13. Serum creatinine ≤1.5×ULN OR creatinine clearance≥40 mL/min;\n14. Lipase \\< 1.5 x ULN except in case of having no clinical or imaging evidence of pancreatitis; Amylase ≤1.5 x ULN except in case of having no clinical or imaging evidence of pancreatitis; Alkaline phosphatase (ALP) ≤ 2.5 ULN except in case of bone metastasis;\n\nExclusion Criteria:\n\n1. Mixed lung cancer or other types of lung cancer;\n2. Prior immunotherapy, included but not limited to cytotoxic T lymphocyte-associated antigen-4 (CTLA-4) inhibitors, PD-1 inhibitors, PD-L1/2 inhibitors or other drugs targeting T cells;\n3. Received high-dose radiation therapy in thoracic field within the past 6 months, Dt (\\> 30 Gy);\n4. Active or untreated central nervous system (CNS) metastases;\n5. Patients with cytologically positive pleural, peritoneal or pericardial fluid are not eligible;\n6. History of autoimmune disease.Patients with a history of hypothyroidism origin autoimmune treated with a stable dose replacement therapy may be eligible for this study. Patients with controlled type 1 diabetes treated with insulin are eligible in this study;\n7. Corticosteroid with a daily dose over 10 mg prednisolone or other immunosuppressive agents were used within 14 days before the first cycle;\n8. Patients should not receive a vaccine during the four weeks preceding the day 1 of cycle 1, and shall not receive a vaccine during the study;\n9. Idiopathic pulmonary fibrosis history, radioactive pneumonia requiring steroid therapy, organizing pneumonia (eg, bronchiolitis obliterans), drug-induced lung disease, idiopathic pulmonary or active signs of pneumonia or interstitial lung infiltrate (any cause) detected on the lung scan selection;\n10. History of active Bacillus Tuberculosis;\n11. Except hair loss and fatigue, toxicities caused by previous anti-cancer therapies need to be restored to \\< CTCAE 4.03 grade 1 before starting treatment on protocol;\n12. History of any one or more of the following conditions within the past 6 months:symptomatic peripheral vascular disease, pulmonary embolism or untreated deep venous thrombosis (DVT), cerebrovascular accident or transient ischemic attack;\n13. History of any one or more of the following conditions within the past 6 months: gastrointestinal ulcer, gastrointestinal perforation, corrosive esophagitis or gastritis, inflammatory bowel disease or diverticulitis, abdominal fistula, tracheoesophageal fistula or abdominal abscess;\n14. History of any one or more of the following cardiovascular conditions: Class III or IV congestive heart failure, as defined by the New York Heart Association; Unstable angina; Myocardial infarction within the past 6 months; Supraventricular or ventricular arrhythmia requires treatment or intervention;\n15. Severe uncontrolled hypertension (systolic blood pressure ≥160 mmHg and/or diastolic blood pressure ≥ 100mmHg);\n16. Tumors compress surrounding vital organs, such as the esophagus, with associated symptoms;\n17. Uncontrolled hypercalcemia;\n18. History of allergic reactions attributed to compounds of similar chemical or biologic composition to monoclonal antibody;\n19. Prior malignancy. Note: Patients who have had another malignancy and were treated more than 5 years ago and have since been considered cured, or patients with a history of basocellular skin carcinoma or in situ carcinoma of the uterine cervix are eligible;\n20. Mental illness, alcoholism, inability to quit smoking, drug abuse or drug abuse;\n21. History of human immunodeficiency virus infection or has known active Hepatitis B (e.g., HBsAg reactive) or Hepatitis C Virus (HCV) (e.g., HCV RNA is detected).\n22. Pregnant or lactating female;\n23. Any type of systemic anticancer therapy (chemotherapy or experimental drugs) within 4 weeks of starting treatment on protocol;\n24. Other situations judged by researchers;",
+      "healthyVolunteers": false,
+      "maximumAge": "70 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Efficacy and Safety of IBI308 and Paclitaxel/Albumin Paclitaxel for SCLC Patients Who Failed Etoposide Chemotherapy",
+      "nctId": "NCT04056949",
+      "officialTitle": "The Efficacy and Safety of IBI308 Combined With Paclitaxel/Albumin-Bound Paclitaxel as Second-Line Therapy in Treating Patients With Extensive-Stage Small Cell Lung Cancer That Relapsed After Failing to Platinum-Etoposide Chemotherapy",
+      "orgStudyIdInfo": {
+        "id": "NCC1977"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Peking Union Medical College"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "progression-free survival (PFS)",
+          "timeFrame": "12 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "overall survival (OS)",
+          "timeFrame": "12 months"
+        },
+        {
+          "measure": "disease control rate (DCR)",
+          "timeFrame": "12 months"
+        },
+        {
+          "measure": "durative time of remission ( DoR）",
+          "timeFrame": "12 months"
+        },
+        {
+          "measure": "objective remission rate (ORR)",
+          "timeFrame": "12 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "isUsExport": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Peking Union Medical College"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Peking Union Medical College",
+        "type": "SPONSOR_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2021-12-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2019-08-14",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2019-08-13",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2021-02-01",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2019-08-05",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2019-08",
+      "studyFirstPostDateStruct": {
+        "date": "2019-08-14",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-08-09",
+      "studyFirstSubmitQcDate": "2019-08-13"
+    }
+  }
+}

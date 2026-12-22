@@ -1,0 +1,213 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D004358",
+          "term": "Drug Therapy"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants receive 6 cycles of first-line Serplulimab plus chemotherapy, And MRD testing was performed before treatment, after 2 cycles of treatment, after 6 cycles of treatment, 6 months after the end of chemotherapy, and 1 year after the end of chemotherapy.",
+          "interventionNames": [
+            "Drug: Serplulimab plus chemotherapy"
+          ],
+          "label": "Serplulimab and chemotherapy"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Serplulimab and chemotherapy"
+          ],
+          "description": "Serplulimab: 4.5 mg/kg via intravenous infusion on Day 1 of each 21-day cycle. Chemotherapy drugs: etoposide + carboplatin/cisplatin Etoposide: 300 mg/m2 via intravenous infusion, administered in 3-week (21 days) cycles for a maximum of 6 cycles.\n\nCarboplatin: 300 mg/m2 via intravenous infusion, administered in 3-week (21 days) cycles for a maximum of 6 cycles.\n\nCisplatin: 75 mg/m2 via intravenous infusion, administered in 3-week (21 days) cycles for a maximum of 6 cycles.",
+          "name": "Serplulimab plus chemotherapy",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer"
+      ],
+      "keywords": [
+        "Small Cell Lung Carcinoma"
+      ]
+    },
+    "contactsLocationsModule": {},
+    "descriptionModule": {
+      "briefSummary": "Small cell lung cancer (SCLC) is one of the most aggressive lung cancer subtypes, accounting for approximately 15-20% of total lung cancer cases. Although SCLC is relatively sensitive to chemotherapy, it is highly susceptible to recurrence. The advent of immunotherapy has revolutionized the clinical practice of oncology, and the newly released results of the ASTRUM-005 study have led to the incorporation of Serplulimab into the first-line treatment of extensive-stage SCLC. Although immunotherapy in combination with chemotherapy is currently the most promising regimen, due to the limited understanding of genetic alterations and the marked genetic heterogeneity of SCLC, treatment responsiveness varies greatly. Thus, there is an urgent need to find molecular biomarkers that can effectively predict prognosis and further suggest the effectiveness of this new treatment mode.\n\nMinimal residual disease (MRD) refers to the presence of tumor cells disseminated from the primary lesion to distant organs in patients who lack any clinical or radiological signs of metastasis or residual tumor cells left behind after local therapy that eventually lead to local recurrence. These years, the development of real-time, high-sensitivity liquid biopsy assays have enabled the identification of MRD in individual patients with cancer. Multiple studies have demonstrated that detection of MRD dynamics following definitive therapy for solid cancers is strongly prognostic and has extremely high positive predictive value for risk of recurrence and treatment efficacy.\n\nThe aim of this study was to explore the predictive value of MRD dynamics on disease prognosis before and after the first-line treatment of Serplulimab in combination with chemotherapy for extensive-stage SCLC."
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ESTIMATED"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Eastern Cooperative Oncology Group (ECOG) Performance Status of 0 or 2.\n* Have previously untreated and confirmed by histological and imaging examinations as extensive small cell lung cancer\n* Adequate organ function and expected survival time ≥ 12 weeks;\n* Evidence of post-menopausal status or negative urinary or serum pregnancy test for female pre-menopausal patients.\n\nKey Exclusion Criteria:\n\n* Presence of mixed carcinoma component on histology.\n* Patients with other active malignancies within 5 years prior to enrollment.\n* Known active autoimmune diseases.\n* Currently participate in an interventional clinical study treatment or have been treated with another drug or investigational device within 4 weeks prior to the first dose.\n* Use of immunosuppressive agents within 14 days prior to the first dose of study treatment.\n* Presence of other uncontrolled serious medical conditions.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Patient initially diagnosed with extensive small cell lung cancer at the First Hospital of Jilin University."
+    },
+    "identificationModule": {
+      "briefTitle": "Minimal Residual Disease Dynamic Monitoring in First-Line Serplulimab Plus Chemotherapy in Treatment of Extensive Small Cell Lung Cancer: An Observational Study",
+      "nctId": "NCT05873790",
+      "officialTitle": "A Prospective Observational Study of MRD Dynamic Monitoring in First-Line Serplulimab Plus Chemotherapy in Treatment of Extensive Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "23K048-001"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "The First Hospital of Jilin University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Defined as the time from the first dose of study drug to tumor progression or death due to any cause.",
+          "measure": "Progression-Free Survival (PFS)",
+          "timeFrame": "One year after the end of chemotherapy"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Defined as the time from the first dose of study drug to death due to any cause.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "One year after the end of chemotherapy"
+        },
+        {
+          "description": "Defined as the percentage of participants having complete response or partial response to protocol treatment. Objective response will be measured by RECIST 1.1.",
+          "measure": "Objective Response Rate (ORR)",
+          "timeFrame": "One year after the end of chemotherapy"
+        },
+        {
+          "description": "Defined as the proportion of patients with complete response, partial response, and stable disease.",
+          "measure": "Disease-Control Rate (DCR)",
+          "timeFrame": "One year after the end of chemotherapy"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "The First Hospital of Jilin University"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2024-12-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "NOT_YET_RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-05-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-05-16",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2024-06-30",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2023-06-01",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2023-04",
+      "studyFirstPostDateStruct": {
+        "date": "2023-05-24",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2023-05-16",
+      "studyFirstSubmitQcDate": "2023-05-16"
+    }
+  }
+}

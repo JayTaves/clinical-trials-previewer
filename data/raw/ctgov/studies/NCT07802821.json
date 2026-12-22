@@ -1,0 +1,381 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000707970",
+          "term": "tislelizumab"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Drug: QLC5508",
+            "Drug: QL2107"
+          ],
+          "label": "QLC5508 in combination with QL2107",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: Tislelizumab",
+            "Drug: Carboplatin",
+            "Drug: Cisplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Tislelizumab in Combination with Platinum-based Chemotherapy",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "QLC5508 in combination with QL2107"
+          ],
+          "description": "QLC5508 will be administered intravenously once every 3 weeks. Treatment will continue until disease progression or unacceptable toxicity, whichever occurs first.",
+          "name": "QLC5508",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "QLC5508 in combination with QL2107"
+          ],
+          "description": "QL2107 will be administered intravenously once every 3 weeks. Treatment will continue until disease progression or unacceptable toxicity. The maximum treatment duration for QL2107 will be 2 years.",
+          "name": "QL2107",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Tislelizumab in Combination with Platinum-based Chemotherapy"
+          ],
+          "description": "Tislelizumab will be administered intravenously once every 3 weeks. Treatment will continue until disease progression or unacceptable toxicity. The maximum treatment duration for Tislelizumab will be 2 years.",
+          "name": "Tislelizumab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Tislelizumab in Combination with Platinum-based Chemotherapy"
+          ],
+          "description": "Carboplatin will be administered intravenously once every 3 weeks. Carboplatin treatment will be administered for up to 4 cycles.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Tislelizumab in Combination with Platinum-based Chemotherapy"
+          ],
+          "description": "Cisplatin will be administered intravenously once every 3 weeks. Cisplatin treatment will be administered for up to 4 cycles.",
+          "name": "Cisplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Tislelizumab in Combination with Platinum-based Chemotherapy"
+          ],
+          "description": "Etoposide will be administered intravenously once every 3 weeks. Etoposide treatment will be administered for up to 4 cycles.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai East Hospital",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "status": "RECRUITING",
+          "zip": "200000"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This trial is a Phase III, randomized, open-label, multicenter study to evaluate the efficacy and safety of QLC5508 in combination with QL2107 versus Tislelizumab plus platinum and etoposide as first-line treatment in participants with extensive-stage small cell lung cancer."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 556,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age ≥18 years.\n2. Participants with histologically or cytologically confirmed Extensive-Stage Small Cell Lung Cancer (ES-SCLC) per the Veterans Administration Lung Cancer Study Group (VALG) staging system.\n3. No prior systemic treatment for ES-SCLC.\n4. At least one extracranial measurable lesion according to RECIST v1.1.\n5. Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1, without deterioration within 2 weeks prior to the first dose of study treatment.\n6. Life expectancy ≥12 weeks.\n7. Has adequate organ function.\n8. Male and female participants of reproductive/childbearing potential must agree to avoid pregnancy.\n9. Voluntarily sign the written informed consent form and comply with the protocol requirements.\n\nExclusion Criteria:\n\n1. Has received or undergoing any of the following treatment:\n\n   Previous or current treatment with B7-H3 targeted therapy. Previous or current treatment with topoisomerase I inhibitors.\n2. Participants with transformed Non-Small Cell Lung Cancer (NSCLC), epidermal growth factor receptor (EGFR) mutation-positive NSCLC that has transformed to SCLC, or mixed SCLC-NSCLC histology.\n3. Presence with active brain metastases, leptomeningeal metastasis, brainstem metastasis or spinal cord compression.\n4. Radiotherapy with a limited field of radiation within 2 weeks prior to the study treatment; more than 30% of the bone marrow irradiation or large-scale radiotherapy within 4 weeks prior to study treatment.\n5. Major surgery within 4 weeks prior to the study treatment.\n6. Unresolved AEs ≥ Grade 2 (CTCAE v6.0) from prior therapy.\n7. Previous or concurrent primary malignancies.\n8. History of severe heart disease or cerebrovascular disease.\n9. History of Severe or uncontrolled hypertension or diabetes mellitus.\n10. Severe infection within 4 weeks prior to study treatment; or uncontrolled active infection at screening.\n11. Known or suspected interstitial lung disease/non-infectious pneumonitis; or other moderate to severe pulmonary diseases that significantly impair respiratory function and may interfere with the detection or management of drug-related pulmonary toxicity.\n12. Known history of pre-existing or newly diagnosed autoimmune disease.\n13. History of severe neuropathy or mental disorders.\n14. History of severe hypersensitivity reaction, severe infusion reaction or idiosyncrasy to drugs chemically related to study drugs or any components of the study drugs.\n15. Unlikely to comply with study procedures and requirements in the opinion of the investigator.\n16. Any disease or condition that, in the opinion of the investigator, would compromise participant safety or interfere with study assessments.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study Comparing QLC5508 in Combination With QL2107 Versus Tislelizumab Plus Platinum-based Chemotherapy in Participants Wih Treatment-naïve Extensive-Stage Small Cell Lung Cancer",
+      "nctId": "NCT07802821",
+      "officialTitle": "A Phase III, Randomized, Controlled, Open-label Clinical Study to Compare the Efficacy and Safety of QLC5508 in Combination With QL2107 Versus Tislelizumab Plus Platinum-based Chemotherapy as First-line Treatment in Participants With Extensive-stage Small Cell Lung Cancer (SHENNONG-SCLC02)",
+      "orgStudyIdInfo": {
+        "id": "QLC5508-304"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Qilu Pharmaceutical Co., Ltd."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "OS is defined as the duration from the date of randomization to the date of death due to any cause.",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "Up to approximately 36 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "PFS is defined as the duration from the date of randomization to the date of first documented progressive disease (PD) based on investigator assessment, or death from any cause, whichever occurs first.",
+          "measure": "Progression-free survival (PFS)",
+          "timeFrame": "Up to approximately 36 months"
+        },
+        {
+          "description": "ORR is defined as the percentage of participants achieved complete response or partial response as assessed according to RECIST v1.1 criteria.",
+          "measure": "Objective response rate (ORR)",
+          "timeFrame": "Up to approximately 36 months"
+        },
+        {
+          "description": "DOR is defined as the duration from the first documented objective response to the first documented disease progression or death from any cause, whichever occurs first.",
+          "measure": "Duration of response (DOR)",
+          "timeFrame": "Up to approximately 36 months"
+        },
+        {
+          "description": "DCR is defined as the percentage of participants achieved complete response, partial response, or stable disease as assessed according to RECIST v1.1 criteria.",
+          "measure": "Disease control rate (DCR)",
+          "timeFrame": "Up to approximately 36 months"
+        },
+        {
+          "description": "The 6-month PFS rate is defined as the proportion of participants who have not experienced PD and who are alive at 6 months from the date of randomization.",
+          "measure": "6-month PFS rate",
+          "timeFrame": "Up to approximately 36 months"
+        },
+        {
+          "description": "The 12-month PFS rate is defined as the proportion of participants who have not experienced PD and who are alive at 12 months from the date of randomization.",
+          "measure": "12-month PFS rate",
+          "timeFrame": "Up to approximately 36 months"
+        },
+        {
+          "description": "The 12-month OS rate is defined as the proportion of participants who are alive at 12 months from the date of randomization.",
+          "measure": "12-month OS rate",
+          "timeFrame": "Up to approximately 36 months"
+        },
+        {
+          "description": "The 24-month OS rate is defined as the proportion of participants who are alive at 24 months from the date of randomization.",
+          "measure": "24-month OS rate",
+          "timeFrame": "Up to approximately 36 months"
+        },
+        {
+          "description": "TEAEs are defined as any adverse event (AE) that occurs after the initiation of study treatment, or any pre-existing condition that worsens in severity or frequency after the initiation of study treatment, regardless of the causal relationship to the study treatment.\n\nTEAEs will be graded and summarized by type, frequency, and severity according to the National Cancer Institute Common Terminology Criteria for Adverse Events (NCI CTCAE), version 6.0.",
+          "measure": "Treatment Emergent Adverse Event (TEAE)",
+          "timeFrame": "Up to approximately 36 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Qilu Pharmaceutical Co., Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2030-06-15",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-12-09",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-12-02",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2029-03-15",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-10-27",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-12",
+      "studyFirstPostDateStruct": {
+        "date": "2026-09-03",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-08-30",
+      "studyFirstSubmitQcDate": "2026-08-30"
+    }
+  }
+}

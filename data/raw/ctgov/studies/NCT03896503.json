@@ -1,0 +1,822 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D003581",
+          "term": "Cytodiagnosis"
+        },
+        {
+          "id": "D003584",
+          "term": "Cytological Techniques"
+        },
+        {
+          "id": "D019411",
+          "term": "Clinical Laboratory Techniques"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D003949",
+          "term": "Diagnostic Techniques, Surgical"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        },
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000598331",
+          "term": "berzosertib"
+        },
+        {
+          "id": "D001706",
+          "term": "Biopsy"
+        },
+        {
+          "id": "D013048",
+          "term": "Specimen Handling"
+        },
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2024-09-04",
+            "type": "ACTUAL"
+          }
+        }
+      },
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants receive topotecan hydrochloride IV over 30 minutes on days 1-5. Cycles repeat every 21 days in the absence of disease progression or unacceptable toxicity. Participants may crossover to Arm II at disease progression. Participants undergo a CT scan during screening and on study as well as a tumor biopsy during screening. Participants may also undergo blood sample collection during screening and on study.",
+          "interventionNames": [
+            "Procedure: Biopsy Procedure",
+            "Procedure: Biospecimen Collection",
+            "Procedure: Computed Tomography",
+            "Drug: Topotecan Hydrochloride"
+          ],
+          "label": "Cohort I Arm I (topotecan hydrochloride)",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Participants receive topotecan hydrochloride IV over 30 minutes on days 1-5 and berzosertib (M6620) IV over 60 minutes on days 2 and 5. Cycles repeat every 21 days in the absence of disease progression or unacceptable toxicity. Participants undergo a CT scan during screening and on study as well as a tumor biopsy during screening. Participants may also undergo blood sample collection during screening and on study.",
+          "interventionNames": [
+            "Drug: Berzosertib",
+            "Procedure: Biopsy Procedure",
+            "Procedure: Biospecimen Collection",
+            "Procedure: Computed Tomography",
+            "Drug: Topotecan Hydrochloride"
+          ],
+          "label": "Cohort I Arm II (topotecan hydrochloride, berzosertib (M6620))",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Cohort II: Participants receive topotecan hydrochloride IV over 30 minutes on days 1-5 and berzosertib (M6620) IV over 60 minutes on days 2 and 5. Cycles repeat every 21 days in the absence of disease progression or unacceptable toxicity. Participants undergo a CT scan during screening and on study as well as a tumor biopsy during screening. Participants may also undergo blood sample collection during screening and on study.",
+          "interventionNames": [
+            "Drug: Berzosertib",
+            "Procedure: Biopsy Procedure",
+            "Procedure: Biospecimen Collection",
+            "Procedure: Computed Tomography",
+            "Drug: Topotecan Hydrochloride"
+          ],
+          "label": "Cohort II (exploratory cohort: topotecan, berzosertib (M6620))",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Cohort I Arm II (topotecan hydrochloride, berzosertib (M6620))",
+            "Cohort II (exploratory cohort: topotecan, berzosertib (M6620))"
+          ],
+          "description": "Given IV",
+          "name": "Berzosertib",
+          "otherNames": [
+            "2-Pyrazinamine, 3-(3-(4-((Methylamino)methyl)phenyl)-5-isoxazolyl)-5-(4-((1-methylethyl)sulfonyl)phenyl)-",
+            "M 6620",
+            "M6620",
+            "VX 970",
+            "VX-970",
+            "VX970"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Cohort I Arm I (topotecan hydrochloride)",
+            "Cohort I Arm II (topotecan hydrochloride, berzosertib (M6620))",
+            "Cohort II (exploratory cohort: topotecan, berzosertib (M6620))"
+          ],
+          "description": "Undergo a tumor biopsy",
+          "name": "Biopsy Procedure",
+          "otherNames": [
+            "Biopsy",
+            "BIOPSY_TYPE",
+            "Bx"
+          ],
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Cohort I Arm I (topotecan hydrochloride)",
+            "Cohort I Arm II (topotecan hydrochloride, berzosertib (M6620))",
+            "Cohort II (exploratory cohort: topotecan, berzosertib (M6620))"
+          ],
+          "description": "Undergo blood sample collection",
+          "name": "Biospecimen Collection",
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Sample Collection",
+            "Specimen Collection"
+          ],
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Cohort I Arm I (topotecan hydrochloride)",
+            "Cohort I Arm II (topotecan hydrochloride, berzosertib (M6620))",
+            "Cohort II (exploratory cohort: topotecan, berzosertib (M6620))"
+          ],
+          "description": "Undergo a CT scan",
+          "name": "Computed Tomography",
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "Computerized Tomography (CT) scan",
+            "CT",
+            "CT Scan",
+            "Diagnostic CAT Scan",
+            "Diagnostic CAT Scan Service Type",
+            "tomography"
+          ],
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Cohort I Arm I (topotecan hydrochloride)",
+            "Cohort I Arm II (topotecan hydrochloride, berzosertib (M6620))",
+            "Cohort II (exploratory cohort: topotecan, berzosertib (M6620))"
+          ],
+          "description": "Given IV",
+          "name": "Topotecan Hydrochloride",
+          "otherNames": [
+            "Evotopin",
+            "Hycamptamine",
+            "Hycamtin",
+            "Nogitecan Hydrochloride",
+            "Potactasol",
+            "SKF S 104864 A",
+            "SKF S-104864-A",
+            "SKF S104864A",
+            "Topotec",
+            "Topotecan HCl",
+            "topotecan hydrochloride (oral)"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive Stage Lung Small Cell Carcinoma",
+        "Extrapulmonary Small Cell Neuroendocrine Carcinoma",
+        "Limited Stage Lung Small Cell Carcinoma",
+        "Platinum-Resistant Lung Small Cell Carcinoma",
+        "Platinum-Sensitive Lung Small Cell Carcinoma",
+        "Recurrent Lung Small Cell Carcinoma"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "Los Angeles General Medical Center",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90033"
+        },
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "USC / Norris Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90033"
+        },
+        {
+          "city": "Newport Beach",
+          "country": "United States",
+          "facility": "USC Norris Oncology/Hematology-Newport Beach",
+          "geoPoint": {
+            "lat": 33.61891,
+            "lon": -117.92895
+          },
+          "state": "California",
+          "zip": "92663"
+        },
+        {
+          "city": "Sacramento",
+          "country": "United States",
+          "facility": "University of California Davis Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 38.58157,
+            "lon": -121.4944
+          },
+          "state": "California",
+          "zip": "95817"
+        },
+        {
+          "city": "Aurora",
+          "country": "United States",
+          "facility": "UCHealth University of Colorado Hospital",
+          "geoPoint": {
+            "lat": 39.72943,
+            "lon": -104.83192
+          },
+          "state": "Colorado",
+          "zip": "80045"
+        },
+        {
+          "city": "Fairway",
+          "country": "United States",
+          "facility": "University of Kansas Clinical Research Center",
+          "geoPoint": {
+            "lat": 39.02223,
+            "lon": -94.6319
+          },
+          "state": "Kansas",
+          "zip": "66205"
+        },
+        {
+          "city": "Hays",
+          "country": "United States",
+          "facility": "HaysMed",
+          "geoPoint": {
+            "lat": 38.87918,
+            "lon": -99.32677
+          },
+          "state": "Kansas",
+          "zip": "67601"
+        },
+        {
+          "city": "Kansas City",
+          "country": "United States",
+          "facility": "University of Kansas Cancer Center",
+          "geoPoint": {
+            "lat": 39.11417,
+            "lon": -94.62746
+          },
+          "state": "Kansas",
+          "zip": "66160"
+        },
+        {
+          "city": "Lawrence",
+          "country": "United States",
+          "facility": "Lawrence Memorial Hospital",
+          "geoPoint": {
+            "lat": 38.97167,
+            "lon": -95.23525
+          },
+          "state": "Kansas",
+          "zip": "66044"
+        },
+        {
+          "city": "Olathe",
+          "country": "United States",
+          "facility": "The University of Kansas Cancer Center - Olathe",
+          "geoPoint": {
+            "lat": 38.8814,
+            "lon": -94.81913
+          },
+          "state": "Kansas",
+          "zip": "66061"
+        },
+        {
+          "city": "Overland Park",
+          "country": "United States",
+          "facility": "University of Kansas Cancer Center-Overland Park",
+          "geoPoint": {
+            "lat": 38.98223,
+            "lon": -94.67079
+          },
+          "state": "Kansas",
+          "zip": "66210"
+        },
+        {
+          "city": "Overland Park",
+          "country": "United States",
+          "facility": "University of Kansas Hospital-Indian Creek Campus",
+          "geoPoint": {
+            "lat": 38.98223,
+            "lon": -94.67079
+          },
+          "state": "Kansas",
+          "zip": "66211"
+        },
+        {
+          "city": "Pittsburg",
+          "country": "United States",
+          "facility": "Mercy Hospital Pittsburg",
+          "geoPoint": {
+            "lat": 37.41088,
+            "lon": -94.70496
+          },
+          "state": "Kansas",
+          "zip": "66762"
+        },
+        {
+          "city": "Salina",
+          "country": "United States",
+          "facility": "Salina Regional Health Center",
+          "geoPoint": {
+            "lat": 38.84028,
+            "lon": -97.61142
+          },
+          "state": "Kansas",
+          "zip": "67401"
+        },
+        {
+          "city": "Topeka",
+          "country": "United States",
+          "facility": "University of Kansas Health System Saint Francis Campus",
+          "geoPoint": {
+            "lat": 39.04833,
+            "lon": -95.67804
+          },
+          "state": "Kansas",
+          "zip": "66606"
+        },
+        {
+          "city": "Westwood",
+          "country": "United States",
+          "facility": "University of Kansas Hospital-Westwood Cancer Center",
+          "geoPoint": {
+            "lat": 39.04056,
+            "lon": -94.6169
+          },
+          "state": "Kansas",
+          "zip": "66205"
+        },
+        {
+          "city": "Lexington",
+          "country": "United States",
+          "facility": "University of Kentucky/Markey Cancer Center",
+          "geoPoint": {
+            "lat": 37.98869,
+            "lon": -84.47772
+          },
+          "state": "Kentucky",
+          "zip": "40536"
+        },
+        {
+          "city": "Bethesda",
+          "country": "United States",
+          "facility": "NCI - Center for Cancer Research",
+          "geoPoint": {
+            "lat": 38.98067,
+            "lon": -77.10026
+          },
+          "state": "Maryland",
+          "zip": "20892"
+        },
+        {
+          "city": "Detroit",
+          "country": "United States",
+          "facility": "Wayne State University/Karmanos Cancer Institute",
+          "geoPoint": {
+            "lat": 42.33143,
+            "lon": -83.04575
+          },
+          "state": "Michigan",
+          "zip": "48201"
+        },
+        {
+          "city": "Farmington Hills",
+          "country": "United States",
+          "facility": "Weisberg Cancer Treatment Center",
+          "geoPoint": {
+            "lat": 42.48531,
+            "lon": -83.37716
+          },
+          "state": "Michigan",
+          "zip": "48334"
+        },
+        {
+          "city": "Kansas City",
+          "country": "United States",
+          "facility": "University Health Truman Medical Center",
+          "geoPoint": {
+            "lat": 39.09973,
+            "lon": -94.57857
+          },
+          "state": "Missouri",
+          "zip": "64108"
+        },
+        {
+          "city": "Kansas City",
+          "country": "United States",
+          "facility": "University of Kansas Cancer Center - North",
+          "geoPoint": {
+            "lat": 39.09973,
+            "lon": -94.57857
+          },
+          "state": "Missouri",
+          "zip": "64154"
+        },
+        {
+          "city": "Lee's Summit",
+          "country": "United States",
+          "facility": "University of Kansas Cancer Center - Lee's Summit",
+          "geoPoint": {
+            "lat": 38.91084,
+            "lon": -94.38217
+          },
+          "state": "Missouri",
+          "zip": "64064"
+        },
+        {
+          "city": "North Kansas City",
+          "country": "United States",
+          "facility": "University of Kansas Cancer Center at North Kansas City Hospital",
+          "geoPoint": {
+            "lat": 39.13,
+            "lon": -94.56218
+          },
+          "state": "Missouri",
+          "zip": "64116"
+        },
+        {
+          "city": "Lebanon",
+          "country": "United States",
+          "facility": "Dartmouth Hitchcock Medical Center/Dartmouth Cancer Center",
+          "geoPoint": {
+            "lat": 43.64229,
+            "lon": -72.25176
+          },
+          "state": "New Hampshire",
+          "zip": "03756"
+        },
+        {
+          "city": "New York",
+          "country": "United States",
+          "facility": "Laura and Isaac Perlmutter Cancer Center at NYU Langone",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          },
+          "state": "New York",
+          "zip": "10016"
+        },
+        {
+          "city": "Clemmons",
+          "country": "United States",
+          "facility": "Wake Forest University at Clemmons",
+          "geoPoint": {
+            "lat": 36.02153,
+            "lon": -80.382
+          },
+          "state": "North Carolina",
+          "zip": "27012"
+        },
+        {
+          "city": "Statesville",
+          "country": "United States",
+          "facility": "Wake Forest Baptist Health - Hematology Oncology - Statesville",
+          "geoPoint": {
+            "lat": 35.78264,
+            "lon": -80.8873
+          },
+          "state": "North Carolina",
+          "zip": "28677"
+        },
+        {
+          "city": "Wilkesboro",
+          "country": "United States",
+          "facility": "Wake Forest Baptist Health - Wilkes Medical Center",
+          "geoPoint": {
+            "lat": 36.14596,
+            "lon": -81.16064
+          },
+          "state": "North Carolina",
+          "zip": "28659"
+        },
+        {
+          "city": "Winston-Salem",
+          "country": "United States",
+          "facility": "Wake Forest University Health Sciences",
+          "geoPoint": {
+            "lat": 36.09986,
+            "lon": -80.24422
+          },
+          "state": "North Carolina",
+          "zip": "27157"
+        },
+        {
+          "city": "Pittsburgh",
+          "country": "United States",
+          "facility": "UPMC Hillman Cancer Center",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          },
+          "state": "Pennsylvania",
+          "zip": "15232"
+        },
+        {
+          "city": "Dallas",
+          "country": "United States",
+          "facility": "Parkland Memorial Hospital",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          },
+          "state": "Texas",
+          "zip": "75235"
+        },
+        {
+          "city": "Dallas",
+          "country": "United States",
+          "facility": "UT Southwestern/Simmons Cancer Center-Dallas",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          },
+          "state": "Texas",
+          "zip": "75390"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial studies how well berzosertib (M6620) works when given in combination with topotecan hydrochloride (topotecan) compared with topotecan alone in treating patients with small cell lung cancer that has come back (relapsed), or small cell cancer that arises from a site other than the lung (extrapulmonary). Drugs used in chemotherapy, such as topotecan hydrochloride, work by damaging the DNA (deoxyribonucleic acid) in tumor cells, causing those cells to die and the tumor to shrink. However, some tumor cells can become less affected by chemotherapy because they have ways to repair the damaged DNA. The addition of M6620 could help topotecan hydrochloride shrink the cancer and prevent it from returning by blocking enzymes needed for DNA repair.",
+      "detailedDescription": "PRIMARY OBJECTIVE:\n\nI. To determine if the combination of berzosertib (M6620) with topotecan hydrochloride (topotecan) will result in an improvement in progression-free survival (PFS) compared to topotecan alone in patients with relapsed small cell lung cancer (SCLC).\n\nSECONDARY OBJECTIVE:\n\nI. To determine the objective response rate (ORR) and overall survival (OS) with the combination of M6220 and topotecan in patients with relapsed SCLC and extrapulmonary small cell cancers.\n\nEXPLORATORY OBJECTIVES:\n\nI. To perform molecular profiling assays on malignant and normal tissues, including, but not limited to ribonucleic acid (RNA) sequencing (RNA-Seq):\n\nIa. To assess expression of genes Schlafen family member 11 (SLFN11), MYC, and ataxia-telangiectasia mutated (ATM) among others.\n\nIb. To identify potential predictive biomarkers of response to a combination of M6620 with topotecan.\n\nIc. Identify mechanisms of drug sensitivity and resistance using deoxyribonucleic acid (DNA)- and RNA-based assessment platforms.\n\nII. To contribute genetic analysis data from de-identified biospecimens to Genomic Data Commons (GDC), a well annotated cancer molecular and clinical data repository, for current and future research; specimens will be annotated with key clinical data, including presentation, diagnosis, staging, summary treatment, and if possible, outcome.\n\nIII. To bank formalin-fixed, paraffin-embedded (FFPE) tissue, blood (for cell-free DNA analysis), and nucleic acids obtained from patients at the Early-Phase and Experimental Clinical Trials (EET) Biobank at Nationwide Children's Hospital.\n\nIV. To characterize circulating cell-free DNA (cfDNA) and circulating tumor cells in patients with relapsed SCLC and extrapulmonary small cell cancers.\n\nV. To identify potential predictive biomarkers of response to a combination of M6620 with topotecan in patients with extrapulmonary small cell cancers.\n\nOUTLINE: Patients are assigned to 1 of 2 cohorts.\n\nCOHORT I: Patients with SCLC are randomized to 1 of 2 arms.\n\nARM I: Participants receive topotecan hydrochloride intravenously (IV) over 30 minutes on days 1-5. Cycles repeat every 21 days in the absence of disease progression or unacceptable toxicity. Participants may crossover to Arm II at disease progression. Participants undergo a computed tomography (CT) scan during screening and on study as well as a tumor biopsy during screening. Participants may also undergo blood sample collection during screening and on study.\n\nARM II: Participants receive topotecan hydrochloride IV over 30 minutes on days 1-5 and berzosertib (M6620) IV over 60 minutes on days 2 and 5. Cycles repeat every 21 days in the absence of disease progression or unacceptable toxicity. Participants undergo a CT scan during screening and on study as well as a tumor biopsy during screening. Participants may also undergo blood sample collection during screening and on study.\n\nCOHORT II (Patients with extrapulmonary small cell cancer): Participants receive topotecan hydrochloride IV over 30 minutes on days 1-5 and berzosertib (M6620) IV over 60 minutes on days 2 and 5. Cycles repeat every 21 days in the absence of disease progression or unacceptable toxicity. Participants undergo a CT scan during screening and on study as well as a tumor biopsy during screening. Participants may also undergo blood sample collection during screening and on study.\n\nAfter completion of study treatment, patients are followed up at 4 weeks and then every 12 weeks thereafter."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 104,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients enrolled to the primary cohort must have limited- or extensive-disease SCLC at diagnosis, with relapse at study entry with measurable disease at random assignment per Response Evaluation Criteria in Solid Tumors (RECIST) 1.1. Both platinum-sensitive and platinum-resistant patients will be included\n* Patients with extrapulmonary small cell cancers (cancers with small cell morphology and arising outside the lung, such as small cell prostate, bladder, etc.) will be eligible for the exploratory cohort\n* Patients must be \\>= 18 years of age because no dosing or adverse event data are currently available on the use of M6620 in combination with topotecan in patients \\<18 years of age\n* Eastern Cooperative Oncology Group (ECOG) performance status =\\< 2 (Karnofsky \\>= 60%)\n* Hemoglobin \\>= 9.0 g/dL - patients may receive transfusion to meet the hemoglobin (Hb) eligibility\n* Absolute neutrophil count (ANC) \\>= 1,500/mcL\n* Platelets \\>= 100,000/mcL\n* Total bilirubin =\\< 2 mg/dL\n* Aspartate aminotransferase (AST) (serum glutamic oxaloacetic transaminase \\[SGOT\\])/alanine aminotransferase (ALT) (serum glutamate pyruvate transaminase \\[SGPT\\]) =\\< 3.0 x institutional upper limit of normal (ULN)\n* Creatinine =\\< institutional ULN OR\n* Glomerular filtration rate (GFR) \\>= 60 mL/min/1.73 m\\^2 unless data exists supporting safe use at lower kidney function values, no lower than 30 mL/min/1.73 m\\^2\n* Human immunodeficiency virus (HIV)-positive subjects on combination antiretroviral therapy are eligible as long as they are on effective anti-retroviral therapy with undetectable viral load within 6 months and there is no drug-drug interaction with M6220\n* For patients with evidence of chronic hepatitis B virus (HBV) infection, the HBV viral load must be undetectable on suppressive therapy, if indicated\n* Patients with a history of hepatitis C virus (HCV) infection must have been treated and cured. For patients with HCV infection who are currently on treatment, they are eligible if they have an undetectable HCV viral load\n* The effects of M6620 on the developing human fetus are unknown. For this reason and because DNA-damage response (DDR) inhibitors as well as other therapeutic agents used in this trial are known to be teratogenic, women of child-bearing potential must agree to use adequate contraception (hormonal or barrier method of birth control; abstinence) prior to study entry, for the duration of study participation, and for 6 months after completion of M6620 administration. Should a woman become pregnant or suspect she is pregnant while she or her partner is participating in this study, she should inform her treating physician immediately. Men treated or enrolled on this protocol must also agree to use adequate contraception prior to the study, for the duration of study participation, and for 6 months after completion of M6620 administration\n* Patients with treated brain metastases are eligible if they are symptomatically stable while off steroid therapy for a minimum of 21 days\n* Patients with a prior or concurrent malignancy whose natural history or treatment does not have the potential to interfere with the safety or efficacy assessment of the investigational regimen are eligible for this trial\n* Patients with known history or current symptoms of cardiac disease, or history of treatment with cardiotoxic agents, should have a clinical risk assessment of cardiac function using the New York Heart Association Functional Classification. To be eligible for this trial, patients should be class 2B or better\n* Ability to understand and the willingness to sign a written informed consent document\n\nExclusion Criteria:\n\n* Patients with symptomatic brain metastasis are not eligible due to their extremely poor prognosis and since it is unclear whether the investigational agent penetrates the blood-brain barrier. However, subjects who have had treatment for their brain metastasis and are symptomatically stable while off steroid therapy for a minimum of 21 days may be enrolled\n* Patients who have received prior topotecan therapy\n* Patients who have had chemotherapy or radiotherapy within 3 weeks prior to enrollment.\n\n  * Note: Patients who have had palliative radiotherapy may be included as long as they have recovered from any radiotherapy related adverse events (allow at least a week between radiotherapy completion and study treatment)\n* Patients who have not recovered from adverse events due to prior anti-cancer therapy except hair loss and peripheral neuropathy (i.e., have residual toxicities \\> grade 1)\n* Patients who are receiving any other investigational agents\n* History of allergic reactions attributed to compounds of similar chemical or biologic composition to M6620 or topotecan used in study\n* M6620 is primarily metabolized by cytochrome P450 3A4 (CYP3A4); therefore, concomitant administration with strong inhibitors of CYP3A4 (e.g., ketoconazole, itraconazole, clarithromycin, ritonavir, indinavir, nelfinavir and saquinavir) or inducers of CYP3A4 (e.g., rifampin, phenytoin, carbamazepine, phenobarbital, St. John's wort) should be avoided. Patients requiring any medications or substances that are strong inhibitors or inducers of CYP3A during the course of the study are ineligible. Because the lists of these agents are constantly changing, it is important to regularly consult a frequently-updated medical reference for a list of drugs to avoid or of which to minimize use. The Patient Drug Interactions Handout and Wallet Card should be provided to patients. As part of the enrollment/informed consent procedures, the patient will be counseled on the risk of interactions with other agents, and what to do if new medications need to be prescribed or if the patient is considering a new over-the-counter medicine or herbal product\n* Patients with uncontrolled intercurrent illness\n* Pregnant women are excluded from this study because M6620 as a DDR inhibitor may have the potential for teratogenic or abortifacient effects. Because there is an unknown but potential risk for adverse events in nursing infants secondary to treatment of the mother with M6620, breastfeeding should be discontinued if the mother is treated with M6620. These potential risks may also apply to topotecan used in this study\n* Patients with high grade neuroendocrine cancers, but with no small cell morphology will not be eligible\n* Patients with psychiatric illness/social situations that would limit compliance with study requirements\n* Patients with Li-Fraumeni syndrome will not be eligible",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Randomized Trial of Topotecan With M6620, an ATR Kinase Inhibitor, in Small Cell Lung Cancers and Small Cell Cancers Outside of the Lungs",
+      "nctId": "NCT03896503",
+      "nctIdAliases": [
+        "NCT04162041"
+      ],
+      "officialTitle": "Randomized Phase II Trial of Topotecan Plus M6620 (VX-970, Berzosertib) Vs. Topotecan Alone in Patients With Relapsed Small-Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "NCI-2019-01769"
+      },
+      "organization": {
+        "class": "NIH",
+        "fullName": "National Cancer Institute (NCI)"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "CTRP (Clinical Trial Reporting Program)",
+          "id": "NCI-2019-01769",
+          "type": "REGISTRY"
+        },
+        {
+          "id": "20-C-0009"
+        },
+        {
+          "domain": "National Cancer Institute LAO",
+          "id": "10268",
+          "type": "OTHER"
+        },
+        {
+          "domain": "CTEP",
+          "id": "10268",
+          "type": "OTHER"
+        },
+        {
+          "id": "ZIABC011078",
+          "link": "https://reporter.nih.gov/quickSearch/ZIABC011078",
+          "type": "NIH"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "description": "NCI is committed to sharing data in accordance with NIH policy. For more details on how clinical trial data is shared, access the link to the NIH data sharing policy page",
+      "ipdSharing": "YES",
+      "url": "https://grants.nih.gov/policy/sharing.htm"
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "description": "Here is the number of participants with serious and/or non-serious adverse events assessed by the Common Terminology Criteria for Adverse Events (CTCAE v5.0). A non-serious adverse event is any untoward medical occurrence. A serious adverse event is an adverse event or suspected adverse reaction that results in death, a life-threatening adverse drug experience, hospitalization, disruption of the ability to conduct normal life functions, congenital anomaly/birth defect or important medical events that jeopardize the patient or subject and may require medical or surgical intervention to prevent one of the previous outcomes mentioned.",
+          "measure": "Number of Participants With Serious and/or Non-serious Adverse Events Assessed by the Common Terminology Criteria for Adverse Events (CTCAE v5.0).",
+          "timeFrame": "Date treatment consent signed to date off study, an average of 801.3 days."
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "The combination of M6620 with topotecan will be compared to topotecan alone in participants with relapsed small cell lung cancer (SCLC). Kaplan-Meier curves and a one-tailed log-rank test will be the primary analysis methods. PFS is defined as the duration of time from start of treatment to time of progression or death. whichever occurs first. Progression was assessed by the Response Evaluation Criteria in Solid Tumors (RECIST) guideline (version 1.1) and is at least a 20% increase in the sum of the diameters of target lesions, taking as reference the smallest sum on study, and/or the appearance of one or more new lesions.",
+          "measure": "Progression-free Survival (PFS) Reported With 80% Confidence Interval",
+          "timeFrame": "From start of treatment to time of progression or death, whichever occurs first, assessed at 6 months after last participant has enrolled; up to 2 years for pulmonary cohort and up 31.5 months for Exploratory Cohort."
+        },
+        {
+          "description": "The combination of M6620 with topotecan will be compared to topotecan alone in participants with relapsed small cell lung cancer (SCLC). Kaplan-Meier curves and a one-tailed log-rank test will be the primary analysis methods. PFS is defined as the duration of time from start of treatment to time of progression or death. whichever occurs first. Progression was assessed by the Response Evaluation Criteria in Solid Tumors (RECIST) guideline (version 1.1) and is at least a 20% increase in the sum of the diameters of target lesions, taking as reference the smallest sum on study, and/or the appearance of one or more new lesions.",
+          "measure": "Progression-free Survival (PFS) Reported With 95% Confidence Interval",
+          "timeFrame": "From start of treatment to time of progression or death, whichever occurs first, assessed at 6 months after last participant has enrolled; up to 2 years for pulmonary cohort and up 31.5 months for Exploratory Cohort."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "ORR is defined as percentage of participants who achieved either complete response (CR) or partial response (PR) as best response assessed using the revised Response Evaluation Criteria in Solid Tumors guideline (v 1.1). ORR percentage is calculated as the sum of the PR and CR rates, divided by the total number of participants who are evaluable for a response, multiplied by 100%. All participants included in the study must be assessed for response to treatment, even if there are major protocol treatment deviations or if they are ineligible. Complete response is disappearance of all target lesions. Partial response is at least a 30% decrease in the sum of the diameters of target lesions. Stable disease is neither sufficient shrinkage to qualify for PR nor sufficient increase to qualify for PD, taking as reference the smallest sum diameters while on study. Progressive disease is at least a 20% increase in the sum of the diameters of target lesions.",
+          "measure": "Objective Response Rate (ORR)",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "description": "OS is defined as time from randomization to death, regardless of cause.",
+          "measure": "Overall Survival (OS) Reported With 80% Confidence Interval",
+          "timeFrame": "Up to 2 years for pulmonary cohort and up 31.5 for Exploratory Cohort."
+        },
+        {
+          "description": "OS is defined as time from randomization to death, regardless of cause.",
+          "measure": "Overall Survival (OS) Reported With 95% Confidence Interval",
+          "timeFrame": "Up to 2 years for pulmonary cohort and up 31.5 for Exploratory Cohort"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Fialkoff G, Takahashi N, Sharkia I, Gutin J, Hermoni N, Nirula M, Kumar R, Pongor L, Nichols S, Sciuto L, Parmar K, Desai P, Suresh P, Abel M, El Meskini R, Maoz M, Rottenberg Y, Nevo S, Nechushtan H, Peretz T, Roame D, Hubert A, Cohen JE, Salah A, Temper M, Grinshpun A, Weaver-Ohler Z, Rajan A, Figg WD Sr, Zick A, Sadeh R, Friedman N, Thomas A. Plasma nucleosome profiling reports on tumor burden and molecular subtypes in small cell lung cancer. J Clin Invest. 2026 Oct 1;136(19):e202151. doi: 10.1172/JCI202151. eCollection 2026 Oct 1.",
+          "pmid": "42820295",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Takahashi N, Hao Z, Villaruz LC, Zhang J, Ruiz J, Petty WJ, Mamdani H, Riess JW, Nieva J, Pachecho JM, Fuld AD, Shum E, Chauhan A, Nichols S, Shimellis H, McGlone J, Sciuto L, Pinkiert D, Graham C, Shelat M, Kattappuram R, Abel M, Schroeder B, Upadhyay D, Krishnamurthy M, Sharma AK, Kumar R, Malin J, Schultz CW, Goyal S, Redon CE, Pommier Y, Aladjem MI, Gore SD, Steinberg SM, Vilimas R, Desai P, Thomas A. Berzosertib Plus Topotecan vs Topotecan Alone in Patients With Relapsed Small Cell Lung Cancer: A Randomized Clinical Trial. JAMA Oncol. 2023 Dec 1;9(12):1669-1677. doi: 10.1001/jamaoncol.2023.4025.",
+          "pmid": "37824137",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "NIH",
+        "name": "National Cancer Institute (NCI)"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-05-13",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-12-07",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-12-04",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2022-12-19",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2024-11-13",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2024-08-08",
+      "resultsFirstSubmitQcDate": "2024-10-23",
+      "startDateStruct": {
+        "date": "2019-12-30",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-12",
+      "studyFirstPostDateStruct": {
+        "date": "2019-04-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-03-27",
+      "studyFirstSubmitQcDate": "2019-03-29"
+    }
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D004333",
+          "term": "Drug Administration Routes"
+        },
+        {
+          "id": "D004358",
+          "term": "Drug Therapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000722437",
+          "term": "pelcitoclax"
+        },
+        {
+          "id": "D007267",
+          "term": "Injections"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "An accelerated dose escalation scheme will be utilized initially with one patient enrolled per cohort. If at 10 mg or 20 mg dose level, any occurrence in cycle 1 of one ≥ Grade 2 adverse event related or possibly related to APG-1252 (graded as per the National Cancer Institute's Common Terminology Criteria for Adverse Events \\[NCI CTCAE\\] version 4.0) is the trigger for converting to a standard 3+3 design at that dose level.",
+          "interventionNames": [
+            "Drug: APG-1252"
+          ],
+          "label": "APG-1252",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "APG-1252"
+          ],
+          "description": "Multiple dose cohorts, 30 minute IV infusion, twice weekly for 3 weeks of a cycle with 28 days.",
+          "name": "APG-1252",
+          "otherNames": [
+            "APG-1252 for injection"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer",
+        "Solid Tumor"
+      ],
+      "keywords": [
+        "Bcl-2/Bcl-xL dual inhibitor"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Grand Rapids",
+          "country": "United States",
+          "facility": "START Midwest",
+          "geoPoint": {
+            "lat": 42.96336,
+            "lon": -85.66809
+          },
+          "state": "Michigan",
+          "zip": "49503"
+        },
+        {
+          "city": "San Antonio",
+          "country": "United States",
+          "facility": "The START Center for Cancer Care",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          },
+          "state": "Texas",
+          "zip": "78229"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "APG-1252 is a highly potent Bcl-2 family protein inhibitor, a promising drug candidate which shown high binding affinities to Bcl-2, Bcl-xL and Bcl-w. The preclinical studies have shown that APG-1252 alone achieves complete and persistent tumor regression in multiple tumor xenograft models with a twice weekly or weekly dose-schedule, including SCLC, colon, breast and acute lymphocytic leukemia (ALL) cancer xenografts; achieves strong synergy with the chemotherapeutic agents, indicating that APG-1252 may have a broad therapeutic potential for the treatment of human cancer as a single agent and in combination with other classes of anticancer drugs. APG-1252 is intended for the treatment of patients with SCLC or other solid tumors.\n\nThis is a multi-center, open-label, dose escalation Phase I study to determine the MTD and DLTs of intravenously administered APG-1252. After dose escalation to 240mg twice weekly, 2 dose cohorts two different dosing schedules including weekly and twice weekly will be assessed to evaluate for safety, tolerability, pharmacokinetics (PK) and preliminary anti-tumor efficacy. Treatment with APG-1252 will be administered to 30-60 patients at approximately 2 investigational sites in US.",
+      "detailedDescription": "In dose cohort 1, patients will be treated in cycles, which are defined by APG-1252 intravenous administration on Days 1, 4, 8, 11, 15, 18 and 22, over a 28-day cycle the start dose is 10mg.\n\nAfter dose escalation to 240mg twice weekly in dose cohort 1, dose cohort 2 will be performed with dose cohort 1 parallelly, patients will be treated in the same 28-day-cycles, APG-1252 intravenous administration on Days 1, 8, 15, and 22, the start dose is 240mg.\n\nIn both dose cohorts' patients could continue to receive cycles of APG-1252 until disease progress or unacceptable toxicity.\n\nStudy drug will be administered by intravenous infusion for 30 minutes at the investigational site by site staff."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 50,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Histologically or cytologically confirmed small cell lung cancer (SCLC) or other solid tumors\n2. Male or non-pregnant, non-lactating female patients age ≥18 years\n3. Locally advanced or metastatic disease for which no standard therapy is judged appropriate by the investigator\n4. Eastern Cooperative Oncology Group (ECOG) Performance Status \\< 2\n5. Adequate hematologic function as indicated by:\n\n   1. Platelet count ≥ 100,000/mm˄3\n   2. Hemoglobin ≥ 9.0g/dL Platelet count ≥ 100,000/mm˄3\n   3. Absolute neutrophil count (ANC) ≥1000/µL\n6. Adequate renal and liver function as indicated by:\n\n   1. Serum creatinine ≤ 1.5 x upper limit of normal (ULN); if serum creatinine is \\>1.5 X ULN, creatinine clearance must be ≥ 50 mL/min\n   2. Total bilirubin ≤1.5 x ULN; If Gilbert's Syndrome may have Bilirubin\\> 1.5 x ULN\n   3. Aspartate aminotransferase (AST) and Alanine aminotransferase (ALT) ≤3 x ULN of institution's normal range; for patients with known liver metastases, AST and ALT may be ≤ 5 x ULN\n   4. Coagulation: activated partial thromboplastin time (aPTT) and prothrombin time (PT)\\<1.2 x the upper limit of normal\n7. Brain metastases with clinically controlled neurologic symptoms, defined as surgical excision and/or radiation therapy followed by 21 days of stable neurologic function and no evidence of CNS disease progression as determined by CT or MRI within 21 days prior to the first dose of study drug\n8. Willingness to use contraception by a method that is deemed effective by the investigator by both males and female patients of child bearing potential (postmenopausal women must have been amenorrheal for at least 12 months to be considered of non-childbearing potential) and their partners throughout the treatment period and for at least three months following the last dose of study drug\n9. Ability to understand and willingness to sign a written informed consent form\n10. Willingness and ability to comply with study procedures and follow-up examination\n\nExclusion Criteria:\n\n1. Receiving concurrent anti-cancer therapy (chemotherapy, radiation therapy, surgery, immunotherapy, hormonal therapy, targeted therapy, biologic therapy, with the exception of hormones for hypothyroidism or estrogen replacement therapy (ERT), anti estrogen analogs, agonists required to suppress serum testosterone levels); or any investigational therapy, or has had tumor embolization or tumor lysis syndrome (TLS) within 14 days prior to the first dose of study drug\n2. Steroid therapy for anti-neoplastic intent within 7 days prior to the first dose of study drug\n3. Continuance of toxicities due to prior radiotherapy or chemotherapy agents that do not recover to \\< Grade 2\n4. Known bleeding diathesis/disorder\n5. Recent history of non-chemotherapy induced thrombocytopenia associated bleeding within 1 year prior to first dose of study drug\n6. Have active immune thrombocytopenic purpura (ITP), active autoimmune hemolytic anemia (AIHA), or a history of being refractory to platelet transfusions (within 1 year prior to the first dose of study drug)\n7. Serious gastrointestinal bleeding within 3 months\n8. Use of therapeutic doses of anti-coagulants is excluded, along with anti-platelet agents; low-dose anticoagulation medications that are used to maintain the patency of a central intravenous catheter are permitted\n9. Received a biologic (G-CSF, GM-CSF or erythropoietin) within 28 days prior to the first dose of study drug\n10. Failure to recover adequately, as judged by the investigator, from prior surgical procedures. Patients who have had major surgery within 28 days from study entry, and patients who have had minor surgery within 14 days of study entry\n11. Unstable angina, myocardial infarction, or a coronary revascularization procedure within 180 days of study entry\n12. Neurologic instability per clinical evaluation due to tumor involvement of the central nervous system (CNS). Patients with CNS tumors that have been treated, are asymptomatic and who have discontinued steroids (for the treatment of CNS tumors) for \\>28 days may be enrolled\n13. Active symptomatic fungal, bacterial and/or viral infection including, but not limited to, active human immunodeficiency virus (HIV) or viral hepatitis (B or C)\n14. Diagnosis of fever and neutropenia within 1 week prior to study drug administration\n15. Uncontrolled concurrent illness including, but not limited to: serious uncontrolled infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with the study requirements\n16. Prior treatment with Bcl-2/Bcl-xL inhibitors\n17. Any other condition or circumstance of that would, in the opinion of the investigator, make the patient unsuitable for participation in the study\n18. Known clinically active hepatitis B or hepatitis C infection. Testing for hepatitis B and C is not required for study enrollment.\n19. Known HIV infection",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study of APG-1252 in Patients With SCLC or Other Solid Tumors",
+      "nctId": "NCT03080311",
+      "officialTitle": "A Phase I Study of the Safety, Pharmacokinetic and Pharmacodynamic Properties of Intravenously Administered APG-1252 in Patients With Small Cell Lung Cancer (SCLC) or Other Solid Tumors",
+      "orgStudyIdInfo": {
+        "id": "APG-1252-US-001"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Ascentage Pharma Group Inc."
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Number of participants with APG-1252 treatment-related adverse events as assessed by NCI CTCAE v4.03",
+          "measure": "Dose limiting toxicity (DLT) determination",
+          "timeFrame": "28 days"
+        },
+        {
+          "description": "If ≥ 2/6 patients develop a DLT at any dose level, then this dose will be declared as the MTD",
+          "measure": "Maximum tolerated dose (MTD) determination",
+          "timeFrame": "18 - 24 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Peak plasma concentration (Cmax) will be assessed on all participants with APG-1252 treatments",
+          "measure": "Pharmacokinetic evaluation",
+          "timeFrame": "18 - 24 months"
+        },
+        {
+          "description": "Area under the plasma concentration versus time curve (AUC) will be assessed on all participants with APG-1252 treatments",
+          "measure": "Pharmacokinetic evaluation",
+          "timeFrame": "18 - 24 months"
+        },
+        {
+          "description": "Platelet counts will be measured on the participants with APG-1252 treatments",
+          "measure": "Pharmacodynamic evaluation",
+          "timeFrame": "18-24 months"
+        },
+        {
+          "description": "Bcl-2 protein in peripheral blood mononuclear cells (PBMCs) will be measured on the participants with APG-1252 treatments",
+          "measure": "Pharmacodynamic evaluation",
+          "timeFrame": "18-24 months"
+        },
+        {
+          "description": "Activation of apoptosis will be measured on the participants with APG-1252 treatments",
+          "measure": "Pharmacodynamic evaluation",
+          "timeFrame": "18-24 months"
+        },
+        {
+          "description": "Patients will be evaluated for response every 2 cycles (i.e., 8 weeks), according to the new response evaluation criteria in solid tumors: revised RECIST Guideline, Version 1.1",
+          "measure": "Preliminary efficacy assessment",
+          "timeFrame": "18-24 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Ascentage Pharma Group Inc."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2020-07-17",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2022-07-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-07-08",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2020-06-22",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2017-02-12",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2022-07",
+      "studyFirstPostDateStruct": {
+        "date": "2017-03-15",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-02-12",
+      "studyFirstSubmitQcDate": "2017-03-09"
+    }
+  }
+}

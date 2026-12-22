@@ -1,0 +1,302 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000708352",
+          "term": "trilaciclib"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Trilaciclib plus Carboplatin combined with Etoposide OR Topotecan (ES-SCLC patients)",
+          "interventionNames": [
+            "Drug: Trilaciclib"
+          ],
+          "label": "Trilaciclib, carboplatin, etoposide, Topotecan",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Trilaciclib, carboplatin, etoposide, Topotecan"
+          ],
+          "description": "* Carboplatin combined with Etoposide (ES-SCLC patients)\n* plus Topotecan (second/third line ES-SCLC patients)",
+          "name": "Trilaciclib",
+          "otherNames": [
+            "Trilaciclib, carboplatin, etoposide#or Topotecan"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small-cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Haikou",
+          "country": "China",
+          "facility": "Hainan General Hospital",
+          "geoPoint": {
+            "lat": 20.03421,
+            "lon": 110.34651
+          },
+          "state": "Hainan",
+          "zip": "100021"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a single-arm, real-world study in Chinese patients with extensive stage small cell lung cancer. The purpose of this study was to evaluate Trilaciclib's protection against chemotherapy-induced bone marrow suppression, the safety and the impact on the antitumor effects of the combination with chemotherapy in Chinese patients with ES-SCLC in the real world. Patients with ES-SCLC who already use or plan to use Trilaciclib will be invited to participate in the study. Data were collected from 28 days prior to initial chemotherapy (platinum/etoposide or topotecan systemic chemotherapy) after patients signed informed consent until patients died, dropped out of the study, lost to follow-up, informed withdrawal, or study termination. The end time of the study was defined as withdrawal of information, loss of follow-up or death of all enrolled patients, or 12 months after the last patient was enrolled, whichever happened earlier."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE4"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Voluntarily participate and sign informed consent;\n2. must be at least 18 years when fisrt dose of Trilaciclib, regardless of gender:\n3. Patients with extensive small-cell lung cancer confirmed by histology or cytology\n4. Patients suitable for Trilaciclib combined with platinum/etoposide or Trilaciclib combined with topotecan treatment\n\nExclusion Criteria:\n\n1. Patient is currently participating in other Interventional clinical studies;\n2. Patients received systemic chemotherapy other than the regimens recommended in inclusion criteria 4 During Trilaciclib treatment.",
+      "genderBased": true,
+      "healthyVolunteers": false,
+      "maximumAge": "100 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Evaluation of TRILACICLIB in Chinese Patients With Extensive-stage Small Cell Lung Cancer (ES-SCLC) for Chemotherapy-induced Myelosuppression, Antitumor Effects of Combination Regimens, and Safety in a Real-world Study",
+      "nctId": "NCT05071703",
+      "officialTitle": "Evaluation of TRILACICLIB in Chinese Patients With Extensive-stage Small Cell Lung Cancer (ES-SCLC) for Chemotherapy-induced Myelosuppression, Antitumor Effects of Combination Regimens, and Safety in a Real-world Study",
+      "orgStudyIdInfo": {
+        "id": "Trila-CN-RWS-001"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Jiangsu Simcere Pharmaceutical Co., Ltd."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Incidence of severe neutropenia (SN)",
+          "measure": "Incidence of severe neutropenia (SN)",
+          "timeFrame": "during Trilaciclib plus chemotherapy assessed up to 6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Incidence of grade 3 and 4 hematologic toxicity",
+          "timeFrame": "during Trilaciclib plus chemotherapy assessed up to 6 months"
+        },
+        {
+          "measure": "Incidence of intravenous or oral antibiotic administration in treatment",
+          "timeFrame": "during Trilaciclib plus chemotherapy assessed up to 6 months"
+        },
+        {
+          "measure": "Incidence of G-CSF treatment",
+          "timeFrame": "during Trilaciclib plus chemotherapy assessed up to 6 months"
+        },
+        {
+          "measure": "Changes of absolute neutrophil count, platelet count, absolute lymphocyte count (ALC) and hemoglobin over time",
+          "timeFrame": "during Trilaciclib plus chemotherapy assessed up to 6 months"
+        },
+        {
+          "measure": "Incidence of red blood cell (RBC) transfusions at or after week 5",
+          "timeFrame": "during Trilaciclib plus chemotherapy assessed up to 6 months"
+        },
+        {
+          "measure": "The incidence of ESA administration in treatment",
+          "timeFrame": "during Trilaciclib plus chemotherapy assessed up to 6 months"
+        },
+        {
+          "measure": "The incidence of TPO administration in treatment",
+          "timeFrame": "during Trilaciclib plus chemotherapy assessed up to 6 months"
+        },
+        {
+          "measure": "The incidence of platelet transfusion",
+          "timeFrame": "during Trilaciclib plus chemotherapy assessed up to 6 months"
+        },
+        {
+          "measure": "The number and frequency of all-caused chemotherapy drugs reduction",
+          "timeFrame": "during Trilaciclib plus chemotherapy assessed up to 6 months"
+        },
+        {
+          "measure": "composite end point - Significant hematologic adverse event (occurrence of any of the following events：all-cause hospitalization; all-cause dose reduction; Febrile neutropenia; Severe neutropenia )",
+          "timeFrame": "during Trilaciclib plus chemotherapy assessed up to 6 months"
+        },
+        {
+          "measure": "Incidence of infectious serious adverse events",
+          "timeFrame": "during Trilaciclib plus chemotherapy assessed up to 6 months"
+        },
+        {
+          "measure": "Incidence of pulmonary infection serious adverse events",
+          "timeFrame": "during Trilaciclib plus chemotherapy assessed up to 6 months"
+        },
+        {
+          "measure": "The incidence of febrile neutropenia",
+          "timeFrame": "during Trilaciclib plus chemotherapy assessed up to 6 months"
+        },
+        {
+          "measure": "Objective response rate",
+          "timeFrame": "during Trilaciclib plus chemotherapy assessed up to 6 months"
+        },
+        {
+          "measure": "duration of response",
+          "timeFrame": "during Trilaciclib plus chemotherapy assessed up to 6 months"
+        },
+        {
+          "measure": "Progression-free survival time",
+          "timeFrame": "during Trilaciclib plus chemotherapy assessed up to 6 months"
+        },
+        {
+          "measure": "Disease control rate",
+          "timeFrame": "during chemotherapy assessed up to 6 months"
+        },
+        {
+          "measure": "verall survival",
+          "timeFrame": "maximun up to 1.5 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "isUsExport": true,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "G1 Therapeutics, Inc."
+        }
+      ],
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Jiangsu Simcere Pharmaceutical Co., Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2022-11-30",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2023-10-06",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-10-04",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2022-04-10",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2021-08-11",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2021-09",
+      "studyFirstPostDateStruct": {
+        "date": "2021-10-08",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-09-28",
+      "studyFirstSubmitQcDate": "2021-09-28"
+    }
+  }
+}

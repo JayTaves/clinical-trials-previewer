@@ -1,0 +1,1132 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "C027061",
+          "term": "isophosphamide mustard"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Drug: palifosfamide-tris in combination with carboplatin and etoposide palifosfamide-tris: 130 mg/m2/day 3 days every 21 days for a max of 6 cycles. carboplatin: AUC 4 mg/mL/min 1 day every 21 days for a max of 6 cycles. etoposide: 100 mg/m2/day 3 days every 21 days for a max of 6 cycles.",
+          "interventionNames": [
+            "Drug: Carboplatin",
+            "Drug: Palifosfamide-tris",
+            "Drug: Etoposide"
+          ],
+          "label": "Palifosfamide-tris plus Carboplatin and Etoposide",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Drug: carboplatin in combination with etoposide carboplatin: AUC 5mg/mL/min 1 day every 21 days for a maximum of 6 cycles. etoposide: 100 mg/m2/day 3 days every 21 days for a maximum of 6 cycles.",
+          "interventionNames": [
+            "Drug: Etoposide",
+            "Drug: Carboplatin"
+          ],
+          "label": "Carboplatin plus Etoposide",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Palifosfamide-tris plus Carboplatin and Etoposide"
+          ],
+          "description": "AUC 4 mg/mL/min 1 day every 21 days for a max of 6 cycles.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Palifosfamide-tris plus Carboplatin and Etoposide"
+          ],
+          "description": "130 mg/m2/day 3 days every 21 days for a max of 6 cycles.",
+          "name": "Palifosfamide-tris",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Carboplatin plus Etoposide",
+            "Palifosfamide-tris plus Carboplatin and Etoposide"
+          ],
+          "description": "100 mg/m2/day 3 days every 21 days for a maximum of 6 cycles.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Carboplatin plus Etoposide"
+          ],
+          "description": "AUC 5 mg/mL/min 1 day every 21 days for a max of 6 cycles.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-Stage Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Birmingham",
+          "country": "United States",
+          "facility": "Birmingham Hematology and Oncology Associates, LLC",
+          "geoPoint": {
+            "lat": 33.52066,
+            "lon": -86.80249
+          },
+          "state": "Alabama",
+          "zip": "35205"
+        },
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "University of Southern California",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90033"
+        },
+        {
+          "city": "Santa Rosa",
+          "country": "United States",
+          "facility": "Redwood Regional Oncology Group",
+          "geoPoint": {
+            "lat": 38.44047,
+            "lon": -122.71443
+          },
+          "state": "California",
+          "zip": "95403"
+        },
+        {
+          "city": "Newark",
+          "country": "United States",
+          "facility": "Christiana Care Health Services",
+          "geoPoint": {
+            "lat": 39.68372,
+            "lon": -75.74966
+          },
+          "state": "Delaware",
+          "zip": "19713"
+        },
+        {
+          "city": "Jacksonville",
+          "country": "United States",
+          "facility": "Baptist Cancer Institute",
+          "geoPoint": {
+            "lat": 30.33218,
+            "lon": -81.65565
+          },
+          "state": "Florida",
+          "zip": "32207"
+        },
+        {
+          "city": "Port Saint Lucie",
+          "country": "United States",
+          "facility": "Hematology Oncology Associates of the Treasure Coast",
+          "geoPoint": {
+            "lat": 27.29393,
+            "lon": -80.35033
+          },
+          "state": "Florida",
+          "zip": "34952"
+        },
+        {
+          "city": "Atlanta",
+          "country": "United States",
+          "facility": "Peachtree Hematology Oncology Consultants",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          },
+          "state": "Georgia",
+          "zip": "30318"
+        },
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "Rush University Medical Center",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "zip": "60612"
+        },
+        {
+          "city": "Galesburg",
+          "country": "United States",
+          "facility": "Medical and Surgical Specialists, LLC",
+          "geoPoint": {
+            "lat": 40.94782,
+            "lon": -90.37124
+          },
+          "state": "Illinois",
+          "zip": "61401"
+        },
+        {
+          "city": "Niles",
+          "country": "United States",
+          "facility": "Illinois Cancer Specialists",
+          "geoPoint": {
+            "lat": 42.01892,
+            "lon": -87.80284
+          },
+          "state": "Illinois",
+          "zip": "60714-5905"
+        },
+        {
+          "city": "Fishers",
+          "country": "United States",
+          "facility": "Central Indiana Cancer Centers",
+          "geoPoint": {
+            "lat": 39.95559,
+            "lon": -86.01387
+          },
+          "state": "Indiana",
+          "zip": "46037"
+        },
+        {
+          "city": "Goshen",
+          "country": "United States",
+          "facility": "Goshen Center for Cancer Care",
+          "geoPoint": {
+            "lat": 41.58227,
+            "lon": -85.83444
+          },
+          "state": "Indiana",
+          "zip": "46526"
+        },
+        {
+          "city": "Indianapolis",
+          "country": "United States",
+          "facility": "Indiana University",
+          "geoPoint": {
+            "lat": 39.76838,
+            "lon": -86.15804
+          },
+          "state": "Indiana",
+          "zip": "46202"
+        },
+        {
+          "city": "Lafayette",
+          "country": "United States",
+          "facility": "Horizon Oncology Center",
+          "geoPoint": {
+            "lat": 40.4167,
+            "lon": -86.87529
+          },
+          "state": "Indiana",
+          "zip": "47905"
+        },
+        {
+          "city": "Muncie",
+          "country": "United States",
+          "facility": "Indiana University Health Ball Memorial Hospital",
+          "geoPoint": {
+            "lat": 40.19338,
+            "lon": -85.38636
+          },
+          "state": "Indiana",
+          "zip": "47303"
+        },
+        {
+          "city": "Overland Park",
+          "country": "United States",
+          "facility": "University of Kansas Hospital",
+          "geoPoint": {
+            "lat": 38.98223,
+            "lon": -94.67079
+          },
+          "state": "Kansas",
+          "zip": "66210"
+        },
+        {
+          "city": "Lexington",
+          "country": "United States",
+          "facility": "Central Baptist Hospital",
+          "geoPoint": {
+            "lat": 37.98869,
+            "lon": -84.47772
+          },
+          "state": "Kentucky",
+          "zip": "40503"
+        },
+        {
+          "city": "Baton Rouge",
+          "country": "United States",
+          "facility": "Medical Oncology, LLC",
+          "geoPoint": {
+            "lat": 30.44332,
+            "lon": -91.18747
+          },
+          "state": "Louisiana",
+          "zip": "70809"
+        },
+        {
+          "city": "Frederick",
+          "country": "United States",
+          "facility": "Frederick Memorial Hospital Regional Cancer Therapy Center",
+          "geoPoint": {
+            "lat": 39.41427,
+            "lon": -77.41054
+          },
+          "state": "Maryland",
+          "zip": "21701"
+        },
+        {
+          "city": "Wyoming",
+          "country": "United States",
+          "facility": "Metro Health Cancer Center",
+          "geoPoint": {
+            "lat": 42.91336,
+            "lon": -85.70531
+          },
+          "state": "Michigan",
+          "zip": "49519"
+        },
+        {
+          "city": "Duluth",
+          "country": "United States",
+          "facility": "Saint Mary's Medical Center",
+          "geoPoint": {
+            "lat": 46.78327,
+            "lon": -92.10658
+          },
+          "state": "Minnesota",
+          "zip": "55805"
+        },
+        {
+          "city": "Minneapolis",
+          "country": "United States",
+          "facility": "Virginia Piper Cancer Institute",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          },
+          "state": "Minnesota",
+          "zip": "55407"
+        },
+        {
+          "city": "Hackensack",
+          "country": "United States",
+          "facility": "John Theurer Cancer Center at Hackensack University Medical Center",
+          "geoPoint": {
+            "lat": 40.88593,
+            "lon": -74.04347
+          },
+          "state": "New Jersey",
+          "zip": "07601"
+        },
+        {
+          "city": "Morristown",
+          "country": "United States",
+          "facility": "Hematology Oncology Associates of Northern New Jersey, PA, Carol G. Simon Cancer Center",
+          "geoPoint": {
+            "lat": 40.79677,
+            "lon": -74.48154
+          },
+          "state": "New Jersey",
+          "zip": "07962"
+        },
+        {
+          "city": "Albuquerque",
+          "country": "United States",
+          "facility": "University of New Mexico Cancer Center",
+          "geoPoint": {
+            "lat": 35.08449,
+            "lon": -106.65114
+          },
+          "state": "New Mexico",
+          "zip": "87106"
+        },
+        {
+          "city": "Albany",
+          "country": "United States",
+          "facility": "New York Oncology Hematology, PC",
+          "geoPoint": {
+            "lat": 42.65258,
+            "lon": -73.75623
+          },
+          "state": "New York",
+          "zip": "12110-2188"
+        },
+        {
+          "city": "The Bronx",
+          "country": "United States",
+          "facility": "Montefiore Medical Center",
+          "geoPoint": {
+            "lat": 40.84985,
+            "lon": -73.86641
+          },
+          "state": "New York",
+          "zip": "10461"
+        },
+        {
+          "city": "Cincinnati",
+          "country": "United States",
+          "facility": "The Christ Hospital",
+          "geoPoint": {
+            "lat": 39.12711,
+            "lon": -84.51439
+          },
+          "state": "Ohio",
+          "zip": "45219"
+        },
+        {
+          "city": "Dayton",
+          "country": "United States",
+          "facility": "Dayton Cancer Center, Medical Oncology Hematology Associates",
+          "geoPoint": {
+            "lat": 39.75895,
+            "lon": -84.19161
+          },
+          "state": "Ohio",
+          "zip": "45429"
+        },
+        {
+          "city": "Kingston",
+          "country": "United States",
+          "facility": "Medical Oncology Associates Of Wyoming Valley, PC",
+          "geoPoint": {
+            "lat": 41.26175,
+            "lon": -75.89686
+          },
+          "state": "Pennsylvania",
+          "zip": "18704"
+        },
+        {
+          "city": "Charleston",
+          "country": "United States",
+          "facility": "Charleston Hematology Oncology Associates, PA",
+          "geoPoint": {
+            "lat": 32.77632,
+            "lon": -79.93275
+          },
+          "state": "South Carolina",
+          "zip": "29403"
+        },
+        {
+          "city": "Dallas",
+          "country": "United States",
+          "facility": "Texas Oncology-Medical City Dallas",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          },
+          "state": "Texas",
+          "zip": "75230-6899"
+        },
+        {
+          "city": "Dallas",
+          "country": "United States",
+          "facility": "Texas Oncology- Baylor, Charles A. Sammons Cancer Center",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          },
+          "state": "Texas",
+          "zip": "75246"
+        },
+        {
+          "city": "Galveston",
+          "country": "United States",
+          "facility": "University of Texas Medical Branch at Galveston",
+          "geoPoint": {
+            "lat": 29.30135,
+            "lon": -94.7977
+          },
+          "state": "Texas",
+          "zip": "77555-0565"
+        },
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "Oncology Consultants, PA",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "zip": "77024"
+        },
+        {
+          "city": "Wichita Falls",
+          "country": "United States",
+          "facility": "Texas Oncology, PA",
+          "geoPoint": {
+            "lat": 33.91371,
+            "lon": -98.49339
+          },
+          "state": "Texas",
+          "zip": "76310-1610"
+        },
+        {
+          "city": "Burlington",
+          "country": "United States",
+          "facility": "Fletcher Allen Health Care",
+          "geoPoint": {
+            "lat": 44.47588,
+            "lon": -73.21207
+          },
+          "state": "Vermont",
+          "zip": "05405"
+        },
+        {
+          "city": "Fairfax",
+          "country": "United States",
+          "facility": "Fairfax Northern Virginia Hematology-Oncology, PC",
+          "geoPoint": {
+            "lat": 38.84622,
+            "lon": -77.30637
+          },
+          "state": "Virginia",
+          "zip": "22031"
+        },
+        {
+          "city": "Seattle",
+          "country": "United States",
+          "facility": "Swedish Medical Center",
+          "geoPoint": {
+            "lat": 47.60621,
+            "lon": -122.33207
+          },
+          "state": "Washington",
+          "zip": "98104"
+        },
+        {
+          "city": "Madison",
+          "country": "United States",
+          "facility": "Wisconsin Institutes for Medical Research",
+          "geoPoint": {
+            "lat": 43.07305,
+            "lon": -89.40123
+          },
+          "state": "Wisconsin",
+          "zip": "53705"
+        },
+        {
+          "city": "Wollongong",
+          "country": "Australia",
+          "facility": "Southern Medical Day Oncology Care Centre",
+          "geoPoint": {
+            "lat": -34.424,
+            "lon": 150.89345
+          },
+          "state": "New South Wales",
+          "zip": "2500"
+        },
+        {
+          "city": "Winnipeg",
+          "country": "Canada",
+          "facility": "CancerCare Manitoba",
+          "geoPoint": {
+            "lat": 49.8844,
+            "lon": -97.14704
+          },
+          "state": "Manitoba",
+          "zip": "R3E 0V9"
+        },
+        {
+          "city": "Oshawa",
+          "country": "Canada",
+          "facility": "R. S. McLaughlin Durham Regional Cancer Center at Lakeridge Health Oshawa",
+          "geoPoint": {
+            "lat": 43.90012,
+            "lon": -78.84957
+          },
+          "state": "Ontario",
+          "zip": "L1G 2B9"
+        },
+        {
+          "city": "Sainte-Foy",
+          "country": "Canada",
+          "facility": "Hôpital Laval",
+          "geoPoint": {
+            "lat": 46.78139,
+            "lon": -71.29217
+          },
+          "state": "Quebec",
+          "zip": "G1V 4G5"
+        },
+        {
+          "city": "Pierre Bénité",
+          "country": "France",
+          "facility": "Centre Hospitalier Lyon Sud",
+          "state": "Auvergne-Rhône-Alpes",
+          "zip": "69495"
+        },
+        {
+          "city": "Caen",
+          "country": "France",
+          "facility": "Centre François Baclesse",
+          "geoPoint": {
+            "lat": 49.18585,
+            "lon": -0.35912
+          },
+          "state": "Basse-normandie",
+          "zip": "14076"
+        },
+        {
+          "city": "Brest",
+          "country": "France",
+          "facility": "Centre Hospitalier Universitaire -Hôpital Morvan",
+          "geoPoint": {
+            "lat": 48.39029,
+            "lon": -4.48628
+          },
+          "state": "Brittany Region",
+          "zip": "29200"
+        },
+        {
+          "city": "Tours",
+          "country": "France",
+          "facility": "Centre Hospitalier Universitaire, Hopital Bretonneau",
+          "geoPoint": {
+            "lat": 47.39484,
+            "lon": 0.70398
+          },
+          "state": "Centre-Val de Loire",
+          "zip": "97044"
+        },
+        {
+          "city": "Limoges",
+          "country": "France",
+          "facility": "Hôpital du Cluzeau",
+          "geoPoint": {
+            "lat": 45.83362,
+            "lon": 1.24759
+          },
+          "state": "Limousin, Lorraine",
+          "zip": "87042"
+        },
+        {
+          "city": "Saint-Herblain",
+          "country": "France",
+          "facility": "Institut de Cancérologie de l'Ouest - René Gauducheau",
+          "geoPoint": {
+            "lat": 47.21154,
+            "lon": -1.651
+          },
+          "state": "Pays de la Loire Region",
+          "zip": "44805"
+        },
+        {
+          "city": "Marseille",
+          "country": "France",
+          "facility": "Hôpital Saint Joseph",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          },
+          "state": "Provence-Alpes-Côte d'Azur Region",
+          "zip": "13008"
+        },
+        {
+          "city": "Strasbourg",
+          "country": "France",
+          "facility": "Centre Paul Strauss",
+          "geoPoint": {
+            "lat": 48.58392,
+            "lon": 7.74553
+          },
+          "zip": "67085"
+        },
+        {
+          "city": "Debrecen",
+          "country": "Hungary",
+          "facility": "Debreceni Egyetem Orvos és Egészségtudományi Centrum",
+          "geoPoint": {
+            "lat": 47.53167,
+            "lon": 21.62444
+          },
+          "state": "Hajdú-Bihar"
+        },
+        {
+          "city": "Mátraháza",
+          "country": "Hungary",
+          "facility": "Mátrai Gyógyintézet",
+          "geoPoint": {
+            "lat": 47.87124,
+            "lon": 19.97981
+          },
+          "state": "Heves County"
+        },
+        {
+          "city": "Haifa",
+          "country": "Israel",
+          "facility": "Rambam Medical Center",
+          "geoPoint": {
+            "lat": 32.81303,
+            "lon": 34.99928
+          }
+        },
+        {
+          "city": "Jerusalem",
+          "country": "Israel",
+          "facility": "Hadassah Medical Organization, Ein Kerem",
+          "geoPoint": {
+            "lat": 31.76904,
+            "lon": 35.21633
+          },
+          "zip": "91120"
+        },
+        {
+          "city": "Kfar Saba",
+          "country": "Israel",
+          "facility": "Meir Hospital Sapir Medical Center",
+          "geoPoint": {
+            "lat": 32.175,
+            "lon": 34.90694
+          }
+        },
+        {
+          "city": "Nahariya",
+          "country": "Israel",
+          "facility": "Western Gallilee Medical Center",
+          "geoPoint": {
+            "lat": 33.00892,
+            "lon": 35.09814
+          },
+          "zip": "22100"
+        },
+        {
+          "city": "Petah Tikva",
+          "country": "Israel",
+          "facility": "Rabin Medical Center Beilinson Campus",
+          "geoPoint": {
+            "lat": 32.0888,
+            "lon": 34.88666
+          },
+          "zip": "49100"
+        },
+        {
+          "city": "Genova",
+          "country": "Italy",
+          "facility": "Istituto Nazionale per la Ricerca sul Cancro",
+          "geoPoint": {
+            "lat": 45.21604,
+            "lon": 11.87211
+          }
+        },
+        {
+          "city": "Milan",
+          "country": "Italy",
+          "facility": "Azienda Ospedaliera Ospedale Niguarda Ca' Granda",
+          "geoPoint": {
+            "lat": 42.78235,
+            "lon": 12.59836
+          },
+          "zip": "20162"
+        },
+        {
+          "city": "Trento",
+          "country": "Italy",
+          "facility": "Presidio Ospedaliero S. Chiara",
+          "geoPoint": {
+            "lat": 46.06787,
+            "lon": 11.12108
+          },
+          "zip": "38100"
+        },
+        {
+          "city": "Warsaw",
+          "country": "Poland",
+          "facility": "Centrum Onkologii - Instytut im. M. Sklodowskiej-Curie w Warszawie",
+          "geoPoint": {
+            "lat": 52.22977,
+            "lon": 21.01178
+          },
+          "state": "Masovian Voivodeship"
+        },
+        {
+          "city": "Gdansk",
+          "country": "Poland",
+          "facility": "Uniwersyteckie Centrum Kliniczne",
+          "geoPoint": {
+            "lat": 54.35227,
+            "lon": 18.64912
+          },
+          "state": "Pomeranian Voivodeship"
+        },
+        {
+          "city": "Gdansk",
+          "country": "Poland",
+          "facility": "Wojewódzkie Centrum Onkologii",
+          "geoPoint": {
+            "lat": 54.35227,
+            "lon": 18.64912
+          },
+          "state": "Pomeranian Voivodeship"
+        },
+        {
+          "city": "Szczecin",
+          "country": "Poland",
+          "facility": "Specjalistyczny Szpital im. Alfreda Sokolowskiego",
+          "geoPoint": {
+            "lat": 53.42894,
+            "lon": 14.55302
+          },
+          "state": "West Pomeranian Voivodeship"
+        },
+        {
+          "city": "Ufa",
+          "country": "Russia",
+          "facility": "Republic Clinical Oncology Dispensary of the Ministry of Healthcare of Republic of Bashkortostan",
+          "geoPoint": {
+            "lat": 54.74306,
+            "lon": 55.96779
+          },
+          "state": "Bashkortostan Republic",
+          "zip": "450054"
+        },
+        {
+          "city": "Moscow Region",
+          "country": "Russia",
+          "facility": "City Oncology Hospital # 62",
+          "state": "Moscow",
+          "zip": "143423"
+        },
+        {
+          "city": "Arkhangelsk",
+          "country": "Russia",
+          "facility": "State Institution of Healthcare \"Arkhangelsk Regional Clinical Oncology Dispensary\"",
+          "state": "Primorskiy (Maritime) Kray",
+          "zip": "163045"
+        },
+        {
+          "city": "Kazan'",
+          "country": "Russia",
+          "facility": "Republican Clinical Oncologic Dispensary of Ministry of health of Republic Tatarstan",
+          "geoPoint": {
+            "lat": 55.78874,
+            "lon": 49.12214
+          },
+          "state": "Tatarstan Republic"
+        },
+        {
+          "city": "Chelaybinsk",
+          "country": "Russia",
+          "facility": "State Budget Institution of Healthcare \"Chelyabinsk Regional Clinical Oncology Dispensary\"",
+          "zip": "454087"
+        },
+        {
+          "city": "Ivanovo",
+          "country": "Russia",
+          "facility": "Ivanovo Regional Oncology Centre",
+          "geoPoint": {
+            "lat": 56.99988,
+            "lon": 40.97257
+          }
+        },
+        {
+          "city": "Moscow",
+          "country": "Russia",
+          "facility": "Cancer Research Center n.a. N.N. Blokhin",
+          "geoPoint": {
+            "lat": 55.75204,
+            "lon": 37.61781
+          }
+        },
+        {
+          "city": "Nizhny Novgorod",
+          "country": "Russia",
+          "facility": "GUZ of Nizhegorodskiy region, Nizhnij Novgorod City Oncology Dispensary",
+          "geoPoint": {
+            "lat": 56.32867,
+            "lon": 44.00205
+          },
+          "zip": "603081"
+        },
+        {
+          "city": "Saint Petersburg",
+          "country": "Russia",
+          "facility": "State Educational Institution \"S.M. Kirov Military Medical Academy of Ministry of Defense of Russia\"",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          },
+          "zip": "194044"
+        },
+        {
+          "city": "Saint Petersburg",
+          "country": "Russia",
+          "facility": "Saint-Petersburg State Medical University n. a. I. P. Pavlov",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          }
+        },
+        {
+          "city": "Yaroslavl",
+          "country": "Russia",
+          "facility": "State healthcare institution of Yaroslavl region \"Regional Clinical Oncologic Hospital\"",
+          "geoPoint": {
+            "lat": 57.62987,
+            "lon": 39.87368
+          },
+          "zip": "150040"
+        },
+        {
+          "city": "Taichung",
+          "country": "Taiwan",
+          "facility": "China Medical University Hospital",
+          "geoPoint": {
+            "lat": 24.1469,
+            "lon": 120.6839
+          },
+          "zip": "40447"
+        },
+        {
+          "city": "Manchester",
+          "country": "United Kingdom",
+          "facility": "Wythenshawe Hospital",
+          "geoPoint": {
+            "lat": 53.48095,
+            "lon": -2.23743
+          },
+          "state": "England",
+          "zip": "M23 9LT"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a multinational, multicenter, randomized controlled, open-label, adaptive study to evaluate the efficacy of palifosfamide-tris, carboplatin and etoposide (PaCE) chemotherapy in chemotherapy-naive subjects with extensive-stage small cell lung cancer (SCLC). Eligible subjects will be stratified according to age, gender, and Eastern Cooperative Oncology Group (ECOG) performance status, and randomized in a 1:1 ratio to receive either PaCE or carboplatin and etoposide (CE) chemotherapy.\n\nThe study design uses an adaptive group sequential approach with sample size re-estimation at the interim analysis.\n\nSecondary efficacy endpoints include objective response rate (ORR), progression-free survival (PFS), duration of response and changes in quality of life (QOL) and disease-related symptoms. Tumor-related endpoints will be assessed according to the Response Evaluation Criteria in Solid Tumors (RECIST) v1.1 guidelines.\n\nThe safety of study treatments will be assessed by the frequency and severity of adverse events as determined by National Cancer Institute (NCI) Common Terminology Criteria for Adverse Events (CTCAE) v4.03. To provide an initial confirmation of safety, an early interim analysis of safety data only will be performed.\n\nAn independent Data Monitoring Committee (DMC) will be convened to assess the safety and efficacy of the study interventions and to monitor the overall conduct of the clinical trial."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 188,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Documented extensive-stage small cell lung cancer.\n* Patient has received no prior chemotherapy, adjuvant therapy, or radiotherapy for lung cancer.\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0, 1 or 2\n* Adequate bone marrow and organ function based on the results of protocol- specified laboratory tests.\n* Male and female patients must agree to use a highly reliable method of birth control during study participation.\n* Able to provide informed consent\n\nExclusion Criteria:\n\n* Previously untreated (non-irradiated), symptomatic brain metastases.\n* Known allergy to any of the study drugs or their excipients.\n* Any unstable or clinically significant concurrent medical condition that would, in the opinion of the investigator, jeopardize the safety of a patient and/or their compliance with the protocol, based on screening tests, physical examination and medical history (as specifically defined in the clinical protocol).\n* Any malignancy other than small cell lung cancer within the last 5 years prior to randomization, with the exception of cervical carcinoma in situ, nonmelanoma skin cancer, or superficial bladder tumors (Ta, Tis, or T1) that have been successfully and curatively treated with no evidence of recurrent or residual disease. (Exception: Subjects with a history of malignancy other than small cell lung cancer may be enrolled after consultation with the medical monitor provided the patient's prognosis is best defined by the extensive-stage small cell lung cancer).\n* Currently pregnant or nursing.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Study of Palifosfamide-tris in Combination With Carboplatin and Etoposide in Chemotherapy Naïve Patients With Extensive-Stage Small Cell Lung Cancer (The MATISSE Study)",
+      "nctId": "NCT01555710",
+      "officialTitle": "A Multi-center, Open-Label, Adaptive, Randomized Study of Palifosfamide-tris, a Novel DNA Crosslinker, in Combination With Carboplatin and Etoposide (PaCE) Chemotherapy Versus Carboplatin and Etoposide (CE) Alone in Chemotherapy Naïve Patients With Extensive-Stage Small Cell Lung Cancer. The MATISSE Study",
+      "orgStudyIdInfo": {
+        "id": "IPM3002"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Alaunos Therapeutics"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "Assessed every 12 weeks for survival until 1 year following completion of enrollment"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Progression Free Survival (PFS)",
+          "timeFrame": "Assessed every 6 weeks for 22 weeks, then every 12 weeks until progressive disease, initiation of alternate anticancer therapy, or 1 year following the last patient enrolled (whichever is soonest)"
+        },
+        {
+          "measure": "Quality of Life (QOL) as Assessed by the EuroQol 5-Dimension 3-Level Questionnaire (EQ-5D-3L) and the European Organisation for Research and Treatment of Cancer (EORTC) Lung Cancer Module (QLQ-LC13)",
+          "timeFrame": "Assessed every 3 weeks for 22 weeks, then every 12 weeks until 1 year following the last patient enrolled"
+        },
+        {
+          "measure": "Objective Response Rate (ORR)",
+          "timeFrame": "Assessed every 6 weeks for 22 weeks, then every 12 weeks until a partial or complete response is confirmed"
+        },
+        {
+          "measure": "Response Duration",
+          "timeFrame": "Time from the date of first objective response (partial or complete response), with subsequent confirmation, until the date of disease progression or the occurrence of death"
+        },
+        {
+          "measure": "Safety Parameters (Adverse Events and Number of Findings: Physical Examinations, Electrocardiograms [ECGs], Vital Signs, and Clinical Laboratory Results) Using National Cancer Institute Common Terminology Criteria for Adverse Events (NCI CTCAE) 4.03",
+          "timeFrame": "22 weeks"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Alaunos Therapeutics"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2014-12-02",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-29",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2014-12-02",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2012-06-08",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-09",
+      "studyFirstPostDateStruct": {
+        "date": "2012-03-15",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2012-03-12",
+      "studyFirstSubmitQcDate": "2012-03-13",
+      "whyStopped": "Sponsor closed enrollment in April 2013 following a change in the palifosfamide development plan (business decision), not for safety reasons. Enrolled participants continued treatment and were followed for survival"
+    }
+  }
+}

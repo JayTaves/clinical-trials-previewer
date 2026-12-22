@@ -1,0 +1,316 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000631724",
+          "term": "camrelizumab"
+        },
+        {
+          "id": "C553458",
+          "term": "apatinib"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Induced stage：camrelizumab 200 mg administered intravenously (IV) on Day 1 of each 21-day cycle plus Apatinib capsules 250 mg given orally +Etoposide (100mg/m2 IV continuously on Day 1, 2 and 3）+Carboplatin（AUC 5 mg/mL/min IV on Day 1 ; maintenance stage：Camrelizumab 200 mg administered intravenously (IV) on Day 1 of each 21-day cycle plus Apatinib capsules 250 mg given orally, once daily in 21-day cycle .",
+          "interventionNames": [
+            "Drug: camrelizumab",
+            "Drug: Apatinib Mesylate",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Experimental: camrelizumab +apatinib+ Carboplatin + Etoposide",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Experimental: camrelizumab +apatinib+ Carboplatin + Etoposide"
+          ],
+          "description": "Camrelizumab intravenous infusion was administered at a dose of 200 mg on Day 1 of each 21-day cycle during the induction phase (Cycles 1-4/6) and maintenance phase ,until PD.",
+          "name": "camrelizumab",
+          "otherNames": [
+            "SHR-1210"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Experimental: camrelizumab +apatinib+ Carboplatin + Etoposide"
+          ],
+          "description": "Apatinib capsules 250 mg given orally , once daily in 21-day cycle and maintenance phase,until PD.",
+          "name": "Apatinib Mesylate",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Experimental: camrelizumab +apatinib+ Carboplatin + Etoposide"
+          ],
+          "description": "Carboplatin intravenous infusion to achieve an initial target AUC of 5 mg/mL/min was administered on Day 1 of each 21-day cycle during the induction phase (Cycles 1-4/6).",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Experimental: camrelizumab +apatinib+ Carboplatin + Etoposide"
+          ],
+          "description": "Etoposide intravenous infusion was administered at a dose of 100 mg/m\\^2 on Days 1, 2, and 3 of each 21-day cycle during the induction phase (Cycles 1-4/6).",
+          "name": "Etoposide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer"
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This single-arm, Phase II, multicenter study was designed to evaluate the safety and efficacy of Camrelizumab (anti-programmed death-receptor 1 \\[PD-1\\] antibody) in combination with Apatinib+carboplatin plus (+) etoposide in chemotherapy-naive participants with ES-SCLC. Participants will be receive camrelizumab +apatinib+ carboplatin + etoposide on 21-day cycles for four -six cycles in the induction phase followed by maintenance with camrelizuab +apatinib until progressive disease (PD) as assessed by the investigator using Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST v1.1). Treatment can be continued until persistent radiographic PD or symptomatic deterioration."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 69,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 18 and 70 years old\n* Histologically or cytologically confirmed ES-SCLC (per the Veterans Administration Lung Study Group \\[VALG\\] staging system);\n* No prior systemic treatment for ES-SCLC；\n* Has received radiotherapy and chemotherapy for limited stage SCLC must have received definitive treatment, and has at least 6 months of no treatment interval from the last treatment to the diagnosis of extensive SCLC\n* Eastern Cooperative Oncology Group performance status of 0 or 1；\n* life expectancy≥ 12 weeks\n* Adequate hematologic and organ function\n* Male or female subjects should agree to use an adequate method of contraception starting with the first dose of study therapy through 90 days after the last dose of study (such as intrauterine devices , contraceptives or condoms) ; No pregnant or breastfeeding women, and a negative pregnancy test are received within 72h before the first dose of the study.\n\nExclusion Criteria:\n\n* Has prior therapy with apatinib,anlotinib, anti-programmed cell death (PD)-1, anti-PD-L1 or other immunotherapy against PD-1/PD-L1;\n* Has active or untreated central nervous system (CNS) metastases and/or cancerous meningitis;\n* Has spinal cord compression which was not cured or relieved through surgery and/or radiotherapy, or diagnosed spinal cord compression after treatment showed no clinical evidence of disease stabilization prior to allocation ≥1 week;\n* Imaging (CT or MRI) shows that tumor invades large blood vessels or the boundary with blood vessels is unclear;\n* Active autoimmune diseases requiring systemic treatment occurred within 2 years prior to first administration ;\n* Immunosuppressive therapy with immunosuppressive agents or systemic or absorbable local hormones (dosage \\> 10 mg/day prednisone or other therapeutic hormones) is required for the purpose of immunosuppression, and is still in use for 2 weeks after the first administration;\n* Has arterial or venous thromboembolic events occurred within 6 months, such as cerebrovascular accident including transient ischemic attack, deep vein thrombosis and pulmonary embolism;\n* Within 3 months prior to initial administration, subjects with evidence of bleeding had clinical significance or history of bleeding tendency, regardless of severity;\n* Has vaccinated with vaccines or attenuated vaccines within 4 weeks prior to first administration\n* Has major surgical procedure、biopsy or obvious traumatic injury within 28 days before allocation;\n* Has participated in other anticancer drug clinical trials within 4 weeks;\n* Has diagnosed and/or treated additional malignancy within 5 years prior to allocation. Exceptions include cured basal cell carcinoma of skin and carcinoma in situ of cervix;\n* Has any severe and/or uncontrolled disease;\n* Has adverse events caused by previous therapy except alopecia that did not recover to ≤ grade 1;\n* Has drug abuse history that unable to abstain from or mental disorders; 13. Has any severe and/or uncontrolled disease;\n* Severe hypersensitivity occurs after administration of other monoclonal antibodies;\n* According to the judgement of the researchers, there are other factors that may lead to the termination of the study.",
+      "healthyVolunteers": false,
+      "maximumAge": "70 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Camrelizumab Combined With Apatinib ,Carboplatin and Etoposide in Participants With ES-SCLC",
+      "nctId": "NCT04683198",
+      "officialTitle": "A Single -Arm, Open-label, Multicenter Phase II Study of Camrelizumab Combined With Apatinib ,Carboplatin and Etoposide in Participants With Untreated Extensive-Stage (ES) Small Cell Lung Cancer (SCLC)",
+      "orgStudyIdInfo": {
+        "id": "MA-SCLC-II-001"
+      },
+      "organization": {
+        "class": "UNKNOWN",
+        "fullName": "ChineseAMS"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Progression is defined using Response Evaluation Criteria In Solid Tumors Criteria (RECIST v1.1), as at least 20% increase in the sum of the longest diameter of target lesions compared to baseline, or unequivocal progression in non-target lesion(s), or the appearance of new lesion(s).",
+          "measure": "Progression-Free Survival (PFS) as Assessed by the Investigator Using RECIST v1.1",
+          "timeFrame": "Baseline until PD or death, whichever occurs first (up to approximately 13 months)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Baseline until death from any cause",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "up to approximately 20 months"
+        },
+        {
+          "description": "Percentage of Participants Achieving Complete Response (CR) and Partial Response (PR) .",
+          "measure": "Overall response rate (ORR)",
+          "timeFrame": "up to 12 months"
+        },
+        {
+          "description": "Percentage of Participants Achieving Complete Response (CR) and Partial Response (PR) and Stable Disease (SD).",
+          "measure": "Disease control rate (DCR)",
+          "timeFrame": "up to 12 months"
+        },
+        {
+          "description": "For participants who demonstrate CR or PR, DOR is defined as the time from first documented evidence of CR or PR until disease progression or death due to any cause, whichever occurs first",
+          "measure": "Duration of response（DOR）",
+          "timeFrame": "up to 12 months"
+        },
+        {
+          "description": "PFS rate of progression-free survival at 6 months: the percentage of subjects who did not develop disease progression or die of any cause at 6 months after beganing.",
+          "measure": "PFS rate of 6 months progression-free survival",
+          "timeFrame": "up to 6 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Chinese Academy of Medical Sciences"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Chinese Academy of Medical Sciences",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2024-06-30",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "NOT_YET_RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-12-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-12-23",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2023-10-30",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2021-04-01",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2020-10",
+      "studyFirstPostDateStruct": {
+        "date": "2020-12-24",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-12-17",
+      "studyFirstSubmitQcDate": "2020-12-23"
+    }
+  }
+}

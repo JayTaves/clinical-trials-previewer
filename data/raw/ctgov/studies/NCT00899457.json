@@ -1,0 +1,324 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D003948",
+          "term": "Diagnostic Techniques, Respiratory System"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D004724",
+          "term": "Endoscopy"
+        },
+        {
+          "id": "D003949",
+          "term": "Diagnostic Techniques, Surgical"
+        },
+        {
+          "id": "D019060",
+          "term": "Minimally Invasive Surgical Procedures"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D013510",
+          "term": "Pulmonary Surgical Procedures"
+        },
+        {
+          "id": "D019616",
+          "term": "Thoracic Surgical Procedures"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D001999",
+          "term": "Bronchoscopy"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Genetic: proteomic profiling",
+            "Other: biologic sample preservation procedure",
+            "Other: laboratory biomarker analysis",
+            "Procedure: bronchoscopy"
+          ],
+          "label": "Healthy, non-smokers"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Healthy, non-smokers"
+          ],
+          "description": "Collection of tissue, blood, urine, mouth cells, spit, nasal airway cells and breath",
+          "name": "proteomic profiling",
+          "type": "GENETIC"
+        },
+        {
+          "armGroupLabels": [
+            "Healthy, non-smokers"
+          ],
+          "description": "Collection of tissue, blood, urine, mouth cells, spit, nasal airway cells and breath",
+          "name": "biologic sample preservation procedure",
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "Healthy, non-smokers"
+          ],
+          "description": "Collection of tissue, blood, urine, mouth cells, spit, nasal airway cells and breath",
+          "name": "laboratory biomarker analysis",
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "Healthy, non-smokers"
+          ],
+          "description": "Collection of breath condensate.",
+          "name": "bronchoscopy",
+          "type": "PROCEDURE"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Healthy, no Evidence of Disease",
+        "Lung Cancer"
+      ],
+      "keywords": [
+        "squamous cell lung cancer",
+        "non-small cell lung cancer",
+        "small cell lung cancer",
+        "healthy, no evidence of disease"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Vanderbilt-Ingram Cancer Center - Cool Springs",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37064"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Vanderbilt-Ingram Cancer Center at Franklin",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37064"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Vanderbilt-Ingram Cancer Center",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37232-6838"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "RATIONALE: Studying samples of blood, urine, sputum, mouth cells, and bronchial tissue from healthy participants in the laboratory may help doctors learn more about changes that occur in DNA and identify biomarkers related to cancer. It may also help doctors learn more about the development of cancer.\n\nPURPOSE: This laboratory study is looking for molecular markers in predicting lung cancer development using tissue samples from healthy participants.",
+      "detailedDescription": "OBJECTIVES:\n\n* To obtain biological specimens from healthy participants with no known risk of lung cancer to use as controls in the study of lung cancer progression.\n* To identify new molecular abnormalities specific to the development of squamous cell carcinoma of the lung.\n\nOUTLINE: Serum, urine, sputum, and buccal cell samples are collected. Patients also undergo bronchoscopy for collection of bronchial tissue and bronchial brush samples. The samples are used for genomic and proteomic studies to identify new molecular abnormalities specific to the development of lung cancer."
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 37,
+        "type": "ACTUAL"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "DISEASE CHARACTERISTICS:\n\n* Healthy participant\n\n  * No history of smoking\n  * No history of cancer\n\nPATIENT CHARACTERISTICS:\n\n* SWOG performance status 0\n* No clinically apparent bleeding diathesis\n\nPRIOR CONCURRENT THERAPY:\n\n* Not specified",
+      "healthyVolunteers": true,
+      "minimumAge": "18 Years",
+      "samplingMethod": "PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Healthy, non-smokers."
+    },
+    "identificationModule": {
+      "briefTitle": "Molecular Markers in Predicting Lung Cancer Development Using Tissue Samples From Healthy Participants",
+      "nctId": "NCT00899457",
+      "officialTitle": "Molecular Predictors of Lung Cancer Behavior: Controls",
+      "orgStudyIdInfo": {
+        "id": "VICC THO 0734"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Vanderbilt-Ingram Cancer Center"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "P50CA090949",
+          "link": "https://reporter.nih.gov/quickSearch/P50CA090949",
+          "type": "NIH"
+        },
+        {
+          "id": "P30CA068485",
+          "link": "https://reporter.nih.gov/quickSearch/P30CA068485",
+          "type": "NIH"
+        },
+        {
+          "id": "VU-VICC-THO-0734"
+        },
+        {
+          "id": "VICC-THO-0734"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Specimens are collected from healthy participants with no known risk of lung cancer",
+          "measure": "Collection of biological specimens to use as controls in the study of lung cancer progression",
+          "timeFrame": "Off study date, up to one year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Identification of new molecular abnormalities specific to the development of squamous cell carcinoma of the lung",
+          "timeFrame": "off-study date, up to one year"
+        },
+        {
+          "measure": "Selection of important genes/proteins differentially expressed between study groups (e.g., normal vs low-grade vs high-grade vs invasive) and between normal smokers vs normal non-smokers",
+          "timeFrame": "off-study date, up to one year"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "NIH",
+          "name": "National Cancer Institute (NCI)"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Vanderbilt-Ingram Cancer Center"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Vanderbilt-Ingram Cancer Center",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2010-08",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2014-06-24",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2014-06-23",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2010-08",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2008-04"
+      },
+      "statusVerifiedDate": "2013-04",
+      "studyFirstPostDateStruct": {
+        "date": "2009-05-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2009-05-09",
+      "studyFirstSubmitQcDate": "2009-05-09"
+    }
+  }
+}

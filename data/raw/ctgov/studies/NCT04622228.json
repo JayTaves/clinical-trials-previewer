@@ -1,0 +1,441 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants will receive the following treatment regimens: LDRT concurrent cisplatin/carboplatin + etoposide + atezolizumab. Induction treatment will be administered on a 21-day cycle for four cycles. Concurrent radiation therapy will be conducted from Day 1 - Day 5 in the first cycle. Following the induction phase, participants will continue maintenance therapy with atezolizumab. Participants will be treated until loss of clinical benefit, or unaccepted toxicity, or withdrawal of consent, or death (whichever occurs first).",
+          "interventionNames": [
+            "Drug: Atezolizumab",
+            "Drug: Cisplatin",
+            "Drug: Carboplatin",
+            "Drug: Etoposide",
+            "Radiation: Thoracic radiation therapy (TRT)"
+          ],
+          "label": "LDRT concurrent cisplatin/carboplatin + etoposide + atezolizumab",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "LDRT concurrent cisplatin/carboplatin + etoposide + atezolizumab"
+          ],
+          "description": "Atezolizumab will be administered by intravenous infusion at a fixed dose of 1200 mg on Day 1 of each 21-day cycle until unacceptable toxicity or loss of clinical benefit as determined by the investigator after an integrated assessment of radiographic and biochemical data, and clinical status.",
+          "name": "Atezolizumab",
+          "otherNames": [
+            "Tecentriq"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "LDRT concurrent cisplatin/carboplatin + etoposide + atezolizumab"
+          ],
+          "description": "Cisplatin will be administered as intravenous infusion at a dose of 75 mg per meter squared (75 mg/m\\^2) after completion of atezolizumab on Day 1 of each 21-day cycle during the induction phase (Cycles 1-4).",
+          "name": "Cisplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "LDRT concurrent cisplatin/carboplatin + etoposide + atezolizumab"
+          ],
+          "description": "Carboplatin will be administered as intravenous infusion at a dose of area under the concentration-time curve (AUC) of 5 mg/mL/min on Day 1 of each 21-day cycle during the induction phase (Cycles 1-4).",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "LDRT concurrent cisplatin/carboplatin + etoposide + atezolizumab"
+          ],
+          "description": "Etoposide will be administered intravenously at a dose of 100 mg/m\\^2 on Days 1, 2 and 3 of each 21-day cycle during the induction phase (Cycles 1-4).",
+          "name": "Etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "LDRT concurrent cisplatin/carboplatin + etoposide + atezolizumab"
+          ],
+          "description": "Participants will receive concurrent thoracic radiation therapy (TRT) treatment, in once daily fractions, 3 Gy per fraction, to a target dose of 15 Gy in 5 fractions from Day 1-Day 5 in the first cycle.",
+          "name": "Thoracic radiation therapy (TRT)",
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Carcinoma, Small Cell Lung"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "Cancer Hospital , Chinese Academy of Medical",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "zip": "100021"
+        },
+        {
+          "city": "Changsha",
+          "country": "China",
+          "facility": "Hunan Cancer Hospital",
+          "geoPoint": {
+            "lat": 28.19874,
+            "lon": 112.97087
+          },
+          "zip": "410013"
+        },
+        {
+          "city": "Chengdu",
+          "country": "China",
+          "facility": "West China Hospital - Sichuan University",
+          "geoPoint": {
+            "lat": 30.66667,
+            "lon": 104.06667
+          },
+          "zip": "610047"
+        },
+        {
+          "city": "Chongqing",
+          "country": "China",
+          "facility": "Second Affiliated Hospital of Third Military Medical University",
+          "geoPoint": {
+            "lat": 29.56026,
+            "lon": 106.55771
+          },
+          "zip": "400030"
+        },
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai Pulmonary Hospital",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "zip": "200433"
+        },
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Fudan University Shanghai Cancer Center; Medical Oncology",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "zip": "201315"
+        },
+        {
+          "city": "Tianjin",
+          "country": "China",
+          "facility": "Tianjin Cancer Hospital",
+          "geoPoint": {
+            "lat": 39.14222,
+            "lon": 117.17667
+          },
+          "zip": "300060"
+        },
+        {
+          "city": "Wuhan",
+          "country": "China",
+          "facility": "Central South Hospital, Wuhan University",
+          "geoPoint": {
+            "lat": 30.58333,
+            "lon": 114.26667
+          },
+          "zip": "430000"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a Phase II, single arm, multicenter study designed to evaluate the safety and efficacy of low-dose radiotherapy (LDRT) concurrent cisplatin/carboplatin plus etoposide with atezolizumab in participants who have extensive-stage small cell lung cancer (ES-SCLC) and are chemotherapy-navïe for their extensive-stage disease."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 56,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically confirmed ES-SCLC\n* No prior treatment for ES-SCLC\n* Measurable disease, as defined by RECIST v1.1. Previously irradiated lesions can be considered as measurable disease only if progressive disease has been unequivocally documented at that site since radiation.\n* ECOG performance status of 0 or 1\n* Life expectancy \\>= 3 months\n* Adequate hematologic and end-organ function\n* For participants receiving therapeutic anticoagulation: stable anticoagulant regimen\n* Negative human immunodeficiency virus (HIV) test at screening\n* Negative hepatitis B surface antigen (HBsAg) test at screening\n* Positive hepatitis B surface antibody (HBsAb) test at screening, or negative HBsAb at screening accompanied by either of the following: Negative total hepatitis B core antibody (HBcAb), or positive total HBcAb test followed by a negative hepatitis B virus (HBV) DNA test. The HBV DNA test must be performed for participants who have a negative HBsAg test, a negative HBsAb test, and a positive total HBcAb test.\n* Negative hepatitis C virus (HCV) antibody test at screening, or positive HCV antibody test followed by a negative HCV RNA test at screening. The HCV RNA test must be performed for participants who have a positive HCV antibody test.\n* For women of childbearing potential: agreement to remain abstinent (refrain from heterosexual intercourse) or use contraception\n* For men: agreement to remain abstinent (refrain from heterosexual intercourse) or use a condom, and agreement to refrain from donating sperm\n\nExclusion Criteria:\n\n* Symptomatic, untreated, or actively progressing central nervous system (CNS) metastases\n* History of leptomeningeal disease\n* Uncontrolled tumor-related pain\n* Uncontrolled pleural effusion, pericardial effusion, or ascites requiring recurrent drainage procedures\n* Uncontrolled or symptomatic hypercalcemia\n* Active or history of autoimmune disease or immune deficiency\n* History of idiopathic pulmonary fibrosis, organizing pneumonia, drug-induced pneumonitis, or idiopathic pneumonitis, or evidence of active pneumonitis on screening chest computed tomography (CT) scan\n* Active tuberculosis\n* Significant cardiovascular disease within 3 months prior to initiation of study treatment, unstable arrhythmia, or unstable angina\n* History of malignancy other than small cell lung cancer (SCLC) within 5 years prior to initiation of study treatment, with the exception of the cancer under investigation in this study and malignancies with a negligible risk of metastasis or death",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "Match",
+      "briefTitle": "Study of Low-Dose Radiotherapy (LDRT) Concurrent Cisplatin/Carboplatin Plus Etoposide With Atezolizumab for Patients With Extensive-Stage Small Cell Lung Cancer",
+      "nctId": "NCT04622228",
+      "officialTitle": "Phase II, Single-Arm Study of Low-Dose Radiotherapy (LDRT) Concurrent Cisplatin/Carboplatin Plus Etoposide With Atezolizumab for Patients With Extensive-Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "ML42391"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Hoffmann-La Roche"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "description": "Qualified researchers may request access to individual patient level data through the clinical study data request platform (www.vivli.org). Further details on Roche's criteria for eligible studies are available here ( https://vivli.org/ourmember/roche/). For further details on Roche's Global Policy on the Sharing of Clinical Information and how to request access to related clinical study documents, see here (https://www.roche.com/research\\_and\\_development/who\\_we\\_are\\_how\\_we\\_work/clinical\\_trials/our\\_commitment\\_to\\_data\\_sharing.htm).",
+      "ipdSharing": "YES"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Objective response rate (ORR), defined as the proportion of participants with a complete response (CR) or partial response (PR) on two consecutive occasions \\>= 4 weeks apart, as determined by the investigator according to Response Evaluation Criteria in Solid Tumors, Version 1.1 (RECIST v1.1).",
+          "measure": "Objective Response Rate",
+          "timeFrame": "Baseline up to approximately 36 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Duration of response (DOR), defined as the time from the first occurrence of a documented objective response to disease progression or death from any cause (whichever occurs first), as determined by the investigator according to RECIST v1.1.",
+          "measure": "Duration of Response",
+          "timeFrame": "Baseline to disease progression or death from any cause (whichever occurs first)(up to approximately 36 months)"
+        },
+        {
+          "description": "Disease control rate (DCR), defined as the proportion of participants who have a best overall response of CR or PR or stable disease (SD), as determined by the investigator according to RECIST v1.1.",
+          "measure": "Disease Control Rate (DCR)",
+          "timeFrame": "Baseline up to approximately 36 months"
+        },
+        {
+          "description": "Progression Free Survival (PFS), defined as the time from initiation of study treatment to the first occurrence of disease progression or death from any cause (whichever occurs first), as determined by the investigator according to RECIST v1.1.",
+          "measure": "Progression Free Survival (PFS)",
+          "timeFrame": "Baseline to the first occurrence of disease progression or death from any cause (whichever occurs first) (up to approximately 36 months)"
+        },
+        {
+          "description": "PFS rate at 6 months and 1 year, defined as the proportion of patients who have not experienced disease progression or death from any cause at 6 months and 1 year separately, as determined by the investigator according to RECIST v1.1.",
+          "measure": "PFS Rate at 6 Months and 1 Year",
+          "timeFrame": "Baseline up to 1 year"
+        },
+        {
+          "description": "OS, defined as the time from initiation of study treatment to death from any cause.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "Baseline until death (up to approximately 36 months)"
+        },
+        {
+          "description": "OS rate at 1 year and 2 years, defined as the proportion of patients who have not experienced death from any cause at 1 year and 2 years.",
+          "measure": "OS Rate at 1 Year and 2 Years",
+          "timeFrame": "Baseline to 2 years or death, whichever occurs first."
+        },
+        {
+          "measure": "Percentage of Participants With Adverse Event",
+          "timeFrame": "Baseline up to approximately 36 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Wang H, Yao Z, Kang K, Zhou L, Xiu W, Sun J, Xie C, Yu M, Li Y, Zhang Y, Zheng Y, Lin G, Pan X, Wu Y, Luo R, Wang L, Tang M, Liao S, Zhu J, Zhou X, Zhang X, Xu Y, Liu Y, Peng F, Wang J, Xiang L, Yin L, Deng L, Huang M, Gong Y, Zou B, Wang H, Wu L, Yuan Z, Bi N, Fan M, Xu Y, Tong R, Yi L, Gan L, Xue J, Mo X, Chen C, Na F, Lu Y. Preclinical study and phase II trial of adapting low-dose radiotherapy to immunotherapy in small cell lung cancer. Med. 2024 Oct 11;5(10):1237-1254.e9. doi: 10.1016/j.medj.2024.06.002. Epub 2024 Jul 3.",
+          "pmid": "38964333",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Hoffmann-La Roche"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2024-06-30",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-07-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-07-26",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2022-06-21",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2020-12-16",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-07",
+      "studyFirstPostDateStruct": {
+        "date": "2020-11-09",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-11-04",
+      "studyFirstSubmitQcDate": "2020-11-04"
+    }
+  }
+}

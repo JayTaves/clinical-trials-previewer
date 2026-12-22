@@ -1,0 +1,544 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C581399",
+          "term": "LY2940680"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "removedCountries": [
+        "Belgium",
+        "South Korea"
+      ],
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Phase 1b Dose Escalation: Cycles 1-6 (21 day cycles) LY2940680 administered orally, once daily at escalating doses (100 milligrams \\[mg\\] up to 400 mg) in combination with etoposide (E) 100 milligram per square meter (mg/m\\^2) administered by intravenous (IV) infusion on days 1, 2, 3 of each cycle and carboplatin (C) Area Under the Curve \\[AUC\\] 5 (mg•min/mL) administered by IV infusion on day 1 each cycle.\n\nPhase 1b Maintenance: Cycles 7+ (21 day cycles) LY2940680 administered orally, once daily at the same dose as induction. Participants receiving benefit may continue until disease progression, unacceptable toxicity, or discontinuation.",
+          "interventionNames": [
+            "Drug: LY2940680",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Phase 1b: LY2940680 + C + E",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Induction: Cycles 1-6 (21 day cycles) Placebo administered orally once daily in combination with etoposide 100 mg/m2 administered by IV infusion on days 1, 2, 3 of each cycle and carboplatin AUC 5 administered by IV infusion on day 1 each cycle.\n\nMaintenance: Cycles 7+ (21 day cycles) Placebo administered orally once daily. Participants receiving benefit may continue until disease progression, unacceptable toxicity, or discontinuation.",
+          "interventionNames": [
+            "Drug: Carboplatin",
+            "Drug: Etoposide",
+            "Drug: Placebo"
+          ],
+          "label": "Phase 2: Placebo + C + E",
+          "type": "PLACEBO_COMPARATOR"
+        },
+        {
+          "description": "Induction: Cycles 1-6 (21 day cycles) LY2940680 (dose to be determined in Phase 1b portion) administered orally once daily in combination with etoposide 100 mg/m\\^2 administered by IV infusion on days 1, 2, 3 of each cycle and carboplatin AUC 5 administered by IV infusion on day 1 each cycle.\n\nMaintenance: Cycles 7+ (21 day cycles). LY2940680 (dose to be determined in Phase 1 portion) administered orally once daily.",
+          "interventionNames": [
+            "Drug: LY2940680",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Phase 2: LY2940680 + C+ E",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Phase 1b: LY2940680 + C + E",
+            "Phase 2: LY2940680 + C+ E"
+          ],
+          "description": "Administered orally",
+          "name": "LY2940680",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Phase 1b: LY2940680 + C + E",
+            "Phase 2: LY2940680 + C+ E",
+            "Phase 2: Placebo + C + E"
+          ],
+          "description": "Administered IV",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Phase 1b: LY2940680 + C + E",
+            "Phase 2: LY2940680 + C+ E",
+            "Phase 2: Placebo + C + E"
+          ],
+          "description": "Administered IV",
+          "name": "Etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Phase 2: Placebo + C + E"
+          ],
+          "description": "Administered orally",
+          "name": "Placebo",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Carcinoma"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Fayetteville",
+          "country": "United States",
+          "facility": "Highlands Oncology Group",
+          "geoPoint": {
+            "lat": 36.06258,
+            "lon": -94.15743
+          },
+          "state": "Arkansas",
+          "zip": "72703"
+        },
+        {
+          "city": "Athens",
+          "country": "United States",
+          "facility": "Northeast Georgia Cancer Care, LLC",
+          "geoPoint": {
+            "lat": 33.96095,
+            "lon": -83.37794
+          },
+          "state": "Georgia",
+          "zip": "30607"
+        },
+        {
+          "city": "Las Vegas",
+          "country": "United States",
+          "facility": "Comprehensive Cancer Centers of Nevada",
+          "geoPoint": {
+            "lat": 36.17497,
+            "lon": -115.13722
+          },
+          "state": "Nevada",
+          "zip": "89169"
+        },
+        {
+          "city": "Albany",
+          "country": "United States",
+          "facility": "New York Oncology Hematology Associate",
+          "geoPoint": {
+            "lat": 42.65258,
+            "lon": -73.75623
+          },
+          "state": "New York",
+          "zip": "12206"
+        },
+        {
+          "city": "New York",
+          "country": "United States",
+          "facility": "Mount Sinai Medical Center",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          },
+          "state": "New York",
+          "zip": "10029"
+        },
+        {
+          "city": "Greenville",
+          "country": "United States",
+          "facility": "Clinical Research Unit (ITOR) Greenville Hospital System",
+          "geoPoint": {
+            "lat": 34.85262,
+            "lon": -82.39401
+          },
+          "state": "South Carolina",
+          "zip": "29605"
+        },
+        {
+          "city": "Memphis",
+          "country": "United States",
+          "facility": "Accelerated Comm. Oncology Research Network (ACORN)",
+          "geoPoint": {
+            "lat": 35.14953,
+            "lon": -90.04898
+          },
+          "state": "Tennessee",
+          "zip": "38119"
+        },
+        {
+          "city": "Memphis",
+          "country": "United States",
+          "facility": "The West Clinic",
+          "geoPoint": {
+            "lat": 35.14953,
+            "lon": -90.04898
+          },
+          "state": "Tennessee",
+          "zip": "38120"
+        },
+        {
+          "city": "The Woodlands",
+          "country": "United States",
+          "facility": "US Oncology",
+          "geoPoint": {
+            "lat": 30.15799,
+            "lon": -95.48938
+          },
+          "state": "Texas",
+          "zip": "77380"
+        },
+        {
+          "city": "Tyler",
+          "country": "United States",
+          "facility": "Tyler Cancer Center",
+          "geoPoint": {
+            "lat": 32.35126,
+            "lon": -95.30106
+          },
+          "state": "Texas",
+          "zip": "75702"
+        },
+        {
+          "city": "Vancouver",
+          "country": "United States",
+          "facility": "Northwest Cancer Specialists PC",
+          "geoPoint": {
+            "lat": 45.63873,
+            "lon": -122.66149
+          },
+          "state": "Washington",
+          "zip": "98684"
+        },
+        {
+          "city": "Yakima",
+          "country": "United States",
+          "facility": "Yakima Valley Memorial Hospital",
+          "geoPoint": {
+            "lat": 46.60207,
+            "lon": -120.5059
+          },
+          "state": "Washington",
+          "zip": "98902"
+        },
+        {
+          "city": "London",
+          "country": "United Kingdom",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          },
+          "zip": "SE1 9RT"
+        },
+        {
+          "city": "Manchester",
+          "country": "United Kingdom",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 53.48095,
+            "lon": -2.23743
+          },
+          "zip": "M20 4BX"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to find a recommended dose of LY2940680 that can be safely given in combination with etoposide and carboplatin followed by LY2940680 alone in participants with extensive-disease small cell lung cancer. The study will also compare progression-free survival in participants who are administered etoposide, carboplatin and LY2940680 followed by LY2940680 alone versus etoposide, carboplatin, and placebo followed by placebo alone."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 26,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histological or cytological diagnosis of Small Cell Lung Cancer (SCLC), including malignant pleural effusion that is extensive stage per the International Staging System\n* Performance status of 0 to 1 on the Eastern Cooperative Oncology Group (ECOG) performance status schedule\n* No prior systemic chemotherapy, immunotherapy, or biological therapy for SCLC\n* Prior radiation therapy allowed to \\<25% of the bone marrow. Participants who have received prior radiation to the whole pelvis or chest for the treatment of SCLC are not eligible\n* At least 1 unidimensionally measurable lesion meeting Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1\n* Adequate organ function including the following:\n\n  * Adequate bone marrow reserve: absolute neutrophil count (ANC) ≥1.5 x 10\\^9/ liter (L), platelets ≥100 x 10\\^9/L, and hemoglobin ≥9 grams/deciliter (g/dL)\n  * Hepatic: bilirubin ≤1.5 times the upper limit of normal (ULN), alkaline phosphatase (AP), Serum alanine aminotransferase (ALT) and aspartate transaminase (AST) ≤3.0 x ULN (AP, AST, and ALT ≤5 x ULN is acceptable if liver has tumor involvement)\n  * Renal: calculated creatinine clearance (CrCl) ≥50 milliliters per minute (mL/min) based on the standard Cockcroft and Gault formula\n* Estimated life expectancy of at least 12 weeks\n* For women: Must be surgically sterile, post-menopausal, or compliant with a medically approved contraceptive regimen during and for 6 months after the treatment period; must have a negative serum pregnancy test within 7 days before study enrollment. For men: Must be surgically sterile or compliant with a contraceptive regimen during and for 6 months after the treatment period\n* Availability of a tumor tissue sample\n* Able to swallow capsules\n\nExclusion Criteria:\n\n* Currently enrolled in, or discontinued within the last 30 days from, a clinical trial involving an investigational product or non-approved use of a drug or device, or concurrently enrolled in any other type of medical research judged not to be scientifically or medically compatible with this study\n* Have previously participated in a study involving LY2940680\n* Have previously received treatment with carboplatin or etoposide\n* Have a mixed histological diagnosis of SCLC and Non-Small Cell Lung Cancer (NSCLC)\n* Have a serious concomitant systemic disorder that, in the opinion of the investigator, would compromise the participant's ability to adhere to the protocol\n* Have an active infection \\[≥38.5 degrees Celsius and/or receiving Intravenous (IV) antibiotic therapy\\]\n* Have a serious cardiac condition\n* Have had a prior malignancy other than SCLC, carcinoma in situ of the cervix, or nonmelanoma skin cancer, unless that prior malignancy was diagnosed and definitively treated at least 5 years previously with no subsequent evidence of recurrence. Participants with a history of non-metastatic prostate cancer, including biochemical relapse only, will be eligible even if diagnosed less than 5 years previously\n* Symptomatic central nervous system (CNS) metastases and asymptomatic CNS metastases requiring concurrent corticosteroid therapy. Treated stable CNS metastases are allowed; the participant must be stable after radiotherapy for ≥2 weeks and off of corticosteroids for ≥1 week\n* Presence of clinically significant third-space fluid collections that cannot be controlled prior to study entry\n* Significant weight loss (that is, ≥10%) over the 6-week period prior to study entry\n* Concurrent administration of any other antitumor therapy. An exception will be made for non-metastatic prostate cancer participants continuing androgen blockade therapy only or breast cancer participants continuing adjuvant antiestrogen therapy only (for example, an aromatase inhibitor)\n* Females who are breastfeeding\n* Have corrected QT interval (QTc) of \\>470 millisecond (msec) on screening electrocardiogram (ECG)\n* Have received medications that are strong inhibitors of Cytochrome P450 3A4 (CYP3A4) within 7 days prior to receiving study drug",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study of LY2940680 in Small Cell Lung Cancer",
+      "nctId": "NCT01722292",
+      "officialTitle": "A Phase 1b/2 Double-Blind Randomized Trial of the Hedgehog/SMO Antagonist LY2940680 in Combination With Carboplatin and Etoposide Followed by LY2940680 Versus Carboplatin and Etoposide Plus Placebo Followed by Placebo in Patients With Extensive-Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "14631"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Eli Lilly and Company"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "Eli Lilly and Company",
+          "id": "I4J-MC-HHBE",
+          "type": "OTHER"
+        },
+        {
+          "id": "2012-003174-83",
+          "type": "EUDRACT_NUMBER"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "description": "Lilly provides access to the individual patient data from studies on approved medicines and indications as defined by the sponsor specific information on ClinicalStudyDataRequest.com.\n\nThis access is provided in a timely fashion after the primary publication is accepted. Researchers need to have an approved research proposal submitted through ClinicalStudyDataRequest.com. Access to the data will be provided in a secure data sharing environment after signing a data sharing agreement.",
+      "ipdSharing": "YES"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "MTD was defined as the highest tested dose that has \\<33% probability of causing a dose-limiting toxicity(DLT). DLT was defined as an AE during Cycle 1 that is possibly related to the study drug and fulfills any one of the following criterion using the National Cancer Institute(NCI) Common Terminology Criteria for Adverse Events(CTCAE),version 4.0:Grade 3 non-hematological toxicity except nausea, vomiting, constipation, diarrhea, fatigue, or anorexia that is manageable with appropriate care,transient(i.e., ≤5 days) Grade 3 elevations of alanine aminotransferase(ALT) and/or aspartate aminotransferase(AST), without evidence of other hepatic injury, in the setting of preexisting hepatic metastasis, ≥Grade 3 thrombocytopenia with bleeding or Grade 4 thrombocytopenia of any duration,CTCAE Grade 4 hematological toxicity of \\>5 days duration and any febrile neutropenia. any other significant toxicity deemed by the primary investigator and Lilly clinical research personnel to be dose-limiting.",
+          "measure": "Phase 1b: Recommended Phase 2 Dose of LY2940680: Maximum Tolerated Dose (MTD)",
+          "timeFrame": "Baseline to Completion of the Phase 1b (Up To 12 Months)"
+        },
+        {
+          "measure": "Phase 2: Progression-Free Survival",
+          "timeFrame": "Randomization to Measured Progressive Disease or Death of Any Cause (Estimated as 18 Months)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Phase 1b and 2: Pharmacokinetics (PK): Maximum Concentration (Cmax) of LY2940680, LSN3185556 at the Recommended Dose",
+          "timeFrame": "Cycle (C)1 Day (D) 1:Predose,0.5 ,1, 2, 4, 6, 8h; C2 D1:Pr,0.5,1,2,4,6,8 hours"
+        },
+        {
+          "measure": "Phase 1b and 2: Pharmacokinetics (PK): Maximum Concentration (Cmax) of Carboplatin and Etoposide at the Recommended Dose",
+          "timeFrame": "Cycle (C)1 Day (D) 1:Predose,0.5 ,1, 2, 4, 6, 8h; C2 D1:Pr,0.5,1,2,4,6,8 hours"
+        },
+        {
+          "measure": "Phase 1b and 2: Pharmacokinetics: Area Under the Curve ( AUC₀-₂₄) for LY2940680 and LSN3185556 at the Recommended Dose",
+          "timeFrame": "Cycle (C)1 Day (D) 1:Predose,0.5 ,1, 2, 4, 6, 8h; C2 D1:Pr,0.5,1,2,4,6,8 hours"
+        },
+        {
+          "measure": "Phase 1b and 2: Pharmacokinetics: Area Under the Curve ( AUC₀-₂₄) for Etoposide and as AUC₀-₆ for Carboplatin at the Recommended Dose",
+          "timeFrame": "Cycle (C)1 Day (D) 1:Predose,0.5 ,1, 2, 4, 6, 8h; C2 D1:Pr,0.5,1,2,4,6,8 hours"
+        },
+        {
+          "description": "ORR was defined as the percentage of all randomized participants with the best overall response of PR or CR using Response Evaluation Criteria in Solid Tumors (RECIST v1.1). CR is the disappearance of all target lesions. Any pathological lymph nodes (whether target or non-target) must have reduction in short axis to \\<10 mm. Tumor marker results must have normalized. PR is at least a 30% decrease in the sum of diameter of target lesions, taking as reference the baseline sum diameters.",
+          "measure": "Phase 1b: Percentage of Participants With Complete Response (CR) or Partial Response (PR) (Overall Response Rate [ORR])",
+          "timeFrame": "Baseline to Study Completion Up to 39 Months"
+        },
+        {
+          "description": "The gene expression data (Gli1) was normalized and the level of percentage of Gli1 inhibition post treatment was calculated.",
+          "measure": "Phase 1b: Percentage Inhibition of Expression Levels of Gli1 in Skin Cells",
+          "timeFrame": "Baseline, Cycle 2 Day 1, Cycle 7 Day 1"
+        },
+        {
+          "measure": "Phase 2: Overall Survival",
+          "timeFrame": "Randomization to Study Completion (Estimated as 38 Months)"
+        },
+        {
+          "measure": "Phase 2: Percent Change in Tumor Size (CTS)",
+          "timeFrame": "Randomization to End of Cycle 2 (Estimated as 24 Months)"
+        },
+        {
+          "measure": "Phase 2: Number of Participants With a Complete or Partial Tumor Response (Overall Response Rate)",
+          "timeFrame": "Randomization to Study Completion (Estimated as 38 Months)"
+        },
+        {
+          "measure": "Phase 1b and 2: Pharmacokinetics: Time to Maximal Concentration (Tmax) of LY2940680 andLSN3185556 at the Recommended Dose",
+          "timeFrame": "Cycle (C)1 Day (D) 1:Predose,0.5 ,1, 2, 4, 6, 8h; C2 D1:Pr,0.5,1,2,4,6,8 hours"
+        },
+        {
+          "measure": "Phase 1b and 2: Pharmacokinetics: Time to Maximal Concentration (Tmax) of Carboplatin and Etoposide at the Recommended Dose",
+          "timeFrame": "Cycle (C)1 Day (D) 1:Predose,0.5 ,1, 2, 4, 6, 8h; C2 D1:Pr,0.5,1,2,4,6,8 hours"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Eli Lilly and Company"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2015-02",
+        "type": "ACTUAL"
+      },
+      "dispFirstPostDateStruct": {
+        "date": "2015-05-25",
+        "type": "ESTIMATED"
+      },
+      "dispFirstSubmitDate": "2015-05-08",
+      "dispFirstSubmitQcDate": "2015-05-08",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2018-12-28",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2018-12-06",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2015-02",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2018-12-28",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2018-10-16",
+      "resultsFirstSubmitQcDate": "2018-12-06",
+      "startDateStruct": {
+        "date": "2013-01"
+      },
+      "statusVerifiedDate": "2015-09",
+      "studyFirstPostDateStruct": {
+        "date": "2012-11-06",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2012-11-02",
+      "studyFirstSubmitQcDate": "2012-11-02",
+      "whyStopped": "Change in clinical strategy."
+    }
+  }
+}

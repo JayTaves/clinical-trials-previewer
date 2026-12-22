@@ -1,0 +1,265 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D018193",
+          "term": "Neoplasms, Complex and Mixed"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D013945",
+          "term": "Thymoma"
+        },
+        {
+          "id": "D013953",
+          "term": "Thymus Neoplasms"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "6 fractions of esophageal sparing IMRT weekly for 5-6 weeks (dependent on dose cohort) concurrent with standard chemotherapy: Cisplatin 50 mg/m2 /d intravenously (IV) on days 1, 8, 29, and 36. Etoposide 50 mg/m2 /d IV on days 1 through 5 and 29 through 33.",
+          "interventionNames": [
+            "Radiation: Esophageal sparing IMRT"
+          ],
+          "label": "IMRT concurrent with chemotherapy",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "IMRT concurrent with chemotherapy"
+          ],
+          "description": "6 fractions/week of 2Gy each for 29 fx (58 Gy), 31 fx (62 Gy), 33 fx (66 Gy), 35 fx (70 Gy), or 37 fx (74 Gy).",
+          "name": "Esophageal sparing IMRT",
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Non Small Cell Lung Cancer",
+        "Small Cell Lung Cancer",
+        "Thymoma",
+        "Thymus Neoplasms"
+      ],
+      "keywords": [
+        "Non small cell lung cancer",
+        "Small cell lung cancer",
+        "Thymoma unresectable",
+        "Thymic carcinoma unresectable"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Durham",
+          "country": "United States",
+          "facility": "Duke University Medical Center",
+          "geoPoint": {
+            "lat": 35.99403,
+            "lon": -78.89862
+          },
+          "state": "North Carolina",
+          "zip": "27710"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Hypothesis 1- Using IMRT, the radiation therapy (RT) dose can be safely escalated from 58 Gy to 74 Gy given as 6 fractions/week with concurrent chemotherapy.\n\nHypothesis 2- Esophageal motion can be used to customize planning organ at risk volumes.\n\nHypothesis 3- Biological predictors of acute esophagitis can be used to identify patients at high risk of developing esophageal toxicity from radiation therapy and chemotherapy.",
+      "detailedDescription": "Prospective phase I study designed to determine the maximum tolerated dose of radiation therapy given in an accelerated fashion (2 Gy/fraction, 6 fractions/week) with concurrent chemotherapy. Intensity-modulated radiation therapy (IMRT) will be utilized to spare the esophagus. All patients on the dose escalation study will participate in additional assessments evaluating esophageal motion and esophageal toxicity from radiation therapy."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 24,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologic documentation of one of the following thoracic malignancies:\n\n  * Non-small cell lung cancer (stage III or X (recurrent) with disease confined to local/regional sites)\n  * Small cell lung cancer (stage II-III)\n  * Thymoma (unresectable)\n  * Thymic carcinoma (unresectable)\n* Eastern Cooperative Oncology Group (ECOG) performance status 0-1\n* Weight loss \\< 10% in preceding 3 months prior to diagnosis\n* ANC \\> or = 1500 and platelet count \\> or = 100,000.\n* Creatinine clearance greater than 50 ml/min\n* 18 years of age or older.\n* Negative pregnancy test in women of child-bearing potential\n\nExclusion Criteria:\n\n* Prior thoracic irradiation\n* Medical contraindications to thoracic irradiation",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "ESIMRT",
+      "briefTitle": "Esophageal Sparing Intensity-modulated Radiation Therapy (IMRT) for Locally-Advanced Thoracic Malignancies",
+      "nctId": "NCT00921739",
+      "officialTitle": "Phase I Dose Escalation Study of Accelerated Fractionation With Esophageal Sparing Using Intensity-Modulated Radiation Therapy for Locally-Advanced Thoracic Malignancies Including a Prospective Assessment of Esophageal Motion and Radiation-Induced Esophageal Injury",
+      "orgStudyIdInfo": {
+        "id": "Pro00017361"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Duke University"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Maximum tolerated dose (MTD) of IMRT",
+          "timeFrame": "within 30 days of completing RT"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "The occurrence of RT-induced acute esophagitis",
+          "timeFrame": "One year"
+        },
+        {
+          "description": "Blood will be drawn at specific time intervals, plasma will be analysed for Glutathione Oxidation, Citrulline, Lipid peroxidation, DNA oxidation, and Tetrahydrobiopterin.",
+          "measure": "To determine if biological predictors of esophagitis can identify patients who develop severe esophageal toxicity during radiation therapy",
+          "timeFrame": "Two years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Socinski MA, Rosenman JG, Halle J, Schell MJ, Lin Y, Russo S, Rivera MP, Clark J, Limentani S, Fraser R, Mitchell W, Detterbeck FC. Dose-escalating conformal thoracic radiation therapy with induction and concurrent carboplatin/paclitaxel in unresectable stage IIIA/B nonsmall cell lung carcinoma: a modified phase I/II trial. Cancer. 2001 Sep 1;92(5):1213-23. doi: 10.1002/1097-0142(20010901)92:53.0.co;2-0.",
+          "pmid": "11571735",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Schild SE, McGinnis WL, Graham D, Hillman S, Fitch TR, Northfelt D, Garces YI, Shahidi H, Tschetter LK, Schaefer PL, Adjei A, Jett J. Results of a Phase I trial of concurrent chemotherapy and escalating doses of radiation for unresectable non-small-cell lung cancer. Int J Radiat Oncol Biol Phys. 2006 Jul 15;65(4):1106-11. doi: 10.1016/j.ijrobp.2006.02.046. Epub 2006 May 26.",
+          "pmid": "16730134",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Schild SE, Stella PJ, Geyer SM, Bonner JA, Marks RS, McGinnis WL, Goetz SP, Kuross SA, Mailliard JA, Kugler JW, Schaefer PL, Jett JR. Phase III trial comparing chemotherapy plus once-daily or twice-daily radiotherapy in Stage III non-small-cell lung cancer. Int J Radiat Oncol Biol Phys. 2002 Oct 1;54(2):370-8. doi: 10.1016/s0360-3016(02)02930-9.",
+          "pmid": "12243810",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Lafata KJ, Corradetti MN, Gao J, Jacobs CD, Weng J, Chang Y, Wang C, Hatch A, Xanthopoulos E, Jones G, Kelsey CR, Yin FF. Radiogenomic Analysis of Locally Advanced Lung Cancer Based on CT Imaging and Intratreatment Changes in Cell-Free DNA. Radiol Imaging Cancer. 2021 Apr;3(4):e200157. doi: 10.1148/rycan.2021200157.",
+          "pmid": "34114913",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Duke University"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2016-11",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2020-04-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-03-31",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2014-12",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2009-09-11",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2020-03",
+      "studyFirstPostDateStruct": {
+        "date": "2009-06-16",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2009-06-15",
+      "studyFirstSubmitQcDate": "2009-06-15"
+    }
+  }
+}

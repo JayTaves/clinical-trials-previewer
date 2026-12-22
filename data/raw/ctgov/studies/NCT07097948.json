@@ -1,0 +1,361 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D012008",
+          "term": "Recurrence"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D019216",
+          "term": "Metals, Heavy"
+        },
+        {
+          "id": "D004602",
+          "term": "Elements"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D028561",
+          "term": "Transition Elements"
+        },
+        {
+          "id": "D008670",
+          "term": "Metals"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D010984",
+          "term": "Platinum"
+        },
+        {
+          "id": "C000656314",
+          "term": "toripalimab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "In this arm, enrolled subjects will receive postoperative adjuvant chemotherapy, totaling 4 cycles, with each cycle lasting 3 weeks.",
+          "interventionNames": [
+            "Drug: Etoposide",
+            "Drug: Platinum"
+          ],
+          "label": "Postoperative Adjuvant Chemotherapy",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "In this arm, enrolled subjects will first receive postoperative chemotherapy (4 cycles, 3 weeks per cycle), followed by toripalimab for immunological maintenance therapy, administered once every 3 weeks.",
+          "interventionNames": [
+            "Drug: Etoposide",
+            "Drug: Platinum",
+            "Drug: Toripalimab"
+          ],
+          "label": "Postoperative Chemotherapy Combined with Toripalimab Maintenance",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Postoperative Adjuvant Chemotherapy",
+            "Postoperative Chemotherapy Combined with Toripalimab Maintenance"
+          ],
+          "description": "Specified dose on specified days.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Postoperative Adjuvant Chemotherapy",
+            "Postoperative Chemotherapy Combined with Toripalimab Maintenance"
+          ],
+          "description": "Specified dose on specified days.",
+          "name": "Platinum",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Postoperative Chemotherapy Combined with Toripalimab Maintenance"
+          ],
+          "description": "Specified dose on specified days.",
+          "name": "Toripalimab",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Postoperative Incidental Small Cell Lung Cancer",
+        "Toripalimab Adjuvant Therapy Evaluation"
+      ],
+      "keywords": [
+        "Small cell lung cancer",
+        "Postoperative adjuvant therapy",
+        "Toripalimab",
+        "Immunological maintenance",
+        "Recurrence"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai Pulmonary Hospital",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "state": "China",
+          "zip": "200433"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Small cell lung cancer (SCLC) is highly malignant and aggressive, with most patients presenting with metastases at diagnosis. For postoperatively incidentally detected SCLC (identified unexpectedly in pathological examinations after surgery), conventional adjuvant chemoradiotherapy has shown limited efficacy, characterized by high recurrence rates and suboptimal long-term survival.Notably, advances in immunotherapy have transformed SCLC management. The EXTENTORCH trial, a pivotal study published in JAMA Oncology, demonstrated that toripalimab plus chemotherapy significantly improved outcomes in extensive-stage SCLC (ES-SCLC), achieving a reduced risk of progression or death (HR=0.67, 95% CI 0.54-0.82, P\\<0.001) with manageable safety, marking a substantial therapeutic breakthrough. Given the proven efficacy of toripalimab in ES-SCLC, there is a strong rationale to extend this strategy to postoperatively incidentally detected SCLC. This trial aims to evaluate the efficacy and safety of toripalimab as adjuvant maintenance therapy in this cohort, with the objective of reducing recurrence and enhancing long-term survival."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "For patients with postoperatively incidentally detected small cell lung cancer, all enrolled patients will be randomized into two groups: one group receiving toripalimab combined with platinum-based chemotherapy, and the other group receiving platinum-based chemotherapy alone.",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 40,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. The patient shall sign the Informed Consent Form;\n2. Aged ≥ 18 years;\n3. Patients with definitely incidental SCLC confirmed by pathological results after radical resection of lung cancer;\n4. Eastern Cooperative Oncology Group (ECOG) performance status score of 0 or 1;\n5. Life expectancy is at least 12 weeks;\n6. Good function of other major organs (liver, kidney, hematological system, etc.);\n7. Fertile female patients must undergo a pregnancy test within 7 days before the start of treatment with a negative result; and reliable contraceptive measures (such as intrauterine devices, contraceptives and condoms) should be used during the trial and within 30 days after its completion;\n8. Fertile male subjects must use condoms for contraception during the trial and within 30 days after its completion.\n\nExclusion Criteria:\n\n1. Patients with a malignancy other than SCLC within five years prior to the start of this trial;\n2. Participants with any unstable systemic disease (including uncontrolled hypertension, severe arrhythmia, etc.);\n3. With activate or suspectable autoimmune disease, or autoimmune paracancer syndrome requiring systemic treatment;\n4. Participants who are allergic to the test drug or any auxiliary materials;\n5. Participants with active hepatitis B, hepatitis C or HIV;\n6. Participants with Interstitial lung disease currently;\n7. Pregnant or lactating women;\n8. Any malabsorption;\n9. Participants suffering from nervous system diseases or mental diseases that cannot cooperate;\n10. Other factors that researchers think it is not suitable for enrollment.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "Adjuvant",
+      "briefTitle": "Toripalimab Combined With Chemotherapy as Adjuvant Therapy for Incidental Small Cell Lung Cancer After Radical Resection of Lung Cancer: A Single-Center, Randomized Controlled Clinical Study Protocol Number: LungMate-033",
+      "nctId": "NCT07097948",
+      "officialTitle": "Toripalimab Combined With Chemotherapy as Adjuvant Therapy for Incidental Small Cell Lung Cancer After Radical Resection of Lung Cancer: A Single-Center, Randomized Controlled Clinical Study",
+      "orgStudyIdInfo": {
+        "id": "LungMate-033"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Shanghai Pulmonary Hospital, Shanghai, China"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "description": "The researchers will consider whether IPD is available to other researchers only after the paper is published.",
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Defined as the time from the initiation of treatment to the first confirmed disease recurrence or death from any cause, whichever occurs first.",
+          "measure": "Disease-Free Survival (DFS)",
+          "timeFrame": "up to 60 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Defined as the time from the date of initial treatment to death from any cause. For patients still alive at the time of analysis, the date of last contact will be used as the censoring date. Survival curves will be estimated using the Kaplan-Meier method.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "up to 60 months"
+        },
+        {
+          "description": "The assessment is made according to the Quality of Life Scale for Lung Cancer Patients (EORTC-QLQ-C30 , Version 3). EORTC's QLQ-C30 (V3.0) is a core scale for lung cancer patients, with a total of 43 items. Among them, Item 29 and 30 are divided into seven grades, which are assigned with 1 to 7 scores according to the answer options.",
+          "measure": "Health related quality of life (HRQol)：EORTC-QLQ-C30",
+          "timeFrame": "up to 5 months"
+        },
+        {
+          "description": "The assessment is made according to the Quality of Life Scale for Lung Cancer Patients (LC13, Version 3).The items are divided into 4 grades: Not at All, A Little, Quite a Bit, and Very Much, assigned with 1 to 4 scores respectively. The higher score, the worse quality.",
+          "measure": "Health related quality of life (HRQol)：LC13",
+          "timeFrame": "up to 5 months"
+        },
+        {
+          "description": "TRAE is defined and classified according to NCI-CTCAE v5.0 in all participants.",
+          "measure": "Treatment-related adverse event (TRAE)",
+          "timeFrame": "Up to 30 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Shanghai Pulmonary Hospital, Shanghai, China"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Shanghai Pulmonary Hospital, Shanghai, China",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2030-07",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-08-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-07-30",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2030-07",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2025-08",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2025-07",
+      "studyFirstPostDateStruct": {
+        "date": "2025-08-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-07-30",
+      "studyFirstSubmitQcDate": "2025-07-30"
+    }
+  }
+}

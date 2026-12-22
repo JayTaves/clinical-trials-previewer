@@ -1,0 +1,374 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D061067",
+          "term": "Antibodies, Monoclonal, Humanized"
+        },
+        {
+          "id": "D000911",
+          "term": "Antibodies, Monoclonal"
+        },
+        {
+          "id": "D000906",
+          "term": "Antibodies"
+        },
+        {
+          "id": "D007136",
+          "term": "Immunoglobulins"
+        },
+        {
+          "id": "D007162",
+          "term": "Immunoproteins"
+        },
+        {
+          "id": "D001798",
+          "term": "Blood Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D012712",
+          "term": "Serum Globulins"
+        },
+        {
+          "id": "D005916",
+          "term": "Globulins"
+        },
+        {
+          "id": "D011878",
+          "term": "Radiotherapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        },
+        {
+          "id": "D013238",
+          "term": "Stereotaxic Techniques"
+        },
+        {
+          "id": "D019635",
+          "term": "Neurosurgical Procedures"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000077594",
+          "term": "Nivolumab"
+        },
+        {
+          "id": "D000074324",
+          "term": "Ipilimumab"
+        },
+        {
+          "id": "D016634",
+          "term": "Radiosurgery"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients will be randomized to either the Sequential Arm or the Concurrent Arm. Patients in the Sequential Arm will complete SBRT to 2-4 sites and then begin treatment with nivolumab/ipilimumab between 1-7 days after completion of SBRT.",
+          "interventionNames": [
+            "Drug: Nivolumab",
+            "Drug: Ipilimumab",
+            "Radiation: Stereotactic body radiation therapy"
+          ],
+          "label": "Sequential Arm",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients will be randomized to either the Sequential Arm or the Concurrent Arm. Patients in the Concurrent Arm will begin treatment with nivolumab/ipilimumab first and must complete planned SBRT to 2-4 sites within 2 weeks (prior to second dose of nivolumab).",
+          "interventionNames": [
+            "Drug: Nivolumab",
+            "Drug: Ipilimumab",
+            "Radiation: Stereotactic body radiation therapy"
+          ],
+          "label": "Concurrent Arm",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Concurrent Arm",
+            "Sequential Arm"
+          ],
+          "description": "Patients in Sequential Arm will begin treatment with nivolumab (given with ipilimumab) between 1-7 days after completion of SBRT.\n\nPatients in Concurrent arm will begin treatment with nivolumab (given with ipilimumab) first and will continue treatment within 2 weeks, after completion of SBRT to 2-4 sites.\n\nIn both arms, patients will receive treatment with nivolumab 3 mg/kg as a 30-minute infusion +/- 10 minutes every 2 weeks for a maximum of 24 months. Patients will receive treatment on days 1, 15, and 29 of each 6 week cycle.",
+          "name": "Nivolumab",
+          "otherNames": [
+            "Opdivo"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Concurrent Arm",
+            "Sequential Arm"
+          ],
+          "description": "Patients in Sequential Arm will begin treatment with ipilimumab (given with nivolumab) between 1-7 days after completion of SBRT.\n\nPatients in Concurrent arm will begin treatment with ipilimumab (given with nivolumab) first and will continue treatment within 2 weeks, after completion of SBRT to 2-4 sites.\n\nIn both arms, patients will receive treatment with ipilimumab 1 mg/kg as a 30-minute +/- 10 minutes infusion every 6 weeks for a maximum of 24 months. Patients will receive treatment on day 1 of each 6 week cycle.",
+          "name": "Ipilimumab",
+          "otherNames": [
+            "Yervoy"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Concurrent Arm",
+            "Sequential Arm"
+          ],
+          "description": "All patients will receive 3 or 5 fractions of radiation as determined by the location of the lesions to be irradiated. There should be a minimum of 40 hours between treatments for an individual lesion. However, a patient may receive radiation for different lesions on consecutive days. Starting dose depends on metastasis locations.",
+          "name": "Stereotactic body radiation therapy",
+          "otherNames": [
+            "SBRT"
+          ],
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Stage IV Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Small cell lung cancer",
+        "ipilimumab",
+        "nivolumab",
+        "stereotactic body radiotherapy"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "University of Chicago",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "zip": "60637"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Trial Design\n\n* Patients with stage IV non-small cell lung cancer are randomized to nivolumab/ipilimumab plus either sequential or concurrent stereotactic body radiotherapy (SBRT).\n* The primary endpoint is the phase I safety endpoint of SBRT dose for each body site.\n* The same starting SBRT dose levels are used in each arm. If two or more patients experience a dose-limiting toxicity (DLT) at the starting dose level, then the reduced dose level will be used (Section 7.1-Page 72).\n* DLT is defined as any grade ≥3 toxicity possibly, likely, or definitely related to SBRT plus nivolumab/ipilimumab (the combination and not the individual components).\n* Irradiated metastases will be grouped into one of five locations, which have different SBRT doses, and the DLTs will be attributed to the relevant organ system.\n* The starting and decreased SBRT dose levels are found in Table 2 (Page 20).\n* SBRT will be delivered in 3-5 fractions over the course of 1-1.5 weeks.\n* Patients in the sequential arm will begin immunotherapy between 1-7 days after completion of SBRT\n* Given the accrual data for IRB15-1130, the investigators anticipate that approximately 1/3 of patients will contribute metastasis to 2 locations. Since there are 2 arms, and 5 metastasis locations with 6 patients per location for the starting dose level, this translates to 40 patients for the starting dose level, and another 40 patients should each of the 5 locations require de-escalation to the lower dose level.\n* Secondary endpoints include comparisons of efficacy and toxicity between the arms, as well as interrogation of changes in the immune microenvironment induced by the two approaches."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 78,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 1\\. Have a histologic diagnosis of stage IV NSCLC.\n* 2\\. Be willing and able to provide written informed consent/assent for the trial.\n* 3\\. Be greater than or equal to 18 years of age on day of signing informed consent.\n* 4\\. Have measurable disease based on RECIST 1.1 including at least two metastatic lesions that meet criteria for SBRT radiation.\n\n  a. 0.25 cc to 65 cc of viable tumor (i.e. primary disease or metastases) approximately 5cm in maximal dimension. Tumors larger than 65 cc can be partially treated\n* 5\\. For biopsy identified patients: Be willing to undergo repeat biopsy of a target lesion before treatment and after radiation. Subjects for whom newly-obtained samples cannot be provided (e.g. inaccessible or subject safety concern) may be exempted from this requirement after consultation with the Principal Investigator.\n* 6\\. Have a performance status of 0 or 1 on the ECOG Performance Scale.\n* 7\\. Demonstrate adequate organ function as defined in Table 1, all screening labs should be performed within 10 days of treatment initiation.\n\nTable 1 Adequate Organ Function Laboratory Values System Laboratory Value Hematological Absolute neutrophil count (ANC) ≥ 1,500 /mcL Platelets ≥ 100,000 / mcL Hemoglobin ≥ 9 g/dL or ≥ 5.6 mmol/L without transfusion or EPO dependency (within 7 days of assessment)\n\nRenal Serum creatinine OR Measured or calculated creatinine clearance (GFR can also be used in place of creatinine or CrCl) ≤ 1.5 X upper limit of normal (ULN) OR ≥ 50 mL/min for subject with creatinine levels \\> 1.5 X institutional ULN\n\nHepatic Serum total bilirubin ≤ 1.5 X ULN OR Direct bilirubin ≤ ULN for subjects with total bilirubin levels \\> 1.5 ULN AST (SGOT) and ALT (SGPT) ≤ 2.5 X ULN OR ≤ 5 X ULN for subjects with liver metastases Albumin ≥ 3.0 mg/dL aCreatinine clearance should be calculated per institutional standard.\n\n* 8\\. Female subject of childbearing potential should have a negative urine or serum pregnancy within 24hours prior to receiving the first dose of study medication. If the urine test is positive or cannot be confirmed as negative, a serum pregnancy test will be required.\n* 9\\. Female subjects of childbearing potential should be willing to use 2 methods of birth control or be surgically sterile, or abstain from heterosexual activity for the course of the study through 120 days after the last dose of study medication. Subjects of childbearing potential are those who have not been surgically sterilized or have not been free from menses for \\> 1 year.\n* 10\\. Male subjects should agree to use an adequate method of contraception starting with the first dose of study therapy through 120 days after the last dose of study therapy.\n* 11\\. Have an investigator determined life expectancy of at least 6 months.\n* 12\\. Patients whose tumors known to harbor an exon 19 deletion or exon 21 L858R EGFR mutation must have progressed on or had intolerance to an EGFR TKI. Patients whose tumors are known to harbor an ALK translocation must have progressed on or had intolerance to an ALK inhibitor.\n\nExclusion Criteria:\n\n* 1\\. Has received prior chemotherapy for NSCLC with the exception of neoadjuvant or adjuvant platinum-based chemotherapy for NSCLC completed \\>6 months prior to enrollment.\n* 2\\. Has prior exposure to anti-PD1/PD-L1 or anti-CTLA4 therapy.\n* 3\\. Is currently participating and receiving study therapy or has participated in a study of an investigational agent and received study therapy or used an investigational device within 4 weeks of the first dose of treatment.\n* 4\\. Has a diagnosis of immunodeficiency or is receiving systemic steroid therapy at a dose of \\>10mg prednisone daily or equivalent at time of first dose of trial treatment.\n* 5\\. Has a known history of active TB (Bacillus Tuberculosis).\n* 6\\. Hypersensitivity to nivolumab, ipilimumab, or any of its excipients.\n* 7\\. Has received radiation therapy within 2 weeks of study drug administration.\n* 8\\. Has a known additional malignancy that is progressing or requires active treatment. Exceptions include basal cell carcinoma of the skin or squamous cell carcinoma of the skin that has undergone potentially curative therapy or in situ cervical cancer.\n* 9\\. Patients with untreated symptomatic brain metastases. Patients with treated brain metastases will be allowed if brain imaging obtained greater than 7 days from treatment reveals stable disease. Patients with small (\\< 3mm) asymptomatic brain metastasis are allowed to enroll. Patients on steroids doses higher than 10 mg of prednisone (or its equivalent) are excluded.\n* 10\\. Has active autoimmune disease that has required systemic treatment in the past 2 years (i.e. with use of disease modifying agents, corticosteroids or immunosuppressive drugs). Replacement therapy (e.g., thyroxine, insulin, or physiologic corticosteroid replacement therapy for adrenal or pituitary insufficiency, etc.) is not considered a form of systemic treatment.\n* 11\\. Has known history of non-infectious pneumonitis that required steroids or active pneumonitis.\n* 12\\. Has evidence of interstitial lung disease.\n* 13\\. Has an active infection requiring systemic therapy.\n* 14\\. Has a history or current evidence of any condition, therapy, or laboratory abnormality that might confound the results of the trial, interfere with the subject's participation for the full duration of the trial, or is not in the best interest of the subject to participate, in the opinion of the treating investigator.\n* 15\\. Has known psychiatric or substance abuse disorders that would interfere with cooperation with the requirements of the trial.\n* 16\\. Is pregnant or breastfeeding, or expecting to conceive or father children within the projected duration of the trial, starting with the screening visit through 120 days after the last dose of trial treatment.\n* 17\\. If known active Hepatitis B (e.g., HBsAg reactive) or Hepatitis C (e.g., HCV RNA \\[qualitative\\] is detected) then patient is not eligible for cohorts including SBRT to liver lesions.\n* 18\\. Has received a live vaccine within 30 days of planned start of study therapy.\n\nNote: Seasonal influenza vaccines for injection are generally inactivated flu vaccines and are allowed; however intranasal influenza vaccines (e.g., Flu-Mist®) are live attenuated vaccines, and are not allowed.\n\n* 19\\. Has had prior radiation therapy (defined as \\>10% of prior prescription dose) to the area planning to be treated with SBRT.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "COSINR",
+      "briefTitle": "Concurrent or Sequential Immunotherapy and Radiation Therapy in Patients With Metastatic Lung Cancer",
+      "nctId": "NCT03223155",
+      "officialTitle": "A Randomized Phase I Trial to Evaluate Concurrent Or Sequential Ipilimumab, Nivolumab, and Stereotactic Body Radiotherapy in Patients With Stage IV Non-Small Cell Lung Cancer (COSINR Study)",
+      "orgStudyIdInfo": {
+        "id": "IRB17-0547"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "University of Chicago"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "To determine the recommended SBRT dose to various metastatic locations in patients with stage IV NSCLC when delivered prior to or concurrently with nivolumab and ipilimumab.",
+          "measure": "Number of serious adverse events",
+          "timeFrame": "Up to 4 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "To estimate and compare rates of ≥ grade 3-4 adverse events, by organ system, by CTCAEv4.0 that occur within 3 months from the start of SBRT when given prior to or concurrently with nivolumab/ipilimumab.",
+          "measure": "Number of adverse events of grade 3-4 or higher",
+          "timeFrame": "Up to 4 years"
+        },
+        {
+          "description": "To estimate and compare the rates of long-term adverse events (after 3 months) from the end of SBRT when given prior to or concurrently with nivolumab/ ipilimumab.",
+          "measure": "Rate of long term adverse events",
+          "timeFrame": "Up to 4 years"
+        },
+        {
+          "description": "Summarize and compare the response rate to determine the progression-free survival at 6 months with SBRT given either prior to or concurrently with nivolumab/ipilimumab.",
+          "measure": "Rate of response",
+          "timeFrame": "From the start of treatment until the date of first documented progression or date of death from any cause, whichever comes first, up to 100 months"
+        },
+        {
+          "description": "To determine and compare the control of lesion(s) (SBRT treated and non-treated) when given either prior to or concurrently with nivolumab/ipilimumab.",
+          "measure": "Rate of lesion control",
+          "timeFrame": "Up to 4 years"
+        },
+        {
+          "description": "To evaluate and compare changes in the tumor microenvironment induced by radiation when given prior to or concurrently with nivolumab/ipilimumab.",
+          "measure": "Rate of change in tumor microenvironment",
+          "timeFrame": "Up to 4 years"
+        },
+        {
+          "description": "To evaluate whether response to therapy correlates with PD-L1 expression levels among patients treated with nivolumab/ipilimumab either concurrently or sequential to SBRT.",
+          "measure": "Rate of PD-L1 expression levels response",
+          "timeFrame": "Up to 4 years"
+        },
+        {
+          "description": "To explore whole PBMC by measuring peripheral blood cell T cell subset IFNγ ELISPOT levels throughout the study course and correlate with response to treatment.",
+          "measure": "Measure of peripheral blood cell T cell levels",
+          "timeFrame": "From the start of treatment, not to exceed 4 years"
+        },
+        {
+          "description": "To explore peripheral blood T cell receptor deep sequencing quantification of T cell receptor (TCR) repertoire changes throughout the study course and how TCR repertoire may correlate with progression free survival and/or overall survival.",
+          "measure": "Quantification of T cell receptor",
+          "timeFrame": "From the start of treatment until the date of first documented progression or date of death from any cause, whichever comes first, up to 100 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Chen D, Wang L, Wen C, Piffko A, Bugno J, Yu X, Wang P, Ji F, Naccasha EZ, Wang J, Huang X, Chmura SJ, Pitroda SP, He C, Liang HL, Weichselbaum RR. Radiotherapy induces YTHDF2 in dendritic cells impairing cross-presentation and T cell function. J Exp Med. 2026 Jan 5;223(1):e20250641. doi: 10.1084/jem.20250641. Epub 2025 Nov 6.",
+          "pmid": "41196643",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "University of Chicago"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-12",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-03-04",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-03-02",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2026-12",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2017-09-07",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-03",
+      "studyFirstPostDateStruct": {
+        "date": "2017-07-21",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-07-17",
+      "studyFirstSubmitQcDate": "2017-07-17"
+    }
+  }
+}

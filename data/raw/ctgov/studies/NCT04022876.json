@@ -1,0 +1,612 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D006147",
+          "term": "Guanine"
+        },
+        {
+          "id": "D007042",
+          "term": "Hypoxanthines"
+        },
+        {
+          "id": "D011688",
+          "term": "Purinones"
+        },
+        {
+          "id": "D011687",
+          "term": "Purines"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D005971",
+          "term": "Glutamates"
+        },
+        {
+          "id": "D024342",
+          "term": "Amino Acids, Acidic"
+        },
+        {
+          "id": "D000596",
+          "term": "Amino Acids"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D000600",
+          "term": "Amino Acids, Dicarboxylic"
+        },
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D000068437",
+          "term": "Pemetrexed"
+        },
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "removedCountries": [
+        "Croatia"
+      ],
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Drug: ALRN-6924",
+            "Drug: Carboplatin",
+            "Drug: Pemetrexed"
+          ],
+          "label": "Part 2 NSCLC: ALRN-6924+Carboplatin+Pemetrexed",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: Carboplatin",
+            "Drug: Pemetrexed",
+            "Drug: Placebo"
+          ],
+          "label": "Part 2 NSCLC: Placebo+Carboplatin+Pemetrexed",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: ALRN-6924",
+            "Drug: Topotecan"
+          ],
+          "label": "Part 1 SCLC: ALRN-6924+Topotecan",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Part 2 NSCLC: ALRN-6924+Carboplatin+Pemetrexed"
+          ],
+          "description": "ALRN-6924 administered IV on Days 0-2 prior to carboplatin and pemetrexed administered IV on Day 1 of every 21-day cycle.",
+          "name": "ALRN-6924",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Part 2 NSCLC: ALRN-6924+Carboplatin+Pemetrexed",
+            "Part 2 NSCLC: Placebo+Carboplatin+Pemetrexed"
+          ],
+          "description": "Carboplatin administered IV on Day 1 of every 21-day cycle.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Part 2 NSCLC: ALRN-6924+Carboplatin+Pemetrexed",
+            "Part 2 NSCLC: Placebo+Carboplatin+Pemetrexed"
+          ],
+          "description": "Pemetrexed administered IV on Day 1 of every 21-day cycle.",
+          "name": "Pemetrexed",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Part 2 NSCLC: Placebo+Carboplatin+Pemetrexed"
+          ],
+          "description": "Placebo administered IV on Days 0-2 prior to carboplatin and pemetrexed administered IV on Day 1 of every 21-day cycle.",
+          "name": "Placebo",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Part 1 SCLC: ALRN-6924+Topotecan"
+          ],
+          "description": "ALRN-6924 administered IV on Days 0-4 prior to topotecan administered IV on Days 1-5 of every 21-day cycle.",
+          "name": "ALRN-6924",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Part 1 SCLC: ALRN-6924+Topotecan"
+          ],
+          "description": "Topotecan administered IV on Days 1-5 of every 21-day cycle.",
+          "name": "Topotecan",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Non Small Cell Lung Cancer",
+        "Small-cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Kingman",
+          "country": "United States",
+          "facility": "Arizona Cancer Center",
+          "geoPoint": {
+            "lat": 35.18944,
+            "lon": -114.05301
+          },
+          "state": "Arizona",
+          "zip": "86409"
+        },
+        {
+          "city": "Miami",
+          "country": "United States",
+          "facility": "Mount Sinai Cancer Research Program",
+          "geoPoint": {
+            "lat": 25.77427,
+            "lon": -80.19366
+          },
+          "state": "Florida",
+          "zip": "33140"
+        },
+        {
+          "city": "Tamarac",
+          "country": "United States",
+          "facility": "Oncology & Hematology Associates of West Broward",
+          "geoPoint": {
+            "lat": 26.21286,
+            "lon": -80.24977
+          },
+          "state": "Florida",
+          "zip": "33321"
+        },
+        {
+          "city": "Tampa",
+          "country": "United States",
+          "facility": "H. Lee Moffitt Cancer Center & Research Institute",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          },
+          "state": "Florida",
+          "zip": "33612"
+        },
+        {
+          "city": "Wilson",
+          "country": "United States",
+          "facility": "Regional Medical Oncolgy Center",
+          "geoPoint": {
+            "lat": 35.72127,
+            "lon": -77.91554
+          },
+          "state": "North Carolina",
+          "zip": "27893"
+        },
+        {
+          "city": "Canton",
+          "country": "United States",
+          "facility": "Gabrail Cancer Institute",
+          "geoPoint": {
+            "lat": 40.79895,
+            "lon": -81.37845
+          },
+          "state": "Ohio",
+          "zip": "44718"
+        },
+        {
+          "city": "Portland",
+          "country": "United States",
+          "facility": "OSHU CHO Northwest",
+          "geoPoint": {
+            "lat": 45.52345,
+            "lon": -122.67621
+          },
+          "state": "Oregon",
+          "zip": "97210"
+        },
+        {
+          "city": "Gettysburg",
+          "country": "United States",
+          "facility": "Gettysburg Cancer Center",
+          "geoPoint": {
+            "lat": 39.83093,
+            "lon": -77.2311
+          },
+          "state": "Pennsylvania",
+          "zip": "17325"
+        },
+        {
+          "city": "Banja Luka",
+          "country": "Bosnia and Herzegovina",
+          "facility": "University Clinical Center of the Republic of Srpska, Lung Clinic",
+          "geoPoint": {
+            "lat": 44.77879,
+            "lon": 17.20629
+          }
+        },
+        {
+          "city": "Sarajevo",
+          "country": "Bosnia and Herzegovina",
+          "facility": "Clinical Center University of Sarajevo, Oncology Clinic",
+          "geoPoint": {
+            "lat": 43.84864,
+            "lon": 18.35644
+          }
+        },
+        {
+          "city": "Berlin",
+          "country": "Germany",
+          "facility": "Charité Comprehensive Cancer Center Benjamin Franklin Hamato, Onkologische",
+          "geoPoint": {
+            "lat": 52.52437,
+            "lon": 13.41053
+          }
+        },
+        {
+          "city": "Heidelberg",
+          "country": "Germany",
+          "facility": "Universitaetsklinikum Heidelberg Thoraxklinik Heidelberg",
+          "geoPoint": {
+            "lat": 49.40768,
+            "lon": 8.69079
+          }
+        },
+        {
+          "city": "München",
+          "country": "Germany",
+          "facility": "LMU Klinikum der Universitaet Muenchen, Respiratory Medicine and Thoracic Oncology, Campus Innenstandt",
+          "geoPoint": {
+            "lat": 51.60698,
+            "lon": 13.31243
+          }
+        },
+        {
+          "city": "München",
+          "country": "Germany",
+          "facility": "München Klinik Neuperlach, Klinik für Hamatologie und Onkologie, Studienburo Neuperlach/Harlaching",
+          "geoPoint": {
+            "lat": 51.60698,
+            "lon": 13.31243
+          }
+        },
+        {
+          "city": "Meldola",
+          "country": "Italy",
+          "facility": "Istituto Romagnolo per lo Studio dei Tumori, Dino Amadori",
+          "geoPoint": {
+            "lat": 44.12775,
+            "lon": 12.0626
+          }
+        },
+        {
+          "city": "Modena",
+          "country": "Italy",
+          "facility": "Azienda Ospedaliero, Universitaria di Modena, Policlinico di Modena",
+          "geoPoint": {
+            "lat": 44.64783,
+            "lon": 10.92539
+          }
+        },
+        {
+          "city": "Naples",
+          "country": "Italy",
+          "facility": "Istituto Nazionale Tumori di Napoli, IRCCS, Fondazione, G. Pascale",
+          "geoPoint": {
+            "lat": 40.85216,
+            "lon": 14.26811
+          }
+        },
+        {
+          "city": "Pavia",
+          "country": "Italy",
+          "facility": "Università degli Studi di Pavia, IRCCS, Fondazione, Policlinico San Matteo",
+          "geoPoint": {
+            "lat": 45.19205,
+            "lon": 9.15917
+          }
+        },
+        {
+          "city": "Ravenna",
+          "country": "Italy",
+          "facility": "Azienda Unità Sanitaria Locale della Romagna, Ospedale Santa Maria delle Croci",
+          "geoPoint": {
+            "lat": 44.41344,
+            "lon": 12.20121
+          }
+        },
+        {
+          "city": "Verona",
+          "country": "Italy",
+          "facility": "Azienda Ospedaliera Universitaria Integrata Verona",
+          "geoPoint": {
+            "lat": 45.43854,
+            "lon": 10.9938
+          }
+        },
+        {
+          "city": "Poznan",
+          "country": "Poland",
+          "facility": "Szpital Kliniczny Przemienienia Panskiego",
+          "geoPoint": {
+            "lat": 52.40692,
+            "lon": 16.92993
+          }
+        },
+        {
+          "city": "Belgrade",
+          "country": "Serbia",
+          "facility": "CHC Bezanijska Kosa",
+          "geoPoint": {
+            "lat": 44.80401,
+            "lon": 20.46513
+          }
+        },
+        {
+          "city": "Belgrade",
+          "country": "Serbia",
+          "facility": "University Clinical Centre of Serbia, Pulmonology Clinic",
+          "geoPoint": {
+            "lat": 44.80401,
+            "lon": 20.46513
+          }
+        },
+        {
+          "city": "Niš",
+          "country": "Serbia",
+          "facility": "Clinical Centre Nis, Clinic for Pulmonary Diseases",
+          "geoPoint": {
+            "lat": 43.32472,
+            "lon": 21.90333
+          }
+        },
+        {
+          "city": "Novi Sad",
+          "country": "Serbia",
+          "facility": "Institute for Pulmonary Diseases of Vojvodina",
+          "geoPoint": {
+            "lat": 45.25167,
+            "lon": 19.83694
+          }
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Clinico San Carlos",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario 12 de Octubre",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "MD Anderson Cancer Center",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a Phase 1b, multicenter, 2-part study of ALRN-6924 for the prevention of chemotherapy-induced side effects.\n\nPart 1 SCLC is an open-label, multicenter study of ALRN-6924 for the prevention of chemotherapy-induced side effects in patients with p53-mutated ED SCLC undergoing 2nd-line treatment with topotecan. (Part 1 has completed enrollment).\n\nPart 2 NSCLC is a randomized, double-blind, placebo-controlled, multicenter study of ALRN-6924 for the prevention of chemotherapy-induced side effects in patients with p53-mutated advanced NSCLC of adenocarcinoma histology receiving 1st-line treatment with carboplatin plus pemetrexed with or without immunotherapy.",
+      "detailedDescription": "During Part 1 SCLC, topotecan will be administered per standard practice on Days 1-5 of 21-day cycles. Patients will be randomized to receive 1 of 2 initial ALRN-6924 dose levels, to be administered prior to each planned topotecan dose. The incidence, severity and duration of hematologic toxicities, including neutropenia, thrombocytopenia, and febrile neutropenia, will be determined. The safety and tolerability of each ALRN-6924 dose level will be assessed during Part 1. ALRN-6924 is given either 24 hr or 6 hr prior to each topotecan administration.\n\nPart 2 NSCLC of the study will be conducted in two stages. In Stage 1, a total of 20 patients will be randomized 1:1 to receive (with or without immunotherapy) either carboplatin plus pemetrexed plus ALRN-6924 or carboplatin plus pemetrexed plus placebo.\n\nDuring Stage 1 of Part 2 NSCLC, two interim analyses will be conducted after 10 and 20 patients, respectively, have been evaluated. The purpose of the two interim analyses is to confirm safety and exclude futility. In Stage 2 of Part 2 NSCLC, an additional 40 patients will be randomized to treatment as described for Stage 1.\n\nImmunotherapy and/or bevacizumab may be used concurrently with chemotherapy and after completion of 1st-line treatment (i.e., for maintenance purposes) as per local standard of care. Time of administration of immunotherapy and/or bevacizumab relative to chemotherapy will follow local standards of care."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 35,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Phase 1b, Part 2 NSCLC Inclusion Criteria:\n\n* Histopathological confirmation of Stage IV NSCLC of adenocarcinoma histology. Cytological diagnosis of NSCLC is acceptable if sufficient tumor tissue is available for p53 mutation analysis. FDA approved liquid biopsies are also acceptable.\n* Presence of one or more p53 mutations.\n* Measurable disease using RECIST 1.1.\n* Eastern Cooperative Oncology Group (ECOG) Performance Status 0-1.\n* Adequate hematological status.\n* Adequate hepatic and renal function.\n\nPhase 1b, Part 2 NSCLC Exclusion Criteria:\n\n* Advanced NSCLC tumors with EGFR mutations or ALK re-arrangement or other actionable genetic aberrations for which an approved targeted treatment is available. Patients who received prior treatment with EGFR or ALK inhibitors or other systemic drugs or immunotherapy for NSCLC are not eligible.\n* Patients who are candidates for anti-PD-1 monotherapy in 1st line advanced NSCLC (e.g. tumors with high PD-L1 expression).\n* Presence of active central nervous system metastases and/or carcinomatous meningitis.\n* Significant weight loss (≥15% body weight) within the 4 weeks prior to enrollment.\n\nPhase 1b, Part 1 SCLC Inclusion Criteria:\n\n* Histopathological confirmation of ED SCLC that has recurred or been refractory to one line of treatment with standard platinum-based chemotherapy or immuno-chemotherapy. Patients who received immunotherapy after platinum-based chemotherapy are eligible.\n* Presence of one or more p53 mutations.\n* Measurable disease using RECIST 1.1.\n* Eastern Cooperative Oncology Group (ECOG) Performance Status 0-2.\n* Adequate hematological status.\n* Adequate hepatic and renal function.\n\nPhase 1b, Part 1 SCLC Exclusion Criteria:\n\n* More than one line of prior chemotherapy for ED SCLC (prior immunotherapy is permitted, concurrent with or subsequent to first line chemotherapy).\n* Presence of active central nervous system metastases and/or carcinomatous meningitis.\n* Significant weight loss (≥15% body weight) within the 4 weeks prior to enrollment.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study of ALRN-6924 for the Prevention of Chemotherapy-induced Side Effects (Chemoprotection)",
+      "nctId": "NCT04022876",
+      "officialTitle": "A Phase 1b Study of the Dual MDMX/MDM2 Inhibitor, ALRN-6924, for the Prevention of Chemotherapy-induced Myelosuppression",
+      "orgStudyIdInfo": {
+        "id": "ALRN-6924-1-03"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Aileron Therapeutics, Inc."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Proportion of completed treatment cycles that are free of Grade ≥ 3 hematological toxicities (including neutropenia, anemia, thrombocytopenia and febrile neutropenia), and free of chemotherapy dose reductions, and free of use of growth factors and transfusions.",
+          "measure": "Phase 1b Part 2 NSCLC",
+          "timeFrame": "Approximately 6 months"
+        },
+        {
+          "description": "Proportion of patients with National Cancer Institute (NCI) Common Terminology Criteria for Adverse Events (CTCAE) Grade 3/4 treatment emergent adverse events (TEAEs)",
+          "measure": "Phase 1b Part 1 SCLC",
+          "timeFrame": "Approximately 19 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Aileron Therapeutics, Inc."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2022-08-30",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2022-10-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-10-07",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2022-07-30",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2019-09-03",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2022-10",
+      "studyFirstPostDateStruct": {
+        "date": "2019-07-17",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-07-12",
+      "studyFirstSubmitQcDate": "2019-07-15",
+      "whyStopped": "With a favorable safety profile the difference between treatment groups for the primary composite endpoint was not sufficient to generate statistically significant results with the targeted sample size"
+    }
+  }
+}

@@ -1,0 +1,435 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "standard fixed doses",
+          "interventionNames": [
+            "Drug: cisplatin",
+            "Drug: etoposide"
+          ],
+          "label": "A",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "toxicity adjusted dosing",
+          "interventionNames": [
+            "Drug: cisplatin",
+            "Drug: etoposide"
+          ],
+          "label": "B",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "A"
+          ],
+          "description": "80 mg/m2 on day 1 for 6 cycles",
+          "name": "cisplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "A"
+          ],
+          "description": "100 mg/m2 on days 1,2,3 for 6 cycles",
+          "name": "etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "B"
+          ],
+          "description": "cisplatin on day 1 for 6 cycles, starting dose 80 mg/m2, toxicity adjusted after first cycle",
+          "name": "cisplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "B"
+          ],
+          "description": "etoposide on days 1,2,3 for 6 cycles, starting dose 100 mg/m2, toxicity adjusted dosing after first cycle",
+          "name": "etoposide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "chemotherapy",
+        "toxicity adjusted dose"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Monteforte Irpino",
+          "country": "Italy",
+          "facility": "Azienda Sanitaria S. Giuseppe Moscati",
+          "geoPoint": {
+            "lat": 40.90246,
+            "lon": 14.744
+          },
+          "state": "AV"
+        },
+        {
+          "city": "Benevento",
+          "country": "Italy",
+          "facility": "Azienda Ospedaliera G. Rummo",
+          "geoPoint": {
+            "lat": 41.1307,
+            "lon": 14.77816
+          },
+          "state": "BN"
+        },
+        {
+          "city": "Palermo",
+          "country": "Italy",
+          "facility": "Casa di Cura La Maddalena S.p.A., Dipartimento Oncologico",
+          "geoPoint": {
+            "lat": 38.1166,
+            "lon": 13.3636
+          },
+          "state": "PA",
+          "zip": "90146"
+        },
+        {
+          "city": "Padova",
+          "country": "Italy",
+          "facility": "Istituto Oncologico Veneto",
+          "geoPoint": {
+            "lat": 45.50094,
+            "lon": 9.23458
+          },
+          "state": "PD"
+        },
+        {
+          "city": "Sondalo",
+          "country": "Italy",
+          "facility": "Ospedale E. Morelli",
+          "geoPoint": {
+            "lat": 46.32983,
+            "lon": 10.3269
+          },
+          "state": "SO",
+          "zip": "23039"
+        },
+        {
+          "city": "Alba",
+          "country": "Italy",
+          "facility": "Ospedale San Lazzaro",
+          "geoPoint": {
+            "lat": 44.6999,
+            "lon": 8.0347
+          }
+        },
+        {
+          "city": "Catanzaro",
+          "country": "Italy",
+          "facility": "Ospedale Mater Domini",
+          "geoPoint": {
+            "lat": 38.88247,
+            "lon": 16.60086
+          }
+        },
+        {
+          "city": "Milan",
+          "country": "Italy",
+          "facility": "Ospedale L. Sacco Polo Universitario",
+          "geoPoint": {
+            "lat": 42.78235,
+            "lon": 12.59836
+          }
+        },
+        {
+          "city": "Naples",
+          "country": "Italy",
+          "facility": "Istituto Nazionale dei Tumori",
+          "geoPoint": {
+            "lat": 40.85216,
+            "lon": 14.26811
+          }
+        },
+        {
+          "city": "Naples",
+          "country": "Italy",
+          "facility": "Ospedale Cotugno",
+          "geoPoint": {
+            "lat": 40.85216,
+            "lon": 14.26811
+          }
+        },
+        {
+          "city": "Piacenza",
+          "country": "Italy",
+          "facility": "Ospedale Guglielmo da Saliceto",
+          "geoPoint": {
+            "lat": 45.05242,
+            "lon": 9.69342
+          }
+        },
+        {
+          "city": "Trieste",
+          "country": "Italy",
+          "facility": "Ospedale Maggiore",
+          "geoPoint": {
+            "lat": 45.64953,
+            "lon": 13.77678
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to compare the activity of fixed doses of cisplatin and etoposide with toxicity adjusted dosing of the same drugs in the first-line treatment of small cell lung cancer.",
+      "detailedDescription": "The standard treatment for advanced small cell lung cancer (SCLC) is combination chemotherapy of cisplatin or carboplatin with etoposide. Standard fixed doses of this combination have been based on calculating a patient's body surface area. This method of dose calculation has been shown to be poorly correlated with the activity of many chemotherapy drugs, and some patients do not obtain adequate levels of the drug in their circulation. Recent reports suggest that patients who have a very high tolerability to chemotherapy (without significant toxicity), are at risk for having less effectiveness of the therapy. This study will compare fixed doses of standard chemotherapy with a new strategy of the same chemotherapy with doses that will be adjusted according to the toxicity observed."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 160,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Cytologic or histologic diagnosis of small cell lung cancer\n* Extensive disease according to VALG classification\n* One or more target lesions.\n* Performance status (ECOG) 0 or 1\n* Age \\<70 years.\n* Patients with asymptomatic cerebral metastases are eligible\n* Patients who have completed treatment with radiation therapy at least 4 weeks prior to enrollment are eligible\n* Written informed consent\n\nExclusion Criteria:\n\n* Previous chemotherapy\n* Previous or concomitant malignant neoplasm (excluding adequately treated baso or spinocellular skin carcinoma or carcinoma in situ of the cervix)\n* Neutrophil \\< 2000/mm3, platelets \\< 100,000/mm3, haemoglobin \\< 10 g/dl\n* Creatinine \\> 1.5 x the upper normal limits\n* GOT and/or GPT \\> 2.5 and/or Bilirubin \\> 1.5 times the upper normal limits in absence of hepatic metastases\n* GOT and/or GPT \\> 5 and/or Bilirubin \\> 3 times the upper normal limits in presence of hepatic metastases\n* Any concomitant pathology that would, in the investigator's opinion, contraindicate the use of the drugs in this study\n* Hypersensitivity to darbepoetin alpha, to r-HuEPO or their components\n* Uncontrolled hypertension.\n* Inability to provide informed consent.\n* Inability to comply with follow-up",
+      "healthyVolunteers": false,
+      "maximumAge": "70 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "STAD-1",
+      "briefTitle": "STAD-1 Small Cell Lung Cancer Toxicity Adjusted Dosing Study",
+      "nctId": "NCT00526396",
+      "officialTitle": "Multicenter Randomized Phase III Study Comparing Fixed Doses Versus Toxicity Adjusted Dosing of Cisplatin and Etoposide for Patients With Small Cell Lung Cancer.",
+      "orgStudyIdInfo": {
+        "id": "STAD-1"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "National Cancer Institute, Naples"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2006-003995-36",
+          "type": "EUDRACT_NUMBER"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "objective response",
+          "timeFrame": "after 3 and 6 cycles of chemotherapy"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "toxicity",
+          "timeFrame": "during and after each treatment cycle"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Morabito A, Daniele G, Costanzo R, Favaretto AG, Filipazzi V, Rossi A, Gebbia V, Castiglione F, Cavanna L, Maiello E, Sandomenico C, Bonanno L, Piazza E, Maione P, Piccirillo MC, Di Maio M, Rocco G, Gallo C, Perrone F, Gridelli C. A multicenter, randomized, phase 3 trial comparing fixed dose versus toxicity-adjusted dose of cisplatin + etoposide in extensive small-cell lung cancer (SCLC) patients: The Small-cell-lung cancer Toxicity Adjusted Dosing (STAD-1) trial. Lung Cancer. 2017 Jun;108:15-21. doi: 10.1016/j.lungcan.2017.02.016. Epub 2017 Feb 27.",
+          "pmid": "28625627",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "National Cancer Institute, Naples"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2023-12",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "ACTIVE_NOT_RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2023-03-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-03-23",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2023-12",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2007-09"
+      },
+      "statusVerifiedDate": "2023-03",
+      "studyFirstPostDateStruct": {
+        "date": "2007-09-10",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2007-09-06",
+      "studyFirstSubmitQcDate": "2007-09-06"
+    }
+  }
+}

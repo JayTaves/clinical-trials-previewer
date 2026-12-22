@@ -1,0 +1,466 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C551528",
+          "term": "3-(8-amino-1-(2-phenylquinolin-7-yl)imidazo(1,5-a)pyrazin-3-yl)-1-methylcyclobutanol"
+        },
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "OS-906 daily, continuously, every 3 weeks.",
+          "interventionNames": [
+            "Other: Laboratory Biomarker Analysis",
+            "Drug: Linsitinib",
+            "Other: Pharmacological Study"
+          ],
+          "label": "Arm I: OS-906 (linsitinib)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients receive topotecan hydrochloride IV over 30 minutes or PO QD on days 1-5. Patients may crossover to Arm I at the time of progressive disease.",
+          "interventionNames": [
+            "Other: Laboratory Biomarker Analysis",
+            "Other: Pharmacological Study",
+            "Drug: Topotecan Hydrochloride"
+          ],
+          "label": "Arm II (topotecan hydrochloride)",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm I: OS-906 (linsitinib)",
+            "Arm II (topotecan hydrochloride)"
+          ],
+          "description": "Correlative studies",
+          "name": "Laboratory Biomarker Analysis",
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "Arm I: OS-906 (linsitinib)"
+          ],
+          "description": "150 mg given orally (PO) twice a day (BID)",
+          "name": "Linsitinib",
+          "otherNames": [
+            "IGF-1R inhibitor OSI-906",
+            "OSI-906",
+            "OSI-906AA"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm I: OS-906 (linsitinib)",
+            "Arm II (topotecan hydrochloride)"
+          ],
+          "description": "Correlative studies",
+          "name": "Pharmacological Study",
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "Arm II (topotecan hydrochloride)"
+          ],
+          "description": "1.5 mg/m\\^2 intravenously (IV) or 2.3 mg/m\\^2 orally (PO)",
+          "name": "Topotecan Hydrochloride",
+          "otherNames": [
+            "Hycamptamine",
+            "Hycamtin",
+            "SKF S-104864-A",
+            "Topotecan HCl",
+            "topotecan hydrochloride (oral)"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Recurrent Small Cell Lung Carcinoma"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Scottsdale",
+          "country": "United States",
+          "facility": "Mayo Clinic in Arizona",
+          "geoPoint": {
+            "lat": 33.50921,
+            "lon": -111.89903
+          },
+          "state": "Arizona",
+          "zip": "85259"
+        },
+        {
+          "city": "Tampa",
+          "country": "United States",
+          "facility": "Moffitt Cancer Center",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          },
+          "state": "Florida",
+          "zip": "33612"
+        },
+        {
+          "city": "Atlanta",
+          "country": "United States",
+          "facility": "Emory University/Winship Cancer Institute",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          },
+          "state": "Georgia",
+          "zip": "30322"
+        },
+        {
+          "city": "Iowa City",
+          "country": "United States",
+          "facility": "University of Iowa/Holden Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 41.66113,
+            "lon": -91.53017
+          },
+          "state": "Iowa",
+          "zip": "52242"
+        },
+        {
+          "city": "Baltimore",
+          "country": "United States",
+          "facility": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins Hospital",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          },
+          "state": "Maryland",
+          "zip": "21231"
+        },
+        {
+          "city": "Billings",
+          "country": "United States",
+          "facility": "Billings Clinic Cancer Center",
+          "geoPoint": {
+            "lat": 45.78329,
+            "lon": -108.50069
+          },
+          "state": "Montana",
+          "zip": "59107"
+        },
+        {
+          "city": "Cleveland",
+          "country": "United States",
+          "facility": "Case Western Reserve University",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          },
+          "state": "Ohio",
+          "zip": "44106"
+        },
+        {
+          "city": "Columbus",
+          "country": "United States",
+          "facility": "Ohio State University Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          },
+          "state": "Ohio",
+          "zip": "43210"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Vanderbilt University/Ingram Cancer Center",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37232"
+        },
+        {
+          "city": "Madison",
+          "country": "United States",
+          "facility": "University of Wisconsin Hospital and Clinics",
+          "geoPoint": {
+            "lat": 43.07305,
+            "lon": -89.40123
+          },
+          "state": "Wisconsin",
+          "zip": "53792"
+        },
+        {
+          "city": "Singapore",
+          "country": "Singapore",
+          "facility": "Johns Hopkins Singapore",
+          "geoPoint": {
+            "lat": 1.28967,
+            "lon": 103.85007
+          },
+          "zip": "308433"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to evaluate how OSI-906 compares to Topotecan in trying to slow down the growth and/or progression of the tumors of participants with relapsed or recurrent Small Cell Lung Cancer.\n\nThis study also plans to find out what effects, good or bad (side effects), OSI-906 has on participants and or Small Cell Lung Cancer. The study will also investigate if some proteins measured in the blood or tumor and some imaging features obtained from computed tomography (CT) scans can help predict whether OSI-906 or topotecan will be effective against Small Cell Lung Cancer.",
+      "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. To compare the progression-free survival (PFS) of single-agent OSI-906 (linsitinib) to that of single-agent topotecan (topotecan hydrochloride) in patients with relapsed small cell lung cancer (SCLC).\n\nSECONDARY OBJECTIVES:\n\nI. To evaluate the response rate (RR), disease-control rate (DCR) and overall survival (OS) of single-agent OSI-906 in patients with relapsed SCLC.\n\nII. To describe the toxicity profile of single-agent OSI-906 in this population.\n\nTERTIARY OBJECTIVES:\n\nI. To evaluate potential predictive biomarkers of OSI-906 sensitivity. II. To determine whether the baseline insulin-like growth factor (IGF)-1, IGF-binding proteins (BPs), or angiogenic markers (vascular endothelial growth factor \\[VEGF\\] and interleukin \\[IL\\]-8) plasma levels or their pre- and post-treatment plasma level changes, significantly differ between progressor and non-progressor patients and correlate them with survival.\n\nIII. To assess whether the baseline protein kinase B (AKT) and/or mitogen-activated protein kinase 1 (ERK) phosphorylation or the extent of inhibition of AKT and/or ERK phosphorylation in peripheral blood mononuclear cells (PBMCs) significantly differs between progressors and non-progressors and to correlate them with survival.\n\nIV. To determine whether the subcellular localization of IGF-1R, IGF-BPs, and/or the phosphorylation of IGF-1R throughout the cell by AQUA (automated quantitative immunofluorescence) significantly differs between progressors and non-progressors and correlate them with survival.\n\nOUTLINE: Patients are randomized to 1 of 2 treatment arms.\n\nARM I: Patients receive linsitinib orally (PO) twice daily (BID) on days 1-21.\n\nARM II: Patients receive topotecan hydrochloride intravenously (IV) over 30 minutes or PO once daily (QD) on days 1-5. Patients may crossover to Arm I at the time of progressive disease.\n\nIn both arms, courses repeat every 21 days in the absence of disease progression or unacceptable toxicity.\n\nAfter completion of study treatment, patients are followed up for 4 weeks and then every 6 months for 2 years."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "CROSSOVER",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 44,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients must have histologically or cytologically confirmed SCLC\n* Patients must have measurable disease; at least one lesion that can be accurately measured is required\n* Patients must have progression of disease after receiving ONLY 1 previous platinum-containing regimen; prior treatment with biological response modifiers or targeted agents will NOT count towards this requirement; previous topotecan or any type of pharmacologic IGF-1R inhibition are NOT allowed\n* Life expectancy of greater than 6 weeks\n* Eastern Cooperative Oncology Group (ECOG) performance status (PS) =\\< 2; (Karnofsky \\>= 60%)\n* Leukocytes (white blood cell \\[WBC\\]) \\>= 3,000/mcL OR\n* Absolute neutrophil count (ANC) \\>= 1,500/mcL\n* Platelets \\>= 100,000/mcL\n* Total bilirubin within normal institutional limits (NIL)\n* Aspartate aminotransferase (AST) (serum glutamic oxaloacetic transaminase \\[SGOT\\])/alanine aminotransferase (ALT) (serum glutamate pyruvate transaminase \\[SGPT\\]) =\\< 2.0 times institutional upper limit of normal (ULN) without demonstrable liver metastases OR \\< 5.0 times ULN with liver metastases present\n* Serum creatinine within NIL OR measured/calculated creatinine clearance (CrCl) \\>= 60 mL/min/1.73 m\\^2 for patients with creatinine levels above NIL\n* Fasting blood glucose \\< 160 mg/dL at baseline\n* Patients on oral antihyperglycemic therapies may be enrolled provided they have been taking a stable dose of these medications for \\>= 2 weeks at the time of randomization\n* Prior radiation is permitted IF the site(s) of measurable disease has progressed since prior irradiation and radiation is completed at least 2 weeks before initiation of drug treatment (stereotactic radiotherapy excluded)\n* Patients with central nervous system (CNS) metastases are ELIGIBLE, provided that prior to drug treatment, the metastases have been treated, remain clinically or radiographically stable and the patient has no significant neurologic symptoms\n* Patients must NOT have prior malignancy EXCEPT for the following: adequately treated basal cell or squamous cell skin cancer, in situ cervical cancer, adequately treated stage I or II cancer from which the patient is currently in complete remission, or any other cancer from which the patient has been disease-free for \\>= 3 years\n* Women of child-bearing potential (WOCBP) and men must agree to use adequate contraception (hormonal or barrier method of birth control; abstinence) prior to study entry and for the duration of study participation; should a woman become pregnant or suspect she is pregnant while she or her partner is participating in this study, she should inform her treating physician immediately; WOCBP must provide a negative pregnancy test (serum or urine) within 14 days prior to registration\n* Available archival tumor tissue is NOT mandatory for enrollment (will be requested)\n* Patients must have the ability to understand and the willingness to sign a written informed consent document\n\nExclusion Criteria:\n\n* Patients who have had chemotherapy within 3 weeks (6 weeks for nitrosoureas or mitomycin C) or radiotherapy within 2 weeks prior to entering the study or those who have not recovered from adverse events due to agents administered more than 4 weeks earlier\n* Patients who are receiving any other investigational agents\n* Patients with CNS metastases are NOT EXCLUDED, provided that prior to drug treatment, the metastases have been treated, remain radiographically stable and the patient has no significant neurologic symptoms\n* History of allergic reactions attributed to compounds of similar chemical or biologic composition to OSI-906 or other agents used in the study (topotecan)\n* While cytochrome P450, family 1, subfamily A, polypeptide 2 (CYP1A2) inhibitors/inducers are not specifically excluded, investigators should be aware that the metabolism and consequently overall pharmacokinetics (PKs) of OSI-906 (OSI-906 exposure) could be altered by concomitant use of these drugs (inhibitors, inducers and/or other substrates of CYP1A2); exception: potent CYP1A2 inhibitors ciprofloxacin and fluvoxamine are prohibited; while cytochrome P450, family 2, subfamily C, polypeptide 9 (CYP2C9) substrates are not specifically excluded, investigators should be aware that levels of drugs metabolized by CYP2C9 may be increased by the concomitant administration of OSI-906; caution should be used when administering CYP2C9 substrates to study patients\n* The concomitant use of p-glycoprotein inhibitors with topotecan capsules is not allowed\n* Uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, significant cardiac disease (i.e., symptomatic congestive heart failure, unstable angina pectoris, symptomatic or life-threatening cardiac arrhythmia), or psychiatric illness/social situations that would limit compliance with study requirements\n* Pregnant or breast-feeding women are excluded from this study\n* Human immunodeficiency virus (HIV)-positive patients on combination antiretroviral therapy are ineligible\n* Patients in the following scenarios are excluded:\n\n  * Corrected QT (QTc) interval \\> 450 msec at baseline\n  * Concomitant drugs that prolong the QTc interval\n  * Use of drugs that have a known risk of causing Torsades de Pointes (TdP) within 14 days prior to randomization\n  * Fasting blood glucose \\>= 160 mg/dL at baseline; these patients can initiate allowed oral antihyperglycemic therapies and be retested or rescreened 2 weeks later to meet baseline fasting blood glucose criteria\n  * Concomitant use of insulin or insulinotropic medications\n* Patients with cirrhosis of the liver are excluded from this study\n* Archival tumor tissue is NOT mandatory for enrollment, but will be requested",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Linsitinib or Topotecan Hydrochloride in Treating Patients With Relapsed Small Cell Lung Cancer",
+      "nctId": "NCT01533181",
+      "nctIdAliases": [
+        "NCT01387386"
+      ],
+      "officialTitle": "Randomized Phase II Study of Single Agent OSI-906, an Oral, Small Molecule, Tyrosine Kinase Inhibitor (TKI) of the Insulin Growth Factor-1 Receptor (IGF-1R) Versus Topotecan for the Treatment of Patients With Relapsed Small Cell Lung Cancer (SCLC)",
+      "orgStudyIdInfo": {
+        "id": "NCI-2012-00245"
+      },
+      "organization": {
+        "class": "NIH",
+        "fullName": "National Cancer Institute (NCI)"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "CTRP (Clinical Trial Reporting Program)",
+          "id": "NCI-2012-00245",
+          "type": "REGISTRY"
+        },
+        {
+          "id": "CDR0000724806"
+        },
+        {
+          "id": "MCC-16628"
+        },
+        {
+          "domain": "Moffitt Cancer Center",
+          "id": "MCC 16628",
+          "type": "OTHER"
+        },
+        {
+          "domain": "CTEP",
+          "id": "8873",
+          "type": "OTHER"
+        },
+        {
+          "id": "N01CM00070",
+          "link": "https://reporter.nih.gov/quickSearch/N01CM00070",
+          "type": "NIH"
+        },
+        {
+          "id": "N01CM00099",
+          "link": "https://reporter.nih.gov/quickSearch/N01CM00099",
+          "type": "NIH"
+        },
+        {
+          "id": "N01CM00100",
+          "link": "https://reporter.nih.gov/quickSearch/N01CM00100",
+          "type": "NIH"
+        },
+        {
+          "id": "P30CA076292",
+          "link": "https://reporter.nih.gov/quickSearch/P30CA076292",
+          "type": "NIH"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "description": "To be assessed by the Wilcoxon rank sum test.",
+          "measure": "Changes in Biomarker Expression",
+          "timeFrame": "Baseline to up to day 1 of course 3"
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "PFS: Time from randomization to time of disease progression or death. PFS summarized with the Kaplan-Meier (K-M) method by two arms (experimental versus control). Confidence intervals for the median PFS and PFS rates at different time points to be constructed when appropriate.",
+          "measure": "Median Progression Free Survival (PFS)",
+          "timeFrame": "Up to 6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "DCR: Complete Response (CR) + Partial Response (PR) + Stable Disease (SD) + Progressive Disease (PD). DCR summarized using both point estimates and exact confidence intervals based on the binomial distribution by arm.",
+          "measure": "Disease Control Rate (DCR)",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "description": "Participants with Grade 3 and 4 toxicities, possibly/probably/definitely related to study drugs. Number of Participants is per Event Category. Assessed by National Cancer Institute Common Terminology Criteria for Adverse Events version 4.0.",
+          "measure": "Incidence of Serious Adverse Events (SAEs) Possibly/Probably Definitely Related to Study Drugs",
+          "timeFrame": "1 year, 6 months"
+        },
+        {
+          "description": "OS: Time from study enrollment to death from any cause. OS summarized similarly to PFS utilizing the K-M method.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "Up to 2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Chiappori AA, Otterson GA, Dowlati A, Traynor AM, Horn L, Owonikoko TK, Ross HJ, Hann CL, Abu Hejleh T, Nieva J, Zhao X, Schell M, Sullivan DM. A Randomized Phase II Study of Linsitinib (OSI-906) Versus Topotecan in Patients With Relapsed Small-Cell Lung Cancer. Oncologist. 2016 Oct;21(10):1163-1164. doi: 10.1634/theoncologist.2016-0220. Epub 2016 Sep 30.",
+          "pmid": "27694157",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "NIH",
+        "name": "National Cancer Institute (NCI)"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2014-11",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2016-01-14",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2015-12-10",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2014-11",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2016-01-14",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2015-12-10",
+      "resultsFirstSubmitQcDate": "2015-12-10",
+      "startDateStruct": {
+        "date": "2012-02"
+      },
+      "statusVerifiedDate": "2015-08",
+      "studyFirstPostDateStruct": {
+        "date": "2012-02-15",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2012-02-11",
+      "studyFirstSubmitQcDate": "2012-02-11"
+    }
+  }
+}

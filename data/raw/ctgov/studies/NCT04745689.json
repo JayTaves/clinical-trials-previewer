@@ -1,0 +1,555 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000613593",
+          "term": "durvalumab"
+        },
+        {
+          "id": "C000624274",
+          "term": "AZD2811"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "removedCountries": [
+        "Australia",
+        "Canada",
+        "Germany",
+        "Italy"
+      ],
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2023-06-23",
+            "type": "ACTUAL"
+          }
+        }
+      },
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Induction:\n\nDurvalumab + Platinum Chemotherapy (Carboplatin or cisplatin \\& Etoposide)\n\nMaintenance:\n\nAZD2811 + Durvalumab",
+          "interventionNames": [
+            "Drug: Durvalumab",
+            "Drug: AZD2811",
+            "Drug: Carboplatin",
+            "Drug: Cisplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "AZD2811 + Durvalumab",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "AZD2811 + Durvalumab"
+          ],
+          "description": "IV infusions through induction phase.\n\nIV infusions through maintenance phase until PD or other discontinuation criteria.",
+          "name": "Durvalumab",
+          "otherNames": [
+            "Imfinzi"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "AZD2811 + Durvalumab"
+          ],
+          "description": "IV infusions through maintenance phase until PD or other discontinuation criteria.",
+          "name": "AZD2811",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "AZD2811 + Durvalumab"
+          ],
+          "description": "IV infusions through induction phase if chosen by Investigator.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "AZD2811 + Durvalumab"
+          ],
+          "description": "IV infusions through induction phase if chosen by Investigator.",
+          "name": "Cisplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "AZD2811 + Durvalumab"
+          ],
+          "description": "IV infusions through induction phase.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Extensive Stage Small-Cell Lung Cancer",
+        "Carcinoma, Small Cell Lung",
+        "Oat Cell Carcinoma of Lung",
+        "Oat Cell Lung Cancer",
+        "Small Cell Cancer Of The Lung",
+        "Small Cell Lung Cancer",
+        "SCLC",
+        "ES-SCLC"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Grand Rapids",
+          "country": "United States",
+          "facility": "Research Site",
+          "geoPoint": {
+            "lat": 42.96336,
+            "lon": -85.66809
+          },
+          "state": "Michigan",
+          "zip": "49503"
+        },
+        {
+          "city": "Bydgoszcz",
+          "country": "Poland",
+          "facility": "Research Site",
+          "geoPoint": {
+            "lat": 53.1235,
+            "lon": 18.00762
+          },
+          "zip": "85-796"
+        },
+        {
+          "city": "Olsztyn",
+          "country": "Poland",
+          "facility": "Research Site",
+          "geoPoint": {
+            "lat": 53.78376,
+            "lon": 20.49272
+          },
+          "zip": "10-357"
+        },
+        {
+          "city": "Poznan",
+          "country": "Poland",
+          "facility": "Research Site",
+          "geoPoint": {
+            "lat": 52.40692,
+            "lon": 16.92993
+          },
+          "zip": "60-693"
+        },
+        {
+          "city": "Cheongju-si",
+          "country": "South Korea",
+          "facility": "Research Site",
+          "geoPoint": {
+            "lat": 36.63722,
+            "lon": 127.48972
+          },
+          "zip": "28644"
+        },
+        {
+          "city": "Jinju",
+          "country": "South Korea",
+          "facility": "Research Site",
+          "geoPoint": {
+            "lat": 35.19278,
+            "lon": 128.08472
+          },
+          "zip": "52727"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Research Site",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "03722"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Research Site",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "05505"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Research Site",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "06351"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Research Site",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "06591"
+        },
+        {
+          "city": "Seville",
+          "country": "Spain",
+          "facility": "Research Site",
+          "geoPoint": {
+            "lat": 37.38283,
+            "lon": -5.97317
+          },
+          "zip": "41071"
+        },
+        {
+          "city": "Valencia",
+          "country": "Spain",
+          "facility": "Research Site",
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          },
+          "zip": "46015"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "A Phase II Multicenter, Open-Label, Single Arm Study to Determine the Efficacy, Safety and Tolerability of AZD2811 and Durvalumab Combination as Maintenance Therapy After Induction with Platinum-Based Chemotherapy Combined with Durvalumab, for the First-Line Treatment of Patients with Extensive Stage Small-Cell Lung Cancer.",
+      "detailedDescription": "Primary objective of this study is to evaluate the efficacy of AZD2811 and durvalumab in patients who have not progressed following induction therapy with platinum-based chemotherapy combined with durvalumab.\n\nThis is an open-label, single arm study. Patients will be treated in an induction phase with platinum-based induction therapy and durvalumab. At the end of this induction period, participants will be assessed for disease progression, per RECIST v1.1.\n\nParticipants who have not progressed per RECIST v1.1 at the end of the induction phase will roll over into the maintenance phase of the trial, where patients will commence AZD2811 and durvalumab combination.\n\nParticipants will be treated with AZD2811 and durvalumab as maintenance therapy until confirmed progressive disease, start of non-protocol defined anticancer therapy, unacceptable toxicity, or withdrawal of consent.\n\nIf study intervention is permanently discontinued, the participant will remain in the study to be evaluated for safety assessment, as well as for confirmed disease progression and for survival.\n\nTargeted population are adult patients (aged ≥18 years) with histologically or cytologically documented extensive disease (American Joint Committee on Cancer Stage (7th edition) IV SCLC \\[T any, N any,M1 a/b\\]), or T3-4 due to multiple lung nodules that are too extensive or have tumor/nodal volume that is too large to be encompassed in a tolerable radiation plan. Patients must have WHO/ECOG performance status of 0 or 1.\n\nTumor assessments will be performed at Screening as baseline with follow-up every 6 weeks ± 1 week for the first 36 weeks, and then every 8 weeks ±1 week until confirmed objective disease progression."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE",
+          "maskingDescription": "None (Open Label)"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 31,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Documented evidence of extensive stage SCLC (ES-SCLC)\n* Participants must be considered suitable to receive an induction platinum-based chemotherapy regimen, combined with durvalumab, as first-line treatment for ES-SCLC\n* No prior exposure to immune-mediated therapy\n* Life expectancy ≥12 weeks at Day 1.\n* ECOG 0 or 1 at enrolment.\n\nExclusion Criteria:\n\n* Any history of radiotherapy to the chest prior to systemic therapy or planned consolidation chest radiation therapy\n* Has a paraneoplastic syndrome (PNS) of autoimmune nature, requiring systemic treatment (systemic steroids or immunosuppressive agents) or has a clinical symptomatology suggesting worsening of PNS\n* Active infection including tuberculosis, HIV, hepatitis B and C\n* Active or prior documented autoimmune or inflammatory disorders\n* Uncontrolled intercurrent illness, including but not limited to interstitial lung disease.",
+      "healthyVolunteers": false,
+      "maximumAge": "130 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "TAZMAN",
+      "briefTitle": "Study of AZD2811 + Durvalumab in ES-SCLC",
+      "nctId": "NCT04745689",
+      "officialTitle": "A Phase II Multicenter, Open-Label, Single Arm Study to Determine the Efficacy, Safety and Tolerability of AZD2811 and Durvalumab Combination as Maintenance Therapy After Induction With Platinum-Based Chemotherapy Combined With Durvalumab, for the First-Line Treatment of Patients With Extensive Stage Small-Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "D6132C00001"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "AstraZeneca"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "EU (CTIS)",
+          "id": "2024-511887-10-00",
+          "type": "REGISTRY"
+        },
+        {
+          "id": "2020-004091-18",
+          "type": "EUDRACT_NUMBER"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "accessCriteria": "When a request has been approved AstraZeneca will provide access to the de-identified individual patient-level data in an approved sponsored tool . Signed Data Sharing Agreement (non-negotiable contract for data accessors) must be in place before accessing requested information. Additionally, all users will need to accept the terms and conditions of the SAS MSE to gain access. For additional details, please review the Disclosure Statements at https://astrazenecagrouptrials.pharmacm.com/ST/Submission/Disclosure.",
+      "description": "Qualified researchers can request access to anonymized individual patient-level data from AstraZeneca group of companies sponsored clinical trials via the request portal. All request will be evaluated as per the AZ disclosure commitment: https://astrazenecagrouptrials.pharmacm.com/ST/Submission/Disclosure.",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP"
+      ],
+      "ipdSharing": "YES",
+      "timeFrame": "AstraZeneca will meet or exceed data availability as per the commitments made to the EFPIA Pharma Data Sharing Principles. For details of our timelines, please refer to our disclosure commitment at https://astrazenecagrouptrials.pharmacm.com/ST/Submission/Disclosure.",
+      "url": "https://vivli.org/"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "12 month landmark PFS, APF12, where PFS is defined as the time from the first dose of study intervention in the induction phase until objective disease progression (as assessed by the investigator per RECIST v1.1) or death from any cause, whichever comes first.",
+          "measure": "Maintenance Participants Alive and Progression Free (APF12) Per RECIST 1.1 [Efficacy]",
+          "timeFrame": "Up to 12 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "12, 15, and 18 month landmarks for Overall Survival (OS) which is defined as the time from the date of first dose of study intervention in the induction phase until death due to any cause, regardless of whether the participant withdraws from study therapy or received another anticancer therapy.",
+          "measure": "Maintenance Participants Alive at 12 Months (OS12), 15 Months (OS15), and 18 Months (OS18)",
+          "timeFrame": "Up to 18 months"
+        },
+        {
+          "description": "6 and 9 month landmark PFS, APF6/APF9, where PFS is defined as the time from the first dose of study intervention in the induction phase until objective disease progression (as assessed by the investigator per RECIST v1.1) or death from any cause, whichever comes first.",
+          "measure": "Maintenance Participants Alive and Progression Free at 6 Months (APF6) and 9 Months (APF9) Using Investigator Assessments According to RECIST 1.1",
+          "timeFrame": "Up to 9 months"
+        },
+        {
+          "description": "Objective response rate is defined as the percentage of participants with confirmed objective response (CR or PR) per RECIST 1.1. A confirmed response of CR/PR means that a response of CR/PR is recorded at one visit and confirmed by repeat imaging not less than 4 weeks after the visit when the response was first observed with no evidence of progression between the initial and CR/PR confirmation visit.",
+          "measure": "Objective Response Rate (ORR) for All Participants Using Investigator Assessments According to RECIST 1.1",
+          "timeFrame": "Up to approximately 10 months"
+        },
+        {
+          "description": "Progression-free survival is defined as the time interval from the first dose of study intervention in the induction phase until the date of objective disease progression or death (by any cause, in the absence of progression) regardless of whether the participant withdraws from treatment or received another anticancer therapy prior to progression.",
+          "measure": "Maintenance Participants Progression-free Survival (PFS) Using Investigator Assessments According to RECIST 1.1",
+          "timeFrame": "Up to approximately 10 months"
+        },
+        {
+          "description": "Overall survival is defined as the time from the date of first dose of study intervention in the induction phase until death due to any cause regardless of whether the subject withdraws from study therapy or receives another anti-cancer therapy.",
+          "measure": "Overall Survival (OS) in Maintenance Participants",
+          "timeFrame": "Up to approximately 13 months"
+        },
+        {
+          "measure": "AZD2811 PK: Pharmacokinetics of AZD2811 and Its Metabolites by Measuring Whole Blood Concentration",
+          "timeFrame": "Up to Cycle 8 Day 8 (approximately 5 months)"
+        },
+        {
+          "description": "EORTC QLQ-C30 consists of 30 questions that can be combined to give 5 functional scales (physical, role, cognitive, emotional, social), 3 symptom scales (fatigue, pain, nausea/vomiting), 6 individual items (dyspnea, insomnia, appetite loss, constipation, diarrhea, financial difficulties) and a global measure of health status. QoL issues are assessed using a 4-point scale (1=not at all, 2=a little, 3=quite a bit, 4=very much) except 2 questions which are between 1 (Very Poor) and 7 (Excellent).\n\nAn outcome variable consisting of a score from 0 to 100 is derived for each scale/item and global health status/QoL. The variable is derived by taking the average of items contributing to a scale or the value of an item and applying a linear transformation to standardize the score, so that scores range from 0 to 100.\n\nHigher scores on the global health status/QoL and functioning scales indicate better health status/function; higher scores on symptom scales/items represent worse symptoms.",
+          "measure": "EORTC 30: Health Related Quality of Life Based on the European Organisation for Research and Treatment of Cancer (EORTC) Quality of Life Questionnaire - Cancer (QLQ-C30) v3.0.",
+          "timeFrame": "Up to Cycle 10 Day 1, approximately 7 months"
+        },
+        {
+          "description": "The EORTC QLQ-LC13 is a 13-item questionnaire comprised of 1 symptom scale assessing dysponea, and a series of single questions assessing cough, haemoptysis, sore mouth, dysphagia, peripheral neuropathy, alopecia, pain in chest, pain in arm or shoulder, pain in other parts, and use of pain medication.\n\nAll items are assessed using a Likert four-point scale (1= not at all to 4 = very much).\n\nAn outcome variable consisting of a score from 0 to 100 is derived for the symptom scale and symptom items according to the EORTC QLQ-LC13 instructions (Fayers et al., 2001). The outcome variable is derived by taking the average of items contributing to a scale or the value of an individual item and applying a linear transformation to standardize the score, so that scores range from 0 to 100.\n\nHigher scores represent greater symptom severity.",
+          "measure": "EORTC 13: Lung Cancer Specific Quality of Life Based on the European Organisation for Research and Treatment of Cancer (EORTC) Quality of Life Questionnaire - Lung Cancer (QLQ-LC13) v1.0.",
+          "timeFrame": "Up to Cycle 10 Day 1, approximately 7 months"
+        },
+        {
+          "description": "The EORTC QLQ-LC13 is a 13-item questionnaire comprised of 1 symptom scale assessing dysponea, and a series of single questions assessing cough, haemoptysis, sore mouth, dysphagis, peripheral neuropathy, alopecia, pain in chest, pain in arm or shoulder, pain in other parts, and use of pain medication. Use of pain medication is collected as a Yes/No response.",
+          "measure": "EORTC 13: Lung Cancer Specific Quality of Life Based on the European Organisation for Research and Treatment of Cancer (EORTC) Quality of Life Questionnaire - Lung Cancer (QLQ-LC13) v1.0. Use of Pain Medication (Yes/No)",
+          "timeFrame": "Up to Cycle 10 Day 1, approximately 7 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "CSP",
+          "url": "https://filehosting-v2.pharmacm.com/api/Attachment/Download?tenantId=80217111&amp;parentIdentifier=D6132C00001&amp;attachmentIdentifier=f48272f5-c24d-4426-bb1e-d458dbedede4&amp;fileName=D6132C00001_CSPv9.pdf&amp;versionIdentifier="
+        },
+        {
+          "label": "SAP",
+          "url": "https://filehosting-v2.pharmacm.com/api/Attachment/Download?tenantId=80217111&amp;parentIdentifier=D6132C00001&amp;attachmentIdentifier=c243277c-be7f-47ed-81d5-75e2156c8f6a&amp;fileName=D6132C00001_SAP.pdf&amp;versionIdentifier="
+        },
+        {
+          "label": "CSR Synopsis",
+          "url": "https://filehosting-v2.pharmacm.com/api/Attachment/Download?tenantId=80217111&amp;parentIdentifier=D6132C00001&amp;attachmentIdentifier=e4afd46d-a950-49a7-9351-3fd3449f6f1e&amp;fileName=d6132c00001-CSR.pdf&amp;versionIdentifier="
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "AstraZeneca"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2026-12-01",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-07-06",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-07-02",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2022-06-18",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2025-03-27",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2023-05-30",
+      "resultsFirstSubmitQcDate": "2025-03-07",
+      "startDateStruct": {
+        "date": "2021-02-23",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-07",
+      "studyFirstPostDateStruct": {
+        "date": "2021-02-09",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-12-16",
+      "studyFirstSubmitQcDate": "2021-02-08"
+    }
+  }
+}

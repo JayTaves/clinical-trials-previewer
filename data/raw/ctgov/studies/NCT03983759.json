@@ -1,0 +1,230 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "phlebotomation 50ml 1-7 days before chemotherapy for culture of R-CIK cells chemotherapeutic regimen EP or EC as follows: VP-16 100mg/m2 D1-3 plus cisplatin 75mg/m2 D1 or VP-16 100mg/m2 D1-3 plus carboplatin AUC=5 D1 R-CIK cells were transfused back to the patients 2-7 days after the end of chemotherapy, and the amount of R-CIK cells returned each time was about 5×109 three weeks each cycle efficacy evaluated every two cycles patients with the efficay is CR, PR or SD after 4-6 cycles enter the sintilimab maintenance therapy for one year or until the progression of disease, or occurrence of intolerable adverse events.\n\nthe dose of sintilimab is fixed dose of 200mg every three weeks",
+          "interventionNames": [
+            "Drug: sintilimab maintenance"
+          ],
+          "label": "treatment group",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "treatment group"
+          ],
+          "description": "the patients with CR, PR or SD after the chemotherapy plus R-CIK will receive sintilimab maintenance therapy. The dose of sintilimab is fixed at 200mg every three weeks.",
+          "name": "sintilimab maintenance",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer",
+        "Extensive Disease",
+        "Adoptive Cellular Immunotherapy",
+        "Chemotherapy",
+        "Maintenance"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Zhengzhou",
+          "country": "China",
+          "facility": "Affiliated Cancer Hospital of Zhengzhou University & Henan Cancer Hospital",
+          "geoPoint": {
+            "lat": 34.75778,
+            "lon": 113.64861
+          },
+          "state": "Henan",
+          "status": "RECRUITING",
+          "zip": "450008"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Small cell lung cancer is a highly aggressive malignancy. Currently, there is no effective regimen for patients after the progression offirst-line chemotherapy. The prognosis of patients with extensive disease is very poor, and the improved therapeutic efficacy is urgently needed. Most patients with small cell lung cancer have a long history of smoking, and the tumor mutation burden is relatively high, which provides potential for immunological checkpoint inhibitors represented by PD-1 antibodies. A number of studies have shown that chemotherapy combined with adoptive cellular immunotherapy could prolong the survival of patients. This study is a clinical study to explore the efficacy and safety of maintenance therapy with sintilimab after 4-6 cycles of first-line chemotherapy combined with adoptive cellular immunotherapy in patients with advanced small cell lung cancer."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 40,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* small cell lung cancer confirmed by pathology\n* extensive small cell lung cancer by imaging\n* at least one measurable lesion by RECIST 1.1\n* ECOG 0-1\n* adequate organ function\n* no other severe diseases conflicting with this regimen (such as autoimmune diseases, immunodeficiency, organ transplantation, etc)\n* no history of other maliganancies\n* Women of childbearing period must examinate for a negative pregnancy test within 7 days, use appropriate contraceptive measures during the study and 6 months after the trial.\n* agreement to participate in the study and signed informed consent from the patients\n\nExclusion Criteria:\n\n* serious infectious diseases four weeks before enrollment\n* requirement intermittent use of bronchodilators or medical interventions;\n* the use of immunosuppressants before the enrollment, the amount of immunosuppressant used ≥10mg / day oral prednisone for more than 2 weeks;\n* severe allergies\n* severe mental disorders\n* abnormal coagulation function\n* previous or current pulmonary fibrosis, interstitial pneumonia, pneumoconiosis, radiation pneumonitis, severe lung damage, etc.\n* other situations considered by investigators not meet the inclusion criteria (including but not limited to symptomatic brain metastases)",
+      "healthyVolunteers": false,
+      "maximumAge": "70 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Study of Sintlimab Maintenance Therapy in Patients With Extensive Small Cell Lung Cancer",
+      "nctId": "NCT03983759",
+      "officialTitle": "Clinical Study of Sequential Sequential Sintilimab Maintenance Therapy in Patients With Extensive Small Cell Lung Cancer After Chemotherapy Combined With Adoptive Cellular Immunotherapy",
+      "orgStudyIdInfo": {
+        "id": "HenanCH immunotherapy002"
+      },
+      "organization": {
+        "class": "OTHER_GOV",
+        "fullName": "Henan Cancer Hospital"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "the period from the day of enrollment to the date of death",
+          "measure": "median survival time",
+          "timeFrame": "two years."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "the period from the day of enrollment to the date of confirmed progression or death depending on which one occurs first.",
+          "measure": "progression-free survival",
+          "timeFrame": "six months"
+        },
+        {
+          "description": "from the date of first dose of sintilimab to the date of confirmed progression following",
+          "measure": "objective response rate of sintilimab",
+          "timeFrame": "six month"
+        },
+        {
+          "description": "the rate of adverse events during the maintenance therapy of sintilimab",
+          "measure": "adverse events rate of sintilimab",
+          "timeFrame": "one year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Ma B, Zhou Y, Shang Y, Zhang Y, Xu B, Fu X, Guo J, Yang Y, Zhang F, Zhou M, Huang H, Li F, Lin H, Zhao L, Wang Z, Gao Q. Sintilimab maintenance therapy post first-line cytokine-induced killer cells plus chemotherapy for extensive-stage small cell lung cancer. Front Oncol. 2022 Sep 9;12:852885. doi: 10.3389/fonc.2022.852885. eCollection 2022.",
+          "pmid": "36158690",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER_GOV",
+        "name": "Henan Cancer Hospital"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2021-05-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-06-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-06-10",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2021-05-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2019-06-20",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2019-06",
+      "studyFirstPostDateStruct": {
+        "date": "2019-06-12",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-06-10",
+      "studyFirstSubmitQcDate": "2019-06-10"
+    }
+  }
+}

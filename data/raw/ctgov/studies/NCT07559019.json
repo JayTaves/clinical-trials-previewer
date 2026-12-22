@@ -1,0 +1,293 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Subjects will receive IBI115 therapy until disease recurrence, unacceptable toxicity, receiving new anti-tumor therapy, withdrawal of informed consent (ICF), lost to follow-up or death, or other conditions that require treatment discontinuation (whichever occurs first). The maximum duration of treatment with IBI115 is 24M.",
+          "interventionNames": [
+            "Drug: IBI115"
+          ],
+          "label": "IBI115",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "IBI115"
+          ],
+          "description": "IBI115 will be administered. The Dose Limiting Toxicity (DLT) observation period will last for 28 or 21 days after first dose. After completion of the DLT observation period, subject will continue to receive IBI115 until death, disease progression, intolerable toxicity, start of a new anticancer treatment, withdrawal od consent for study participation, end of the study, or for a maximum of 24 months, whichever occurs first.",
+          "name": "IBI115",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer (SCLC)"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Chongqing",
+          "country": "China",
+          "facility": "the second affiliated hospital of AMU",
+          "geoPoint": {
+            "lat": 29.56026,
+            "lon": 106.55771
+          },
+          "state": "Chongqing Municipality",
+          "status": "RECRUITING",
+          "zip": "400037"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is a multi-regional, open-label phase I study to evaluate the Safety, Tolerability, and Efficacy of IBI115 as Monotherapy and in Combination Therapy in Participants with Advanced Small Cell Lung Cancer"
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 150,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria：\n\n1. Participants must be able to understand and sign the written informed consent form for participation in this trial, including all evaluations and procedures specified in this protocol.\n2. Male or female participants aged ≥18 years and ≤75 years.\n3. Participants with histologically or cytologically confirmed advanced small cell lung cancer.\n4. At least one measurable lesion according to RECIST V1.1 within 28 days prior to the first dose of IBI115.\n5. Eastern Cooperative Oncology Group (ECOG) performance status score of 0-1.\n6. Expected survival period ≥12 weeks.\n7. Adequate bone marrow and organ function confirmed during the screening period.\n\nExclusion Criteria：\n\n1. Concurrent participation in another interventional clinical study, except for observational non-interventional studies or being in the survival follow-up phase of an interventional study.\n2. Administration of a live vaccine within 4 weeks prior to the first dose of the study drug or a cancer vaccine within 3 months prior, or planning to receive any live vaccine during the study period.\n3. Adverse reactions from prior anti-tumor therapy that have not resolved to CTCAE v6.0 Grade 0, Grade 1, or baseline levels by the time of the first dose of the study drug.\n4. Known hypersensitivity or intolerance to IBI115, sintilimab, or any of their excipients.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Safety and Preliminary Activity of BI115 in Advanced SCLC",
+      "nctId": "NCT07559019",
+      "officialTitle": "Phase I Clinical Study to Evaluate the Safety, Tolerability, and Efficacy of IBI115 as Monotherapy and in Combination Therapy in Participants With Advanced Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "CIBI115A101"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Innovent Biologics (Suzhou) Co. Ltd."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Safety Features including Adverse Events (AE), Serious Adverse Events (SAE) and treatment emergent adverse events (TEAE).",
+          "measure": "Number of participants with Adverse Events (AE), Serious Adverse Events (SAE) and treatment emergent adverse events (TEAE)",
+          "timeFrame": "up to 90 days after the last administration"
+        },
+        {
+          "description": "DLTs will be assessed during the DLT observation period to determine maximum tolerated dose (MTD) ) and/or recommended dose for combination (RDC).",
+          "measure": "Dose-limiting toxicity (DLT)",
+          "timeFrame": "up to 28 days after the first dose of IBI115"
+        },
+        {
+          "description": "to determine MTD of IBI115",
+          "measure": "MTD of IBI115",
+          "timeFrame": "up to 90 days after the last administration"
+        },
+        {
+          "description": "to determine RDC of IBI115",
+          "measure": "RDC of IBI115",
+          "timeFrame": "up to 90 days after the last administration"
+        },
+        {
+          "description": "A complete physical examination will include: general appearance, respiratory, cardiovascular, abdomen, skin, head and neck (including ears, eyes, nose, and pharynx), lymph nodes, thyroid, musculoskeletal (including spine and extremities), genital/anal, and neurological assessments, if indicated. Clinically significant abnormal findings at screening will be recorded as medical history or AE based on the investigator's analysis and judgment.",
+          "measure": "Number of participants with clinically significant changes in physical examination results",
+          "timeFrame": "up to 90 days after the last administration"
+        },
+        {
+          "description": "Collection of vital signs will include body temperature, heart rate, respiratory rate, blood pressure, and oxygen saturation.",
+          "measure": "Number of participants with abnormal vital signs",
+          "timeFrame": "up to 90 days after the last administration"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "an element to assess the pharmacokinetics (PK) profile of IBI115",
+          "measure": "Area under the concentration-time curve (AUC)",
+          "timeFrame": "Up to 7 days after the last administration"
+        },
+        {
+          "description": "an element to assess the PK profile of IBI115",
+          "measure": "Peak plasma concentration",
+          "timeFrame": "Up to 7 days after the last administration"
+        },
+        {
+          "description": "an element to assess the PK profile of IBI115",
+          "measure": "Time to peak concentration",
+          "timeFrame": "Up to 7 days after the last administration"
+        },
+        {
+          "description": "an element to assess the PK profile of IBI115",
+          "measure": "Clearance (CL)",
+          "timeFrame": "Up to 7 days after the last administration"
+        },
+        {
+          "description": "an element to assess the PK profile of IBI115",
+          "measure": "Apparent volume of distribution (V)",
+          "timeFrame": "Up to 7 days after the last administration"
+        },
+        {
+          "description": "an element to assess the PK profile of IBI115",
+          "measure": "Half-life (T1/2)",
+          "timeFrame": "Up to 7 days after the last administration"
+        },
+        {
+          "description": "an element to assess the immunogenicity profile of IBI115",
+          "measure": "Incidence of anti-drug antibodies (ADA)",
+          "timeFrame": "Up to 7 days after the last administration"
+        },
+        {
+          "description": "an element to assess the immunogenicity profile of IBI115",
+          "measure": "Incidence of neutralizing antibodies (NAb) (if applicable)",
+          "timeFrame": "Up to 7 days after the last administration"
+        },
+        {
+          "description": "based on Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1",
+          "measure": "Objective response rate (ORR)",
+          "timeFrame": "Through study completion, up to 2 years"
+        },
+        {
+          "description": "based on Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1",
+          "measure": "Duration of response (DoR)",
+          "timeFrame": "Through study completion, up to 2 years"
+        },
+        {
+          "description": "based on Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1",
+          "measure": "Tisease control rate (DCR)",
+          "timeFrame": "Through study completion, up to 2 years"
+        },
+        {
+          "description": "based on Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1",
+          "measure": "Time to response (TTR)",
+          "timeFrame": "Through study completion, up to 2 years"
+        },
+        {
+          "description": "based on Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1",
+          "measure": "Progression-free survival (PFS)",
+          "timeFrame": "Through study completion, up to 2 years"
+        },
+        {
+          "description": "Overall survival (OS)",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "Through study completion, up to 2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Innovent Biologics (Suzhou) Co. Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2030-03-30",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-06-04",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-06-02",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2028-02-29",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-05-21",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-06",
+      "studyFirstPostDateStruct": {
+        "date": "2026-04-30",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-04-24",
+      "studyFirstSubmitQcDate": "2026-04-24"
+    }
+  }
+}

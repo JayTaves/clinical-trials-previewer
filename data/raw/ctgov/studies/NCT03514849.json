@@ -1,0 +1,258 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Procedure: prophylactic cranial irradiation (PCI)",
+            "Procedure: lobectomy + mediastinal lymph node dissection or systematic lymph node sampling",
+            "Drug: postoperative adjuvant chemotherapy"
+          ],
+          "label": "PCI group",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Procedure: lobectomy + mediastinal lymph node dissection or systematic lymph node sampling",
+            "Drug: postoperative adjuvant chemotherapy"
+          ],
+          "label": "Control group",
+          "type": "PLACEBO_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "PCI group"
+          ],
+          "description": "Patients in the control group are enrolled in the follow-up, and the patients in research group will receive prophylactic cranial irradiation （PCI） by 25 gy/10 fx.",
+          "name": "prophylactic cranial irradiation (PCI)",
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Control group",
+            "PCI group"
+          ],
+          "description": "lobectomy + mediastinal lymph node dissection or systematic lymph node sampling",
+          "name": "lobectomy + mediastinal lymph node dissection or systematic lymph node sampling",
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Control group",
+            "PCI group"
+          ],
+          "description": "If the postoperatively pathological examination of the patient is confirmed to be in pT1-2N0 stage, a single postoperative adjuvant chemotherapy (combining etoposide with cisplatin) is recommended. If patients are difficult to tolerate the side effects of cisplatin, we can replace cisplatin by carboplatin in the adjuvant chemotherapy scheme.",
+          "name": "postoperative adjuvant chemotherapy",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai Pulmonary Hospital",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "state": "Shanghai Municipality",
+          "status": "RECRUITING",
+          "zip": "200000"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "At present, for participants with cT1-2N0 small cell lung cancer (SCLC), the International guidelines recommend surgical radical resection (lobectomy + systematic lymph node sampling or cleaning); If the postoperatively pathological examination is confirmed to be in pT1-2N0 stage, a single postoperative adjuvant chemotherapy (combining etoposide with cisplatin) is recommended. If participants are difficult to tolerate the side effects of cisplatin, the investigators can replace cisplatin by carboplatin in the adjuvant chemotherapy scheme. Participants with pT1-2N0 SCLC are not recommended to receive postoperative chest-assisted radiotherapy. For participants with pT1-N0 SCLC after specific surgical resection, prophylactic cranial irradiation (PCI) is currently recommended. But this recommendation is currently lacking the support of research evidence.\n\nThe main purpose of this study is to study the prognostic effects of PCI on participants with pT1-2N0 stage small cell lung cancer (SCLC) who have received radical surgery and postoperative adjuvant chemotherapy.\n\nThe main endpoint of this study is to observe the total survival rate (5-year OS%) in 5 years.\n\nThe secondary outcome measures include 5 years of disease-free survival (5-year DFS%), disease-free survival (DFS), overall survival (OS), surgical complications, resection rates, quality of life (QoL), and exploration of biomarkers (tumor tissue).\n\nThis is a two-arm, open, multicentral clinical study designed to compare the 5-year OS% of participants receiving or not receiving PCI for pT1-2N0 stage small cell lung cancer (SCLC) with radical surgery plus postoperative adjuvant chemotherapy. Previous literature reports that the 5-year OS% of participants with pT1-2N0 period SCLC who have received surgical resection is about 50%. Assuming that PCI can increase 5 years OS% by 10%, then enrolling 320 participants in the group can guarantee 70% degree of certainty with observing a unilateral significant difference α\\< 0.1. Taking about 10% of the follow-up loss rate into account, the investigators expect to enroll 360 participants.\n\nDividing the 360 participants divided into two groups randomly, each group is composed of 180 people. All participants received lobectomy plus mediastinal lymph node dissection or systematic lymph node sampling. Participants in the control group are enrolled in the follow-up, and the participants in research group will receive PCI by 25gy/10fx."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 360,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Signed informed consent;\n* Ability to follow research programs and follow-up procedures;\n* \\* Patient age ≥ 18 years old;\n* Histology or cytology confirmed as SCLC, chest enhancement ct, liver and adrenal ct, skull MRI, pet-ct/whole body bone scintigraphy, ebus puncture biopsy, etc. clearly as the t1-2n0 period of the initial treatment of patients (according to the UICC 2009 version of the phased standard);\n* Radical resection of the leaf, the postoperative confirmed margin negative, pathological stage of t1-2n0 stage of small cell lung cancer;\n* 4-week EP or EC regimen for adjuvant chemotherapy after surgery;\n* Physical status ECOG assessment is divided into 0\\~1;\n* Life expectancy at least 12 weeks;\n* The following laboratory tests conducted within 21 days of the end of the 4th cycle of chemotherapy confirmed that the patient's bone marrow, liver and kidney function met the requirements for participation in the study:\n* Hemoglobin ≥9.0 g/dl (can be maintained or exceeded by blood transfusion);-Neutrophil absolute Count (ANC) ≥1.5x109;\n* Platelet count ≥100x109/mm3;\n* Total bilirubin ≤ 1.5 times times normal value upper limit;\n* Alt and Straw transaminase ≤ 2.5 times times the normal value of the upper limit;\n* creatinine ≤ 1.5 times times the upper limit of normal value and creatinine clearance rate ≥60ml/min; -prothrombin Time International standardized ratio (INR) ≤1.5, and part of the clotting activity Time (APTT) ≤ 1.5 times times the normal value limit.\n* Patients who received a full or parenteral anticoagulation treatment had a minimum dose of anticoagulant for at least 2 weeks before entering clinical studies, and the results of the coagulation test were available for clinical trials within the limits of local treatment.\n* Women of childbearing age must be tested in pregnancy for 7 days prior to initiation of treatment and negative results.\n* Men and women of the appropriate age are required to use a reliable method of contraception until 30 days after withdrawal from the study before entering the trial. Reliable contraceptive methods will be judged by the principal researcher or designated person.\n\nExclusion Criteria:\n\n* Patients who have conducted any systemic anticancer therapy for SCLC, including cytotoxic drug therapy, targeted drug therapy and experimental therapy.\n* Localized radiotherapy for SCLC;\n* Patients with cancer other than SCLC in the five years prior to the start of the study.\n* Except for cervical in situ carcinoma, cured basal cell carcinoma, bladder epithelial tumor \\[including TA and tis\\];\n* Any unstable systemic disease (including active infections, uncontrolled high blood pressure, unstable angina pectoris, onset of angina in the last 3 months, congestive heart failure (≥ \"NYHA\" Grade II), cerebral infarction (6 months before the group), severe arrhythmia requiring medical treatment, Diagnosis with liver, kidney or metabolic disease;\n* Has or is currently suffering from interstitial lung disease;\n* Lack of full control of ocular inflammation or eye infections, or any condition that may cause such ocular diseases;\n* Known human immunodeficiency virus (HIV) infection;\n* Allergy to any kind of research drug;\n* Patients undergoing major surgery or severe trauma within 2 months prior to the first medication;\n* any negative absorption;\n* Pregnant or lactating women;\n* Other researchers do not think fit into the group.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Clinical Study of Combined Radical Operation With Postoperative Adjuvant Chemotherapy and Prophylactic Cranial Irradiation in pT1-2N0M0 Stage of Small Cell Lung Cancer",
+      "nctId": "NCT03514849",
+      "officialTitle": "Clinical Study of Combined Radical Operation With Postoperative Adjuvant Chemotherapy and Prophylactic Cranial Irradiation in pT1-2N0M0 Stage of Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "k18-065"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Shanghai Pulmonary Hospital, Shanghai, China"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Five-year survival rate measures survival at 5 years after surgery.",
+          "measure": "5-year overall survival rate(5-y OS%)",
+          "timeFrame": "From the completion of the intervention to 5 years."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The rate that the patients whose disease doesn't recur take up in the total patients from the start of randomization to 5 years.",
+          "measure": "5-year disease-free survival rate (5-y DFS%)",
+          "timeFrame": "From the completion of the intervention to 5 years."
+        },
+        {
+          "description": "From the beginning of randomization to the time-point when the disease recurs or the patient dies due to disease progression.",
+          "measure": "disease-free survival period",
+          "timeFrame": "From date of randomization until the date of first documented progression or date of death from any cause, whichever came first, assessed up to 40 months"
+        },
+        {
+          "description": "Patients die directly from the progression of SCLC or from an unrelated cause (for example, a car accident). When the precise cause of death is not specified, this is called the overall survival rate.",
+          "measure": "overall survival (OS)",
+          "timeFrame": "From date of randomization until the date of first documented progression or date of death from any cause, whichever came first, assessed up to 100 months"
+        },
+        {
+          "description": "The complications related to the operations that happen in the perioperative period.",
+          "measure": "surgery complications",
+          "timeFrame": "Within 2 weeks includes surgery and perioperative period."
+        },
+        {
+          "description": "The patients who are able to receive the radical resection.",
+          "measure": "removal rate",
+          "timeFrame": "Through study completion, an average of 1 year."
+        },
+        {
+          "description": "To search the possible bio-makers for SCLC.",
+          "measure": "tumor biological makers",
+          "timeFrame": "Within 2 weeks includes surgery and perioperative period."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Shanghai Pulmonary Hospital, Shanghai, China"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Shanghai Pulmonary Hospital, Shanghai, China",
+        "type": "SPONSOR_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2026-03",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2018-08-07",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2018-08-06",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2021-03",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2018-08",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2018-08",
+      "studyFirstPostDateStruct": {
+        "date": "2018-05-02",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-04-11",
+      "studyFirstSubmitQcDate": "2018-05-01"
+    }
+  }
+}

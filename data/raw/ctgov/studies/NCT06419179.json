@@ -1,0 +1,254 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000613593",
+          "term": "durvalumab"
+        },
+        {
+          "id": "C531550",
+          "term": "olaparib"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Study treatment (olaparib and durvalumab) starts with the initiation of maintenance therapy and is administered at a 28-day cycle until progression, unacceptable toxicity, or discontinuation for other reasons.\n\nInduction therapy (four cycles of carboplatin/cisplatin, etoposide, durvalumab (the administration of one induction cycle without durvalumab is permitted)) is administered as part of standard of care.",
+          "interventionNames": [
+            "Drug: Durvalumab",
+            "Drug: Olaparib"
+          ],
+          "label": "Combination of olaparib and durvalumab after four cycles of standard 1st line treatment",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Combination of olaparib and durvalumab after four cycles of standard 1st line treatment"
+          ],
+          "description": "1500 mg i.v. Q4W",
+          "name": "Durvalumab",
+          "otherNames": [
+            "MEDI4736",
+            "IMFINZI"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Combination of olaparib and durvalumab after four cycles of standard 1st line treatment"
+          ],
+          "description": "300 mg BID orally",
+          "name": "Olaparib",
+          "otherNames": [
+            "AZD2281",
+            "LYNPARZA"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Carcinoma"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Cologne",
+          "country": "Germany",
+          "facility": "University Hospital Cologne",
+          "geoPoint": {
+            "lat": 50.93333,
+            "lon": 6.95
+          },
+          "state": "North Rhine-Westphalia",
+          "zip": "50937"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Maintenance durvalumab (MEDI4736) and olaparib (AZD2281) after standard 1st line treatment (carboplatin/ cisplatin, etoposide, durvalumab) in HRD positive extensive disease (ED) small-cell lung cancer (SCLC)"
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 29,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria Pre-Screening:\n\n* Newly diagnosed, histologically documented advanced or metastatic small-cell lung cancer (UICC stage III which is not amenable to curative radiochemotherapy or stage IV). \\[...\\]\n* Either de novo biopsies collected as part of routine clinical practice or archival tumor samples (taken ≤6 months prior to screening) are acceptable.\n* Planned or ongoing treatment with carboplatin/cisplatin, etoposide, durvalumab as 1st-line SoC. Pre-screening must begin no later than the start of the 3rd cycle to allow sufficient time for molecular analyses. \\[...\\]\n* Available radiographic chest and abdominal CT or MRI scans performed up to 42 days before initial first line treatment with carboplatin/cisplatin, etoposide and durvalumab.\n* At least one measurable site of disease as defined by RECIST v1.1 criteria.\n* \\[...\\]\n\nInclusion Criteria Screening:\n\n* Completed pre-screening with fulfillment of all inclusion and exclusion criteria of pre-screening. Pre-screening must have tested positive for homologous recombination deficiency as defined in this protocol at central testing. \\[...\\]\n* Patients must not have radiographic or clinic disease progression while on induction therapy and/or prior to start of study treatment.\n* Patients must have received 4 cycles (21-day cycles) of induction with carboplatin or cisplatin, etoposide and durvalumab completed within 1 to 14 days prior to initiation of study treatment on C5D1. Patients must have received durvalumab at minimum three times during the four induction cycles.\n* Adequate organ and marrow function\n\nExclusion Criteria Pre-Screening:\n\n* Induction therapy other than carboplatin/cisplatin, etoposide and durvalumab. (The administration of one induction cycle without durvalumab is permitted.)\n* Radiographic or clinical evidence of progressive disease.\n* Negative HRD result in a previous pre-screening in this trial.\n* \\[...\\]\n\nExclusion Criteria Screening:\n\n* Patients with symptomatic uncontrolled central nervous system (CNS) metastases.\n* Patients with spinal cord compression unless considered to have received definitive treatment for this and evidence of clinically stable disease for 28 days.\n* History of leptomeningeal carcinomatosis.\n* Any unresolved toxicity NCI CTCAE Grade ≥2 from previous anticancer therapy. Exceptions are:\n\n  1. Alopecia (any Grade)\n  2. Vitiligo (any Grade)\n  3. Hypothyroidism stable on hormone replacement (Grade ≤2)\n  4. Patients with Grade ≥2 neuropathy will be evaluated on a case-by-case basis after consultation with the Study Physician\n  5. Patients with irreversible toxicity not reasonably expected to be exacerbated by treatment with durvalumab or olaparib may be included only after consultation with the Sponsor.\n  6. ...",
+      "healthyVolunteers": false,
+      "maximumAge": "120 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "GUIDANCE",
+      "briefTitle": "Maintenance Durvalumab (MEDI4736) and Olaparib (AZD2281) After Standard 1st Line Treatment (Carboplatin/Cisplatin, Etoposide, Durvalumab) in HRD Positive Extensive Disease (ED) Small-cell Lung Cancer (SCLC)",
+      "nctId": "NCT06419179",
+      "officialTitle": "A Multicenter Phase II Trial of Maintenance Durvalumab (MEDI4736) and Olaparib (AZD2281) After Standard 1st Line Treatment (Carboplatin/Cisplatin, Etoposide, Durvalumab) in Homologous Recombination Deficiency (HRD) Positive Extensive Disease (ED) Small-cell Lung Cancer (SCLC)",
+      "orgStudyIdInfo": {
+        "id": "Uni-Koeln-5159"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "University of Cologne"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2024-512373-27-00",
+          "type": "CTIS"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "PFS according to investigator-assessed RECIST 1.1 from start of maintenance therapy",
+          "measure": "Progression-free survival (PFS)",
+          "timeFrame": "Approximately two years (from First patient in (FSI) to Last patient last visit (LSLV))"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Grading is based on CTCAE Version 5",
+          "measure": "Incidence, severity and grading of adverse events (AE) and seriouse adverse events (SAE).",
+          "timeFrame": "Approximately two years (from FSI to LSLV)"
+        },
+        {
+          "description": "Grading is based on RECIST 1.1",
+          "measure": "ORR of maintenance.",
+          "timeFrame": "Approximately two years (from FSI to LSLV)"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "isUsExport": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "AstraZeneca"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "University of Cologne"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "University of Cologne",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-09",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-23",
+      "overallStatus": "ENROLLING_BY_INVITATION",
+      "primaryCompletionDateStruct": {
+        "date": "2027-06",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2024-10-09",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-11",
+      "studyFirstPostDateStruct": {
+        "date": "2024-05-17",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-05-03",
+      "studyFirstSubmitQcDate": "2024-05-16"
+    }
+  }
+}

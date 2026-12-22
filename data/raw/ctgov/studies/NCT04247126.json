@@ -1,0 +1,665 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D004067",
+          "term": "Digestive System Neoplasms"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D004066",
+          "term": "Digestive System Diseases"
+        },
+        {
+          "id": "D010182",
+          "term": "Pancreatic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D010190",
+          "term": "Pancreatic Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D004958",
+          "term": "Estradiol"
+        },
+        {
+          "id": "D004963",
+          "term": "Estrenes"
+        },
+        {
+          "id": "D004962",
+          "term": "Estranes"
+        },
+        {
+          "id": "D013256",
+          "term": "Steroids"
+        },
+        {
+          "id": "D000072473",
+          "term": "Fused-Ring Compounds"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D045166",
+          "term": "Estradiol Congeners"
+        },
+        {
+          "id": "D012739",
+          "term": "Gonadal Steroid Hormones"
+        },
+        {
+          "id": "D042341",
+          "term": "Gonadal Hormones"
+        },
+        {
+          "id": "D006728",
+          "term": "Hormones"
+        },
+        {
+          "id": "D006730",
+          "term": "Hormones, Hormone Substitutes, and Hormone Antagonists"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D003841",
+          "term": "Deoxycytidine"
+        },
+        {
+          "id": "D003562",
+          "term": "Cytidine"
+        },
+        {
+          "id": "D011741",
+          "term": "Pyrimidine Nucleosides"
+        },
+        {
+          "id": "D011743",
+          "term": "Pyrimidines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000722587",
+          "term": "SY-5609"
+        },
+        {
+          "id": "D000077267",
+          "term": "Fulvestrant"
+        },
+        {
+          "id": "D000093542",
+          "term": "Gemcitabine"
+        },
+        {
+          "id": "C520255",
+          "term": "130-nm albumin-bound paclitaxel"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Dose escalation phase to explore maximum tolerated dose of SY-5609 given as a single agent.",
+          "interventionNames": [
+            "Drug: SY-5609"
+          ],
+          "label": "Group 1: Single Agent Dose Escalation",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants with hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2) negative advanced or metastatic breast cancer (BC) that has progressed following prior treatment with a cyclin-dependent kinase (CDK)4/6 inhibitor in combination with hormonal therapy will receive SY-5609 in combination with fulvestrant.",
+          "interventionNames": [
+            "Drug: SY-5609",
+            "Drug: Fulvestrant"
+          ],
+          "label": "Group 2: SY-5609 + Fulvestrant",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants with PDAC will receive SY-5609 in combination with gemcitabine in Safety Lead-in to identify a recommended combination dose for the expansion. The expansion part will assess the safety, tolerability, and preliminary clinical activity of SY-5609 in combination with gemcitabine at the recommended combination dose.",
+          "interventionNames": [
+            "Drug: SY-5609",
+            "Drug: Gemcitabine"
+          ],
+          "label": "Group 3: SY-5609 + Gemcitabine",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants with PDAC will receive SY-5609 in combination with gemcitabine plus nab-paclitaxel in Safety Lead-in to identify a recommended combination dose for the expansion. The expansion part will assess the safety, tolerability, and preliminary clinical activity of SY-5609 in combination with gemcitabine plus nab-paclitaxel at the recommended combination dose.",
+          "interventionNames": [
+            "Drug: SY-5609",
+            "Drug: Gemcitabine",
+            "Drug: Nab-paclitaxel"
+          ],
+          "label": "Group 4: SY-5609 + Gemcitabine + Nab-paclitaxel",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Group 1: Single Agent Dose Escalation",
+            "Group 2: SY-5609 + Fulvestrant",
+            "Group 3: SY-5609 + Gemcitabine",
+            "Group 4: SY-5609 + Gemcitabine + Nab-paclitaxel"
+          ],
+          "description": "An oral CDK7 Inhibitor",
+          "name": "SY-5609",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Group 2: SY-5609 + Fulvestrant"
+          ],
+          "description": "Estrogen receptor antagonist",
+          "name": "Fulvestrant",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Group 3: SY-5609 + Gemcitabine",
+            "Group 4: SY-5609 + Gemcitabine + Nab-paclitaxel"
+          ],
+          "description": "Nucleoside metabolic inhibitor",
+          "name": "Gemcitabine",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Group 4: SY-5609 + Gemcitabine + Nab-paclitaxel"
+          ],
+          "description": "Taxane-type chemotherapy",
+          "name": "Nab-paclitaxel",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced Solid Tumor",
+        "Breast Cancer",
+        "Small-cell Lung Cancer",
+        "Pancreatic Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Gilbert",
+          "country": "United States",
+          "facility": "Banner MD Anderson Cancer Center",
+          "geoPoint": {
+            "lat": 33.35283,
+            "lon": -111.78903
+          },
+          "state": "Arizona",
+          "zip": "85234"
+        },
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "Cedars-Sinai Medical Center",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90048"
+        },
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "University of California Los Angeles",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90095"
+        },
+        {
+          "city": "Orlando",
+          "country": "United States",
+          "facility": "Orlando Health Cancer Institute",
+          "geoPoint": {
+            "lat": 28.53834,
+            "lon": -81.37924
+          },
+          "state": "Florida",
+          "zip": "32806"
+        },
+        {
+          "city": "Atlanta",
+          "country": "United States",
+          "facility": "Emory University",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          },
+          "state": "Georgia",
+          "zip": "30322"
+        },
+        {
+          "city": "Iowa City",
+          "country": "United States",
+          "facility": "The University of Iowa",
+          "geoPoint": {
+            "lat": 41.66113,
+            "lon": -91.53017
+          },
+          "state": "Iowa",
+          "zip": "52242"
+        },
+        {
+          "city": "Baltimore",
+          "country": "United States",
+          "facility": "Johns Hopkins University",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          },
+          "state": "Maryland",
+          "zip": "21205"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Massachusetts General Hospital",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02114"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Dana Farber Cancer Institute",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02215"
+        },
+        {
+          "city": "Ann Arbor",
+          "country": "United States",
+          "facility": "University of Michigan",
+          "geoPoint": {
+            "lat": 42.27756,
+            "lon": -83.74088
+          },
+          "state": "Michigan",
+          "zip": "48109"
+        },
+        {
+          "city": "Grand Rapids",
+          "country": "United States",
+          "facility": "START Midwest, LLC",
+          "geoPoint": {
+            "lat": 42.96336,
+            "lon": -85.66809
+          },
+          "state": "Michigan",
+          "zip": "49546"
+        },
+        {
+          "city": "Durham",
+          "country": "United States",
+          "facility": "Duke University",
+          "geoPoint": {
+            "lat": 35.99403,
+            "lon": -78.89862
+          },
+          "state": "North Carolina",
+          "zip": "27705"
+        },
+        {
+          "city": "Oklahoma City",
+          "country": "United States",
+          "facility": "Stephenson Cancer Center",
+          "geoPoint": {
+            "lat": 35.46756,
+            "lon": -97.51643
+          },
+          "state": "Oklahoma",
+          "zip": "73104"
+        },
+        {
+          "city": "Philadelphia",
+          "country": "United States",
+          "facility": "Sidney Kimmel Cancer Center",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          },
+          "state": "Pennsylvania",
+          "zip": "19107"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Sarah Cannon Research Institute - Tennessee Oncology",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37203"
+        },
+        {
+          "city": "San Antonio",
+          "country": "United States",
+          "facility": "South Texas Accelerated Research Theraputics (START), LLC",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          },
+          "state": "Texas",
+          "zip": "78229"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The study consists of 2 parts. Part 1 is dose escalation and will first administer SY-5609 alone to participants with select advanced solid tumors and then in combination with fulvestrant to participants with HR positive, HER2-negative breast cancer. Part 2 is a dose expansion and will first administer SY-5609 in combination with gemcitabine and then SY-5609 in combination with gemcitabine and nab-paclitaxel in participants with pancreatic ductal adenocarcinoma (PDAC) ."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 105,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age ≥ 18 years\n2. Advanced Solid Tumors for which standard curative or palliative measures do not exist or are no longer effective (Group 1 only).\n3. Postmenopausal women with HR-positive, HER2-negative advanced or metastatic breast cancer. Participants must have failed prior treatment with a cyclin-dependent kinase (CDK) 4/6 inhibitor in combination with hormonal therapy in a previous line of therapy (Group 2 only).\n4. Participants with histologically or cytologically confirmed PDAC with measurable metastatic lesion(s) (Groups 3 and 4 only).\n5. Participants must have at least 1 measurable lesion by Response Evaluation Criteria in Solid Tumors (RECIST) v1.1.\n6. All toxicities (except alopecia) from prior cancer treatments must have resolved to ≤ Grade 1 before enrollment.\n7. For women of childbearing potential (WCBP): negative serum β human chorionic gonadotropin pregnancy test within 1 week before the first dose of SY 5609\n8. Adequate organ and marrow function\n9. Participants must be willing and able to comply with all aspects of the protocol\n10. Participants must provide written informed consent before any study-specific screening procedures.\n11. Albumin ≥ 3.0 grams/deciliters (g/dL) (Groups 3 and 4 only).\n\nExclusion Criteria:\n\n1. Chemotherapy or limited field radiotherapy within 2 weeks, wide field radiotherapy within 4 weeks, or nitrosoureas or mitomycin C within 6 weeks before entering the study\n2. Major surgery within 2 weeks before starting the study treatment, or not recovered to baseline status from the effects of surgery received \\> 2 weeks prior\n3. Received any other investigational agents within 4 weeks before enrollment, or \\< 5 half-lives since completion of previous investigational therapy, whichever is shorter\n4. Received previous noncytotoxic, US Food and Drug Administration-approved anticancer agent within previous 2 weeks, or \\< 5 half-lives since completion of previous therapy, whichever is shorter\n5. Known brain metastases or carcinomatous meningitis\n6. Immunocompromised participants with increased risk of opportunistic infections\n7. Participants with known active or chronic hepatitis B or active hepatitis C infection. Participants with a history of hepatitis C virus (HCV) infection who have completed curative therapy for HCV at least 12 weeks before Screening and have a documented undetectable viral load at Screening are eligible for enrollment.\n8. Baseline QT interval corrected (QTc) with Fridericia's method \\> 480 milliseconds\n\n   • NOTE: criterion does not apply to participants with a right or left bundle branch block (QTc interval)\n9. Female participants who are pregnant or breastfeeding\n10. History of clinically significant cardiac disease or clinically relevant uncontrolled cardiac risk factors\n11. Uncontrolled intercurrent illness.\n12. Poorly controlled ascites requiring paracentesis within 1 month prior to entering the study. (Groups 3 and 4 only)",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study of SY 5609, a Selective CDK7 Inhibitor, in Advanced Solid Tumors",
+      "nctId": "NCT04247126",
+      "officialTitle": "A Phase 1 Study of SY 5609, an Oral, Selective CDK7 Inhibitor, in Adult Patients With Select Advanced Solid Tumors",
+      "orgStudyIdInfo": {
+        "id": "SY-5609-101"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Syros Pharmaceuticals"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Groups 1 and 2: Dose-Limiting Toxicity of SY-5609",
+          "timeFrame": "Up to 28 days after first administration"
+        },
+        {
+          "measure": "Groups 1 and 2: Number of Participants With Treatment Emergent Adverse Events",
+          "timeFrame": "From Baseline up to 30 days after last dose of study drug (up to 1 year)"
+        },
+        {
+          "measure": "Groups 3 and 4 (Safety Lead-ins): Number of Participants With Dose-Limiting Toxicity",
+          "timeFrame": "Up to 28 days after first administration"
+        },
+        {
+          "measure": "Groups 3 and 4 (Safety Lead-ins): Number of Participants With TEAEs",
+          "timeFrame": "From Baseline up to 30 days after last dose of study drug (up to 1 year)"
+        },
+        {
+          "measure": "Groups 3 and 4 (Expansions): Progression Free Survival",
+          "timeFrame": "Up to 1 year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Groups 1 and 2: Area Under The Concentration Versus Time Curve of SY-6509",
+          "timeFrame": "Predose, 0.5, 1, 2, 4, 6, 8 hours postdose on Day 1 and 4 or 15 of Cycle 1; 24 hours predose on Day 2 and 5 of Cycle 1; 24 hours predose on Day 1 of Cycle 2, 3 and 4 (Each Cycle=28 days)"
+        },
+        {
+          "measure": "Groups 1 and 2: Apparent Clearance of SY-5609",
+          "timeFrame": "Predose, 0.5, 1, 2, 4, 6, 8 hours postdose on Day 1 and 4 or 15 of Cycle 1; 24 hours predose on Day 2 and 5 of Cycle 1; 24 hours predose on Day 1 of Cycle 2, 3 and 4 (Each Cycle=28 days)"
+        },
+        {
+          "measure": "Groups 1 and 2: Apparent Volume of Distribution of SY-5609",
+          "timeFrame": "Predose, 0.5, 1, 2, 4, 6, 8 hours postdose on Day 1 and 4 or 15 of Cycle 1; 24 hours predose on Day 2 and 5 of Cycle 1; 24 hours predose on Day 1 of Cycle 2, 3 and 4 (Each Cycle=28 days)"
+        },
+        {
+          "measure": "Groups 1 and 2: Elimination Half-Life of SY-5609",
+          "timeFrame": "Predose, 0.5, 1, 2, 4, 6, 8 hours postdose on Day 1 and 4 or 15 of Cycle 1; 24 hours predose on Day 2 and 5 of Cycle 1; 24 hours predose on Day 1 of Cycle 2, 3 and 4 (Each Cycle=28 days)"
+        },
+        {
+          "measure": "Groups 1 and 2: Maximum Plasma Concentration (Cmax) of SY-5609",
+          "timeFrame": "Predose, 0.5, 1, 2, 4, 6, 8 hours postdose on Day 1 and 4 or 15 of Cycle 1; 24 hours predose on Day 2 and 5 of Cycle 1; 24 hours predose on Day 1 of Cycle 2, 3 and 4 (Each Cycle=28 days)"
+        },
+        {
+          "measure": "Groups 1 and 2: Time of Maximum Plasma Concentration (Tmax) of SY-5609",
+          "timeFrame": "Predose, 0.5, 1, 2, 4, 6, 8 hours postdose on Day 1 and 4 or 15 of Cycle 1; 24 hours predose on Day 2 and 5 of Cycle 1; 24 hours predose on Day 1 of Cycle 2, 3 and 4 (Each Cycle=28 days)"
+        },
+        {
+          "measure": "Groups 1 and 2: Minimum or Trough Plasma Concentration (Cmin) of SY-5609",
+          "timeFrame": "Predose, 0.5, 1, 2, 4, 6, 8 hours postdose on Day 1 and 4 or 15 of Cycle 1; 24 hours predose on Day 2 and 5 of Cycle 1; 24 hours predose on Day 1 of Cycle 2, 3 and 4 (Each Cycle=28 days)"
+        },
+        {
+          "measure": "Groups 1 and 2: Time of Minimum or Trough Plasma Concentration (Tmin) of SY-5609",
+          "timeFrame": "Predose, 0.5, 1, 2, 4, 6, 8 hours postdose on Day 1 and 4 or 15 of Cycle 1; 24 hours predose on Day 2 and 5 of Cycle 1; 24 hours predose on Day 1 of Cycle 2, 3 and 4 (Each Cycle=28 days)"
+        },
+        {
+          "measure": "Groups 3 and 4 (Safety Lead-ins): Progression Free Survival",
+          "timeFrame": "Up to 1 year"
+        },
+        {
+          "description": "ORR is defined as the proportion of participants who achieve complete response (CR) and partial remission (PR) (as determined by the investigator).",
+          "measure": "Groups 3 and 4 (Safety Lead-ins): Objective Response Rate (ORR)",
+          "timeFrame": "Up to 1 year"
+        },
+        {
+          "description": "CR rate is defined as proportion of participants who achieve CR (as determined by the investigator).",
+          "measure": "Groups 3 and 4 (Safety Lead-ins): Complete Response/Remission (CR) Rate",
+          "timeFrame": "Up to 1 year"
+        },
+        {
+          "measure": "Groups 3 and 4 (Safety Lead-ins): Disease Control Rate",
+          "timeFrame": "Up to 1 year"
+        },
+        {
+          "description": "Time to response is defined as the duration from the date of randomization to the date of the first documented evidence of response as determined by the investigator.",
+          "measure": "Groups 3 and 4 (Safety Lead-ins): Time to Response",
+          "timeFrame": "Up to 1 year"
+        },
+        {
+          "description": "Duration of response is defined as duration from the date of first documented evidence of response to the date of relapse of disease (as determined by the investigator), or death due to any cause, whichever occurs first.",
+          "measure": "Groups 3 and 4 (Safety Lead-ins): Duration of Response",
+          "timeFrame": "Up to 1 year"
+        },
+        {
+          "description": "ORR is defined as the proportion of participants who achieve CR and partial remission (PR) (as determined by the investigator).",
+          "measure": "Groups 3 and 4 (Expansions): Objective Response Rate",
+          "timeFrame": "Up to 1 year"
+        },
+        {
+          "description": "CR rate is defined as proportion of participants who achieve CR (as determined by the investigator).",
+          "measure": "Groups 3 and 4 (Expansions): Complete Response Rate",
+          "timeFrame": "Up to 1 year"
+        },
+        {
+          "measure": "Groups 3 and 4 (Expansions): Disease Control Rate",
+          "timeFrame": "Up to 1 year"
+        },
+        {
+          "description": "Time to response is defined as the duration from the date of randomization to the date of the first documented evidence of response as determined by the investigator.",
+          "measure": "Groups 3 and 4 (Expansions): Time to Response",
+          "timeFrame": "Up to 1 year"
+        },
+        {
+          "description": "Duration of response is defined as duration from the date of first documented evidence of response to the date of relapse of disease (as determined by the investigator), or death due to any cause, whichever occurs first.",
+          "measure": "Groups 3 and 4 (Expansions): Duration of Response",
+          "timeFrame": "Up to 1 year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Marineau JJ, Hamman KB, Hu S, Alnemy S, Mihalich J, Kabro A, Whitmore KM, Winter DK, Roy S, Ciblat S, Ke N, Savinainen A, Wilsily A, Malojcic G, Zahler R, Schmidt D, Bradley MJ, Waters NJ, Chuaqui C. Discovery of SY-5609: A Selective, Noncovalent Inhibitor of CDK7. J Med Chem. 2022 Jan 27;65(2):1458-1480. doi: 10.1021/acs.jmedchem.1c01171. Epub 2021 Nov 2.",
+          "pmid": "34726887",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Sava GP, Fan H, Coombes RC, Buluwela L, Ali S. CDK7 inhibitors as anticancer drugs. Cancer Metastasis Rev. 2020 Sep;39(3):805-823. doi: 10.1007/s10555-020-09885-8.",
+          "pmid": "32385714",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Syros Pharmaceuticals"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2023-03-30",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2023-10-27",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-10-26",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2023-01-31",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2020-01-23",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2023-10",
+      "studyFirstPostDateStruct": {
+        "date": "2020-01-29",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-01-22",
+      "studyFirstSubmitQcDate": "2020-01-27"
+    }
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D019966",
+          "term": "Substance-Related Disorders"
+        },
+        {
+          "id": "D064419",
+          "term": "Chemically-Induced Disorders"
+        },
+        {
+          "id": "D001523",
+          "term": "Mental Disorders"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D014029",
+          "term": "Tobacco Use Disorder"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients receive oral defined green tea catechin extract twice daily for 6 months.",
+          "interventionNames": [
+            "Drug: defined green tea catechin extract"
+          ],
+          "label": "Arm I",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients receive oral placebo twice daily for 6 months.",
+          "interventionNames": [
+            "Other: placebo"
+          ],
+          "label": "Arm II",
+          "type": "PLACEBO_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm I"
+          ],
+          "description": "Given orally",
+          "name": "defined green tea catechin extract",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm II"
+          ],
+          "description": "Given orally",
+          "name": "placebo",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer",
+        "Tobacco Use Disorder"
+      ],
+      "keywords": [
+        "non-small cell lung cancer",
+        "small cell lung cancer",
+        "tobacco use disorder"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Vancouver",
+          "country": "Canada",
+          "facility": "British Columbia Cancer Agency - Vancouver Cancer Centre",
+          "geoPoint": {
+            "lat": 49.24966,
+            "lon": -123.11934
+          },
+          "state": "British Columbia",
+          "zip": "V5Z 4E6"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "RATIONALE: Chemoprevention is the use of certain drugs to keep cancer from forming. Green tea extract may keep cancer from forming.\n\nPURPOSE: This randomized phase II trial is studying green tea extract in preventing cancer in former and current heavy smokers with abnormal sputum.",
+      "detailedDescription": "OBJECTIVES:\n\n* Evaluate the efficacy and safety of defined green tea catechin extract (polyphenon E) in former smokers with abnormal sputum score using stringent, newly developed response criteria of combined nuclear morphometry and malignancy-associated changes as the primary surrogate endpoint.\n* Evaluate if polyphenon E can modulate other surrogate endpoint biomarkers of aberrant methylation, cell cycle regulation, apoptosis, oncogene/tumor suppressor gene expression, as well as phase I and II enzyme regulation.\n* Establish a library of in-vivo confocal micro-endoscopy and optical coherent tomography images of the bronchial epithelium with corresponding histopathology, nuclear morphometry, and other biomarker information to assess the potential of confocal micro-endoscopy as a non-biopsy method to assess the effect of chemoprevention agents.\n\nOUTLINE: This is an open label, part 1 study followed by a randomized, double-blind, part 2 study.\n\n* Part 1 (completed March 22, 2006): Patients receive oral defined green tea catechin extract twice daily in months 1 and 2 and inhaled budesonide twice daily in month 2.\n\nPatients undergo autofluorescence bronchoscopy with biopsies, oral and bronchial brushing, and bronchoalveolar lavage at the end of months 1 and 2.\n\n* Part 2: Patients are stratified by gender and randomized to 1 of 2 treatment arms.\n\n  * Arm I: Patients receive oral defined green tea catechin extract twice daily for 6 months.\n  * Arm II: Patients receive oral placebo twice daily for 6 months. Patients who have progressive or stable disease at 6 months may receive open-label defined green tea catechin extract.\n\nPatients undergo autofluorescence bronchoscopy with biopsies, oral and bronchial brushing, and bronchoalveolar lavage at the end of months 6 and 12.\n\nBlood samples are collected periodically for biomarker studies. After completion of study therapy, patients are followed periodically for 6 months."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "PREVENTION"
+      },
+      "enrollmentInfo": {
+        "count": 53,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "DISEASE CHARACTERISTICS:\n\n* Current smokers who have smoked at least 30 pack-years (e.g., 1 pack per day for 30 years or more) (part 1; completed March 22, 2006)\n* Former smokers who have smoked at least 30 pack-years (part 2)\n\n  * A former smoker is defined as one who has stopped smoking for one or more years\n* Abnormal sputum score ≥ 0.25 by computer-assisted image analysis\n* Exhaled carbon monoxide level \\< 5 ppm (part 2 )\n* Willing to take defined green tea catechin extract/placebo twice a day regularly\n* No evidence of overt lung cancer\n\n  * No carcinoma in situ or invasive cancer on bronchoscopy or abnormal spiral chest CT suspicious of lung cancer\n\nPATIENT CHARACTERISTICS:\n\nInclusion criteria:\n\n* ECOG performance status 0-1\n* Not pregnant or nursing\n* Negative pregnancy test\n* Fertile patients must use effective contraception\n* Creatinine normal\n* Bilirubin normal\n* AST and ALT normal\n* Alkaline phosphatase normal\n\nExclusion criteria:\n\n* Chronic active hepatitis/liver cirrhosis\n* Severe heart disease (e.g., unstable angina, chronic congestive heart failure, use of antiarrhythmic agents)\n* Ongoing gastric ulcer\n* Acute bronchitis or pneumonia within one month\n* Known reaction to lidocaine, albuterol sulfate, midazolam hydrochloride, and/or alfentanil hydrochloride\n* Known allergy to green tea and/or corn starch, gelatin, or other nonmedicinal ingredients\n* Any medical condition, such as acute or chronic respiratory failure or bleeding disorder that, in the opinion of the investigator, could jeopardize the patient's safety during participation in the study\n* Unwilling to have a bronchoscopy\n* Unwilling to have a spiral chest CT\n\nPRIOR CONCURRENT THERAPY:\n\n* No more than 5 cups of tea a week\n* No concurrent anticoagulant treatment such as warfarin or heparin\n* No use of other natural health products containing green tea compounds",
+      "healthyVolunteers": false,
+      "maximumAge": "74 Years",
+      "minimumAge": "45 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Green Tea Extract in Preventing Cancer in Former and Current Heavy Smokers With Abnormal Sputum",
+      "nctId": "NCT00573885",
+      "officialTitle": "Phase II Trial of Polyphenon E in Former Smokers With Abnormal Sputa",
+      "orgStudyIdInfo": {
+        "id": "CDR0000578191"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "British Columbia Cancer Agency"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "P01CA096964",
+          "link": "https://reporter.nih.gov/quickSearch/P01CA096964",
+          "type": "NIH"
+        },
+        {
+          "id": "BCCA-H03-61083"
+        },
+        {
+          "id": "BCCA-R03-1083"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Changes in oncogene/tumor suppression gene expression (part 1; completed March 22, 2006)",
+          "timeFrame": "36 months"
+        },
+        {
+          "measure": "Phase I and II enzyme regulation by Affymetrix chip analysis in bronchial brush cells (part 1)",
+          "timeFrame": "60 months"
+        },
+        {
+          "measure": "C-reactive protein level in plasma before treatment and 1 and 2 months after treatment (part 1)",
+          "timeFrame": "60 months"
+        },
+        {
+          "measure": "Quantitative sputum score by image analysis before and 6 months after treatment (part 2)",
+          "timeFrame": "36 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Change in pathology grade of bronchial biopsies (part 2)",
+          "timeFrame": "36 months"
+        },
+        {
+          "measure": "Morphometric index of bronchial biopsies and bronchoalveolar lavage cells (BAL) (part 2)",
+          "timeFrame": "36 months"
+        },
+        {
+          "measure": "Methylation markers in sputa and BAL cells (part 2)",
+          "timeFrame": "60 months"
+        },
+        {
+          "measure": "Ki-67 expression (part 2)",
+          "timeFrame": "60 months"
+        },
+        {
+          "measure": "Cleaved caspase 3, p53, and VEGF assays in bronchial biopsies (part 2)",
+          "timeFrame": "60 months"
+        },
+        {
+          "measure": "Oncogene and tumor suppression gene expression (part 2)",
+          "timeFrame": "60 months"
+        },
+        {
+          "measure": "Phase I and II enzyme regulation by Affymetrix chip analysis of RNA from bronchial brush cells (part 2)",
+          "timeFrame": "60 months"
+        },
+        {
+          "measure": "C-reactive protein levels in plasma before treatment, and 6 months after treatment (part 2)",
+          "timeFrame": "36 months"
+        },
+        {
+          "measure": "Resolution or progression of non-calcified lung nodules on spiral CT (part 2)",
+          "timeFrame": "60 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "NIH",
+          "name": "National Cancer Institute (NCI)"
+        },
+        {
+          "class": "OTHER",
+          "name": "University of Cincinnati"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "British Columbia Cancer Agency"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2008-12",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2012-03-09",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2012-03-07",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2008-11",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2008-01"
+      },
+      "statusVerifiedDate": "2012-03",
+      "studyFirstPostDateStruct": {
+        "date": "2007-12-14",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2007-12-13",
+      "studyFirstSubmitQcDate": "2007-12-13"
+    }
+  }
+}

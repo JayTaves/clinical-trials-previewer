@@ -1,0 +1,259 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C553458",
+          "term": "apatinib"
+        },
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients receive IV topotecan 1.5 mg/m2/d on days 1 through 5, apatinib 250mg/d, every 21 days, until disease progression.",
+          "interventionNames": [
+            "Drug: Apatinib",
+            "Drug: Topotecan"
+          ],
+          "label": "Apatinib and topotecan",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients receive IV topotecan 1.5 mg/m2/d on days 1 through 5 every 21 days, until disease progression.",
+          "interventionNames": [
+            "Drug: Topotecan"
+          ],
+          "label": "Topotecan",
+          "type": "PLACEBO_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Apatinib and topotecan"
+          ],
+          "name": "Apatinib",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Apatinib and topotecan",
+            "Topotecan"
+          ],
+          "name": "Topotecan",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {},
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to determine whether topotecan plus apatinib are superior to topotecan alone as second-line therapy in small-cell lung cancer.",
+      "detailedDescription": "Small-cell lung cancer (SCLC) is an aggressive tumor and most patients experienced relapse or progression after standard chemotherapy. Topotecan is active as second-line therapy for SCLC patients. However, even in sensitive patients, only 20% response rate and a median time to progression of 12 weeks are observed. New therapeutic options in SCLC are needed. Apatinib is a small-molecule tyrosine kinase inhibitor that inhibits vascular endothelial growth factor receptor 2. It has been approved in patients with advanced gastric cancer refractory to two or more lines of prior chemotherapy. The efficacy of apatinib in SCLC is unknown. The purpose of this study is to determine whether topotecan plus apatinib are superior to topotecan alone as second-line therapy in small-cell lung cancer."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 60,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* limited or extensive-stage SCLC who had failed to first-line therapy\n* ≥18 years old\n* Eastern Cooperative Oncology Group performance status ≤2\n* at least one measurable lesion as defined by RECIST (version 1.1)\n* at least one measurable lung tumor lesion\n* WBC count ≥3,500/μL, neutrophils ≥1,500μL, platelets ≥100,000μL, hemoglobin ≥ 9.0 g/dL\n* AST, and ALT ≤2 × the upper limit of normal or ≤5 × the upper limit of normal with liver metastases.\n\nExclusion Criteria:\n\n* symptomatic CNS metastases\n* concomitant or previous malignancies within the last 5 years\n* severe comorbidities; prior topotecan therapy\n* hypersensitivity or other contraindication to the study drugs.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Topotecan Plus Apatinib Versus Topotecan Alone as Second-line Therapy in Small-cell Lung Cancer",
+      "nctId": "NCT02980809",
+      "officialTitle": "Topotecan Plus Apatinib Versus Topotecan Alone as Second-line Therapy in Small-cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "gsk-001"
+      },
+      "organization": {
+        "class": "OTHER_GOV",
+        "fullName": "First Hospitals affiliated to the China PLA General Hospital"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Progression-free survival",
+          "timeFrame": "1 year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Response rate",
+          "timeFrame": "1 year"
+        },
+        {
+          "description": "Toxicity is assessed by common terminology criteria for adverse events(CTCAE) V4.0",
+          "measure": "Toxicity assessed by common terminology criteria for adverse events(CTCAE) V4.0",
+          "timeFrame": "1 year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "O'Brien ME, Ciuleanu TE, Tsekov H, Shparyk Y, Cucevia B, Juhasz G, Thatcher N, Ross GA, Dane GC, Crofts T. Phase III trial comparing supportive care alone with supportive care with oral topotecan in patients with relapsed small-cell lung cancer. J Clin Oncol. 2006 Dec 1;24(34):5441-7. doi: 10.1200/JCO.2006.06.5821.",
+          "pmid": "17135646",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Eckardt JR, von Pawel J, Pujol JL, Papai Z, Quoix E, Ardizzoni A, Poulin R, Preston AJ, Dane G, Ross G. Phase III study of oral compared with intravenous topotecan as second-line therapy in small-cell lung cancer. J Clin Oncol. 2007 May 20;25(15):2086-92. doi: 10.1200/JCO.2006.08.3998.",
+          "pmid": "17513814",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Li J, Qin S, Xu J, Xiong J, Wu C, Bai Y, Liu W, Tong J, Liu Y, Xu R, Wang Z, Wang Q, Ouyang X, Yang Y, Ba Y, Liang J, Lin X, Luo D, Zheng R, Wang X, Sun G, Wang L, Zheng L, Guo H, Wu J, Xu N, Yang J, Zhang H, Cheng Y, Wang N, Chen L, Fan Z, Sun P, Yu H. Randomized, Double-Blind, Placebo-Controlled Phase III Trial of Apatinib in Patients With Chemotherapy-Refractory Advanced or Metastatic Adenocarcinoma of the Stomach or Gastroesophageal Junction. J Clin Oncol. 2016 May 1;34(13):1448-54. doi: 10.1200/JCO.2015.63.5995. Epub 2016 Feb 16.",
+          "pmid": "26884585",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Fruh M, De Ruysscher D, Popat S, Crino L, Peters S, Felip E; ESMO Guidelines Working Group. Small-cell lung cancer (SCLC): ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up. Ann Oncol. 2013 Oct;24 Suppl 6:vi99-105. doi: 10.1093/annonc/mdt178. Epub 2013 Jun 27. No abstract available.",
+          "pmid": "23813929",
+          "type": "BACKGROUND"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER_GOV",
+        "name": "First Hospitals affiliated to the China PLA General Hospital"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "First Hospitals affiliated to the China PLA General Hospital",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2020-03",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "NOT_YET_RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2016-12-02",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-12-01",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2019-03",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2017-03"
+      },
+      "statusVerifiedDate": "2016-11",
+      "studyFirstPostDateStruct": {
+        "date": "2016-12-02",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2016-11-24",
+      "studyFirstSubmitQcDate": "2016-12-01"
+    }
+  }
+}

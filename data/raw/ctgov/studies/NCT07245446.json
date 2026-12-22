@@ -1,0 +1,390 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Drug: Ivonescimab",
+            "Drug: AK117",
+            "Drug: Etoposide",
+            "Drug: Carboplatin (AUC 5)"
+          ],
+          "label": "Ivonescimab + AK117 + Chemotherapy",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: Ivonescimab",
+            "Drug: Cadonilimab",
+            "Drug: Etoposide",
+            "Drug: Carboplatin (AUC 5)"
+          ],
+          "label": "Ivonescimab + Cadonilimab + Chemotherapy",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: Ivonescimab",
+            "Drug: Etoposide",
+            "Drug: Carboplatin (AUC 5)"
+          ],
+          "label": "Ivonescimab + Chemotherapy",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Ivonescimab + AK117 + Chemotherapy",
+            "Ivonescimab + Cadonilimab + Chemotherapy",
+            "Ivonescimab + Chemotherapy"
+          ],
+          "description": "Administered intravenously at a specified dose and frequency.",
+          "name": "Ivonescimab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Ivonescimab + Cadonilimab + Chemotherapy"
+          ],
+          "description": "Administered intravenously at a specified dose and frequency.",
+          "name": "Cadonilimab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Ivonescimab + AK117 + Chemotherapy"
+          ],
+          "description": "Administered intravenously at a specified dose and frequency.",
+          "name": "AK117",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Ivonescimab + AK117 + Chemotherapy",
+            "Ivonescimab + Cadonilimab + Chemotherapy",
+            "Ivonescimab + Chemotherapy"
+          ],
+          "description": "Administered intravenously at 100 mg/m² on Days 1-3 of each 3-week cycle for 4 cycles.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Ivonescimab + AK117 + Chemotherapy",
+            "Ivonescimab + Cadonilimab + Chemotherapy",
+            "Ivonescimab + Chemotherapy"
+          ],
+          "description": "Administered intravenously at AUC 5 on Day 1 of each 3-week cycle for 4 cycles.",
+          "name": "Carboplatin (AUC 5)",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small Cell Lung Cancer (ES-SCLC)"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "Cancer Hospital Chinese Academy of Medical Sciences",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "state": "Beijing Municipality",
+          "status": "NOT_YET_RECRUITING",
+          "zip": "100020"
+        },
+        {
+          "city": "Xi'an",
+          "country": "China",
+          "facility": "The First Affiliated Hospital of Xi'an Jiaotong University",
+          "geoPoint": {
+            "lat": 34.25833,
+            "lon": 108.92861
+          },
+          "state": "Shaanxi",
+          "status": "RECRUITING",
+          "zip": "710000"
+        },
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai Pulmonary Hospital Affiliated to Tongji University",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "state": "Shanghai Municipality",
+          "status": "RECRUITING",
+          "zip": "200433"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The goal of this clinical trial is to learn if different combinations of a drug called Ivonescimab, along with chemotherapy and other investigational drugs, are safe and effective for the initial treatment of adults with extensive-stage small cell lung cancer (ES-SCLC).\n\nThe main questions the study aims to answer are:\n\n* What side effects do participants experience from these combination treatments?\n* How well do the treatments work to shrink tumors?\n\nResearchers will compare three groups to see which combination works best. All participants will receive Ivonescimab and chemotherapy (etoposide and carboplatin). The differences are:\n\n* Group 1 will also receive an additional drug called AK117.\n* Group 2 will also receive a different additional drug called Cadonilimab.\n* Group 3 will receive Ivonescimab and chemotherapy only.\n\nParticipants will:\n\n* Be assigned by chance to one of the three groups.\n* Undergo an initial treatment phase (about 3 months), receiving chemotherapy plus the specific study drugs for their group.\n* If the treatment is effective and side effects are manageable, continue with a maintenance phase using only the study drugs (without chemotherapy) for up to 2 years.\n* Attend regular clinic visits for check-ups, blood tests, and imaging scans (like CT scans) to see how they are responding to the treatment."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 180,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically confirmed extensive-stage small cell lung cancer (ES-SCLC).\n* No prior systemic therapy for ES-SCLC.\n* At least one measurable lesion as defined by RECIST v1.1.\n* Age 18 to 75 years.\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.\n* Adequate organ function.\n\nExclusion Criteria:\n\n* Active or untreated central nervous system (CNS) metastases (Treated, stable brain metastases are allowed).\n* History of severe hypersensitivity to monoclonal antibodies.\n* Active autoimmune disease requiring systemic treatment within the past 2 years.\n* Significant cardiovascular disease.\n* Active hepatitis B or C, or HIV infection.\n* Interstitial lung disease or non-infectious pneumonitis.\n* Significant bleeding tendency or risk, including tumor invasion of major blood vessels.\n* Pregnancy or lactation.\n* Other active malignancies within 5 years prior to enrollment.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study of Ivonescimab in First-Line ES-SCLC",
+      "nctId": "NCT07245446",
+      "officialTitle": "A Phase II Clinical Study of Ivonescimab Combination Therapy as First-Line Treatment for Extensive-Stage Small Cell Lung Cancer (ES-SCLC)",
+      "orgStudyIdInfo": {
+        "id": "AK112-214"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Akeso"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "The proportion of participants achieving a Best Overall Response (BOR) of Complete Response (CR) or Partial Response (PR), as assessed by the investigator per Response Evaluation Criteria in Solid Tumors (RECIST) v1.1.",
+          "measure": "Objective Response Rate (ORR)",
+          "timeFrame": "Up to approximately 2 years."
+        },
+        {
+          "description": "The number and percentage of participants experiencing any Adverse Event (AE). An AE is defined as any untoward medical occurrence in a participant administered a study drug, which may not have a causal relationship with the treatment. Severity will be graded per National Cancer Institute Common Terminology Criteria for Adverse Events (NCI CTCAE) v5.0.",
+          "measure": "Incidence of Adverse Events (AEs)",
+          "timeFrame": "From first dose up to 90 days after last dose."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The proportion of participants achieving a BOR of CR, PR, or Stable Disease (SD), as assessed by the investigator per RECIST v1.1.",
+          "measure": "Disease Control Rate (DCR)",
+          "timeFrame": "Up to approximately 2 years."
+        },
+        {
+          "description": "For responders (participants achieving CR or PR), DoR is defined as the time from the first documented evidence of CR or PR until the first documented disease progression or death from any cause, whichever occurs first, per RECIST v1.1.",
+          "measure": "Duration of Response (DoR)",
+          "timeFrame": "Up to approximately 2 years."
+        },
+        {
+          "description": "For responders (participants achieving CR or PR), TTR is defined as the time from the start of study treatment to the first documented objective response (CR or PR), per RECIST v1.1.",
+          "measure": "Time to Response (TTR)",
+          "timeFrame": "Up to approximately 2 years."
+        },
+        {
+          "description": "PFS is defined as the time from the start of study treatment to the first documented disease progression per RECIST v1.1 or death from any cause, whichever occurs first.",
+          "measure": "Progression-Free Survival (PFS)",
+          "timeFrame": "Up to approximately 2 years."
+        },
+        {
+          "description": "OS is defined as the time from the start of study treatment to death from any cause.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "Up to approximately 5 years."
+        },
+        {
+          "description": "Serum concentrations of Ivonescimab, Cadonilimab, and AK117 will be measured to characterize the pharmacokinetic (PK) profiles.",
+          "measure": "Serum concentrations of Ivonescimab, Cadonilimab, and AK117",
+          "timeFrame": "Up to approximately 2 years."
+        },
+        {
+          "description": "The immunogenicity will be assessed by the incidence of participants who develop detectable anti-drug antibodies (ADA) against Ivonescimab, Cadonilimab, and/or AK117.",
+          "measure": "Incidence of Anti-drug Antibodies (ADA)",
+          "timeFrame": "Up to approximately 2 years."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Akeso"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2028-06",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-11-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-11-17",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-12",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2025-10-29",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2025-11",
+      "studyFirstPostDateStruct": {
+        "date": "2025-11-24",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-09-29",
+      "studyFirstSubmitQcDate": "2025-11-17"
+    }
+  }
+}

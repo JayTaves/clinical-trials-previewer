@@ -1,0 +1,403 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D006495",
+          "term": "Heparin, Low-Molecular-Weight"
+        },
+        {
+          "id": "D006493",
+          "term": "Heparin"
+        },
+        {
+          "id": "D006025",
+          "term": "Glycosaminoglycans"
+        },
+        {
+          "id": "D011134",
+          "term": "Polysaccharides"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "C000711671",
+          "term": "enoxaparin sodium"
+        },
+        {
+          "id": "D017984",
+          "term": "Enoxaparin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Cisplatin and Etoposide",
+          "interventionNames": [
+            "Drug: Etoposide",
+            "Drug: Cisplatin"
+          ],
+          "label": "Group A",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Cisplatin and etoposide, plus low-dose enoxaparin sodium",
+          "interventionNames": [
+            "Drug: Etoposide",
+            "Drug: Cisplatin",
+            "Drug: enoxaparin sodium"
+          ],
+          "label": "Group B",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Cisplatin and etoposide, plus high-dose enoxaparin sodium",
+          "interventionNames": [
+            "Drug: Etoposide",
+            "Drug: Cisplatin",
+            "Drug: enoxaparin sodium"
+          ],
+          "label": "Group C",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Group A",
+            "Group B",
+            "Group C"
+          ],
+          "description": "Etoposide given as an infusion on day 1, day 2 and day 3 of a three-week cycle for a total of 6 cycles",
+          "name": "Etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Group A",
+            "Group B",
+            "Group C"
+          ],
+          "description": "Given as an infusion on day 1 of a three-week cycle for a total of 6 cycles",
+          "name": "Cisplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Group B",
+            "Group C"
+          ],
+          "description": "Given as a subcutaneous injection in the abdomen daily during chemotherapy treatment and then continuing daily for 1 year. Dose will vary.",
+          "name": "enoxaparin sodium",
+          "otherNames": [
+            "Lovenox"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "SCLC",
+        "enoxaparin sodium",
+        "cisplatin",
+        "etoposide"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Massachusetts General Hospital",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02114"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Dana-Farber Cancer Institute",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02115"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Beth Israel Deaconess Medical Center",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02215"
+        },
+        {
+          "city": "Peabody",
+          "country": "United States",
+          "facility": "North Shore Medical Center",
+          "geoPoint": {
+            "lat": 42.52787,
+            "lon": -70.92866
+          },
+          "state": "Massachusetts",
+          "zip": "01970"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this research study is to see if adding enoxaparin sodium to standard treatment with the chemotherapy drugs cisplatin and etoposide will help treat extensive stage SCLC. Two different doses of enoxaparin sodium will be studied in order to determine if one dose is more effective than the other. Enoxaparin sodium (Lovenox) is a drug that is approved by the FDA to help treat or prevent blood clots. Results from previous research studies suggest that adding enoxaparin sodium to standard treatment improved the response to treatment for some study participants with various types of cancer.",
+      "detailedDescription": "* Since no one knows which of the study options are best, participants will be randomized into one of three study treatment groups. Group A will receive cisplatin and etoposide. Group B will receive cisplatin and etoposide plus low-dose enoxaparin sodium. Group C will receive cisplatin and etoposide plus high-dose enoxaparin sodium.\n* Study treatment will be divided into chemotherapy and post-chemotherapy periods. All three groups (Group A, B and C) will receive six 3-week cycles of chemotherapy. Groups B and C will also receive daily enoxaparin sodium during the chemotherapy stage and daily enoxaparin sodium for 1 year after the chemotherapy.\n* Cisplatin and etoposide are given as an infusion in 3-week cycles for up to six cycles. Enoxaparin sodium is given as an injection under the skin into the sides of the abdomen. Participants will be instructed in how to give themselves the injections."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 18 years of age or older\n* Histologically or cytologically documented extensive disease small cell lung cancer. Only small cell histology is eligible. Mixed histology is not eligible. Patients who are considered to have operable disease are not eligible\n* Radiographic measurable disease by RECIST criteria\n* Life expectancy of greater than 4 months and ECOG Performance Status of less than or equal to 2\n* Patients must be an appropriate candidate for the standard combination of cisplatin and etoposide for SCLC. There are no restrictions on radiotherapy\n* No prior chemotherapy for SCLC cancer\n* Participants must meet the hematological, renal and hepatic function requirements outlined in the protocol\n* If brain or bone metastases are present at the time of initial diagnosis, patients must have completed radiation treatment at least 2 weeks before starting the study\n* No active uncontrolled infection\n* No other serious illness or medical condition that in the opinion of the investigator would be expected to interfere with the subject's ability to receive study treatment or comply with study procedures\n\nExclusion Criteria:\n\n* New (defined as 6 months or less) or symptomatic thrombosis at the time of enrollment\n* Indication for anticoagulant treatment such as mechanical heart valves, atrial fibrillation, or previous VTE\n* Contraindication or known hypersensitivity to LMWH or unfractionated heparin (UFH)\n* Active bleeding disorder\n* Uncontrolled intercurrent illness including, but not limited to ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements\n* Pregnant or breast feeding women\n* Individuals with a history of a different malignancy are ineligible except for the following circumstances. Individuals with a history of other malignancies are eligible if they have been disease-free for at least 5 years and are deemed by the investigator to be at low risk for recurrence of that malignancy. Individuals with the following cancers will are eligible if diagnosed and treated within the past 5 years; cervical in situ, and basal cell or squamous cell carcinoma of the skin\n* HIV-positive individuals on combination antiretroviral therapy are ineligible",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Randomized Study to Evaluate the Effect of Two Different Doses of Enoxaparin Sodium in Combination With Standard Chemotherapy in Patients With Stage Small Cell Lung Cancer (SCLC)",
+      "nctId": "NCT00916669",
+      "officialTitle": "A Randomized Phase II Study to Evaluate the Effect of Two Different Doses of Enoxaparin Sodium in Combination With Standard Chemotherapy (Cisplatin Plus Etoposide) With Respect to Time to Tumor Progression (TTP) in Patients With Newly Diagnosed Extensive Stage Small Cell Lung Cancer (SCLC) Without Underlying Venous Thromboembolism",
+      "orgStudyIdInfo": {
+        "id": "08-097"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Massachusetts General Hospital"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "To evaluate the prophylactic and treatment doses of Enoxaparin sodium given in combination with standard chemotherapy compared to standard chemotherapy alone with respect to time to tumor progression in this patient population.",
+          "timeFrame": "2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "To determine the effect of 2 different doses of enoxaparin sodium in combination with chemotherapy and chemotherapy alone on biomarkers of angiogenesis and to identify if these markers correlate with overall survival and progression free survival.",
+          "timeFrame": "2 years"
+        },
+        {
+          "measure": "To evaluate toxicity and determine the rates of bleeding complications in this patient population.",
+          "timeFrame": "2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "Dana-Farber Cancer Institute"
+        },
+        {
+          "class": "OTHER",
+          "name": "Beth Israel Deaconess Medical Center"
+        },
+        {
+          "class": "OTHER",
+          "name": "North Shore Medical Center"
+        },
+        {
+          "class": "INDUSTRY",
+          "name": "Sanofi"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Massachusetts General Hospital"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Massachusetts General Hospital",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2013-05-08",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2013-05-07",
+      "overallStatus": "WITHDRAWN",
+      "primaryCompletionDateStruct": {
+        "date": "2010-07",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2008-07"
+      },
+      "statusVerifiedDate": "2010-07",
+      "studyFirstPostDateStruct": {
+        "date": "2009-06-09",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2009-06-05",
+      "studyFirstSubmitQcDate": "2009-06-08",
+      "whyStopped": "sponsor withdrew funding prior to patient enrollment"
+    }
+  }
+}

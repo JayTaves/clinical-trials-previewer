@@ -1,0 +1,195 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Inclusion criteria\n\n* Histological or cytological proven SCLC\n* UICC stage I-III, \"limited disease\"\n* Performance status 0-2\n* FeV1 and DLCO at least 30% of age-predicted value\n\nExclusion criteria:\n\n* Not SCLC or mixed SCLC and other histologies (e.g. non-small cell carcinoma)\n* stage IV\n* performance status 3 or more\n* FeV 1 or DLCO\\< 30% of the age-predicted value",
+          "label": "1"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "radiotherapy",
+        "LD-SCLC",
+        "stage I-III small cell lung cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Maastricht",
+          "country": "Netherlands",
+          "facility": "MAASTRO clinic, Maastricht Radiation Oncology",
+          "geoPoint": {
+            "lat": 50.84833,
+            "lon": 5.68889
+          },
+          "zip": "6202 AZ"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Our group has shown that the omission of elective nodal irradiation on the basis of CT scans in patients with LD-SCLC lead to a higher than expected isolated nodal recurrence in the ipsilateral supraclavicular area. We have previously also shown that selective mediastinal nodal radiation on basis of FDG-PET scans in NSCLC is safe and reduces the radiation fields and hence toxicity. As the accuracy of FDG-PET scans is also in SCLC higher than CT, we will investigate the safety of selective nodal irradiation in LD-SCLC patients treated with concurrent chemo-radiation.",
+      "detailedDescription": "Eligible patients (see below) will receive radiotherapy to the primary tumor and the initially involved mediastinal lymph nodes on FDG-PET scan to a dose of 45 Gy in 30 fractions in 3 weeks (1.5 Gy BID with minimum 6 h interfraction interval).\n\nDose-constraints: MLD \\> 20 Gy. In that case, CT-based replanning will be done after 1 week of treatment and shrinking field techniques will be used if appropriate.\n\nThe radiation doses will be specified according to ICRU 50. Lung density corrections will be applied, as well as all standard QA procedures. Technical requirements are the same as in standard practice at MAASTRO clinic.\n\nRadiotherapy shall start during the first cycle of carboplatin and etoposide chemotherapy.\n\nChemotherapy (standard schedule in the Comprehensive Cancer Centre Limburg region):\n\n* carboplatin AUC 5 day 1\n* etoposide 120 mg/m2 days 1-3\n\nQ 3 weeks; 5 cycles\n\nIn patients with no progression and a WHO PS 0-2, after the completion of chemotherapy, PCI will be given (25 Gy in 10 fractions, QD)"
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 52,
+        "type": "ESTIMATED"
+      },
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histological or cytological proven SCLC\n* UICC stage I-III, \"limited disease\"\n* Performance status 0-2\n* FeV 1 and DLCO at least 30% of the age-predicted value\n\nExclusion Criteria:\n\n* Not SCLC or mixed SCLC and other histologies (e.g. non-small cell lung carcinoma)\n* UICC stage IV\n* Performance status 3 or more\n* FeV 1 and DLCO \\< 30% of the age-predicted value",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "* Histological or cytological proven SCLC\n* UICC stage I-III, \"limited disease\"\n* Performance status 0-2\n* FeV 1 and DLCO at least 30% of the age-predicted value"
+    },
+    "identificationModule": {
+      "acronym": "BRONC 45 15",
+      "briefTitle": "Concurrent Chemo-Radiotherapy for Limited Disease Small Cell Lung Cancer (LD-SCLC) on Basis of FDG-PET-Scans",
+      "nctId": "NCT00572923",
+      "officialTitle": "Concurrent Chemo-Radiotherapy for Limited Disease Small Cell Lung Cancer (LD-SCLC) on Basis of FDG-PET-Scans",
+      "orgStudyIdInfo": {
+        "id": "BRONC 45, 1.5"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Maastricht Radiation Oncology"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "isolated Nodal Recurrences",
+          "timeFrame": "18 months post-treatment"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "overall survival",
+          "timeFrame": "18 months post-treatment"
+        },
+        {
+          "measure": "progression-free interval",
+          "timeFrame": "18 months post-treatment"
+        },
+        {
+          "measure": "dyspnea (CTCAE 3.0)",
+          "timeFrame": "18 months post-treatment"
+        },
+        {
+          "measure": "dysphagia (CTCAE 3.0)",
+          "timeFrame": "18 months post-treatment"
+        },
+        {
+          "measure": "patterns of recurrence",
+          "timeFrame": "18 months post-treatment"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Maastricht Radiation Oncology"
+      },
+      "responsibleParty": {
+        "oldOrganization": "MAASTRO clinic"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2009-02",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2009-06-17",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2009-06-16",
+      "overallStatus": "COMPLETED",
+      "startDateStruct": {
+        "date": "2006-08"
+      },
+      "statusVerifiedDate": "2009-06",
+      "studyFirstPostDateStruct": {
+        "date": "2007-12-13",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2007-12-12",
+      "studyFirstSubmitQcDate": "2007-12-12"
+    }
+  }
+}

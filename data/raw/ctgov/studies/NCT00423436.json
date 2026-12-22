@@ -1,0 +1,310 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D003625",
+          "term": "Data Collection"
+        },
+        {
+          "id": "D004812",
+          "term": "Epidemiologic Methods"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        },
+        {
+          "id": "D017531",
+          "term": "Health Care Evaluation Mechanisms"
+        },
+        {
+          "id": "D011787",
+          "term": "Quality of Health Care"
+        },
+        {
+          "id": "D017530",
+          "term": "Health Care Quality, Access, and Evaluation"
+        },
+        {
+          "id": "D011634",
+          "term": "Public Health"
+        },
+        {
+          "id": "D004778",
+          "term": "Environment and Public Health"
+        },
+        {
+          "id": "D004632",
+          "term": "Emergency Medical Services"
+        },
+        {
+          "id": "D006296",
+          "term": "Health Services"
+        },
+        {
+          "id": "D005159",
+          "term": "Health Care Facilities Workforce and Services"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D011795",
+          "term": "Surveys and Questionnaires"
+        },
+        {
+          "id": "D014218",
+          "term": "Triage"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Interactive Voice Response Telephone System (IVR) Plus Triage (Participants report symptoms to telephone system and doctor/nurse notified when symptom is severe) + Questionnaire",
+          "interventionNames": [
+            "Behavioral: Questionnaire",
+            "Behavioral: Interactive Voice Response Telephone System",
+            "Behavioral: IVR Plus Triage"
+          ],
+          "label": "IVR Assessment Plus Triage",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "IVR (Phone calls twice weekly) + Questionnaire",
+          "interventionNames": [
+            "Behavioral: Questionnaire"
+          ],
+          "label": "IVR Assessment Only",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "IVR Assessment Only",
+            "IVR Assessment Plus Triage"
+          ],
+          "description": "Questionnaires taking about 30-45 minutes to complete.",
+          "name": "Questionnaire",
+          "otherNames": [
+            "Survey"
+          ],
+          "type": "BEHAVIORAL"
+        },
+        {
+          "armGroupLabels": [
+            "IVR Assessment Plus Triage"
+          ],
+          "description": "IVR Only = Phone calls twice weekly, each call lasting less than 5 minutes.",
+          "name": "Interactive Voice Response Telephone System",
+          "type": "BEHAVIORAL"
+        },
+        {
+          "armGroupLabels": [
+            "IVR Assessment Plus Triage"
+          ],
+          "description": "IVR system will \"triage,\" or sort, the symptom data by symptom severity, notifying health care professionals when a symptom is greater than the set threshold limit.",
+          "name": "IVR Plus Triage",
+          "otherNames": [
+            "interactive voice recognition",
+            "IVR"
+          ],
+          "type": "BEHAVIORAL"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer"
+      ],
+      "keywords": [
+        "Non-Small Cell Lung Cancer",
+        "Small Cell Lung Cancer",
+        "Voice Response System",
+        "Questionnaire",
+        "Survey",
+        "NSCLC"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "UT MD Anderson Cancer Center",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "zip": "77030"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Primary Objectives:\n\n* To compare the effectiveness of an interactive voice response (IVR) telephone triage/feedback system versus an interactive voice response telephone system with assessment only in monitoring and managing symptoms in patients with advanced non small cell lung cancer (NSCLC).\n* To compare differences in mood and quality of life variables of patients using the IVR triage/feedback system versus IVR assessment only.\n* To compare the healthcare utilization (emergency visits, admissions, length of stay for hospitalizations for uncontrolled symptoms) of patients using the IVR triage/feedback system versus IVR assessment only.",
+      "detailedDescription": "You will be asked to complete several questionnaires during a visit to the Thoracic Clinic. These questionnaires measure physical and emotional symptoms, and quality of life. Completing the questionnaires takes about 30-45 minutes. The research nurse will also teach you how to use the telephone system for reporting symptoms. You will tell the research nurse when the most convenient times for the telephone calls and the telephone system will be set up to call at those times.\n\nIt is not clear at this time whether the telephone symptom evaluation is better than the usual plan that doctors and nurses follow for asking about symptoms. For this reason, you will be randomly picked (as in the toss of a coin) to be in one of two groups. The chance of being in either one of the two programs is about equal.\n\nHalf of the patients will be assigned to the \"telephone assessment system plus triage\" group. If you are assigned to this group, you will report symptoms to the telephone system and the doctor or nurse at M.D. Anderson will be notified when a symptom is severe. You will also be encouraged to report all symptoms to their doctor and nurse at M.D. Anderson.\n\nHalf of the patients will be assigned to the \"telephone assessment only\" group. If you are assigned to this group, your symptom information will only be given through the telephone system. You will also be encouraged to report all symptoms directly to your doctor and nurse at M.D. Anderson. Your physician may request information from the telephone system.\n\nIf you are assigned to this \"telephone assessment only\" group, the telephone system will call you twice a week during 2 cycles of chemotherapy. It is programmed to ask you to rate your symptoms and how much the symptoms interfere in your life. Rating symptoms using the telephone system takes less than five minutes for each call.\n\nAfter each chemotherapy cycle, you and patients in both groups will be asked to fill out questionnaires during a clinic visit. The questionnaires are used to measure emotional symptoms and quality of life. Completing the questionnaires takes about 15-30 minutes. Your medical charts will also be reviewed and information collected about medical history.\n\nIf you have agreed to participate in the companion caregiver study, the study staff will use your demographic and clinical data to study the influence of your symptoms on your caregiver's physical and mental health.\n\nThis is an investigational study. About 100 will be enrolled at M.D. Anderson Cancer Center. A total of 136 patients will take part in this multicenter study."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "SUPPORTIVE_CARE"
+      },
+      "enrollmentInfo": {
+        "count": 84,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients diagnosed with stage III or IV non-small cell lung cancer (NSCLC) or small cell lung cancer (SCLC) (Patients who have received other prior chemotherapy are eligible.)\n* 18 years of age or older\n* English-speaking\n* Lives in the United States\n* Adequate vision and hearing to use the Interactive Voice Response (IVR) system\n* Provides written informed consent\n\nExclusion Criteria:\n\n* Current diagnosis of psychosis or dementia\n* Patients unable to complete the assessment measures or unable to understand the purpose of the study",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Interactive Voice Response (IVR) Symptom Assessment in Non-Small Cell Lung Cancer (NSCLC) Patients",
+      "nctId": "NCT00423436",
+      "officialTitle": "Using an Interactive Voice Response Telephone System in the Assessment and Management of Symptoms in Advanced Lung Cancer Patients Receiving Chemotherapy",
+      "orgStudyIdInfo": {
+        "id": "ID01-243"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "M.D. Anderson Cancer Center"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Total number of alerts generated by symptom exceeding prespecified threshold for 7 symptoms - pain, fatigue, nausea, cough, constipation, vomiting and shortness of breath (Ratio alerts/number of assessments using IVR telephone triage/feedback versus IVR only). Reporting 0-10 severity scale of MD Anderson Symptom Inventory from 0 (symptom not present) to 10 (symptom bad as imagine it could be). Thresholds set at 4 on scale for all symptoms except shortness of breath and constipation where threshold set at 2. More than one symptom alert may appear per assessment causing ratio values to exceed 1.",
+          "measure": "Ratio of Number of Alerts Generated by Symptom Distress Over the Number of Available Assessments",
+          "timeFrame": "Baseline to end of first chemotherapy cycle (generally chemotherapy and 1 assessment of response within 6-8 weeks)"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "MD Anderson Cancer Center",
+          "url": "http://www.mdanderson.org"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "M.D. Anderson Cancer Center"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2011-02",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2011-12-16",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2011-11-14",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2011-02",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2011-12-16",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2011-09-08",
+      "resultsFirstSubmitQcDate": "2011-11-14",
+      "startDateStruct": {
+        "date": "2003-04"
+      },
+      "statusVerifiedDate": "2011-11",
+      "studyFirstPostDateStruct": {
+        "date": "2007-01-18",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2007-01-16",
+      "studyFirstSubmitQcDate": "2007-01-16"
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Device: FLT-PET"
+          ],
+          "label": "FLT-PET",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "FLT-PET"
+          ],
+          "name": "FLT-PET",
+          "type": "DEVICE"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer, Nonsmall Cell",
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Copenhagen",
+          "country": "Denmark",
+          "facility": "Dept. of Clinical Physiology, Nuclear Medicine and PET, Rigshospitalet",
+          "geoPoint": {
+            "lat": 55.67594,
+            "lon": 12.56553
+          },
+          "zip": "2100"
+        },
+        {
+          "city": "Copenhagen",
+          "country": "Denmark",
+          "facility": "Dept. Respiratory Medicine, Bispebjerg University Hospital",
+          "geoPoint": {
+            "lat": 55.67594,
+            "lon": 12.56553
+          },
+          "zip": "2400"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study investigates the feasibility of FLT-PET to improve the diagnosis of relapse in patients with irradiated lung cancer in comparison with FDG-PET/CT."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "DIAGNOSTIC"
+      },
+      "enrollmentInfo": {
+        "count": 64,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* history with lung cancer, small cell or non-small cell\n* radiotherapy of lung cancer ended within the last 24 months\n* radiotherapy might be normofractionated or stereotactic\n* current suspicion of relapse\n* written and oral consent\n\nExclusion Criteria:\n\n* communication difficulties\n* pregnancy or lactation",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "FLT-PET for Early Detection of Relapse in Patients With Irradiated Lung Cancer",
+      "nctId": "NCT02995889",
+      "officialTitle": "FLT-PET for Early Detection of Relapse in Patients With Irradiated Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "308_14"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Copenhagen University Hospital, Rigshospitalet"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of patients with local and/or regional relapse",
+          "timeFrame": "6 months"
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Christensen TN, Langer SW, Persson G, Larsen KR, Loft A, Amtoft AG, Berthelsen AK, Johannesen HH, Keller SH, Kjaer A, Fischer BM. 18F-FLT PET/CT Adds Value to 18F-FDG PET/CT for Diagnosing Relapse After Definitive Radiotherapy in Patients with Lung Cancer: Results of a Prospective Clinical Trial. J Nucl Med. 2021 May 10;62(5):628-635. doi: 10.2967/jnumed.120.247742. Epub 2020 Oct 9.",
+          "pmid": "33037090",
+          "type": "RESULT"
+        },
+        {
+          "citation": "Christensen TN, Langer SW, Persson G, Larsen KR, Amtoft AG, Keller SH, Kjaer A, Fischer BM. Impact of [18F]FDG-PET and [18F]FLT-PET-Parameters in Patients with Suspected Relapse of Irradiated Lung Cancer. Diagnostics (Basel). 2021 Feb 11;11(2):279. doi: 10.3390/diagnostics11020279.",
+          "pmid": "33670242",
+          "type": "RESULT"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Copenhagen University Hospital, Rigshospitalet"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Copenhagen University Hospital, Rigshospitalet",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2020-02-07",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2022-05-09",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-05-03",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2019-02-07",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2014-11"
+      },
+      "statusVerifiedDate": "2022-05",
+      "studyFirstPostDateStruct": {
+        "date": "2016-12-19",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2016-12-09",
+      "studyFirstSubmitQcDate": "2016-12-16"
+    }
+  }
+}

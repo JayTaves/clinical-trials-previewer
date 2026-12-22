@@ -1,0 +1,338 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        },
+        {
+          "id": "C000613593",
+          "term": "durvalumab"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "C568606",
+          "term": "PM 01183"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Combination Product: ZL-1310 in combination with Atezolizumab or Durvalumab"
+          ],
+          "label": "ZL-1310 in Combination with Checkpoint Inhibitor",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Combination Product: Carboplatin/Etoposide in Combination with Atezolizumab followed by maintenance Atezolizumab with Lurbinectedin",
+            "Combination Product: Carboplatin/Etoposide or Cistplatin/Etoposide in Combination with Durvalumab induction followed by Durvalumab maintenance"
+          ],
+          "label": "Standard of Care Platinum-based Chemotherapy with a Checkpoint Inhibitor",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "ZL-1310 in Combination with Checkpoint Inhibitor"
+          ],
+          "description": "ZL-1310 ADC in combination with checkpoint inhibitor",
+          "name": "ZL-1310 in combination with Atezolizumab or Durvalumab",
+          "type": "COMBINATION_PRODUCT"
+        },
+        {
+          "armGroupLabels": [
+            "Standard of Care Platinum-based Chemotherapy with a Checkpoint Inhibitor"
+          ],
+          "description": "Platinum-based chemotherapy in combination with a checkpoint inhibitor",
+          "name": "Carboplatin/Etoposide in Combination with Atezolizumab followed by maintenance Atezolizumab with Lurbinectedin",
+          "type": "COMBINATION_PRODUCT"
+        },
+        {
+          "armGroupLabels": [
+            "Standard of Care Platinum-based Chemotherapy with a Checkpoint Inhibitor"
+          ],
+          "description": "Standard of Care Platinum-based chemotherapy in combination",
+          "name": "Carboplatin/Etoposide or Cistplatin/Etoposide in Combination with Durvalumab induction followed by Durvalumab maintenance",
+          "type": "COMBINATION_PRODUCT"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-Stage Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {},
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to evaluate the efficacy and safety of ZL-1310 in combination with a checkpoint inhibitor compared to standard first-line therapy in participants with Extensive-Stage Small Cell Lung Cancer."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 530,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically confirmed ES-SCLC\n* No prior systemic therapy has been received\n* Medically eligible to receive standard platinum-based chemotherapy with atezolizumab or durvalumab as first-line therapy\n* Eastern Cooperative Oncology Group performance status of 0 or 1\n* Life expectancy of at least 3 months\n* Adequate organ and marrow function\n\nExclusion Criteria:\n\n* Has a contraindication to receive atezolizumab or durvalumab according to local drug label or local treatment guideline\n* Participants with symptomatic CNS metastases (require initiation or dose change of steroids or anti-convulsant within 7 days prior to randomization; require steroid dose higher that prednisone 10 mg/day or equivalent within 14 days prior to randomization\n* History of ILD/pnuemonitis (non-infectious) that required corticosteroids, current ILD/pnuemonitis of any grade, or suspected ILD/pnuemonitis that cannot be ruled out by imaging at screening\n* Received radiotherapy within 2 weeks to the non-thoracic and within 4 weeks to the thoracic area prior to the first dose of study treatment or received more than 30 Gy of thoracic radiotherapy\n* Clinically significant active cardiovascular disease or history of any arterial thromboembolic event within 6 months prior to the first dose of study treatment\n* Clinically severe pulmonary compromise (including but not limited to baseline oxygen saturation of \\<90% on room air) resulting from intercurrent pulmonary illnesses\n* Major surgery within 4 weeks prior to the first dose of study treatment.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study of ZL-1310 in Combination With a Checkpoint Inhibitor Versus Standard of Care Platinum Based Chemotherapy With a Checkpoint Inhibitor as First-line Therapy in Participants With Extensive-Stage Small Cell Lung Cancer",
+      "nctId": "NCT07796100",
+      "officialTitle": "A Randomized, Open-Label, Phase 3 Study of ZL-1310, a DLL3 Antibody-drug Conjugate (ADC) in Combination With a Checkpoint Inhibitor Compared to Standard of Care Platinum Based Chemotherapy With a Checkpoint Inhibitor as First-line Therapy in Participants With Extensive-Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "ZL-1310-005"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Zai Lab (Hong Kong), Ltd."
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall survival of ZL-1310 with IO compared to chemo with IO",
+          "timeFrame": "up to approximately 3 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Progression-free survival (PFS) assessed by Blinded Independent Central Review (BICR) and by investigator per RECIST v1.1 of ZL-1310 with IO compared to chemo with IO",
+          "timeFrame": "up to approximately 3 years"
+        },
+        {
+          "measure": "Confirmed objective response rate (ORR) assessed by BICR and by investigator per RECIST v1.1 of ZL-1310 with IO compared to chemo with IO",
+          "timeFrame": "up to approximately 3 years"
+        },
+        {
+          "measure": "Duration of response (DoR) assessed by BICR and by the investigator per RECIST v1.1 of ZL-1310with IO compared to chemo with IO",
+          "timeFrame": "up to approximately 3 years"
+        },
+        {
+          "measure": "Time to response (TTR) assessed by BICR and by the investigator per RECIST v1.1 of ZL-1310 with IO compared to chemo with IO",
+          "timeFrame": "up to approximately 3 years"
+        },
+        {
+          "measure": "Confirmed central nervous system response assessed by BICR and by the investigator per modified Response Assessment in Neuro-Oncology for Brain Metastases in participants with brain metastases at baseline of ZL-1310 with IO compared to chemo with IO",
+          "timeFrame": "up to approximately 3 years"
+        },
+        {
+          "measure": "Duration of central nervous system response assessed by BICR and by the investigator per modified Response Assessment in Neuro-Oncology for Brain Metastases in participants with brain metastases at baseline of ZL-1310 with IO compared to chemo with IO",
+          "timeFrame": "up to approximately 3 years"
+        },
+        {
+          "measure": "Incidence rate of new brain metastases in participants without baseline brain metastases of ZL-1310 with IO compared to chemo with IO",
+          "timeFrame": "up to approximately 3 years"
+        },
+        {
+          "measure": "Time to first onset of new brain metastases in participants without baseline brain metastases of ZL-130",
+          "timeFrame": "up to approximately 3 years"
+        },
+        {
+          "measure": "Changes from baseline in quality of life related parameters of ZL-1310 with IO compared to chemo with IO using EQ-5D (EQ-5D-5L index)",
+          "timeFrame": "up to approximately 3 years"
+        },
+        {
+          "measure": "Changes from baseline in quality of life related parameters of ZL-1310 with IO compared to chemo with IO using EQ-5D (EQ visual analog scale [VAS]).",
+          "timeFrame": "up to approximately 3 years"
+        },
+        {
+          "measure": "Changes from baseline in quality of life related parameters of ZL-1310 with IO compared to chemo with IO using EORTC-QLQ-LC13",
+          "timeFrame": "up to approximately 3 years"
+        },
+        {
+          "measure": "Changes from baseline in quality of life parameters of ZL-1310 with IO compared to chemo with IO using EORTC-QLQ-C30",
+          "timeFrame": "up to approximately 3 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Zai Lab (US) LLC"
+        }
+      ],
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Zai Lab (Shanghai) Co., Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2031-06-30",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-31",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-26",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2030-06-30",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-12-31",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2026-08",
+      "studyFirstPostDateStruct": {
+        "date": "2026-08-31",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-08-24",
+      "studyFirstSubmitQcDate": "2026-08-26"
+    }
+  }
+}

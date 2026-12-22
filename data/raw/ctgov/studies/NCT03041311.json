@@ -1,0 +1,1002 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000708352",
+          "term": "trilaciclib"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2022-02-07",
+            "type": "ACTUAL"
+          }
+        }
+      },
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Induction: Patients received trilaciclib 240 mg/m² administered intravenously (IV) once daily prior to E/P/A on Days 1, 2 and 3 of each 21-day E/P/A therapy cycle (up to 4 cycles in total). Etoposide 100 mg/m² was administered IV daily on Days 1, 2, and 3 of each 21-day cycle. Carboplatin was administered on Day 1 of each 21-day cycle using the Calvert formula with a target area under the concentration-time curve (AUC) = 5 milligrams per milliliter per minute (mg/mL/min) to calculate the dose. Atezolizumab 1200 mg was administered as an IV infusion on Day 1 of each 21-day cycle.\n\nMaintenance: Following the induction phase, patients received maintenance atezolizumab at a dose of 1200 mg on Day 1 of every 21-day cycle until disease progression, unacceptable toxicity or discontinuation by the patient or investigator.",
+          "interventionNames": [
+            "Drug: Trilaciclib",
+            "Drug: Carboplatin",
+            "Drug: Etoposide",
+            "Drug: Atezolizumab"
+          ],
+          "label": "trilaciclib+etoposide/carboplatin/atezolizumab",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Induction: Patients received placebo administered IV once daily prior to E/P/A on Days 1, 2 and 3 of each 21-day E/P/A therapy cycle (up to 4 cycles in total). Etoposide 100 mg/m² was administered IV daily on Days 1, 2, and 3 of each 21-day cycle. Carboplatin was be administered on Day 1 of each 21-day cycle using the Calvert formula with a target AUC = 5 mg/mL/min to calculate the dose. Atezolizumab 1200 mg was administered as an IV infusion on Day 1 of each 21-day cycle.\n\nMaintenance: Following the induction phase, patients received maintenance atezolizumab at a dose of 1200 mg on Day 1 of every 21-day cycle until disease progression, unacceptable toxicity or discontinuation by the patient or investigator.",
+          "interventionNames": [
+            "Drug: Placebo",
+            "Drug: Carboplatin",
+            "Drug: Etoposide",
+            "Drug: Atezolizumab"
+          ],
+          "label": "placebo+etoposide/carboplatin/atezolizumab",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "trilaciclib+etoposide/carboplatin/atezolizumab"
+          ],
+          "description": "Trilaciclib IV",
+          "name": "Trilaciclib",
+          "otherNames": [
+            "G1T28"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "placebo+etoposide/carboplatin/atezolizumab"
+          ],
+          "description": "Placebo IV",
+          "name": "Placebo",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "placebo+etoposide/carboplatin/atezolizumab",
+            "trilaciclib+etoposide/carboplatin/atezolizumab"
+          ],
+          "description": "Carboplatin IV",
+          "name": "Carboplatin",
+          "otherNames": [
+            "Paraplatin"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "placebo+etoposide/carboplatin/atezolizumab",
+            "trilaciclib+etoposide/carboplatin/atezolizumab"
+          ],
+          "description": "Etoposide IV",
+          "name": "Etoposide",
+          "otherNames": [
+            "VP-16"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "placebo+etoposide/carboplatin/atezolizumab",
+            "trilaciclib+etoposide/carboplatin/atezolizumab"
+          ],
+          "description": "Atezolizumab IV",
+          "name": "Atezolizumab",
+          "otherNames": [
+            "Tecentriq"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Small Cell Lung Cancer",
+        "CDK4/6 Inhibitor",
+        "Immune Checkpoint Inhibitor"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Beverly Hills",
+          "country": "United States",
+          "facility": "Beverly Hills Cancer Center",
+          "geoPoint": {
+            "lat": 34.07362,
+            "lon": -118.40036
+          },
+          "state": "California",
+          "zip": "90211"
+        },
+        {
+          "city": "Fullerton",
+          "country": "United States",
+          "facility": "St. Jude Heritage Healthcare",
+          "geoPoint": {
+            "lat": 33.87029,
+            "lon": -117.92534
+          },
+          "state": "California",
+          "zip": "92835"
+        },
+        {
+          "city": "Loma Linda",
+          "country": "United States",
+          "facility": "Loma Linda University",
+          "geoPoint": {
+            "lat": 34.04835,
+            "lon": -117.26115
+          },
+          "state": "California",
+          "zip": "92350"
+        },
+        {
+          "city": "Santa Monica",
+          "country": "United States",
+          "facility": "UCLA Medical Center - Santa Monica Hematology And Oncology",
+          "geoPoint": {
+            "lat": 34.01949,
+            "lon": -118.49138
+          },
+          "state": "California",
+          "zip": "90404"
+        },
+        {
+          "city": "Santa Rosa",
+          "country": "United States",
+          "facility": "Redwood Regional Medical Group (RRMG) - Fountain Grove",
+          "geoPoint": {
+            "lat": 38.44047,
+            "lon": -122.71443
+          },
+          "state": "California",
+          "zip": "95403"
+        },
+        {
+          "city": "Whittier",
+          "country": "United States",
+          "facility": "Singing River Health System",
+          "geoPoint": {
+            "lat": 33.97918,
+            "lon": -118.03284
+          },
+          "state": "California",
+          "zip": "90603"
+        },
+        {
+          "city": "Atlanta",
+          "country": "United States",
+          "facility": "Piedmont Cancer Institute",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          },
+          "state": "Georgia",
+          "zip": "30318"
+        },
+        {
+          "city": "Atlanta",
+          "country": "United States",
+          "facility": "Northside Hospital - Georgia Cancer Specialists",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          },
+          "state": "Georgia",
+          "zip": "30341"
+        },
+        {
+          "city": "Joliet",
+          "country": "United States",
+          "facility": "Joliet Oncology-Hematology Associates",
+          "geoPoint": {
+            "lat": 41.52519,
+            "lon": -88.0834
+          },
+          "state": "Illinois",
+          "zip": "60435"
+        },
+        {
+          "city": "Lafayette",
+          "country": "United States",
+          "facility": "Horizon Oncology Center",
+          "geoPoint": {
+            "lat": 40.4167,
+            "lon": -86.87529
+          },
+          "state": "Indiana",
+          "zip": "47905"
+        },
+        {
+          "city": "New Orleans",
+          "country": "United States",
+          "facility": "Ochsner Clinic Foundation",
+          "geoPoint": {
+            "lat": 29.95465,
+            "lon": -90.07507
+          },
+          "state": "Louisiana",
+          "zip": "70121"
+        },
+        {
+          "city": "Bridgeton",
+          "country": "United States",
+          "facility": "St. Louis Cancer Care, LLP, North County",
+          "geoPoint": {
+            "lat": 38.767,
+            "lon": -90.41151
+          },
+          "state": "Missouri",
+          "zip": "63044"
+        },
+        {
+          "city": "St Louis",
+          "country": "United States",
+          "facility": "The Alvin J. Siteman Cancer Center - Center for Advanced Med",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          },
+          "state": "Missouri",
+          "zip": "63110-1094"
+        },
+        {
+          "city": "Morristown",
+          "country": "United States",
+          "facility": "Summit Medical Group, P.A.",
+          "geoPoint": {
+            "lat": 40.79677,
+            "lon": -74.48154
+          },
+          "state": "New Jersey",
+          "zip": "07962"
+        },
+        {
+          "city": "Mount Kisco",
+          "country": "United States",
+          "facility": "Northern Westchester Hospital",
+          "geoPoint": {
+            "lat": 41.20426,
+            "lon": -73.72708
+          },
+          "state": "New York",
+          "zip": "10549"
+        },
+        {
+          "city": "Minot",
+          "country": "United States",
+          "facility": "Trinity Health - Trinity CancerCare Center",
+          "geoPoint": {
+            "lat": 48.23251,
+            "lon": -101.29627
+          },
+          "state": "North Dakota",
+          "zip": "58701"
+        },
+        {
+          "city": "Oklahoma City",
+          "country": "United States",
+          "facility": "Oklahoma University - Peggy and Charles Stephenson Cancer Center",
+          "geoPoint": {
+            "lat": 35.46756,
+            "lon": -97.51643
+          },
+          "state": "Oklahoma",
+          "zip": "73117"
+        },
+        {
+          "city": "Spartanburg",
+          "country": "United States",
+          "facility": "Gibbs Cancer Center",
+          "geoPoint": {
+            "lat": 34.94957,
+            "lon": -81.93205
+          },
+          "state": "South Carolina",
+          "zip": "29303"
+        },
+        {
+          "city": "Harlingen",
+          "country": "United States",
+          "facility": "Valley Cancer Associates",
+          "geoPoint": {
+            "lat": 26.19063,
+            "lon": -97.6961
+          },
+          "state": "Texas",
+          "zip": "78550"
+        },
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "Millennium Oncology",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "zip": "77090"
+        },
+        {
+          "city": "Arlington",
+          "country": "United States",
+          "facility": "Virginia Cancer Specialists",
+          "geoPoint": {
+            "lat": 38.88101,
+            "lon": -77.10428
+          },
+          "state": "Virginia",
+          "zip": "22031"
+        },
+        {
+          "city": "Blacksburg",
+          "country": "United States",
+          "facility": "Blue Ridge Cancer Care",
+          "geoPoint": {
+            "lat": 37.22957,
+            "lon": -80.41394
+          },
+          "state": "Virginia",
+          "zip": "24060"
+        },
+        {
+          "city": "Fort Belvoir",
+          "country": "United States",
+          "facility": "Fort Belvoir Community Hospital",
+          "geoPoint": {
+            "lat": 38.7119,
+            "lon": -77.14589
+          },
+          "state": "Virginia",
+          "zip": "22060"
+        },
+        {
+          "city": "Burgas",
+          "country": "Bulgaria",
+          "facility": "Complex Oncology Center - Burgas",
+          "geoPoint": {
+            "lat": 42.50651,
+            "lon": 27.46886
+          },
+          "zip": "8000"
+        },
+        {
+          "city": "Sofia",
+          "country": "Bulgaria",
+          "facility": "Multiprofile Hospital for Active Treatment \"Serdika\", Sofia",
+          "geoPoint": {
+            "lat": 42.69751,
+            "lon": 23.32415
+          },
+          "zip": "1303"
+        },
+        {
+          "city": "Sofia",
+          "country": "Bulgaria",
+          "facility": "Multiprofile Hospital for Active Treatment \"Serdika\"",
+          "geoPoint": {
+            "lat": 42.69751,
+            "lon": 23.32415
+          },
+          "zip": "1303"
+        },
+        {
+          "city": "Tallinn",
+          "country": "Estonia",
+          "facility": "East Tallinn Central Hospital Ltd., Clinic of Internal Medicine, Center for Oncology",
+          "geoPoint": {
+            "lat": 59.43696,
+            "lon": 24.75353
+          },
+          "zip": "11312"
+        },
+        {
+          "city": "Caen",
+          "country": "France",
+          "facility": "CHU Caen De La Côte De Nacre",
+          "geoPoint": {
+            "lat": 49.18585,
+            "lon": -0.35912
+          },
+          "zip": "14033"
+        },
+        {
+          "city": "Lille",
+          "country": "France",
+          "facility": "Centre Oscar Lambret",
+          "geoPoint": {
+            "lat": 50.63391,
+            "lon": 3.05512
+          },
+          "zip": "59020"
+        },
+        {
+          "city": "Daugavpils",
+          "country": "Latvia",
+          "facility": "Daugavpils Regional Hospital, Department of Oncology",
+          "geoPoint": {
+            "lat": 55.88333,
+            "lon": 26.53333
+          },
+          "zip": "LV-5417"
+        },
+        {
+          "city": "Riga",
+          "country": "Latvia",
+          "facility": "Pauls Stradiņš Clinical University Hospital, Oncology Clinic",
+          "geoPoint": {
+            "lat": 56.946,
+            "lon": 24.10589
+          },
+          "zip": "LV-1002"
+        },
+        {
+          "city": "Palma",
+          "country": "Spain",
+          "facility": "Hospital Universitario Son Espases",
+          "geoPoint": {
+            "lat": 39.56939,
+            "lon": 2.65024
+          },
+          "state": "Balearic Islands",
+          "zip": "07120"
+        },
+        {
+          "city": "A Coruña",
+          "country": "Spain",
+          "facility": "Hospital Teresa Herrera",
+          "geoPoint": {
+            "lat": 43.37135,
+            "lon": -8.396
+          },
+          "state": "La Coruña",
+          "zip": "15006"
+        },
+        {
+          "city": "Majadahonda",
+          "country": "Spain",
+          "facility": "Hospital Universitario Puerta de Hierro Majadahonda",
+          "geoPoint": {
+            "lat": 40.47353,
+            "lon": -3.87182
+          },
+          "state": "Madrid",
+          "zip": "28222"
+        },
+        {
+          "city": "San Carlos",
+          "country": "Spain",
+          "facility": "Hospital Clínico",
+          "state": "Madrid",
+          "zip": "28040"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "H.U. Quirón Dexeus, Hospital Universitario",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "zip": "08028"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital Clinic de Barcelona- Servicio de Oncología Médica",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "zip": "08036"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario Ramón y Cajal",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28034"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital 12 de Octubre",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28041"
+        },
+        {
+          "city": "San Sebastián",
+          "country": "Spain",
+          "facility": "H. Donostia, Hospital Donostia- Servicio de Oncología",
+          "geoPoint": {
+            "lat": 43.56667,
+            "lon": -5.9
+          },
+          "zip": "20014"
+        },
+        {
+          "city": "Seville",
+          "country": "Spain",
+          "facility": "Hospital Universitario Ntra. Sra. de Valme",
+          "geoPoint": {
+            "lat": 37.38283,
+            "lon": -5.97317
+          },
+          "zip": "41014"
+        },
+        {
+          "city": "Valencia",
+          "country": "Spain",
+          "facility": "Hospital Arnau de Vilanova",
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          },
+          "zip": "46015"
+        },
+        {
+          "city": "Chernivtsi",
+          "country": "Ukraine",
+          "facility": "Chernivtsi Regional Clinical Oncology Center",
+          "geoPoint": {
+            "lat": 48.29045,
+            "lon": 25.93241
+          },
+          "zip": "58013"
+        },
+        {
+          "city": "Dnipro",
+          "country": "Ukraine",
+          "facility": "Dnipropetrovsk City Multispecialty Clinical Hospital #4",
+          "geoPoint": {
+            "lat": 48.46664,
+            "lon": 35.04066
+          },
+          "zip": "49102"
+        },
+        {
+          "city": "Lviv",
+          "country": "Ukraine",
+          "facility": "Lviv State Regional Treatment and Diagnostics Oncology Center",
+          "geoPoint": {
+            "lat": 49.83826,
+            "lon": 24.02324
+          },
+          "zip": "79031"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This was a study to investigate the potential clinical benefit of trilaciclib (G1T28) in preserving the bone marrow and the immune system, and enhancing antitumor efficacy when administered with carboplatin, etoposide, and atezolizumab (E/P/A) therapy in first line treatment for patients with newly diagnosed extensive-stage SCLC.\n\nThe study was a randomized, double-blinded, placebo-controlled design. Approximately, 100 patients were randomized to trilaciclib + E/P/A or placebo + E/P/A in the study.",
+      "detailedDescription": "The posted results represent the final results from Study G1T28-05, a Phase 2 study of carboplatin, etoposide, and atezolizumab with or without trilaciclib (G1T28) in patients with untreated extensive-stage small cell lung cancer (SCLC).\n\nThe final myelopreservation efficacy results are from database lock 1 (data cut-off \\[DCO\\] 17 Aug 2018). The final anti-tumor efficacy data (BOR, DOR, PFS) are from a second database lock 2 (DCO 28 June 2019) that occurred to support the trilaciclib New Drug Application (NDA). Final overall survival and safety data are reported from the final study database lock (DCO 11 Dec 2020, last patient last visit date of 29 October 2020).\n\nPlease note the last patient last visit date description above which is recorded as the study completion date. Following the last patient last visit, the final database lock occurred a few weeks later which accounts for the discrepancy between the study completion date and the reported assessment time frames."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 107,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria:\n\n* Male or female subjects aged ≥18 years\n* Unequivocally confirmed diagnosis of SCLC by histology or cytology, preferably including the presence of neuroendocrine features by immunohistochemistry\n* Extensive-stage SCLC\n* At least 1 target lesion that is measurable by Response Evaluation Criteria in Solid Tumors (RECIST) Version 1.1\n* Adequate organ function\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 - 2\n* Predicted life expectancy of ≥3 months\n* Able to understand and sign an informed consent\n\nExclusion Criteria:\n\n* Limited-stage SCLC\n* Prior chemotherapy for limited or extensive-stage SCLC\n* Prior treatment with immunotherapies including but not limited to cluster of differentiation 137 agonists or immune checkpoint blockade therapies (such as anti-programmed cell death protein 1 (PD-1), anti-programmed death-ligand 1(PD-L1), and cytotoxic T-lymphocyte-associated protein 4 (CTLA-4) therapeutic antibodies).\n* Presence of symptomatic brain metastases requiring immediate treatment with radiation therapy or steroids.\n* Malignancies other than SCLC within 3 years prior to randomization, with the exception of those with negligible risk of metastasis or death treated with expected curative outcome\n* History of idiopathic pulmonary fibrosis, organizing pneumonia, drug induced pneumonitis, idiopathic pneumonitis, or evidence of active pneumonitis on screening chest CT scan\n* Active, known, suspected autoimmune disease requiring systemic treatment in the past 2 years\n* Uncontrolled ischemic heart disease or uncontrolled symptomatic congestive heart failure\n* Known history of stroke or cerebrovascular accident within 6 months prior to enrollment\n* Serious active infection at the time of enrollment\n* Psychiatric illness/social situations that would limit study compliance\n* Other uncontrolled serious chronic disease or conditions that in the investigator's opinion could affect compliance or follow-up in the protocol\n* Known human immunodeficiency virus, known active hepatitis B, or hepatitis C\n* Radiotherapy to any site or radiotherapy within 2 weeks prior to enrollment\n* Receipt of any investigational medication within 4 weeks prior to enrollment\n* Administration of attenuated vaccine within 4 weeks before enrollment or anticipation that such a live attenuated vaccine will be required during the study\n* Influenza vaccination should be given during influenza season only (approx. Oct to March). Patients must not receive live, attenuated influenza vaccine (eg, FluMist) within 4 weeks prior to enrollment at any time during the study, and at least 5 months after the last dose of atezolizumab.\n* Patients with a condition requiring systemic treatment with either corticosteroids ( \\> 10 mg daily prednisone equivalents) or other immunosuppressive medications (including but not limited to cyclophosphamide, azathioprine, methotrexate, thalidomide, and anti-tumor necrosis factor agents) within 14 days of study drug administration. Inhaled or topical steroids ad adrenal replacement dosed \\> 10 mg daily prednisone equivalents are permitted in the absence of active autoimmune disease.\n* Hypersensitivity to any of the components of the formulation of etoposide or etoposide phosphate\n* Hypersensitivity to carboplatin or other platinum-containing compounds or to mannitol\n* History of severe allergic, anaphylactic, or other hypersensitivity reactions to chimeric or humanized antibodies or fusion proteins\n* Known hypersensitivity to Chinese hamster ovary cell products or other recombinant human antibodies\n* Legal incapacity or limited legal capacity\n* Pregnant or lactating women",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Carboplatin, Etoposide, and Atezolizumab With or Without Trilaciclib (G1T28), a CDK4/6 Inhibitor, in Extensive-Stage SCLC",
+      "nctId": "NCT03041311",
+      "officialTitle": "Phase 2 Study of Carboplatin, Etoposide, and Atezolizumab With or Without Trilaciclib in Patients With Untreated Extensive-Stage Small Cell Lung Cancer (SCLC)",
+      "orgStudyIdInfo": {
+        "id": "G1T28-05"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "G1 Therapeutics, Inc."
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2017-000358-20",
+          "type": "EUDRACT_NUMBER"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Duration of severe neutropenia (DSN; days) was defined as the number of days from the date of the first absolute neutrophil count (ANC) value of \\<0.5 × 10⁹/L observed between start of cycle and end of cycle to the date of the first ANC value ≥0.5 × 10⁹/L that met the following criteria: (1) occurred after the ANC value of \\<0.5 × 10⁹/L and (2) no other ANC values \\<0.5 × 10⁹/L occurred between this day and end of cycle. DSN was set to 0 for patients who did not experience severe neutropenia in a cycle, including those that were randomized and not treated. Data from unscheduled visits and the actual assessment date (rather than visit date) were included in the derivation.",
+          "measure": "Duration of Severe (Grade 4) Neutropenia in Cycle 1",
+          "timeFrame": "Evaluated for Cycle 1 of the Induction Period (i.e., from randomization to the end of Cycle 1, each cycle = 21 days)."
+        },
+        {
+          "description": "The occurrence of severe (Grade 4) neutropenia (SN) was a binary variable. If a patient had at least 1 absolute neutrophil count value \\<0.5 × 10\\^9/L during the Induction Period, the patient was assigned as Yes to the occurrence of SN; otherwise, it was No.",
+          "measure": "Number of Participants With at Least 1 Occurrence of Severe (Grade 4) Neutropenia",
+          "timeFrame": "Induction Period. From date of randomization, 21 day treatment cycles up to a maximum of 4 cycles or until (if earlier) disease progression, unacceptable toxicity, or discontinuation by the patient or investigator, assessed up to a maximum of 409 days."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Dose reductions are not permitted for trilaciclib or atezolizumab. Dose reductions for E/P are derived from changes in the protocol-specified dose on the dosing page and correspond to the reductions for toxicity specified in the protocol. No more than 2 dose reductions of E/P in total were allowed for any patient. Simultaneous reduction in the doses of etoposide and carboplatin were counted as 1 dose reduction.",
+          "measure": "All-Cause Dose Reductions",
+          "timeFrame": "Induction Period. From date of randomization, 21 day treatment cycles to a maximum of 4 cycles or until (if earlier) disease progression, unacceptable toxicity, or discontinuation by the patient or investigator, assessed up to a maximum of 409 days."
+        },
+        {
+          "description": "For this endpoint, the occurrence during the Induction Period was defined as a binary variable (Yes or No); Yes, if total number of events ≥1 was observed, No for other scenarios. If a patient did not have an event, a value of 0 was assigned to that patient. Each red blood cell transfusion with a unique start date on/after Week 5 on study during the Induction was defined as a separate event.",
+          "measure": "Number of Participants With at Least 1 Occurrence of RBC Transfusion on/After Week 5 (Proportion of Patients)",
+          "timeFrame": "Induction Period. From date of randomization, 21 day treatment cycles to a maximum of 4 cycles or until (if earlier) disease progression, unacceptable toxicity, or discontinuation by the patient or investigator, assessed up to a maximum of 374 days."
+        },
+        {
+          "description": "For this endpoint, the occurrence during the Induction Period was defined as a binary variable (Yes or No); Yes, if total number of events ≥1 was observed, No for other scenarios. If a patient did not have an event, a value of 0 was assigned to that patient. Any G-CSF administration in a cycle during the Induction Period was defined as a separate event. A patient with at least 1 cycle with G-CSF administration during an induction cycle or the Induction Period was considered to have occurrence of G-CSF administration.",
+          "measure": "Occurrence of Granulocyte Colony-Stimulating Factor (G-CSF) Administration (Proportion of Patients)",
+          "timeFrame": "Induction Period. From date of randomization, 21 day treatment cycles to a maximum of 4 cycles or until (if earlier) disease progression, unacceptable toxicity, or discontinuation by the patient or investigator, assessed up to a maximum of 409 days."
+        },
+        {
+          "description": "Overall survival was calculated as the time (months) from date of randomization to the date of death due to any cause. Patients who did not die during the study were censored at the date last known to be alive. Patients lacking data beyond the date of randomization had their survival time censored at date of randomization. Overall survival was not censored if a patient received other anti-tumor treatments after the study drugs. Overall survival was calculated using the Kaplan-Meier method.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "From date of randomization to date of death due to any cause, assessed up to a maximum of 38.1 months."
+        },
+        {
+          "description": "The composite endpoint \"major adverse hematologic events\" (MAHE) included the following aspects of myelosuppression:\n\nAll-cause hospitalizations - Each recorded preferred term (PT) with a unique start date was counted as an event.\n\nAll-cause dose reductions - Dose reductions were permitted for E/P but not for trilaciclib or atezolizumab. No more than 2 dose reductions were allowed. Each dose reduction was counted as a separate event.\n\nFebrile neutropenia-Each febrile neutropenia event with a unique start date during the Induction Period was defined as a separate event.\n\nProlonged severe neutropenia (SN)-Each cycle with a severe neutropenia duration greater than 5 days was counted as an event, with the date of the first Grade 4 laboratory value defined as the start date for the time-to-first event analysis.\n\nRed blood cell (RBC) transfusion on/after Week 5-Each RBC transfusion with a unique start date on/after Week 5 on study during the Induction Period was defined as a separate event.",
+          "measure": "Major Adverse Hematologic Events (MAHE) (Composite Endpoint)",
+          "timeFrame": "Induction Period. From date of randomization, 21 day treatment cycles to a maximum of 4 cycles or until (if earlier) disease progression, unacceptable toxicity, or discontinuation by the patient or investigator, assessed up to a maximum of 409 days."
+        },
+        {
+          "description": "For all patients, the Response Evaluation Criteria In Solid Tumors Criteria (RECIST v1.1) tumor response data were used to determine each patient's visit response (TPR = time point response). Per RECIST v1.1 for target lesions and assessed by CT/MRI: Complete Response (CR), Disappearance of all target lesions; Partial Response (PR), \\>=30% decrease in the sum of the longest diameters of target lesions; Progressive Disease (PD), \\>=20% increase in the sum of the longest diameter of target lesions, Stable Disease, neither sufficient shrinkage or increase to quality for PR or PD. Objective Response Rate (ORR) = CR + PR. The TPR at each visit was determined in 2 ways: (1) derived programmatically at the time of analysis using the information from target lesions, non-target lesions, and new lesions based on data collected through eCRF; and (2) judged by the investigator as collected in the eCRF. Results shown here are from the programmatically derived assessments.",
+          "measure": "Best Overall Response",
+          "timeFrame": "From date of randomization, up to four 21-day cycles of Induction therapy, followed by 21 day cycles of Maintenance therapy until disease progression, unacceptable toxicity or discontinuation by the patient or investigator, assessed up to 724 days."
+        },
+        {
+          "description": "Duration of Response (DOR) is the time between first response by RECIST Version 1.1 of CR or PR and the first date that progressive disease is documented by RECIST Version 1.1, or death. Patients who do not experience PD or death will be censored at the last tumor assessment date. Only those patients with confirmed responses will be included in this analysis.",
+          "measure": "Duration of Objective Response (Complete Response or Partial Response)",
+          "timeFrame": "From date of randomization, up to four 21-day cycles of Induction therapy, followed by 21 day cycles of Maintenance therapy until disease progression, unacceptable toxicity or discontinuation by the patient or investigator, assessed up to 724 days."
+        },
+        {
+          "description": "Progression-free survival (PFS) was defined as the time (number of months) from date of randomization until date of documented radiologic disease progression per RECIST v1.1 or death due to any cause, whichever came first.",
+          "measure": "Progression-Free Survival",
+          "timeFrame": "From date of randomization, up to four 21-day cycles of Induction therapy, followed by 21 day cycles of Maintenance therapy until disease progression, unacceptable toxicity or discontinuation by the patient or investigator, assessed up to 724 days."
+        },
+        {
+          "description": "The criterion for identifying febrile neutropenia was if the preferred term for an adverse event was \"FEBRILE NEUTROPENIA.\" Any occurrence of a febrile neutropenia event during the induction treatment period is defined as a binary variable (Yes or No); Yes if total number of febrile neutropenia events ≥ 1 is observed, No for other scenarios. Each febrile neutropenia event with a unique start date during the induction treatment period was defined as a separate event.",
+          "measure": "Number of Participants With at Least 1 Occurrence of Febrile Neutropenia",
+          "timeFrame": "Induction Period. From date of randomization, 21 day treatment cycles to a maximum of 4 cycles or until (if earlier) disease progression, unacceptable toxicity, or discontinuation by the patient or investigator, assessed up to a maximum of 409 days."
+        },
+        {
+          "description": "The occurrence of Grade 3 and 4 hematologic toxicities was a binary endpoint. If a patient had at least 1 cycle with at least 1 Grade 3 or 4 hematologic toxicities during the Induction Period, the patient was assigned as \"Yes\" to the occurrence of Grade 3 and 4 hematologic toxicities; otherwise, it was \"No\". If a patient did not have an event, the value of 0 was assigned to that patient.",
+          "measure": "Number of Participants With at Least 1 Occurrence of Grade 3 or 4 Hematologic Laboratory Abnormalities",
+          "timeFrame": "Induction Period. From date of randomization, 21 day treatment cycles to a maximum of 4 cycles or until (if earlier) disease progression, unacceptable toxicity, or discontinuation by the patient or investigator, assessed up to a maximum of 409 days."
+        },
+        {
+          "description": "Any ESA administration in a cycle during the Induction Period was defined as a separate event. A patient with at least 1 cycle with ESA administration during an induction cycle or the Induction Period was considered to have occurrence of ESA administration. The criterion to select proper records was as follows: If the chemical subgroup from WHO-DD Version September 2017 (ie TEXT4 for CODE4) takes the value \"OTHER ANTIANEMIC PREPARATIONS,\" the medication was classified as ESAs.",
+          "measure": "Number of Participants With at Least 1 Occurrence of Erythropoiesis Stimulating Agent (ESA) Administration",
+          "timeFrame": "Induction Period. From date of randomization, 21 day treatment cycles to a maximum of 4 cycles or until (if earlier) disease progression, unacceptable toxicity, or discontinuation by the patient or investigator, assessed up to a maximum of 409 days."
+        },
+        {
+          "description": "Any occurrence of a platelet transfusion during the induction treatment period was defined as a binary variable (Yes or No); Yes if total number of febrile neutropenia events ≥ 1 is observed, No for other scenarios. If the patient did not have an event, the value of 0 was assigned to that patient. Each platelet transfusion event with a unique start date during the induction treatment period was defined as a separate event.",
+          "measure": "Number of Participants With at Least 1 Occurrence of Platelet Transfusion",
+          "timeFrame": "Induction Period. From date of randomization, 21 day treatment cycles to a maximum of 4 cycles or until (if earlier) disease progression, unacceptable toxicity, or discontinuation by the patient or investigator, assessed up to a maximum of 409 days."
+        },
+        {
+          "description": "Any occurrence of an infection SAE during the induction treatment period was defined as a binary variable (Yes or No); Yes if total number of febrile neutropenia events ≥ 1 is observed, No for other scenarios. If the patient did not have an event, the value of 0 was assigned to that patient. The criterion for identifying the proper infection SAE records was as follows: if the system organ class (SOC) from Medical Dictionary for Regulatory Activities (MedDRA) Version 20.1 takes value \"INFECTIONS AND INFESTATIONS,\" and the AE was a serious event.",
+          "measure": "Number of Participants With at Least 1 Occurrence of Infection Serious Adverse Events (SAEs)",
+          "timeFrame": "Induction Period. From date of randomization, 21 day treatment cycles to a maximum of 4 cycles or until (if earlier) disease progression, unacceptable toxicity, or discontinuation by the patient or investigator, assessed up to a maximum of 409 days."
+        },
+        {
+          "description": "Any occurrence of a pulmonary SAE during the induction treatment period was defined as a binary variable (Yes or No); Yes if total number of febrile neutropenia events ≥ 1 is observed, No for other scenarios. If the patient did not have an event, the value of 0 was assigned to that patient. Each pulmonary infection SAE with a unique start date during the induction treatment period was defined as separate event. The criterion for identifying the proper pulmonary infection SAE records was as follows:\n\nThe SOC from MedDRA Version 20.1 took the value \"INFECTIONS AND INFESTATIONS,\" the adverse event was a serious event, and the PT took values from the following list of PTs under the category of pulmonary infection adverse events: bronchiolitis, bronchitis, infectious pleural effusion, influenza, pneumonia, pneumonia bacterial, respiratory tract infection, upper respiratory tract infection, and viral upper respiratory tract infection.",
+          "measure": "Number of Participants With at Least 1 Occurrence of Pulmonary Infection Serious Adverse Events (SAEs)",
+          "timeFrame": "Induction Period. From date of randomization, 21 day treatment cycles to a maximum of 4 cycles or until (if earlier) disease progression, unacceptable toxicity, or discontinuation by the patient or investigator, assessed up to a maximum of 409 days."
+        },
+        {
+          "description": "Occurrence of an IV antibiotics administration during the induction treatment period is defined as a binary variable (Yes or No); Yes if total number of IV antibiotics administration ≥ 1 is observed, No for other scenarios. Each IV antibiotic with a unique start date during the induction treatment period will be defined as a separate event. The criteria for identifying an IV antibiotic administration event was (1) if the therapeutic subgroup from WHO-DD Version September 2017 (ie, TEXT2 for CODE2) takes the value \"ANTIBACTERIALS FOR SYSTEMIC USE,\" and (2) the route of medication was \"intravenous\" or the route was \"other\" with the detailed specification as \"IVPB.\"",
+          "measure": "Number of Participants With at Least 1 Occurrence of IV Antibiotic Uses",
+          "timeFrame": "Induction Period. From date of randomization, 21 day treatment cycles to a maximum of 4 cycles or until (if earlier) disease progression, unacceptable toxicity, or discontinuation by the patient or investigator, assessed up to a maximum of 409 days."
+        },
+        {
+          "description": "Induction period duration of exposure (days) = Day 1 of last induction cycle - Cycle 1 Day 1 of induction phase + 21. Maintenance period duration of exposure (days) = Day 1 of the last maintenance cycle -Cycle 1 Day 1 of maintenance phase + 21.",
+          "measure": "Duration of Study Drug Exposure (Induction Period and Maintenance Period)",
+          "timeFrame": "From date of first dose, up to four 21-day cycles of Induction therapy, followed by 21 day cycles of Maintenance therapy until disease progression, unacceptable toxicity or discontinuation by the patient or investigator, assessed up to 1162 days."
+        },
+        {
+          "description": "Patients were considered to have started a cycle if they have received at least one dose of any study drug (carboplatin, etoposide, atezolizumab or trilaciclib).",
+          "measure": "Number of Cycles Completed (Induction Period and Maintenance Period)",
+          "timeFrame": "From date of first dose, up to four 21-day cycles of Induction therapy, followed by 21 day cycles of Maintenance therapy until disease progression, unacceptable toxicity or discontinuation by the patient or investigator, assessed up to 49 cycles."
+        },
+        {
+          "description": "Relative dose intensity is defined as 100% times the actual dose intensity divided by the planned dose intensity. The planned dose intensity is defined as the cumulative planned dose through the study divided by (number of cycles \\* 3 weeks)",
+          "measure": "Relative Dose Intensity of Trilaciclib/Placebo, Carboplatin, Etoposide, Atezolizumab (Induction Period) and Atezolizumab (Maintenance Period)",
+          "timeFrame": "From date of first dose, up to four 21-day cycles of Induction therapy, followed by 21 day cycles of Maintenance therapy until disease progression, unacceptable toxicity or discontinuation by the patient or investigator, assessed up to 724 days."
+        },
+        {
+          "description": "After Cycle 1, patients need to meet pre-specified laboratory parameter criteria before initiating Cycle 2 and each subsequent cycle of chemotherapy. A \"Cycle Day Status\" page asks if the cycle was delayed. If the start of the current cycle was delayed (the site answers \"Yes\"), this will be counted as a delay. Cycle delays could occur for management of toxicity (hematologic or non-hematologic) or for administrative/logistic reasons. The reason for each cycle delay was captured in the eCRF if it was related to AEs. Reasons other than AEs were not captured.",
+          "measure": "Number of Participants With Any Cycle Delays and the Number of Cycles Delayed (Induction Period)",
+          "timeFrame": "Induction Period. From date of first dose, 21 day treatment cycles to a maximum of 4 cycles or until (if earlier) disease progression, unacceptable toxicity, or discontinuation by the patient or investigator, assessed up to a maximum of 409 days."
+        },
+        {
+          "description": "After Cycle 1, patients need to meet pre-specified laboratory parameter criteria before initiating Cycle 2 and each subsequent cycle of chemotherapy. A \"Cycle Day Status\" page asks if the cycle was delayed. If the start of the current cycle was delayed (the site answers \"Yes\"), this will be counted as a delay. Cycle delays could occur for management of toxicity (hematologic or non-hematologic) or for administrative/logistic reasons. The reason for each cycle delay was captured in the eCRF if it was related to AEs. Reasons other than AEs were not captured.",
+          "measure": "Number of Participants With Any Cycle Delays and the Number of Cycles Delayed (Maintenance Period)",
+          "timeFrame": "Maintenance Period. From date of first maintenance dose, 21 day cycles of Maintenance therapy until disease progression, unacceptable toxicity or discontinuation by the patient or investigator, assessed up to 1160 days."
+        },
+        {
+          "description": "Missed doses are identified on the dosing page of each study drug based on the question \"Was the dose given?\". The missed dose information will be obtained for each study drug. For a study drug, if the last record of response to question \"Was the dose given?\" is No, it will not be considered as a missed dose but instead considered to be end of treatment if both criteria below are met: (1) No other study drugs are given on the same day, and (2) No study drugs are given subsequently.",
+          "measure": "Number of Participants With Any Missed Doses [for Each Study Drug: Trilaciclib/Placebo, Carboplatin and Etoposide] (Induction Period)",
+          "timeFrame": "Induction Period. From date of first dose, 21 day treatment cycles to a maximum of 4 cycles or until (if earlier) disease progression, unacceptable toxicity, or discontinuation by the patient or investigator, assessed up to a maximum of 409 days."
+        },
+        {
+          "description": "Missed doses are identified on the dosing page of each study drug based on the question \"Was the dose given?\". The missed dose information will be obtained for each study drug. For a study drug, if the last record of response to question \"Was the dose given?\" is No, it will not be considered as a missed dose but instead considered to be end of treatment if both criteria below are met: (1) No other study drugs are given on the same day, and (2) No study drugs are given subsequently.",
+          "measure": "Number of Participants With Any Missed Doses of Atezolizumab (Overall Treatment Period)",
+          "timeFrame": "From date of first dose, up to four 21-day cycles of Induction therapy, followed by 21 day cycles of Maintenance therapy until disease progression, unacceptable toxicity or discontinuation by the patient or investigator, assessed up to 1162 days."
+        },
+        {
+          "description": "Dose interruptions were defined as interruption of infusion, regardless of whether the study drug was continued after the interruption.",
+          "measure": "Number of Participants With Any Dose Interruptions [for Each Study Drug: Trilaciclib/Placebo, Carboplatin and Etoposide] (Induction Period)",
+          "timeFrame": "Induction Period. From date of first dose, 21 day treatment cycles to a maximum of 4 cycles or until (if earlier) disease progression, unacceptable toxicity, or discontinuation by the patient or investigator, assessed up to a maximum of 409 days."
+        },
+        {
+          "description": "Dose interruptions were defined as interruption of infusion, regardless of whether the study drug was continued after the interruption.",
+          "measure": "Number of Participants With Any Interrupted Doses of Atezolizumab (Overall Treatment Period)",
+          "timeFrame": "From date of first dose, up to four 21-day cycles of Induction therapy, followed by 21 day cycles of Maintenance therapy until disease progression, unacceptable toxicity or discontinuation by the patient or investigator, assessed up to 1162 days."
+        },
+        {
+          "description": "No dose reductions were allowed for trilaciclib or atezolizumab during the study.",
+          "measure": "Number of Participants With Any Dose Reductions of Carboplatin and Etoposide (Induction Period)",
+          "timeFrame": "Induction Period. From date of first dose, 21 day treatment cycles to a maximum of 4 cycles or until (if earlier) disease progression, unacceptable toxicity, or discontinuation by the patient or investigator, assessed up to a maximum of 409 days."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Daniel D, Kuchava V, Bondarenko I, Ivashchuk O, Reddy S, Jaal J, Kudaba I, Hart L, Matitashvili A, Pritchett Y, Morris SR, Sorrentino JA, Antal JM, Goldschmidt J. Trilaciclib prior to chemotherapy and atezolizumab in patients with newly diagnosed extensive-stage small cell lung cancer: A multicentre, randomised, double-blind, placebo-controlled Phase II trial. Int J Cancer. 2021 May 15;148(10):2557-2570. doi: 10.1002/ijc.33453. Epub 2021 Jan 12.",
+          "pmid": "33348420",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Weiss J, Goldschmidt J, Andric Z, Dragnev KH, Gwaltney C, Skaltsa K, Pritchett Y, Antal JM, Morris SR, Daniel D. Effects of Trilaciclib on Chemotherapy-Induced Myelosuppression and Patient-Reported Outcomes in Patients with Extensive-Stage Small Cell Lung Cancer: Pooled Results from Three Phase II Randomized, Double-Blind, Placebo-Controlled Studies. Clin Lung Cancer. 2021 Sep;22(5):449-460. doi: 10.1016/j.cllc.2021.03.010. Epub 2021 Mar 26.",
+          "pmid": "33895103",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Abraham I, Onyekwere U, Deniz B, Moran D, Chioda M, MacDonald K, Huang H. Trilaciclib and the economic value of multilineage myeloprotection from chemotherapy-induced myelosuppression among patients with extensive-stage small cell lung cancer treated with first-line chemotherapy. J Med Econ. 2021 Nov;24(sup1):71-83. doi: 10.1080/13696998.2021.2014163.",
+          "pmid": "34873975",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Zeng R, Liu F, Fang C, Yang J, Luo L, Yue P, Gao B, Dong Y, Xiang Y. PIV and PILE Score at Baseline Predict Clinical Outcome of Anti-PD-1/PD-L1 Inhibitor Combined With Chemotherapy in Extensive-Stage Small Cell Lung Cancer Patients. Front Immunol. 2021 Oct 29;12:724443. doi: 10.3389/fimmu.2021.724443. eCollection 2021.",
+          "pmid": "34777341",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Hussein M, Maglakelidze M, Richards DA, Sabatini M, Gersten TA, Lerro K, Sinielnikov I, Spira A, Pritchett Y, Antal JM, Malik R, Beck JT. Myeloprotective Effects of Trilaciclib Among Patients with Small Cell Lung Cancer at Increased Risk of Chemotherapy-Induced Myelosuppression: Pooled Results from Three Phase 2, Randomized, Double-Blind, Placebo-Controlled Studies. Cancer Manag Res. 2021 Aug 9;13:6207-6218. doi: 10.2147/CMAR.S313045. eCollection 2021.",
+          "pmid": "34408488",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Ferrarotto R, Anderson I, Medgyasszay B, Garcia-Campelo MR, Edenfield W, Feinstein TM, Johnson JM, Kalmadi S, Lammers PE, Sanchez-Hernandez A, Pritchett Y, Morris SR, Malik RK, Csoszi T. Trilaciclib prior to chemotherapy reduces the usage of supportive care interventions for chemotherapy-induced myelosuppression in patients with small cell lung cancer: Pooled analysis of three randomized phase 2 trials. Cancer Med. 2021 Sep;10(17):5748-5756. doi: 10.1002/cam4.4089. Epub 2021 Aug 18.",
+          "pmid": "34405547",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Roche-Genentech"
+        }
+      ],
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "G1 Therapeutics, Inc."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2020-10-29",
+        "type": "ACTUAL"
+      },
+      "dispFirstPostDateStruct": {
+        "date": "2022-05-06",
+        "type": "ACTUAL"
+      },
+      "dispFirstSubmitDate": "2019-07-18",
+      "dispFirstSubmitQcDate": "2022-04-08",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-09-25",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-09-05",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2018-08-17",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2022-05-06",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2022-01-07",
+      "resultsFirstSubmitQcDate": "2022-04-08",
+      "startDateStruct": {
+        "date": "2017-06-29",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2025-09",
+      "studyFirstPostDateStruct": {
+        "date": "2017-02-02",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2017-02-01",
+      "studyFirstSubmitQcDate": "2017-02-01"
+    }
+  }
+}

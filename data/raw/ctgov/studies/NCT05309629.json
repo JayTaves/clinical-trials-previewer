@@ -1,0 +1,301 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants received intravenous infusions of QL1706 5mg/kg in combination with carboplatin to achieve an initial target area under the concentration-time curve (AUC) of 5 mg/mL/min followed by etoposide 100 mg/m\\^2 on Day 1 of every 21-day cycle for 4-6 cycles. On Days 2 and 3 of every 21-day cycle, etoposide 100 mg/m\\^2 was administered alone for 4-6 cycles. Thereafter, participants received maintenance QL1706 5mg/kg on Day 1 of every 21-day cycle until progressive disease, intolerable toxicity, withdrawal of consent, death, or study termination by the Sponsor.",
+          "interventionNames": [
+            "Drug: QL1706",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "QL1706+chemotherapy",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "QL1706+chemotherapy"
+          ],
+          "description": "Intravenous infusions of QL1706 5mg/kg on Day 1 of every 21-day cycle.",
+          "name": "QL1706",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "QL1706+chemotherapy"
+          ],
+          "description": "Carboplatin intravenous infusion to achieve an initial target AUC of 5 mg/mL/min was administered on Day 1 of each 21-day cycle for 4-6 cycles.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "QL1706+chemotherapy"
+          ],
+          "description": "Etoposide intravenous infusion was administered at a dose of 100 mg/m\\^2 on Days 1, 2, and 3 of each 21-day cycle for 4-6 cycles.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small-cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Hangzhou",
+          "country": "China",
+          "facility": "Zhejiang Cancer Hospital",
+          "geoPoint": {
+            "lat": 30.29365,
+            "lon": 120.16142
+          },
+          "state": "Zhejiang",
+          "zip": "310022"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is an open label, phase 2 clinical study to evaluate the safety, tolerability, efficacy, pharmacokinetic (PK) profile, and immunogenicity of QL1706 plus carboplatin and etoposide as first-line therapy in patients with extensive-stage small cell lung cancer."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 40,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Subjects participate voluntarily and sign informed consent.\n2. Histologically or cytologically confirmed ES-SCLC (per the Veterans Administration Lung Study Group \\[VALG\\] staging system)\n3. No prior systemic treatment for ES-SCLC\n4. Eastern Cooperative Oncology Group performance status of 0 or 1\n5. Measurable disease, as defined by RECIST v1.1\n6. Adequate hematologic and end organ function\n\nExclusion Criteria:\n\n1. Active or untreated central nervous system (CNS) metastases as determined by computed tomography (CT) or magnetic resonance imaging (MRI) evaluation\n2. Active, known or suspected autoimmune disease\n3. History of idiopathic pulmonary fibrosis, organizing pneumonia, drug-induced pneumonitis, idiopathic pneumonitis, radiation pneumonia requiring steroid treatment or evidence of active pneumonitis on screening chest CT scan. History of radiation pneumonitis in the radiation field (fibrosis) is permitted.\n4. Positive test result for human immunodeficiency virus (HIV)\n5. Active hepatitis B or hepatitis C\n6. Significant cardiovascular disease",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Safety and Efficacy Study of First-line Treatment With QL1706 Plus Chemotherapy in Extensive-Stage Small Cell Lung Cancer",
+      "nctId": "NCT05309629",
+      "officialTitle": "An Open-label Phase 2 Study of QL1706 Plus Carboplatin and Etoposide as First-line Treatment in Patients With Extensive-stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "QL1706-209"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Qilu Pharmaceutical Co., Ltd."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "An AE was defined as any untoward medical occurrence in a participant administered a study treatment and which does not necessarily have to have a causal relationship with this treatment. An AE can therefore be any unfavorable and unintended sign, symptom, or disease temporally associated with the use of a medicinal product or protocol-specified procedure, whether or not considered related to the study treatment or protocol-specified procedure. Any worsening (i.e., any clinically significant adverse change in frequency and/or intensity) of a pre-existing condition that is temporally associated with the use of study treatment, is also an AE. The number of all participants who experienced at least one AE is presented.",
+          "measure": "Number of Participants Who Experienced At Least One Adverse Event (AE)",
+          "timeFrame": "Up to approximately 2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The efficacy outcome of objective response rate (ORR) as assessed by the investigator using RECIST v1.1",
+          "measure": "Percentage of Participants With Objective Response (OR)",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "description": "The efficacy outcome of DOR as assessed by the investigator using RECIST v1.1",
+          "measure": "Duration of Response (DOR)",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "description": "The efficacy outcome of PFS as assessed by the investigator using RECIST v1.1",
+          "measure": "Duration of Progression-Free Survival (PFS)",
+          "timeFrame": "Up to approximately 2 years"
+        },
+        {
+          "description": "Baseline until death from any cause",
+          "measure": "Duration of Overall Survival (OS)",
+          "timeFrame": "Up to approximately 2 years and a half"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Qilu Pharmaceutical Co., Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2024-12-13",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-01-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-01-16",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2023-02-01",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2022-04-18",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2022-11",
+      "studyFirstPostDateStruct": {
+        "date": "2022-04-04",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-03-25",
+      "studyFirstSubmitQcDate": "2022-03-25"
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D000236",
+          "term": "Adenoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D018301",
+          "term": "Neoplasms, Mesothelial"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008654",
+          "term": "Mesothelioma"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Mesothelioma"
+        },
+        {
+          "label": "all cancer types"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Mesothelioma, Small Cell Lung Cancer, NSCLC"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Rochester",
+          "country": "United States",
+          "facility": "Mayo Validation Support Services 3050 Superior Drive NW",
+          "geoPoint": {
+            "lat": 44.02163,
+            "lon": -92.4699
+          },
+          "state": "Minnesota",
+          "zip": "55901"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Testing Mayo Clinic cancer patients with the results being correlated with prior patient therapy, performance status, and extent of disease.",
+      "detailedDescription": "This study will be conducted in two phases.\n\nDuring the Feasibility Phase, specimens from any tumor will be sent to the central DiaTech MiCK assay laboratory to determine the ease of sample acquisition, processing, transport, and assay interpretation.\n\nOnce DiaTech has completed analyses for the feasibility phase specimens and has confirmed that the sample acquisition, processing, transport, and assay interpretation are appropriate, we will proceed with the Demonstration Phase.\n\nDuring the Mesothelioma Demonstration Phase, 20 mesothelioma samples will be assayed and the results will be correlated with prior patient therapy, performance status, and extent of disease."
+    },
+    "designModule": {
+      "bioSpec": {
+        "description": "Human cancerous tumor.",
+        "retention": "SAMPLES_WITH_DNA"
+      },
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 21,
+        "type": "ACTUAL"
+      },
+      "patientRegistry": true,
+      "studyType": "OBSERVATIONAL",
+      "targetDuration": "1 Year"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 20 subjects diagnosed with mesothelioma and 10 diagnosed with any malignancy.\n\nExclusion Criteria:\n\n* patients that a sample cannot obtained for testing.",
+      "healthyVolunteers": true,
+      "minimumAge": "18 Years",
+      "samplingMethod": "PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "20 subjects diagnosed with mesothelioma and 10 diagnosed with any malignancy."
+    },
+    "identificationModule": {
+      "acronym": "MiCK Assay",
+      "briefTitle": "Validation of the MiCK Assay",
+      "nctId": "NCT01770665",
+      "officialTitle": "Mayo Clinic Validation of the MiCK Assay",
+      "orgStudyIdInfo": {
+        "id": "MAYO1000"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Pierian Biosciences"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Complete response and survival",
+          "timeFrame": "1 year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Pierian Biosciences"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2016-09",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2016-09-16",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-09-14",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2015-01",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2012-06"
+      },
+      "statusVerifiedDate": "2016-09",
+      "studyFirstPostDateStruct": {
+        "date": "2013-01-18",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2013-01-16",
+      "studyFirstSubmitQcDate": "2013-01-16",
+      "whyStopped": "Assay being revised and re-validated."
+    }
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "ZG006 10 mg Q2W",
+          "interventionNames": [
+            "Drug: ZG006"
+          ],
+          "label": "ZG006",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Investigator-selected chemotherapy, such as topotecan.",
+          "interventionNames": [
+            "Drug: Topotecan"
+          ],
+          "label": "Investigator-Selected Chemotherapy",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "ZG006"
+          ],
+          "description": "ZG006 will be administered as an intravenous (IV) infusion.",
+          "name": "ZG006",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Investigator-Selected Chemotherapy"
+          ],
+          "description": "Topotecan will be administered per local standard of care",
+          "name": "Topotecan",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai Chest Hospital",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "state": "Shanghai Municipality",
+          "status": "RECRUITING",
+          "zip": "200030"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The main objective is to compare ZG006 with Investigator-Selected Chemotherapy on prolonging overall survival (OS)."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 420,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Fully understand the study and voluntarily sign the informed consent form;\n* Male or female 18\\~75 years of age;\n* Eastern Cooperative Oncology Group(ECOG) Performance Status of 0 or 1;\n* Life expectancy ≥ 3 months;\n* Histologically or cytologically confirmed Small Cell Lung Cancer.\n\nExclusion Criteria:\n\n* Participants were deemed unsuitable for participating in the study by the investigator for any reason.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Study Comparing ZG006 With Investigator-Selected Chemotherapy in Participants With Relapsed Small Cell Lung Cancer",
+      "nctId": "NCT07189455",
+      "officialTitle": "A Multicenter, Randomized, Controlled, Open-Label Phase III Study Evaluating the Efficacy and Safety of ZG006 for Injection Compared With Investigator-Selected Chemotherapy in Participants With Relapsed Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "ZG006-006"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Suzhou Zelgen Biopharmaceuticals Co.,Ltd"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "Up to approximately 3 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Number of participants with adverse events (AEs)",
+          "timeFrame": "Up to approximately 3 years"
+        },
+        {
+          "measure": "Serum Concentrations of ZG006",
+          "timeFrame": "Up to approximately 3 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Suzhou Zelgen Biopharmaceuticals Co.,Ltd"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2028-12",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-01-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-12-30",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2028-10",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2025-12-12",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2025-12",
+      "studyFirstPostDateStruct": {
+        "date": "2025-09-24",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-09-16",
+      "studyFirstSubmitQcDate": "2025-09-16"
+    }
+  }
+}

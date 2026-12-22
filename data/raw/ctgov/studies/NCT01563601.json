@@ -1,0 +1,301 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C520962",
+          "term": "obatoclax"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "C061400",
+          "term": "etoposide phosphate"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Drug: Obatoclax Mesylate, Carboplatine and Etoposide"
+          ],
+          "label": "Obatoclax mesylate, Carboplatin and Etoposide (CEO)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: Carboplatin and Etoposide"
+          ],
+          "label": "Carboplatin and Etoposide (CE)",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Obatoclax mesylate, Carboplatin and Etoposide (CEO)"
+          ],
+          "description": "Obatoclax Mesylate:\n\n30 mg fixed dose;administered IV on days 1-3 every 21 days for 6 cycles. Maintenance therapy (optional and only if documented CR or PR) with obatoclax mesylate is administered at the same IV dose on days 1-3 every 21 days until disease progression or death.\n\nCarboplatin:\n\nDose targeted at AUC of 5; administered IV on Day 1 only every 21 days for 6 cycles\n\nEtoposide:\n\n100mg/m2 administered IV on Days 1-3 every 21days for 6 cycles",
+          "name": "Obatoclax Mesylate, Carboplatine and Etoposide",
+          "otherNames": [
+            "Obatoclax: CEP-41601",
+            "Carboplatin: Paraplatin",
+            "Etoposide: Eposin, Neoposid, Vepesid, Etopophos"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Carboplatin and Etoposide (CE)"
+          ],
+          "description": "Carboplatin:\n\nDose targeted at AUC of 5 administered IV on Day 1 only every 21 days for 6 cycles.\n\nEtoposide:\n\n100mg/m2 administered IV on Days 1-3 every 21 days for 6 cycles",
+          "name": "Carboplatin and Etoposide",
+          "otherNames": [
+            "Carboplatin: Paraplatin",
+            "Etoposide: Eposin, Neoposid, Vepesid, Etopophos"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small Cell Lung Cancer"
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a randomized, multi-center, open-label study of approximately 24 months duration (including follow up survival) to evaluate the safety and efficacy of obatoclax mesylate in combination with carboplatin and etoposide versus carboplatin and etoposide alone in chemotherapy-naive patients with extensive-stage small cell lung cancer."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* The patient has histologic or cytologic confirmation (upon local review) of small cell lung cancer (SCLC).\n* The patient has extensive-stage small cell lung cancer (ES-SCLC), as defined by National Comprehensive Cancer Network (NCCN) guidelines.\n* The patient has measurable disease as assessed by Response Evaluation Criteria Response Evaluation Criteria in Solid Tumors, version 1.1 (RECIST v1.1).\n* The patient has not received any prior chemotherapy, biological agent, or investigational drug for SCLC.\n* The patient has an Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.\n* The patient is 18 years of age or older at the time informed consent is obtained.\n* The patient must be accessible for study treatment and follow-up. Patients enrolled in this study must be treated at participating study centers for all 3 days of study drug administration in either treatment group.\n* The patient has normal organ function.\n* Women of childbearing potential must have a negative serum pregnancy test 72 hours prior to study enrollment. Women of childbearing potential and men with partners of childbearing potential must use a highly effective method of contraception throughout the entire study and up to 8 weeks after the last dose of any study drug (including obatoclax maintenance). Effective contraception or birth control is defined as those with a low failure rate (less than 1% per year) when used consistently and correctly.\n* Women must not be breastfeeding.\n* Written informed consent is obtained.\n* Patients with asymptomatic brain metastases may be enrolled and if clinically indicated, may be treated with steroids to be tapered as tolerated by the patient. Patients with symptomatic brain metastases will be eligible for the study after they have received therapeutic whole brain irradiation (WBI), which must be completed at least 7 days before the day of first treatment with study drugs. Since these patients will also be treated with steroids it is recommended that steroids be tapered as clinically indicated and tolerated by the patient. The use of chronic, low-dose steroids is not contraindicated for these patients (or any other patients). Stereotactic radiation will be allowed for 1 to 3 brain metastatic lesions that meet appropriate criteria for that procedure; however, this must be discussed with the study monitor prior to consideration for enrollment into this study.\n* The patient must be willing and able to comply with study restrictions and to remain at the study center for the required duration during the study period and willing to return to the study center for the follow-up evaluation as specified in this protocol.\n\nExclusion Criteria:\n\n* The patient has had any prior systemic therapy for ES-SCLC other than radiation therapy or surgery.\n* The patient has a history of prior malignancy with the exception of cervical intraepithelial neoplasia, basal cell or squamous cell carcinoma of the skin, or other localized malignancy that has undergone potentially curative therapy and is deemed by his or her treating physician to be at low risk for recurrence for 5 years.\n* The patient has a history of hypersensitivity or allergic reactions attributed to components of the obatoclax mesylate formulation (ie, polysorbate 20 and polyethylene glycol \\[PEG\\] 300) or to carboplatin or etoposide.\n* The patient currently has leptomeningeal disease or paraneoplastic syndromes.\n* The patient has uncontrolled intercurrent illness including, but not limited to, symptomatic neurologic illness; active, uncontrolled systemic infection considered opportunistic, life-threatening, or clinically significant at the time of treatment; symptomatic congestive heart failure; unstable angina pectoris; clinically significant cardiac arrhythmia; significant pulmonary disease or hypoxia; or psychiatric illness that would limit compliance with study requirements.\n* The patient is a pregnant or lactating woman. (Any women becoming pregnant during the study will be withdrawn from the study but will be monitored for safety.)\n* The patient has a positive test result for hepatitis B surface antigen (HBsAg) or antibodies to hepatitis C virus (HCV Ab) or a known positive history of antibodies to human immunodeficiency virus (HIV) and is receiving combination antiretroviral therapy.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Efficacy and Safety of Obatoclax Mesylate in Combination With Carboplatin and Etoposide Compared With Carboplatin and Etoposide Alone in Chemotherapy-Naive Patients With Extensive-Stage Small Cell Lung Cancer",
+      "nctId": "NCT01563601",
+      "officialTitle": "A Randomized, Open-Label Study to Evaluate the Efficacy and Safety of Obatoclax Mesylate in Combination With Carboplatin and Etoposide Compared With Carboplatin and Etoposide Alone in Chemotherapy-Naive Patients With Extensive-Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "C41601/3099"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Teva Branded Pharmaceutical Products R&D, Inc."
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2011-005591-41",
+          "type": "EUDRACT_NUMBER"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "After 570 death events have been observed (Interim Analysis after 171 death events)or 24 months from last patient enrolled",
+          "measure": "Overall survival (OS): Time to Death",
+          "timeFrame": "24 months from last patient enrolled"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Randomization to Date of First Documented Disease Progression or Death for up to 24 months from last patient enrolled",
+          "measure": "Progression-Free Survival (PFS)",
+          "timeFrame": "24 months from last patient enrolled"
+        },
+        {
+          "description": "First Response to Disease Progression or Death up to 24 months from last patient enrolled",
+          "measure": "Duration of Response",
+          "timeFrame": "24 months from last patient enrolled"
+        },
+        {
+          "measure": "Objective Response Rate (Complete Response or Partial Response)",
+          "timeFrame": "37 months"
+        },
+        {
+          "description": "This is assessed with the European Organization for Research and Treatment of Cancer(EORTC)QLQ-C30 and EORTC QLQ-LC13 questionnaires",
+          "measure": "Quality of Life",
+          "timeFrame": "37 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Cephalon"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2018-01",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2012-08-15",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2012-08-14",
+      "overallStatus": "WITHDRAWN",
+      "primaryCompletionDateStruct": {
+        "date": "2016-05",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2012-08"
+      },
+      "statusVerifiedDate": "2012-08",
+      "studyFirstPostDateStruct": {
+        "date": "2012-03-27",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2012-03-15",
+      "studyFirstSubmitQcDate": "2012-03-23",
+      "whyStopped": "Business Decision"
+    }
+  }
+}

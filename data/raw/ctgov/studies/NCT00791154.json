@@ -1,0 +1,427 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D010997",
+          "term": "Pleural Neoplasms"
+        },
+        {
+          "id": "D010996",
+          "term": "Pleural Effusion"
+        },
+        {
+          "id": "D010995",
+          "term": "Pleural Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D016066",
+          "term": "Pleural Effusion, Malignant"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C545764",
+          "term": "ganitumab"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "C524459",
+          "term": "rilotumumab"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "removedCountries": [
+        "Belgium",
+        "Czechia",
+        "France",
+        "Hungary",
+        "India",
+        "Italy",
+        "Netherlands",
+        "Philippines",
+        "Poland",
+        "Romania",
+        "Russia",
+        "South Korea",
+        "Spain",
+        "Taiwan",
+        "United Kingdom",
+        "United States"
+      ],
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Blinded AMG 479 study drug and carboplatin or cisplatin and etoposide",
+          "interventionNames": [
+            "Drug: AMG 479",
+            "Drug: Etoposide",
+            "Drug: Carboplatin",
+            "Drug: Cisplatin"
+          ],
+          "label": "ARM A",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Blinded AMG 102 study drug and carboplatin or cisplatin and etoposide",
+          "interventionNames": [
+            "Drug: Etoposide",
+            "Drug: AMG 102",
+            "Drug: Carboplatin",
+            "Drug: Cisplatin"
+          ],
+          "label": "ARM B",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Blinded placebo and carboplatin or cisplatin and etoposide",
+          "interventionNames": [
+            "Drug: Etoposide",
+            "Drug: Placebo",
+            "Drug: Carboplatin",
+            "Drug: Cisplatin"
+          ],
+          "label": "ARM C",
+          "type": "PLACEBO_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "ARM A"
+          ],
+          "description": "AMG 479 is administered to subjects",
+          "name": "AMG 479",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "ARM A",
+            "ARM B",
+            "ARM C"
+          ],
+          "description": "Etoposide is administered to subjects",
+          "name": "Etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "ARM C"
+          ],
+          "description": "Placebo is administered with Carboplatin and Etoposide",
+          "name": "Placebo",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "ARM B"
+          ],
+          "description": "AMG 102 is administered to subjects",
+          "name": "AMG 102",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "ARM A",
+            "ARM B",
+            "ARM C"
+          ],
+          "description": "Carboplatin is administered to some subjects in combination",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "ARM A",
+            "ARM B",
+            "ARM C"
+          ],
+          "description": "Cisplatin is administered to some subjects in combination",
+          "name": "Cisplatin",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer",
+        "Small Cell Lung Cancer",
+        "Solid Tumors",
+        "Extensive-stage Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Extensive disease",
+        "Extrathoracic metasasis",
+        "Malignant pericardial effusion",
+        "Malignant pleural effusion",
+        "Contralateral hilar adenopathy"
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This trial is titled \"A Phase 1b/2 trial of AMG 479 or AMG 102 with Platinum-Based Chemotherapy as First-Line Treatment for Extensive Stage Small-Cell Lung Cancer (SCLC).\"\n\nPart 1, the phase 1b portion of this study, is a multicenter, open-label investigation to identify safe dose levels of either AMG 102 or AMG 479 in combination with etoposide plus cisplatin or carboplatin in subjects with previously untreated extensive stage SCLC.\n\nPart 2, the phase 2 portion of this study, is a multicenter, double-blind, 3-arm investigation to evaluate overall survival of either AMG 102 or AMG 479 in combination with platinum-based chemotherapy."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 213,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria\n\n* Histologically or cytologically confirmed SCLC\n* Extensive disease, defined by at least one of the following:\n* No limited disease (ie, no disease confined to the ipsilateral hemithorax, which can be safely encompassed within a tolerable radiation field)\n* Extrathoracic metastases\n* Malignant pericardial or pleural effusion\n* Contralateral hilar adenopathy\n* Measurable or nonmeasurable disease, as defined by modified RECIST\n* Eastern Cooperative Oncology Group (ECOG) status 0 or 1\n* ≥18 years old\n* Life expectancy (with therapy) ≥3 months\n* Adequate hematologic, hepatic, coagulation, renal, and metabolic function\n* Diabetes, if present, must be controlled, with glycosylated hemoglobin (HbA1C) ≤ 8% and fasting glucose levels ≤160 mg/dL\n\nKey Exclusion Criteria\n\n* Prior chemotherapy, chemoradiation, or investigational agent for SCLC\n* Prior radiotherapy to \\>25% of the bone marrow\n* Symptomatic or untreated central nervous system metastases (with exceptions)\n* Currently or previously treated with biologic, immunologic or other therapies for SCLC\n* Current serious or nonhealing wound or ulcer\n* History of prior concurrent other malignancy (with exceptions)\n* Thorombosis or vascular ischemic events within the last 12 months such as DVT, PE, TIA or MI\n* Any clinically significant medical condition other than cancer (eg, cardiovascular disease or COPD), which could interfere with the safe delivery of study treatment or risk of toxicity",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "SCLC",
+      "briefTitle": "QUILT-2.013: First-Line Treatment for Extensive Stage Small Cell Lung Cancer",
+      "nctId": "NCT00791154",
+      "officialTitle": "QUILT-2.013 A Phase 1b/2 Trial of AMG 479 or AMG 102 in Combination With Platinum-based Chemotherapy as First-Line Treatment for Extensive Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "QUILT-2.013"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "NantCell, Inc."
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "NantCell",
+          "id": "NCT00791154",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "The primary efficacy endpoint was overall survival, defined as time from randomization to death from any cause",
+          "measure": "Overall Survival in Ganitumab Treated Subjects -Phase 2",
+          "timeFrame": "Time from randomization to death from any cause, approximately 14 months"
+        },
+        {
+          "description": "The primary efficacy endpoint is overall survival, defined as time from randomization to death from any cause",
+          "measure": "Overall Survival in Rilotumumab Treated Subjects-Phase 2",
+          "timeFrame": "Time from randomization to death from any cause, approximately 14 months"
+        },
+        {
+          "description": "For Part 1, DLTs were defined as the incidence during the first 21 days of starting study treatment of any Grade 3 or higher hematologic or non-hematologic toxicity related to AMG 479 or AMG 102, or the combination of AMG 479 or AMG 102 with chemotherapy, except for lymphocytopenia and anemia. DLTs did not include fatigue, nausea, diarrhea, vomiting, hyperglycemia, neutropenia, thrombocytopenia, increased AST or ALT, or pulmonary embolism unless specific criteria were met as stated in protocol section 6.1.3.2.",
+          "measure": "Number of Subjects With Dose Limiting Toxicities-Phase 1",
+          "timeFrame": "First 21 days after start of study treatment"
+        }
+      ]
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "AmgenTrials clinical trials website",
+          "url": "http://www.amgentrials.com"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "NantCell, Inc."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2013-05-01",
+        "type": "ACTUAL"
+      },
+      "dispFirstPostDateStruct": {
+        "date": "2015-02-19",
+        "type": "ESTIMATED"
+      },
+      "dispFirstSubmitDate": "2015-02-02",
+      "dispFirstSubmitQcDate": "2015-02-02",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-08-23",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-08-21",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2010-02-02",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2024-08-23",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2024-04-17",
+      "resultsFirstSubmitQcDate": "2024-08-21",
+      "startDateStruct": {
+        "date": "2008-12-02",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-08",
+      "studyFirstPostDateStruct": {
+        "date": "2008-11-14",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2008-10-23",
+      "studyFirstSubmitQcDate": "2008-11-13",
+      "whyStopped": "Subjects discontinued study"
+    }
+  }
+}

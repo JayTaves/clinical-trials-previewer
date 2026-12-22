@@ -1,0 +1,864 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D061067",
+          "term": "Antibodies, Monoclonal, Humanized"
+        },
+        {
+          "id": "D000911",
+          "term": "Antibodies, Monoclonal"
+        },
+        {
+          "id": "D000906",
+          "term": "Antibodies"
+        },
+        {
+          "id": "D007136",
+          "term": "Immunoglobulins"
+        },
+        {
+          "id": "D007162",
+          "term": "Immunoproteins"
+        },
+        {
+          "id": "D001798",
+          "term": "Blood Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D012712",
+          "term": "Serum Globulins"
+        },
+        {
+          "id": "D005916",
+          "term": "Globulins"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D000077594",
+          "term": "Nivolumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Biological: BMS-986012",
+            "Drug: Carboplatin",
+            "Drug: Etoposide",
+            "Biological: Nivolumab"
+          ],
+          "label": "Arm A: Carboplatin + Etoposide + Nivolumab + BMS-986012",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: Carboplatin",
+            "Drug: Etoposide",
+            "Biological: Nivolumab"
+          ],
+          "label": "Arm B: Carboplatin + Etoposide + Nivolumab",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm A: Carboplatin + Etoposide + Nivolumab + BMS-986012"
+          ],
+          "description": "Specified dose on specified days",
+          "name": "BMS-986012",
+          "otherNames": [
+            "Fucosyl-GM1 Antibody"
+          ],
+          "type": "BIOLOGICAL"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A: Carboplatin + Etoposide + Nivolumab + BMS-986012",
+            "Arm B: Carboplatin + Etoposide + Nivolumab"
+          ],
+          "description": "Specified dose on specified days",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A: Carboplatin + Etoposide + Nivolumab + BMS-986012",
+            "Arm B: Carboplatin + Etoposide + Nivolumab"
+          ],
+          "description": "Specified dose on specified days",
+          "name": "Etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A: Carboplatin + Etoposide + Nivolumab + BMS-986012",
+            "Arm B: Carboplatin + Etoposide + Nivolumab"
+          ],
+          "description": "Specified dose on specified days",
+          "name": "Nivolumab",
+          "otherNames": [
+            "BMS-936558"
+          ],
+          "type": "BIOLOGICAL"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "BMS-986012",
+        "Carboplatin",
+        "Etoposide",
+        "Extensive-stage small cell lung cancer",
+        "Fucosyl",
+        "Nivolumab",
+        "Targeted SCLC therapy"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Birmingham",
+          "country": "United States",
+          "facility": "Local Institution - 0075",
+          "geoPoint": {
+            "lat": 33.52066,
+            "lon": -86.80249
+          },
+          "state": "Alabama",
+          "zip": "35249"
+        },
+        {
+          "city": "Hackensack",
+          "country": "United States",
+          "facility": "Local Institution - 0022",
+          "geoPoint": {
+            "lat": 40.88593,
+            "lon": -74.04347
+          },
+          "state": "New Jersey",
+          "zip": "07601"
+        },
+        {
+          "city": "Durham",
+          "country": "United States",
+          "facility": "Local Institution - 0002",
+          "geoPoint": {
+            "lat": 35.99403,
+            "lon": -78.89862
+          },
+          "state": "North Carolina",
+          "zip": "27710"
+        },
+        {
+          "city": "Cincinnati",
+          "country": "United States",
+          "facility": "Local Institution - 0060",
+          "geoPoint": {
+            "lat": 39.12711,
+            "lon": -84.51439
+          },
+          "state": "Ohio",
+          "zip": "45267"
+        },
+        {
+          "city": "Cincinnati",
+          "country": "United States",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 39.12711,
+            "lon": -84.51439
+          },
+          "state": "Ohio",
+          "zip": "45267"
+        },
+        {
+          "city": "Cleveland",
+          "country": "United States",
+          "facility": "Local Institution - 0067",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          },
+          "state": "Ohio",
+          "zip": "44106-1716"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Local Institution - 0081",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37203"
+        },
+        {
+          "city": "Dallas",
+          "country": "United States",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          },
+          "state": "Texas",
+          "zip": "75390"
+        },
+        {
+          "city": "Westmead",
+          "country": "Australia",
+          "facility": "Local Institution - 0003",
+          "geoPoint": {
+            "lat": -33.80383,
+            "lon": 150.98768
+          },
+          "state": "New South Wales",
+          "zip": "2145"
+        },
+        {
+          "city": "Greenslopes",
+          "country": "Australia",
+          "facility": "Local Institution - 0023",
+          "geoPoint": {
+            "lat": -27.50815,
+            "lon": 153.04951
+          },
+          "state": "Queensland",
+          "zip": "4120"
+        },
+        {
+          "city": "Malvern",
+          "country": "Australia",
+          "facility": "Local Institution - 0001",
+          "geoPoint": {
+            "lat": -37.86259,
+            "lon": 145.02811
+          },
+          "state": "Victoria",
+          "zip": "3144"
+        },
+        {
+          "city": "Murdoch",
+          "country": "Australia",
+          "facility": "Local Institution - 0004",
+          "geoPoint": {
+            "lat": -32.06987,
+            "lon": 115.83757
+          },
+          "state": "Western Australia",
+          "zip": "6150"
+        },
+        {
+          "city": "Charleroi",
+          "country": "Belgium",
+          "facility": "Local Institution - 0051",
+          "geoPoint": {
+            "lat": 50.41136,
+            "lon": 4.44448
+          },
+          "state": "Hainaut",
+          "zip": "6060"
+        },
+        {
+          "city": "Ghent",
+          "country": "Belgium",
+          "facility": "Local Institution - 0034",
+          "geoPoint": {
+            "lat": 51.05,
+            "lon": 3.71667
+          },
+          "zip": "9000"
+        },
+        {
+          "city": "Liège",
+          "country": "Belgium",
+          "facility": "Local Institution - 0050",
+          "geoPoint": {
+            "lat": 50.63373,
+            "lon": 5.56749
+          },
+          "zip": "4000"
+        },
+        {
+          "city": "Edmonton",
+          "country": "Canada",
+          "facility": "Local Institution - 0012",
+          "geoPoint": {
+            "lat": 53.55014,
+            "lon": -113.46871
+          },
+          "state": "Alberta",
+          "zip": "T6G 1Z2"
+        },
+        {
+          "city": "Brampton",
+          "country": "Canada",
+          "facility": "Local Institution - 0064",
+          "geoPoint": {
+            "lat": 43.68341,
+            "lon": -79.76633
+          },
+          "state": "Ontario",
+          "zip": "L6R 3J7"
+        },
+        {
+          "city": "Heraklion",
+          "country": "Greece",
+          "facility": "Local Institution - 0045",
+          "geoPoint": {
+            "lat": 35.32787,
+            "lon": 25.14341
+          },
+          "state": "Irakleío",
+          "zip": "715 00"
+        },
+        {
+          "city": "Athens",
+          "country": "Greece",
+          "facility": "Local Institution - 0036",
+          "geoPoint": {
+            "lat": 37.98376,
+            "lon": 23.72784
+          },
+          "zip": "11527"
+        },
+        {
+          "city": "Athens",
+          "country": "Greece",
+          "facility": "Local Institution - 0038",
+          "geoPoint": {
+            "lat": 37.98376,
+            "lon": 23.72784
+          },
+          "zip": "185 47"
+        },
+        {
+          "city": "Peschiera del Garda",
+          "country": "Italy",
+          "facility": "Local Institution - 0030",
+          "geoPoint": {
+            "lat": 45.43912,
+            "lon": 10.68614
+          },
+          "zip": "37019"
+        },
+        {
+          "city": "Pisa",
+          "country": "Italy",
+          "facility": "Local Institution - 0031",
+          "geoPoint": {
+            "lat": 43.70853,
+            "lon": 10.4036
+          },
+          "zip": "56124"
+        },
+        {
+          "city": "Rozzano",
+          "country": "Italy",
+          "facility": "Local Institution - 0029",
+          "geoPoint": {
+            "lat": 45.38193,
+            "lon": 9.1559
+          },
+          "zip": "20089"
+        },
+        {
+          "city": "Sendai",
+          "country": "Japan",
+          "facility": "Local Institution - 0073",
+          "geoPoint": {
+            "lat": 38.26667,
+            "lon": 140.86667
+          },
+          "state": "Miyagi",
+          "zip": "980-0873"
+        },
+        {
+          "city": "Ōsaka-sayama",
+          "country": "Japan",
+          "facility": "Local Institution - 0070",
+          "geoPoint": {
+            "lat": 34.49524,
+            "lon": 135.55069
+          },
+          "state": "Osaka",
+          "zip": "589-8511"
+        },
+        {
+          "city": "Takatsuki",
+          "country": "Japan",
+          "facility": "Local Institution - 0069",
+          "geoPoint": {
+            "lat": 34.84833,
+            "lon": 135.61678
+          },
+          "state": "Osaka",
+          "zip": "5698686"
+        },
+        {
+          "city": "Ina-machi",
+          "country": "Japan",
+          "facility": "Local Institution - 0077",
+          "state": "Saitama",
+          "zip": "362-0806"
+        },
+        {
+          "city": "Amsterdam",
+          "country": "Netherlands",
+          "facility": "Local Institution - 0039",
+          "geoPoint": {
+            "lat": 52.37403,
+            "lon": 4.88969
+          },
+          "state": "North Holland",
+          "zip": "1081 HV"
+        },
+        {
+          "city": "Arnhem",
+          "country": "Netherlands",
+          "facility": "Local Institution - 0066",
+          "geoPoint": {
+            "lat": 51.98,
+            "lon": 5.91111
+          },
+          "zip": "6815 AD"
+        },
+        {
+          "city": "Groningen",
+          "country": "Netherlands",
+          "facility": "Local Institution - 0040",
+          "geoPoint": {
+            "lat": 53.21917,
+            "lon": 6.56667
+          },
+          "zip": "9700RB"
+        },
+        {
+          "city": "Gdansk",
+          "country": "Poland",
+          "facility": "Local Institution - 0049",
+          "geoPoint": {
+            "lat": 54.35227,
+            "lon": 18.64912
+          },
+          "zip": "80-214"
+        },
+        {
+          "city": "Lodz",
+          "country": "Poland",
+          "facility": "Local Institution - 0048",
+          "geoPoint": {
+            "lat": 51.77058,
+            "lon": 19.47395
+          },
+          "zip": "93-338"
+        },
+        {
+          "city": "Bucharest",
+          "country": "Romania",
+          "facility": "Local Institution - 0043",
+          "geoPoint": {
+            "lat": 44.43225,
+            "lon": 26.10626
+          },
+          "zip": "022328"
+        },
+        {
+          "city": "Cluj-Napoca",
+          "country": "Romania",
+          "facility": "Local Institution - 0042",
+          "geoPoint": {
+            "lat": 46.76667,
+            "lon": 23.6
+          },
+          "zip": "400015"
+        },
+        {
+          "city": "Craiova",
+          "country": "Romania",
+          "facility": "Local Institution - 0041",
+          "geoPoint": {
+            "lat": 44.31667,
+            "lon": 23.8
+          },
+          "zip": "200542"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Local Institution - 0007",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "state": "Barcelona [Barcelona]",
+          "zip": "08035"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Local Institution - 0021",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28041"
+        },
+        {
+          "city": "Majadahonda",
+          "country": "Spain",
+          "facility": "Local Institution - 0005",
+          "geoPoint": {
+            "lat": 40.47353,
+            "lon": -3.87182
+          },
+          "zip": "28222"
+        },
+        {
+          "city": "Málaga",
+          "country": "Spain",
+          "facility": "Local Institution - 0006",
+          "geoPoint": {
+            "lat": 36.72016,
+            "lon": -4.42034
+          },
+          "zip": "29010"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to demonstrate that treatment with BMS-986012 in combination with carboplatin, etoposide, and nivolumab will have acceptable safety and tolerability and will improve progression-free survival compared with carboplatin, etoposide, and nivolumab alone in newly diagnosed participants with extensive-stage small cell lung cancer (ES-SCLC)."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 135,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically documented extensive-stage small cell lung cancer (ES-SCLC) and extensive-stage disease (American Joint Committee on Cancer, 8th edition, Stage IV \\[T any, N any, M1a, M1b, or M1c\\], or T3-4 due to multiple lung nodules that are too extensive or tumor or nodal volume that is too large to be encompassed in a tolerable radiation plan)\n* Participants taking part in the separate PET tracer sub-study must provide a fresh tumor biopsy from any disease site (primary or metastatic)\n* Archived tumor specimens, in the form of blocks or sectioned slides, are mandatory for all participants except those participating in the separate PET tracer sub-study for whom the archived tumor specimen is optional\n* Eastern Cooperative Oncology Group performance status (ECOG PS) 0 or 1\n* At least 1 measurable lesion by computed tomography (CT) or magnetic resonance imaging (MRI) per Response Evaluation Criteria in Solid Tumors version 1.1 (RECIST v1.1) criteria\n* Adequate hematologic and end organ function\n* Must agree to follow specific methods of contraception, if applicable\n\nExclusion Criteria:\n\n* Women who are pregnant or breastfeeding. Japan only: participation in the study is not allowed even if breastfeeding is suspended\n* Prior chemotherapy, radiation therapy, or biologic therapy for SCLC. Previously treated limited stage SCLC (LS-SCLC) participants are also excluded\n* Symptomatic brain or other central nervous system (CNS) metastases\n* Paraneoplastic autoimmune syndrome requiring systemic treatment\n* History of idiopathic pulmonary fibrosis, drug-induced pneumonitis, idiopathic pneumonitis, organizing pneumonia, or evidence of active pneumonitis on screening chest CT scan\n* Grade ≥ 2 peripheral sensory neuropathy at study entry\n* Significant uncontrolled cardiovascular disease\n* Active, known or suspected autoimmune disease or inflammatory disorder\n\nOther protocol-defined inclusion/exclusion criteria apply",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study of BMS-986012 in Combination With Carboplatin, Etoposide, and Nivolumab as First-line Therapy in Extensive-stage Small Cell Lung Cancer",
+      "nctId": "NCT04702880",
+      "officialTitle": "A Randomized, Open-label Phase 2 Clinical Trial of BMS-986012 in Combination With Carboplatin, Etoposide, and Nivolumab as First-line Therapy in Extensive-stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "CA001-050"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "[name removed]"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2020-001863-10",
+          "type": "EUDRACT_NUMBER"
+        },
+        {
+          "domain": "WHO",
+          "id": "U1111-1250-4427",
+          "type": "REGISTRY"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "accessCriteria": "See Plan Description",
+      "description": "BMS will provide access to individual anonymized participant data upon request from qualified researchers, and subject to certain criteria. Additional information regarding Bristol Myer Squibb's data sharing policy and process can be found at https://www.bms.com/researchers-and-partners/clinical-trials-and-research.html",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP",
+        "CSR"
+      ],
+      "ipdSharing": "YES",
+      "timeFrame": "See Plan Description",
+      "url": "https://www.bms.com/researchers-and-partners/clinical-trials-and-research.html"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "An adverse event (AE) is defined as any new untoward medical occurrence or worsening of a pre-existing medical condition in a clinical investigation participant administered study treatment that does not necessarily have a causal relationship with this treatment.",
+          "measure": "Number of Participants With Adverse Events",
+          "timeFrame": "From first dose to 100 days post last dose, or primary cutoff date, whichever occurs first (Up to approximately 43 months)"
+        },
+        {
+          "description": "Serious Adverse Event (SAE) is defined as any untoward medical occurrence that, at any dose results in death, is life-threatening, and requires inpatient hospitalization or causes prolongation of existing hospitalization.",
+          "measure": "Number of Participants With Serious Adverse Events",
+          "timeFrame": "From first dose to 100 days post last dose, or primary cutoff date, whichever occurs first (Up to approximately 43 months)"
+        },
+        {
+          "description": "An adverse event (AE) is defined as any new untoward medical occurrence or worsening of a pre-existing medical condition in a clinical investigation participant administered study treatment that does not necessarily have a causal relationship with this treatment.",
+          "measure": "Number of Participants With Adverse Events Leading to Discontinuation",
+          "timeFrame": "From first dose to 100 days post last dose, or primary cutoff date, whichever occurs first (Up to approximately 43 months)"
+        },
+        {
+          "description": "Number of participants who died due to any cause.",
+          "measure": "Number of Participants Who Died",
+          "timeFrame": "From first dose to primary cutoff date (Up to approximately 43 months)"
+        },
+        {
+          "description": "PFS based on RECIST v1.1 is defined as the time from randomization to the date of the first documented tumor progression by BICR or death from any cause. Estimates are based on Kaplan-Meier product-limit method.\n\nProgressive disease=At least a 20% increase in the sum of diameters of target lesions.",
+          "measure": "Progression Free Survival (PFS) Per Blinded Independent Central Review (BICR)",
+          "timeFrame": "From randomization to the date of the first documented tumor progression, or death, or primary cutoff date, whichever occurs first (Up to approximately 50 months)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "PFSR is defined as the percentage of participants progression free at 6 and 12 months. PFS based on RECIST v1.1 is defined as the time from randomization to the date of the first documented tumor progression by Blinded Independent Central Review (BICR) and by investigator, or death from any cause.\n\nProgressive disease=At least a 20% increase in the sum of diameters of target lesions.",
+          "measure": "Progression Free Survival Rate (PFSR) at 6 and 12 Months",
+          "timeFrame": "6 and 12 months"
+        },
+        {
+          "description": "PFS based on RECIST v1.1 is defined as the time from randomization to the date of the first documented tumor progression by Investigator or death from any cause. Estimates are based on Kaplan-Meier product-limit method.\n\nProgressive disease=At least a 20% increase in the sum of diameters of target lesions.",
+          "measure": "Progression Free Survival (PFS) Per Investigator",
+          "timeFrame": "From randomization to the date of the first documented tumor progression, or death, whichever occurs first (Up to approximately 56 months)"
+        },
+        {
+          "description": "ORR per Blinded Independent Central Review (BICR) and per investigator is defined as the percentage of participants with a confirmed best overall response of complete response (CR) or partial response (PR) by Response Evaluation Criteria in Solid Tumors (RECIST) v1.1.\n\nCR=Disappearance of all target lesions. PR=At least 30% decrease in the sum of diameters of target lesions.",
+          "measure": "Objective Response Rate (ORR)",
+          "timeFrame": "From randomization to the date of first documented response (Up to approximately 56 months)"
+        },
+        {
+          "description": "DoR per Blinded Independent Central Review and per investigator is defined for participants who have a confirmed CR or PR as the date from first documented CR or PR per RECIST v1.1 to the date of the documentation of disease progression or death due to any cause, whichever is earlier.\n\nCR=Disappearance of all target lesions. PR=At least 30% decrease in the sum of diameters of target lesions.",
+          "measure": "Duration of Response (DoR)",
+          "timeFrame": "From randomization to the date of the documentation of disease progression or death due to any cause, whichever is earlier (Up to approximately 56 months)"
+        },
+        {
+          "description": "TTR per Blinded Independent Central Review (BICR) and per investigator is defined for participants who had a confirmed CR or PR as the time from the date of randomization to date of first documented CR or PR per RECIST v1.1. CR=Disappearance of all target lesions. PR=At least 30% decrease in the sum of diameters of target lesions.",
+          "measure": "Time to Response (TTR)",
+          "timeFrame": "From randomization to the date of first documented CR or PR (Up to approximately 56 months)"
+        },
+        {
+          "description": "OS is defined as the time from randomization to the time of death due to any cause. OS will be estimated using the Kaplan-Meier method.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "From randomization to the date of death due to any cause (Up to approximately 56 months)"
+        },
+        {
+          "description": "OSR is defined as the percentage of participants surviving at 12 and 24 months. OS is defined as the time from randomization to the time of death due to any cause. OS will be estimated using the Kaplan-Meier method.",
+          "measure": "Overall Survival Rate (OSR) at 12 and 24 Months",
+          "timeFrame": "12 and 24 months"
+        },
+        {
+          "description": "ADA Positive: A participant with at least one ADA-positive sample relative to baseline (ADA negative at baseline or ADA titer to be at least 4-fold or greater (\\>=) than baseline positive titer) at any time after initiation of treatment. Baseline ADA Positive: A participant with baseline ADA-positive sample.",
+          "measure": "Number of Participants With Anti-Nivolumab Antibody (ADA)",
+          "timeFrame": "From baseline up to approximately 56 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Chu Q, Leighl NB, Surmont V, van Herpen C, Sibille A, Markman B, Clarke S, Juergens RA, Rivera MA, Andelkovic V, Rudin CM, Snow S, Kim DW, Sanatani M, Lin H, Sanghavi K, Tannenbaum-Dvir S, Basciano P, Lathers D, Urbanska K, Kollia G, He C, DiPiero A, Liu Y, Ready N. BMS-986012, an Anti-Fucosyl-GM1 Monoclonal Antibody as Monotherapy or in Combination With Nivolumab in Relapsed/Refractory SCLC: Results From a First-in-Human Phase 1/2 Study. JTO Clin Res Rep. 2022 Aug 27;3(11):100400. doi: 10.1016/j.jtocrr.2022.100400. eCollection 2022 Nov.",
+          "pmid": "36275912",
+          "type": "DERIVED"
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "BMS Clinical Trial Information",
+          "url": "https://www.bms.com/researchers-and-partners/clinical-trials-and-research.html"
+        },
+        {
+          "label": "BMS Clinical Trial Patient Recruiting",
+          "url": "https://www.bmsclinicaltrials.com/us/en/clinical-trials/NCT04702880.html"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "[name removed]"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2025-11-28",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-06-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-05-20",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2025-05-22",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2026-06-17",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2026-05-20",
+      "resultsFirstSubmitQcDate": "2026-05-20",
+      "startDateStruct": {
+        "date": "2021-03-17",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-05",
+      "studyFirstPostDateStruct": {
+        "date": "2021-01-11",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-01-07",
+      "studyFirstSubmitQcDate": "2021-01-07"
+    }
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "patient with lung cancer with EGFR mutation before transformation into small cell lung cancer",
+          "label": "EGFR MUTATED"
+        },
+        {
+          "description": "patient with lung cancer without driver oncogenic before transformation into small cell lung cancer",
+          "label": "EGFR NON MUTATED"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {},
+    "descriptionModule": {
+      "briefSummary": "The discovery of oncogenic mutations and the use of targeted therapies have transformed the management of certain tumors. Thus 12 to 15% of bronchial adenocarcinomas (AD) carry mutations of EGFR and receive from the first line inhibitors of this kinase (ITK). Despite spectacular results, relapse and resistance are quasi-general phenomena. In most known cases, EGFR-TKI resistance mechanisms involve secondary mutations of EGFR or the activation of alternative oncogenic pathways. However, in 5 to 15% of patients, resistance is manifested by the emergence of a small cell carcinoma (CPC), a cancer of neuroendocrine origin very different from AD by its cellular, molecular and epidemiological characteristics. This phenotypic transformation is an almost unique phenomenon in oncology and its molecular bases are not understood. To study this phenomenon, a Franco-Italian network was established that documented and collected cases of this rare tumor. This series is the subject of detailed anatomopathological, clinical and therapeutic documentation. This project aims to investigate the exome of one or more matched lesion regions to evaluate the evolutionary processes leading from the initial AD to the relapsing CPC. These results will guide future research on predictive markers of relapse and their targeted treatment.",
+      "detailedDescription": "An international multicentric retrospective collection of cases was performed between 2005 and 2017. A global e-mailing to a network of thoracic oncology centers in France and Italy called for the selection of retrospective cases. Consecutive non small cell lung cancer (NSCLC) patients with stage III or IV EGFR NSCLC with or without initial EGFR mutation with a secondary transformation to small cell lung cancer (SCLC) in participating centers in France and Italy were included. Patients with a previous history of SCLC or neuroendocrine tumor of the lung were excluded as well as patients with combined Small cell/ Non-small cell lung cancer on the initial pathology sample.\n\nStudy ethics approval was obtained on December 8th of 2015 (CECIC Rhône-Alpes-Auvergne, Clermont-Ferrand, IRB 5891). Anonymized data were collected at each center then centrally analyzed at the Albert Bonniot Institute, Inserm U 823, Grenoble Alpes University, in Grenoble, France.\n\nThe primary objective of this study was to analyze survival data after transformation to SCLC. The secondary objectives were to define: the epidemiological characteristics at the time of diagnosis of NSCLC, the histomolecular characteristics at the time of diagnosis of NSCLC and at the time of diagnosis of SCLC; the clinical characteristics at the time of diagnosis of NSCLC and SCLC and the treatment characteristics before and after transformation from NSCLC to SCLC.\n\nAll identified cases will be analyzed. This concerns about sixty two patients because the transformation into small cell lung cancer is a rare mechanism of resistance, it is for this reason that all the cases will be included in order to obtain the most exhaustive data possible.\n\nContinuous variables were described as median (25%-75% interquartile range \\[IQR\\]) and categorical variables as number (%). Associations between categorical variables were compared using the chi-2 test or Fisher's exact test and those between continuous variables using the Wilcoxon test. Patients were followed until November of 2017. Overall survival (OS) is the time from the initial diagnosis of lung cancer to death and survival after SCLC transformation is from the rebiopsy to death. Kaplan-Meier plots of survival curves were compared between groups using the log-rank test. All tests were two-sided, and P values \\<0.05 were considered statistically significant. All statistical analyses were performed using SAS 9.3 (SAS Institute, Cary, NC, USA)."
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "CASE_ONLY",
+        "timePerspective": "RETROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 62,
+        "type": "ACTUAL"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patient with no history of small cell cancer or Neuroendocrine cancer\n* Patients with non-small cell lung cancer at baseline, stage IIIB or IV\n* Transformation during treatment of non small cell lung cancer, in small cell cancer proven by biopsy\n\nExclusion Criteria:\n\n* History of small cell cancer or Neuroendocrine cancer\n* Absence of histological evidence of the transformation into small cell lung cancer after treatment of non small cell lung cancer\n* Patients with non-small cell lung cancer at initial biopsy, stage I, II, IIIA",
+      "healthyVolunteers": false,
+      "samplingMethod": "PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "All cases diagnosed between 2005 to 2017 in France and in Italy who respond at the eligibility criteria were included. they are patients with non small cell lung cancer with or without EGFR mutation at the initial diagnosis transformed into small cell lung cancer during treatment of non small cell lung cancer"
+    },
+    "identificationModule": {
+      "acronym": "TransCPC",
+      "briefTitle": "Transformation Into Small Cell Lung Cancer : a Mode of Resistance to Treatment",
+      "nctId": "NCT03419286",
+      "officialTitle": "Retrospective Study of Cases of Small Cell Lung Cancer (SCLC) That Appeared During Treatment of Another Lung Carcinoma With or Without Oncogenic Activation (TransCPC)",
+      "orgStudyIdInfo": {
+        "id": "38RC16.053"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "University Hospital, Grenoble"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "months of survival after transformation into small cell lung cancer",
+          "measure": "survival time after transformation to small cell lung cancer (SCLC)",
+          "timeFrame": "2005 to 2017"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "median of months between initial diagnosis of non small cell lung cancer and small cell lung cancer transformation",
+          "measure": "time from initial diagnosis of non small cell lung cancer (NSCLC) to small cell lung cancer transformation",
+          "timeFrame": "2005 to 2017"
+        },
+        {
+          "description": "histology on biopsy at the initial diagnosis and at transformation according with OMS classification",
+          "measure": "histology type at the time of diagnosis of NSCLC and at the time of diagnosis of small cell lung cancer (SCLC)",
+          "timeFrame": "2005 to 2017"
+        },
+        {
+          "description": "The type of treatment administered before and after SCLC transformation. percentage of patients in each type of specific treatment used",
+          "measure": "type of specific treatments administered before and after transformation from non small cell lung cancer into small cell lung cancer",
+          "timeFrame": "2005 to 2017"
+        },
+        {
+          "description": "sexe female or male in percentage of patients",
+          "measure": "sexe of patients",
+          "timeFrame": "2005 to 2017"
+        },
+        {
+          "description": "percentage of patients with stage III and with IV of NSCLC",
+          "measure": "stage of NSCLC at initial diagnosis",
+          "timeFrame": "2005 to 2017"
+        },
+        {
+          "description": "percentage of patients in never, former or active smokers",
+          "measure": "smocking status at diagnosis initial of non small cell lung cancer",
+          "timeFrame": "2005 to 2017"
+        },
+        {
+          "description": "the mutation on initial biopsy and on biopsy at transformation in SCLC in percentage of patients",
+          "measure": "type of mutations at the diagnostic initial NSCLC and at transformation",
+          "timeFrame": "2005 to 2017"
+        },
+        {
+          "description": "Median number of lines of treatment for the NSCLC before transformation into SCLC",
+          "measure": "treatment lines before transformation into small cell lung cancer (SCLC)",
+          "timeFrame": "2005 to 2017"
+        },
+        {
+          "description": "response rate in percentage of patients after transformation into SCLC according with the RECIST criteria",
+          "measure": "response rates to first line treatment after transformation into small cell lung cancer",
+          "timeFrame": "2005 to 2017"
+        },
+        {
+          "description": "median number of lines of treatment after transformation into SCLC",
+          "measure": "lines of treatment after transformation into SCLC",
+          "timeFrame": "2005 to 2017"
+        },
+        {
+          "description": "the median in years at the he diagnosis initial of non small cell lung cancer",
+          "measure": "age of patients",
+          "timeFrame": "2005 to 2017"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Sequist LV, Waltman BA, Dias-Santagata D, Digumarthy S, Turke AB, Fidias P, Bergethon K, Shaw AT, Gettinger S, Cosper AK, Akhavanfard S, Heist RS, Temel J, Christensen JG, Wain JC, Lynch TJ, Vernovsky K, Mark EJ, Lanuti M, Iafrate AJ, Mino-Kenudson M, Engelman JA. Genotypic and histological evolution of lung cancers acquiring resistance to EGFR inhibitors. Sci Transl Med. 2011 Mar 23;3(75):75ra26. doi: 10.1126/scitranslmed.3002003.",
+          "pmid": "21430269",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Yu HA, Arcila ME, Rekhtman N, Sima CS, Zakowski MF, Pao W, Kris MG, Miller VA, Ladanyi M, Riely GJ. Analysis of tumor specimens at the time of acquired resistance to EGFR-TKI therapy in 155 patients with EGFR-mutant lung cancers. Clin Cancer Res. 2013 Apr 15;19(8):2240-7. doi: 10.1158/1078-0432.CCR-12-2246. Epub 2013 Mar 7.",
+          "pmid": "23470965",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Niederst MJ, Sequist LV, Poirier JT, Mermel CH, Lockerman EL, Garcia AR, Katayama R, Costa C, Ross KN, Moran T, Howe E, Fulton LE, Mulvey HE, Bernardo LA, Mohamoud F, Miyoshi N, VanderLaan PA, Costa DB, Janne PA, Borger DR, Ramaswamy S, Shioda T, Iafrate AJ, Getz G, Rudin CM, Mino-Kenudson M, Engelman JA. RB loss in resistant EGFR mutant lung adenocarcinomas that transform to small-cell lung cancer. Nat Commun. 2015 Mar 11;6:6377. doi: 10.1038/ncomms7377.",
+          "pmid": "25758528",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Oser MG, Niederst MJ, Sequist LV, Engelman JA. Transformation from non-small-cell lung cancer to small-cell lung cancer: molecular drivers and cells of origin. Lancet Oncol. 2015 Apr;16(4):e165-72. doi: 10.1016/S1470-2045(14)71180-5.",
+          "pmid": "25846096",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Crystal AS, Shaw AT, Sequist LV, Friboulet L, Niederst MJ, Lockerman EL, Frias RL, Gainor JF, Amzallag A, Greninger P, Lee D, Kalsy A, Gomez-Caraballo M, Elamine L, Howe E, Hur W, Lifshits E, Robinson HE, Katayama R, Faber AC, Awad MM, Ramaswamy S, Mino-Kenudson M, Iafrate AJ, Benes CH, Engelman JA. Patient-derived models of acquired resistance can identify effective drug combinations for cancer. Science. 2014 Dec 19;346(6216):1480-6. doi: 10.1126/science.1254721. Epub 2014 Nov 13.",
+          "pmid": "25394791",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Ross JS, Wang K, Elkadi OR, Tarasen A, Foulke L, Sheehan CE, Otto GA, Palmer G, Yelensky R, Lipson D, Chmielecki J, Ali SM, Elvin J, Morosini D, Miller VA, Stephens PJ. Next-generation sequencing reveals frequent consistent genomic alterations in small cell undifferentiated lung cancer. J Clin Pathol. 2014 Sep;67(9):772-6. doi: 10.1136/jclinpath-2014-202447.",
+          "pmid": "24978188",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Suda K, Murakami I, Sakai K, Mizuuchi H, Shimizu S, Sato K, Tomizawa K, Tomida S, Yatabe Y, Nishio K, Mitsudomi T. Small cell lung cancer transformation and T790M mutation: complimentary roles in acquired resistance to kinase inhibitors in lung cancer. Sci Rep. 2015 Sep 24;5:14447. doi: 10.1038/srep14447.",
+          "pmid": "26400668",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Du L, Schageman JJ, Irnov, Girard L, Hammond SM, Minna JD, Gazdar AF, Pertsemlidis A. MicroRNA expression distinguishes SCLC from NSCLC lung tumor cells and suggests a possible pathological relationship between SCLCs and NSCLCs. J Exp Clin Cancer Res. 2010 Jun 17;29(1):75. doi: 10.1186/1756-9966-29-75.",
+          "pmid": "20624269",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Shoemaker AR, Mitten MJ, Adickes J, Ackler S, Refici M, Ferguson D, Oleksijew A, O'Connor JM, Wang B, Frost DJ, Bauch J, Marsh K, Tahir SK, Yang X, Tse C, Fesik SW, Rosenberg SH, Elmore SW. Activity of the Bcl-2 family inhibitor ABT-263 in a panel of small cell lung cancer xenograft models. Clin Cancer Res. 2008 Jun 1;14(11):3268-77. doi: 10.1158/1078-0432.CCR-07-4622.",
+          "pmid": "18519752",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Lee JK, Lee J, Kim S, Kim S, Youk J, Park S, An Y, Keam B, Kim DW, Heo DS, Kim YT, Kim JS, Kim SH, Lee JS, Lee SH, Park K, Ku JL, Jeon YK, Chung DH, Park PJ, Kim J, Kim TM, Ju YS. Clonal History and Genetic Predictors of Transformation Into Small-Cell Carcinomas From Lung Adenocarcinomas. J Clin Oncol. 2017 Sep 10;35(26):3065-3074. doi: 10.1200/JCO.2016.71.9096. Epub 2017 May 12.",
+          "pmid": "28498782",
+          "type": "BACKGROUND"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "University Hospital, Grenoble"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2017-11",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2018-02-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2018-01-25",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2017-11",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2016-02",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2018-01",
+      "studyFirstPostDateStruct": {
+        "date": "2018-02-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-01-18",
+      "studyFirstSubmitQcDate": "2018-01-25"
+    }
+  }
+}

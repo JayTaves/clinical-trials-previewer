@@ -1,0 +1,327 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000707970",
+          "term": "tislelizumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Neoadjuvant treatment and then adjuvant treatment for adult patients with resectable NSCLC at high risk of recurrence",
+          "interventionNames": [
+            "Drug: Tislelizumab"
+          ],
+          "label": "Cohort 1: Resectable NSCLC at High Risk of Recurrence"
+        },
+        {
+          "description": "First-line treatment of adult patients with non-squamous NSCLC whose tumors have PD-L1 expression on ≥50% of tumor cells with no EGFR or ALK positive mutations and who have locally advanced NSCLC and are not candidates for surgical resection or platinum-based chemoradiation, or metastatic NSCLC",
+          "interventionNames": [
+            "Drug: Tislelizumab"
+          ],
+          "label": "Cohort 2: Non-squamous NSCLC and Programmed Death Ligand 1 (PD-L1) ≥ 50%"
+        },
+        {
+          "description": "First-line treatment of adult patients with squamous NSCLC who have locally advanced NSCLC and are not candidates for surgical resection or platinum-based chemoradiation, or metastatic NSCLC",
+          "interventionNames": [
+            "Drug: Tislelizumab"
+          ],
+          "label": "Cohort 3: Locally Advanced or Metastatic Squamous NSCLC"
+        },
+        {
+          "description": "First-line treatment of adult patients with ES-SCLC",
+          "interventionNames": [
+            "Drug: Tislelizumab"
+          ],
+          "label": "Cohort 4: Extensive-Stage-SCLC"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Cohort 1: Resectable NSCLC at High Risk of Recurrence",
+            "Cohort 2: Non-squamous NSCLC and Programmed Death Ligand 1 (PD-L1) ≥ 50%",
+            "Cohort 3: Locally Advanced or Metastatic Squamous NSCLC",
+            "Cohort 4: Extensive-Stage-SCLC"
+          ],
+          "description": "Administered as part of routine clinical practice as determined by the treating physician in accordance with the summary of product characteristics (SmPC) and local standard of care",
+          "name": "Tislelizumab",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced Non-Small Cell Lung Cancer",
+        "Extensive-Stage Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Córdoba",
+          "country": "Spain",
+          "facility": "Hospital Universitario Reina Sofía",
+          "geoPoint": {
+            "lat": 37.89155,
+            "lon": -4.77275
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Jaén",
+          "country": "Spain",
+          "facility": "Hospital Universitario de Jaén",
+          "geoPoint": {
+            "lat": 37.76922,
+            "lon": -3.79028
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Lugo",
+          "country": "Spain",
+          "facility": "Hospital Universitario Lucus Augusti (HULA)",
+          "geoPoint": {
+            "lat": 43.00992,
+            "lon": -7.55602
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Segovia",
+          "country": "Spain",
+          "facility": "Hospital de Segovia",
+          "geoPoint": {
+            "lat": 40.94808,
+            "lon": -4.11839
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Segovia",
+          "country": "Spain",
+          "facility": "Hospital General de Segovia",
+          "geoPoint": {
+            "lat": 40.94808,
+            "lon": -4.11839
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Valencia",
+          "country": "Spain",
+          "facility": "Hospital de Sagunto",
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          },
+          "status": "RECRUITING"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to collect real-world data on treatment patterns and clinical outcomes in European patients receiving tislelizumab in routine clinical practice"
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 440,
+        "type": "ESTIMATED"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Participants are eligible to be included in the study only if they meet all the following criteria:\n\n  1. Participants or their legal representative must sign written inform consent form (ICF)\n  2. Participants receive tislelizumab as part of routine clinical practice as determined by the treating physician per standard of care and in accordance with the SmPC, within the approved indications in the 4 cohorts described.\n\nNote: The decision to treat the patient with a tislelizumab-based regimen, as per its authorized indication, must have been made by the treating physician prior to and independent of the patient's consideration for participation in this study.\n\nExclusion Criteria:\n\n* Participants are excluded from the study if they meet any of the following criteria:\n\n  1. Participants who are unable to understand all implications of study participation.\n  2. Participants who have contraindications for treatment with tislelizumab in the investigator's opinion or have any contraindication as listed in the SmPC of tislelizumab.\n  3. Participants who are deemed ineligible according to the investigator's opinion and the SmPC of tislelizumab.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Participants with Resectable or Advanced Non-Small Cell Lung Cancer and Extensive-Stage Small Cell Lung Cancer in Europe receiving Tislelizumab in routine clinical practice"
+    },
+    "identificationModule": {
+      "acronym": "TITANS",
+      "briefTitle": "A Study to Investigate Treatment Patterns and Effectiveness of Tislelizumab in European Patients With Resectable or Advanced Non-Small Cell Lung Cancer (NSCLC) and Small Cell Lung Cancer (SCLC)",
+      "nctId": "NCT07652736",
+      "officialTitle": "A Real-World Evaluation of Tislelizumab Treatment Patterns and Effectiveness in European Patients With Resectable or Advanced Non-Small Cell Lung Cancer and Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "BGB-A317-MA-EU-401"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "BeOne Medicines"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "accessCriteria": "See plan description",
+      "description": "BeOne shares data on completed studies responsibly and provides qualified scientific and medical researchers access to data and supporting documentation for clinical trials in dossiers for medicines and indications after submission and approval in the United States, China, and Europe. Clinical trials supporting subsequent local approvals, new indications, or combination products are eligible for sharing once corresponding regulatory approvals are achieved.\n\nBeOne shares data only when permitted by applicable data privacy and security laws and regulations, when it is feasible to do so without compromising the privacy of study participants, and other considerations.\n\nQualified researchers with appropriate competencies who are engaged in novel scientific research may submit a request for participant-level data with a research proposal for BeOne review. Research teams must include a biostatistician and sign a Data Sharing Agreement prior to receiving access to clinical trial data.",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "ICF",
+        "CSR"
+      ],
+      "ipdSharing": "YES",
+      "timeFrame": "See plan description",
+      "url": "https://beonemedicines.com/science/clinical-trials/"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Time from Diagnosis to First Dose",
+          "timeFrame": "From date of first tislelizumab administration up to 30 months"
+        },
+        {
+          "measure": "Duration of Treatment",
+          "timeFrame": "From date of first tislelizumab administration up to 30 months"
+        },
+        {
+          "measure": "Number of Participants with Dose Modifications",
+          "timeFrame": "From date of first tislelizumab administration up to 30 months"
+        },
+        {
+          "measure": "Number of Participants with Treatment Discontinuation",
+          "timeFrame": "From date of first tislelizumab administration up to 30 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The rwpCR is defined as the percentage of participants with resectable NSCLC who, according to available local surgical pathology reports as per routine clinical practice, demonstrate no residual viable tumor cells in the resected primary tumor and lymph nodes after neoadjuvant tislelizumab treatment.",
+          "measure": "Real-world Pathological Complete Response (rwpCR) in Cohort 1",
+          "timeFrame": "From date of first tislelizumab administration up to 30 months"
+        },
+        {
+          "description": "The rwORR is defined as the percentage of participants with non-squamous NSCLC, squamous NSCLC, ES-SCLC, respectively, achieving a best overall response of complete or partial response (CR) or (PR) to tislelizumab, as assessed by the treating physician based on routine clinical documentation",
+          "measure": "Real-world Objective Response Rate (rwORR) in Cohorts 2, 3 and 4",
+          "timeFrame": "From date of first tislelizumab administration up to 30 months"
+        },
+        {
+          "description": "The rwOS is defined as the time from the date of first dose of study treatment to the date of death due to any cause.",
+          "measure": "Real-world Overall Survival (rwOS)",
+          "timeFrame": "At selected landmark timepoints 12-month and 18-month"
+        },
+        {
+          "description": "The efficacy outcome will be summarized within PD-L1 subgroups using descriptive statistics",
+          "measure": "Real-world Pathological Complete Response (rwPCR) by Programmed Death Ligand 1 (PD-L1) Level in Cohort 1",
+          "timeFrame": "From date of first tislelizumab administration up to 30 months"
+        },
+        {
+          "description": "The efficacy outcome will be summarized within PD-L1 subgroups using descriptive statistics",
+          "measure": "Real-world Objective Response Rate (rwORR) by PD-L1 Level in Cohorts 2, 3 and 4",
+          "timeFrame": "From date of first tislelizumab administration up to 30 months"
+        },
+        {
+          "description": "The efficacy outcome will be summarized within PD-L1 subgroups using descriptive statistics",
+          "measure": "Real-world Overall Survival (rwOS) by PD-L1 Level",
+          "timeFrame": "From date of first tislelizumab administration up to 30 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "BeOne Medicines"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2030-11-17",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-12",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-11-15",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-06-05",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-10",
+      "studyFirstPostDateStruct": {
+        "date": "2026-06-17",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-06-04",
+      "studyFirstSubmitQcDate": "2026-06-11"
+    }
+  }
+}

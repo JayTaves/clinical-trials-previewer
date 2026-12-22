@@ -1,0 +1,239 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "low-dose radiation+CS1001",
+          "interventionNames": [
+            "Drug: CS1001"
+          ],
+          "label": "low-dose radiation+CS1001",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "low-dose radiation+CS1001"
+          ],
+          "description": "low-dose radiation+CS1001 1200mg Q3W. In the dose escalation part, the dose levels will be escalated following a modified 3+3 dose escalation scheme.\n\nDose A: 3Gy/1f; Dose B: 9Gy/3f; Dose C: 15Gy/5f;\n\nIn the dose expansion part, more SCLC patients will be assigned.",
+          "name": "CS1001",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Relapsed Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Chengdu",
+          "country": "China",
+          "facility": "West China Hospital, Sichuan University",
+          "geoPoint": {
+            "lat": 30.66667,
+            "lon": 104.06667
+          },
+          "state": "Sichuan",
+          "zip": "610041"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "A Phase Ia/Ib Safety and Tolerability Evaluation of Low-dose Radiation in Combination with CS1001 in relapsed SCLC patients",
+      "detailedDescription": "This is a dose-escalation study of Low-dose Radiation in combination with CS1001 in relapsed SCLC patients. Patients are assigned to 3 treatment groups received from 3 Gy to 15Gy, to determine the safety, tolerability and the maximal tolerant dose. Biomarkers and immunological markers are collected and analyzed as well."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 11,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Patients with histologically or cytologically confirmed LS-SCLC or ES-SCLC and experienced progression since first-line standard platinum containing dual-drug chemotherapy.\n2. Patients whose initial diagnosis was limited must undergo radical chest radiotherapy and the time of tumor progression is not less than 3 months from the end of radiotherapy, or cannot receive radical chest radiotherapy due to specific reasons\n3. At least one extracranial measurable lesion (RECIST v1.1), and for a lesion that has received radiotherapy, progression of the lesion after radiotherapy must be confirmed.\n4. Patients with brain metastases are allowed to receive previous radiotherapy and their condition is stable, but the time to the end of radiotherapy must not be less than 3 months.\n5. No radiotherapy contraindications were judged by the radiologist\n6. ECOG performance status of 0 or 1.\n7. Patients with life expectancy ≥ 3 months.\n8. Patients must have adequate organ function.\n9. Fertile men and women of childbearing potential must agree to use an effective method of birth control from providing signed consent and for 6 months after last study drug administration.\n\nExclusion Criteria:\n\n1. Subjects known to have primary CNS tumors or meningeal metastases or unstable CNS metastases.\n2. Patients with active autoimmune diseases or history of autoimmune diseases should be excluded.\n3. Patients who have received immune checkpoint proteins/antibody/medicine (including PD-1, PD-L1, etc) for treatment.\n4. Known history of HIV infection.\n5. Subjects with active chronic hepatitis B or active hepatitis C .\n6. Patients who have serious hypersensitive reaction to monoclonal antibodies, and have history of uncontrolled allergic asthma.\n7. Known history of alcoholism or drugs abuse.\n8. Subjects with history of radiation pneumonitis of grade 3 or above, regardless of recovered or not.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Safety and Tolerability Evaluation of Low-dose Radiation in Combination With CS1001 in Relapsed SCLC Patients",
+      "nctId": "NCT04421352",
+      "officialTitle": "A Phase Ia/Ib, Open-Label, Multiple-Dose, Dose-Escalation and Expansion Study of the Anti-PD-L1 Monoclonal Antibody CS1001 in Subjects With Advanced Solid Tumors",
+      "orgStudyIdInfo": {
+        "id": "CS1001-101-13"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "CStone Pharmaceuticals"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "To determine the recommended radiation dose and preliminarily evaluate the anti-tumor efficacy of CS1001 in combination with low-dose radiotherapy in subjects with limited or extensive stage SCLC who failed the firstline treatment",
+          "timeFrame": "From date of the first dose until the date of first documented progression or date of death from any cause, whichever came first, assessed up to 2 years."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Incidence of Adverse Events (AE) and Dose-Limiting Toxicity (DLT) as assessed by Common Terminology Criteria for Adverse Events (CTCAE) V4.03",
+          "timeFrame": "From first dose to 30 days after last dose of CS1001, up to 2 years."
+        },
+        {
+          "measure": "Cmax: Peak concentration, the maximum drug concentration measured during one dosing cycle",
+          "timeFrame": "From first dose to 30 days after last dose of CS1001, up to 2 years."
+        },
+        {
+          "measure": "The number and percentage of subjects with detectable Anti-drug Antibody (ADA)",
+          "timeFrame": "From first dose to 30 days after last dose of CS1001, up to 2 years."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "isUsExport": true,
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Horn L, Mansfield AS, Szczesna A, Havel L, Krzakowski M, Hochmair MJ, Huemer F, Losonczy G, Johnson ML, Nishio M, Reck M, Mok T, Lam S, Shames DS, Liu J, Ding B, Lopez-Chavez A, Kabbinavar F, Lin W, Sandler A, Liu SV; IMpower133 Study Group. First-Line Atezolizumab plus Chemotherapy in Extensive-Stage Small-Cell Lung Cancer. N Engl J Med. 2018 Dec 6;379(23):2220-2229. doi: 10.1056/NEJMoa1809064. Epub 2018 Sep 25.",
+          "pmid": "30280641",
+          "type": "RESULT"
+        },
+        {
+          "citation": "Ready N, Farago AF, de Braud F, Atmaca A, Hellmann MD, Schneider JG, Spigel DR, Moreno V, Chau I, Hann CL, Eder JP, Steele NL, Pieters A, Fairchild J, Antonia SJ. Third-Line Nivolumab Monotherapy in Recurrent SCLC: CheckMate 032. J Thorac Oncol. 2019 Feb;14(2):237-244. doi: 10.1016/j.jtho.2018.10.003. Epub 2018 Oct 10.",
+          "pmid": "30316010",
+          "type": "RESULT"
+        },
+        {
+          "citation": "Li LY, Wang H, Chen X, Li WQ, Cui JW. First-line atezolizumab plus chemotherapy in treatment of extensive small cell lung cancer: a cost-effectiveness analysis from China. Chin Med J (Engl). 2019 Dec 5;132(23):2790-2794. doi: 10.1097/CM9.0000000000000536.",
+          "pmid": "31856049",
+          "type": "RESULT"
+        },
+        {
+          "citation": "Paz-Ares L, Dvorkin M, Chen Y, Reinmuth N, Hotta K, Trukhin D, Statsenko G, Hochmair MJ, Ozguroglu M, Ji JH, Voitko O, Poltoratskiy A, Ponce S, Verderame F, Havel L, Bondarenko I, Kazarnowicz A, Losonczy G, Conev NV, Armstrong J, Byrne N, Shire N, Jiang H, Goldman JW; CASPIAN investigators. Durvalumab plus platinum-etoposide versus platinum-etoposide in first-line treatment of extensive-stage small-cell lung cancer (CASPIAN): a randomised, controlled, open-label, phase 3 trial. Lancet. 2019 Nov 23;394(10212):1929-1939. doi: 10.1016/S0140-6736(19)32222-6. Epub 2019 Oct 4.",
+          "pmid": "31590988",
+          "type": "RESULT"
+        },
+        {
+          "citation": "Yin L, Xue J, Li R, Zhou L, Deng L, Chen L, Zhang Y, Li Y, Zhang X, Xiu W, Tong R, Gong Y, Huang M, Xu Y, Zhu J, Yu M, Li M, Lan J, Wang J, Mo X, Wei Y, Niedermann G, Lu Y. Effect of Low-Dose Radiation Therapy on Abscopal Responses to Hypofractionated Radiation Therapy and Anti-PD1 in Mice and Patients With Non-Small Cell Lung Cancer. Int J Radiat Oncol Biol Phys. 2020 Sep 1;108(1):212-224. doi: 10.1016/j.ijrobp.2020.05.002. Epub 2020 May 15.",
+          "pmid": "32417411",
+          "type": "RESULT"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "CStone Pharmaceuticals"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2023-12-22",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-03-07",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-03-06",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2023-12-22",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2021-01-12",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-03",
+      "studyFirstPostDateStruct": {
+        "date": "2020-06-09",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-05-29",
+      "studyFirstSubmitQcDate": "2020-06-05"
+    }
+  }
+}

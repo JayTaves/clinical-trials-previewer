@@ -1,0 +1,349 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C579720",
+          "term": "venetoclax"
+        },
+        {
+          "id": "D000077146",
+          "term": "Irinotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "removedCountries": [
+        "United States"
+      ],
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Venetoclax 50mg by mouth once daily and Irinotecan 60 mg/m2 intravenously (IV) on days 1, 8, and 15",
+          "interventionNames": [
+            "Drug: Venetoclax 50 MG",
+            "Drug: Irinotecan 60 mg/m2"
+          ],
+          "label": "Dose Level 1",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Venetoclax 100mg by mouth once daily and Irinotecan 60 mg/m2 intravenously (IV) on days 1, 8, and 15",
+          "interventionNames": [
+            "Drug: Venetoclax 100 MG",
+            "Drug: Irinotecan 60 mg/m2"
+          ],
+          "label": "Dose Level 2",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Venetoclax 200mg by mouth once daily and Irinotecan 60 mg/m2 intravenously (IV) on days 1, 8, and 15",
+          "interventionNames": [
+            "Drug: Venetoclax 200 MG",
+            "Drug: Irinotecan 60 mg/m2"
+          ],
+          "label": "Dose Level 3",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Venetoclax 400mg by mouth once daily and Irinotecan 60 mg/m2 intravenously (IV) on days 1, 8, and 15",
+          "interventionNames": [
+            "Drug: Venetoclax 400",
+            "Drug: Irinotecan 60 mg/m2"
+          ],
+          "label": "Dose Level 4",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Venetoclax 600mg by mouth once daily and Irinotecan 60 mg/m2 intravenously (IV) on days 1, 8, and 15",
+          "interventionNames": [
+            "Drug: Venetoclax 600",
+            "Drug: Irinotecan 60 mg/m2"
+          ],
+          "label": "Dose Level 5",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Venetoclax recommended phase 2 dose (RP2D) by mouth once daily and Irinotecan 60 mg/m2 intravenously (IV) on days 1, 8, and 15",
+          "interventionNames": [
+            "Drug: Irinotecan 60 mg/m2",
+            "Drug: Venetoclax (RP2D)"
+          ],
+          "label": "Phase 2 Expansion Cohort",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Dose Level 1"
+          ],
+          "description": "Escalating doses to determine recommended phase 2 dose (RP2D)",
+          "name": "Venetoclax 50 MG",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Dose Level 2"
+          ],
+          "description": "Escalating doses to determine recommended phase 2 dose (RP2D)",
+          "name": "Venetoclax 100 MG",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Dose Level 3"
+          ],
+          "description": "Escalating doses to determine recommended phase 2 dose (RP2D)",
+          "name": "Venetoclax 200 MG",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Dose Level 4"
+          ],
+          "description": "Escalating doses to determine recommended phase 2 dose (RP2D)",
+          "name": "Venetoclax 400",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Dose Level 5"
+          ],
+          "description": "Escalating doses to determine recommended phase 2 dose (RP2D)",
+          "name": "Venetoclax 600",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Dose Level 1",
+            "Dose Level 2",
+            "Dose Level 3",
+            "Dose Level 4",
+            "Dose Level 5",
+            "Phase 2 Expansion Cohort"
+          ],
+          "description": "Intravenously (IV), days 1, 8, and 15",
+          "name": "Irinotecan 60 mg/m2",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Phase 2 Expansion Cohort"
+          ],
+          "description": "orally, once per day",
+          "name": "Venetoclax (RP2D)",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Relapsed Small Cell Lung Cancer",
+        "Refractory Small Cell Lung Carcinoma"
+      ],
+      "keywords": [
+        "Relapsed SCLC",
+        "Refractory SCLC"
+      ]
+    },
+    "contactsLocationsModule": {},
+    "descriptionModule": {
+      "briefSummary": "This study is a single-arm, open-label, multicenter phase 1/2 trial designed to establish the recommended phase 2 dose (RP2D) of daily oral venetoclax when given in combination with irinotecan in patients with relapsed or refractory small cell lung cancer (SCLC).",
+      "detailedDescription": "Irinotecan will be given at 60 mg/m2 on days 1, 8, and 15 of each 28-day cycle. A 3+3 dose escalation design will be followed until the maximum tolerated dose (MTD) of venetoclax has been determined. Once the MTD is established, a RP2D that is the same as or less than the MTD will be determined. If no RP2D can be determined, the study will close to accrual. The RP2D will be used in an expansion cohort based on a Simon's two-stage minimax design to evaluate efficacy."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "interventionModelDescription": "Dose escalation will proceed within each cohort. Phase II is the expansion cohort at the recommended phase 2 dose found in phase 1",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histological or cytological diagnosis of SCLC\n* Disease progression or recurrence during or after platinum-based therapy, unless platinum-based therapy was contraindicated\n* Phase 1: Measurable or evaluable disease according to RECIST v1.1\n* Phase 2: Measurable disease according to RECIST v1.1\n* Eastern Cooperative Oncology Group (ECOG) performance status ≤ 2\n* Age ≥ 18 years\n* Adequate bone marrow function as defined below:\n\n  * Absolute neutrophil count (ANC) ≥ 1,500/mm3\n  * Platelet count ≥ 100,000/mm3\n  * Hemoglobin ≥ 8.0 g/dL\n* Adequate renal function as defined below:\n* Serum creatinine ≤ upper limit of normal (ULN) for the lab or a calculated creatinine clearance ≥ 40 mL/min\n* Adequate hepatic function as defined below:\n\n  * Total bilirubin ≤ 1.5 x ULN for the laboratory\n  * Aspartate aminotransferase (AST) ≤ 2.5 x ULN for the laboratory\n  * Alanine aminotransferase (ALT) ≤ 2.5 x ULN for the laboratory\n* Persons with known HIV seropositivity are eligible if they meet the following criteria:\n\n  * CD4 count ≥ 200/mm3\n  * Undetectable HIV viral load on standard PCR-based test\n  * On a stable regimen of highly active anti-retroviral therapy (HAART) that does not include protocol contraindicated agents\n  * No ongoing requirement for concurrent antibiotics or antifungal agents for the prevention of HIV-associated opportunistic infections\n* Ability to understand and the willingness to sign a written informed consent document.\n\nExclusion Criteria:\n\n* Ongoing requirement for any non-study anticancer therapy\n* Ongoing or planned treatment with any of the following:\n\n  * Greater than 10 mg prednisone daily or equivalent\n  * Immunosuppressive agents\n  * Strong or moderate CYP3A inhibitor or inducer, or a narrow-therapeutic sensitive substrate\n  * P-gp inhibitor or narrow-therapeutic sensitive P-gp substrate If any of these agents have been used, patients must be off them for ≥ 1 week before initiation of study treatment.\n* Any investigational agent within 21 days prior to the first dose of the investigational drugs\n* Has consumed grapefruit, grapefruit products, Seville oranges, or starfruit within 3 days before initiation of study treatment.\n* Phase 2 portion only: Previous systemic anticancer therapy other than platinum-based therapy\n* Known leptomeningeal metastases\n* Known untreated brain metastases\n* Hypersensitivity to irinotecan, venetoclax, or their excipients\n* Diarrhea ≥ grade 1\n* Ongoing need for antidiarrheal agents\n* Active uncontrolled infection, ongoing or within 2 weeks before initiating treatment\n* Known homozygosity for the UGT1A1\\*28 allele Note: Study-specific UGT1A1 testing is not required\n* Inability to swallow oral medications and/or malabsorption\n* Pregnancy or breastfeeding\n* Medical, psychological, or social condition that, in the opinion of the investigator, may increase the patient's risk or limit the patient's adherence with study requirements",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Venetoclax and Irinotecan in Relapsed/Refractory SCLC",
+      "nctId": "NCT04543916",
+      "officialTitle": "A Phase 1/2 Study of Venetoclax and Irinotecan in Relapsed/Refractory Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "MCC-17-13842"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Virginia Commonwealth University"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "Virginia Commonwealth University Massey Cancer Center",
+          "id": "HM20019851",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Recommended phase 2 dose (RP2D) of venetoclax in combination with irinotecan that is less than or equal to the maximum tolerated dose (MTD). A 3+3 dose escalation design will be followed until the maximum tolerated dose (MTD) of venetoclax has been determined. Patients assigned to a dose level of venetoclax greater than 50 mg will undergo a ramp-up phase during the first week of irinotecan",
+          "measure": "Phase 1: Determine the recommended phase 2 dose (RP2D) of venetoclax with irinotecan in patients with relapsed or refractory SCLC",
+          "timeFrame": "90 Days"
+        },
+        {
+          "description": "The RP2D will be used in an expansion cohort based on a Simon's two-stage minimax design to evaluate efficacy.",
+          "measure": "Phase 2: Evaluate the efficacy of venetoclax with irinotecan in patients with relapsed or refractory SCLC",
+          "timeFrame": "180 Days"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Assess adverse events (AEs) characterized and graded according to the National Cancer Institute Common Terminology Criteria for Adverse Events Version 5.0 (NCI CTCAE V 5.0) to determine safety and toxicity of the combination of venetoclax and irinotecan.",
+          "measure": "Assess the frequency of adverse events (AEs)",
+          "timeFrame": "120 Days"
+        },
+        {
+          "description": "Evaluate the anti tumor effects of tumor response based on Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST v1.1).",
+          "measure": "Evaluate the antitumor effects of venetoclax and irinotecan in combination.",
+          "timeFrame": "180 Days"
+        },
+        {
+          "description": "Progression-free survival and overall survival of patients with relapsed or refractory SCLC receiving venetoclax in combination with irinotecan",
+          "measure": "Observe survival in relapsed or refractory SCLC patients receiving venetoclax in combination with irinotecan",
+          "timeFrame": "180 Days"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "AbbVie"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Virginia Commonwealth University"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2028-06-30",
+        "type": "ESTIMATED"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2021-03-03",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-03-01",
+      "overallStatus": "WITHDRAWN",
+      "primaryCompletionDateStruct": {
+        "date": "2028-05-30",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2021-06-30",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2021-03",
+      "studyFirstPostDateStruct": {
+        "date": "2020-09-10",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-09-02",
+      "studyFirstSubmitQcDate": "2020-09-02",
+      "whyStopped": "AbbVie decided to stop trial involving Venetoclax for safety measures needed"
+    }
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D001049",
+          "term": "Apnea"
+        },
+        {
+          "id": "D012120",
+          "term": "Respiration Disorders"
+        },
+        {
+          "id": "D020919",
+          "term": "Sleep Disorders, Intrinsic"
+        },
+        {
+          "id": "D020920",
+          "term": "Dyssomnias"
+        },
+        {
+          "id": "D012893",
+          "term": "Sleep Wake Disorders"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D012891",
+          "term": "Sleep Apnea Syndromes"
+        },
+        {
+          "id": "D020181",
+          "term": "Sleep Apnea, Obstructive"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D011175",
+          "term": "Positive-Pressure Respiration"
+        },
+        {
+          "id": "D012121",
+          "term": "Respiration, Artificial"
+        },
+        {
+          "id": "D058109",
+          "term": "Airway Management"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        },
+        {
+          "id": "D012138",
+          "term": "Respiratory Therapy"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D045422",
+          "term": "Continuous Positive Airway Pressure"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "CPAP therapy (minimum of 3-4 weeks)",
+          "interventionNames": [
+            "Device: CPAP"
+          ],
+          "label": "CPAP therapy"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "CPAP therapy"
+          ],
+          "description": "CPAP therapy 3-4 weeks",
+          "name": "CPAP",
+          "otherNames": [
+            "continuous positive airway pressure"
+          ],
+          "type": "DEVICE"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer"
+      ],
+      "keywords": [
+        "lung cancer",
+        "non small cell lung cancer",
+        "nsclc",
+        "small cell lung cancer",
+        "sclc",
+        "metastic lung mass",
+        "sleep disordered breathing",
+        "sdb",
+        "obstructive sleep apnea"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "La Jolla",
+          "country": "United States",
+          "facility": "UC San Diego Moores Cancer Center",
+          "geoPoint": {
+            "lat": 32.84727,
+            "lon": -117.2742
+          },
+          "state": "California",
+          "zip": "92093"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Sleep-disordered breathing at night is a common medical problem. It leads to daytime fatigue, impairment in concentration and daily activities, and a higher risk of cardiovascular disease and life-threatening events. A particularly common form is obstructive sleep apnea (OSA), and it is usually treatable with a high rate of patient satisfaction and improved quality of life using a continuous positive airway pressure (CPAP) device.\n\nTreatment of this condition improves nighttime low-oxygen levels by ensuring patency of the upper airways. Research shows that in cancer, sleep disordered breathing is frequent. Low oxygen levels overnight may cause tumors to grow: tumors deprived of oxygen grow more blood vessels to try to get more oxygen, and growing more blood vessels makes the tumor grow. This study aims to examine how treating sleep-disordered breathing may lessen blood-flow to lung tumors, and thus serve to ultimately block tumor growth.\n\nParticipants of this study will undergo sleep study and receive CPAP therapy as a part of routine care."
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "CASE_ONLY",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of lung cancer in one of 2 sub-types:\n\n  1. newly diagnosed early-stage tumor\n  2. advanced-stage lung tumor undergoing serial contrast-CT imaging according to standard of care\n* Diagnosis of a metastatic carcinomatous mass in the lung\n* Positive study for sleep-disordered breathing (SDB) with intermittent hypoxia (IH) and clinical recommendation for CPAP\n* Ability and willingness to undergo baseline and repeat perfusion-CT imaging following 3- to 4 weeks of CPAP therapy for SDB (regardless of CPAP compliance).\n\nNote: Participants will undergo sleep study and receive CPAP therapy as a part of routine care.\n\nExclusion Criteria:\n\n* Lung cancer with a negative sleep study (i.e., no SDB)\n* History of radio-contrast allergy\n* At excessive risk for contrast nephropathy (following standard radiology renal-risk criteria)\n* Pregnancy",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Community sample"
+    },
+    "identificationModule": {
+      "briefTitle": "Early Diagnosis and Treatment of Sleep Disordered Breathing in Lung Cancer",
+      "nctId": "NCT03443908",
+      "officialTitle": "Early Diagnosis and Treatment of Sleep Disordered Breathing in Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "161552"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "University of California, San Diego"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "maximum attenuation value (MAV) detected by perfusion-CT imaging",
+          "measure": "tumor perfusion",
+          "timeFrame": "3-4 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "reduction in circulating tumor cells (CTC)",
+          "timeFrame": "3-4 weeks"
+        },
+        {
+          "measure": "Reduction in tumor promoting micro RNA expression",
+          "timeFrame": "3-4 weeks"
+        },
+        {
+          "measure": "Reduction in nocturnal hypoxia",
+          "timeFrame": "3-4 weeks"
+        },
+        {
+          "measure": "Improvement in sleep quality",
+          "timeFrame": "3-4 weeks"
+        },
+        {
+          "measure": "progression-free survival (PFS)",
+          "timeFrame": "2 years"
+        },
+        {
+          "measure": "overall survival (OS)",
+          "timeFrame": "2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": true,
+      "isFdaRegulatedDrug": false,
+      "isUsExport": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "University of California, San Diego"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "University of California, San Diego",
+        "type": "SPONSOR_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2019-05-13",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2021-12-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-12-02",
+      "overallStatus": "WITHDRAWN",
+      "primaryCompletionDateStruct": {
+        "date": "2019-05-13",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2017-11-17",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2021-12",
+      "studyFirstPostDateStruct": {
+        "date": "2018-02-23",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-02-01",
+      "studyFirstSubmitQcDate": "2018-02-21",
+      "whyStopped": "Study stopped due to lack of enrollment."
+    }
+  }
+}

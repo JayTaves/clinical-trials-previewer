@@ -1,0 +1,233 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "radiotherapy start on day one of the third cycle of chemotherapy",
+          "interventionNames": [
+            "Radiation: late CCRT"
+          ],
+          "label": "late CCRT",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Radiotherapy start on day 1 of 1st cycle of chemotherapy",
+          "interventionNames": [
+            "Radiation: early CCRT"
+          ],
+          "label": "Early CCRT",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Early CCRT"
+          ],
+          "description": "1. patients will be received with 4 cycles of etoposide 100mg/m2 D1-3 \\& Cisplatin 70mg/m2 D1.\n2. radiotherapy start from day 1 of 1st chemotherapy cycle and complete 5250cGy/25fraction (daily one fraction, 210cGy).",
+          "name": "early CCRT",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "late CCRT"
+          ],
+          "description": "1. patients will be received with 4 cycles of etoposide 100mg/m2 D1-3 \\& Cisplatin 70mg/m2 D1.\n2. radiotherapy start from day 1 of the third cycle of EP chemotherapy and complete 5250cGy/25fraction (daily one fraction, 210cGy).",
+          "name": "late CCRT",
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "limited disease"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "[name removed]",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "135-710"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Asan Medican Center",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of the study is to evaluate the efficacy and toxicity of different timing of concurrent chemoradiation in the treatment of limited disease status Small-cell lung cancer."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 222,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* histologically confirmed small-cell lung cancer\n* limited disease status\n* with evaluable disease\n* 18 years or older\n* ECOG performance status 0,1,2\n* expected survival time should be 12 weeks or longer\n* Adequate organ function as evidenced by the following; Absolute neutrophil count \\> 1.5 x 109/L; platelets \\> 100 x 109/L; total bilirubin ≤1.5 UNL; AST and/or ALT \\< 5 UNL; creatinine clearance ≥ 50mL/min\n* Written informed consent form\n\nExclusion Criteria:\n\n1. Uncontrolled systemic illness such as DM, CHF, unstable angina, hypertension or arrhythmia\n2. Patients with active infection requiring antibiotics\n3. Pregnant or nursing women ( Women of reproductive potential have to agree to use an effective contraceptive method)\n4. Prior history of malignancy within 5 years from study entry except for a adequately treated basal cell or squamous cell skin cancer or in situ cervical cancer, well-treated thyroid cancer\n5. previous history of chemotherapy or radiotherapy",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Early Versus Late Concurrent Chemoradiation for Limited Stage Small-cell Lung Cancer",
+      "nctId": "NCT01125995",
+      "officialTitle": "A Randomized Phase III Trial for Timing of Radiation in Concurrent Chemoradiation for Limited Stage Small-cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "2003-02-016"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Samsung Medical Center"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "complete response rate",
+          "timeFrame": "6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "overall survival",
+          "timeFrame": "36 months"
+        },
+        {
+          "measure": "objective response rate",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "Progression-free survival",
+          "timeFrame": "36 months"
+        },
+        {
+          "measure": "toxicity by NCI common toxicity version 2.0",
+          "timeFrame": "36 months"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Samsung Medical Center"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Samsung Medical Center",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2013-05",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2013-05-30",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2013-05-29",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2011-07",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2003-06"
+      },
+      "statusVerifiedDate": "2013-05",
+      "studyFirstPostDateStruct": {
+        "date": "2010-05-19",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2010-05-17",
+      "studyFirstSubmitQcDate": "2010-05-18"
+    }
+  }
+}

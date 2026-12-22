@@ -1,0 +1,383 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D018307",
+          "term": "Neoplasms, Squamous Cell"
+        },
+        {
+          "id": "D018193",
+          "term": "Neoplasms, Complex and Mixed"
+        },
+        {
+          "id": "D007239",
+          "term": "Infections"
+        },
+        {
+          "id": "D001982",
+          "term": "Bronchial Diseases"
+        },
+        {
+          "id": "D008173",
+          "term": "Lung Diseases, Obstructive"
+        },
+        {
+          "id": "D002908",
+          "term": "Chronic Disease"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D009164",
+          "term": "Mycobacterium Infections"
+        },
+        {
+          "id": "D000193",
+          "term": "Actinomycetales Infections"
+        },
+        {
+          "id": "D016908",
+          "term": "Gram-Positive Bacterial Infections"
+        },
+        {
+          "id": "D001424",
+          "term": "Bacterial Infections"
+        },
+        {
+          "id": "D001423",
+          "term": "Bacterial Infections and Mycoses"
+        },
+        {
+          "id": "D017563",
+          "term": "Lung Diseases, Interstitial"
+        },
+        {
+          "id": "D005355",
+          "term": "Fibrosis"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D002294",
+          "term": "Carcinoma, Squamous Cell"
+        },
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D018287",
+          "term": "Carcinoma, Large Cell"
+        },
+        {
+          "id": "D018196",
+          "term": "Carcinoma, Adenosquamous"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D012141",
+          "term": "Respiratory Tract Infections"
+        },
+        {
+          "id": "D001991",
+          "term": "Bronchitis"
+        },
+        {
+          "id": "D011014",
+          "term": "Pneumonia"
+        },
+        {
+          "id": "D029481",
+          "term": "Bronchitis, Chronic"
+        },
+        {
+          "id": "D029424",
+          "term": "Pulmonary Disease, Chronic Obstructive"
+        },
+        {
+          "id": "D014376",
+          "term": "Tuberculosis"
+        },
+        {
+          "id": "D011658",
+          "term": "Pulmonary Fibrosis"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Two groups of sequential enrolled subjects, eligible subjects will be included in the study according to the inclusion criteria. In addition to collecting sputum specimen for the testing kit of Human Multigene Methylation Detection Kit (Fluorescent PCR Method) , eligible subjects also need to undergo the chest CT or pathological examination.",
+          "interventionNames": [
+            "Diagnostic Test: Diagnostic Test: Sputum DNA methylation analysis",
+            "Procedure: chest CT or pathological examination"
+          ],
+          "label": "Lung cancer group"
+        },
+        {
+          "description": "Two groups of sequential enrolled subjects, eligible subjects will be included in the study according to the inclusion criteria. In addition to collecting sputum specimen for the testing kit of Human Multigene Methylation Detection Kit (Fluorescent PCR Method) , eligible subjects also need to undergo the chest CT or pathological examination.",
+          "interventionNames": [
+            "Diagnostic Test: Diagnostic Test: Sputum DNA methylation analysis",
+            "Procedure: chest CT or pathological examination"
+          ],
+          "label": "The normal group"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Lung cancer group",
+            "The normal group"
+          ],
+          "description": "Diagnostic Test: sputum specimen will be collected by the subject for the detection of Human Multigene Methylation Detection Kit (Fluorescent PCR Method)",
+          "name": "Diagnostic Test: Sputum DNA methylation analysis",
+          "otherNames": [
+            "LUNSAFE"
+          ],
+          "type": "DIAGNOSTIC_TEST"
+        },
+        {
+          "armGroupLabels": [
+            "Lung cancer group",
+            "The normal group"
+          ],
+          "description": "Subjects will undergo chest CT or pathological examination.",
+          "name": "chest CT or pathological examination",
+          "type": "PROCEDURE"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer",
+        "Small Cell Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Squamous Cell Carcinoma",
+        "Adenocarcinoma",
+        "Large Cell Carcinoma",
+        "Adenosquamous Carcinoma",
+        "Sarcomatoid Carcinoma",
+        "Respiratory Tract Infection",
+        "Acute Bronchitis",
+        "Pneumonia",
+        "Chronic Bronchitis",
+        "Chronic Obstructive Pulmonary Disease",
+        "Tuberculosis",
+        "Lung Neoplasm",
+        "Pulmonary Interstitial Fibrosis"
+      ],
+      "keywords": [
+        "Lung Cancer",
+        "Sputum DNA Test",
+        "Gene Methylation Biomarkers",
+        "Multigene Methylation Detection",
+        "Cancer Screening"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Guangzhou",
+          "country": "China",
+          "facility": "Nanfang Hospital of Southern Medccal University",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          },
+          "state": "Guangdong"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The primary objective of this study is to assess the safety and effectiveness of Human Multigene Methylation Detection Kit (Fluorescent PCR Method) for help diagnose lung cancer by comparing with clinical standard method (includes chest CT examination or pathological examination).",
+      "detailedDescription": "In this clinical trial, the testing kit to be evaluated is a Human Multigene Methylation Detection Kit (Fluorescent PCR Method), which is intended to qualitatively detect methylation levels of multiple genes in human sputum specimen in vitro by Fluorescent PCR Method, and the standard method used in clinical diagnosis is chest CT examination or pathological examination.\n\nSubjects will provided sputum specimen as required for the evaluation of the testing kit followed by a chest CT examination or pathological examination. Technical personnel who conduct the evaluation of the testing kit will remain blinded to the results of the clinical diagnosis by chest CT and/or pathological examination.\n\nThe results of the testing kit will be compared with the standard method, and the effectiveness of the Human Multigene Methylation Detection Kit (Fluorescent PCR Method) for lung cancer detection under normal clinical use will be assessed through statistical analysis."
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "RETROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 1564,
+        "type": "ACTUAL"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Subject must meet all three of the following criteria to be eligible for the study:\n\n  1. No age or gender restrictions, voluntary participation and signing of informed consent form;\n  2. Meet any of the following conditions:\n\n  <!-- -->\n\n  1. Suspected of lung cancer without invasive examination;\n  2. Diagnosed with lung cancer without surgery, radiotherapy, chemotherapy, or targeted therapy;\n  3. Diagnose other respiratory diseases, such as pulmonary infections (bacterial pneumonia, mycoplasma pneumonia, chlamydia pneumonia, viral pneumonia, lung abscess, etc.), interstitial lung diseases (pulmonary fibrosis, pulmonary granulomas, etc.), benign pulmonary nodules, tuberculosis, emphysema, pulmonary cysts, benign pulmonary tumors, obstructive pulmonary disease, bronchial infections/asthma, acute upper respiratory tract infections, etc;\n  4. Diagnose other malignant tumors, such as thyroid cancer, esophageal cancer, liver cancer, gastric cancer, pancreatic cancer, etc.\n\nExclusion Criteria:\n\n* Any of the following conditions must be excluded:\n\n  1. Patients who have undergone tracheotomy or have been on a ventilator due to severe illness.\n  2. The research physician believes that other reasons are not suitable for participants in this trial.",
+      "healthyVolunteers": true,
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Subjects without age limit, regardless of gender or region, and those who meet the inclusion criteria for this clinical trial, are eligible to enroll at the designated clinical sites."
+    },
+    "identificationModule": {
+      "briefTitle": "A Multicenter Clinical Trial of Sputum DNA Testing for Lung Cancer in China",
+      "nctId": "NCT05337163",
+      "officialTitle": "A Multicenter, Single-blind, Pair-matched, Observational Clinical Trial of LUNSAFE",
+      "orgStudyIdInfo": {
+        "id": "KLM2021-02"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Creative Biosciences (Guangzhou) Co., Ltd."
+      }
+    },
+    "ipdSharingStatementModule": {
+      "description": "Undecided\n\nWe are carefully considering all applicable regulations and laws governing sharing of patients' data from China online with the global public.",
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Sensitivity is the percentage of subjects with lung cancer who are correctly identified by the testing kit.",
+          "measure": "Sensitivity",
+          "timeFrame": "One year"
+        },
+        {
+          "description": "Specificity is the percentage of subjects without lung cancer who are correctly excluded by the testing kit.",
+          "measure": "Specificity",
+          "timeFrame": "One year"
+        },
+        {
+          "description": "Consistency rate is the fraction of both true positive and negative diagnostic test results among all subjects.",
+          "measure": "Consistency Rate",
+          "timeFrame": "One year"
+        },
+        {
+          "description": "Kappa coefficient is the consistency analysis of the extent of agreement between the test results of the testing kit and standard method.",
+          "measure": "Kappa Coefficient",
+          "timeFrame": "One year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "isUsExport": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "UNKNOWN",
+          "name": "Guangzhou Xiangkang Medical Research Co., Ltd."
+        }
+      ],
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Creative Biosciences (Guangzhou) Co., Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2025-03-05",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-03-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-03-18",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2025-02-18",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2022-02-25",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2025-02",
+      "studyFirstPostDateStruct": {
+        "date": "2022-04-20",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-04-13",
+      "studyFirstSubmitQcDate": "2022-04-13"
+    }
+  }
+}

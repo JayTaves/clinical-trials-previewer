@@ -1,0 +1,585 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D064726",
+          "term": "Triple Negative Breast Neoplasms"
+        },
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D013057",
+          "term": "Spectrum Analysis"
+        },
+        {
+          "id": "D002623",
+          "term": "Chemistry Techniques, Analytical"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C031843",
+          "term": "fluoromisonidazole"
+        },
+        {
+          "id": "C500926",
+          "term": "cediranib"
+        },
+        {
+          "id": "C531550",
+          "term": "olaparib"
+        },
+        {
+          "id": "D009682",
+          "term": "Magnetic Resonance Spectroscopy"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients receive cediranib maleate PO QD on day 1. Patients undergoing FMISO scan also receive olaparib PO BID beginning the day after the second FMISO scan and the rest of the patients receive olaparib PO BID beginning day 4 of cycle 1. Cycles repeat every 28 days (35 days for cycle 1) in the absence of disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Other: 18F-Fluoromisonidazole",
+            "Drug: Cediranib Maleate",
+            "Other: Laboratory Biomarker Analysis",
+            "Drug: Olaparib",
+            "Procedure: Positron Emission Tomography"
+          ],
+          "label": "Treatment (cediranib maleate, olaparib)",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Treatment (cediranib maleate, olaparib)"
+          ],
+          "description": "Correlative studies",
+          "name": "18F-Fluoromisonidazole",
+          "otherNames": [
+            "18F-MISO",
+            "18F-Misonidazole",
+            "FLUOROMISONIDAZOLE F-18",
+            "FMISO"
+          ],
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (cediranib maleate, olaparib)"
+          ],
+          "description": "Given PO",
+          "name": "Cediranib Maleate",
+          "otherNames": [
+            "AZD2171",
+            "AZD2171 Maleate",
+            "Recentin"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (cediranib maleate, olaparib)"
+          ],
+          "description": "Correlative studies",
+          "name": "Laboratory Biomarker Analysis",
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (cediranib maleate, olaparib)"
+          ],
+          "description": "Given PO",
+          "name": "Olaparib",
+          "otherNames": [
+            "AZD 2281",
+            "AZD-2281",
+            "AZD2281",
+            "KU 0059436",
+            "KU-0059436",
+            "KU0059436",
+            "Lynparza",
+            "Olanib",
+            "Olaparix",
+            "PARP Inhibitor AZD2281"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (cediranib maleate, olaparib)"
+          ],
+          "description": "Correlative studies",
+          "name": "Positron Emission Tomography",
+          "otherNames": [
+            "Medical Imaging, Positron Emission Tomography",
+            "PET",
+            "PET Scan",
+            "Positron emission tomography (procedure)",
+            "Positron Emission Tomography Scan",
+            "Positron-Emission Tomography",
+            "PT"
+          ],
+          "type": "PROCEDURE"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced Malignant Solid Neoplasm",
+        "Metastatic Lung Non-Small Cell Carcinoma",
+        "Metastatic Lung Small Cell Carcinoma",
+        "Metastatic Pancreatic Adenocarcinoma",
+        "Metastatic Triple-Negative Breast Carcinoma",
+        "Pancreatic Ductal Adenocarcinoma",
+        "Stage III Breast Cancer AJCC v7",
+        "Stage III Lung Non-Small Cell Cancer AJCC v7",
+        "Stage III Lung Small Cell Carcinoma AJCC v7",
+        "Stage III Pancreatic Cancer AJCC v6 and v7",
+        "Stage IIIA Breast Cancer AJCC v7",
+        "Stage IIIA Lung Non-Small Cell Cancer AJCC v7",
+        "Stage IIIA Lung Small Cell Carcinoma AJCC v7",
+        "Stage IIIB Breast Cancer AJCC v7",
+        "Stage IIIB Lung Non-Small Cell Cancer AJCC v7",
+        "Stage IIIB Lung Small Cell Carcinoma AJCC v7",
+        "Stage IIIC Breast Cancer AJCC v7",
+        "Stage IV Breast Cancer AJCC v6 and v7",
+        "Stage IV Lung Non-Small Cell Cancer AJCC v7",
+        "Stage IV Lung Small Cell Carcinoma AJCC v7",
+        "Stage IV Pancreatic Cancer AJCC v6 and v7",
+        "Triple-Negative Breast Carcinoma",
+        "Unresectable Lung Small Cell Carcinoma",
+        "Unresectable Pancreatic Adenocarcinoma",
+        "Unresectable Pancreatic Carcinoma",
+        "Unresectable Triple-Negative Breast Carcinoma"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "La Jolla",
+          "country": "United States",
+          "facility": "UC San Diego Moores Cancer Center",
+          "geoPoint": {
+            "lat": 32.84727,
+            "lon": -117.2742
+          },
+          "state": "California",
+          "zip": "92093"
+        },
+        {
+          "city": "Sacramento",
+          "country": "United States",
+          "facility": "University of California Davis Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 38.58157,
+            "lon": -121.4944
+          },
+          "state": "California",
+          "zip": "95817"
+        },
+        {
+          "city": "San Diego",
+          "country": "United States",
+          "facility": "UC San Diego Medical Center - Hillcrest",
+          "geoPoint": {
+            "lat": 32.71571,
+            "lon": -117.16472
+          },
+          "state": "California",
+          "zip": "92103"
+        },
+        {
+          "city": "San Francisco",
+          "country": "United States",
+          "facility": "UCSF Medical Center-Mount Zion",
+          "geoPoint": {
+            "lat": 37.77493,
+            "lon": -122.41942
+          },
+          "state": "California",
+          "zip": "94115"
+        },
+        {
+          "city": "New Haven",
+          "country": "United States",
+          "facility": "Smilow Cancer Center/Yale-New Haven Hospital",
+          "geoPoint": {
+            "lat": 41.30815,
+            "lon": -72.92816
+          },
+          "state": "Connecticut",
+          "zip": "06510"
+        },
+        {
+          "city": "New Haven",
+          "country": "United States",
+          "facility": "Yale University",
+          "geoPoint": {
+            "lat": 41.30815,
+            "lon": -72.92816
+          },
+          "state": "Connecticut",
+          "zip": "06520"
+        },
+        {
+          "city": "Tampa",
+          "country": "United States",
+          "facility": "Moffitt Cancer Center-International Plaza",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          },
+          "state": "Florida",
+          "zip": "33607"
+        },
+        {
+          "city": "Tampa",
+          "country": "United States",
+          "facility": "Moffitt Cancer Center",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          },
+          "state": "Florida",
+          "zip": "33612"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Dana-Farber Cancer Institute",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02215"
+        },
+        {
+          "city": "Detroit",
+          "country": "United States",
+          "facility": "Wayne State University/Karmanos Cancer Institute",
+          "geoPoint": {
+            "lat": 42.33143,
+            "lon": -83.04575
+          },
+          "state": "Michigan",
+          "zip": "48201"
+        },
+        {
+          "city": "Farmington Hills",
+          "country": "United States",
+          "facility": "Weisberg Cancer Treatment Center",
+          "geoPoint": {
+            "lat": 42.48531,
+            "lon": -83.37716
+          },
+          "state": "Michigan",
+          "zip": "48334"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Vanderbilt University/Ingram Cancer Center",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37232"
+        },
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "UT MD Anderson Cancer Center",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "zip": "77030"
+        },
+        {
+          "city": "Richmond",
+          "country": "United States",
+          "facility": "VCU Massey Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 37.55376,
+            "lon": -77.46026
+          },
+          "state": "Virginia",
+          "zip": "23298"
+        },
+        {
+          "city": "Vancouver",
+          "country": "Canada",
+          "facility": "BCCA-Vancouver Cancer Centre",
+          "geoPoint": {
+            "lat": 49.24966,
+            "lon": -123.11934
+          },
+          "state": "British Columbia",
+          "zip": "V5Z 4E6"
+        },
+        {
+          "city": "Toronto",
+          "country": "Canada",
+          "facility": "University Health Network-Princess Margaret Hospital",
+          "geoPoint": {
+            "lat": 43.65333,
+            "lon": -79.38389
+          },
+          "state": "Ontario",
+          "zip": "M5G 2M9"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial studies cediranib maleate in combination with olaparib in treating patients with solid tumors that have spread to other parts of the body (advanced/metastatic) or cannot be removed by surgery (unresectable), including breast cancer, non-small cell lung cancer, small cell lung cancer, and pancreatic cancer. Cediranib maleate and olaparib may stop the growth of tumor cells by blocking some of the enzymes needed for cell growth. Cediranib maleate may also block the flow of oxygen to the tumor, and may help make the tumor more sensitive to olaparib.",
+      "detailedDescription": "PRIMARY OBJECTIVE:\n\nI. To determine the objective response rate (ORR) of cediranib (cediranib maleate) plus olaparib in combination in patients with advanced or metastatic solid tumors of the following tumor types: non-small cell lung cancer (NSCLC), triple negative breast cancer (TNBC), pancreatic ductal adenocarcinoma (PDAC), and small cell lung cancer (SCLC).\n\nSECONDARY OBJECTIVES:\n\nI. To assess the safety and tolerability of oral administration of cediranib in combination with olaparib in patients with select advanced solid tumors.\n\nII. To estimate progression free survival (PFS) in each tumor cohort.\n\nEXPLORATORY OBJECTIVES:\n\nI. To estimate the prevalence of the mutations of deoxyribonucleic acid (DNA) repair genes in tumors using the BROCA panel and to correlate tumor regression with mutations status. (Integrated) II. To evaluate changes in tumor hypoxia on cediranib treatment compared to baseline by \\[F-18\\] fluoromisonidazole (FMISO) positron emission tomography/computed tomography (PET/CT) in patients with NSCLC.\n\nIII. To evaluate levels of angiogenesis/inflammatory markers including VEGF at baseline and on treatment.\n\nIV. To evaluate levels of circulating tumor deoxyribonucleic acid (ctDNA) at baseline and on treatment.\n\nOUTLINE:\n\nPatients receive cediranib maleate orally (PO) once daily (QD) on day 1. Patients undergoing FMISO scan also receive olaparib PO twice daily (BID) beginning the day after the second FMISO scan and the rest of the patients receive olaparib PO BID beginning day 4 of cycle 1. Cycles repeat every 28 days (35 days for cycle 1) in the absence of disease progression or unacceptable toxicity.\n\nAfter completion of study treatment, patients are followed up for 4 weeks. Patients who discontinue the study treatment for reasons other than disease progression or withdrawal of consent will continue to be followed every 4 weeks until disease progression, start of new therapy, or death, whichever occurs first."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 122,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients must have histologically confirmed, metastatic or unresectable malignancy of the following types: (a) non-small cell lung cancer (NSCLC), (b) triple-negative breast cancer (TNBC; defined by estrogen receptor \\[ER\\] \\< 1%, progesterone receptor \\[PR\\] \\< 1% and HER2 1+ or less by immunohistochemistry \\[IHC\\]; if HER-2 expression is 2+, a negative fluorescence in situ hybridization \\[FISH\\] testing is required) (c) pancreatic adenocarcinoma (PDAC), or (d) small cell lung cancer (SCLC)\n* Must have received at least one line of standard systemic treatment for locally advanced or metastatic disease setting of the respective tumor type; for NSCLC, it is either PD-1/PD-L1 inhibitor, or platinum-containing chemotherapy, or an EGFR tyrosine kinase inhibitor or an ALK inhibitor if sensitizing mutation present; TNBC: platinum-containing chemotherapy; PDAC: fluorouracil (5-FU-), gemcitabine-, or taxane-containing chemotherapy either with or without radiation therapy; SCLC: platinum-containing chemotherapy for limited or extensive stage disease\n* Patients must have measurable disease by Response Evaluation Criteria in Solid Tumors (RECIST) version (v)1.1\n* Toxicities of prior therapy (except alopecia) should be resolved to =\\< grade 1 as per National Cancer Institute (NCI)-Common Terminology Criteria for Adverse Events (CTCAE) version (v)5.0; patients with long-standing stable grade 2 neuropathy or prior grade 2 treatment-related hypothyroidism requiring treatment, provided free T4 within normal range, may be considered eligible after discussion with the study principal investigator (PI)\n* Eastern Cooperative Oncology Group (ECOG) performance status 0, 1 or 2 (Karnofsky \\>= 50%)\n* Life expectancy of \\>= 4 months\n* Leukocytes \\>= 3,000/mcL\n* Absolute neutrophil count \\>= 1,500/mcL\n* Platelets \\>= 100,000/mcL\n* Hemoglobin \\> 9 g/dL\n* Total bilirubin =\\< 1.5 x the institutional upper limit of normal (ULN)\n* Aspartate aminotransferase (AST) (serum glutamic oxaloacetic transaminase \\[SGOT\\])/alanine aminotransferase (ALT) (serum glutamate pyruvate transaminase \\[SGPT\\]) =\\< 2.5 x institutional ULN\n* Creatinine =\\< 1.5 x ULN OR\n* Creatinine clearance \\>= 45 mL/min/1.73 m\\^2 for patients with creatinine levels above institutional normal; the creatinine clearance is calculated using Cockcroft-Gault formula\n* A urine protein: creatinine ratio of \\< 1 or \\< 1 g protein on 24-hour urine collection\n* International normalized ration (INR) within 1.25 x ULN institutional limits, except where a lupus anti-coagulant has been confirmed\n* Activated partial thromboplastin time (aPTT) within 1.25 x ULN institutional limits, except where a lupus anti-coagulant has been confirmed\n* Patients must be able to tolerate oral medications and not have gastrointestinal illnesses that would preclude absorption of cediranib or olaparib\n* Adequately controlled thyroid function defined by free T4 within normal range, with no symptoms of thyroid dysfunction\n* Adequately controlled blood pressure (BP) \\< 140 mmHg (systolic) and \\< 90 mmHg (diastolic) taken in the clinic setting by a medical professional within 2 weeks prior to starting study; patients with hypertension may be managed with up to a maximum of 3 antihypertensive medications; patients who are on 3 antihypertensive medications are highly recommended to be followed by a cardiologist or blood pressure specialist for management of BP while on protocol\n* Patients who have the following risk factors are considered to be at increased risk for cardiac toxicities, and must have documented left ventricular ejection fraction (LVEF) by echocardiogram greater than institution's lower limit of normal (or 55% if threshold for normal not otherwise specified by institutional guidelines) obtained within 3 months\n\n  * Prior treatment with anthracyclines\n  * Prior treatment with trastuzumab\n  * A New York Heart Association (NYHA) classification of II controlled with treatment\n  * Prior central thoracic radiation therapy (RT), including RT to the heart\n  * History of myocardial infarction within 12 months (patients with history of myocardial infarction within 6 months are excluded from the study)\n* The effects of cediranib and olaparib on the developing human fetus are unknown; for this reason, women of child-bearing potential and men must agree to use adequate contraception (hormonal or barrier method of birth control; abstinence) prior to study entry and for the duration of study participation; should a woman become pregnant or suspect she is pregnant while she or her partner is participating in this study, she should inform her treating physician immediately; men treated or enrolled on this protocol must also agree to use adequate contraception prior to the study, for the duration of study participation, and for 4 months after completion of cediranib and olaparib administration\n* Ability to understand and the willingness to sign a written informed consent document\n* Age \\>= 18 years. There is no dosing or adverse event data currently available on the use of cediranib or olaparib in patients \\< 18 years of age, thus excluding them from enrollment\n\nExclusion Criteria:\n\n* Patients who have had chemotherapy or RT within 3 weeks prior to start of the study agents, or those who have not recovered from adverse events due to agents administered more than 3 weeks earlier\n* Patients should not have received any other investigational agents within the past 4 weeks\n* Patients with untreated brain metastases, spinal cord compression, or evidence of symptomatic brain metastases or leptomeningeal disease as noted on computed tomography (CT) or magnetic resonance imaging (MRI) scans should be excluded from this clinical trial, since neurologic dysfunction may confound the evaluation of neurologic and other adverse events (AEs); screening brain MRI (or CT if MRI contraindicated) will be required for patients with recurrent NSCLC, TNBC, or SCLC; brain MRI (or CT if MRI contraindicated) is required for PDAC if clinically suspected by patient's symptoms or neurological exam; should patient found to have brain metastasis, treatment of brain metastasis must precede the participation in this study; for patients with known and treated brain metastases is allowed in this study if they fulfill the following criteria:\n\n  * The lesions have improved or remained stable radiographically and clinically for at least 6 weeks after completion of brain irradiation or stereotactic brain radiosurgery and off steroids for at least 6 weeks\n* Patients who have received prior inhibitor of VEGF signaling and a poly (ADP-ribose) polymerases (PARP) inhibitor administered in combination; unless administered in combination, patients who received a prior PARP inhibitor or a prior VEGF-signaling inhibitor agent are allowed after discussing with the PI\n* History of allergic reactions attributed to compounds of similar chemical or biologic composition to cediranib or olaparib\n* Participants receiving any medications or substances that are strong inhibitors or inducers of cytochrome P450, family 3, subfamily A, polypeptide 4 (CYP3A4) are ineligible; dihydropyridine calcium-channel blockers are permitted for management of hypertension\n* Current use of natural herbal products or other complementary alternative medications (CAM) or \"folk remedies\"\n* Patients with concomitant or prior invasive malignancies within the past 3 years; subjects with treated limited stage basal cell or squamous cell carcinoma of the skin or carcinoma in situ of the breast or cervix are eligible\n* Uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements\n* History of myocardial infarction within 6 months prior to registration\n* History of stroke or transient ischemic attack within 6 months prior to registration\n* NYHA classification of III or IV\n* Current cardiac arrhythmia requiring concurrent use of anti-arrhythmic drugs\n* History of hypertensive crisis or hypertensive encephalopathy within 3 years prior to registration\n* Clinically significant peripheral vascular disease or abdominal aortic aneurysm (\\> 5 cm) or aortic dissection; if known history of abdominal aortic aneurysm with \\>= 4 cm in diameter, all of the following must be met:\n\n  * An ultrasound (US) within the last 6 months prior to registration will be required to document that it is =\\< 5 cm\n  * Patient must be asymptomatic from the aneurysm\n  * Blood pressure must be well controlled as defined in this protocol\n* A major surgical procedure, open biopsy, or significant traumatic injury within 28 days prior to starting cediranib (percutaneous/endobronchial biopsies are allowed)\n* History of bowel obstruction within 1 month prior to starting study drugs\n* History of hemoptysis or any significant bleeding within the last 1 month prior to enrollment\n* Presence of cavitation of central pulmonary lesion\n* History of abdominal fistula, intra-abdominal abscess, or gastrointestinal perforation within the 3 months prior to enrollment\n* Patients may not have current dependency on intravenous (IV) hydration or total parenteral nutrition (TPN)\n* Patients may not have evidence of coagulopathy or bleeding diathesis; therapeutic anticoagulation for prior thromboembolic events is permitted; the clinical indication for therapeutic anticoagulation must be clearly documented prior to enrollment and must be discussed with the P.I.; given the increases risk of serious bleeding from cediranib, patients who are on greater than or equal to 2 anti-thrombotic agents, including but not limited to anti-platelet agents (non-steroidal anti-inflammatory drugs \\[NSAIDs\\]/aspirin, clopidogrel), heparin, low molecular weight heparin (LMWH), warfarin, and a direct thrombin inhibitor, will be excluded\n* Patients may not have features suggestive of myelodysplastic syndrome (MDS) or acute myelogenous leukemia (AML) on peripheral blood smear or bone marrow biopsy, if clinically indicated\n* Pregnant women are excluded from this study because olaparib and cediranib have the potential for teratogenic or abortifacient effects; due to the fact that there is an unknown but potential risk for adverse events in nursing infants secondary to treatment of the mother with olaparib and cediranib, breastfeeding should be discontinued if the mother is treated with cediranib and olaparib\n* Human immunodeficiency virus (HIV)-positive patients on combination antiretroviral therapy are ineligible because of the potential for pharmacokinetic interactions with cediranib or olaparib; appropriate studies will be undertaken in patients receiving combination antiretroviral therapy when indicated; HIV-positive patients with undetectable viral loads and CD4 counts \\> 300, and not on any antiretroviral therapy may be allowed after discussing with the principle investigator\n* Any condition that, in the opinion of the treating investigator would interfere with evaluation of the investigational product or interpretation of subject safety or study results",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Phase 2 Study of Cediranib in Combination With Olaparib in Advanced Solid Tumors",
+      "nctId": "NCT02498613",
+      "officialTitle": "A Phase 2 Study of Cediranib in Combination With Olaparib in Advanced Solid Tumors",
+      "orgStudyIdInfo": {
+        "id": "NCI-2015-01097"
+      },
+      "organization": {
+        "class": "NIH",
+        "fullName": "National Cancer Institute (NCI)"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "CTRP (Clinical Trial Reporting Program)",
+          "id": "NCI-2015-01097",
+          "type": "REGISTRY"
+        },
+        {
+          "id": "1604017576"
+        },
+        {
+          "domain": "Yale University Cancer Center LAO",
+          "id": "9881",
+          "type": "OTHER"
+        },
+        {
+          "domain": "CTEP",
+          "id": "9881",
+          "type": "OTHER"
+        },
+        {
+          "id": "UM1CA186644",
+          "link": "https://reporter.nih.gov/quickSearch/UM1CA186644",
+          "type": "NIH"
+        },
+        {
+          "id": "UM1CA186689",
+          "link": "https://reporter.nih.gov/quickSearch/UM1CA186689",
+          "type": "NIH"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "description": "In the first 20 endpoint-evaluable patients with non-small cell lung cancer and 20 endpoint-evaluable patients with triple negative breast cancer, the exploratory analyses will be done using Fisher's exact tests, Mann-Whitney U tests or McNemar's test depending on the type of data observed.",
+          "measure": "Prevalence of the Mutations of Deoxyribonucleic Acid (DNA) Repair Genes in Each Tumor Cohort",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "description": "Measured by 18F-fluoromisonidazole positron emission tomography/computed tomography scans (non-small cell lung cancer). For the pre- and post-cediranib therapy outcome analysis, paired t- test or Wilcoxon signed-rank test will be applied for the continuous variables.",
+          "measure": "Changes in Tumor Hypoxia by Imaging",
+          "timeFrame": "Baseline to post-cediranib monotherapy"
+        },
+        {
+          "description": "Will be assessed using paired t- test or Wilcoxon signed-rank.",
+          "measure": "Changes in Level of Circulating Tumor Deoxyribonucleic Acid (ctDNA) (All Cohorts)",
+          "timeFrame": "Baseline to post therapy"
+        },
+        {
+          "description": "Will be assessed using paired t- test or Wilcoxon signed-rank.",
+          "measure": "Changes in Levels of Angiogenesis/ Inflammatory Markers (Angiome Panel) (All Cohorts)",
+          "timeFrame": "Baseline to post-therapy"
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "Measured by Response Evaluation Criteria in Solid Tumors version 1.1. The exact two-sided 95% confidence interval for the objective response rate will be reported.",
+          "measure": "Objective Response Rate",
+          "timeFrame": "Up to 4 weeks after completion of study treatment (Up to 43 months)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Graded according to National Cancer Institute Common Terminology Criteria for Adverse Events version 5.0. The outcome was updated upon results entry to reflect the number of graded adverse events per cohort separated by Grade 3 and Grade 4.",
+          "measure": "Incidence of Adverse Events",
+          "timeFrame": "Up to 4 weeks after completion of study treatment (Up to 44 months)"
+        },
+        {
+          "description": "This outcome was updated at the time of results entry to include the median PFS and the full range of survival time in months for each cohort. The time frame was updated as well. PFS was calculated as the duration of time from start of treatment to time of progression or death, whichever occurs first, assessed up to 4 weeks after completion of study treatment.",
+          "measure": "Progression-free Survival",
+          "timeFrame": "Up to 4 weeks after completion of study treatment (Up to 44 months)"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "AstraZeneca"
+        }
+      ],
+      "leadSponsor": {
+        "class": "NIH",
+        "name": "National Cancer Institute (NCI)"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-04-10",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-17",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2022-06-22",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2024-07-30",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2024-04-24",
+      "resultsFirstSubmitQcDate": "2024-07-08",
+      "startDateStruct": {
+        "date": "2016-08-31",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-09",
+      "studyFirstPostDateStruct": {
+        "date": "2015-07-15",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2015-07-14",
+      "studyFirstSubmitQcDate": "2015-07-14"
+    }
+  }
+}

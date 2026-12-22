@@ -1,0 +1,803 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D004958",
+          "term": "Estradiol"
+        },
+        {
+          "id": "D004963",
+          "term": "Estrenes"
+        },
+        {
+          "id": "D004962",
+          "term": "Estranes"
+        },
+        {
+          "id": "D013256",
+          "term": "Steroids"
+        },
+        {
+          "id": "D000072473",
+          "term": "Fused-Ring Compounds"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D045166",
+          "term": "Estradiol Congeners"
+        },
+        {
+          "id": "D012739",
+          "term": "Gonadal Steroid Hormones"
+        },
+        {
+          "id": "D042341",
+          "term": "Gonadal Hormones"
+        },
+        {
+          "id": "D006728",
+          "term": "Hormones"
+        },
+        {
+          "id": "D006730",
+          "term": "Hormones, Hormone Substitutes, and Hormone Antagonists"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000589651",
+          "term": "ribociclib"
+        },
+        {
+          "id": "D000077267",
+          "term": "Fulvestrant"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Phase I",
+          "interventionNames": [
+            "Drug: ECI830"
+          ],
+          "label": "ECI830 Single Agent (Arm A)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Phase I",
+          "interventionNames": [
+            "Drug: ECI830",
+            "Drug: ribociclib",
+            "Drug: fulvestrant"
+          ],
+          "label": "Dose Escalation Combination ECI830 + ribociclib + fulvestrant (Arm B)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Phase II",
+          "interventionNames": [
+            "Drug: ribociclib",
+            "Drug: fulvestrant"
+          ],
+          "label": "Ribociclib in combination with fulvestrant (Arm C)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Phase II",
+          "interventionNames": [
+            "Drug: ECI830",
+            "Drug: fulvestrant"
+          ],
+          "label": "ECI830 in combination with fulvestrant (Arm D)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Phase II",
+          "interventionNames": [
+            "Drug: ECI830",
+            "Drug: ribociclib",
+            "Drug: fulvestrant"
+          ],
+          "label": "ECI830 in combination with ribociclib and fulvestrant (Arm E)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Phase II",
+          "label": "ECI830 in combination with ribociclib and fulvestrant (Arm F)",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Dose Escalation Combination ECI830 + ribociclib + fulvestrant (Arm B)",
+            "ECI830 Single Agent (Arm A)",
+            "ECI830 in combination with fulvestrant (Arm D)",
+            "ECI830 in combination with ribociclib and fulvestrant (Arm E)"
+          ],
+          "description": "Experimental",
+          "name": "ECI830",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Dose Escalation Combination ECI830 + ribociclib + fulvestrant (Arm B)",
+            "ECI830 in combination with ribociclib and fulvestrant (Arm E)",
+            "Ribociclib in combination with fulvestrant (Arm C)"
+          ],
+          "description": "Approved medication",
+          "name": "ribociclib",
+          "otherNames": [
+            "Kisqali"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Dose Escalation Combination ECI830 + ribociclib + fulvestrant (Arm B)",
+            "ECI830 in combination with fulvestrant (Arm D)",
+            "ECI830 in combination with ribociclib and fulvestrant (Arm E)",
+            "Ribociclib in combination with fulvestrant (Arm C)"
+          ],
+          "description": "Approved medication",
+          "name": "fulvestrant",
+          "otherNames": [
+            "Faslodex"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced HR+/HER2- Breast Cancer",
+        "Advanced CCNE1-amplified Solid Tumors",
+        "Extensive-stage Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "ECI830",
+        "Ribociclib",
+        "Fulvestrant",
+        "Breast cancer",
+        "CCNE1 amplification",
+        "Small cell lung cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "University of California LA",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "status": "RECRUITING",
+          "zip": "90095"
+        },
+        {
+          "city": "Fort Myers",
+          "country": "United States",
+          "facility": "Florida Cancer Specialists",
+          "geoPoint": {
+            "lat": 26.62168,
+            "lon": -81.84059
+          },
+          "state": "Florida",
+          "status": "RECRUITING",
+          "zip": "33901"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Dana Farber Cancer Institute",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "status": "RECRUITING",
+          "zip": "02115"
+        },
+        {
+          "city": "St Louis",
+          "country": "United States",
+          "facility": "WA Uni School Of Med",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          },
+          "state": "Missouri",
+          "status": "RECRUITING",
+          "zip": "63110"
+        },
+        {
+          "city": "New York",
+          "country": "United States",
+          "facility": "Memorial Sloan Kettering",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          },
+          "state": "New York",
+          "status": "RECRUITING",
+          "zip": "10017"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "SCRI Oncology Partners",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "status": "RECRUITING",
+          "zip": "37203"
+        },
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "MD Anderson Cancer Center Uni of Te",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "status": "RECRUITING",
+          "zip": "77030"
+        },
+        {
+          "city": "Seattle",
+          "country": "United States",
+          "facility": "Fred Hutch Cancer Research",
+          "geoPoint": {
+            "lat": 47.60621,
+            "lon": -122.33207
+          },
+          "state": "Washington",
+          "status": "RECRUITING",
+          "zip": "98109"
+        },
+        {
+          "city": "Clayton",
+          "country": "Australia",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": -37.91667,
+            "lon": 145.11667
+          },
+          "state": "Victoria",
+          "status": "RECRUITING",
+          "zip": "3168"
+        },
+        {
+          "city": "Melbourne",
+          "country": "Australia",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": -37.814,
+            "lon": 144.96332
+          },
+          "state": "Victoria",
+          "status": "RECRUITING",
+          "zip": "3004"
+        },
+        {
+          "city": "Toronto",
+          "country": "Canada",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 43.65333,
+            "lon": -79.38389
+          },
+          "state": "Ontario",
+          "status": "RECRUITING",
+          "zip": "M5G 2M9"
+        },
+        {
+          "city": "Montreal",
+          "country": "Canada",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 45.50884,
+            "lon": -73.58781
+          },
+          "state": "Quebec",
+          "status": "RECRUITING",
+          "zip": "H4A 3J1"
+        },
+        {
+          "city": "Nanjing",
+          "country": "China",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 32.06167,
+            "lon": 118.77778
+          },
+          "state": "Jiangsu",
+          "status": "RECRUITING",
+          "zip": "210029"
+        },
+        {
+          "city": "Xian",
+          "country": "China",
+          "facility": "Novartis Investigative Site",
+          "state": "Shanxi",
+          "status": "RECRUITING",
+          "zip": "710061"
+        },
+        {
+          "city": "Brno",
+          "country": "Czechia",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 49.19522,
+            "lon": 16.60796
+          },
+          "status": "RECRUITING",
+          "zip": "656 53"
+        },
+        {
+          "city": "Copenhagen",
+          "country": "Denmark",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 55.67594,
+            "lon": 12.56553
+          },
+          "status": "RECRUITING",
+          "zip": "2100"
+        },
+        {
+          "city": "Odense C",
+          "country": "Denmark",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 55.40841,
+            "lon": 10.39538
+          },
+          "status": "RECRUITING",
+          "zip": "5000"
+        },
+        {
+          "city": "Bordeaux",
+          "country": "France",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          },
+          "status": "RECRUITING",
+          "zip": "33076"
+        },
+        {
+          "city": "Saint-Herblain",
+          "country": "France",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 47.21154,
+            "lon": -1.651
+          },
+          "status": "RECRUITING",
+          "zip": "44805"
+        },
+        {
+          "city": "Freiburg im Breisgau",
+          "country": "Germany",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 47.9959,
+            "lon": 7.85222
+          },
+          "state": "Baden-Wurttemberg",
+          "status": "RECRUITING",
+          "zip": "79106"
+        },
+        {
+          "city": "Heidelberg",
+          "country": "Germany",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 49.40768,
+            "lon": 8.69079
+          },
+          "status": "RECRUITING",
+          "zip": "69120"
+        },
+        {
+          "city": "Ulm",
+          "country": "Germany",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 48.39841,
+            "lon": 9.99155
+          },
+          "status": "RECRUITING",
+          "zip": "89081"
+        },
+        {
+          "city": "Haifa",
+          "country": "Israel",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 32.81303,
+            "lon": 34.99928
+          },
+          "status": "RECRUITING",
+          "zip": "3109601"
+        },
+        {
+          "city": "Tel Aviv",
+          "country": "Israel",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 32.08088,
+            "lon": 34.78057
+          },
+          "status": "RECRUITING",
+          "zip": "6423906"
+        },
+        {
+          "city": "Milan",
+          "country": "Italy",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 42.78235,
+            "lon": 12.59836
+          },
+          "state": "MI",
+          "status": "RECRUITING",
+          "zip": "20141"
+        },
+        {
+          "city": "Modena",
+          "country": "Italy",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 44.64783,
+            "lon": 10.92539
+          },
+          "state": "MO",
+          "status": "RECRUITING",
+          "zip": "41124"
+        },
+        {
+          "city": "Chuo Ku",
+          "country": "Japan",
+          "facility": "Novartis Investigative Site",
+          "state": "Tokyo",
+          "status": "RECRUITING",
+          "zip": "1040045"
+        },
+        {
+          "city": "Singapore",
+          "country": "Singapore",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 1.28967,
+            "lon": 103.85007
+          },
+          "status": "RECRUITING",
+          "zip": "119074"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "state": "Seoul",
+          "status": "RECRUITING",
+          "zip": "03080"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "status": "RECRUITING",
+          "zip": "08035"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "status": "RECRUITING",
+          "zip": "08036"
+        },
+        {
+          "city": "Tainan",
+          "country": "Taiwan",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 22.99259,
+            "lon": 120.20507
+          },
+          "status": "RECRUITING",
+          "zip": "704"
+        },
+        {
+          "city": "London",
+          "country": "United Kingdom",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          },
+          "state": "Oxford",
+          "status": "RECRUITING",
+          "zip": "OX3 7LE"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Phase I: Characterize safety and tolerability of ECI830 as a single agent and in combination with ribociclib and fulvestrant. Identify dose range for optimization/recommended dose for future studies.\n\nPhase II: Assess the anti-tumor activity of ECI830 in combination with ribociclib and fulvestrant in patients with hormone receptor-positive/human epidermal growth factor receptor 2-negative (HR+/HER2-) advanced breast cancer.",
+      "detailedDescription": "This is a first-in-human, open-label, phase I/II, multi-center study consisting of an ECI830 single agent treatment arm in patients with advanced HR+/HER2- breast cancer or other advanced solid tumors harboring CCNE1 amplification or extensive-stage small cell lung cancer (ES-SCLC), and a combination treatment arm of ECI830 with ribociclib and fulvestrant in patients with advanced breast cancer. Single agent escalation may be followed by an expansion part stratified by disease indication. The escalation of the combination arm may continue into a randomized, open label, Phase II with optional dose optimization in advanced breast cancer patients."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 280,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nAge ≥ 18 years old.\n\nPatients with one of the following indications:\n\nPhase I:\n\nHR+/HER2- aBC with disease progression on or following at least one line of hormone-based therapy in combination with a CDK4/6i and at least one additional line of systemic therapy for metastatic disease.\n\nHistologically and/or cytologically confirmed diagnosis of locally advanced or metastatic cancer with a CCNE1 amplification. For dose expansion only: no more than 3 prior lines of therapy for advanced or metastatic disease.\n\nPatients with ES-SCLC and disease progression on or after standard of care (SoC). For dose expansion only: no more than 2 prior lines of therapy for advanced or metastatic disease are allowed.\n\nPhase II:\n\nHR+/HER2- aBC with disease progression on an aromatase inhibitor or tamoxifen in combination with a CDK4/6 inhibitor for unresectable/metastatic disease with no more than 2 lines of endocrine therapy.\n\nMeasurable disease as determined by RECIST v1.1.\n\nBC only: If no measurable disease is present, then at least one predominantly lytic bone lesion must be present that can be accurately assessed at baseline and is suitable for repeated assessment.\n\nExclusion Criteria:\n\nPrevious treatment with a CDK2 inhibitor at any time.\n\nPatients with inadequate bone marrow and/or organ functions with out-of-range laboratory values.\n\nClinically significant, uncontrolled heart disease and/or cardiac repolarization abnormality including MI, CABG, long QT syndrome, or risk factors for TdP.\n\nPresence of symptomatic CNS metastases or CNS metastases that require local therapy or increasing doses of corticosteroids within 2 weeks prior to study entry.\n\nFor the combination treatment:\n\nPatients with symptomatic visceral disease or any disease burden that makes the patient ineligible for endocrine-based therapy.\n\nPatients who could not tolerate the prescribed dose of ribociclib during a previous course of treatment, requiring dose reduction or permanent discontinuation due to adverse events.\n\nFor patients with BC: Patient is concurrently using hormone replacement therapy.\n\nWOCBP who are unwilling to use highly effective contraception methods, pregnant or nursing women.\n\nOther protocol-defined inclusion/exclusion criteria may apply.",
+      "healthyVolunteers": false,
+      "maximumAge": "100 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Study of ECI830 Single Agent or in Combination in Patients With Advanced HR+/HER2- Breast Cancer and in Patients With Other Advanced Solid Tumors",
+      "nctId": "NCT06726148",
+      "officialTitle": "An Open-label, Multi-center, Phase I/II Study of ECI830 as a Single Agent and in Combination With Ribociclib and Endocrine Therapy in Patients With Advanced Hormone Receptor Positive, HER2-negative Breast Cancer and Advanced Solid Tumors",
+      "orgStudyIdInfo": {
+        "id": "CECI830A12101"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Novartis"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "CTIS",
+          "id": "2024-517281-42",
+          "type": "REGISTRY"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "description": "Novartis is committed to sharing with qualified external researchers, access to patient-level data and supporting clinical documents from eligible studies. These requests are reviewed and approved by an independent review panel on the basis of scientific merit. All data provided is anonymized to respect the privacy of patients who have participated in the trial in line with applicable laws and regulations. This trial data availability is according to the criteria and process described on www.clinicalstudydatarequest.com.",
+      "ipdSharing": "YES"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "A DLT is defined as an adverse event or abnormal laboratory value of Common Terminology Criteria for Adverse Events (CTCAE) grade ≥ 3 assessed as unrelated to disease, disease progression, inter-current illness or concomitant medications that occurs within the first 28 days of treatment. Other clinically significant toxicities may be considered to be DLTs, even if not CTCAE grade 3 or higher.",
+          "measure": "Phase I: Incidence of dose-limiting toxicities (DLTs)",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "Number of participants with AEs and SAEs by treatment group, including changes in vital signs, electrocardiograms (ECGs) and laboratory results qualifying and reported as AEs.",
+          "measure": "Phase I: Incidence of adverse events (AEs) and serious adverse events (SAEs)",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "Assessment of tolerability. For patients who do not tolerate the protocol-specified dosing schedule, dose adjustments are permitted in order to allow patients to continue the study treatment.",
+          "measure": "Phase I: Number of participants with dose interruptions, reductions and discontinuations",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "Progression Free Survival (PFS) rate at 6 months is defined as the proportion of patients who are alive and progression-free per RECIST v1.1 at 6 months.",
+          "measure": "Phase II: PFS rate at 6 months per local response evaluation criteria in solid tumors (RECIST) v1.1",
+          "timeFrame": "6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Pharmacokinetic (PK) parameters calculated based on ECI830 and ribociclib plasma concentrations by using non-compartmental methods.",
+          "measure": "Phase I and II: Area under the plasma concentration-time curve (AUC) of ECI830 and ribociclib",
+          "timeFrame": "From pre-dose up to 24 hours post-dose in Cycle 1. One cycle=28 days."
+        },
+        {
+          "description": "PK parameters calculated based on ECI830 and ribociclib plasma concentrations by using non-compartmental methods.",
+          "measure": "Phase I and II: Maximum observed plasma concentration (Cmax) of ECI830 and ribociclib",
+          "timeFrame": "From pre-dose up to 24 hours post-dose in Cycle 1. One cycle=28 days."
+        },
+        {
+          "description": "BOR per RECIST v1.1 is defined as the best overall confirmed response recorded from the start of the treatment until progressive disease (PD), death, start of new therapy, withdrawal of consent or end of study, whatever comes first.",
+          "measure": "Phase I and II: Best overall response (BOR) per RECIST v1.1",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "ORR per RECIST v1.1 is defined as the proportion of patients with a BOR of Complete response (CR) or Partial response (PR) according to RECIST v1.1 as per local review.",
+          "measure": "Phase I and II: Overall response rate (ORR) per RECIST v1.1",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "DCR per RECIST v1.1 is defined as the proportion of patients with a BOR of CR, PR, or Stable disease (SD) according to RECIST v1.1 as per local review.",
+          "measure": "Phase I and II: Disease control rate (DCR) per RECIST v1.1",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "CBR per RECIST v1.1 is defined as the proportion of patients with a BOR of CR, PR, or an overall lesion response of SD or Non-CR/Non-PD which lasts for at least 24 weeks according to RECIST v1.1 as per local review.",
+          "measure": "Phase I and II: Clinical benefit rate (CBR) per RECIST v1.1",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "PFS is defined as the time from the date randomization to the date of the first documented progression or death due to any cause.",
+          "measure": "Phase I and II: Progression Free Survival (PFS) per RECIST v1.1",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "DOR per RECIST v1.1 is the time between the first documented response (CR or PR) and the date of progression or death due to any cause.",
+          "measure": "Phase II: Duration of Response (DOR) per RECIST v1.1",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "OS is defined as the time between the date of randomization to the date of death due to any cause.",
+          "measure": "Phase II: Overall Survival (OS)",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "Number of participants with AEs and SAEs by treatment group, including changes in vital signs, electrocardiograms (ECGs) and laboratory results qualifying and reported as AEs.",
+          "measure": "Phase II: Incidence of adverse events (AEs) and serious adverse events (SAEs)",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "Assessment of tolerability. For patients who do not tolerate the protocol-specified dosing schedule, dose adjustments are permitted in order to allow patients to continue the study treatment.",
+          "measure": "Phase II: Number of participants with dose interruptions, reductions and discontinuations",
+          "timeFrame": "2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "[name removed]"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2030-12-19",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": true,
+        "nctId": "NCT05038631",
+        "statusForNctId": "AVAILABLE"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-12-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-12-18",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2030-12-19",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2025-04-03",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-12",
+      "studyFirstPostDateStruct": {
+        "date": "2024-12-10",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-12-05",
+      "studyFirstSubmitQcDate": "2024-12-05"
+    }
+  }
+}

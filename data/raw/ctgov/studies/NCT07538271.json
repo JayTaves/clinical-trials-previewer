@@ -1,0 +1,388 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000625192",
+          "term": "anlotinib"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Eligible patients receive 4 cycles of induction therapy (benmelstobart 1200mg IV D1 + anlotinib 12mg PO QD 2w-on/1w-off + carboplatin/cisplatin + etoposide). Non-progressive patients proceed to consolidative thoracic radiotherapy (2Gy/fraction, 25-30 fractions), followed by maintenance therapy with benmelstobart + anlotinib until disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: benmelstobart",
+            "Drug: Anlotinib",
+            "Drug: Carboplatin or cisplatin",
+            "Drug: Etoposide",
+            "Radiation: Thoracic Radiotherapy"
+          ],
+          "label": "Benmelstobart + Anlotinib + Chemotherapy Followed by Thoracic Radiotherapy",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Benmelstobart + Anlotinib + Chemotherapy Followed by Thoracic Radiotherapy"
+          ],
+          "description": "A PD-L1 inhibitor (biological product) administered intravenously. Used for immunotherapy in combination with other agents to treat extensive-stage small cell lung cancer (ES-SCLC).",
+          "name": "benmelstobart",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Benmelstobart + Anlotinib + Chemotherapy Followed by Thoracic Radiotherapy"
+          ],
+          "description": "A small-molecule anti-angiogenic drug administered orally. Inhibits tumor angiogenesis to suppress tumor growth, used as part of the first-line combined therapy for ES-SCLC.",
+          "name": "Anlotinib",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Benmelstobart + Anlotinib + Chemotherapy Followed by Thoracic Radiotherapy"
+          ],
+          "description": "A platinum-based chemotherapeutic agent administered intravenously.",
+          "name": "Carboplatin or cisplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Benmelstobart + Anlotinib + Chemotherapy Followed by Thoracic Radiotherapy"
+          ],
+          "description": "A topoisomerase II inhibitor administered intravenously. Works by interfering with tumor cell replication, combined with platinum agents as first-line chemotherapy for ES-SCLC.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Benmelstobart + Anlotinib + Chemotherapy Followed by Thoracic Radiotherapy"
+          ],
+          "description": "External beam radiation therapy delivered to the thoracic region. Administered as consolidative treatment for non-progressive ES-SCLC patients after induction therapy, with a total dose based on clinical practice guidelines.",
+          "name": "Thoracic Radiotherapy",
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "SCLC, Extensive Stage"
+      ],
+      "keywords": [
+        "Small Cell Lung Cancer",
+        "Extensive-Stage",
+        "Benmelstobart",
+        "Anlotinib",
+        "Chemotherapy",
+        "Thoracic Radiotherapy",
+        "First-Line"
+      ]
+    },
+    "contactsLocationsModule": {},
+    "descriptionModule": {
+      "briefSummary": "This is a single-center, single-arm, exploratory clinical study conducted at Shanghai Pulmonary Hospital, Tongji University. It aims to evaluate the efficacy and safety of first-line treatment with benmelstobart plus anlotinib and chemotherapy (carboplatin/cisplatin plus etoposide), followed by sequential thoracic radiotherapy, in patients with previously untreated extensive-stage small cell lung cancer (ES-SCLC).\n\nEligible participants will be adults aged 18-75 years with histologically or cytologically confirmed ES-SCLC, measurable lesions per RECIST 1.1, ECOG performance status 0-1, and adequate organ function. Patients will receive 4 cycles of induction therapy (benmelstobart, anlotinib, platinum-etoposide chemotherapy). Those without disease progression will receive consolidative thoracic radiotherapy, followed by maintenance therapy with benmelstobart plus anlotinib until disease progression or unacceptable toxicity.\n\nThe primary endpoint is objective response rate (ORR) assessed by investigators. Secondary endpoints include progression-free survival (PFS), overall survival (OS), disease control rate (DCR), duration of response (DOR), and safety parameters including adverse events graded by CTCAE 5.0. A total of 33 subjects will be enrolled. This study uses a non-randomized, open-label design without a control group.",
+      "detailedDescription": "This is a single-center, single-arm, prospective, exploratory clinical trial to evaluate the efficacy and safety of first-line benmelstobart combined with anlotinib and platinum-etoposide chemotherapy, followed by sequential thoracic radiotherapy, in patients with untreated extensive-stage small cell lung cancer (ES-SCLC).\n\nEligible patients will receive 4 cycles of 21-day induction therapy consisting of intravenous benmelstobart 1200 mg on day 1, oral anlotinib 12 mg once daily for 2 weeks on / 1 week off, plus carboplatin (AUC 5) or cisplatin (75-80 mg/m²) on day 1 and etoposide 100 mg/m² on days 1-3 of each cycle. Patients without disease progression after induction therapy will receive consolidative thoracic radiotherapy (2 Gy per fraction, 25-30 fractions). Maintenance therapy with benmelstobart plus anlotinib will be administered until disease progression, unacceptable toxicity, or a maximum of 2 years.\n\nThe primary outcome is investigator-assessed objective response rate (ORR) per RECIST 1.1. Secondary outcomes include progression-free survival (PFS), overall survival (OS), disease control rate (DCR), duration of response (DOR), and safety assessed by adverse events (AE, SAE, irAE) graded according to CTCAE version 5.0. A total of 33 subjects will be enrolled."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "interventionModelDescription": "Single-center, single-arm, open-label, non-randomized, exploratory interventional study.",
+        "maskingInfo": {
+          "masking": "NONE",
+          "maskingDescription": "This is an open-label study with no masking applied to any parties involved in the trial."
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 33,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 1: Histologically or cytologically confirmed inoperable extensive-stage small cell lung cancer (ES-SCLC) according to the VALG staging system\n\n  2: No prior systemic therapy for extensive-stage small cell lung cancer (ES-SCLC)\n\n  3: Presence of measurable lesions as defined by the RECIST 1.1 criteria. A previously irradiated lesion can be considered measurable only if there is clear progression after radiotherapy and it is not the sole lesion\n\n  4: Aged 18 to 75 years\n\n  5: ECOG performance status score of 0 to 1\n\n  6: Expected survival time ≥ 3 months\n\n  7: Number of tumor metastases ≤ 3. Brain metastases must be asymptomatic or treated and stable for at least 1 month prior to the initiation of study treatment, with no use of steroids or anticonvulsants during this period\n\n  8: Adequate hematological and organ function, meeting the following criteria: a) Hematology (no blood transfusion or blood products within 14 days; no correction with G-CSF or other hematopoietic stimulants): i. Absolute Neutrophil Count (ANC) ≥ 1.5 × 10⁹/L (1,500/mm³); ii. Platelet Count (PLT) ≥ 100 × 10⁹/L (100,000/mm³); iii. Hemoglobin (HB) ≥ 80 g/L. b) Renal function: i. Calculated Creatinine Clearance Rate (CrCl) ≥ 50 mL/min; ii. Urine protein \\< 2+ or 24-hour urinary protein quantitation \\< 1.0 g. c) Hepatic function: i. Serum Total Bilirubin (TBil) ≤ 1.5 × ULN (for patients with liver metastases, TBil ≤ 3 × ULN); ii. AST and ALT ≤ 2.5 × ULN (for patients with liver metastases, ≤ 5 × ULN); iii. Serum Albumin (ALB) ≥ 28 g/L. d) Coagulation function: i. International Normalized Ratio (INR) and Activated Partial Thromboplastin Time (APTT) ≤ 1.5 × ULN. e) Cardiac function: i. Left Ventricular Ejection Fraction (LVEF) ≥ 50%. f) Other: i. Lipase ≤ 1.5 × ULN; patients with lipase \\> 1.5 × ULN may be enrolled if there is no clinical or radiological evidence of pancreatitis; ii. Amylase ≤ 1.5 × ULN; patients with amylase \\> 1.5 × ULN may be enrolled if there is no clinical or radiological evidence of pancreatitis; iii. Alkaline Phosphatase (ALP) ≤ 2.5 × ULN (for patients with bone metastases, ALP ≤ 5 × ULN\n\n  9: The subject voluntarily agrees to participate in the study, signs the informed consent form, has good compliance, and is willing to cooperate with follow-up\n\nExclusion Criteria:\n\n* 1: Patients with symptomatic brain metastases. Patients whose brain metastases have been treated and remain clinically stable for at least 1 month, with no use of steroids or anticonvulsants for at least 1 month prior to study enrollment, are eligible\n\n  2: Prior use of anti-angiogenic agents such as anlotinib, apatinib, bevacizumab, or immune checkpoint inhibitors targeting PD-1, PD-L1, etc\n\n  3: Patients with conditions that affect oral drug administration (e.g., dysphagia, post-gastrointestinal resection, chronic diarrhea, intestinal obstruction, etc.)\n\n  4: Uncontrolled pleural effusion, pericardial effusion, or ascites requiring repeated drainage\n\n  5: Patients with radiological evidence of tumor invasion around major blood vessels, or those judged by the investigator to be at high risk of fatal massive hemorrhage due to potential tumor invasion of major blood vessels during the study\n\n  6: History of severe bleeding tendency or coagulation disorders, including but not limited to: clinically significant hemoptysis (≥ 1 tablespoon per day) within 3 months prior to enrollment; or clinically significant bleeding symptoms or tendency within 4 weeks prior to group assignment, such as gastrointestinal bleeding, hemorrhagic gastric ulcer (including gastrointestinal perforation and/or fistula; patients with gastrointestinal perforation or fistula that has been surgically resected are eligible), unhealed wounds, ulcers, or fractures, etc\n\n  7: Receipt of major surgical treatment, incisional biopsy, or significant traumatic injury within 28 days prior to group assignment\n\n  8: History of arterial/venous thrombotic events (e.g., cerebrovascular accident including transient ischemic attack, deep vein thrombosis, pulmonary embolism) within 6 months prior to group assignment\n\n  9: Active autoimmune disease requiring systemic treatment (e.g., disease-modifying antirheumatic drugs, corticosteroids, or immunosuppressants) within 2 years prior to the first dose of study drug\n\n  10: Other conditions that increase the risk associated with study participation or study drugs and, in the investigator's judgment, render the patient unsuitable for enrollment",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "Aurora 005",
+      "briefTitle": "A Study of Benmelstobart, Anlotinib, Chemotherapy and Thoracic Radiotherapy for People With Extensive-stage Small Cell Lung Cancer",
+      "nctId": "NCT07538271",
+      "officialTitle": "A Single-arm, Exploratory Clinical Study of Benmelstobart Combined With Anlotinib and Chemotherapy Followed by Thoracic Radiotherapy as First-line Treatment for Extensive-stage Small Cell Lung Cancer (ES-SCLC)",
+      "orgStudyIdInfo": {
+        "id": "2025LY12112"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Shanghai Pulmonary Hospital, Shanghai, China"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "description": "IPD sharing plans are currently undecided given the exploratory nature of this single-center study. Further assessment will be conducted based on study completion, data quality verification, and ethical considerations (e.g., participant privacy protection). A detailed sharing protocol will be finalized and disclosed as appropriate.",
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Investigator-assessed ORR per RECIST 1.1 in ES-SCLC patients treated with benmelstobart plus anlotinib and chemotherapy followed by thoracic radiotherapy.",
+          "measure": "Objective Response Rate (ORR)",
+          "timeFrame": "Baseline at screening, after every 2 treatment cycles (each cycle is 21 days), end of treatment, up to disease progression, assessed up to approximately 24 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Time from first treatment to disease progression or death from any cause, whichever occurs first",
+          "measure": "Progression-Free Survival (PFS)",
+          "timeFrame": "Date of first study treatment to date of disease progression or death from any cause, last follow-up, assessed up to approximately 24 months"
+        },
+        {
+          "description": "Time from first study treatment to death from any cause; censored at last follow-up for alive subjects",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "From date of first study treatment to date of death from any cause or last follow-up, whichever occurs first, assessed up to approximately 24 months"
+        },
+        {
+          "description": "Estimated proportion of subjects without progression and alive at 6 months after first treatment using Kaplan-Meier method",
+          "measure": "6-Month Progression-Free Survival Rate",
+          "timeFrame": "6-month time point after first treatment, follow-up cutoff"
+        },
+        {
+          "description": "Collect SAEs resulting in death, life-threatening condition, hospitalization, disability per CTCAE 5.0 and ICH-GCP, document and report",
+          "measure": "Serious Adverse Event (SAE)",
+          "timeFrame": "from date of first study drug administration , follow-up until resolution or stabilization, assessed up to approximately 24 months"
+        },
+        {
+          "description": "Record all new or worsening unfavorable medical events, grade and calculate incidence according to CTCAE 5.0",
+          "measure": "Adverse Event (AE)",
+          "timeFrame": "From signing informed consent through study completion and safety follow-up, assessed up to approximately 24 months"
+        },
+        {
+          "description": "Estimated proportion of alive subjects at 18 months after first treatment via Kaplan-Meier method",
+          "measure": "18-Month Overall Survival Rate",
+          "timeFrame": "18-month time point after first treatment, follow-up cutoff"
+        },
+        {
+          "description": "Time from first confirmed CR/PR to disease progression, death from any cause, or initiation of new antitumor therapy",
+          "measure": "Duration of Response (DOR)",
+          "timeFrame": "From date of first confirmed objective response (CR/PR) until date of disease progression, death from any cause, or initiation of new antitumor therapy, whichever occurs first, assessed up to approximately 24 months"
+        },
+        {
+          "description": "Estimated proportion of progression-free and alive subjects at 12 months via Kaplan-Meier method",
+          "measure": "12-Month Progression-Free Survival Rate",
+          "timeFrame": "12-month time point after first treatment, follow-up cutoff"
+        },
+        {
+          "description": "Estimated proportion of alive subjects at 12 months after first treatment using Kaplan-Meier method",
+          "measure": "12-Month Overall Survival Rate",
+          "timeFrame": "12-month time point after first treatment, follow-up cutoff"
+        },
+        {
+          "description": "According to RECIST 1.1, proportion of subjects achieving CR, PR, or stable disease (SD) in total enrolled population",
+          "measure": "Disease Control Rate (DCR)",
+          "timeFrame": "Time Frame: Baseline and after every 2 treatment cycles (each cycle is 21 days), up to disease progression, death, or study withdrawal, whichever occurs first，assessed up to approximately 24 months"
+        },
+        {
+          "description": "Identify and grade organ-specific immune-related adverse events according to CTCAE 5.0 and irAE criteria",
+          "measure": "Immune-Related Adverse Event (irAE)",
+          "timeFrame": "From date of first study drug administration through 90 days after the last dose of study drug; assessed at baseline, each cycle visit, and unscheduled visits for suspected irAEs; graded per CTCAE 5.0 and irAE-specific criteria."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Chia Tai Tianqing Pharmaceutical Group Co., Ltd."
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Shanghai Pulmonary Hospital, Shanghai, China"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Shanghai Pulmonary Hospital, Shanghai, China",
+        "type": "SPONSOR_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2029-03-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-04-20",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-04-12",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-09-30",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-04-20",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2026-03",
+      "studyFirstPostDateStruct": {
+        "date": "2026-04-20",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-03-27",
+      "studyFirstSubmitQcDate": "2026-04-12"
+    }
+  }
+}

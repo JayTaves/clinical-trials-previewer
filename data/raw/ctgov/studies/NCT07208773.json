@@ -1,0 +1,307 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Multiple dose levels of YL201 will be explored in combination with Ivonescimab administered intravenously (IV) at a fixed dose.Participants receive YL201 and Ivonescimab (AK112) on Day 1 of each 3-week cycle, until progressive disease (PD), unacceptable toxicity, or withdrawal of consent as specified in the protocol.",
+          "interventionNames": [
+            "Drug: YL201",
+            "Drug: Ivonescimab"
+          ],
+          "label": "Phase 1： Safety run-in",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "YL201 will be administered at the selected RDE in combination with Ivonescimab administered IV at a fixed dose. Participants receive YL201+ Ivonescimab (AK112) on Day 1 of each 3-week cycle, until progressive disease (PD), unacceptable toxicity, or withdrawal of consent as specified in the protocol.",
+          "interventionNames": [
+            "Drug: YL201",
+            "Drug: Ivonescimab"
+          ],
+          "label": "Phase 2： Dose expansion",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Phase 1： Safety run-in",
+            "Phase 2： Dose expansion"
+          ],
+          "description": "YL201 will be administered as IV infusion",
+          "name": "YL201",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Phase 1： Safety run-in",
+            "Phase 2： Dose expansion"
+          ],
+          "description": "Ivonescimab will be administered as IV infusion.",
+          "name": "Ivonescimab",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced Solid Tumors",
+        "Non Small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Advanced solid tumors",
+        "PD1/VEGF Bispecific",
+        "Antibody drug conjugate",
+        "Non Small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Guangzhou",
+          "country": "China",
+          "facility": "Sun Yat-sen University Cancer Center",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          },
+          "state": "Guangdong",
+          "status": "RECRUITING",
+          "zip": "510060"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study was designed to evaluate the efficacy and safety of YL201 in combination with Ivonescimab (AK112) in subjects with solid tumor."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 260,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age ≥ 18 years old.\n2. Inclusion criteria for the study population： Phase 1: Advanced Solid tumors. Phase 2: Extensive-stage SCLC, Non-AGA NSCLC, EGFR mutation NSCLC.\n3. ECOG PS score is 0 or 1.\n4. Within 7 days before the first dose, the functions of body organs and bone marrow meet the requirements.\n\nExclusion Criteria:\n\n1. Suitable for local curative treatment.\n2. Have received previous treatment with drugs targeting B7-H3 (including antibodies, ADCs, CAR-T, and other drugs).\n3. Have received previous treatment with topoisomerase I inhibitors or ADCs containing topoisomerase I inhibitors.\n4. Have experienced grade ≥ 3 irAEs during previous treatment with anti-programmed death receptor (ligand) \\[anti-PD-(L)1\\] or other immune checkpoint inhibitors.\n5. History of bleeding tendency or coagulation disorders and/or clinically significant bleeding symptoms or risks within 4 weeks before randomization.\n6. Imaging studies during the screening period show that the patient has the Imaging-confirmed tumor invasion of major blood vessels.\n7. Active autoimmune disease requiring systemic treatment.\n8. Brain metastases or spinal cord compression.\n9. Patients with uncontrolled or clinically significant cardiovascular diseases.\n10. Clinically significant concurrent pulmonary diseases.\n11. Known to have active pulmonary tuberculosis. Other protocol-defined inclusion/ exclusion criteria may apply",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study of YL201 and Ivonescimab (AK112) in Advanced Solid Tumors",
+      "nctId": "NCT07208773",
+      "officialTitle": "A Multi-center, Open-label, Phase I/II Clinical Study to Evaluate the Safety, Tolerability, Pharmacokinetic and Preliminary Efficacy of YL201 in Combination With Ivonescimab in Patients With Advanced Solid Tumors",
+      "orgStudyIdInfo": {
+        "id": "YL201-CN-104-02"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "MediLink Therapeutics (Suzhou) Co., Ltd."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "AEs are assessed based on NCI CTCAE v5.0.",
+          "measure": "Incidence and severity of adverse events (AEs)",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "measure": "Maximum tolerate dose（MTD)",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "measure": "Recommended Dose for Expansion",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "description": "ORR defined as the proportion of subjects who achieve a best overall response (BOR) of complete response (CR) or partial response (PR).",
+          "measure": "Objective Response Rate (ORR)",
+          "timeFrame": "Approximately within 36 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Area Under the Concentration-time Curve (AUC)",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "measure": "maximum concentration (Cmax)",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "measure": "minimum concentration at trough (Ctrough)",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "measure": "Volume of distribution (Vd)",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "measure": "plasma clearance (CL)",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "measure": "half-life (t1/2)",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "measure": "Time to peak drug concentration (Tmax)",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "description": "PFS defined as the time interval from the first study drug administration to the first documented PD or death due to any cause, whichever occurs first",
+          "measure": "Investigator-assessed progression-free survival (PFS)",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "description": "OS defined as the time interval from the first study drug administration to death due to any cause.",
+          "measure": "Investigator-assessed overall survival (OS)",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "description": "DCR defined as the proportion of subjects with a BOR of CR, PR, or stable disease (SD).",
+          "measure": "Investigator-assessed disease control rate (DCR)",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "description": "TTR defined as the time interval from the first study drug administration to the first documentation of response (CR or PR).",
+          "measure": "Investigator-assessed time to response (TTR)",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "description": "The percentage change in target lesion size",
+          "measure": "Investigator-assessed the depth of response (DpR) per RECIST v1.1",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "measure": "number of subjects who are Anti-Drug Antibody (ADA)-positive at any time",
+          "timeFrame": "Approximately within 36 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Akesobio"
+        }
+      ],
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "MediLink Therapeutics (Suzhou) Co., Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-12",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-06-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-06-17",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-01",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2025-10-29",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2025-11",
+      "studyFirstPostDateStruct": {
+        "date": "2025-10-06",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-09-28",
+      "studyFirstSubmitQcDate": "2025-09-28"
+    }
+  }
+}

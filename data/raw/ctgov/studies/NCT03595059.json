@@ -1,0 +1,817 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D043823",
+          "term": "Taxoids"
+        },
+        {
+          "id": "D043822",
+          "term": "Cyclodecanes"
+        },
+        {
+          "id": "D003516",
+          "term": "Cycloparaffins"
+        },
+        {
+          "id": "D006840",
+          "term": "Hydrocarbons, Alicyclic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D004224",
+          "term": "Diterpenes"
+        },
+        {
+          "id": "D013729",
+          "term": "Terpenes"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D017239",
+          "term": "Paclitaxel"
+        },
+        {
+          "id": "D000077143",
+          "term": "Docetaxel"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants will be administered ABBV-155 (various doses).",
+          "interventionNames": [
+            "Drug: ABBV-155"
+          ],
+          "label": "Escalation 1a: ABBV-155",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants will be administered ABBV-155 (various doses) in combination with paclitaxel or docetaxel .",
+          "interventionNames": [
+            "Drug: ABBV-155",
+            "Drug: Paclitaxel",
+            "Drug: Docetaxel"
+          ],
+          "label": "Escalation 1b: ABBV-155 + paclitaxel or docetaxel",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Description: Participants with small cell lung cancer (SCLC) will administer ABBV-155 (at the recommended Phase 2 dose).",
+          "interventionNames": [
+            "Drug: ABBV-155"
+          ],
+          "label": "Expansion 2a: ABBV-155 in SCLC",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants with breast cancer will be administered ABBV-155 (at the recommended Phase 2 dose identified for combination with paclitaxel in part 1b) in combination with paclitaxel.",
+          "interventionNames": [
+            "Drug: ABBV-155",
+            "Drug: Paclitaxel"
+          ],
+          "label": "Expansion 2b: ABBV-155 + paclitaxel in Breast Cancer",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants with non-small cell lung cancer (NSCLC) will be administered ABBV-155 (at or near the recommended Phase 2 dose identified for combination with paclitaxel in part 1b) in combination with docetaxel.",
+          "interventionNames": [
+            "Drug: ABBV-155",
+            "Drug: Docetaxel"
+          ],
+          "label": "Expansion 2b: ABBV-155 + docetaxel in NSCLC",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Escalation 1a: ABBV-155",
+            "Escalation 1b: ABBV-155 + paclitaxel or docetaxel",
+            "Expansion 2a: ABBV-155 in SCLC",
+            "Expansion 2b: ABBV-155 + docetaxel in NSCLC",
+            "Expansion 2b: ABBV-155 + paclitaxel in Breast Cancer"
+          ],
+          "description": "Intravenous (IV) Infusion",
+          "name": "ABBV-155",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Escalation 1b: ABBV-155 + paclitaxel or docetaxel",
+            "Expansion 2b: ABBV-155 + paclitaxel in Breast Cancer"
+          ],
+          "description": "Intravenous (IV) Infusion",
+          "name": "Paclitaxel",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Escalation 1b: ABBV-155 + paclitaxel or docetaxel",
+            "Expansion 2b: ABBV-155 + docetaxel in NSCLC"
+          ],
+          "description": "Intravenous (IV) Infusion",
+          "name": "Docetaxel",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced Solid Tumors"
+      ],
+      "keywords": [
+        "Cancer",
+        "Advanced Solid Tumors",
+        "Relapsed and/or Refractory Solid Tumors",
+        "ABBV-155",
+        "Taxane",
+        "Paclitaxel",
+        "Docetaxel",
+        "breast cancer",
+        "non-small cell lung cancer (NSCLC)",
+        "small cell lung cancer (SCLC)"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Birmingham",
+          "country": "United States",
+          "facility": "University of Alabama at Birmingham - Main /ID# 214024",
+          "geoPoint": {
+            "lat": 33.52066,
+            "lon": -86.80249
+          },
+          "state": "Alabama",
+          "zip": "35233"
+        },
+        {
+          "city": "Springdale",
+          "country": "United States",
+          "facility": "Highlands Oncology Group, PA /ID# 201568",
+          "geoPoint": {
+            "lat": 36.18674,
+            "lon": -94.12881
+          },
+          "state": "Arkansas",
+          "zip": "72762"
+        },
+        {
+          "city": "Orange",
+          "country": "United States",
+          "facility": "UC Irvine Medical Center - Chao Family Comprehensive Cancer Center /ID# 206105",
+          "geoPoint": {
+            "lat": 33.78779,
+            "lon": -117.85311
+          },
+          "state": "California",
+          "zip": "92868-3201"
+        },
+        {
+          "city": "West Hollywood",
+          "country": "United States",
+          "facility": "Duplicate_Cedars-Sinai Medical Center-West Hollywood /ID# 204267",
+          "geoPoint": {
+            "lat": 34.09001,
+            "lon": -118.36174
+          },
+          "state": "California",
+          "zip": "90048"
+        },
+        {
+          "city": "Aurora",
+          "country": "United States",
+          "facility": "Univ of Colorado Cancer Center /ID# 208365",
+          "geoPoint": {
+            "lat": 39.72943,
+            "lon": -104.83192
+          },
+          "state": "Colorado",
+          "zip": "80045"
+        },
+        {
+          "city": "New Haven",
+          "country": "United States",
+          "facility": "Yale University, Yale Cancer Center /ID# 201542",
+          "geoPoint": {
+            "lat": 41.30815,
+            "lon": -72.92816
+          },
+          "state": "Connecticut",
+          "zip": "06510-3206"
+        },
+        {
+          "city": "Orlando",
+          "country": "United States",
+          "facility": "AdventHealth Orlando /ID# 227242",
+          "geoPoint": {
+            "lat": 28.53834,
+            "lon": -81.37924
+          },
+          "state": "Florida",
+          "zip": "32803"
+        },
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "Northwestern University Feinberg School of Medicine /ID# 201563",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "zip": "60611-2927"
+        },
+        {
+          "city": "Baltimore",
+          "country": "United States",
+          "facility": "Duplicate_Johns Hopkins Bayview Med Cnt /ID# 215095",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          },
+          "state": "Maryland",
+          "zip": "21224"
+        },
+        {
+          "city": "Baltimore",
+          "country": "United States",
+          "facility": "Johns Hopkins Hospital /ID# 201320",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          },
+          "state": "Maryland",
+          "zip": "21287"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Dana-Farber Cancer Institute /ID# 201564",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02215"
+        },
+        {
+          "city": "Detroit",
+          "country": "United States",
+          "facility": "Duplicate_Henry Ford Hospital /ID# 226852",
+          "geoPoint": {
+            "lat": 42.33143,
+            "lon": -83.04575
+          },
+          "state": "Michigan",
+          "zip": "48202"
+        },
+        {
+          "city": "New Hyde Park",
+          "country": "United States",
+          "facility": "Northwell Health - Marcus Ave /ID# 204376",
+          "geoPoint": {
+            "lat": 40.7351,
+            "lon": -73.68791
+          },
+          "state": "New York",
+          "zip": "11042-2060"
+        },
+        {
+          "city": "Huntersville",
+          "country": "United States",
+          "facility": "Carolina BioOncology Institute /ID# 201577",
+          "geoPoint": {
+            "lat": 35.41069,
+            "lon": -80.84285
+          },
+          "state": "North Carolina",
+          "zip": "28078"
+        },
+        {
+          "city": "Cleveland",
+          "country": "United States",
+          "facility": "Univ Hosp Cleveland /ID# 201567",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          },
+          "state": "Ohio",
+          "zip": "44106"
+        },
+        {
+          "city": "Oklahoma City",
+          "country": "United States",
+          "facility": "University of Oklahoma, Stephenson Cancer Center /ID# 206820",
+          "geoPoint": {
+            "lat": 35.46756,
+            "lon": -97.51643
+          },
+          "state": "Oklahoma",
+          "zip": "73104-5418"
+        },
+        {
+          "city": "Providence",
+          "country": "United States",
+          "facility": "Lifespan Cancer Institute at Rhode Island Hospital /ID# 204256",
+          "geoPoint": {
+            "lat": 41.82399,
+            "lon": -71.41283
+          },
+          "state": "Rhode Island",
+          "zip": "02903-4923"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Vanderbilt Ingram Cancer Center /ID# 201575",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37232-0021"
+        },
+        {
+          "city": "Dallas",
+          "country": "United States",
+          "facility": "Mary Crowley Cancer Research /ID# 214168",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          },
+          "state": "Texas",
+          "zip": "75230"
+        },
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "MD Anderson Cancer Center /ID# 201558",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "zip": "77030"
+        },
+        {
+          "city": "San Antonio",
+          "country": "United States",
+          "facility": "NEXT Oncology /ID# 204893",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          },
+          "state": "Texas",
+          "zip": "78229"
+        },
+        {
+          "city": "Melbourne",
+          "country": "Australia",
+          "facility": "Peter MacCallum Cancer Center /ID# 241676",
+          "state": "New South Wales",
+          "zip": "3000"
+        },
+        {
+          "city": "Edmonton",
+          "country": "Canada",
+          "facility": "Duplicate_Cross Cancer Institute /ID# 213838",
+          "geoPoint": {
+            "lat": 53.55014,
+            "lon": -113.46871
+          },
+          "state": "Alberta",
+          "zip": "T6G 1Z2"
+        },
+        {
+          "city": "Toronto",
+          "country": "Canada",
+          "facility": "University Health Network_Princess Margaret Cancer Centre /ID# 204539",
+          "geoPoint": {
+            "lat": 43.65333,
+            "lon": -79.38389
+          },
+          "state": "Ontario",
+          "zip": "M5G 2M9"
+        },
+        {
+          "city": "Ramat Gan",
+          "country": "Israel",
+          "facility": "The Chaim Sheba Medical Center /ID# 230812",
+          "geoPoint": {
+            "lat": 32.08227,
+            "lon": 34.81065
+          },
+          "state": "Tel Aviv",
+          "zip": "5265601"
+        },
+        {
+          "city": "Haifa",
+          "country": "Israel",
+          "facility": "Rambam Health Care Campus /ID# 230813",
+          "geoPoint": {
+            "lat": 32.81303,
+            "lon": 34.99928
+          },
+          "zip": "3109601"
+        },
+        {
+          "city": "Kashiwa-shi",
+          "country": "Japan",
+          "facility": "National Cancer Center Hospital East /ID# 215130",
+          "state": "Chiba",
+          "zip": "277-8577"
+        },
+        {
+          "city": "Chuo-ku",
+          "country": "Japan",
+          "facility": "National Cancer Center Hospital /ID# 215003",
+          "state": "Tokyo",
+          "zip": "104-0045"
+        },
+        {
+          "city": "Maastricht",
+          "country": "Netherlands",
+          "facility": "Maastricht Universitair Medisch Centrum /ID# 225220",
+          "geoPoint": {
+            "lat": 50.84833,
+            "lon": 5.68889
+          },
+          "state": "Limburg",
+          "zip": "6229 HX"
+        },
+        {
+          "city": "Amsterdam",
+          "country": "Netherlands",
+          "facility": "Antoni van Leeuwenhoek /ID# 222260",
+          "geoPoint": {
+            "lat": 52.37403,
+            "lon": 4.88969
+          },
+          "state": "North Holland",
+          "zip": "1066 CX"
+        },
+        {
+          "city": "Rotterdam",
+          "country": "Netherlands",
+          "facility": "Erasmus Medisch Centrum /ID# 222341",
+          "geoPoint": {
+            "lat": 51.9225,
+            "lon": 4.47917
+          },
+          "state": "South Holland",
+          "zip": "3015 CE"
+        },
+        {
+          "city": "Utrecht",
+          "country": "Netherlands",
+          "facility": "Universitair Medisch Centrum Utrecht /ID# 222357",
+          "geoPoint": {
+            "lat": 52.09083,
+            "lon": 5.12222
+          },
+          "zip": "3584 CX"
+        },
+        {
+          "city": "Rio Piedras",
+          "country": "Puerto Rico",
+          "facility": "Pan American Center for Oncology Trials, LLC /ID# 232128",
+          "geoPoint": {
+            "lat": 18.39745,
+            "lon": -66.04989
+          },
+          "zip": "00935"
+        },
+        {
+          "city": "Goyang-si",
+          "country": "South Korea",
+          "facility": "National Cancer Center /ID# 241095",
+          "geoPoint": {
+            "lat": 37.65639,
+            "lon": 126.835
+          },
+          "state": "Gyeonggido",
+          "zip": "10408"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Yonsei University Health System Severance Hospital /ID# 240648",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "03722"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario Fundacion Jimenez Diaz /ID# 239997",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28040"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario 12 de Octubre /ID# 239999",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28041"
+        },
+        {
+          "city": "Taipei City",
+          "country": "Taiwan",
+          "facility": "National Taiwan University Hospital /ID# 205673",
+          "state": "Taipei",
+          "zip": "100"
+        },
+        {
+          "city": "Taichung",
+          "country": "Taiwan",
+          "facility": "China Medical University Hospital /ID# 214062",
+          "geoPoint": {
+            "lat": 24.1469,
+            "lon": 120.6839
+          },
+          "zip": "40447"
+        },
+        {
+          "city": "Tainan",
+          "country": "Taiwan",
+          "facility": "National Cheng Kung University Hospital /ID# 206304",
+          "geoPoint": {
+            "lat": 22.99259,
+            "lon": 120.20507
+          },
+          "zip": "704"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "An open-label, dose-escalation (Part 1), dose-expansion (Part 2) study to assess the safety, pharmacokinetics (PK), and preliminary efficacy of ABBV-155 alone and in combination with paclitaxel or docetaxel.\n\nIn Part 1 (dose escalation), participants will receive escalating doses of ABBV-155 monotherapy (Part 1a) or ABBV-155 in combination with paclitaxel or docetaxel (Part 1b).\n\nIn Part 2 (dose expansion), participants will receive ABBV-155 monotherapy or in combination therapy. The ABBV-155 monotherapy cohort will enroll participants with relapsed or refractory (R/R) small cell lung cancer (SCLC) (Part 2a); the ABBV-155 plus a taxane (paclitaxel or docetaxel) combination cohort will enroll participants with R/R non-small cell lung cancer (NSCLC) and breast cancer (Part 2b).",
+      "detailedDescription": "The Escalation cohorts (Part 1) have been completed. The expansion cohorts (Part 2) are open to enrollment."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 168,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Has a histologic or cytologic diagnosis of a malignant solid tumor.\n* Participants enrolled in Part 2a (monotherapy, dose expansion) must have small cell lung cancer (SCLC) diagnosis; participants enrolled to Part 2b (combination therapy, dose expansion) must have either NSCLC or HR-positive/HER2-negative breast cancer.\n* Measurable disease defined by Response Evaluation Criteria in Solid Tumors (RECIST) criteria.\n* An Eastern Cooperative Oncology Group (ECOG) performance status less than or equal to 2.\n* Failure of at least 1 prior systemic chemotherapy including all available standard therapies for participants in the dose-escalation phase (Parts 1a and 1b) including the safety lead-in phase (Japan only).\n* All participants with breast cancer for subjects in the dose-expansion phase (Part 2b only) must have the following:\n\n  * Locally advanced or metastatic HR-positive/HER2-negative breast cancer after failing cyclin-dependent kinase (CDK)4/6 inhibitor-based therapy.\n  * HR-positivity and HER-2-negativity should be confirmed based on American Society of Clinical Oncology (ASCO)/College of American Pathologists (CAP) criteria.\n* All participants with non-small cell lung cancer (NSCLC) for participants in the dose-expansion phase (Part 2b only) must have R/R NSCLC after at least 1 line of therapy. Participants with activating mutations in EGFR, ALK/ROS1, BRAF genes, or with positive expression of PD-L1 must have been treated with the appropriate targeted therapies.\n* All participants with SCLC in the dose-expansion phase (Part 2a only) must have R/R SCLC from at least 1 line of therapy which includes a platinum-based therapy with or without an anti-PD-1/PD-L1 therapy.\n* All participants with either breast cancer or NSCLC must have the following if exposed to prior taxane-based therapy:\n\n  * No history of taxane allergy (Part 1b and Part 2b only).\n  * Disease that has relapsed or progressed at least 2 months after most recent exposure to any taxane-based therapy.\n* Available tumor tissue suitable for immunohistochemistry testing.\n* Adequate kidney, liver, and hematologic laboratory values as described in the protocol.\n\nExclusion Criteria:\n\n* Untreated brain or meningeal metastases (participants with a history of metastases may be eligible based on details described in the protocol).\n* Grade 2 or higher peripheral neuropathy (only applies to participants who would receive taxane therapy).\n* Unresolved Grade 2 or higher toxicities related to previous anticancer therapy except alopecia.\n* Known active infection of hepatitis B, hepatitis C, or human immunodeficiency virus with exceptions as described in the protocol.\n* Recent history (within 6 months) of congestive heart failure (defined in the protocol), ischemic cardiovascular event, cardiac arrhythmia requiring pharmacological or surgical intervention, pericardial effusion, or pericarditis.\n* Any history of hypersensitivity to any ingredients of ABBV-155 will be excluded. For combination therapy only (Parts 1b and 2b), no history of serious allergic reaction to any taxane or any ingredients used in taxane formulation (e.g., cremaphor).",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study With ABBV-155 Alone and in Combination With Taxane Therapy in Adults With Relapsed and/or Refractory Solid Tumors",
+      "nctId": "NCT03595059",
+      "officialTitle": "A Phase 1 First-in-Human Study With ABBV-155 Alone and in Combination With Taxane Therapy in Adults With Relapsed and/or Refractory Solid Tumors",
+      "orgStudyIdInfo": {
+        "id": "M16-573"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "AbbVie"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2020-002495-12",
+          "type": "EUDRACT_NUMBER"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "The Maximum Tolerated Dose (MTD) and/or the Recommended Phase Two Dose (RPTD) of ABBV-155 will be determined during the dose escalation phase (Part 1).",
+          "measure": "MTD and/or RPTD of ABBV-155",
+          "timeFrame": "Up to approximately 21 days after initial dose of study drug"
+        },
+        {
+          "description": "ORR is defined as the percentage of participants with documented best response partial response (PR) or better according to Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1.",
+          "measure": "Overall Response Rate (ORR)",
+          "timeFrame": "Up to approximately 2 to 6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "An AE is defined as any untoward medical occurrence in a subject or clinical investigation participant administered a pharmaceutical product and which does not necessarily have a causal relationship with this treatment.",
+          "measure": "Number of Participants with Adverse Events (AE)",
+          "timeFrame": "Up to approximately 12 months"
+        },
+        {
+          "description": "DOR is defined as the number of days from the date of first documented response (PR or better) to the date of the first documented disease progression (PD) or death due to disease, whichever occurs first.",
+          "measure": "Duration of Response (DOR)",
+          "timeFrame": "Up to approximately 12 months"
+        },
+        {
+          "description": "CR is defined as the percentage of participants with documented best response CR according to RECIST version 1.1",
+          "measure": "Rate of Complete Response (CR)",
+          "timeFrame": "Up to approximately 2 to 6 months"
+        },
+        {
+          "description": "PFS is defined as the number of days from the date of first dose of study drug to the date of the first documented PD or death due to any cause, whichever occurs first.",
+          "measure": "Progression-Free Survival (PFS)",
+          "timeFrame": "Up to approximately 12 months"
+        },
+        {
+          "description": "OS is defined as the number of days from the date of first study drug to the date of death due to any cause.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "Up to approximately 12 months after last dose of study drug"
+        },
+        {
+          "description": "Maximum plasma concentration (Cmax).",
+          "measure": "Cmax of ABBV-155",
+          "timeFrame": "Up to approximately 48 days"
+        },
+        {
+          "description": "Time to maximum plasma concentration (Tmax).",
+          "measure": "Tmax of ABBV-155",
+          "timeFrame": "Up to approximately 48 days"
+        },
+        {
+          "description": "Terminal phase elimination rate constant of ABBV-155",
+          "measure": "Terminal Phase Elimination Rate constant of ABBV-155",
+          "timeFrame": "Up to approximately 48 days"
+        },
+        {
+          "description": "Area under the plasma concentration versus time curve (AUC) from time 0 to the time of the last measurable concentration (AUCt).",
+          "measure": "AUCt of ABBV-155",
+          "timeFrame": "Up to approximately 48 days"
+        },
+        {
+          "description": "AUC from time 0 to infinite time (AUCinf).",
+          "measure": "AUCinf of ABBV-155",
+          "timeFrame": "Up to approximately 48 days"
+        },
+        {
+          "description": "QT interval measurement corrected by Fridericia's formula (QTcF) mean change from baseline by dose level of ABBV-155 Monotherapy.",
+          "measure": "QTcF Change from Baseline",
+          "timeFrame": "Up to approximately 8 days"
+        },
+        {
+          "description": "Terminal elimination half-life (t1/2).",
+          "measure": "t1/2 of ABBV-155",
+          "timeFrame": "Up to approximately 48 days"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "isUsExport": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "AbbVie"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2025-09-12",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-12-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-12-04",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2025-09-12",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2018-07-13",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2025-12",
+      "studyFirstPostDateStruct": {
+        "date": "2018-07-23",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-07-12",
+      "studyFirstSubmitQcDate": "2018-07-12"
+    }
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Carboplatin AUC 5 iv on day 1 every 21 days for 4 cycles Etoposide 100mg/m2 iv on days 1-3 every 21 days for 4 cycles",
+          "interventionNames": [
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Carboplatin plus etoposide",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Carboplatin AUC 5 iv on day 1 every 21 days for 4 cycles Etoposide 100mg/m2 iv on days 1-3 every 21 days for 4 cycles MPDL3280A (Atezolizumab) 1200mg iv on day 1 every 21 days until progression",
+          "interventionNames": [
+            "Drug: Carboplatin",
+            "Drug: Etoposide",
+            "Biological: MPDL3280A"
+          ],
+          "label": "Carboplatin, etoposide and MPDL3280A",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Carboplatin plus etoposide",
+            "Carboplatin, etoposide and MPDL3280A"
+          ],
+          "description": "Standard chemotherapy",
+          "name": "Carboplatin",
+          "otherNames": [
+            "Paraplatin"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Carboplatin plus etoposide",
+            "Carboplatin, etoposide and MPDL3280A"
+          ],
+          "description": "Standard chemotherapy",
+          "name": "Etoposide",
+          "otherNames": [
+            "VP-16, Toposar"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Carboplatin, etoposide and MPDL3280A"
+          ],
+          "description": "Experimental biologic",
+          "name": "MPDL3280A",
+          "otherNames": [
+            "Atezolizumab"
+          ],
+          "type": "BIOLOGICAL"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer ( SCLC )"
+      ],
+      "keywords": [
+        "SCLC",
+        "Small Cell",
+        "Lung Cancer",
+        "MPDL3280A",
+        "atezolizumab"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Washington D.C.",
+          "country": "United States",
+          "facility": "Georgetown Lombardi Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 38.89511,
+            "lon": -77.03637
+          },
+          "state": "District of Columbia",
+          "zip": "20007"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is an open-label study with two parts, a Phase I study and a randomized Phase II study. This study will be conducted at approximately ten sites in the United States. Approximately 178 patients will be enrolled in this trial.",
+      "detailedDescription": "Combining standard chemotherapy with a PD-1/PD-L1 inhibitor holds great appeal in the treatment of SCLC. While this approach may be appropriate for many cancer types, SCLC may be particularly vulnerable to this treatment strategy. Early studies have suggested greater efficacy with agents targeting PD-1/PD-L1 in tumors that are more mutationally complex, such as those associated with tobacco use. SCLC has a strong association with tobacco use and indeed, genome-wide sequencing studies have consistently shown that SCLC carries one of the highest rates of non-synonymous mutations. In addition, MPDL3280A has been safely combined with platinum based chemotherapy doublets in the treatment of NSCLC. Thus, a combination of carboplatin, etoposide and MPDL3280A may significantly improve outcomes in the treatment of SCLC."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 1,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Signed Informed Consent Form (ICF)\n* Ability and willingness to comply with the requirements of the study protocol\n* Age 18 years or older\n* Histological or cytological diagnosis of ES-SCLC (Note: Extensive-stage disease is defined as disease beyond the ipsilateral hemithorax, mediastinum and ipsilateral supraclavicular area and including malignant pleural or pericardial effusion or hematogenous metastases)\n* Patients with mixed histology SCLC and NSCLC are permitted\n* Representative tumor specimens in paraffin blocks (preferred) or at least 10 unstained slides, with an associated pathology report, requested at any time prior to study entry. Tissue from core needle, punch, or excisional biopsy sample collection is preferred but slides from fine needle aspiration, brushing, and lavage samples are acceptable.\n* Adequate hematologic and end organ function, defined by the following laboratory results obtained within 14 days prior to the first study treatment (Cycle 1, Day 1)\n* ANC 1000 cells/mL\n* WBC counts 2500/mL\n* Lymphocyte count 500/mL\n* Platelet count 100,000/mL\n* Hemoglobin 9.0 g/dL (transfusion to meet this criterion is permitted)\n* Serum sodium greater than 120 mmol/L\n* Total bilirubin must be 1.5 ULN with the following exception:\n\nPatients with known Gilbert disease who have serum bilirubin level 3 ULN may be enrolled.\n\n\\- AST and ALT 3.0 ULN with the following exception: Patients with liver involvement: AST and/or ALT 5 ULN\n\n\\- Alkaline phosphatase 2.5 ULN with the following exception:\n\nPatients with liver or bone inv ULN or creatinine clearance 50 mL/min on the basis of the Cockcroft-Gault glomerular filtration rate estimation:\n\n(140 age) (weight in kg) (0.85 if female) 72 (serum creatinine in mg/dL)\n\n* Measurable disease per RECIST v1.1 (see Appendix 6)\n* Patients with asymptomatic CNS metastases are allowed\n* For female patients of childbearing potential and male patients with partners of childbearing potential, agreement (by patient and/or partner) to use highly effective form(s) of contraception (i.e., one that results in a low failure rate \\[ 1 percent per year\\] when used consistently and correctly) and to continue its use for 6 months after the last dose of MPDL3280A\n* ECOG performance status of 0 or 1 (see Appendix 8)\n* Patients with ECOG performance status of 2, secondary to the underlying disease, may be enrolled in the Phase II portion of the study\n* INR and aPTT within 1.5 ULN\n* This applies only to patients who do not receive therapeutic anticoagulation; patients receiving therapeutic anticoagulation (such as low molecular weight heparin or warfarin) should be on a stable dose.\n\nExclusion Criteria:\n\n* Inability to comply with study and follow-up procedures\n* Limited stage SCLC appropriate for definitive treatment with chemoradiation\n* Prior systemic anti-cancer therapy for small cell lung cancer\n* Prior palliative radiation therapy less than 2 weeks prior to administration of study treatment or prior whole brain radiation therapy (WBRT) less than 4 weeks prior to study treatment\n* Symptomatic brain metastases (patients with asymptomatic brain metastases may be eligible provided other criteria are met)\n* Leptomeningeal disease or carcinomatous meningitis\n* Uncontrolled hypercalcemia ( ≥1.5 mmol/L ionized calcium or Ca \\> 12 mg/dL) or symptomatic hypercalcemia requiring continued use of bisphosphonate therapy or denosumab (patients receiving bisphosphonate therapy or denosumab to prevent skeletal events and who do not have a history of clinically significant hypercalcemia are eligible, though patients receiving denosumab must be willing and eligible to receive bisphosphonates instead)\n* Malignancies other than SCLC within 2 years prior to administration of study treatment with the exception of those with a negligible risk of metastases or death treated with expected curative outcome (such as adequately treated carcinoma in situ of the cervix or breast, basal or squamous cell skin cancer, or localized prostate cancer treated definitively)\n* Known clinically significant liver disease, including active viral, alcoholic, or other hepatitis, cirrhosis, fatty liver, and inherited liver disease\n* Pregnancy, lactation, or breastfeeding\n* History or risk of autoimmune disease, including but not limited to systemic lupus erythematosus, rheumatoid arthritis, inflammatory bowel disease, vascular thrombosis associated with antiphospholipid syndrome, Wegener's granulomatosis, Sjogren's syndrome, Bell's palsy, Guillain-Barré syndrome, multiple sclerosis, autoimmune thyroid disease, vasculitis, or glomerulonephritis\n* Patients with a history of autoimmune hypothyroidism on a stable dose of thyroid replacement hormone may be eligible.\n* Patients with controlled Type 1 diabetes mellitus on a stable insulin regimen may be eligible.\n* Patients with eczema, psoriasis, lichen simplex chronicus of vitiligo with dermatologic manifestations only (e.g., patients with psoriatic arthritis would be excluded) are permitted provided that they meet the following conditions:\n* Patients with psoriasis must have a baseline ophthalmologic exam to rule out ocular manifestations\n* Rash must cover less than 10% of body surface area (BSA)\n* Disease is well controlled at baseline and only requiring low potency topical steroids (e.g., hydrocortisone 2.5%, hydrocortisone butyrate 0.1%, flucinolone 0.01%, desonide 0.05%, aclometasone dipropionate 0.05%)\n* No acute exacerbations of underlying condition in the last 12 months (not requiring PUVA \\[psoralen plus ultraviolet A radiation\\], methotrexate, retinoids, biologics, oral calcineurin inhibitors, high potency oral steroids)\n* History of idiopathic pulmonary fibrosis, pneumonitis (including drug induced), organizing pneumonia (i.e., bronchiolitis obliterans, cryptogenic organizing pneumonia, etc.), or evidence of active pneumonitis on screening chest CT scan\n* History of radiation pneumonitis in the radiation field (fibrosis) is permitted.\n* History of HIV infection or active hepatitis B (chronic or acute) or hepatitis C infection\n* Patients with past or resolved hepatitis B infection (defined as having a negative hepatitis B surface antigen \\[HBsAg\\] test and a positive anti-HBc \\[antibody to hepatitis B core antigen\\] antibody test) are eligible.\n* Patients positive for HCV antibody are eligible only if polymerase chain reaction (PCR) is negative for HCV RNA.\n* Active, clinically serious infections of NCI CTCAE v4.0 Grade 2 or higher within 4 weeks prior to Cycle 1, Day 1\n* Significant cardiovascular disease, such as New York Heart Association cardiac disease (Class II or greater), myocardial infarction within the previous 3 months, unstable arrhythmias, or unstable angina. Patient with known coronary artery disease, congestive heart failure not meeting the above criteria, or known left ventricular ejection fraction less than 50% must be on a stable medical regimen that is optimized in the opinion of the treating physician\n* Major surgical procedure within 28 days prior to Cycle 1, Day 1 or anticipation of need for a major surgical procedure during the course of the study\n* History of stroke or transient ischemic attack (TIA) within 6 months prior to Cycle 1, Day 1\n* Administration of a live, attenuated vaccine within 4 weeks before Cycle 1, Day 1 or anticipation that such a live attenuated vaccine will be required during the study\n* Influenza vaccination should be given during influenza season only (approximately October to March). Patients must not receive live, attenuated influenza vaccine (e.g., FluMist) within 4 weeks prior to Cycle 1, Day 1 or at any time during the study.\n* Treatment with systemic immunostimulatory agents (including but not limited to IFN , IL-2) within 6 weeks or five half-lives of the drug (whichever is shorter) prior to Cycle 1, Day 1\n* Prior treatment with antiPD-1, or antiPD-L1 therapeutic antibody or pathway targeting agents\n* Patients who have received prior treatment with antiCTLA-4 may be enrolled, provided the following requirements are met:\n* Minimum of 12 weeks from the first dose of antiCTLA-4 and 6 weeks from the last dose\n* No history of severe immune-related adverse effects from anti CTLA 4 (CTCAE Grade 3 and 4)\n* Treatment with investigational agent within 4 weeks prior to Cycle 1, Day 1 (or within five half lives of the investigational product, whichever is longer)\n* Treatment with systemic immunosuppressive medications (including but not limited to prednisone, cyclophosphamide, azathioprine, methotrexate, thalidomide, and anti tumor necrosis factor \\[TNF\\] agents) within 2 weeks prior to Cycle 1, Day 1\n* Patients who have received acute, low dose, systemic immunosuppressant medications (e.g., a one-time dose of dexamethasone for nausea) may be enrolled.\n* The use of inhaled corticosteroids and mineralocorticoids (e.g., fludrocortisone) for patients with orthostatic hypotension or adrenocortical insufficiency is allowed.\n* History of severe allergic, anaphylactic, or other hypersensitivity reactions to chimeric or humanized antibodies or fusion proteins\n* Known hypersensitivity to Chinese hamster ovary cell products or other recombinant human antibodies\n* Patients with prior allogeneic bone marrow transplantation or prior solid organ transplantation\n* Any other diseases, metabolic dysfunction, physical examination finding, or clinical laboratory finding giving reasonable suspicion of a disease or condition that contraindicates the use of an investigational drug or that may affect the interpretation of the results or render the patient at high risk from treatment complications",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Carboplatin Plus Etoposide With or Without MPDL3280A in Untreated Extensive Stage Small Cell Lung Cancer",
+      "nctId": "NCT02748889",
+      "officialTitle": "An Open Label, Randomized Phase I/II Trial of Carboplatin Plus Etoposide With ot Without MPDL3280A in Untreated Extensive Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "2015-1380"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Georgetown University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Disease progression will be assessed per Response Evaluation Criteria In Solid Tumors Criteria (RECIST v1.1) for target lesions and assessed by CT and bone scans.",
+          "measure": "Progression Free Survival (PFS) With Carboplatin, Etoposide and MPDL3280A Compared to Chemotherapy Alone According to RECIST v1.1",
+          "timeFrame": "From the first occurrence of progression or death, whichever occurred first, assessed up to 2 years."
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Rossi A, Di Maio M, Chiodini P, Rudd RM, Okamoto H, Skarlos DV, Fruh M, Qian W, Tamura T, Samantas E, Shibata T, Perrone F, Gallo C, Gridelli C, Martelli O, Lee SM. Carboplatin- or cisplatin-based chemotherapy in first-line treatment of small-cell lung cancer: the COCIS meta-analysis of individual patient data. J Clin Oncol. 2012 May 10;30(14):1692-8. doi: 10.1200/JCO.2011.40.4905. Epub 2012 Apr 2.",
+          "pmid": "22473169",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Blank C, Gajewski TF, Mackensen A. Interaction of PD-L1 on tumor cells with PD-1 on tumor-specific T cells as a mechanism of immune evasion: implications for tumor immunotherapy. Cancer Immunol Immunother. 2005 Apr;54(4):307-14. doi: 10.1007/s00262-004-0593-x. Epub 2004 Dec 15.",
+          "pmid": "15599732",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Blank C, Mackensen A. Contribution of the PD-L1/PD-1 pathway to T-cell exhaustion: an update on implications for chronic infections and tumor evasion. Cancer Immunol Immunother. 2007 May;56(5):739-45. doi: 10.1007/s00262-006-0272-1. Epub 2006 Dec 29.",
+          "pmid": "17195077",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Brahmer J, Reckamp KL, Baas P, Crino L, Eberhardt WE, Poddubskaya E, Antonia S, Pluzanski A, Vokes EE, Holgado E, Waterhouse D, Ready N, Gainor J, Aren Frontera O, Havel L, Steins M, Garassino MC, Aerts JG, Domine M, Paz-Ares L, Reck M, Baudelet C, Harbison CT, Lestini B, Spigel DR. Nivolumab versus Docetaxel in Advanced Squamous-Cell Non-Small-Cell Lung Cancer. N Engl J Med. 2015 Jul 9;373(2):123-35. doi: 10.1056/NEJMoa1504627. Epub 2015 May 31.",
+          "pmid": "26028407",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Segal, N.H., et al., Preliminary data from a multi-arm expansion study of MEDI4736, an anti-PD-L1 antibody. J Clin Oncol, 2014. 32(5S): p. abstr 3002",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Lutzky, J., et al., A phase 1 study of MEDI4736, an anti-PD-L1 antibody, in patients with advanced solid tumors. J Clin Oncol, 2014. 32(5S): p. abstr 3001",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Antonia, S.J., et al., Phase I/II study of nivolumab with or without ipilimumab for treatment of recurrent small cell lung cancer (SCLC): CA209-032. J Clin Oncol, 2015. 33: p. abstr 7503",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Brahmer JR, Tykodi SS, Chow LQ, Hwu WJ, Topalian SL, Hwu P, Drake CG, Camacho LH, Kauh J, Odunsi K, Pitot HC, Hamid O, Bhatia S, Martins R, Eaton K, Chen S, Salay TM, Alaparthy S, Grosso JF, Korman AJ, Parker SM, Agrawal S, Goldberg SM, Pardoll DM, Gupta A, Wigginton JM. Safety and activity of anti-PD-L1 antibody in patients with advanced cancer. N Engl J Med. 2012 Jun 28;366(26):2455-65. doi: 10.1056/NEJMoa1200694. Epub 2012 Jun 2.",
+          "pmid": "22658128",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Reck M, Bondarenko I, Luft A, Serwatowski P, Barlesi F, Chacko R, Sebastian M, Lu H, Cuillerot JM, Lynch TJ. Ipilimumab in combination with paclitaxel and carboplatin as first-line therapy in extensive-disease-small-cell lung cancer: results from a randomized, double-blind, multicenter phase 2 trial. Ann Oncol. 2013 Jan;24(1):75-83. doi: 10.1093/annonc/mds213. Epub 2012 Aug 2.",
+          "pmid": "22858559",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Liu, S.V., et al., Safety and efficacy of MPDL3280A (anti-PDL1) in combination with platinum-based doublet chemotherapy in patients with advanced non-small cell lung cancer (NSCLC). J Clin Oncol, 2015. 33: p. abstr 8030",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Powderly, J.D., et al., Biomarkers and associations with the clinical activity of PD-L1 blockade in a MPDL3280A study. J Clin Oncol, 2013. suppl; abstr 3001",
+          "type": "BACKGROUND"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "Vanderbilt University"
+        },
+        {
+          "class": "OTHER",
+          "name": "Memorial Sloan Kettering Cancer Center"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Georgetown University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Georgetown University",
+        "type": "SPONSOR_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2017-05-09",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2018-07-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2018-06-29",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2017-05-09",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2018-07-02",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2018-04-24",
+      "resultsFirstSubmitQcDate": "2018-06-29",
+      "startDateStruct": {
+        "date": "2016-03",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2018-06",
+      "studyFirstPostDateStruct": {
+        "date": "2016-04-22",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2016-02-02",
+      "studyFirstSubmitQcDate": "2016-04-19",
+      "whyStopped": "Difficulties with recruitment"
+    }
+  }
+}

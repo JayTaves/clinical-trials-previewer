@@ -1,0 +1,382 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D003606",
+          "term": "Dacarbazine"
+        },
+        {
+          "id": "D014226",
+          "term": "Triazenes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D007093",
+          "term": "Imidazoles"
+        },
+        {
+          "id": "D001393",
+          "term": "Azoles"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        },
+        {
+          "id": "C545685",
+          "term": "niraparib"
+        },
+        {
+          "id": "D000077204",
+          "term": "Temozolomide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients receive temozolomide PO QD on days 1-5 and niraparib PO QD on days 1-28. Cycles repeats every 28 days in the absence of disease progression or unacceptable toxicity. Patients also receive standard of care atezolizumab IV every 3 weeks in the absence of disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Biological: Atezolizumab",
+            "Drug: Niraparib",
+            "Other: Quality-of-Life Assessment",
+            "Other: Questionnaire Administration",
+            "Drug: Temozolomide"
+          ],
+          "label": "Arm A (temozolomide, niraparib, atezolizumab)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients receive standard of care atezolizumab IV every 3 weeks in the absence of disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Biological: Atezolizumab",
+            "Other: Quality-of-Life Assessment",
+            "Other: Questionnaire Administration"
+          ],
+          "label": "Arm B (atezolizumab)",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm A (temozolomide, niraparib, atezolizumab)",
+            "Arm B (atezolizumab)"
+          ],
+          "description": "Given IV",
+          "name": "Atezolizumab",
+          "otherNames": [
+            "MPDL 3280A",
+            "MPDL 328OA",
+            "MPDL-3280A",
+            "MPDL3280A",
+            "MPDL328OA",
+            "RG7446",
+            "RO5541267",
+            "Tecentriq"
+          ],
+          "type": "BIOLOGICAL"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A (temozolomide, niraparib, atezolizumab)"
+          ],
+          "description": "Given PO",
+          "name": "Niraparib",
+          "otherNames": [
+            "MK-4827",
+            "MK4827"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A (temozolomide, niraparib, atezolizumab)",
+            "Arm B (atezolizumab)"
+          ],
+          "description": "Ancillary studies",
+          "name": "Quality-of-Life Assessment",
+          "otherNames": [
+            "Quality of Life Assessment"
+          ],
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A (temozolomide, niraparib, atezolizumab)",
+            "Arm B (atezolizumab)"
+          ],
+          "description": "Ancillary studies",
+          "name": "Questionnaire Administration",
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A (temozolomide, niraparib, atezolizumab)"
+          ],
+          "description": "Given PO",
+          "name": "Temozolomide",
+          "otherNames": [
+            "CCRG-81045",
+            "Imidazo[5,1-d]-1,2,3,5-tetrazine-8-carboxamide, 3, 4-dihydro-3-methyl-4-oxo-",
+            "M & B 39831",
+            "M and B 39831",
+            "Methazolastone",
+            "RP-46161",
+            "SCH 52365",
+            "Temcad",
+            "Temodal",
+            "Temodar",
+            "Temomedac",
+            "TMZ"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Advanced Malignant Solid Neoplasm",
+        "Extensive Stage Lung Small Cell Carcinoma",
+        "Stage III Lung Cancer AJCC v8",
+        "Stage IIIA Lung Cancer AJCC v8",
+        "Stage IIIB Lung Cancer AJCC v8",
+        "Stage IIIC Lung Cancer AJCC v8",
+        "Stage IV Lung Cancer AJCC v8",
+        "Stage IVA Lung Cancer AJCC v8",
+        "Stage IVB Lung Cancer AJCC v8"
+      ],
+      "keywords": [
+        "Small Cell Lung Cancer",
+        "SCLC",
+        "PARP Inhibitor",
+        "Maintenance Therapy"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "UCLA / Jonsson Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90095"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase Ib/II trial studies the best dose of temozolomide and how well it works with niraparib and atezolizumab in treating patients with solid tumors that have spread to other places in the body (advanced) and extensive-stage small cell lung cancer with a complete or partial response to platinum-based first-line chemotherapy. Drugs used in chemotherapy, such as temozolomide, work in different ways to stop the growth of tumor cells, either by killing the cells, by stopping them from dividing, or by stopping them from spreading. Niraparib is an inhibitor of PARP, an enzyme that helps repair deoxyribonucleic acid (DNA) when it becomes damaged. Blocking PARP may help keep cancer cells from repairing their damaged DNA, causing them to die. PARP inhibitors are a type of targeted therapy. Immunotherapy with monoclonal antibodies, such as atezolizumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread. Giving temozolomide, niraparib and atezolizumab may work better in treating patients with advanced solid tumors and extensive-stage small cell lung cancer.",
+      "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. Determine the recommended phase II dose (RP2D) of temozolomide in combination with niraparib and atezolizumab. (Phase Ib) II. Evaluate the efficacy of niraparib plus temozolomide plus atezolizumab at RP2D (Arm A) compared with atezolizumab (Arm B) as measured by progression-free survival (PFS). (Phase II)\n\nSECONDARY OBJECTIVES:\n\nI. To evaluate the efficacy of niraparib plus temozolomide plus atezolizumab compared with atezolizumab alone, as measured by overall survival (OS).\n\nII. To evaluate the efficacy of niraparib plus temozolomide plus atezolizumab compared with atezolizumab alone, as measured by objective response rate (ORR) as measured by Response Evaluation Criteria in Solid Tumors (RECIST) 1.1.\n\nIII. To evaluate the safety of niraparib plus temozolomide plus atezolizumab compared with atezolizumab alone as measured by adverse events (AEs).\n\nEXPLORATORY OBJECTIVE:\n\nI. To assess participant-reported outcomes on health-related quality of life and adverse events.\n\nOUTLINE: This is a dose-escalation study of temozolomide. Patients are randomized to 1 of 2 arms.\n\nARM A: Patients receive temozolomide orally (PO) once daily (QD) on days 1-5 and niraparib PO QD on days 1-28. Cycles repeats every 28 days in the absence of disease progression or unacceptable toxicity. Patients also receive standard of care atezolizumab intravenously (IV) every 3 weeks in the absence of disease progression or unacceptable toxicity.\n\nARM B: Patients receive standard of care atezolizumab IV every 3 weeks in the absence of disease progression or unacceptable toxicity.\n\nAfter completion of study treatment, patients are followed up at 30 days, every 8 weeks for 24 weeks, and then every 12 weeks for up to 1 year."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 59,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Willing and able to provide informed consent.\n* Cytologically or histologically confirmed advanced and incurable solid malignancy.\n\n  * For the Phase 1b, Part 2 cohort, participants must have a tumor type for which atezolizumab is an Food and Drug Administration (FDA) approved therapy.\n* Eastern Cooperative Oncology Group (ECOG) performance status of =\\< 1.\n* Able to swallow the study drugs, has no known intolerance of study drugs or excipients, and able to comply with study requirements.\n* Absolute neutrophil count (ANC) \\>= 1,500 /mcL.\n* Platelets \\>= 100,000 / mcL.\n* Hemoglobin \\>= 9 g/dL or \\>= 5.6 mmol/L without transfusion or erythropoietin (EPO) dependency (within 4 weeks of first dose).\n* Serum creatinine =\\< 1.5 X upper limit of normal (ULN) OR measured or calculated creatinine clearance \\>= 30 mL/min for participants with creatinine levels \\> 1.5 X institutional ULN. (Glomerular filtration rate \\[GFR\\] can also be used in place of creatinine or creatinine clearance \\[CrCl\\]).\n\n  * Creatinine clearance should be calculated using the standard Cockcroft and Gault equation.\n* Serum total bilirubin =\\< 1.5 X ULN OR direct bilirubin =\\< ULN.\n* Aspartate aminotransferase (AST) (serum glutamic oxaloacetic transaminase \\[SGOT\\]) and alanine aminotransferase (ALT) (serum glutamate pyruvate transaminase \\[SGPT\\]) =\\< 2.5 X ULN OR =\\< 5 X ULN for participants with liver metastases.\n* Albumin \\>= 2.2 mg/dL.\n* International Normalized Ratio (INR) or Prothrombin Time (PT) =\\< 1.5 X ULN unless participant is receiving anticoagulant therapy, and then only as long as PT or partial thromboplastin time (PTT) is within therapeutic range of intended use of anticoagulants.\n* Activated Partial Thromboplastin Time (aPTT) =\\< 1.5 X ULN unless participant is receiving anticoagulant therapy, and then only as long as PT or PTT is within therapeutic range of intended use of anticoagulants.\n* Female participants of childbearing potential must have a negative urine or serum pregnancy test. If the urine test is positive or cannot be confirmed as negative, a serum pregnancy test will be required. The serum pregnancy test must be negative for the participant to be eligible, and participants must agree to use a highly-effective birth control method from the time of the first study drug treatment through 180 days after the last study drug treatment, or be of nonchildbearing potential. Nonchildbearing potential is defined as follows (by other than medical reasons):\n\n  * \\>= 45 years of age and has not had menses for \\> 1 year\n  * Participants who have been amenorrhoeic for \\< 2 years without history of a hysterectomy and oophorectomy must have a follicle stimulating hormone value in the postmenopausal range upon screening evaluation\n  * Post-hysterectomy, post-bilateral oophorectomy, or post-tubal ligation. Documented hysterectomy or oophorectomy must be confirmed with medical records of the actual procedure or confirmed by an ultrasound. Tubal ligation must be confirmed with medical records of the actual procedure.\n* Male participants must use a condom when having sex with a pregnant woman and when having sex with a woman of childbearing potential from the time of the first study-drug treatment through 180 days after the last study drug treatment. Contraception should be considered for a non-pregnant female partner of childbearing potential.\n* Male and female participants must agree not to donate sperm or eggs, respectively, from the first study-drug treatment through 180 days after the last study drug treatment.\n* Female participants must agree to not breastfeed during the study or for 180 days after the last dose of study treatment.\n* Participants must agree to not donate blood during the study or for 90 days after the last dose of study treatment.\n* FOR PHASE 2 ONLY: Cytologically or histologically confirmed advanced and incurable solid malignancy. For the randomized phase 2 portion of the trial, cytologically or histologically confirmed small cell lung carcinoma (SCLC) with extensive-stage disease is required.\n* FOR PHASE 2 ONLY: Complete response (CR) or partial response (PR) (per RECIST 1.1) following 4 to 6 cycles of platinum-based chemotherapy.\n\n  * Thoracic irradiation received as part of the treatment regimen and prophylactic cranial irradiation with a washout period of 14 days are allowed. Participants with limited stage disease receiving thoracic irradiation are excluded.\n* FOR PHASE 2 ONLY: Able to proceed to randomization within 7 weeks after day 1 of the last cycle of prior chemotherapy.\n\nExclusion Criteria:\n\n* Has not recovered (recovery is defined as National Cancer Institute Common Terminology Criteria for Adverse Events \\[CTCAE\\], version 4.0, grade =\\< 1) from the acute toxicities of previous therapy, except treatment-related alopecia or laboratory abnormalities otherwise meeting eligibility requirements.\n* Use of antineoplastic therapies within 21 days before day 1 of study treatment. (Atezolizumab does not require a washout.) Use of prophylactic cranial irradiation or thoracic irradiation within 14 days before day 1 of study treatment. Palliative radiation to bone lesions must be completed at least 7 days before day 1 of study treatment.\n* Use of any other investigational agent within 21 days before day 1 of study treatment.\n* Progressive or symptomatic brain metastases. Brain metastases that have been radiated, are asymptomatic, and on a stable or decreasing dose of steroids are allowed. Leptomeningeal disease is excluded.\n* Serious accompanying disorder or impaired organ function, including the following:\n\n  * Cardiac (within 3 months before randomization): any unstable ischemic disease, heart failure, or untreated arrhythmia.\n  * Major surgery within 3 weeks before day 1 of study treatment.\n* Requirement for IV alimentation (at the time of day 1 of study treatment).\n* Known history of myelodysplastic syndrome (MDS) or acute myeloid leukemia (AML).\n* History of another cancer within 3 years before day 1 of study treatment, with the exception of basal or squamous cell carcinoma of the skin that has been definitively treated. A history of other malignancies with a low risk of recurrence, including appropriately treated ductal carcinoma in situ (DCIS) of the breast and prostate cancer with a Gleason score less than or equal to 6, are also not excluded.\n* Gastrointestinal disorder affecting absorption.\n* Participants must not be considered a poor medical risk due to a serious, uncontrolled medical disorder, nonmalignant systemic disease, or active, uncontrolled infection. Examples include, but are not limited to, uncontrolled ventricular arrhythmia, recent (within 90 days) myocardial infarction, uncontrolled major seizure disorder, unstable spinal cord compression, superior vena cava syndrome, or any psychiatric disorder that prohibits obtaining informed consent.\n* Participants must not have received colony stimulating factors (e.g., granulocyte colony-stimulating factor, granulocyte macrophage colony stimulating factor, or recombinant erythropoietin) within 4 weeks prior initiating protocol therapy.\n* Participants must not be pregnant.\n* For both arms in phase 2, participants should already be receiving atezolizumab infusions and will continue to do so while on trial. There should be no contra-indication to a PD-1 or PD-L1 inhibitor in the opinion of the treating investigator. This includes active autoimmune disease or a chronic medical condition that requires chronic steroid therapy or immunosuppressive medication, above a dose equivalent to 10 mg prednisone. Exceptions include participants with vitiligo, resolved childhood asthma/atopy, participants who require intermittent use of bronchodilators or local steroid injections, and participants with a history of hypothyroidism or adrenal insufficiency taking a stable dose of replacement therapy.\n* FOR PHASE 2 ONLY: Prior treatment with a PARP inhibitor (not including iniparib).\n* FOR PHASE 2 ONLY: Participants must not have progressed following first-line chemotherapy. Participants must continue maintenance atezolizumab started during initial treatment for extensive stage (ES)-SCLC.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Niraparib, Temozolomide and Atezolizumab in Treating Patients With Advanced Solid Tumors and Extensive-Stage Small Cell Lung Cancer With a Complete or Partial Response to Platinum-Based First-Line Chemotherapy",
+      "nctId": "NCT03830918",
+      "officialTitle": "An Open-Label Phase 1b Dose-Finding Trial Evaluating the Safety of Niraparib and Temozolomide and Atezolizumab in Participants With Advanced Solid Tumors and Expansion to a Phase 2 Trial Comparing the Effects of Niraparib and Temozolomide Plus Atezolizumab vs. Atezolizumab as Maintenance Therapy in Participants With Extensive-Stage Small Cell Lung Cancer With a Complete or Partial Response to Platinum-Based First-Line Chemotherapy (TRIO-US L-06)",
+      "orgStudyIdInfo": {
+        "id": "18-001791"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Jonsson Comprehensive Cancer Center"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "CTRP (Clinical Trial Reporting Program)",
+          "id": "NCI-2018-02806",
+          "type": "REGISTRY"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "description": "Will be analyzed by the clinical biostatisticians in the University of California, Los Angeles Department of Medicine Medical Statistics Core. The FACT-L uses a 5 point scale from 0 (not at all) to 4 (very much). a higher score is better.",
+          "measure": "Quality of life per Functional Assessment of Cancer Therapy - Lung questionnaire (FACT-L)",
+          "timeFrame": "Up to 36 months"
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "measure": "Recommended phase II dose of niraparib and temozolomide combination (Phase Ib)",
+          "timeFrame": "At 28 days"
+        },
+        {
+          "description": "Assessed per Response Evaluation Criteria in Solid Tumors 1.1. A Cox proportional hazards model will be used to estimate the hazard ratio and its 95% confidence interval. A one-sided stratified log-rank tests will be used to compare Arm A versus Arm B.",
+          "measure": "Progression-free survival (Phase II)",
+          "timeFrame": "From randomization to cancer progression, assessed up to 36 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Defined as a partial or complete tumor response per RECIST 1.1.",
+          "measure": "Objective response rate",
+          "timeFrame": "Up to 36 months"
+        },
+        {
+          "description": "A one-sided stratified log-rank tests will compare Arm A versus Arm B.",
+          "measure": "Overall survival",
+          "timeFrame": "From randomization to death by any cause, assessed up to 36 months"
+        },
+        {
+          "description": "Incidence of adverse events (AEs) occurring during the study will be summarized by system organ class and preferred term. Adverse events will also be summarized by causality and grade. Serious adverse events will be listed separately. Descriptive summary statistics will be used to summarize changes over time in laboratory values, vital signs, physical examination findings, and Eastern Cooperative Oncology Group (ECOG) performance status, for all treated participants.",
+          "measure": "Incidence of adverse events per Common Terminology Criteria for Adverse Events version 4.0",
+          "timeFrame": "Up to 36 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "isUsExport": true,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "Translational Research in Oncology"
+        },
+        {
+          "class": "INDUSTRY",
+          "name": "Tesaro, Inc."
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Jonsson Comprehensive Cancer Center"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-01-03",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-02-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-02-10",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-01-03",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2019-03-06",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2025-11",
+      "studyFirstPostDateStruct": {
+        "date": "2019-02-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-02-04",
+      "studyFirstSubmitQcDate": "2019-02-04"
+    }
+  }
+}

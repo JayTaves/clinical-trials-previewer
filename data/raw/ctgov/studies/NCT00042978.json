@@ -1,0 +1,320 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C408162",
+          "term": "oblimersen"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients receive oblimersen sodium IV continuously on days 1-8, carboplatin IV over 30 minutes on day 6, and etoposide IV over 60 minutes on days 6-8. Treatment repeats every 21 days for 6 courses in the absence of disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Biological: oblimersen sodium",
+            "Drug: carboplatin",
+            "Drug: etoposide"
+          ],
+          "label": "Arm I (oblimersen sodium, carboplatin, and etoposide)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients receive carboplatin IV over 30 minutes on day 1 and etoposide IV over 60 minutes on days 1-3. Treatment repeats every 21 days for 6 courses in the absence of disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: carboplatin",
+            "Drug: etoposide"
+          ],
+          "label": "Arm II (carboplatin and etoposide)",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm I (oblimersen sodium, carboplatin, and etoposide)"
+          ],
+          "description": "Given IV",
+          "name": "oblimersen sodium",
+          "otherNames": [
+            "augmerosen",
+            "G3139",
+            "G3139 bcl-2 antisense oligodeoxynucleotide",
+            "Genasense"
+          ],
+          "type": "BIOLOGICAL"
+        },
+        {
+          "armGroupLabels": [
+            "Arm I (oblimersen sodium, carboplatin, and etoposide)",
+            "Arm II (carboplatin and etoposide)"
+          ],
+          "description": "Given IV",
+          "name": "carboplatin",
+          "otherNames": [
+            "Carboplat",
+            "CBDCA",
+            "JM-8",
+            "Paraplat",
+            "Paraplatin"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm I (oblimersen sodium, carboplatin, and etoposide)",
+            "Arm II (carboplatin and etoposide)"
+          ],
+          "description": "Given IV",
+          "name": "etoposide",
+          "otherNames": [
+            "EPEG",
+            "VP-16",
+            "VP-16-213"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive Stage Small Cell Lung Cancer",
+        "Recurrent Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "Cancer and Leukemia Group B",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "zip": "60606"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial studies how well carboplatin and etoposide with or without oblimersen sodium works in treating patients with extensive stage small cell lung cancer. Drugs used in chemotherapy, such as carboplatin and etoposide, work in different ways to stop the growth of tumor cells, either by killing the cells or by stopping them from dividing. Biological therapies, such as oblimersen sodium, may stimulate the immune system in different ways and stop cancer cells from growing. Giving carboplatin and etoposide together with oblimersen sodium may kill not tumor cells",
+      "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. To assess the percentage of patients with extensive stage small cell lung cancer treated with G3139 (oblimersen sodium), carboplatin, and etoposide who live longer than 12 months.\n\nSECONDARY OBJECTIVES:\n\nI. To assess the response rate of patients treated with G3139, carboplatin, and etoposide.\n\nII. To assess the toxicity of the combination of G3139, carboplatin, and etoposide.\n\nIII. To compare the toxicity observed to that seen in a cohort of patients treated with carboplatin and etoposide alone.\n\nOUTLINE: Patients are randomized to 1 of 2 treatment arms.\n\nARM I: Patients receive oblimersen sodium intravenously (IV) continuously on days 1-8, carboplatin IV over 30 minutes on day 6, and etoposide IV over 60 minutes on days 6-8. Treatment repeats every 21 days for 6 courses in the absence of disease progression or unacceptable toxicity.\n\nARM II: Patients receive carboplatin IV over 30 minutes on day 1 and etoposide IV over 60 minutes on days 1-3. Treatment repeats every 21 days for 6 courses in the absence of disease progression or unacceptable toxicity.\n\nAfter completion of study treatment, patients are followed up every 3 months for 1 year, and then every 6 months for 2 years."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 55,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* All patients must have histologically or cytologically documented small cell carcinoma of the bronchus; those who are being considered for combined modality therapy with chemotherapy and radiation are NOT eligible for this study\n* The extensive disease classification for this protocol includes all patients with disease sites not defined as limited stage; limited stage disease category includes patients with disease restricted to one hemithorax with regional lymph node metastases, including hilar, ipsilateral and contralateral mediastinal, and/or ipsilateral supraclavicular nodes; extensive disease patients are defined as those patients with extrathoracic metastatic disease, malignant pleural effusion, bilateral or contralateral supraclavicular adenopathy or contralateral hilar adenopathy\n* No prior chemotherapy for small cell lung cancer (SCLC)\n* Radiation therapy must have been completed at least 1 week before initiation of protocol therapy\n* Measurable disease is defined as having at least one lesion that can be accurately measured in at least one dimension; the longest diameter of the lesion must be \\>= 20 mm with conventional techniques or \\>= 10 mm with spiral computed tomography (CT) scan; lesions that are not considered measurable include the following:\n\n  * Bone lesions\n  * Leptomeningeal disease\n  * Ascites\n  * Pleural/pericardial effusion\n  * Abdominal masses that are not confirmed and followed by imaging techniques\n  * Cystic lesions\n  * Tumor lesions situated in a previously irradiated area\n* Eastern Cooperative Oncology Group (ECOG) performance status 0-2\n* Non-pregnant and non-nursing\n* No active central nervous system (CNS) metastases; patients with CNS metastases will be eligible if they have completed a course of CNS radiotherapy if clinically indicated and recover from the toxicity of radiotherapy prior to enrollment, with a minimum of one week after completion of radiation\n* No medical conditions such as uncontrolled infection (including human immunodeficiency virus \\[HIV\\]), psychiatric illness which would prevent the patient from giving informed consent, uncontrolled diabetes mellitus or cardiac disease which, in the opinion of the treating physician, would make this protocol unreasonably hazardous for the patient\n* No patients with a \"currently active\" second malignancy other than nonmelanoma skin cancers; patients are not considered to have a \"currently active\" malignancy if they have completed therapy and considered by their physician to be at less than 30% risk of relapse\n* Granulocytes \\>= 1,500/ul\n* Platelet count \\>= 100,000/ul\n* Bilirubin within normal limits\n* Aspartate aminotransferase (AST) (serum glutamic oxaloacetic transaminase \\[SGOT\\]) =\\< 2.5 x upper limits of normal\n* Prothrombin time (PT) =\\< 1.5 x upper limits of normal\n* Partial thromboplastin time (PTT) =\\< 1.5 x upper limits of normal\n* Creatinine =\\< 2 mg/dl or creatinine clearance \\>= 60 ml/min",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Carboplatin and Etoposide With or Without Oblimersen Sodium in Treating Patients With Extensive Stage Small Cell Lung Cancer",
+      "nctId": "NCT00042978",
+      "officialTitle": "A Randomized Phase II Study Of Carboplatin And Etoposide With Or Without G3139 (NSC #683428, IND #58842) In Patients With Extensive Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "NCI-2012-02819"
+      },
+      "organization": {
+        "class": "NIH",
+        "fullName": "National Cancer Institute (NCI)"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "CALGB 30103"
+        },
+        {
+          "id": "U10CA031946",
+          "link": "https://reporter.nih.gov/quickSearch/U10CA031946",
+          "type": "NIH"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Kaplan-Meier curves will be used will be used to describe overall survival and failure-free survival.",
+          "measure": "Percentage of patients who live longer than 12 months",
+          "timeFrame": "Up to 3 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The frequency of toxicity occurrence will be tabulated by the most severe occurrence.",
+          "measure": "Incidence of grade 4 neutropenia or thrombocytopenia associated with the administration of oblimersen sodium assessed using Common Toxicity Criteria (CTC) version 2.X",
+          "timeFrame": "Up to 3 years"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "NIH",
+        "name": "National Cancer Institute (NCI)"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2013-01-14",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2013-01-11",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2005-05",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2003-04"
+      },
+      "statusVerifiedDate": "2013-01",
+      "studyFirstPostDateStruct": {
+        "date": "2003-01-27",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2002-08-05",
+      "studyFirstSubmitQcDate": "2003-01-26"
+    }
+  }
+}

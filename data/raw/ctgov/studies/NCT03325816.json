@@ -1,0 +1,378 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D061067",
+          "term": "Antibodies, Monoclonal, Humanized"
+        },
+        {
+          "id": "D000911",
+          "term": "Antibodies, Monoclonal"
+        },
+        {
+          "id": "D000906",
+          "term": "Antibodies"
+        },
+        {
+          "id": "D007136",
+          "term": "Immunoglobulins"
+        },
+        {
+          "id": "D007162",
+          "term": "Immunoproteins"
+        },
+        {
+          "id": "D001798",
+          "term": "Blood Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D012712",
+          "term": "Serum Globulins"
+        },
+        {
+          "id": "D005916",
+          "term": "Globulins"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000077594",
+          "term": "Nivolumab"
+        },
+        {
+          "id": "C447941",
+          "term": "lutetium Lu 177 dotatate"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2021-02-10",
+            "type": "ACTUAL"
+          }
+        }
+      },
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Nivolumab will be administered 240mg every 2 weeks. Nivolumab will be given until progressive disease, patient withdrawal, or toxicities.\n\nThe Phase II dose of 177Lu-DOTA0-Tyr3-Octreotate will be the maximum tolerated dose as determined in the Phase I portion.",
+          "interventionNames": [
+            "Drug: Nivolumab",
+            "Radiation: 177Lu-DOTA0-Tyr3-Octreotate"
+          ],
+          "label": "Phase II - Arm 1",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Nivolumab will be administered 240mg every 2 weeks. Nivolumab will be given until progressive disease, patient withdrawal, or toxicities.\n\n177Lu-DOTA0-Tyr3-Octreotate dose will be 3.7 GBq (100 mCi) every 8 weeks for 4 doses.",
+          "interventionNames": [
+            "Drug: Nivolumab",
+            "Radiation: 177Lu-DOTA0-Tyr3-Octreotate"
+          ],
+          "label": "Phase I - Dose Level -1",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Nivolumab will be administered 240mg every 2 weeks. Nivolumab will be given until progressive disease, patient withdrawal, or toxicities.\n\n177Lu-DOTA0-Tyr3-Octreotate dose will be 7.4 GBq (200 mCi) every 8 weeks for 4 doses.",
+          "interventionNames": [
+            "Drug: Nivolumab",
+            "Radiation: 177Lu-DOTA0-Tyr3-Octreotate"
+          ],
+          "label": "Phase I - Dose Level 0",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients randomized to this arm will be followed (observation). Cross-over to Phase II Arm 1 at the time of disease progression will be allowed",
+          "label": "Phase II - Arm 2",
+          "type": "NO_INTERVENTION"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Phase I - Dose Level -1",
+            "Phase I - Dose Level 0",
+            "Phase II - Arm 1"
+          ],
+          "description": "Nivolumab is administered intravenously",
+          "name": "Nivolumab",
+          "otherNames": [
+            "BMS-936558",
+            "Opdivo"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Phase I - Dose Level -1",
+            "Phase I - Dose Level 0",
+            "Phase II - Arm 1"
+          ],
+          "description": "177Lu-DOTA0-Tyr3-Octreotate will be administered every 8 weeks. The first dose of 177Lu-DOTA0-Tyr3-Octreotate will be given two weeks after the first administration of nivolumab. Each dose is infused over 30 minutes. On the day of 177Lu-DOTA0-Tyr3-Octreotate infusion, an intravenous bolus of anti-emetics will be given (suggested options: ondansetron (8 mg), granisetron (3 mg), or tropisetron (5 mg)). Administration of 177Lu-DOTA0-Tyr3-Octreotate may be given one day earlier or delayed up to 1 week due to holidays, inclement weather, conflicts, or similar reasons.\n\nConcurrent amino acids are given with each dose of 177Lu-DOTA0-Tyr3-Octreotate since co-infusion of amino acids leads to a significant reduction (47%) in the mean radiation dose to the kidneys. The amino acid solution and 177Lu-DOTA0-Tyr3-Octreotate are administered in parallel by peripheral vein infusion",
+          "name": "177Lu-DOTA0-Tyr3-Octreotate",
+          "otherNames": [
+            "Lutathera"
+          ],
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer",
+        "Small Cell Lung Cancer Extensive Stage"
+      ],
+      "keywords": [
+        "nivolumab",
+        "177Lu-DOTA0-Tyr3-Octreotate",
+        "Lutathera"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Washington D.C.",
+          "country": "United States",
+          "facility": "Georgetown Lombardi Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 38.89511,
+            "lon": -77.03637
+          },
+          "state": "District of Columbia",
+          "zip": "20007"
+        },
+        {
+          "city": "Hackensack",
+          "country": "United States",
+          "facility": "John Theurer Cancer Center at Hackensack University Medical Center",
+          "geoPoint": {
+            "lat": 40.88593,
+            "lon": -74.04347
+          },
+          "state": "New Jersey",
+          "zip": "07601"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This research study is being done to assess the safety and tolerability of study drugs, 177Lu-DOTA0-Tyr3-Octreotate (Lutathera) and nivolumab in subjects with small cell lung cancer or advanced or inoperable neuroendocrine tumor of the lung that has overexpressed somatostatin receptors (SSRT). Lutathera is an investigational radioactive agent that targets tumor cells that express SSRT. Nivolumab is an investigational agent that targets and inhibits a pathway that prevents your immune system from effectively fighting your cancer. The combination of these 2 study drugs is investigational. The term \"Investigational\" in this context means that the drugs have not been approved for clinical use by the US Food and Drug Administration (FDA).\n\nGiving Lutathera and nivolumab together may increase the effectiveness of this therapy. We first need to find out the highest dose of Lutathera that can be given safely together with nivolumab. This study will be the first study to test giving Lutathera together with nivolumab. Once we have found the highest dose of Lutathera that can be given with nivolumab, we will treat more patients with this combination to determine how effective it is.\n\nThe purposes of this study are:\n\nTo find the highest doses of Lutathera that can be given with nivolumab without causing severe side effects.\n\nTo find out the side effects seen by giving Lutathera at different dose levels with nivolumab.\n\nTo determine if the amount of something in your tumor called PD-L1 makes you more likely to have a response to the combination of Lutathera and nivolumab.",
+      "detailedDescription": "The purpose of this project to see if the combination of 177Lu-DOTA0-Tyr3-Octreotate and nivolumab is safe and tolerable, and provides PFS benefit compared to observation alone in the maintenance setting in patients with ES-SCLC and no disease progression after first-line platinum-based chemotherapy.\n\nTreatment will be administered on an outpatient basis. A standard dose-escalation phase I design will be used. Three subjects will be enrolled at each dose level in the absence of DLT.\n\nSelection of the starting dose of 177Lu-DOTA0-Tyr3-Octreotate and nivolumab is based on the results from previous clinical studies with each compound used as single agent and the fact that the combination has not been tested in clinical trials. The first dose of 177Lu-DOTA0-Tyr3-Octreotate will be given two weeks after the first administration of nivolumab. Studies have shown that intravenous administration of amino acids has a renal protective effect \\[46\\]. An infusion of amino acids (lysine 2.5% and arginine 2.5% in 1 L 0.9% NaCl; 250 mL/h) will be started 30 minutes before the administration of 177Lu-DOTA0-Tyr3-Octreotate and last 4 hours.\n\nNivolumab will be administered as a fixed dose of 240 mg as an intravenous infusion over 30 minutes every 2 weeks. Nivolumab will be given until progressive disease, patient withdrawal or toxicities.\n\nThe phase II portion will consist of patients with ES-SCLC who completed platinum based standard first-line chemotherapy (e.g. 4-6 cycles of platinum plus etoposide or irinotecan) without disease progression (responders plus stable disease) at the time of initiation of the combination therapy with 177Lu-DOTA0-Tyr3-Octreotate and nivolumab. Eligible patients will then be randomly allocated in two arms: one will be treated with the combination of 177Lu-DOTA0-Tyr3-Octreotate and nivolumab, and the other arm will continue be followed (observation) after completion the standard chemotherapy treatment.\n\nRandomization:\n\nPatients who do not receive radiotherapy after chemotherapy\n\n* The randomization must occur within 6 weeks of the last chemotherapy cycle.\n* The study treatment must start within 2 weeks from randomization. Patients who receive radiotherapy (including prophylactic cranial radiation and/or thoracic radiation) after chemotherapy\n* The randomization must occur within 9 weeks of the last chemotherapy cycle but at least 2 weeks after completion of radiotherapy.\n* The first dose of 177Lu-DOTA0-Tyr3-Octreotate cannot be given within 8 weeks of radiotherapy.\n\nRandomization process:\n\n* Randomization will be stratified according to NETSPOT® PET tumor uptake score (Grade 2, 3 and 4).\n* OnCore will be used as statistical center and the randomization algorithm will be developed by the study biostatistician.\n* The project management department will be the first point of contact for assessment through email.\n\nCourses are defined as 56 days of dosing. Nivolumab will be given until progressive disease, patient withdrawal, or toxicities. For patients randomized to the observation group, cross-over at the time of disease progression will be allowed, since the primary endpoint is PFS and not OS."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 9,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Phase I\n\nPatients must have cytologically or histologically confirmed relapsed or refractory extensive-disease small-cell lung cancer (ES-SCLC) or non-progressing ES-SCLC after first line chemotherapy, or advanced or inoperable grade I-II pulmonary NETs.\n\nPatients with tumor tissue uptake during NETSPOT® PET that is equal to or higher than that in normal hepatic tissue (grade ≥2) will be eligible. At the discretion of the principal investigator, patients with SCLC whose tumors have lower levels of uptake than liver during NETSPOT® PET may be eligible for the study.\n\nPatients must have measurable disease by RECIST criteria, defined as at least one lesion that can be accurately measured in at least one dimension (longest diameter to be recorded) as \\>20 mm with conventional techniques or as \\>10 mm with spiral CT scan. See Section 7.1.2 for the evaluation of measurable disease.\n\nToxicities of prior therapy must be resolved to grade 1 or less as per Common Terminology Criteria for Adverse Events (CTCAE) version 4.03 with the exception of alopecia and grade 2, prior platinum-therapy related neuropathy.\n\nPrior radiotherapy or radiosurgery (including prophylactic cranial radiation and/or thoracic radiation) must have been completed at least 2 weeks prior to randomization.\n\nECOG performance status of 0-1.\n\nAdequate organ and bone marrow function (hemoglobin \\> 9 g/dL; absolute neutrophil count \\> 1.5 x 109/L; platelet counts \\> 100 x 109/L; serum bilirubin \\< 2 x ULN; alanine aminotransferase (ALT) and aspartate aminotransferase (AST) \\< 2.5 x ULN or \\< 5 x ULN if liver metastases; calculated creatinine clearance \\> 50 mL/min).\n\nLife expectancy of at least 3 months.\n\nAge \\> 18 years.\n\nWomen of childbearing potential (WOCBP) must use avoid pregnancy for 23 weeks after the last dose of investigational drug. Men who are sexually active with WOCBP must avoid pregnancy for 31 weeks after the last dose of investigational drug. Women who are not of childbearing potential (i.e., who are postmenopausal or surgically sterile as well as azoospermic men) are not required to avoid pregnancy. Should a woman become pregnant or suspect she is pregnant while she or her partner is participating in this study, she should inform her treating physician immediately.\n\nWomen of childbearing potential must have a negative serum or urine pregnancy test (minimum sensitivity 25 IU/L or equivalent units of human chorionic gonadotropic \\[HCG\\]) within 24 hours prior to the start of the study drug.\n\nWomen must not be pregnant or breastfeeding.\n\nAbility to understand and willingness to sign a written informed consent document.\n\n* Phase II\n\nPatients must have cytologically or histologically confirmed ES-SCLC and must not have progressed after first line platinum-based chemotherapy regimen before randomization.\n\nPatients with tumor tissue uptake during NETSPOT® PET that is equal to or higher than that in normal hepatic tissue (grade ≥2) will be eligible. It is recommended that NETSPOT® PET be obtained before initiation of chemotherapy, but NETSPOT® PET obtained during or after completion of chemotherapy could be used for screening purpose.\n\nPatients must have measurable disease by RECIST criteria, defined as at least one lesion that can be accurately measured in at least one dimension (longest diameter to be recorded) as \\>20 mm with conventional techniques or as \\>10 mm with spiral CT scan. See Section 7.1.2 for the evaluation of measurable disease.\n\nToxicities of prior therapy must be resolved to grade 1 or less as per Common Terminology Criteria for Adverse Events (CTCAE) version 4.03 with the exception of alopecia and grade 2, prior platinum-therapy related neuropathy.\n\nPrior radiotherapy or radiosurgery (including prophylactic cranial radiation and/or thoracic radiation) must have been completed at least 2 weeks prior to randomization.\n\nFor patients who do not receive radiotherapy after chemotherapy, the randomization must occur within 6 weeks of the last chemotherapy cycle. The study treatment must start within 2 weeks from randomization. For patients who receive radiotherapy (including prophylactic cranial radiation and/or thoracic radiation) after chemotherapy, the randomization must occur within 9 weeks of the last chemotherapy cycle but at least 2 weeks after completion of radiotherapy and the first dose of 177Lu-DOTA0-Tyr3-Octreotate cannot be given within 8 weeks of radiotherapy.\n\nECOG performance status of 0-1.\n\nAdequate organ and bone marrow function (hemoglobin \\> 9 g/dL; absolute neutrophil count \\> 1.5 x 109/L; platelet counts \\> 100 x 109/L; serum bilirubin \\< 2 x ULN; alanine aminotransferase (ALT) and aspartate aminotransferase (AST) \\< 2.5 x ULN or \\< 5 x ULN if liver metastases; calculated creatinine clearance \\> 50 mL/min).\n\nLife expectancy of at least 3 months.\n\nAge \\> 18 years.\n\nWomen of childbearing potential (WOCBP) must use avoid pregnancy for 23 weeks after the last dose of investigational drug. Men who are sexually active with WOCBP must avoid pregnancy for 31 weeks after the last dose of investigational drug. Women who are not of childbearing potential (i.e., who are postmenopausal or surgically sterile as well as azoospermic men) are not required to avoid pregnancy. Should a woman become pregnant or suspect she is pregnant while she or her partner is participating in this study, she should inform her treating physician immediately.\n\nWomen of childbearing potential must have a negative serum or urine pregnancy test (minimum sensitivity 25 IU/L or equivalent units of human chorionic gonadotropic \\[HCG\\]) within 24 hours prior to the start of the study drug.\n\nWomen must not be pregnant or breastfeeding.\n\nAbility to understand and willingness to sign a written informed consent document.\n\nExclusion Criteria:\n\n* Phase I\n\nSubjects with active, known or suspected autoimmune disease. Subjects with vitiligo, type I diabetes mellitus, residual hypothyroidism due to autoimmune condition only requiring hormone replacement, psoriasis not requiring systemic treatment, or conditions not expected to recur in the absence of an external trigger are permitted to enroll.\n\nSubjects with a condition requiring systemic treatment with either corticosteroids (\\> 10 mg daily prednisone equivalents) or other immunosuppressive medications within 14 days of study drug administration. Inhaled or topical steroids, and adrenal replacement doses \\> 10 mg daily prednisone equivalents are permitted in the absence of active autoimmune disease.\n\nPrior treatment with an anti-PD-1, anti-PD-L1, anti-PD-L2, anti-CTLA-4 antibody, or any other antibody or drug specifically targeting T-cell costimulation or immune checkpoint pathways.\n\nPatients with human immunodeficiency virus (HIV) infection, or active hepatitis B or C virus infection will be excluded.\n\nPatients who received prior anti-tumoral radionuclide therapy (with unsealed sources) are not eligible for the study.\n\nPrior major surgery within 12 weeks or prior major surgery from which the patient has not sufficiently recovered yet.\n\nUntreated and uncontrolled second tumor in the past 2 years.\n\nLogistical or psychological hindrance to participation in clinical research.\n\nUncontrolled or significant cardiovascular disease, including any of the following:\n\n* Symptomatic congestive heart failure (New York Heart Association Classification Class II).\n* Cerebral vascular accident/stroke (\\< 6 months prior to enrollment), myocardial infarction (\\< 6 months prior to enrollment), or unstable angina.\n* Uncontrolled hypertension or uncontrolled cardiac arrhythmia.\n\nAny other medical condition that in the Investigator's opinion would not make the patient a good candidate for the study.\n\n* Phase II\n\nSubjects with active, known or suspected autoimmune disease. Subjects with vitiligo, type I diabetes mellitus, residual hypothyroidism due to autoimmune condition only requiring hormone replacement, psoriasis not requiring systemic treatment, or conditions not expected to recur in the absence of an external trigger are permitted to enroll.\n\nSubjects with a condition requiring systemic treatment with either corticosteroids (\\> 10 mg daily prednisone equivalents) or other immunosuppressive medications within 14 days of study drug administration. Inhaled or topical steroids, and adrenal replacement doses \\> 10 mg daily prednisone equivalents are permitted in the absence of active autoimmune disease.\n\nPrior treatment with an anti-PD-1, anti-PD-L1, anti-PD-L2, anti-CTLA-4 antibody, or any other antibody or drug specifically targeting T-cell costimulation or immune checkpoint pathways.\n\nPatients with human immunodeficiency virus (HIV) infection, or active hepatitis B or C virus infection will be excluded.\n\nPatients who received prior anti-tumoral radionuclide therapy (with unsealed sources) are not eligible for the study.\n\nPrior major surgery within 12 weeks or prior major surgery from which the patient has not sufficiently recovered yet.\n\nUntreated and uncontrolled second tumor in the past 2 years.\n\nLogistical or psychological hindrance to participation in clinical research.\n\nUncontrolled or significant cardiovascular disease, including any of the following:\n\n* Symptomatic congestive heart failure (New York Heart Association Classification Class II).\n* Cerebral vascular accident/stroke (\\< 6 months prior to enrollment), myocardial infarction (\\< 6 months prior to enrollment), or unstable angina.\n* Uncontrolled hypertension or uncontrolled cardiac arrhythmia.\n\nAny other medical condition that in the Investigator's opinion would not make the patient a good candidate for the study.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Nivolumab and 177Lu-DOTA0-Tyr3-Octreotate for Patients With Extensive-Stage Small Cell Lung Cancer",
+      "nctId": "NCT03325816",
+      "officialTitle": "Phase I/II Trial of Anti-PD-1 Checkpoint Inhibitor Nivolumab and 177Lu-DOTA0-Tyr3-Octreotate for Patients With Extensive-Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "2017-1081"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Georgetown University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Maximum tolerated dose of 177Lu-DOTA0-Tyr3-Octreotate as determined during the phase I portion.",
+          "measure": "Phase I - Recommended Phase II Dose (RP2D) of 177Lu-DOTA0-Tyr3-Octreotate",
+          "timeFrame": "12 months"
+        },
+        {
+          "description": "Time between start of treatment and tumor progression or death",
+          "measure": "Phase II - Progression Free Survival",
+          "timeFrame": "12 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Adverse events and serious adverse events experienced by subjects",
+          "measure": "Number of Participants With Treatment Related Adverse Events",
+          "timeFrame": "24 months"
+        },
+        {
+          "description": "Time between start of treatment and death",
+          "measure": "Phase II - Overall Survival",
+          "timeFrame": "24 months"
+        },
+        {
+          "description": "The percentage of patients who achieve complete response, partial response and stable disease",
+          "measure": "Phase II - Disease Control Rate",
+          "timeFrame": "12 months"
+        },
+        {
+          "description": "The proportion of patients with tumor size reduction",
+          "measure": "Phase II - Objective Response Rate",
+          "timeFrame": "12 months"
+        },
+        {
+          "description": "As measured by NETSPOT PET scan",
+          "measure": "Phase II - Metabolic Response",
+          "timeFrame": "12 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Kim C, Liu SV, Subramaniam DS, Torres T, Loda M, Esposito G, Giaccone G. Phase I study of the 177Lu-DOTA0-Tyr3-Octreotate (lutathera) in combination with nivolumab in patients with neuroendocrine tumors of the lung. J Immunother Cancer. 2020 Jul;8(2):e000980. doi: 10.1136/jitc-2020-000980.",
+          "pmid": "32616557",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Bristol-Myers Squibb"
+        },
+        {
+          "class": "INDUSTRY",
+          "name": "Advanced Accelerator Applications"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Georgetown University"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2020-08-11",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2021-03-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-02-22",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2019-03-28",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2021-03-16",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2021-01-24",
+      "resultsFirstSubmitQcDate": "2021-02-22",
+      "startDateStruct": {
+        "date": "2017-11-20",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2021-02",
+      "studyFirstPostDateStruct": {
+        "date": "2017-10-30",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-10-26",
+      "studyFirstSubmitQcDate": "2017-10-26"
+    }
+  }
+}

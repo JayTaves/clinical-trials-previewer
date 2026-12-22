@@ -1,0 +1,259 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000625192",
+          "term": "anlotinib"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Cohort 1 includes patients with advanced SCLC who have received at least 2 lines of treatment but no more than 3 lines of treatment in the past.",
+          "interventionNames": [
+            "Drug: QL1706",
+            "Drug: Anlotinib"
+          ],
+          "label": "cohort 1",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Cohort 2 includes patients with advanced SCLC who have received at least 2 lines of treatment but no more than 3 lines of treatment in the past.",
+          "interventionNames": [
+            "Drug: Anlotinib"
+          ],
+          "label": "cohort 2",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Cohort 3 includes patients with advanced lung squamous cell carcinoma who have received at least 2 lines of treatment but no more than 3 lines of treatment in the past.",
+          "interventionNames": [
+            "Drug: QL1706",
+            "Drug: Anlotinib"
+          ],
+          "label": "cohort 3",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Cohort 4 includes patients with advanced lung squamous cell carcinoma who have received at least 2 lines of treatment but no more than 3 lines of treatment in the past.",
+          "interventionNames": [
+            "Drug: Anlotinib"
+          ],
+          "label": "cohort 4",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "cohort 1",
+            "cohort 3"
+          ],
+          "description": "Every 3 weeks, 5mg/kg of QL1706 is administered intravenously until the disease progresses.",
+          "name": "QL1706",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "cohort 1",
+            "cohort 2",
+            "cohort 3",
+            "cohort 4"
+          ],
+          "description": "10mg Anlotinib is administered orally. It is given daily for the first 14 days, then stopped for 7 days. A 3-week period constitutes one cycle, and this process continues until the disease progresses.",
+          "name": "Anlotinib",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "small cell lung cancer",
+        "later-line"
+      ]
+    },
+    "contactsLocationsModule": {},
+    "descriptionModule": {
+      "briefSummary": "This is a multicenter, open-label, randomized controlled phase II/III study evaluating the efficacy and safety of QL1706 in combination with anlotinib as later-line treatment in patients with advanced lung cancer.",
+      "detailedDescription": "The study consists of four cohorts, each planning to enroll 30 subjects. Cohort 1 (advanced SCLC) and Cohort 3 (advanced squamous NSCLC) will receive later-line treatment with QL1706 5 mg/kg intravenously once every 3 weeks (Q3W) plus anlotinib 10 mg orally once daily (qd). Cohort 2 (advanced SCLC) and Cohort 4 (advanced squamous NSCLC) will receive anlotinib 10 mg orally once daily alone. Treatment continues until disease progression (and the investigator determines that the subject no longer derives clinical benefit) or other criteria for study treatment discontinuation are met, whichever occurs first."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 120,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 1\\. Male or female patients aged 18 years and above, up to 80 years old. 2. Small cell lung cancer or lung squamous cell carcinoma confirmed by tissue or pathological examination.\n\n  3\\. Requires previous treatment with platinum-based drugs. 4. Requires previous treatment with PD-1/PD-L1 drugs. 5. Patients must have received at least 2 lines of treatment, no more than 3 lines of treatment.\n\n  6\\. Confirmed as small cell lung cancer by histological examination. 7. Able to provide informed consent and comply with the trial protocol. 8. According to RECIST 1.1 standards, there are measurable lesions (CT scan). 9. Expected lifespan ≥ 12 weeks. 10. ECOG performance status 0-1. 11. Patients must have adequate organ and bone marrow functions, defined as follows:\n  1. Absolute neutrophil count ≥ 1,500/mcL\n  2. Platelet count \\> 90,000/mcL\n  3. Hemoglobin ≥ 9 g/dL (allowing for Hgb transfusion)\n  4. Creatinine ≤ 1.5 × ULN\n  5. Total bilirubin ≤ 1.5 mg/dL or ≤ 26 μmol/L\n  6. If there is liver metastasis, AST (SGOT) / ALT (SGPT) ≤ 5 × ULN; if there is no liver metastasis, ≤ 2.5 × ULN\n  7. Albumin ≥ 2.5 g/dL 12. Patients are allowed to receive palliative radiotherapy (such as radiotherapy after brain metastasis), provided that there are measurable target lesions in the radiation field of the patient.\n\n     13\\. Able to go to the research center to ensure that patients complete all research-related appointments.\n\n     14\\. Pregnant women and male partners of pregnant women must agree to take adequate contraceptive measures (hormonal or barrier methods; abstinence) before entering the study, during the study, and within 90 days after completing the study (hormonal or barrier methods; abstinence). If a woman becomes pregnant during the study or suspects she is pregnant, she should immediately inform the attending doctor.\n\n     Note: Pregnant women are defined as any woman meeting the following criteria (regardless of sexual orientation, whether tubal ligation has been performed or being single):\n\n  <!-- -->\n\n  1. No hysterectomy or bilateral oophorectomy;\n  2. No natural menopause for at least 12 consecutive months (i.e., any time during the previous 12 months there was menstruation).\n\n     Exclusion Criteria:\n* 1\\. Patients with symptomatic central nervous system metastases, or those with unstable neurological symptoms requiring an increase in the dosage of corticosteroids.\n\n  2\\. Presence of another primary malignant tumor (excluding cervical carcinoma in situ or skin basal cell carcinoma).\n\n  3\\. The patient has a clinically significant disease that affects their participation in this study, including but not limited to: active or uncontrolled infection, SARS-CoV-2 infection, immunodeficiency, hepatitis B, hepatitis C, uncontrolled diabetes, uncontrolled hypertension, symptomatic congestive heart failure, unstable angina pectoris, myocardial infarction within the past 6 months, uncontrolled arrhythmia, QTc interval prolongation \\> 450 ms or a mental illness/socioeconomic condition that limits their compliance with the study requirements.\n\n  4\\. Previous use of CTLA-4 monotherapy or combination antibodies containing CTLA-4.\n\n  5\\. Previous treatment with anti-angiogenic drugs. 6. Presence of uncontrolled or symptomatic pleural or pericardial effusion, etc.\n\n  7\\. Uncontrolled or clinically significant third-space effusion. 8. Severe adverse reactions occurred during previous immunotherapy, and the investigator considers it unsuitable for re-administration of immunotherapy.\n\n  9\\. Any condition that may interfere with the subject's participation in the study or the evaluation of the study results.\n\n  10\\. Receiving major surgery within 30 days before the first day of the study. 11. Currently using or expected to use within 14 days before the first administration of drugs or foods known to be potent CYP3A4/5 inhibitors or CYP3A4/5 inducers (such as grapefruit juice or grapefruit/grapefruit-related citrus fruits (such as oranges, grapefruits), ketoconazole, miconazole, itraconazole, voriconazole, posaconazole, clarithromycin, telithromycin, indinavir, saquanavir, ritonavir, nelfinavir, amprenavir, fosamprenavir, nefazodone, lopinavir, ritonavir), and applying these drugs locally (such as 2% ketoconazole cream is allowed);",
+      "healthyVolunteers": false,
+      "maximumAge": "80 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "QL1706 Plus Anlotinib as a Later-line Treatment for Patients With Advanced Lung Cancer",
+      "nctId": "NCT07636226",
+      "officialTitle": "A Multicenter, Open-label, Randomized Controlled Phase II/III Study Evaluating the Efficacy and Safety of QL1706 in Combination With Anlotinib as a Later-line Treatment for Patients With Advanced Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "SL-B2025-731-02"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Sun Yat-sen University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "description": "IPD sharing was not included in the informed consent form approved by the ethics committee. Therefore, sharing individual participant data would violate the ethical agreements made with study participants.",
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Overall survival (OS), defined as the time from first study treatment to death from any cause.",
+          "measure": "OS",
+          "timeFrame": "From date of first study treatment to date of death from any cause, assessed up to approximately 36 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Progression-free survival (PFS) is defined as the time from the first trial treatment to disease progression or death due to any cause (whichever occurs first).",
+          "measure": "PFS",
+          "timeFrame": "From date of first study treatment to the date of first documented disease progression or date of death from any cause, whichever occurs first, assessed up to approximately 36 months."
+        },
+        {
+          "description": "Disease Control Rate (DCR), the proportion of patients achieving the best overall therapeutic response of CR, PR or SD",
+          "measure": "DCR",
+          "timeFrame": "From first study treatment to disease progression or initiation of new anti-tumor therapy, assessed up to approximately 36 months"
+        },
+        {
+          "description": "The 12-month overall survival rate is defined as the proportion of patients who remain alive 12 months after the first trial treatment.",
+          "measure": "12-months OS rate",
+          "timeFrame": "From date of first study treatment to date of death from any cause, assessed up to 12 months"
+        },
+        {
+          "description": "Incidence and severity of adverse events (AEs), graded according to the National Cancer Institute Common Terminology Criteria for Adverse Events (NCI-CTCAE) version 5.0. Relationship to study treatment (QL1706 and/or anlotinib) is assessed by the investigator.",
+          "measure": "Adverse Events",
+          "timeFrame": "From signing of informed consent through 90 days after the last dose of study treatment or initiation of new anti-tumor therapy, whichever occurs first."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Sun Yat-sen University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Sun Yat-sen University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2029-12-30",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-06-09",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-06-04",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2028-12-30",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-07-30",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2026-06",
+      "studyFirstPostDateStruct": {
+        "date": "2026-06-09",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-06-04",
+      "studyFirstSubmitQcDate": "2026-06-04"
+    }
+  }
+}

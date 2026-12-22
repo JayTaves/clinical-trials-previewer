@@ -1,0 +1,258 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "interventions": [
+        {
+          "description": "observational",
+          "name": "atezolizumab",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "small cell lung cancer",
+        "atezolizumab",
+        "IFCT",
+        "Real-world study"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Chalon-sur-Saône",
+          "country": "France",
+          "facility": "Chalon-sur-Saône - CH",
+          "geoPoint": {
+            "lat": 46.78112,
+            "lon": 4.85372
+          }
+        },
+        {
+          "city": "Paris",
+          "country": "France",
+          "facility": "Paris - Institut Curie",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "CLINATEZO cohort will evaluate overall survival, real world progression-free survival, best response and duration of treatment in patients with advanced, metastatic Small Cell Lung Cancer (SCLC) who received atezolizumab combined with chemotherapy part of the French Early Access Program (ATU). Subsequent treatments (treatment delivered immediately after treatment with atezolizumab and chemotherapy) will be recorded. Those outcomes will be correlated to clinical, pathological, and radiological characteristics of patients.",
+      "detailedDescription": "Standard-of-care first-line treatment for advanced, metastatic Small Cell Lung Cancer is platinum chemotherapy (carboplatin or cisplatin) with etoposide. Despite response rates of 60 to 65%, limited progress has been made in more than two decades; outcomes remain poor, with a median overall survival of approximately 10 months. Small cell lung cancer has a high mutation burden, which suggests that these tumors may be immunogenic and could respond to immune-checkpoint inhibitors.\n\nAtezolizumab is a humanized monoclonal anti-programmed death ligand 1 (PD-L1) antibody that inhibits PD-L1-programmed death 1 (PD-1) and PD-L1-B7-1 signaling and restores tumor-specific T-cell immunity.\n\nThe addition of atezolizumab to chemotherapy in the first-line treatment of advanced, metastatic Small Cell Lung Cancer has been granted access for patients in France part of an Early access program (ATU), in May 2019."
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "RETROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 518,
+        "type": "ACTUAL"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients with histologically or cytologically confirmed extensive stage Small Cell Lung Cancer at time of initiation of treatment with atezolizumab and chemotherapy.\n* Patients who were informed about the study and accepted for their data to be collected.\n* Patients who received at least one dose of treatment with atezolizumab and chemotherapy as part of the French Early Access Program (ATU program) and have been accepted within this ATU program\n* Selection period spans from May 6th 2019 until January 31st 2020 for initiation of treatment with atezolizumab and chemotherapy.\n\nExclusion Criteria:\n\n* Patients enrolled in a clinical trial assessing treatment with a combination of atezolizumab and chemotherapy. (ATU was granted to patients unable to meet eligibility criteria for on-going recruiting trials, unable to participate to other clinical trials, or because other medical interventions were not considered appropriate or acceptable).\n* Patients who were included in the French Early Access Program (ATU program) but did not receive any atezolizumab and chemotherapy treatment.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Patients with histologically or cytologically confirmed extensive stage Small Cell Lung Cancer at time of initiation of treatment with atezolizumab and chemotherapy"
+    },
+    "identificationModule": {
+      "acronym": "CLINATEZO",
+      "briefTitle": "Atezolizumab Combined With Chemotherapy in Extensive Stage SCLC",
+      "nctId": "NCT04920981",
+      "officialTitle": "Real World Effectiveness and Treatment Sequences in Patients With Extensive Stage SCLC Who Received Atezolizumab Combined With Chemotherapy as Part of the French Early Access Program (ATU).",
+      "orgStudyIdInfo": {
+        "id": "IFCT-1905"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Intergroupe Francophone de Cancerologie Thoracique"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "OS is defined as the time from the first dose of treatment with atezolizumab and chemotherapy to death from any cause.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "OS will be measured at 6 months, 12 months, 24 months, 3 years and 4 years."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "site of disease progression after treatment with atezolizumab and chemotherapy",
+          "measure": "Pattern of tumor progression",
+          "timeFrame": "Study completion (4 years)"
+        },
+        {
+          "description": "time from first dose of treatment to discontinuation of treatment (interruption of more than 2 months) with atezolizumab and/or chemotherapy",
+          "measure": "Duration of treatment",
+          "timeFrame": "Study completion (4 years)"
+        },
+        {
+          "description": "yes/no",
+          "measure": "Presence of liver metastases",
+          "timeFrame": "At atezolizumab initiation"
+        },
+        {
+          "description": "score (0/1/2/3/4/5)",
+          "measure": "Performance Status",
+          "timeFrame": "At atezolizumab initiation"
+        },
+        {
+          "description": "rwPFS is defined as the time from first dose of treatment with atezolizumab and chemotherapy to first occurrence of disease progression or death from any cause during the study",
+          "measure": "Real-world progression-free survival (rwPFS)",
+          "timeFrame": "rwPFS will be measured at 6 months, 12 months, 24 months, 3 years and 4 years."
+        },
+        {
+          "description": "best response recorded from the start of treatment with atezolizumab and chemotherapy until disease progression or start of further anti-cancer treatment",
+          "measure": "Best response",
+          "timeFrame": "Study completion (4 years)"
+        },
+        {
+          "description": "male/female",
+          "measure": "Sex",
+          "timeFrame": "At inclusion"
+        },
+        {
+          "description": "years",
+          "measure": "Age",
+          "timeFrame": "At atezolizumab initiation"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Article",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37757576/"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Roche Pharma AG"
+        },
+        {
+          "class": "UNKNOWN",
+          "name": "GFPC"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Intergroupe Francophone de Cancerologie Thoracique"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2024-09-01",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-11-07",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-11-05",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2021-11-24",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2021-02-02",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-11",
+      "studyFirstPostDateStruct": {
+        "date": "2021-06-10",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-04-28",
+      "studyFirstSubmitQcDate": "2021-06-09"
+    }
+  }
+}

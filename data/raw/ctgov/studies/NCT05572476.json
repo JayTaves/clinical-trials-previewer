@@ -1,0 +1,394 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000613593",
+          "term": "durvalumab"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients with with platinum sensitive extensive stage small-cell lung cancer (SCLC) which failed one prior platinum-containing regimen will be treated by the association of lurbinectedin and durvalumab",
+          "interventionNames": [
+            "Drug: Association of lurbinectedin and durvalumab"
+          ],
+          "label": "Experimental Arm A: treatment by lurbinectedin and durvalumab",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients with with platinum sensitive extensive stage small-cell lung cancer (SCLC) which failed one prior platinum-containing regimen will be treated by the association of carboplatin and etoposide",
+          "interventionNames": [
+            "Drug: Association of carboplatin and etoposide"
+          ],
+          "label": "Standard Arm B: treatment by carboplatin and etoposide",
+          "type": "OTHER"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Experimental Arm A: treatment by lurbinectedin and durvalumab"
+          ],
+          "description": "A treatment cycles consists of 3 weeks (i.e. 21 days). Lurbinectedin will be administered by intravenous infusion on Day 1 every 3 weeks.\n\nDurvalumab will be administered by intravenous infusion on Day 1 every 3 weeks.",
+          "name": "Association of lurbinectedin and durvalumab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Standard Arm B: treatment by carboplatin and etoposide"
+          ],
+          "description": "Treatment will be administered on a 21-days cycle basis up to a maximum of 6 cycles.\n\nCarboplatin will be administered by intravenous infusion on Day 1 every 3 weeks.\n\nEtoposide will be administered by intravenous infusion on Day 1-3 every 3 weeks",
+          "name": "Association of carboplatin and etoposide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer",
+        "Platinum-Sensitive Lung Small Cell Carcinoma",
+        "Extensive-stage Small-cell Lung Cancer"
+      ],
+      "keywords": [
+        "small cell lung cancer",
+        "platinum sensitive"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Bordeaux",
+          "country": "France",
+          "facility": "Institut Bergonié",
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          },
+          "zip": "33076"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Multicenter, prospective, open-labeled, 2-arm, randomized non-comparative (2:1) phase II trial assessing the efficacy of lurbinectedin in association with durvalumab",
+      "detailedDescription": "Multicenter, prospective, open-labeled, 2-arm, randomized non-comparative (2:1) phase II trial assessing the efficacy of lurbinectedin in association with durvalumab in pre-treated patients with platinum sensitive extensive stage small-cell lung cancer (SCLC) which failed one prior platinum-containing regimen."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Randomized phase II study in which eligible patients will be randomized (2:1) according to two therapeutic strategies",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Histology: confirmed diagnosis of extensive stage SCLC which failed one prior platinum-containing regimen,\n2. Recurrent and platinum-sensitive SCLC: defined as those patients with SCLC recurrence at least 90 days from the last dose of platinum-based chemotherapy. Definition of platinum-sensitive disease is patient with at least 90 days of progression-free duration after finishing first-line platinum-based chemotherapy\n3. Patients must have received as first line a combo with platinum+ etoposide + PD\\_L1 inhibitor\n4. Metastatic or unresectable locally advanced disease, not ammenable to curative therapy,\n5. Age ≥ 18 years,\n6. Eastern Cooperative Oncology Group ≤ 1,\n7. Life expectancy \\> 3 months,\n8. Patients must have measurable disease as per RECIST v1.1.\n9. Documented disease progression according to RECIST v1.1 before study entry,\n10. At least three weeks since last chemotherapy, immunotherapy or any other pharmacological treatment for neoplastic disease and/or radiotherapy,\n11. Adequate hematological, renal, metabolic and hepatic function\n12. Women of childbearing potential must have a negative serum pregnancy test within 72 hours prior to receiving the first dose of trial medication. Both women and men must agree to use a highly effective method of contraception ,\n13. No prior or concurrent malignant disease diagnosed or treated in the last 2 years except for adequately treated in situ carcinoma of the cervix, concomitant endometrial carcinoma stage IA grade 1, basal or squamous skin cell carcinoma, or in situ transitional bladder cell carcinoma,\n14. Recovery to grade ≤ 1 from any adverse event derived from previous treatment (excluding alopecia of any grade and non-painful peripheral neuropathy grade ≤ 2) according to the NCI-CTCAE, version 5,\n15. Body weight \\>30kg\n16. Voluntarily signed and dated written informed consent prior to any study specific procedure,\n17. Patients with a social security in compliance with the French law.\n\nExclusion Criteria:\n\n1. Previous treatment with lurbinectedin,\n2. Current or prior use of immunosuppressive medication including any use of oral glucocorticoids, within 14 days before the first dose of durvalumab,\n3. Active or prior documented inflammatory bowel disease,\n4. Has an active autoimmune disease requiring systemic treatment within the past 2 years,\n5. Has evidence of active non-infectious pneumonitis,\n6. Has an active or ongoing infection requiring systemic therapy,\n7. Currently active bacterial or fungus infection, HIV1, HIV2, hepatitis A or hepatitis B or hepatitis C infections,\n8. Symptomatic untreated, or steroid-requiring, or progressing central nervous system malignancy is excluded.\n9. Men or women of childbearing potential who are not using an effective method of contraception as previously described; women who are pregnant or breast feeding,\n10. Previous enrolment in the present study,\n11. Patient unable to follow and comply with the study procedures because of any geographical, social or psychological reasons,\n12. Has received a live vaccine within 30 days prior to the first dose of trial treatment,\n13. Known hypersensitivity to any involved study drug or any of its formulation components,\n14. Tumors not accessible for biopsy,\n15. Active infection including tuberculosis,\n16. Person under judicial protection or deprived of liberty,\n17. Concomitant use of strong inhibitors or inductors of cytochrome CYP3A4 taken within 21 days prior to the first dose of study drug,\n18. Uncontrolled symptomatic congestive heart failure, uncontrolled hypertension, unstable angina pectoris, cardiac arrhythmia, myocardial infarction, clinically significant valvular heart disease,\n19. Intermittent or continuous oxygen requirement,\n20. Presence of any external drainage,\n21. Known myopathy,\n22. Concomitant administration of any other antineoplastic therapy, other investigational agents, immunosuppressive therapies, Aprepitan or any other NK-1 antagonist,\n23. Major surgical procedure within 28 days prior to the first dose of durvalumab.\n24. History of allogenic organ transplantation,\n25. History of leptomeningeal carcinomatosis,\n26. QT interval corrected for heart rate using Fridericia's formula ≥470 ms",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "LURBIMUNE",
+      "briefTitle": "Lurbinectedin Combined With Durvalumab in Pre-treated Patients With Extensive Stage Small-cell Lung Cancer",
+      "nctId": "NCT05572476",
+      "officialTitle": "Lurbinectedin Combined With Durvalumab in Pre-treated Patients With Extensive Stage Small-cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "IB 2022-01"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Institut Bergonié"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2022-001114-19",
+          "type": "EUDRACT_NUMBER"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Antitumor activity will be assessed in terms of of 6-month progression-free rate (rate of complete or partial responses or stable disease more than 24 weeks, as per RECIST v1.1 criteria) after blinded centralized radiological review",
+          "measure": "Assessment of the antitumor activity of lurbinectedin combined with durvalumab",
+          "timeFrame": "6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Objective response is defined as the proportion of patients with complete response (CR) or partial response (PR) observed at 6 months, based on RECIST 1.1 criteria.",
+          "measure": "6-months objective response for experimental Arm",
+          "timeFrame": "6 months"
+        },
+        {
+          "description": "Best overall response is defined as the best response across all time points (RECIST 1.1). The best overall response is determined once all the data for the patient is known (RECIST 1.1).",
+          "measure": "Best overall response for experimental Arm",
+          "timeFrame": "Throughout the treatment period, an expected average of 6 months"
+        },
+        {
+          "description": "Progression-free survival is defined as the delay between the start date of treatment and the date of progression (as per RECIST 1.1) or death (from any cause), whichever occurs first",
+          "measure": "1-year progression-free survival for experimental Arm",
+          "timeFrame": "1 year"
+        },
+        {
+          "description": "Progression-free survival is defined as the delay between the start date of treatment and the date of progression (as per RECIST 1.1) or death (from any cause), whichever occurs first",
+          "measure": "2-year progression-free survival for experimental Arm",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "Overall survival is defined as the delay between the start date of treatment and the date of death (of any cause).",
+          "measure": "1-year overall survival for experimental Arm",
+          "timeFrame": "1 year"
+        },
+        {
+          "description": "Overall survival is defined as the delay between the start date of treatment and the date of death (of any cause).",
+          "measure": "2-years overall survival for experimental Arm",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "Toxicity graded using the Common Terminology Criteria for Adverse Events version 5.",
+          "measure": "Safety profile for experimental Arm: Common Terminology Criteria for Adverse Events version 5",
+          "timeFrame": "Throughout the treatment period, an expected average of 6 months"
+        },
+        {
+          "description": "Toxicity graded using the Common Terminology Criteria for Adverse Events version 5.",
+          "measure": "Safety profile for standard Arm: Common Terminology Criteria for Adverse Events version 5",
+          "timeFrame": "Throughout the treatment period, an expected average of 6 months"
+        },
+        {
+          "description": "Antitumor activity will be assessed in terms of of 6-month progression-free rate (rate of complete or partial responses or stable disease more than 24 weeks, as per RECIST v1.1 criteria) after blinded centralized radiological review",
+          "measure": "Assessment of the antitumor activity of carboplatin combined with etoposide",
+          "timeFrame": "6 months"
+        },
+        {
+          "description": "Objective response is defined as the proportion of patients with complete response (CR) or partial response (PR) observed at 6 months, based on RECIST 1.1 criteria.",
+          "measure": "6-months objective response for standard Arm",
+          "timeFrame": "6 months"
+        },
+        {
+          "description": "Best overall response is defined as the best response across all time points (RECIST 1.1). The best overall response is determined once all the data for the patient is known (RECIST 1.1).",
+          "measure": "Best overall response for standard Arm",
+          "timeFrame": "Throughout the treatment period, an expected average of 6 months"
+        },
+        {
+          "description": "Progression-free survival is defined as the delay between the start date of treatment and the date of progression (as per RECIST 1.1) or death (from any cause), whichever occurs first",
+          "measure": "1-year progression-free survival for standard Arm",
+          "timeFrame": "1 year"
+        },
+        {
+          "description": "Progression-free survival is defined as the delay between the start date of treatment and the date of progression (as per RECIST 1.1) or death (from any cause), whichever occurs first",
+          "measure": "2-year progression-free survival for standard Arm",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "Overall survival is defined as the delay between the start date of treatment and the date of death (of any cause).",
+          "measure": "1-year overall survival for standard Arm",
+          "timeFrame": "1 year"
+        },
+        {
+          "description": "Overall survival is defined as the delay between the start date of treatment and the date of death (of any cause).",
+          "measure": "2-years overall survival for standard Arm",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "Levels of immune cells in tumor will be measured by immunohistochemistry",
+          "measure": "Tumor immune cells levels",
+          "timeFrame": "before treatment onset, at cycle 2 days 1, cycle 3 day 1 and at progression (each cycle is 21 days)"
+        },
+        {
+          "description": "Levels of cytokines in blood will be measured by ELISA",
+          "measure": "Blood cytokines levels",
+          "timeFrame": "before treatment onset, at cycle 2 days 1, cycle 3 day 1 and at progression (each cycle is 21 days)"
+        },
+        {
+          "description": "Levels of lymphocytes in blood will be measured by flow cytometry",
+          "measure": "Blood lymphocytes levels",
+          "timeFrame": "before treatment onset, at cycle 2 days 1, cycle 3 day 1 and at progression (each cycle is 21 days)"
+        },
+        {
+          "description": "Levels of kynurenine in blood will be measured by ELISA",
+          "measure": "Blood kynurenine levels",
+          "timeFrame": "before treatment onset, at cycle 2 days 1, cycle 3 day 1 and at progression (each cycle is 21 days)"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "AstraZeneca"
+        },
+        {
+          "class": "INDUSTRY",
+          "name": "PharmaMar"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Institut Bergonié"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2024-05-31",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-06-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-06-04",
+      "overallStatus": "WITHDRAWN",
+      "primaryCompletionDateStruct": {
+        "date": "2024-05-31",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2023-10",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2024-06",
+      "studyFirstPostDateStruct": {
+        "date": "2022-10-07",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-10-05",
+      "studyFirstSubmitQcDate": "2022-10-05",
+      "whyStopped": "Recruitment difficulties, decline in the incidence of the studied pathology, active competitive clinical trials"
+    }
+  }
+}

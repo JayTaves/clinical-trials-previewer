@@ -1,0 +1,280 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D011878",
+          "term": "Radiotherapy"
+        },
+        {
+          "id": "C098534",
+          "term": "EC regimen"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants receive etoposide 100mg/m2 day1-3+carboplatin AUC 5 day 1(EC) combined with Adebrelimab（ PD-L1 inhibitor）1200mg day1 Q3w for 2 cycles, and the efficacy is evaluated 3 weeks after the treatment. If the efficacy evaluation is SD/PR/CR, concurrent radiotherapy(45Gy /3Gy/qd/3w) with EC(2 cycles) + Adebrelimab will be initiated. After concurrent chemoradiotherapy+ Adebrelimab, Adebrelimab was maintained until PD or intolerance or for at most 2 years.",
+          "interventionNames": [
+            "Drug: Adebrelimab",
+            "Radiation: Radiation Therapy",
+            "Drug: etoposide, carboplatin(EC)"
+          ],
+          "label": "Treatment (etoposide, carboplatin, radiation, Adebrelimab)",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Treatment (etoposide, carboplatin, radiation, Adebrelimab)"
+          ],
+          "description": "Etoposide 100mg/m2 day1-3+carboplatin AUC 5 day 1(EC) combined with Adebrelimab（ PD-L1 inhibitor）1200mg day1 Q3w for 2 cycles, and the efficacy is evaluated 3 weeks after the treatment. If the efficacy evaluation is SD/PR/CR, concurrent radiotherapy(45Gy /3Gy/qd/3w) with EC(2 cycles) + Adebrelimab will be initiated. After concurrent chemoradiotherapy+ Adebrelimab, Adebrelimab was maintained until PD or intolerance or for at most 2 years.",
+          "name": "Adebrelimab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (etoposide, carboplatin, radiation, Adebrelimab)"
+          ],
+          "description": "Etoposide 100mg/m2 day1-3+carboplatin AUC 5 day 1(EC) combined with Adebrelimab（ PD-L1 inhibitor）1200mg day1 Q3w for 2 cycles, and the efficacy is evaluated 3 weeks after the treatment. If the efficacy evaluation is SD/PR/CR, concurrent radiotherapy(45Gy /3Gy/qd/3w) with EC(2 cycles) + Adebrelimab will be initiated. After concurrent chemoradiotherapy+ Adebrelimab, Adebrelimab was maintained until PD or intolerance or for at most 2 years.",
+          "name": "Radiation Therapy",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (etoposide, carboplatin, radiation, Adebrelimab)"
+          ],
+          "description": "Etoposide 100mg/m2 day1-3+carboplatin AUC 5 day 1(EC) combined with Adebrelimab（ PD-L1 inhibitor）1200mg day1 Q3w for 2 cycles, and the efficacy is evaluated 3 weeks after the treatment. If the efficacy evaluation is SD/PR/CR, concurrent radiotherapy(45Gy /3Gy/qd/3w) with EC(2 cycles) + Adebrelimab will be initiated. After concurrent chemoradiotherapy+ Adebrelimab, Adebrelimab was maintained until PD or intolerance or for at most 2 years.",
+          "name": "etoposide, carboplatin(EC)",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Carcinoma"
+      ],
+      "keywords": [
+        "ES-SCLC",
+        "Concurrent Radiochemotherapy",
+        "Adebrelimab"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Zhengzhou",
+          "country": "China",
+          "facility": "Henan Cancer Hospital",
+          "geoPoint": {
+            "lat": 34.75778,
+            "lon": 113.64861
+          },
+          "state": "Henan",
+          "zip": "450000"
+        },
+        {
+          "city": "Wuhan",
+          "country": "China",
+          "facility": "Tongji Hospital, Tongji Medical College，Huazhong University of Science and Technology",
+          "geoPoint": {
+            "lat": 30.58333,
+            "lon": 114.26667
+          },
+          "state": "Hubei",
+          "zip": "430000"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Patients with extensive-stage small-cell lung cancer (ES-SCLC) have poor prognosis, with limited treatment options. Chemo-immunotherapy is the standard 1st-line therapy for patients with ES-SCLC.When 4 cycles of etoposide+carboplatin (EC) or etoposide+cisplatin(EP) chemotherapy combined with PD-L1 inhibitor are effective, guidelines recommend additional thoracic radiotherapy.\n\nIn this study, the investigators bring radiotherapy forward, which means that after 2 cycles of EC chemotherapy plus Adebrelimab, participants with response（PR/CR/SD）will receive concurrent radiotherapy and 2 cycles of EC chemotherapy plus Adebrelimab, then maintenance therapy with Adebrelimab （Q3W）.\n\nThe purpose of this study is to explore the safety and efficacy of Adebrelimab combined with concurrent chemoradiotherapy in untreated participants with extensive-stage small cell lung cancer.",
+      "detailedDescription": "Participants receive EC chemotherapy combined with Adebrelimab for 2 cycles, and the efficacy will be evaluated. If the efficacy evaluation is SD/PR/CR, concurrent chemoradiotherapy combined with EC(2 cycles) + Adebrelimab will be initiated. After concurrent chemoradiotherapy + Adebrelimab, Adebrelimab was maintained until PD or intolerance or for at most 2 years."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 48,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Aged 18-75 years;\n2. Histologically confirmed ES-SCLC (per the Veterans Administration Lung Study Group \\[VALG\\] staging system) ;\n3. Must sign a written informed consent form prior to any study specific procedures;\n4. No prior treatment for ES-SCLC;\n5. No more than 5 lesions (including metastases),and at least one measurable lesion that meets RECIST 1.1 evaluation criteria;\n6. Life expectancy more than 3 months;\n7. ECOG PS 0-1\n\nExclusion Criteria:\n\n1. Previous treatment with radiochemotherapy for limited-stage small cell lung cancer;\n2. Subjects who previously received systemic antitumor or Immune checkpoint inhibitor therapy ;\n3. Active autoimmune disease that has required systemic treatment in the past 2 years (i.e. with use of disease modifying agents, corticosteroids or immunosuppressive drugs); replacement therapy (e.g., thyroxine, insulin, or physiologic corticosteroid replacement therapy for adrenal or pituitary insufficiency, etc.) is not considered a form of systemic treatment;\n4. Active brain metastases, Leptomeningeal metastasis(untreated central nervous system (CNS) metastases unless asymptomatic and lesion size\\<1cm;\n5. Patients with spinal cord compression;\n6. Patients with multiple liver metastases(except isolated lesion and lesion size\\<2cm);\n7. Uncontrollable third cavity effusion (e.g. a large amount of pleural effusion, ascites, or pericardial effusion, etc.) requiring repeated drainage, which was judged by the investigator to be unsuitable for study;\n8. The investigator judges that there are any patients who endanger the patient's safety, interfere with the study assessment, and have poor compliance.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Adebrelimab and Concurrent Radiochemotherapy as First-line Treatment for Extensive-stage Small-cell Lung Cancer",
+      "nctId": "NCT06236997",
+      "officialTitle": "Adebrelimab and Concurrent Radiochemotherapy as First-line Treatment for Extensive-stage Small-cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "MA-SCLC-II-011"
+      },
+      "organization": {
+        "class": "OTHER_GOV",
+        "fullName": "Henan Cancer Hospital"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "6-m PFS rate is defined as the percentage of participants whose disease is still progression-free at the 6th month",
+          "measure": "6-m PFS rate",
+          "timeFrame": "6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Objective response rate is defined as the proportion of subjects who have a CR or a PR",
+          "measure": "ORR",
+          "timeFrame": "up to 24 months."
+        },
+        {
+          "description": "Progression-free survival is defined as the time from the first treatment to the first documented disease progression",
+          "measure": "PFS",
+          "timeFrame": "From date of the first treatment to the first documented disease progression, assessed up to 24 months"
+        },
+        {
+          "description": "Overall survival is defined as the time from the first treatment to death due to any cause.",
+          "measure": "OS",
+          "timeFrame": "From date of the first treatment to death due to any cause, assessed up to 24 months"
+        },
+        {
+          "description": "12-m PFS rate is defined as the percentage of participants whose disease is still progression-free at the 12th month",
+          "measure": "12-m PFS rate",
+          "timeFrame": "12 months"
+        },
+        {
+          "description": "Number of participants with treatment-related adverse events as assessed by CTCAE v5.0",
+          "measure": "AEs",
+          "timeFrame": "up to 24 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "Huazhong University of Science and Technology"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER_GOV",
+        "name": "Henan Cancer Hospital"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-02-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-01-24",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2026-05-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2024-02-10",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2023-10",
+      "studyFirstPostDateStruct": {
+        "date": "2024-02-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-01-11",
+      "studyFirstSubmitQcDate": "2024-01-24"
+    }
+  }
+}

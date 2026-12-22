@@ -1,0 +1,300 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D019411",
+          "term": "Clinical Laboratory Techniques"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D013048",
+          "term": "Specimen Handling"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Tumor and saliva specimens from participants with non-small cell lung cancer (NSCLC) or small cell lung cancer (SCLC) diagnosed at age 45 or younger",
+          "interventionNames": [
+            "Genetic: Data and Specimen Collection"
+          ],
+          "label": "Data/Biospecimen Collection"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Data/Biospecimen Collection"
+          ],
+          "description": "* Provide research team access to relevant medical records\n* Answer two (2) short questionnaires at time of consent\n* Provide up to 5 tubes (37 ml) of blood at or near the time of consent, and/or saliva sample\n* Consider consenting to other optional parts of the research such as:\n\n  * Providing additional blood or tissue samples in the future (optional)\n  * Providing permission for obtainment of stored tissue specimens from lung cancer surgeries or biopsies from the pathology departments where they have been stored (optional)",
+          "name": "Data and Specimen Collection",
+          "type": "GENETIC"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Non Small Cell Lung Cancer",
+        "Small Cell Lung Carcinoma",
+        "NUT Carcinoma"
+      ],
+      "keywords": [
+        "Non Small Cell Lung Cancer",
+        "Small Cell Lung Carcinoma",
+        "Genetics",
+        "Genomics",
+        "Young lung cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Massachusetts General Hospital",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "status": "RECRUITING",
+          "zip": "02114"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Beth Israel Deaconess Medical Center",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "status": "NOT_YET_RECRUITING",
+          "zip": "02115"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Brigham and Women's Hospital",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "status": "NOT_YET_RECRUITING",
+          "zip": "02115"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Dana-Farber Cancer Institute",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "status": "RECRUITING",
+          "zip": "02115"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this research study is to learn more about lung cancer (NSCLC or SCLC) diagnosed in adults at ages 45 or younger.",
+      "detailedDescription": "This research study looks to enroll as many people diagnosed with lung cancer at 45 years old or younger in order to:\n\n* Better understand causes of lung cancer in individuals 45 years old and younger, which is a rare disease\n* Better estimate lung cancer risks and potential risk factors for lung cancer in individuals 45 years old and younger\n* Examine tumor (somatic) or normal (germline) genetic changes that may be shared among young lung cancer patients\n* Improve opportunities for screening and treatment of lung cancer in individuals 45 years old and younger\n\nStudy procedures will include:\n\n* Collecting information from participants' medical record and two (2) short questionnaires\n* Collecting blood and/or saliva samples\n* Collecting tumor tissue samples (optional)\n\nIt is expected that about 500 people will take part in this research study. Participants will be in this study until it closes or the participant withdraws consent."
+    },
+    "designModule": {
+      "bioSpec": {
+        "description": "whole blood, serum, tissue",
+        "retention": "SAMPLES_WITH_DNA"
+      },
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "OTHER"
+      },
+      "enrollmentInfo": {
+        "count": 500,
+        "type": "ESTIMATED"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age 45 and under at lung cancer diagnosis\n* Pathologically confirmed bronchogenic lung carcinoma (NSCLC or SCLC of any stage) at any treatment time point\n* Provision of written informed consent\n* Willingness to undergo no more than two (2) peripheral blood draws in a four (4) week period, with no more than 50 ml peripheral blood collected over eight (8) weeks\n* Individuals under age 18 are eligible for study if they meet defined criteria; in addition, consent for participation must be given by a legal guardian or parent\n\nExclusion Criteria:\n\n* Individuals who decline to sign consent\n* Individuals who are unable to give consent or assent and are without a designated healthcare proxy\n* Compromise of patient diagnosis or staging if tissue is used for research",
+      "healthyVolunteers": false,
+      "minimumAge": "15 Years",
+      "samplingMethod": "PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Adults age 45 or under at time of non-small lung cancer (NSCLC) or small cell lung cancer (SCLC) diagnosis"
+    },
+    "identificationModule": {
+      "briefTitle": "Biology of Young Lung Cancer Study: The YOUNG LUNG Study",
+      "nctId": "NCT05265429",
+      "officialTitle": "Biology of Young Lung Cancer Study: The YOUNG LUNG Study",
+      "orgStudyIdInfo": {
+        "id": "21-442"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Dana-Farber Cancer Institute"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "accessCriteria": "Contact the Belfer Office for Dana-Farber Innovations (BODFI) at [email removed]",
+      "description": "The Dana-Farber / Harvard Cancer Center encourages and supports the responsible and ethical sharing of data from clinical trials. De-identified participant data from the final research dataset used in the published manuscript may only be shared under the terms of a Data Use Agreement. Requests may be directed to: \\[contact information for Sponsor Investigator or designee\\]. The protocol and statistical analysis plan will be made available on Clinicaltrials.gov only as required by federal regulation or as a condition of awards and agreements supporting the research.",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP",
+        "ICF"
+      ],
+      "ipdSharing": "YES",
+      "timeFrame": "Data can be shared no earlier than 1 year following the date of publication"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Prospective registry of young lung cancer specimens for exploratory tumor and germline genomics, transcriptomics/proteomics, and future biomarker study.",
+          "measure": "Repository of specimens and data",
+          "timeFrame": "5 years or study closure"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Targetable alterations are defined as any somatic alteration in a driver oncogene for which a Food and Drug Administration-approved therapy exists, for which an off-label therapy exists, or for which a clinical trial exists (including but not limited to EGFR, KRAS, ALK, ROS1, RET, MET, BRAF, and TRK). Results will be summarized using descriptive statistics.",
+          "measure": "Number of patients with targetable somatic alterations in known oncogenic driver genes",
+          "timeFrame": "5 years or study closure"
+        },
+        {
+          "description": "Unknown driver genes include genes not currently known to be driver oncogenes in lung cancer, and for which no directed treatment exists. Results will be summarized using descriptive statistics.",
+          "measure": "Number of patients with predicted oncogenic alterations in unknown driver genes",
+          "timeFrame": "5 years or study closure"
+        },
+        {
+          "description": "Pathogenic or likely pathogenic variants based on classification by the American College of Medical Genetics and Genomics (ACMG). Results will be summarized using descriptive statistics.",
+          "measure": "Number of patients with pathogenic or likely pathogenic germline alterations in known cancer predisposition genes",
+          "timeFrame": "5 years or study closure"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Dana-Farber Cancer Institute"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Dana-Farber Cancer Institute",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-08-01",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-12-07",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-12-01",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-08-01",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2023-01-01",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-11",
+      "studyFirstPostDateStruct": {
+        "date": "2022-03-03",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-02-16",
+      "studyFirstSubmitQcDate": "2022-02-22"
+    }
+  }
+}

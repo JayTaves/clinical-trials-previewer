@@ -1,0 +1,472 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D018193",
+          "term": "Neoplasms, Complex and Mixed"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D013953",
+          "term": "Thymus Neoplasms"
+        },
+        {
+          "id": "D008206",
+          "term": "Lymphatic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D013945",
+          "term": "Thymoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D011799",
+          "term": "Quinazolines"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D011758",
+          "term": "Pyrroles"
+        },
+        {
+          "id": "D001393",
+          "term": "Azoles"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D007211",
+          "term": "Indoles"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C517975",
+          "term": "AZD 6244"
+        },
+        {
+          "id": "C548887",
+          "term": "MK 2206"
+        },
+        {
+          "id": "D000077341",
+          "term": "Lapatinib"
+        },
+        {
+          "id": "D000069347",
+          "term": "Erlotinib Hydrochloride"
+        },
+        {
+          "id": "D000077210",
+          "term": "Sunitinib"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Arm A - Erlotinib 150 mg by mouth (PO) every morning (QAM)",
+          "interventionNames": [
+            "Drug: Erlotinib",
+            "Procedure: Molecular Profiling"
+          ],
+          "label": "A/ Erlotinib",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "AZD6244 Hydrogen Sulfate 75 mg by mouth (PO) every (Q) 12 Hours",
+          "interventionNames": [
+            "Drug: AZD6244",
+            "Procedure: Molecular Profiling"
+          ],
+          "label": "B/ AZD6244",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "MK-2206 200 mg by mouth (PO) every (Q) Week",
+          "interventionNames": [
+            "Drug: MK-2206",
+            "Procedure: Molecular Profiling"
+          ],
+          "label": "C/ MK-2206",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Lapatinib 1500 mg by mouth (PO) every day (QD)",
+          "interventionNames": [
+            "Drug: Lapatinib",
+            "Procedure: Molecular Profiling"
+          ],
+          "label": "D/ Lapatinib",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Sunitinib 50 mg by mouth (PO) on days 1-28",
+          "interventionNames": [
+            "Drug: Sunitinib",
+            "Procedure: Molecular Profiling"
+          ],
+          "label": "E/Sunitinib",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Participants who do not meet the eligibility criteria for enrollment",
+          "interventionNames": [
+            "Procedure: Molecular Profiling"
+          ],
+          "label": "F/ Not Otherwise Specified (NOS)",
+          "type": "OTHER"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "B/ AZD6244"
+          ],
+          "description": "Cycle = 21 days AZD6244 Hydrogen Sulfate 75 mg by mouth (PO) every (Q) 12 Hours",
+          "name": "AZD6244",
+          "otherNames": [
+            "Selumetinib"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "C/ MK-2206"
+          ],
+          "description": "Cycle = 28 days MK-2206 200 mg by mouth (PO) every (Q) Week",
+          "name": "MK-2206",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "D/ Lapatinib"
+          ],
+          "description": "Cycle = 21 days Lapatinib 1500 mg by mouth (PO) every day (QD)",
+          "name": "Lapatinib",
+          "otherNames": [
+            "Tykerb"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "A/ Erlotinib"
+          ],
+          "description": "Cycle = 21 days Erlotinib 150 mg by mouth (PO) every morning (QAM)",
+          "name": "Erlotinib",
+          "otherNames": [
+            "Tarceva"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "E/Sunitinib"
+          ],
+          "description": "Cycle = 42 days Sunitinib 50 mg by mouth (PO) on days 1-28",
+          "name": "Sunitinib",
+          "otherNames": [
+            "Sutent"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "A/ Erlotinib",
+            "B/ AZD6244",
+            "C/ MK-2206",
+            "D/ Lapatinib",
+            "E/Sunitinib",
+            "F/ Not Otherwise Specified (NOS)"
+          ],
+          "description": "Molecular profiling of tumor tissue. Not Otherwise Specified (NOS) arm. Participants who do not meet the eligibility criteria for enrollment or who meet eligibility criteria for a particular arm but can't be enrolled",
+          "name": "Molecular Profiling",
+          "type": "PROCEDURE"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Carcinoma, Non-Small-Cell Lung",
+        "Carcinoma, Small Cell Lung",
+        "Carcinoma, Thymic"
+      ],
+      "keywords": [
+        "AZD6244",
+        "MK-2206",
+        "Lapatinib",
+        "Erlotinib",
+        "Sunitinib"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Bethesda",
+          "country": "United States",
+          "facility": "National Institutes of Health Clinical Center",
+          "geoPoint": {
+            "lat": 38.98067,
+            "lon": -77.10026
+          },
+          "state": "Maryland",
+          "zip": "20892"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Background:\n\n\\- The current standard of care for advanced lung cancer and cancers of the thymus consists primarily of chemotherapy treatment. The drugs used for chemotherapy depend on the classification of the cancer in different categories that are based on the appearance of the cancer in the microscope. Though this approach has been proved to be useful in some ways, the survival rates of individuals with lung cancer and cancers of the thymus are still very poor. Recent research has shown that several genetic abnormalities play an important role in the development and growth of lung cancer and cancers of the thymus, and that it is possible to improve treatment success rates with drugs that specifically target some of the abnormal genes. Researchers are interested in determining whether it is possible to analyze the genes of patients with lung cancer and cancers of the thymus in order to provide personalized treatment with drugs that target the specific gene abnormalities.\n\nObjectives:\n\n\\- To evaluate the effectiveness of genetic analysis in determining targeted therapy for individuals with advanced non-small cell lung cancer, small cell lung cancer, and thymic cancer.\n\nEligibility:\n\n\\- Individuals at least 18 years of age who have been diagnosed with either lung cancer or a cancer of the thymus that is not considered to be curable with the use of surgery or radiation therapy.\n\nDesign:\n\n* Participants will be screened with a full medical history and physical examination, blood and urine tests, and tumor imaging studies. Participants will have a tumor biopsy or provide previously collected tumor tissue for study.\n* Based on the results of the tumor biopsy study, participants will be separated into different treatment groups:\n* Participants with epidermal growth factor receptor (EGFR) gene mutation will receive a drug called erlotinib, which inhibits a protein called EGFR that is thought to be a key factor in the development and progression of some cancers.\n* Participants with Kirsten rat sarcoma virus (KRAS), proto-oncogene B-Raf (BRAF), Harvey Rat sarcoma virus (HRAS), or NRAF gene mutations will receive a drug called AZD6244, which inhibits a protein called methyl ethyl ketone (MEK) that is thought to be a key factor in the development and progression of some cancers.\n* Participants with phosphatidylinositol-4,5-bisphosphate 3-kinase, catalytic subunit alpha (PIK3CA), protein kinase B (AKT), or phosphatase and tensin homolog (PTEN) gene mutations will receive a drug called MK-2206, which inhibits a protein called AKT that is thought to be a key factor in the development and progression of some cancers.\n* Participants with KIT or platelet-derived growth factor receptor A, (PDGFRA) gene mutations will receive a drug called sunitinib, which inhibits some proteins that are thought to be key factors in the development and progression of some cancers, including kidney cancer.\n* Participants who have -erb-b2 avian erythroblastic leukemia viral oncogene homolog 2 (ERBB2) gene mutation or amplification will receive a drug called lapatinib, which inhibits some proteins that are thought to be key factors in the development and progression of some cancers, including breast cancer.\n* Participants who do not have any of the genetic abnormalities described above will be offered different options for treatment, including standard of care chemotherapy or treatment with investigational agents in a different research protocol.\n* After 6 weeks of treatment, participants will have imaging studies to evaluate the status of their cancer. Treatment will continue as long as participants tolerate the drugs, and the disease does not progress.\n* Participants who benefit from the first treatment but eventually develop resistance and progression of their cancer will be offered the chance to have a second tumor biopsy and undergo a different treatment for their cancer.",
+      "detailedDescription": "BACKGROUND:\n\n* A better understanding of the genetic make-up of the individual tumor may offer potentially improved therapies. This approach may also give rapid access to response data in patients with sometimes rare genetic abnormalities.\n* In addition, it will allow us to test targeted therapies in a select population of patients that is more likely to have a favorable response based on their molecular profile and the specific mechanism of action of the drug being tested.\n* This approach will also speed up drug development and potentially approval and rescue an otherwise ineffective drug candidate for the specific subgroup that can benefit.\n\nPrimary Objectives:\n\n* To determine the feasibility of the use of tumors molecular profiling and targeted therapies in the treatment of advanced stage non-small cell lung cancer (NSCLC), small cell lung cancer (SCLC) and thymic malignancies.\n* To estimate the response rate of molecular profile directed treatments in NSCLC, SCLC and thymic malignancies patients.\n\nELIGIBILITY:\n\n* Patients with histologically confirmed advanced lung cancer or thymic malignancies for whom surgical resection with curative intent is not feasible.\n* Patients must either have biopsiable disease and be willing to undergo biopsy for molecular profiling or have paraffin embedded tissue blocks suitable for molecular profiling analysis.\n* Individuals are eligible for epidermal growth factor receptor (EGFR) germline mutation testing if they have:\n* a personal history of invasive lung cancer or one of the pre-invasive histologies associated with the development of lung cancer and more than two affected family members with invasive lung cancer or one of the pre-invasive histologies associated with the development of lung cancer,\n\nOR\n\n* a first-degree relative with a known EGFR germline mutation (EGFR exon 20 T790M, exon 21 V843I, exon 21 R831C and exon 20 R776G).\n\nDESIGN:\n\n* All patients will have their tumors undergo molecular profiling. Based on these results and on other eligibility criteria, the patients will be offered enrollment into different targeted therapy arms.\n* At the NCI site only, individuals eligible for EGFR germline mutation will undergo testing for germline mutations affecting the EGFR gene; if a mutation is detected, their first-degree relatives would be invited to undergo testing for the index germline mutation found in the proband and appropriate follow-up on trial.\n* Effective with Amendment I, the participating site, Oregon Health and Science University (OHSU), will discontinue new enrollments and data entry for existing patients on the Not Other Specified (NOS) arm on this protocol in favor of the OHSU protocol L8639, Personalized Cancer Medicine Registry. The data from these patients will be included with the data from 11-C-0096 (8639) National Cancer Institute (NCI) patients at the time of publication. Any OHSU patients who are eligible for a treatment arm will continue to be enrolled and followed per protocol."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 647,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "* ELIGIBILITY CRITERIA FOR INITIAL ENROLLMENT:\n* Patients with histologically confirmed advanced Non-Small Cell Lung Cancer, (NSCLC), Small Cell Lung Cancer (SCLC) and thymic malignancies for whom surgical resection or multimodality therapy with curative intent is not feasible. For patients with Stage III NSCLC, who can be encompassed by a radiation port, definitive radiation therapy (XRT) should have been performed first when possible.\n* Individuals who meet the eligibility criteria for epidermal growth factor receptor (EGFR) germline mutation testing but who do not have advanced cancer as defined in 3.1.1 may enroll for EGFR germline mutation testing only and will not be eligible for the treatment or NOS arms.\n* Patients with advanced cancer must meet one of the following criteria (does not apply to first degree relatives or individuals with pre-invasive histology enrolling only for EGFR germline mutation testing):\n\n  * Patients must have biopsiable disease and be willing to undergo biopsy for molecular profiling\n\nOR\n\n-Patients must have enough and adequate archival material from a previous biopsy to perform molecular profiling analyses. The adequacy of the material provided will be determined by the principal investigator in conjunction with the laboratories performing the molecular profiling analyses\n\nOR\n\n* Patients must have previously undergone a successful molecular profiling of their tumor with mutation analysis of the genes described in section 5.2, as part of this protocol (crossover patients) or other molecular profiling protocols such as the Lung Cancer Mutation Consortium protocol among others.\n* Age greater than or equal to18 years.\n\nEXCLUSION CRITERIA:\n\n1. Patients who have had major surgery, chemotherapy or radiotherapy within 2 weeks prior to entering the study or those who have not recovered from adverse events due to agents administered more than 2 weeks earlier.\n2. Patients may not be receiving any other investigational agents or other medications for the treatment of their malignancy.\n3. Patients with symptomatic brain metastases should be excluded from this clinical trial because of their poor prognosis and because they often develop progressive neurologic dysfunction that would confound the evaluation of neurologic and other adverse events. However, patients who have had treatment for their brain metastases and whose brain metastatic disease status has remained stable for at least 1 week after the end of brain radiation may be enrolled to undergo molecular profiling at the discretion of the principal investigator. In addition, brain metastatic disease should be stable for at least 4 weeks, before the patients can be enrolled in any of the experimental treatment arms.\n4. Patients with any condition (e.g., gastrointestinal tract disease resulting in an inability to take oral medication or a requirement for intravenous (IV) alimentation, prior surgical procedures affecting absorption, or active peptic ulcer disease) that impairs their ability to swallow and retain tablets are excluded.\n5. Any uncontrolled medical illness that precludes the patient from undergoing a biopsy for molecular profiling and/or receiving treatment under one of the experimental arms of the study should be excluded. These conditions include but are not limited to:\n\n   * Ongoing or uncontrolled, symptomatic congestive heart failure (Class III or IV as defined by the New York Heart Association (NYHA) functional classification system (see Appendix D).\n   * Uncontrolled hypertension\n   * Unstable angina pectoris\n   * Cardiac arrhythmia\n   * Uncontrolled diabetes\n   * Uncontrolled psychiatric illness/social situations that would limit compliance with study requirements.\n6. Patients with corrected QT interval (QTc) prolongation (defined as a QTc interval equal to or greater than 500 msec) or other significant electrocardiogram (ECG) abnormalities are excluded.\n7. Caution should be used if patients are required to use a concomitant medication that can prolong the Q wave T wave (QT) interval and efforts should be made to switch to a different medication before the patient begins treatment under an experimental arm. See Appendix E for a table of medications with the potential to prolong the QTc interval. A comprehensive list of agents with the potential to cause QTc prolongation can be found at: http://www.azcert.org/medical-pros/drug-lists/bycategory.cfm\n8. The eligibility of patients taking medications that are potent inducers or inhibitors of that enzyme will be determined following a review of their case by the Principal Investigator. (A list of potent Cytochrome P450 3A4 (CYP3A4) inducers or inhibitors can be found in Appendix F). Every effort should be made to switch patients taking such agents or substances to other medications before they begin treatment with one of the experimental drug included in this protocol, particularly patients with gliomas or brain metastases who are taking enzyme-inducing anticonvulsant agents. A comprehensive list of medications and substances known or with the potential to alter the pharmacokinetics of sunitinib through CYP3A4 is provided in Appendix F.\n9. Patients with tumor amenable to potentially curative therapy as assessed by the investigator.\n10. Pregnant women are excluded from this study because many of the Food and Drug Administration (FDA) approved agents and investigational agents in this trial have the potential for teratogenic or abortifacient effects. Because there is an unknown but potential risk for adverse events in nursing infants secondary to treatment of the mother with these agents, breastfeeding should be discontinued if the mother is treated in this protocol. These potential risks may also apply to other agents used in this study.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Molecular Profiling and Targeted Therapy for Advanced Non-Small Cell Lung Cancer, Small Cell Lung Cancer, and Thymic Malignancies",
+      "nctId": "NCT01306045",
+      "officialTitle": "Pilot Trial of Molecular Profiling and Targeted Therapy for Advanced Non-Small Cell Lung Cancer, Small Cell Lung Cancer, and Thymic Malignancies",
+      "orgStudyIdInfo": {
+        "id": "110096"
+      },
+      "organization": {
+        "class": "NIH",
+        "fullName": "National Institutes of Health Clinical Center (CC)"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "11-C-0096"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "accessCriteria": "Clinical data will be made available via subscription to Biomedical Translational Research Information System (BTRIS) and with the permission of the study PI. Genomic data are made available via the database of Genotypes and Phenotypes (dbGaP) through requests to the data custodians.",
+      "description": "All Individual participant data (IPD) recorded in the medical record will be shared with intramural investigators upon request. In addition, all large-scale genomic sequencing data will be shared with subscribers to the database of Genotypes and Phenotypes (dbGaP).",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP",
+        "ICF"
+      ],
+      "ipdSharing": "YES",
+      "timeFrame": "Clinical data available during the study and indefinitely. Genomic data are available once genomic data are uploaded per protocol Genomic Data Sharing (GDS) plan for as long as database is active."
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "description": "The frequency of EGFR germline mutations will be determined by enrolling participants from families with high susceptibility to lung cancer and their first-degree relatives (at the National Cancer Institute (NCI) site only). Individuals were tested for Epidermal Growth Factor Receptor (EGFR) Germline Mutations if they consented to participation in the study and had a personal history of invasive NSCLC or one of the pre-invasive histologies associated with the development of non-small cell lung cancer (NSCLC) and more than two affected family members with invasive NSCLC or one of the pre-invasive histologies associated with the development of NSCLC; OR a first-degree relative with a known EGFR germline mutation (EGFR threonine (T) with methionine (M) at position 790 of exon 20 (T790M), exon 21 V843I, exon 21 R831C and exon 20 R776G).",
+          "measure": "Frequency of Epidermal Growth Factor Receptor (EGFR) Germline Mutations in Families With High Susceptibility to Lung Cancer",
+          "timeFrame": "5 years"
+        },
+        {
+          "description": "Here is the number of participants with serious and/or non-serious adverse events assessed by the Common Terminology Criteria for Adverse Events (CTCAE v4.0). A non-serious adverse event is any untoward medical occurrence. A serious adverse event is an adverse event or suspected adverse reaction that results in death, a life-threatening adverse drug experience, hospitalization, disruption of the ability to conduct normal life functions, congenital anomaly/birth defect or important medical events that jeopardize the patient or subject and may require medical or surgical intervention to prevent one of the previous outcomes mentioned.",
+          "measure": "Here is the Number of Participants With Serious and/or Non-serious Adverse Events Assessed by the Common Terminology Criteria for Adverse Events (CTCAE v4.0)",
+          "timeFrame": "Date treatment consent signed to date off study, approximately 122 months and 25 days, 88 months and 16 days, and 126 months and 2 days for each group respectively."
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "To determine the feasibility of the use of tumor molecular profiling and targeted therapies in the treatment of Non-Small Cell Lung Cancer (NSCLC), Small Cell Lung Cancer (SCLC), and Thymic Malignancies, the trial will be evaluated by determining the percentage of enrolled participants with a genomic abnormality. Identifying molecular profiles may help identify new targeted treatments for cancer.",
+          "measure": "Percentage of Enrolled Participants Testing Positive for Genomic Abnormality",
+          "timeFrame": "1 year and 11 months"
+        },
+        {
+          "description": "Efficacy will be determined by assessing if participants who have treatment assigned on the basis of their molecular profiling results will exhibit reasonable response to the drug selected for their particular profile. Response was assessed by the Response Evaluation Criteria in Solid Tumors (RECIST) guideline (version 1.1). Partial Response (PR) is at least a 30% decrease in the sum of the diameters of target lesions, taking as reference the baseline sum of diameters. Stable Disease (SD) is neither sufficient shrinkage to qualify for PR nor sufficient increase to qualify for PD, taking as reference the smallest sum of diameters while on study Progressive Disease (PD) is At least a 20% increase in the sum of the diameters of target lesions, taking as reference the smallest sum on study (this includes the baseline sum if that is the smallest on study). The appearance of one or more new lesions is also considered progressions.",
+          "measure": "Number of Evaluable Participants With a Response Based on Molecular Profile Directed Treatments in Non-Small Cell Lung Cancer, (NSCLC), Small Cell Lung Cancer (SCLC), and Thymic Malignancies",
+          "timeFrame": "1 year and 13 months"
+        },
+        {
+          "description": "Response was assessed by the Response Evaluation Criteria in Solid Tumors (RECIST) guideline (version 1.1).Partial Response (PD) is at least a 30% decrease in the sum of the diameters of target lesions, taking as reference the baseline sum of diameters. Stable Disease (SD) is neither sufficient shrinkage to qualify for PR nor sufficient increase to qualify for PD, taking as reference the smallest sum of diameters while on study Progressive Disease (PD) is At least a 20% increase in the sum of the diameters of target lesions, taking as reference the smallest sum on study (this includes the baseline sum if that is the smallest on study). The appearance of one or more new lesions is also considered progressions.",
+          "measure": "Percentage of Evaluable Participants Overall Response Rate (ORR) Based on the Drug Selected for Their Particular Profile",
+          "timeFrame": "1 year and 13 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Adjei AA, Cohen RB, Franklin W, Morris C, Wilson D, Molina JR, Hanson LJ, Gore L, Chow L, Leong S, Maloney L, Gordon G, Simmons H, Marlow A, Litwiler K, Brown S, Poch G, Kane K, Haney J, Eckhardt SG. Phase I pharmacokinetic and pharmacodynamic study of the oral, small-molecule mitogen-activated protein kinase kinase 1/2 inhibitor AZD6244 (ARRY-142886) in patients with advanced cancers. J Clin Oncol. 2008 May 1;26(13):2139-46. doi: 10.1200/JCO.2007.14.4956. Epub 2008 Apr 7.",
+          "pmid": "18390968",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Allen LF, Sebolt-Leopold J, Meyer MB. CI-1040 (PD184352), a targeted signal transduction inhibitor of MEK (MAPKK). Semin Oncol. 2003 Oct;30(5 Suppl 16):105-16. doi: 10.1053/j.seminoncol.2003.08.012.",
+          "pmid": "14613031",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Altomare DA, Testa JR. Perturbations of the AKT signaling pathway in human cancer. Oncogene. 2005 Nov 14;24(50):7455-64. doi: 10.1038/sj.onc.1209085.",
+          "pmid": "16288292",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Thomas A, Chen Y, Steinberg SM, Luo J, Pack S, Raffeld M, Abdullaev Z, Alewine C, Rajan A, Giaccone G, Pastan I, Miettinen M, Hassan R. High mesothelin expression in advanced lung adenocarcinoma is associated with KRAS mutations and a poor prognosis. Oncotarget. 2015 May 10;6(13):11694-703. doi: 10.18632/oncotarget.3429.",
+          "pmid": "26028668",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Lopez-Chavez A, Thomas A, Rajan A, Raffeld M, Morrow B, Kelly R, Carter CA, Guha U, Killian K, Lau CC, Abdullaev Z, Xi L, Pack S, Meltzer PS, Corless CL, Sandler A, Beadling C, Warrick A, Liewehr DJ, Steinberg SM, Berman A, Doyle A, Szabo E, Wang Y, Giaccone G. Molecular profiling and targeted therapy for advanced thoracic malignancies: a biomarker-derived, multiarm, multihistology phase II basket trial. J Clin Oncol. 2015 Mar 20;33(9):1000-7. doi: 10.1200/JCO.2014.58.2007. Epub 2015 Feb 9.",
+          "pmid": "25667274",
+          "type": "DERIVED"
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "NIH Clinical Center Detailed Web Page",
+          "url": "https://clinicalstudies.info.nih.gov/cgi/detail.cgi?B_2011-C-0096.html"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "NIH",
+        "name": "National Cancer Institute (NCI)"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "National Cancer Institute (NCI)",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2024-07-17",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-10-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-09-06",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2014-02-12",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2023-04-11",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2022-11-30",
+      "resultsFirstSubmitQcDate": "2023-03-17",
+      "startDateStruct": {
+        "date": "2011-02-08",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-09",
+      "studyFirstPostDateStruct": {
+        "date": "2011-03-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2011-02-26",
+      "studyFirstSubmitQcDate": "2011-02-26"
+    }
+  }
+}

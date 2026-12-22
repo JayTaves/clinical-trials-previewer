@@ -1,0 +1,500 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C579720",
+          "term": "venetoclax"
+        },
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "removedCountries": [
+        "Belgium"
+      ],
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Cohort A1: Participants with ES-SCLC who completed 4-6 cycles of carboplatin and etoposide first-line induction chemotherapy, with or without atezolizumab, were administered continuous maintenance therapy with Venetoclax (400mg) once daily (QD) from Day 1 to 21 and Atezolizumab (1200mg) every 3 weeks (Q3W) on Day 1.",
+          "interventionNames": [
+            "Drug: Venetoclax",
+            "Drug: Atezolizumab"
+          ],
+          "label": "Dose Escalation (Arm A1) (Maintenance only)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Cohort A2: Participants with ES-SCLC who completed 4-6 cycles of carboplatin and etoposide first-line induction chemotherapy, with or without atezolizumab, were to be administered continuous maintenance therapy with Venetoclax (800mg) once daily (QD) from Day 1 to 21 and Atezolizumab (1200mg) every 3 weeks (Q3W) on Day 1.",
+          "interventionNames": [
+            "Drug: Venetoclax",
+            "Drug: Atezolizumab"
+          ],
+          "label": "Dose Escalation (Arm A2) (Maintenance only)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Cohort A3: Participants with ES-SCLC who completed 4-6 cycles of carboplatin and etoposide first-line induction chemotherapy, with or without atezolizumab, were to be administered continuous maintenance therapy with Venetoclax (200mg) once daily (QD) from Day 1 to 21 and Atezolizumab (1200mg) every 3 weeks (Q3W) on Day 1. This cohort maybe explored if Dose-Limiting Toxicities (DLTs) are experienced and adverse events are thought to be potentially mitigated with a lower dose of venetoclax.",
+          "interventionNames": [
+            "Drug: Venetoclax",
+            "Drug: Atezolizumab"
+          ],
+          "label": "Dose Escalation (Arm A3) (Maintenance only)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Cohort B1: Participants with ES-SCLC were to be administered non-continuous induction therapy with Venetoclax (200mg) once daily (QD) from Day 1 to 7, Atezolizumab (1200mg) every 3 weeks (Q3W) on Day 1, Carboplatin (5mg/mL/min) on Day 1 and Etoposide (100mg/m\\^2) on Days 1-3. Participants who tolerated study treatment without excessive toxicity, and had not undergone disease progression were to be then proceeded to maintenance treatment with venetoclax plus atezolizumab. The venetoclax dose for the maintenance setting in Arm B will be the dose that has been cleared in the maintenance only arm (Arm A) of the study (maintenance RP2D, RP2D-M).",
+          "interventionNames": [
+            "Drug: Venetoclax",
+            "Drug: Atezolizumab",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Dose Escalation (Arm B1) (Induction + Maintenance)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Cohort B2: Participants with ES-SCLC were to be administered non-continuous induction therapy with Venetoclax (400mg) once daily (QD) from Day 1 to 7, Atezolizumab (1200mg) every 3 weeks (Q3W) on Day 1, Carboplatin (5mg/mL/min) on Day 1 and Etoposide (100mg/m\\^2) on Days 1-3. Participants who tolerated study treatment without excessive toxicity, and had not undergone disease progression were to be then proceeded to maintenance treatment with venetoclax plus atezolizumab. The venetoclax dose for the maintenance setting in Arm B will be the dose that has been cleared in the maintenance only arm (Arm A) of the study (maintenance RP2D, RP2D-M).",
+          "interventionNames": [
+            "Drug: Venetoclax",
+            "Drug: Atezolizumab",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Dose Escalation (Arm B2) (Induction + Maintenance)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Cohort B3: Participants with ES-SCLC were to be administered non-continuous induction therapy with Venetoclax (800mg) once daily (QD) from Day 1 to 7, Atezolizumab (1200mg) every 3 weeks (Q3W) on Day 1, Carboplatin (5mg/mL/min) on Day 1 and Etoposide (100mg/m\\^2) on Days 1-3. Participants who tolerated study treatment without excessive toxicity, and had not undergone disease progression were to be then proceeded to maintenance treatment with venetoclax plus atezolizumab. The venetoclax dose for the maintenance setting in Arm B will be the dose that has been cleared in the maintenance only arm (Arm A) of the study (maintenance RP2D, RP2D-M).",
+          "interventionNames": [
+            "Drug: Venetoclax",
+            "Drug: Atezolizumab",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Dose Escalation (Arm B3) (Induction + Maintenance)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Cohort B4: Participants with ES-SCLC were to be administered non-continuous induction therapy with Venetoclax (800mg) once daily (QD) from Day 1 to 14, Atezolizumab (1200mg) every 3 weeks (Q3W) on Day 1, Carboplatin (5mg/mL/min) on Day 1 and Etoposide (100mg/m\\^2) on Days 1-3. Participants who tolerated study treatment without excessive toxicity, and had not undergone disease progression were to be then proceeded to maintenance treatment with venetoclax plus atezolizumab. The venetoclax dose for the maintenance setting in Arm B will be the dose that has been cleared in the maintenance only arm (Arm A) of the study (maintenance RP2D, RP2D-M).",
+          "interventionNames": [
+            "Drug: Venetoclax",
+            "Drug: Atezolizumab",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Dose Escalation (Arm B4) (Induction + Maintenance)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "If the Recommended Phase II Dose (RP2D) for Venetoclax during induction is established, then the dose-expansion cohort would continue to test venetoclax in both induction and maintenance. Participants would be administered non-continuous induction therapy with Venetoclax (RP2D-I/induction RP2D), Atezolizumab (1200mg) every 3 weeks (Q3W) on Day 1, Carboplatin (5mg/mL/min) on Day 1 and Etoposide (100mg/m\\^2) on Days 1-3 followed by continuous maintenance therapy with Venetoclax (RP2D-M) and Atezolizumab (1200mg) every 3 weeks (Q3W) on Day 1. If significant toxicity and DLTs in induction precluded identification of an RP2D for venetoclax in induction treatment, then the safety and efficacy of venetoclax would only be investigated in dose-expansion in the maintenance setting. Participants would be administered continuous maintenance therapy with Venetoclax (RP2D-M) and Atezolizumab (1200mg) every 3 weeks (Q3W) on Day 1.",
+          "interventionNames": [
+            "Drug: Venetoclax",
+            "Drug: Atezolizumab",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Dose Expansion",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Dose Escalation (Arm A1) (Maintenance only)",
+            "Dose Escalation (Arm A2) (Maintenance only)",
+            "Dose Escalation (Arm A3) (Maintenance only)",
+            "Dose Escalation (Arm B1) (Induction + Maintenance)",
+            "Dose Escalation (Arm B2) (Induction + Maintenance)",
+            "Dose Escalation (Arm B3) (Induction + Maintenance)",
+            "Dose Escalation (Arm B4) (Induction + Maintenance)",
+            "Dose Expansion"
+          ],
+          "description": "Venetoclax will be administered orally at escalating doses from 200mg to 800mg as 100mg tablets as per the dosing schedules described above.",
+          "name": "Venetoclax",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Dose Escalation (Arm A1) (Maintenance only)",
+            "Dose Escalation (Arm A2) (Maintenance only)",
+            "Dose Escalation (Arm A3) (Maintenance only)",
+            "Dose Escalation (Arm B1) (Induction + Maintenance)",
+            "Dose Escalation (Arm B2) (Induction + Maintenance)",
+            "Dose Escalation (Arm B3) (Induction + Maintenance)",
+            "Dose Escalation (Arm B4) (Induction + Maintenance)",
+            "Dose Expansion"
+          ],
+          "description": "Atezolizumab will be administered via intravenous (IV) infusion at a fixed dose of 1200mg as per the dosing schedules described above.",
+          "name": "Atezolizumab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Dose Escalation (Arm B1) (Induction + Maintenance)",
+            "Dose Escalation (Arm B2) (Induction + Maintenance)",
+            "Dose Escalation (Arm B3) (Induction + Maintenance)",
+            "Dose Escalation (Arm B4) (Induction + Maintenance)",
+            "Dose Expansion"
+          ],
+          "description": "Carboplatin will be administered via IV infusion at a dose of 5mg/mL/min as per the dosing schedules described above.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Dose Escalation (Arm B1) (Induction + Maintenance)",
+            "Dose Escalation (Arm B2) (Induction + Maintenance)",
+            "Dose Escalation (Arm B3) (Induction + Maintenance)",
+            "Dose Escalation (Arm B4) (Induction + Maintenance)",
+            "Dose Expansion"
+          ],
+          "description": "Etoposide will be administered via IV infusion at a dose of 100mg/m\\^2 as per the dosing schedules described above.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Atlanta",
+          "country": "United States",
+          "facility": "Emory University",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          },
+          "state": "Georgia",
+          "zip": "30322"
+        },
+        {
+          "city": "København Ø",
+          "country": "Denmark",
+          "facility": "Rigshospitalet; Onkologisk Klinik",
+          "geoPoint": {
+            "lat": 55.70968,
+            "lon": 12.57862
+          },
+          "zip": "2100"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Severance Hospital, Yonsei University Health System",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "03722"
+        },
+        {
+          "city": "L'Hospitalet de Llobregat",
+          "country": "Spain",
+          "facility": "ICO I Hospitalet Hospital Duran i Reynals Instituto Catalan de Oncologia de Hospitalet ICO",
+          "geoPoint": {
+            "lat": 41.35967,
+            "lon": 2.10028
+          },
+          "state": "Barcelona",
+          "zip": "08908"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "START Madrid. Centro Integral Oncologico Clara Campal; CIOCC",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28050"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "A study consisting of a dose-escalation phase and a dose-expansion phase to evaluate the safety, tolerability, pharmacokinetics, and efficacy of venetoclax in combination with atezolizumab, carboplatin, and etoposide."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 2,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nDose Escalation, Maintenance Arm A:\n\n* Participants with ES-SCLC who have completed 4-6 cycles of carboplatin and etoposide induction chemotherapy, with or without atezolizumab, as their first-line therapy for extensive-stage disease and have responded (CR or PR) or have Stable Disease (SD) are eligible for the maintenance arm of the study.\n* All side effects attributed to prior anti-cancer therapy must have resolved to Grade 1 or baseline.\n* A maximum of 8 weeks (56 days) is allowed between last chemotherapy dose (Cycle 4, Day 3) given in induction and the start of maintenance therapy.\n\nDose Escalation, Induction Arm B:\n\n* Participants with no prior systemic treatment for ES-SCLC are eligible for this study.\n* ANC \\>= 1,500 cells/µL without granulocyte colony-stimulating factor support.\n\nDose Expansion, Maintenance-Only:\n\n* Participants with ES-SCLC who have completed 4 cycles of carboplatin and etoposide induction chemotherapy and at least 3 cycles of atezolizumab as their first-line therapy for extensive-stage disease and have responded (CR or PR) or have SD are eligible for the maintenance arm of the study.\n\nDose Escalation (Arms A and B) and Dose Expansion:\n\n* Ability to comply with the study protocol, in the investigator's judgement.\n* ECOG performance status of 0 or 1.\n* Participants must be able to swallow pills.\n* Histologically or cytologically confirmed diagnosis of ES-SCLC per the Veterans Administration Lung Study Group (VALG) staging system.\n* Participants who received prior chemoradiotherapy for limited-stage SCLC must have been treated with curative intent and experienced a treatment-free interval of at least 6 months since last chemotherapy, radiotherapy or chemoradiotherapy cycle prior to diagnosis of ES-SCLC.\n* Participants with a history of treated CNS metastases that are currently asymptomatic.\n* Measurable disease, as defined by RECIST v1.1. Baseline measurements and evaluation of all sites of disease must be obtained =\\<4 weeks prior to enrollment.\n* Eligible to receive a carboplatin-based chemotherapy regimen.\n* Adequate hematologic and end-organ function.\n* Participants must submit a pre-treatment tumor tissue sample.\n* Participants must submit a blood sample for exploratory biomarker research before treatment, on-study, and following progression of disease.\n* For women of childbearing potential: agreement to remain abstinent (refrain from heterosexual intercourse), use non-hormonal contraceptive methods and refrain from donating eggs.\n* Women who are not postmenopausal (\\>=12 months of non-therapy-induced amenorrhea) or surgically sterile must have a negative serum pregnancy test result within 14 days prior to initiation of study drug.\n* For men: agreement to remain abstinent (refrain from heterosexual intercourse) or use a condom and agreement to refrain from donating sperm.\n\nExclusion Criteria:\n\n* Use of non-protocol-specified anti-cancer therapies or other combination partners with carboplatin/etoposide during induction.\n* Symptomatic or actively progressing CNS metastases.\n* Pregnant or breastfeeding, or intending to become pregnant during the study.\n* Spinal cord compression not definitively treated with surgery and/or radiation or previously diagnosed and treated spinal cord compression without evidence that disease has been clinically stable for \\>= 1 week prior to enrollment.\n* Leptomeningeal disease.\n* Uncontrolled pleural effusion, pericardial effusion or ascites requiring recurrent drainage procedures (once a month or more frequently).\n* Uncontrolled or symptomatic hypercalcemia.\n* History of malignancy other than SCLC within 5 years prior to enrollment.\n* History of autoimmune disease.\n* History of idiopathic pulmonary fibrosis, organizing pneumonia (e.g., bronchiolitis obliterans), drug-induced pneumonitis, idiopathic pneumonitis, or evidence of active pneumonitis on screening chest CT scan.\n* Positive HIV infection.\n* Active Hepatitis B and C infection (HBV/HCV).\n* Active Tuberculosis infection.\n* Known infection with human T-cell leukemia virus 1.\n* Known active bacterial, viral, fungal, mycobacterial, parasitic, or other infection (excluding fungal infections of nail beds) at study enrollment, or any major episode of infection requiring treatment with IV antibiotics or hospitalization.\n* Significant cardiovascular disease.\n* Major surgical procedure within 28 days prior to enrollment or anticipation of need for major surgical procedure during the course of the study.\n* Prior allogenic bone marrow transplantation or solid organ transplant.\n* Any other diseases, metabolic dysfunction, physical examination finding, or clinical laboratory finding giving reasonable suspicion of a disease or condition that contraindicates the use of an investigational drug or that may affect the interpretation of the results or render the participant at high risk for treatment complications.\n* Illnesses or conditions that interfere with their capacity to understand, follow, and/or comply with study procedures.\n* Treatment with investigational therapy with therapeutic intent within 28 days prior to enrollment.\n* Administration of a live, attenuated vaccine within 4 weeks before enrollment or anticipation that such a live attenuated vaccine will be required during the study.\n* Prior treatment with CD137 agonists or immune checkpoint blockade therapies, anti-PD-1, and anti-PD-L1 therapeutic antibodies.\n* Treatment with systemic immunosuppressive medications within 1 week prior to enrollment.\n* History of severe allergic, anaphylactic, or other hypersensitivity reactions to chimeric or humanized antibodies or fusion proteins.\n* Known hypersensitivity to biopharmaceuticals produced in Chinese hamster ovary cells or any component of the atezolizumab formulation.\n* History of allergic reactions to carboplatin or etoposide or to any of its excipients (etoposide).\n* Known hypersensitivity to venetoclax or to any of its excipients.\n* Administration of Steroid therapy for anti-neoplastic intent, strong or moderate CYP3A inhibitors or strong or moderate CYP3A inducers within 7 days prior to the first dose of study drug.\n* Consumption of grapefruit, grapefruit products, Seville oranges (including marmalade-containing Seville oranges), or starfruit (carambola) within 3 days prior to the first dose of study drug.\n* Malabsorption syndrome or other condition that would interfere with enteral absorption.\n* Illicit drug or alcohol abuse within 12 months prior to screening, in the investigator's judgement.\n* Inability or unwillingness to swallow a large number of tablets.\n* History of inflammatory bowel disease (e.g., Crohn's disease or ulcerative colitis) or active bowel inflammation (e.g., diverticulitis).",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study Evaluating The Safety, Tolerability, Pharmacokinetics, And Efficacy Of Venetoclax In Combination With Atezolizumab, Carboplatin, And Etoposide In Participants With Untreated Extensive-Stage Small Cell Lung Cancer (ES-SCLC).",
+      "nctId": "NCT04422210",
+      "officialTitle": "A Phase Ib Dose-Escalation and Dose-Expansion Study Evaluating The Safety, Tolerability, Pharmacokinetics, And Efficacy Of Venetoclax In Combination With Atezolizumab, Carboplatin, And Etoposide In Patients With Untreated Extensive-Stage Small Cell Lung Cancer.",
+      "orgStudyIdInfo": {
+        "id": "GO41864"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Hoffmann-La Roche"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2019-004487-22",
+          "type": "EUDRACT_NUMBER"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "description": "Qualified researchers may request access to individual patient level data through the clinical study data request platform (www.vivli.org). Further details on Roche's criteria for eligible studies are available here (https://vivli.org/ourmember/roche/). For further details on Roche's Global Policy on the Sharing of Clinical Information and how to request access to related clinical study documents, see here (https://www.roche.com/research\\_and\\_development/who\\_we\\_are\\_how\\_we\\_work/clinical\\_trials/our\\_commitment\\_to\\_data\\_sharing.htm).",
+      "ipdSharing": "YES"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "The study was terminated by the Sponsor. Only 2 participants were enrolled in this study. Based on the low enrolment number, no data is reported here in order to protect and maintain participant privacy/confidentiality.",
+          "measure": "Number of Participants With Adverse Events (AEs)",
+          "timeFrame": "Baseline up until 30 days after the last dose of study drug or until initiation of new systemic anti-cancer therapy, whichever occurs first (up to a maximum of 6.5 weeks)."
+        },
+        {
+          "description": "The study was terminated by the Sponsor. Only 2 participants were enrolled in this study. Based on the low enrolment number, no data is reported here in order to protect and maintain participant privacy/confidentiality.",
+          "measure": "Overall Response Rate (ORR)",
+          "timeFrame": "Up to 24 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The study was terminated by the Sponsor. Only 2 participants were enrolled in this study. Based on the low enrolment number, no data is reported here in order to protect and maintain participant privacy/confidentiality.",
+          "measure": "Duration of Response (DOR)",
+          "timeFrame": "Up to 24 months"
+        },
+        {
+          "description": "The study was terminated by the Sponsor. Only 2 participants were enrolled in this study. Based on the low enrolment number, no data is reported here in order to protect and maintain participant privacy/confidentiality.",
+          "measure": "Progression Free Survival (PFS)",
+          "timeFrame": "Up to 24 months"
+        },
+        {
+          "description": "The study was terminated by the Sponsor. Only 2 participants were enrolled in this study. Based on the low enrolment number, no data is reported here in order to protect and maintain participant privacy/confidentiality.",
+          "measure": "Overall Survival (OS) After Enrolment",
+          "timeFrame": "Up to 49 months"
+        },
+        {
+          "description": "The study was terminated by the Sponsor. Only 2 participants were enrolled in this study. Based on the low enrolment number, no data is reported here in order to protect and maintain participant privacy/confidentiality.",
+          "measure": "Progression Free Survival (PFS) Rate at 6 Months",
+          "timeFrame": "Up to 18 months"
+        },
+        {
+          "description": "The study was terminated by the Sponsor. Only 2 participants were enrolled in this study. Based on the low enrolment number, no data is reported here in order to protect and maintain participant privacy/confidentiality.",
+          "measure": "Overall Survival (OS) Rate at 1 Year",
+          "timeFrame": "Up to 18 months"
+        },
+        {
+          "description": "The study was terminated by the Sponsor. Only 2 participants were enrolled in this study. Based on the low enrolment number, no data is reported here in order to protect and maintain participant privacy/confidentiality.",
+          "measure": "Plasma Concentrations (ng/mL) of Venetoclax at Specified Timepoints",
+          "timeFrame": "Up to 24 months"
+        },
+        {
+          "description": "The study was terminated by the Sponsor. Only 2 participants were enrolled in this study. Based on the low enrolment number, no data is reported here in order to protect and maintain participant privacy/confidentiality.",
+          "measure": "Serum Concentrations (ng/mL) of Atezolizumab at Specified Timepoints",
+          "timeFrame": "Up to 24 months"
+        },
+        {
+          "description": "The study was terminated by the Sponsor. Only 2 participants were enrolled in this study. Based on the low enrolment number, no data is reported here in order to protect and maintain participant privacy/confidentiality.",
+          "measure": "Plasma Concentrations (ng/mL) of Carboplatin at Specified Timepoints",
+          "timeFrame": "Up to 24 months"
+        },
+        {
+          "description": "The study was terminated by the Sponsor. Only 2 participants were enrolled in this study. Based on the low enrolment number, no data is reported here in order to protect and maintain participant privacy/confidentiality.",
+          "measure": "Plasma Concentrations (ng/mL) of Etoposide at Specified Timepoints",
+          "timeFrame": "Up to 24 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Hoffmann-La Roche"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2020-11-06",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2021-11-08",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-10-08",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2020-11-06",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2021-11-08",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2021-10-08",
+      "resultsFirstSubmitQcDate": "2021-10-08",
+      "startDateStruct": {
+        "date": "2020-09-22",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2021-10",
+      "studyFirstPostDateStruct": {
+        "date": "2020-06-09",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-06-05",
+      "studyFirstSubmitQcDate": "2020-06-05",
+      "whyStopped": "Decision to discontinue the study based on broader development and strategic prioritisation. The Sponsor concludes there is no benefit-risk impact on the GO41864 study."
+    }
+  }
+}

@@ -1,0 +1,333 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        },
+        {
+          "id": "C044965",
+          "term": "trioctyl phosphine oxide"
+        },
+        {
+          "id": "C542292",
+          "term": "IT-101"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients receive topotecan hydrochloride IV over 30 minutes on days 1-5. Courses repeat every 21 days in the absence of disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: topotecan hydrochloride"
+          ],
+          "label": "Arm A (topotecan hydrochloride)",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Patients receive cyclodextrin-based polymer-camptothecin CRLX10 cyclodextr1 IV over 60 minutes on days 1 and 15. Courses repeat every 28 days in the absence of disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: cyclodextrin-based polymer-camptothecin CRLX101"
+          ],
+          "label": "Arm B (CRLX101)",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm A (topotecan hydrochloride)"
+          ],
+          "description": "Given IV",
+          "name": "topotecan hydrochloride",
+          "otherNames": [
+            "hycamptamine",
+            "Hycamtin",
+            "SKF S-104864-A",
+            "TOPO"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm B (CRLX101)"
+          ],
+          "description": "Given IV",
+          "name": "cyclodextrin-based polymer-camptothecin CRLX101",
+          "otherNames": [
+            "CRLX101",
+            "cyclodextrin-based polymer-camptothecin IT-101",
+            "IT-101"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive Stage Small Cell Lung Cancer",
+        "Recurrent Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "University of Chicago Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "zip": "60637-1470"
+        },
+        {
+          "city": "Decatur",
+          "country": "United States",
+          "facility": "Decatur Memorial Hospital",
+          "geoPoint": {
+            "lat": 39.84031,
+            "lon": -88.9548
+          },
+          "state": "Illinois"
+        },
+        {
+          "city": "Evanston",
+          "country": "United States",
+          "facility": "North Shore University Health System",
+          "geoPoint": {
+            "lat": 42.04114,
+            "lon": -87.69006
+          },
+          "state": "Illinois"
+        },
+        {
+          "city": "Ingalls Park",
+          "country": "United States",
+          "facility": "Ingalls Memorial Hospital",
+          "geoPoint": {
+            "lat": 41.52253,
+            "lon": -88.04283
+          },
+          "state": "Illinois"
+        },
+        {
+          "city": "Peoria",
+          "country": "United States",
+          "facility": "Illinois Cancer Care",
+          "geoPoint": {
+            "lat": 40.69365,
+            "lon": -89.58899
+          },
+          "state": "Illinois"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This randomized phase II trial studies how well giving topotecan hydrochloride or cyclodextrin-based polymer-camptothecin CRLX101 works in treating patients with recurrent small cell lung cancer. Drugs used in chemotherapy, such as topotecan hydrochloride, work in different ways to stop the growth of tumor cells, either by killing the cells or by stopping them from dividing. Cyclodextrin-based polymer-camptothecin CRLX101 may stop the growth of tumor cells by blocking some of the enzymes needed for cell growth. It is not yet know whether topotecan hydrochloride is more effective than cyclodextrin-based polymer-camptothecin CRLX101 in treating patients with lung cancer.",
+      "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. To evaluate the effect of second-line treatment with CRLX101 (cyclodextrin-based polymer-camptothecin CRLX101) compared to intravenous (IV) topotecan hydrochloride (topotecan) on progression free survival (PFS) of patients with extensive-stage small cell lung cancer (ES-SCLC) sensitive to first-line platinum-based chemotherapy.\n\nII. To evaluate the effect of second-line treatment with CRLX101 on the three-month PFS rate of patients with ES-SCLC resistant to first-line platinum-based chemotherapy.\n\nSECONDARY OBJECTIVES:\n\nI. To evaluate the response rate of second-line treatment with CRLX101 in patients with ES-SCLC who are sensitive or resistant to first-line platinum-based chemotherapy.\n\nII. To evaluate the effect of second-line treatment with CRLX101 compared to IV topotecan on overall survival (OS) of patients with ES-SCLC sensitive to first-line platinum-based chemotherapy.\n\nIII. To assess the overall survival of second-line treatment with CRLX101 in patients with ES-SCLC resistant to first-line platinum-based chemotherapy.\n\nIV. To assess the toxicity of second-line CRLX101 in patients sensitive or resistant to first-line platinum-based chemotherapy.\n\nOUTLINE: Patients are assigned to 1 of 2 cohorts.\n\nCOHORT A (Sensitive Relapse): Patients are randomized to 1 of 2 treatment arms.\n\nARM A: Patients receive topotecan hydrochloride intravenously (IV) over 30 minutes on days 1-5. Courses repeat every 21 days in the absence of disease progression or unacceptable toxicity.\n\nARM B: Patients receive cyclodextrin-based polymer-camptothecin CRLX101 IV over 60 minutes on days 1 and 15. Courses repeat every 28 days in the absence of disease progression or unacceptable toxicity.\n\nCOHORT B (Resistant Relapse): Patients receive cyclodextrin-based polymer-camptothecin CRLX101 as in Arm B Cohort A. Courses repeat every 28 days in the absence of disease progression or unacceptable toxicity.\n\nAfter completion of study treatment, patients are followed up for 4 weeks and then every 3 months thereafter."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 29,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients must have histologically or cytologically confirmed small cell lung cancer\n\n  * All patients must have extensive stage disease; extensive stage patients are defined as those patients with bilateral or contralateral supraclavicular adenopathy or contralateral hilar adenopathy or malignant pleural effusion or extrathoracic metastatic disease\n* Patients must have measurable disease, defined as at least one lesion that can be accurately measured in at least one dimension (longest diameter to be recorded for non-nodal lesions and short axis for nodal lesions) as \\>= 20 mm with conventional techniques or as \\>= 10 mm with spiral computed tomography (CT) scan, magnetic resonance imaging (MRI), or calipers by clinical exam\n* Patients must have been treated with 1 prior platinum-based (cisplatin or carboplatin) regimen; prior thoracic radiation for limited stage disease is allowed; patients must be at least 4 weeks since prior chemotherapy or radiation\n* Eastern Cooperative Oncology Group (ECOG) performance status =\\< 2 (Karnofsky \\>= 60%)\n* Life expectancy of greater than 3 months\n* Leukocytes \\>= 3,000/mcL\n* Absolute neutrophil count \\>= 1,500/mcL\n* Platelets \\>= 100,000/mcL\n* Total bilirubin within normal institutional limits\n* Aspartate aminotransferase (AST)(serum glutamic oxaloacetic transaminase \\[SGOT\\])/alanine aminotransferase (ALT) (serum glutamate pyruvate transaminase \\[SGPT\\]) =\\< 2.5 x institutional upper limit of normal\n* Creatinine within normal institutional limits OR\n* Creatinine clearance \\>= 60 mL/min/1.73 m\\^2 for patients with creatinine levels above institutional normal\n* Baseline imaging studies performed =\\< 28 days of study registration\n* The effects of CRLX101 on the developing human fetus are unknown; women of child-bearing potential and men must agree to use adequate contraception (hormonal or barrier method of birth control; abstinence) prior to study entry and for the duration of study participation; should a woman become pregnant or suspect she is pregnant while she or her partner is participating in this study, she should inform her treating physician immediately; men treated or enrolled on this protocol must also agree to use adequate contraception prior to the study, for the duration of study participation, and 4 months after completion of CRLX101 administration\n* Ability to understand and the willingness to sign a written informed consent document\n\nExclusion Criteria:\n\n* Patients who have had chemotherapy or radiotherapy within 2 weeks to entering the study or those who have not recovered from adverse events due to agents administered more than 4 weeks earlier\n* Patients who have previously been treated with irinotecan or topotecan\n* Patients who are receiving any other investigational agents\n* Patients with uncontrolled brain metastases; patients with treated brain metastases must have stable neurologic status off of steroids and anticonvulsants for at least 2 weeks and must be without neurologic dysfunction that would confound the evaluation of neurologic and other adverse events\n* History of allergic reactions attributed to compounds of similar chemical or biologic composition to CRLX101 or topotecan\n* Patients with uncontrolled intercurrent illness including, but not limited to ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements\n* Previous or concurrent malignancy; exceptions: treated basal cell or squamous cell skin cancer, in situ cervical cancer, or lobular carcinoma in situ in one breast; or other cancer which the patient has been disease-free \\>= 5 years\n* Pregnant women and women who are capable of reproduction but who will not agree to use adequate contraception prior to study entry and for the duration of study participation; because there is an unknown but potential risk for adverse events in nursing infants secondary to treatment of the mother with CRLX101 or topotecan, breastfeeding should be discontinued if the mother is treated with either agent\n* Human immunodeficiency virus (HIV)-positive patients\n* Patients with history of inflammatory bowel disease requiring therapy or patients with chronic diarrhea syndromes or paralytic ileus",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Topotecan Hydrochloride or Cyclodextrin-Based Polymer-Camptothecin CRLX101 in Treating Patients With Recurrent Small Cell Lung Cancer",
+      "nctId": "NCT01803269",
+      "officialTitle": "A Randomized Phase II Study of IV Topotecan Versus CRLX101 in the Second Line Treatment of Recurrent Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "12-1726"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "University of Chicago"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "CTRP (Clinical Trial Reporting Program)",
+          "id": "NCI-2013-00402",
+          "type": "REGISTRY"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Time from enrollment to disease progression or death from any cause",
+          "measure": "Progression-free Survival",
+          "timeFrame": "12 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Per Response Evaluation Criteria In Solid Tumors Criteria (RECIST v1.1) for target lesions and assessed by CT or MRI: Complete Response (CR), Disappearance of all target lesions; Partial Response (PR), \\>=30% decrease in the sum of the longest diameter of target lesions; Overall Response (OR) = CR + PR.",
+          "measure": "Response Rates According to Response Evaluation Criteria in Solid Tumors (RECIST) Version 1.1 (Cohort A)",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "description": "Change in sum of longest diameters of all target lesions from baseline to end of cycle 2.",
+          "measure": "Continuous Change in Tumor Size.",
+          "timeFrame": "Up to 56 days"
+        },
+        {
+          "description": "Time from enrollment until death from any cause",
+          "measure": "Overall Survival",
+          "timeFrame": "Up to 3 years"
+        },
+        {
+          "description": "Any adverse event regardless of grade or attribution",
+          "measure": "Frequency of Reported Side Effects",
+          "timeFrame": "Up to 3 years after completion of study treatment"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "NIH",
+          "name": "National Cancer Institute (NCI)"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "University of Chicago"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2016-03-30",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2020-06-26",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-06-25",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2016-03",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2020-04-14",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2020-04-01",
+      "resultsFirstSubmitQcDate": "2020-04-01",
+      "startDateStruct": {
+        "date": "2013-01-16",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2020-04",
+      "studyFirstPostDateStruct": {
+        "date": "2013-03-04",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2013-02-27",
+      "studyFirstSubmitQcDate": "2013-02-28",
+      "whyStopped": "Due to lack of activity and slow accrual"
+    }
+  }
+}

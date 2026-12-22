@@ -1,0 +1,268 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D015438",
+          "term": "Health Behavior"
+        },
+        {
+          "id": "D001519",
+          "term": "Behavior"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D016540",
+          "term": "Smoking Cessation"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Prevention and early detection of lung cancer are considered the cornerstones to increase the chances of successful treatment and improved outcomes. There is strong scientific evidence that screening for lung cancer through an annual low-dose CT scan (LDCT) in a high-risk population of (ex-)smokers significantly reduces lung cancer mortality and is cost-effective. This implementation study will investigate the participation rate of eligible high risk (ex-)smokers in the First Line Zone (ELZ) South East Region of Antwerp (ZORA) in a LDCT screening program, combined with smoking cessation.",
+          "interventionNames": [
+            "Radiation: Low-dose CT scan",
+            "Behavioral: Smoking Cessation"
+          ],
+          "label": "High-risk (ex-) smokers",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "High-risk (ex-) smokers"
+          ],
+          "description": "Participants get an annual low-dose CT scan in UZA",
+          "name": "Low-dose CT scan",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "High-risk (ex-) smokers"
+          ],
+          "description": "Smoking cessation campagnes",
+          "name": "Smoking Cessation",
+          "type": "BEHAVIORAL"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer, Nonsmall Cell",
+        "Lung Cancer",
+        "Smoking Cessation",
+        "Lung Cancer, Small Cell"
+      ],
+      "keywords": [
+        "Lung Cancer Screening",
+        "Lung Cancer",
+        "Smoking Cessation"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Edegem",
+          "country": "Belgium",
+          "facility": "UZA",
+          "geoPoint": {
+            "lat": 51.15662,
+            "lon": 4.44504
+          },
+          "state": "Antwerp",
+          "zip": "2650"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The goal of this clinical trial is to implement lung cancer screening in a targeted high-risk population of heavy (ex-)smokers in Flanders (Belgium). This implementation study will investigate the participation rate of eligible high risk (ex-)smokers in the First Line Zone South East Region of Antwerp (ZORA) in a LDCT screening program, combined with smoking cessation.",
+      "detailedDescription": "A four year prospective non-randomized feasibility implementation study for lung cancer screening in a targeted high-risk population of heavy (ex-)smokers by low-dose CT, combined with a smoking cessation intervention. It will be coordinated by a consortium of researchers from UZA and UAntwerpen.\n\nLung cancer (LC) remains the leading cause of cancer mortality, worldwide and in Belgium. Prevention and early detection are considered the cornerstones to increase the chances of successful treatment and improved outcomes. There is strong scientific evidence that screening for lung cancer through an annual low-dose CT scan (LDCT) in a high-risk population of (ex-)smokers significantly reduces lung cancer mortality and is cost-effective. This implementation study will investigate the participation rate of eligible high risk (ex-)smokers in the First Line Zone (ELZ) South East Region of Antwerp (ZORA) in a LDCT screening program, combined with smoking cessation. Besides, other indicators of compliance, quality and turn-around-time will be estimated. It will give insights in the feasibility and potential challenges of implementing a LDCT lung cancer screening program in our region. This implementation project is in line with the European Commission Council recommendation of December 2022 to explore the feasibility and effectiveness of LDCT in a high-risk population. Findings from this study will contribute valuable evidence for policymakers and stakeholders. Furthermore, an implementation pilot is a prerequisite for a future high-quality population-based screening program."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "SCREENING"
+      },
+      "enrollmentInfo": {
+        "count": 700,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nThe target population consists of all adult inhabitants from the following municipalities of the ELZ ZORA: Mortsel (2640), Edegem (2650), Boechout (2530), Kontich (2550), Lint (2547), Hove (2540), and having a (TBA) % risk of developing an incidental lung cancer in the following 6 years (calculated a by risk prediction model)\n\n1. Males and females\n2. 55 -74 years old\n3. Fitness for any kind of curative therapy for lung cancer\n4. Absence of prior (lung) cancer in the 5 preceding years (excluding skin basal cell carcinoma and early stage cervical cancer)\n5. Having a GP or related trusted health care provider\n\nExclusion Criteria:\n\n1. participant may not have any symptoms (cough, pain when breathing in...)\n2. Body weight \\>140 kg in view of the maximum charge of the CT-scan table\n3. The (rare) hereditary Li-Fraumeni syndrome which gives the carriers an excess risk of X-ray induced oncogenesis",
+      "healthyVolunteers": true,
+      "maximumAge": "74 Years",
+      "minimumAge": "55 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "ZORALCS",
+      "briefTitle": "Implementation of Lung Cancer Screening in the First Line Zone of ZORA (Flanders), Using a Low Dose CT-scan",
+      "nctId": "NCT06293833",
+      "officialTitle": "Feasibility Study of Lung Cancer Screening in the Flemish Region, the ZORALCS Study",
+      "orgStudyIdInfo": {
+        "id": "003315"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "University Hospital, Antwerp"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Enrollment rate of eligible responders attending at least one LDCT procedure - Measured by descriptive statistics (discrete data)",
+          "measure": "Participation rate of eligible high-risk (ex-)smokers in ELZ-ZORA",
+          "timeFrame": "2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Number of candidates responding to the invitation - measured by descriptive statistics (discrete data)",
+          "measure": "Responders",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "Number of true and false positive nodules detected irequiring further work-up. Measured by descriptive statistics (discrete data)",
+          "measure": "Number of true and false positive nodules",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "Number of smoking participants having attended a smoking cessation intervention. Measured by descriptive statistics (discrete data)",
+          "measure": "Impact of smoking cessation intervention",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "Number of smoking participants having quit smoking 1 year after enrollment. Measured by descriptive statistics (discrete data)",
+          "measure": "Success of smoking cessation intervention",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "Evaluation of shared decision making tool by a questionnaire",
+          "measure": "Evaluation of shared decision making tool",
+          "timeFrame": "2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "Universiteit Antwerpen"
+        },
+        {
+          "class": "OTHER",
+          "name": "Belgian Cancer Registry"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "University Hospital, Antwerp"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2026-01-01",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "ENROLLING_BY_INVITATION",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-03-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-02-27",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2026-01-01",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2024-09-01",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2023-09",
+      "studyFirstPostDateStruct": {
+        "date": "2024-03-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-02-19",
+      "studyFirstSubmitQcDate": "2024-02-27"
+    }
+  }
+}

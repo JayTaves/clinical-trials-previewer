@@ -1,0 +1,252 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D016543",
+          "term": "Central Nervous System Neoplasms"
+        },
+        {
+          "id": "D009423",
+          "term": "Nervous System Neoplasms"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D001932",
+          "term": "Brain Neoplasms"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "patients received 4-6 circles of chemotherapy of EP or EC，and patients with complete remission or partial remission (more than 1 site) after chemotherapy，patients received thoracic radiotherapy and prophylactic cranial irradiation。",
+          "interventionNames": [
+            "Radiation: prophylactic cranial irradiation"
+          ],
+          "label": "PCI group",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "patients received 4-6 circles of chemotherapy of EP or EC，and patients with complete remission or partial remission (more than 1 site) after chemotherapy，patients received thoracic radiotherapy。",
+          "interventionNames": [
+            "Radiation: prophylactic cranial irradiation"
+          ],
+          "label": "control group",
+          "type": "OTHER"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "PCI group",
+            "control group"
+          ],
+          "description": "25Gy/2.5Gy/10f were given for PCI patients",
+          "name": "prophylactic cranial irradiation",
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer"
+      ],
+      "keywords": [
+        "small cell lung cancer",
+        "Brain Metastases"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "Department of Radiation Oncology, Cancer Hospital, Chinese Academy of Medical Sciences",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "state": "Beijing Municipality",
+          "status": "RECRUITING",
+          "zip": "100021"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "prophylactic cranial irradiation （PCI）was verified to decrease the brain metastases rates and improve the overall survival（OS）for patients with limited stage small cell lung cancer.We hypothesis that patients with extensive-stage small cell lung cancer after chemotherapy and thoracic radiation can also benefit from PCI.",
+      "detailedDescription": "Patients with extensive-stage small cell lung cancer achieving CR or PR after chemotherapy and thoracic radiation therapy were randomly divided into observation group and prophylactic cranial irradiation (PCI) group to evaluate the effect of PCI on survival after radiation therapy for thoracic lesions. To preliminarily analyze the clinical characteristics of patients who would benefit from thoracic radiation therapy plus PCI. To explore the optimal treatment modality after chemotherapy + thoracic radiation therapy in patients with extensive-stage SCLC."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 414,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 18-65 years old,KPS≥70\n* Pathological or cytological diagnosis of stage IV small cell lung cancer (by using AJCC 7th edition staging criteria);\n* 1-3 extra-cranial metastatic organs before chemotherapy; 4-6 cycles of CE or EP ；\n* CR or PR after chemotherapy；\n* no grade ≥II side effects;\n* the estimated overall survival time ≥ 3 months;\n* no serious medical disease or major organ dysfunction.\n\nExclusion Criteria:\n\n* Patients with brain or nervous system metastases;\n* Presence of high grade radiation comorbidities;\n* Patients who are pregnant or lactating",
+      "healthyVolunteers": true,
+      "maximumAge": "65 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "PCI for Patients With ES-SCLC After RCT:a Prospective Randomized Study",
+      "nctId": "NCT04535739",
+      "officialTitle": "A Prospective Randomized Controlled Study for Prophylactic Cranial Irradiation After Chemotherapy and Thoracic Radiation Therapy in Patients With Extensive-stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "17-184/1440"
+      },
+      "organization": {
+        "class": "UNKNOWN",
+        "fullName": "ChineseAMS"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "rate of patients survival in 2 years",
+          "measure": "overall survival",
+          "timeFrame": "2 year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "the rate of patients survival from the treatment to death or progress",
+          "measure": "progression-free survival",
+          "timeFrame": "2 year"
+        },
+        {
+          "description": "Cumulative incidence of brain metastases over 2 year",
+          "measure": "brain metastases rates",
+          "timeFrame": "2 year"
+        },
+        {
+          "description": "HLVT",
+          "measure": "side effect",
+          "timeFrame": "2 year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Chinese Academy of Medical Sciences"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Chinese Academy of Medical Sciences",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2022-06-30",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-09-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-08-28",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2022-01-30",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2019-07-01",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2019-10",
+      "studyFirstPostDateStruct": {
+        "date": "2020-09-02",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-08-28",
+      "studyFirstSubmitQcDate": "2020-08-28"
+    }
+  }
+}

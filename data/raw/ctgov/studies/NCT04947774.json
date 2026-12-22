@@ -1,0 +1,342 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056747",
+          "term": "Immunomodulation"
+        },
+        {
+          "id": "D001691",
+          "term": "Biological Therapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D007167",
+          "term": "Immunotherapy"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "The extensive-stage SCLC patients will receive prophylactic cranial irradiation after standard first-line chemotherapy combined with immunotherapy, until disease progression or death.",
+          "interventionNames": [
+            "Radiation: Prophylactic Cranial Irradiation"
+          ],
+          "label": "prophylactic cranial irradiation group"
+        },
+        {
+          "description": "Patients with extensive-stage SCLC do not receive preventive craniocerebral irradiation after standard first-line chemotherapy combined with immunotherapy until the disease progresses or death.",
+          "label": "Observation group"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "prophylactic cranial irradiation group"
+          ],
+          "description": "The extensive-stage SCLC patients will receive prophylactic cranial irradiation ±immunotherapy after standard first-line chemotherapy combined with immunotherapy, until disease progression or death",
+          "name": "Prophylactic Cranial Irradiation",
+          "otherNames": [
+            "Immunotherapy"
+          ],
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small-cell Lung Cancer"
+      ],
+      "keywords": [
+        "Small-cell Lung Cancer",
+        "Radiation:prophylactic cranial irradiation"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "Cancer Insititute and Hosiptal of Chinese Academy of Medical Sciences",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "state": "Beijing Municipality",
+          "status": "RECRUITING",
+          "zip": "100021"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The prognosis of extensive-stage small cell lung cancer is still very poor, even for those who received chemotherapy and immunotherapy. This experimental study is a real-world research design to evaluate the effectiveness and safety of prophylactic cranial irradiation in patients with extensive-stage small cell lung cancer who with first-line chemotherapy combined with immunotherapy.",
+      "detailedDescription": "This study is a prospective trial. This study included ES-SCLC patients who response after standard first-line treatment, and aimed to explore the safety and effectiveness of prophylactic cranial irradiation in this treatment modality.\n\nThe primary endpoint is progression-free survival in the brain.The secondary endpoints includes OS, PFS. The indicators for evaluating safety are the incidence and severity of adverse events.The exploratory endpoint is the molecular biomarkers for efficacy and toxicity predicting from tumor tissue and peripheral blood TMB.\n\nThe trial was designed by the National Cancer Center/Cancer Hospital of the Chinese Academy of Medical Sciences and Peking Union Medical College. The hypothesis is that preventive brain irradiation is safe and effective in the treatment of extensive SCLC combined with chemotherapy and immunotherapy."
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 100,
+        "type": "ESTIMATED"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Sign written informed consent;\n* With extensive small cell lung cancer;\n* Previously received first-line standard chemotherapy, with treatment response of CR or PR;\n* Can tolerate the radiotherapy process;\n* Be over 18 years old\n* Life expectancy ≥ 12 weeks;\n* With the Eastern Cancer Cooperative Group (ECOG) score 0-1\n* After the systemic treatment was received, there was no brain metastasis on MR before brain preventive irradiation.\n\nExclusion Criteria:\n\n* Exclude subjects with central nervous system (CNS) metastasis at the first diagnosis;\n* Pregnancy or breastfeeding;\n* Any other conclusive medical, psychiatric and/or social reasons determined by the researcher;\n* Subjects who have previously suffered from other malignant tumors (excluding non-melanoma skin cancer and the following carcinoma in situ: bladder, stomach, colon, endometrial, cervical/dysplasia, melanoma or breast cancer) are not allowed to participate in the study. Unless he/she has been in complete remission at least 2 years before enrolling in the study, and does not need to receive other treatments or does not need to receive other treatments during the study;\n* Researchers believe that the treatment methods used in the study can cause harm or cause basic diseases whose toxicity is difficult to judge when judging adverse events.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "It is planned to enroll patients who have completed and response to first-line chemotherapy combined with immunotherapy, Later immunotherapy treatments are open"
+    },
+    "identificationModule": {
+      "briefTitle": "Prophylactic Cranial Irradiation in Extensive-stage Small Cell Lung Cancer",
+      "nctId": "NCT04947774",
+      "officialTitle": "Real-world Study of Prophylactic Cranial Irradiation After Immunotherapy Combined With Chemotherapy for Extensive-stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "NCC2622"
+      },
+      "organization": {
+        "class": "UNKNOWN",
+        "fullName": "ChineseAMS"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "description": "To explore the correlation of PD-L1 expression in tumor tissue , TCR, ctDNA in peripheral blood and efficacy",
+          "measure": "Exploratory end point including biomarkers",
+          "timeFrame": "1 year"
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "The length of time during and after treatment for a disease in which the patient lives with the disease but the intracranial lesions do not worsen",
+          "measure": "Progression-free survival in the brain",
+          "timeFrame": "1 year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The length of time during and after the treatment of a disease that a patient lives with the disease but it does not get worse",
+          "measure": "Progression-free survival (PFS)",
+          "timeFrame": "1 year"
+        },
+        {
+          "description": "The time from treatment to death from any cause",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "1 year"
+        },
+        {
+          "description": "The incidence and severity of adverse events related to treatments",
+          "measure": "Adverse events",
+          "timeFrame": "1 year"
+        },
+        {
+          "description": "Use the Montreal Cognitive Screening Scale (MoCA) to score, the total score is 30 points, ≥26 points are normal",
+          "measure": "The cognitive function of the patient",
+          "timeFrame": "1 year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Torre LA, Bray F, Siegel RL, Ferlay J, Lortet-Tieulent J, Jemal A. Global cancer statistics, 2012. CA Cancer J Clin. 2015 Mar;65(2):87-108. doi: 10.3322/caac.21262. Epub 2015 Feb 4.",
+          "pmid": "25651787",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Chen W, Zheng R, Zhang S, Zeng H, Zuo T, Xia C, Yang Z, He J. Cancer incidence and mortality in China in 2013: an analysis based on urbanization level. Chin J Cancer Res. 2017 Feb;29(1):1-10. doi: 10.21147/j.issn.1000-9604.2017.01.01.",
+          "pmid": "28373748",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Takada M, Fukuoka M, Kawahara M, Sugiura T, Yokoyama A, Yokota S, Nishiwaki Y, Watanabe K, Noda K, Tamura T, Fukuda H, Saijo N. Phase III study of concurrent versus sequential thoracic radiotherapy in combination with cisplatin and etoposide for limited-stage small-cell lung cancer: results of the Japan Clinical Oncology Group Study 9104. J Clin Oncol. 2002 Jul 15;20(14):3054-60. doi: 10.1200/JCO.2002.12.071.",
+          "pmid": "12118018",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Halthore A, Goenka A, Sharma R, Knisely JPS. Prophylactic Cranial Irradiation for Resectable Small-Cell Lung Cancer. Clin Lung Cancer. 2018 Mar;19(2):115-119. doi: 10.1016/j.cllc.2017.08.004. Epub 2017 Aug 26.",
+          "pmid": "28958889",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Edelman MJ. Prophylactic Cranial Irradiation for Small-Cell Lung Cancer: Time for a Reassessment. Am Soc Clin Oncol Educ Book. 2020 May;40:24-28. doi: 10.1200/EDBK_281041.",
+          "pmid": "32421453",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Janne PA, Freidlin B, Saxman S, Johnson DH, Livingston RB, Shepherd FA, Johnson BE. Twenty-five years of clinical research for patients with limited-stage small cell lung carcinoma in North America. Cancer. 2002 Oct 1;95(7):1528-38. doi: 10.1002/cncr.10841.",
+          "pmid": "12237922",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Govindan R, Page N, Morgensztern D, Read W, Tierney R, Vlahiotis A, Spitznagel EL, Piccirillo J. Changing epidemiology of small-cell lung cancer in the United States over the last 30 years: analysis of the surveillance, epidemiologic, and end results database. J Clin Oncol. 2006 Oct 1;24(28):4539-44. doi: 10.1200/JCO.2005.04.4859.",
+          "pmid": "17008692",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Socinski MA, Smit EF, Lorigan P, Konduri K, Reck M, Szczesna A, Blakely J, Serwatowski P, Karaseva NA, Ciuleanu T, Jassem J, Dediu M, Hong S, Visseren-Grul C, Hanauske AR, Obasaju CK, Guba SC, Thatcher N. Phase III study of pemetrexed plus carboplatin compared with etoposide plus carboplatin in chemotherapy-naive patients with extensive-stage small-cell lung cancer. J Clin Oncol. 2009 Oct 1;27(28):4787-92. doi: 10.1200/JCO.2009.23.1548. Epub 2009 Aug 31.",
+          "pmid": "19720897",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Lara PN Jr, Natale R, Crowley J, Lenz HJ, Redman MW, Carleton JE, Jett J, Langer CJ, Kuebler JP, Dakhil SR, Chansky K, Gandara DR. Phase III trial of irinotecan/cisplatin compared with etoposide/cisplatin in extensive-stage small-cell lung cancer: clinical and pharmacogenomic results from SWOG S0124. J Clin Oncol. 2009 May 20;27(15):2530-5. doi: 10.1200/JCO.2008.20.1061. Epub 2009 Apr 6.",
+          "pmid": "19349543",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Rimner A, Wu AJ, Grills IS. What Is the Impact of Hippocampus Avoidance-Prophylactic Cranial Irradiation on Neurocognitive Preservation? J Thorac Oncol. 2021 May;16(5):722-724. doi: 10.1016/j.jtho.2021.02.026. No abstract available.",
+          "pmid": "33896571",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Wen P, Wang TF, Li M, Yu Y, Zhou YL, Wu CL. Meta-analysis of prophylactic cranial irradiation or not in treatment of extensive-stage small-cell lung cancer: The dilemma remains. Cancer Radiother. 2020 Feb;24(1):44-52. doi: 10.1016/j.canrad.2019.10.001. Epub 2020 Feb 7.",
+          "pmid": "32044160",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Spigel DR, Hainsworth JD, Shipley DL, Mekhail TM, Zubkus JD, Waterhouse DM, Daniel DB, Burris HA 3rd, Greco FA. Amrubicin and carboplatin with pegfilgrastim in patients with extensive stage small cell lung cancer: A phase II trial of the Sarah Cannon Oncology Research Consortium. Lung Cancer. 2018 Mar;117:38-43. doi: 10.1016/j.lungcan.2018.01.007. Epub 2018 Jan 12.",
+          "pmid": "29496254",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Pezzi TA, Fang P, Gjyshi O, Feng L, Liu S, Komaki R, Lin SH. Rates of Overall Survival and Intracranial Control in the Magnetic Resonance Imaging Era for Patients With Limited-Stage Small Cell Lung Cancer With and Without Prophylactic Cranial Irradiation. JAMA Netw Open. 2020 Apr 1;3(4):e201929. doi: 10.1001/jamanetworkopen.2020.1929.",
+          "pmid": "32236532",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Nosaki K, Seto T, Shimokawa M, Takahashi T, Yamamoto N. Is prophylactic cranial irradiation (PCI) needed in patients with extensive-stage small cell lung cancer showing complete response to first-line chemotherapy? Radiother Oncol. 2018 Jun;127(3):344-348. doi: 10.1016/j.radonc.2018.04.010. Epub 2018 May 7.",
+          "pmid": "29747871",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Yu J, Ouyang W, Yang Y, Zhang X, Zhou Y, Zhang J, Xie C. Prophylactic cranial irradiation for extensive-stage small cell lung cancer: Analysis based on active brain MRI surveillance. Clin Transl Radiat Oncol. 2020 Sep 15;25:16-21. doi: 10.1016/j.ctro.2020.09.005. eCollection 2020 Nov.",
+          "pmid": "32995574",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Ge W, Xu H, Yan Y, Cao D. The effects of prophylactic cranial irradiation versus control on survival of patients with extensive-stage small-cell lung cancer: a meta-analysis of 14 trials. Radiat Oncol. 2018 Aug 23;13(1):155. doi: 10.1186/s13014-018-1101-3.",
+          "pmid": "30139360",
+          "type": "BACKGROUND"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Chinese Academy of Medical Sciences"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Chinese Academy of Medical Sciences",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2022-10",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-09-22",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-09-16",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2022-01",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2020-11-01",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2021-09",
+      "studyFirstPostDateStruct": {
+        "date": "2021-07-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-06-24",
+      "studyFirstSubmitQcDate": "2021-06-30"
+    }
+  }
+}

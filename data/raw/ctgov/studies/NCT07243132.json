@@ -1,0 +1,764 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C018209",
+          "term": "4-amino-4'-hydroxylaminodiphenylsulfone"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Long-term responders defined as patients alive for three years after diagnosis of metastatic Lung cancer (NSCLC and SCLC) and not receiving cytotoxic chemotherapy at the time of inclusion.",
+          "interventionNames": [
+            "Behavioral: Hospital Anxiety and Depression scale (HAD)",
+            "Behavioral: Quality of Life Questionnaire - Lung Cancer 13 (QLQ-LC13)",
+            "Behavioral: Questionnaire Aix-Marseille-Université (AMU)"
+          ],
+          "label": "Long-Terms Responders in metastatic Lung Cancer"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Long-Terms Responders in metastatic Lung Cancer"
+          ],
+          "description": "The HAD scale is an instrument used to screen for anxiety and depressive disorders. It comprises 14 items rated from 0 to 3. Seven questions relate to anxiety (total A) and seven others to depression (total D), giving two scores (maximum score for each = 21).",
+          "name": "Hospital Anxiety and Depression scale (HAD)",
+          "type": "BEHAVIORAL"
+        },
+        {
+          "armGroupLabels": [
+            "Long-Terms Responders in metastatic Lung Cancer"
+          ],
+          "description": "The EORTC QLQ-LC13: a 13-item lung cancer-specific questionnaire module supplement to the EORTC core quality of life questionnaire (QLQ-C30) for use in lung cancer clinical trials. The QLQ-LC13 includes questions assessing lung cancer-associated symptoms (cough, haemoptysis, dyspnoea and site specific pain), treatment-related side effects (sore mouth, dysphagia, peripheral neuropathy and alopecia) and pain medication.",
+          "name": "Quality of Life Questionnaire - Lung Cancer 13 (QLQ-LC13)",
+          "type": "BEHAVIORAL"
+        },
+        {
+          "armGroupLabels": [
+            "Long-Terms Responders in metastatic Lung Cancer"
+          ],
+          "description": "Data analysis will be firstly descriptive in order to report on the quality of life of respondents. Then, in a second stage, the factors associated with quality of life will be analyzed using linear or logistic regression models depending on the nature of the variable of interest.",
+          "name": "Questionnaire Aix-Marseille-Université (AMU)",
+          "type": "BEHAVIORAL"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Metastatic Lung Cancer",
+        "Metastatic NSCLC",
+        "Metastatic Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "long-terms responders",
+        "Mestastatic Lung Cancer",
+        "Metastatic NSCLC",
+        "Metastatic small cell lung cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Aix-en-Provence",
+          "country": "France",
+          "facility": "CH du Pays d Aix",
+          "geoPoint": {
+            "lat": 43.5283,
+            "lon": 5.44973
+          },
+          "status": "RECRUITING",
+          "zip": "13616"
+        },
+        {
+          "city": "Angers",
+          "country": "France",
+          "facility": "CHU Angers",
+          "geoPoint": {
+            "lat": 47.47156,
+            "lon": -0.55202
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "49033"
+        },
+        {
+          "city": "Avignon",
+          "country": "France",
+          "facility": "Hôpital Henri Duffaut",
+          "geoPoint": {
+            "lat": 43.94834,
+            "lon": 4.80892
+          },
+          "status": "RECRUITING",
+          "zip": "84000"
+        },
+        {
+          "city": "Bastia",
+          "country": "France",
+          "facility": "CH Bastia",
+          "geoPoint": {
+            "lat": 42.70219,
+            "lon": 9.45123
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "20200"
+        },
+        {
+          "city": "Bobigny",
+          "country": "France",
+          "facility": "APHP Hôpital Avicennes",
+          "geoPoint": {
+            "lat": 48.90982,
+            "lon": 2.45012
+          },
+          "status": "RECRUITING",
+          "zip": "93000"
+        },
+        {
+          "city": "Brest",
+          "country": "France",
+          "facility": "CHU Morvan",
+          "geoPoint": {
+            "lat": 48.39029,
+            "lon": -4.48628
+          },
+          "status": "RECRUITING",
+          "zip": "29200"
+        },
+        {
+          "city": "Bron",
+          "country": "France",
+          "facility": "Hôpital Louis Pradel",
+          "geoPoint": {
+            "lat": 45.73865,
+            "lon": 4.91303
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "69500"
+        },
+        {
+          "city": "Caen",
+          "country": "France",
+          "facility": "Pneumologie Centre François Baclesse",
+          "geoPoint": {
+            "lat": 49.18585,
+            "lon": -0.35912
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "14000"
+        },
+        {
+          "city": "Cherbourg",
+          "country": "France",
+          "facility": "Centre Hospitalier du Cotentin",
+          "geoPoint": {
+            "lat": 49.63984,
+            "lon": -1.61636
+          },
+          "status": "RECRUITING",
+          "zip": "50102"
+        },
+        {
+          "city": "Clermont-Ferrand",
+          "country": "France",
+          "facility": "CHU Hôpital Montpied",
+          "geoPoint": {
+            "lat": 45.77969,
+            "lon": 3.08682
+          },
+          "status": "RECRUITING",
+          "zip": "63000"
+        },
+        {
+          "city": "Clermont-Ferrand",
+          "country": "France",
+          "facility": "Oncologie CLCC Jean Perrin",
+          "geoPoint": {
+            "lat": 45.77969,
+            "lon": 3.08682
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "63000"
+        },
+        {
+          "city": "Colmar",
+          "country": "France",
+          "facility": "Pneumologie Hospices Civils de Colmar",
+          "geoPoint": {
+            "lat": 48.08078,
+            "lon": 7.35584
+          },
+          "status": "RECRUITING",
+          "zip": "68024"
+        },
+        {
+          "city": "Créteil",
+          "country": "France",
+          "facility": "Pneumologie Centre Hospitalier Intercommunal de Créteil",
+          "geoPoint": {
+            "lat": 48.79266,
+            "lon": 2.46569
+          },
+          "status": "RECRUITING",
+          "zip": "94010"
+        },
+        {
+          "city": "Elbeuf",
+          "country": "France",
+          "facility": "Centre Hospitalier d'Elbeuf - Pneumologie",
+          "geoPoint": {
+            "lat": 49.28669,
+            "lon": 1.00288
+          },
+          "status": "RECRUITING",
+          "zip": "76503"
+        },
+        {
+          "city": "Évreux",
+          "country": "France",
+          "facility": "CH Eure-Seine",
+          "geoPoint": {
+            "lat": 49.02414,
+            "lon": 1.15082
+          },
+          "status": "RECRUITING",
+          "zip": "27015"
+        },
+        {
+          "city": "Jossigny",
+          "country": "France",
+          "facility": "Grand Hôpital de l'Est Francilien - Site Marne la Vallée",
+          "geoPoint": {
+            "lat": 48.83765,
+            "lon": 2.75432
+          },
+          "status": "RECRUITING",
+          "zip": "77600"
+        },
+        {
+          "city": "La Roche-sur-Yon",
+          "country": "France",
+          "facility": "Centre Hospitalier Les Oudairies",
+          "geoPoint": {
+            "lat": 46.66974,
+            "lon": -1.42757
+          },
+          "status": "RECRUITING",
+          "zip": "85000"
+        },
+        {
+          "city": "La Rochelle",
+          "country": "France",
+          "facility": "CH La Rochelle",
+          "geoPoint": {
+            "lat": 46.16308,
+            "lon": -1.15222
+          },
+          "status": "RECRUITING",
+          "zip": "17000"
+        },
+        {
+          "city": "Libourne",
+          "country": "France",
+          "facility": "Hôpital Robert Boulin",
+          "geoPoint": {
+            "lat": 44.91449,
+            "lon": -0.24186
+          },
+          "status": "RECRUITING",
+          "zip": "33505"
+        },
+        {
+          "city": "Longjumeau",
+          "country": "France",
+          "facility": "Hôpital de la Vallée",
+          "geoPoint": {
+            "lat": 48.69307,
+            "lon": 2.29431
+          },
+          "status": "RECRUITING",
+          "zip": "91160"
+        },
+        {
+          "city": "Lorient",
+          "country": "France",
+          "facility": "Hôpital du Scorff",
+          "geoPoint": {
+            "lat": 47.74817,
+            "lon": -3.37177
+          },
+          "status": "RECRUITING",
+          "zip": "56100"
+        },
+        {
+          "city": "Lyon",
+          "country": "France",
+          "facility": "Pneumologie Hôpital privé Jean Mermoz",
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "69085"
+        },
+        {
+          "city": "Lyon",
+          "country": "France",
+          "facility": "Centre Léon Bérard",
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "69373"
+        },
+        {
+          "city": "Marseille",
+          "country": "France",
+          "facility": "Hôpital Européen",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "130003"
+        },
+        {
+          "city": "Marseille",
+          "country": "France",
+          "facility": "Hôpital Nord - Oncologie Thoracique",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Meaux",
+          "country": "France",
+          "facility": "GHEF Site de Meaux",
+          "geoPoint": {
+            "lat": 48.96014,
+            "lon": 2.87885
+          },
+          "status": "RECRUITING",
+          "zip": "77100"
+        },
+        {
+          "city": "Nancy",
+          "country": "France",
+          "facility": "CHRU de Nancy",
+          "geoPoint": {
+            "lat": 48.68439,
+            "lon": 6.18496
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "54000"
+        },
+        {
+          "city": "Nantes",
+          "country": "France",
+          "facility": "CHU Nantes",
+          "geoPoint": {
+            "lat": 47.21725,
+            "lon": -1.55336
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "44000"
+        },
+        {
+          "city": "Paris",
+          "country": "France",
+          "facility": "Pneumologie Hôpital Cochin",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "75014"
+        },
+        {
+          "city": "Paris",
+          "country": "France",
+          "facility": "Hôpital Tenon",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "75020"
+        },
+        {
+          "city": "Paris",
+          "country": "France",
+          "facility": "Hôpital La Pitié-Salpêtrière",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          },
+          "status": "RECRUITING",
+          "zip": "75651"
+        },
+        {
+          "city": "Pau",
+          "country": "France",
+          "facility": "Pneumologie Centre Hospitalier",
+          "geoPoint": {
+            "lat": 43.31117,
+            "lon": -0.35583
+          },
+          "status": "RECRUITING",
+          "zip": "64000"
+        },
+        {
+          "city": "Perpignan",
+          "country": "France",
+          "facility": "Centre Catalan d'Oncologie",
+          "geoPoint": {
+            "lat": 42.69764,
+            "lon": 2.89541
+          },
+          "status": "RECRUITING",
+          "zip": "66000"
+        },
+        {
+          "city": "Reims",
+          "country": "France",
+          "facility": "CHU Reims Hôpital Maison Blanche",
+          "geoPoint": {
+            "lat": 49.26526,
+            "lon": 4.02853
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "51000"
+        },
+        {
+          "city": "Rennes",
+          "country": "France",
+          "facility": "CHU Hôpital Ponchailloux",
+          "geoPoint": {
+            "lat": 48.11109,
+            "lon": -1.67431
+          },
+          "status": "RECRUITING",
+          "zip": "35033"
+        },
+        {
+          "city": "Rouen",
+          "country": "France",
+          "facility": "Hôpital Charles Nicolle",
+          "geoPoint": {
+            "lat": 49.44313,
+            "lon": 1.09932
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "76031"
+        },
+        {
+          "city": "Saint-Etienne",
+          "country": "France",
+          "facility": "Hôpital Privé de la Loire",
+          "geoPoint": {
+            "lat": 45.43389,
+            "lon": 4.39
+          },
+          "status": "RECRUITING",
+          "zip": "42000"
+        },
+        {
+          "city": "Saint-Etienne",
+          "country": "France",
+          "facility": "Pneumologie CHU St Etienne",
+          "geoPoint": {
+            "lat": 45.43389,
+            "lon": 4.39
+          },
+          "status": "RECRUITING",
+          "zip": "42270"
+        },
+        {
+          "city": "Saint-Jean-de-Verges",
+          "country": "France",
+          "facility": "CH des Vallées de l'Ariège",
+          "geoPoint": {
+            "lat": 43.01377,
+            "lon": 1.61079
+          },
+          "status": "RECRUITING",
+          "zip": "09000"
+        },
+        {
+          "city": "Saint-Pierre",
+          "country": "France",
+          "facility": "CHU La Réunion Site Sud",
+          "geoPoint": {
+            "lat": 43.29282,
+            "lon": 5.40682
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "97410"
+        },
+        {
+          "city": "Saint-Pierre",
+          "country": "France",
+          "facility": "CHU La Réunion Site Sud",
+          "geoPoint": {
+            "lat": 43.29282,
+            "lon": 5.40682
+          },
+          "status": "RECRUITING",
+          "zip": "97410"
+        },
+        {
+          "city": "St-Malo",
+          "country": "France",
+          "facility": "CH de Saint Malo",
+          "geoPoint": {
+            "lat": 48.64738,
+            "lon": -2.00877
+          },
+          "status": "RECRUITING",
+          "zip": "35000"
+        },
+        {
+          "city": "Toulon",
+          "country": "France",
+          "facility": "Hôpital d'Instruction des Armées Saint-Anne",
+          "geoPoint": {
+            "lat": 43.12442,
+            "lon": 5.92836
+          },
+          "status": "RECRUITING",
+          "zip": "83041"
+        },
+        {
+          "city": "Toulouse",
+          "country": "France",
+          "facility": "Hôpital Larrey",
+          "geoPoint": {
+            "lat": 43.60426,
+            "lon": 1.44367
+          },
+          "status": "RECRUITING",
+          "zip": "31059"
+        },
+        {
+          "city": "Vannes",
+          "country": "France",
+          "facility": "Oncologie CH Bretagne-Atlantique",
+          "geoPoint": {
+            "lat": 47.65688,
+            "lon": -2.76205
+          },
+          "status": "RECRUITING",
+          "zip": "56000"
+        },
+        {
+          "city": "Villefranche-sur-Saône",
+          "country": "France",
+          "facility": "Centre Hospitalier de Villefranche sur Saone",
+          "geoPoint": {
+            "lat": 45.98967,
+            "lon": 4.71961
+          },
+          "status": "RECRUITING",
+          "zip": "69655"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The goal of this observational study is to identify and describe the clinical characteristics, health status, socio-economic impacts and quality of life of patients alive for three years after diagnosis of metastatic Lung cancer and no longer receiving cytotoxic chemotherapy. The main question is to identify the needs of these patients in terms of health status (impact of cancer treatments, incidence of new diseases, cardiovascular, diabetes, second cancers), socio-economic aspects, quality of life and return to employment.\n\nParticipants will be asked to answer quality of life questionnaires at the time of inclusion and 6 and 12 months after inclusion and then, every year up to 5 years in this study.\n\nThey will be followed regularly, in consultations, according to the usual practices of the physicians in each participating center."
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 1000,
+        "type": "ESTIMATED"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patient over 18 years old\n* Patients alive after more than three years from diagnosis with stage IV or Stage III NSCLC or SCLC, not treated with cytotoxic chemotherapy at the time of inclusion (the patient may be undergoing imunotherapy, targeted therapy or surveillance).\n* Patients covered by the French National Health Insurance program or with thirdparty-payer health insurance\n\nExclusion Criteria:\n\n* Difficulties for understanding French\n* Patients undergoing treatment with cytotoxic chemotherapy\n* Patients under legal guardianship, under curatorship or tutorship\n* Insufficient cognitive capacity to answer questions\n* Inability to obtain data collection (lost to follow-up, patient's refusal for data collection)\n* Patients refusing the collection of their data (an information sheet will be provided)",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Patients will be recruited by GFPC centers which is a large French network of hospitals and clinics particularly active in pneumology and thoracic oncology centers participating in clinical research.\n\nThe principal investigator in each center will identify consecutive patients eligible for inclusion. Patients will be asked to confirm their consent for data collection."
+    },
+    "identificationModule": {
+      "acronym": "LUNGEVITY",
+      "briefTitle": "Long-Terms Responders in Metastatic Lung Cancer: Better Understanding for Better Management (Lungevity Study)",
+      "nctId": "NCT07243132",
+      "officialTitle": "Long-Terms Responders in Metastatic Lung Cancer: Better Understanding for Better Management (LUNGEVITY STUDY)",
+      "orgStudyIdInfo": {
+        "id": "GFPC INVESTIGATION 07-2019"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Groupe Francais De Pneumo-Cancerologie"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Metastatic Lung Cancer Long-Terms Responders clinical characteristics: baseline patient demographics, clinical and pathological characteristics (e.g. age, medical history, comorbidities, past history of cancer, smoking status, NSCLC or SCLC characteristics)",
+          "measure": "Baseline Clinical Characteristics",
+          "timeFrame": "At Baseline visit, on a maximum period of 12 months."
+        },
+        {
+          "measure": "Aix-Marseille-University (AMU) questionnaire",
+          "timeFrame": "At inclusion, 6 and 12 months after inclusion and every year up to 5 years"
+        },
+        {
+          "measure": "EORTC QLQ-LC13",
+          "timeFrame": "at inclusion, 6 and 12 months after inclusion and every year up to 5 years"
+        },
+        {
+          "measure": "Hospital Anxiety and Depression Scale (HAD)",
+          "timeFrame": "at inclusion, 6 and 12 months after inclusion and every year up to 5 years"
+        },
+        {
+          "description": "Treatment characteristics are defined by the type of treatment, the numbers of cycle and the duration of treatment.",
+          "measure": "Treatment characteristics",
+          "timeFrame": "From date of first lung cancer treatment administration up to 5 years"
+        },
+        {
+          "description": "Health status will be evaluated using Eastern Cooperative Oncology Group performance status (PS), and collecting data new diseases, cardiovascular, diabetes, second cancers",
+          "measure": "Health status",
+          "timeFrame": "At Baseline visit and up to 5 years"
+        },
+        {
+          "description": "Socio-demographic characteristics will be evaluated based on the following data: professional, socio-family and socio-economic characteristics, education, family status, potential professional exposure(s)",
+          "measure": "Socio-demographic characteristics",
+          "timeFrame": "At Baseline visit and up to 5 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "PFS is defined as the length of time during and after the treatment of cancer, that a patient lives with the disease but it does not get worse. PFS will be assessed by local review, as per the current practice at site.",
+          "measure": "Progression free survival (PFS)",
+          "timeFrame": "From date of first lung cancer treatment administration up to 5 years"
+        },
+        {
+          "description": "Overall Survival is defined as the length of time from the start of treatment for the cancer that patients diagnosed with the disease are still alive.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "From date of first lung cancer treatment initiation up to 5 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "GFPC Investigation"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2031-01-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-04-27",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-04-24",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2031-01-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2025-07-02",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-04",
+      "studyFirstPostDateStruct": {
+        "date": "2025-11-21",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-11-17",
+      "studyFirstSubmitQcDate": "2025-11-17"
+    }
+  }
+}

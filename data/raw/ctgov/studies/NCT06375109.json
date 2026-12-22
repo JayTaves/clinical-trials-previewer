@@ -1,0 +1,350 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000707970",
+          "term": "tislelizumab"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Neoadjuvant chemotherapy + Tislelizumab(2-3 cycles), Adjuvant chemotherapy + Tislelizumab (1-2 cycles), Maintenance Tislelizumab",
+          "interventionNames": [
+            "Drug: Tislelizumab",
+            "Drug: Carboplatin injection",
+            "Drug: Cisplatin injection",
+            "Drug: Etoposide injection"
+          ],
+          "label": "neoCIT",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Neoadjuvant chemotherapy (2-3 cycles), Adjuvant chemotherapy (1-2 cycles)",
+          "interventionNames": [
+            "Drug: Carboplatin injection",
+            "Drug: Cisplatin injection",
+            "Drug: Etoposide injection"
+          ],
+          "label": "neoCT",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "neoCIT"
+          ],
+          "description": "administered via Intravenous (IV) injection",
+          "name": "Tislelizumab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "neoCIT",
+            "neoCT"
+          ],
+          "description": "administered via IV injection",
+          "name": "Carboplatin injection",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "neoCIT",
+            "neoCT"
+          ],
+          "description": "administered via IV injection",
+          "name": "Cisplatin injection",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "neoCIT",
+            "neoCT"
+          ],
+          "description": "administered via IV injection",
+          "name": "Etoposide injection",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Limited-stage Small-cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {},
+    "descriptionModule": {
+      "briefSummary": "This is an open-label, non-randomized, controlled, single-center, phase II study to compare the efficacy and safety of neoadjuvant PD-L1/PD-1 inhibitor + chemotherapy (carboplatin/cisplatin + etoposide) with chemotherapy (carboplatin/cisplatin + etoposide) alone followed by radical surgery and adjuvant treatment as perioperative therapy in patients with limited-stage SCLC."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 60,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Patients voluntarily participated in this study, signed an informed consent form, and demonstrated good compliance.\n2. They were histologically or cytologically confirmed with limited-stage small-cell lung cancer (TNM stage; T1-3N0-2M0).\n3. The age range was 18 to 75 years, with no gender restriction.\n4. Eastern Cooperative Oncology Group (ECOG) Performance Status (PS) score: 0-2.\n5. Life expectancy was estimated to be at least 3 months.\n6. No previous anti-tumor treatment specifically for SCLC was administered.\n7. According to the Response Evaluation Criteria in Solid Tumors (RECIST) v1.1 criteria, there must be at least one measurable lesion.\n8. Patients' organ functions must be adequately sufficient, with the following requirements to be met before the first study treatment:\n\n   1. Hematological parameters: ANC ≥1.5×10\\^9/L, platelets ≥100×10\\^9/L, hemoglobin ≥90g/L.\n   2. Renal function: serum creatinine ≤1.5 times the upper limit, or creatinine clearance ≥50 mL/min.\n   3. Liver function: ALT/AST ≤2.5 times the upper limit, total serum bilirubin ≤2 times the upper limit.\n   4. Coagulation: INR should be ≤ 1.5 times the upper limit.\n9. Patients of childbearing potential must agree to use contraception.\n10. Patients must be able to tolerate chemotherapy, immunotherapy, and surgery.\n\nExclusion Criteria:\n\n1. Patients who have received anti-tumor treatment for SCLC (including but not limited to chemotherapy and radiation therapy at the site of the lesion).\n2. Patients who have previously used immune checkpoint inhibitors such as PD-1/PD-L1 inhibitors for treatment.\n3. Patients with a history of interstitial lung disease, non-infectious pneumonia, or uncontrollable systemic diseases, including pulmonary fibrosis and acute lung disease.\n4. Patients requiring systemic anti-bacterial, anti-fungal, or anti-viral treatment for severe chronic or active infections, including tuberculosis.\n5. Patients known to have HIV.\n6. Patients with active hepatitis B or hepatitis C.\n7. Patients with active autoimmune diseases or a history of autoimmune diseases that may recur.\n8. Patients with diseases requiring systemic corticosteroid treatment or other immunosuppressive therapy.\n9. Patients deemed by the investigator to have concomitant diseases that pose a serious risk to patient safety or could affect the patient's ability to complete the study.\n10. Patients who have undergone major surgery within 4 weeks prior to treatment initiation, or those with significant trauma or fractures, or those with unhealed wounds at the time of treatment.\n11. Patients with severe cardiac diseases, such as NYHA class III or higher congestive heart failure, CCS class III or higher angina, a history of myocardial infarction in the past 6 months, or arrhythmias requiring medication.\n12. Patients with comorbidities that make them unsuitable for surgery.\n13. Patients who have had an allergic reaction to the study drug or excipients in the medication.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "NeoSCLC-001",
+      "briefTitle": "PD-L1/PD-1 Inhibitors Plus Chemotherapy Versus Chemotherapy Alone for the Neoadjuvant Treatment of Limited-stage SCLC",
+      "nctId": "NCT06375109",
+      "officialTitle": "PD-L1/PD-1 Inhibitors Plus Chemotherapy Versus Chemotherapy Alone for the Neoadjuvant Treatment of Limited-stage Small Cell Lung Cancer: an Open-label, Non-randomized Controlled, Phase II, Single-center Study",
+      "orgStudyIdInfo": {
+        "id": "BJXK-2023-KY-53"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Beijing Chest Hospital, Capital Medical University"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "Beijing Chest Hospital, Capital Medical University",
+          "id": "NeoSCLC-001",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "description": "The researchers will consider whether IPD is available to other researchers only after the paper is published",
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "pCR rate is defined as the percentage of participants having an absence of residual invasive cancer in resected lung specimens and lymph nodes following completion of neoadjuvant therapy.",
+          "measure": "Pathologic Complete Response (pCR) Rate",
+          "timeFrame": "Up to 3 months following completion of neoadjuvant treatment"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "MPR rate is defined as the percentage of participants having ≤10% viable tumor cells in the resected primary tumor and all resected lymph nodes in neoadjuvant therapy.",
+          "measure": "Major Pathologic Response (MPR) Rate",
+          "timeFrame": "Up to 3 months following completion of neoadjuvant treatment"
+        },
+        {
+          "description": "EFS is defined as the time from enrollment until radiographic disease progression, local progression precluding surgery, inability to resect the tumor, local or distant recurrence, or death due to any cause.",
+          "measure": "Event-Free Survival (EFS)",
+          "timeFrame": "up to 5 years"
+        },
+        {
+          "description": "OS is defined as the time from enrollment until death from any cause.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "up to 5 years"
+        },
+        {
+          "description": "The proportion of patients who have had a complete response or partial response (according to RECIST1.1) in all patients who have completed the neoadjuvant therapy.\n\nOnly patients with measurable lesions at baseline will be analyzed.",
+          "measure": "Objective response rate (ORR)",
+          "timeFrame": "Up to 1 months following completion of neoadjuvant treatment"
+        },
+        {
+          "description": "The frequency of severe adverse events from the participants enrolling to 90 days after the last drug administration or 30 days after surgery or new anti-cancer therapy, which comes first.",
+          "measure": "Safety: frequency of severe adverse events",
+          "timeFrame": "up to 6 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Beijing Chest Hospital, Capital Medical University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Beijing Chest Hospital, Capital Medical University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2029-04-15",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-04-19",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-04-17",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-04-15",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2024-04-16",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2024-04",
+      "studyFirstPostDateStruct": {
+        "date": "2024-04-19",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-04-16",
+      "studyFirstSubmitQcDate": "2024-04-17"
+    }
+  }
+}

@@ -1,0 +1,394 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D016543",
+          "term": "Central Nervous System Neoplasms"
+        },
+        {
+          "id": "D009423",
+          "term": "Nervous System Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D001932",
+          "term": "Brain Neoplasms"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D011878",
+          "term": "Radiotherapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        },
+        {
+          "id": "D013238",
+          "term": "Stereotaxic Techniques"
+        },
+        {
+          "id": "D019635",
+          "term": "Neurosurgical Procedures"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D016634",
+          "term": "Radiosurgery"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2026-04-13",
+            "type": "ACTUAL"
+          }
+        }
+      },
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "* Stereotactic radiation will begin within 14 days of the MRI used for radiation planning\n* Lesions \\<2 cm in maximum diameter will be treated with stereotactic radiosurgery, generally 20 Gy in 1 fraction\n* Lesions between 2.0 and 3.0 cm in maximum diameter will generally be treated to 18 Gy in 1 fraction\n* Lesions \\>3 cm will be generally be treated with stereotactic radiotherapy to 30 Gy in 5 fractions",
+          "interventionNames": [
+            "Radiation: Stereotactic Radiation"
+          ],
+          "label": "Stereotactic Radiation",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Stereotactic Radiation"
+          ],
+          "description": "Stereotactic radiation involves using a high dose of radiation that only targets the specific metastases",
+          "name": "Stereotactic Radiation",
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Brain Metastases",
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Small Cell Lung Cancer",
+        "Brain Metastases",
+        "Brain metastasis",
+        "Lung cancer",
+        "Stereotactic radiation",
+        "Stereotactic radiosurgery",
+        "SRS",
+        "Stereotactic",
+        "Radiation",
+        "Quality of life",
+        "Neurocognitive",
+        "Neurocognition"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Dana Farber Cancer Institute",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02215"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This research study is studying stereotactic radiation (focused/pinpoint radiation that targets each individual tumor but not the surrounding brain) instead of whole-brain radiation (radiation targeting the entire brain) as a possible treatment for patients with small cell lung cancer and 1-10 brain metastases.\n\nThe intervention involved in this study is:\n\n-Stereotactic (focused, pinpoint) radiation",
+      "detailedDescription": "This research study is a Phase II clinical trial. Phase II clinical trials test the safety and effectiveness of an investigational treatment, in this case stereotactic radiation, to learn whether this treatment works in treating a specific disease. \"Investigational\" means that the treatment is being studied.\n\nIn patients with a limited number of brain metastases (spread of a cancer that started outside of the brain to the brain itself) the standard radiation option is stereotactic radiation, which involves using a high dose of radiation that only targets the specific metastases that are visible on imaging of the brain, not the whole brain itself. However, studies evaluating the role of stereotactic radiation to treat brain metastases generally excluded patients with small cell lung cancer. Therefore, among patients with small cell lung cancer and brain metastases, the typical treatment that has been offered is whole brain radiation. However, whole brain radiation has deleterious associated side effects including significant fatigue and permanent memory/attention problems. The investigators are studying whether stereotactic radiation can be effectively utilized for patients with small cell lung cancer and brain metastases in order to avoid such side effects."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 100,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Participants must have a biopsy-proven tumor consistent with small cell lung cancer and intracranial lesions radiographically consistent with or pathologically proven to be brain metastases. Patients who have undergone prior systemic therapy are eligible. Patients who have undergone resection of one or more brain metastases but who have not yet started adjuvant radiotherapy are eligible for the study.\n* 1-10 definitive intracranial lesions must be present on MRI of the brain.\n* Age \\>=18 years at diagnosis of brain metastases.\n\nExclusion Criteria:\n\n* Participants who have undergone prior radiation for brain metastases.\n* Participants who have received prophylactic cranial radiation for prevention of brain metastases\n* Participants who cannot receive gadolinium\n* Participants with stage IV-V chronic kidney disease or end stage renal disease\n* Participants with widespread, definitive leptomeningeal disease\n* Participants with a maximum tumor diameter exceeding 5 cm (if not resected)\n* Participants with \\>6 definitive lesions consistent with brain metastases\n* Participants with inadequate mental capacity to complete quality of life questionnaires",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Stereotactic Radiation in Patients With Small Cell Lung Cancer and 1-10 Brain Metastases",
+      "nctId": "NCT03391362",
+      "officialTitle": "Stereotactic Radiation in Patients With Small Cell Lung Cancer and 1-10 Brain Metastases: A Single Arm, Phase II Trial",
+      "orgStudyIdInfo": {
+        "id": "17-550"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Brigham and Women's Hospital"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Clinical parameter to be assessed via review of study visits and medical records indicating cause of death (neurologic versus systemic progressive disease).",
+          "measure": "Neurologic Mortality",
+          "timeFrame": "12 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Death from any cause cumulative incidence estimate assessed at 1 year and 2 year",
+          "measure": "All-cause Mortality",
+          "timeFrame": "Until death or loss to follow up, up to 24 months"
+        },
+        {
+          "description": "Questionnaire - MD Anderson Symptom Inventory - Brain Tumor (MDASI-BT)",
+          "measure": "Quality of Life as Assessed by Patient Questionnaire",
+          "timeFrame": "Until death or loss to follow up, up to 24 months"
+        },
+        {
+          "description": "Hopkins Verbal Learning Test -Revised (HVLT-R). Scores are transformed into Z scores.",
+          "measure": "Neurocognitive Function: Verbal Learning and Memory",
+          "timeFrame": "12 months"
+        },
+        {
+          "description": "Trail Making Test Part A and B (TMT). Scores are transformed into Z scores.",
+          "measure": "Neurocognitive Function: Visual Attention and Task Switching",
+          "timeFrame": "12 months"
+        },
+        {
+          "description": "Controlled Oral Word Association Test (COWAT). Scores are transformed into Z scores.",
+          "measure": "Neurocognitive Function: Verbal Fluency",
+          "timeFrame": "12 months"
+        },
+        {
+          "description": "Mini Mental Status Examination (MMSE). Scored 0 to 30. Higher scores indicate better cognitive function",
+          "measure": "Neurocognitive Function: Cognitive Impairment",
+          "timeFrame": "12 months"
+        },
+        {
+          "description": "Questionnaire - EQ-5D. A patient reported quality of life questionnaire",
+          "measure": "Ability to Complete Activities of Daily Living",
+          "timeFrame": "Until death or loss to follow up, up to 24 months"
+        },
+        {
+          "description": "Karnofsky performance status. Scale ranges from 0 to 100, with higher scores indicating better function.",
+          "measure": "Performance Status",
+          "timeFrame": "Until death or loss to follow up, up to 24 months"
+        },
+        {
+          "description": "1 and 2 year estimates of first appearance of new brain metastases (on radiographic assessment)",
+          "measure": "One and Two Year Incidence of New Brain Metastases",
+          "timeFrame": "Until death or loss to follow up, up to 24 months"
+        },
+        {
+          "description": "Per patient radiographic assessment of first event of local recurrence in the brain metastases treated with radiation on trial. One- and 2-Year estimates.",
+          "measure": "Incidence of Existing Brain Metastases",
+          "timeFrame": "Until death or loss to follow up, up to 24 months"
+        },
+        {
+          "description": "Per patient radiographic assessment of first event of radiation necrosis in the brain metastases treated with radiation on trial. One- and 2-Year cumulative incidence estimates.",
+          "measure": "Incidence of Development of Radiographic Radiation Necrosis",
+          "timeFrame": "Until death or loss to follow up, up to 24 months"
+        },
+        {
+          "description": "Per patient radiographic assessment of first event of leptomeningeal disease. One- and 2-Year estimates.",
+          "measure": "Incidence of Development of Leptomeningeal Disease",
+          "timeFrame": "Until death or loss to follow up, up to 24 months"
+        },
+        {
+          "description": "Per patient clinical assessment of first use of neurosurgical resection / craniotomy as salvage therapy in metastases treated with radiation on trial. One- and 2-Year estimates.",
+          "measure": "Incidence of Salvage Craniotomy",
+          "timeFrame": "Until death or loss to follow up, up to 24 months"
+        },
+        {
+          "description": "Per patient clinical assessment of first use of salvage brain-directed stereotactic radiation. 1- and 2-Year estimates.",
+          "measure": "Incidence of Additional CNS-directed Radiotherapeutic Treatments (Stereotactic Radiation) After the Initial Course",
+          "timeFrame": "Until death or loss to follow up, up to 24 months"
+        },
+        {
+          "description": "Per patient clinical assessment of first post-treatment seizure as assessed during routine study visits and via medical record review. 1 and 2-Year estimates.",
+          "measure": "Incidence of Seizures",
+          "timeFrame": "Until death or loss to follow up, up to 24 months"
+        },
+        {
+          "description": "Per patient assessment of first event of symptomatic radiation necrosis in the brain metastases treated with radiation on trial. 1- and 2-Year estimates.",
+          "measure": "Incidence of Symptomatic Radiation Necrosis",
+          "timeFrame": "Until death or loss to follow up, up to 24 months"
+        },
+        {
+          "description": "Clinical parameter to be assessed via review of study visits and medical records indicating cause of death (neurologic versus systemic progressive disease).",
+          "measure": "Incidence of Neurologic Death at 2 Years",
+          "timeFrame": "2-years"
+        },
+        {
+          "description": "Per patient clinical assessment of first use of salvage whole brain radiation. One- and 2-Year estimates.",
+          "measure": "Incidence of Additional CNS-directed Radiotherapeutic Treatments (Whole Brain Radiation) After the Initial Course",
+          "timeFrame": "Until death or loss to follow up, up to 24 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": true,
+      "isFdaRegulatedDrug": false,
+      "isUsExport": false,
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Aizer AA, Tanguturi SK, Shi DD, Catalano PJ, Shin KY, Ricca I, Johnson M, Benham G, Kozono DE, Mak RH, Hertan L, Chipidza F, Krishnan M, Pashtan I, Peng L, Qian JM, Shiloh RY, Cagney DN, Sands J, Brown PD, Wen PY, Haas-Kogan DA, Rahman R. Stereotactic Radiosurgery in Patients With Small Cell Lung Cancer and 1-10 Brain Metastases: A Multi-Institutional, Phase II, Prospective Clinical Trial. J Clin Oncol. 2025 Sep 20;43(27):2986-2997. doi: 10.1200/JCO-25-00056. Epub 2025 Jul 11.",
+          "pmid": "40644657",
+          "type": "RESULT"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "Dana-Farber Cancer Institute"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Brigham and Women's Hospital"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Brigham and Women's Hospital",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-07-01",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-04",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2024-04-10",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2026-07-14",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2026-03-24",
+      "resultsFirstSubmitQcDate": "2026-06-16",
+      "startDateStruct": {
+        "date": "2018-02-23",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-03",
+      "studyFirstPostDateStruct": {
+        "date": "2018-01-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-12-21",
+      "studyFirstSubmitQcDate": "2017-12-29"
+    }
+  }
+}

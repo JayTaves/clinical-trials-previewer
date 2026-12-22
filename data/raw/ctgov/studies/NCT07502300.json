@@ -1,0 +1,399 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000707970",
+          "term": "tislelizumab"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants receive BL-B01D1+Tislelizumab in the first cycle (3 weeks). Participants with clinical benefit could receive additional treatment for more cycles. The administration will be terminated because of disease progression or intolerable toxicity occurring or other reasons.",
+          "interventionNames": [
+            "Drug: BL-B01D1",
+            "Drug: Tislelizumab"
+          ],
+          "label": "BL-B01D1+Tislelizumab",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants receive Carboplatin+Etoposide +Tislelizumab in the first cycle (3 weeks). Participants with clinical benefit could receive additional treatment for more cycles. The administration will be terminated because of disease progression or intolerable toxicity occurring or other reasons.",
+          "interventionNames": [
+            "Drug: Tislelizumab",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Carboplatin+Etoposide +Tislelizumab",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "BL-B01D1+Tislelizumab"
+          ],
+          "description": "Administration by intravenous infusion for a cycle of 3 weeks.",
+          "name": "BL-B01D1",
+          "otherNames": [
+            "iza-bren",
+            "izalontamab brengitecan",
+            "BMS-986507"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "BL-B01D1+Tislelizumab",
+            "Carboplatin+Etoposide +Tislelizumab"
+          ],
+          "description": "Administration by intravenous infusion for a cycle of 3 weeks.",
+          "name": "Tislelizumab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Carboplatin+Etoposide +Tislelizumab"
+          ],
+          "description": "Administration by intravenous infusion for a cycle of 3 weeks.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Carboplatin+Etoposide +Tislelizumab"
+          ],
+          "description": "Administration by intravenous infusion for a cycle of 3 weeks.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small-cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Zhengzhou",
+          "country": "China",
+          "facility": "Henan Cancer Hospital",
+          "geoPoint": {
+            "lat": 34.75778,
+            "lon": 113.64861
+          },
+          "state": "Henan",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai East Hospital",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "state": "Shanghai Municipality",
+          "status": "RECRUITING"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This trial is a registrational Phase III, randomized, open-label, multicenter study to compare the efficacy and safety of BL-B01D1 in combination with tislelizumab versus platinum-based chemotherapy in combination with tislelizumab in first-line patients with extensive-stage small cell lung cancer."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 562,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Voluntarily sign the informed consent form and comply with the protocol requirements;\n2. Age ≥ 18 years;\n3. Expected survival time ≥ 3 months;\n4. Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1;\n5. Patients with histopathologically and/or cytologically confirmed extensive-stage small cell lung cancer;\n6. Agree to provide archived tumor tissue specimens from the primary or metastatic lesions within 3 years, or fresh tissue samples;\n7. Must have at least one measurable lesion as defined by RECIST v1.1;\n8. Toxicity from prior anti-tumor therapy must have recovered to ≤ Grade 1 as defined by NCI-CTCAE v5.0;\n9. No severe cardiac dysfunction, with left ventricular ejection fraction ≥ 50%;\n10. Organ function levels must meet the requirements;\n11. Urinary protein ≤ 2+ or \\< 1000 mg/24h;\n12. For premenopausal women of childbearing potential, a pregnancy test must be performed within 7 days before starting treatment, and the serum pregnancy test must be negative; patients must not be breastfeeding. All enrolled patients (regardless of male or female) must use adequate barrier contraception throughout the entire treatment period and for 6 months after the end of treatment.\n\nExclusion Criteria:\n\n1. Pathology indicates small cell carcinoma containing non-small cell carcinoma components;\n2. Patients who have previously received systemic treatment;\n3. Previous treatment with ADC drugs where the small molecule toxin is a topoisomerase I inhibitor;\n4. Use of immunomodulatory drugs within 14 days prior to the first dose of the study drug;\n5. History of severe heart disease or cerebrovascular disease;\n6. Receiving long-term systemic corticosteroid therapy at a dose \\>10 mg/day of prednisone or equivalent prior to the first dose;\n7. Active autoimmune diseases and inflammatory diseases;\n8. Unstable thrombotic events requiring therapeutic intervention within 6 months prior to screening;\n9. Prolonged QT interval, complete left bundle branch block, etc.;\n10. Diagnosis of active malignancy within 3 years prior to study randomization;\n11. Hypertension inadequately controlled with two antihypertensive medications;\n12. Poorly controlled diabetes mellitus;\n13. History of interstitial lung disease (ILD)/pneumonitis requiring steroid therapy, etc.;\n14. Concurrent pulmonary disease resulting in clinically severe impairment of respiratory function;\n15. Patients with active central nervous system (CNS) metastases;\n16. Severe infection within 4 weeks prior to study randomization;\n17. Presence of large serous cavity effusions, or serous cavity effusions with symptoms, etc.;\n18. Imaging findings indicating tumor invasion or encasement of major blood vessels in the abdomen, chest, neck, or pharynx;\n19. Severe, non-healing wound, ulcer, or bone fracture within 4 weeks prior to signing informed consent;\n20. Subjects with clinically significant bleeding or obvious bleeding tendency within 4 weeks prior to signing informed consent;\n21. Patients with inflammatory bowel disease, history of extensive bowel resection, history of immune-related enteritis, intestinal obstruction, or chronic diarrhea;\n22. History of allergy to recombinant humanized antibodies or any excipient component of BL-B01D1;\n23. History of autologous or allogeneic stem cell transplantation;\n24. Positive for human immunodeficiency virus antibody, active hepatitis B virus infection, or hepatitis C virus infection;\n25. History of severe neurological or psychiatric disorders;\n26. Receipt of other unapproved clinical study drugs or treatments within 4 weeks prior to study randomization;\n27. Subjects planning to receive or having received live vaccines within 28 days prior to study randomization;\n28. Other conditions deemed by the investigator to make the subject unsuitable for participation in this clinical trial due to complications or other circumstances.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study Comparing BL-B01D1 Combined With Tislelizumab Versus Platinum-containing Chemotherapy Combined With Tislelizumab as First-line Treatment in Patients With Extensive-stage Small Cell Lung Cancer(PANKU-Lung07)",
+      "nctId": "NCT07502300",
+      "officialTitle": "A Phase III Randomized Controlled Clinical Study Comparing BL-B01D1 for Injection Combined With Tislelizumab Versus Platinum-containing Chemotherapy Combined With Tislelizumab as First-line Treatment in Patients With Extensive-stage Small Cell Lung Cancer(PANKU-Lung07)",
+      "orgStudyIdInfo": {
+        "id": "BL-B01D1-314"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Sichuan Baili Pharmaceutical Co., Ltd."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Overall survival (OS) is defined as the time between the subject's randomization date and subject's death.",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "Up to approximately 24 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Progression-free survival (PFS) as assessed by BICR is defined as the time between the date subjects were randomized and the first observation of disease progression (based on BICR's image-based assessment) or death.",
+          "measure": "BICR-assessed Progression-free Survival (PFS)",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "description": "Investigator-assessed progression-free survival (PFS) per RECIST v1.1 is defined as the time from treatment initiation until the first documented disease progression according to RECIST v1.1 criteria, or death from any cause, whichever occurs first, as determined by the local treating investigator.",
+          "measure": "Investigator-assessed Progression-free Survival (PFS)",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "description": "Objective response rate (ORR) is defined as the number of CR and PR in the treatment and control groups divided by the number of that group in the full analysis set (FAS).",
+          "measure": "Objective Response Rate (ORR)",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "description": "Disease Control Rate (DCR) : Percentage of all randomized subjects who rated the best overall response (BOR) as complete response (CR), partial response (PR), and disease stabilization (SD) according to RECIST 1.1 criteria.",
+          "measure": "Disease Control Rate (DCR)",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "description": "Duration of Response (DOR) : defined as the period from the date when tumor response is first recorded to the date when objective tumor progression is first recorded or the date of death.",
+          "measure": "Duration of Response (DOR)",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "description": "Time to Response (TTR) refers to the duration from the start of treatment to the first documentation of a qualifying response (such as tumor shrinkage or symptom improvement) in a patient who achieves a response.",
+          "measure": "Time to Response (TTR)",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "description": "TEAE is defined as any unfavorable and unintended change in the structure, function, or chemistry of the body temporally emerging, or any worsening (i.e., any clinically significant adverse change in frequency and/or intensity) of a pre-existing condition during the treatment of BL-B01D1. The type, frequency and severity of TEAE will be evaluated during the treatment of BL-B01D1.",
+          "measure": "Treatment Emergent Adverse Event (TEAE)",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "description": "Cmax is defined as the maximum observed drug concentration in plasma after administration.",
+          "measure": "Cmax",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "description": "Tmax is defined as the time required to reach the maximum drug concentration in plasma following drug administration.",
+          "measure": "Tmax",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "description": "T1/2 is defined as the time required for the plasma concentration of a drug to decrease by 50% during the elimination phase.",
+          "measure": "T1/2",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "description": "AUC0-t is defined as area under the serum concentration-time curve from time 0 to the time of the last measurable concentration.",
+          "measure": "AUC0-t",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "description": "Clearance (CL) is the volume of plasma from which a drug is completely removed per unit time.",
+          "measure": "CL (Clearance)",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "description": "Ctrough is defined as the lowest serum concentration prior to the next dose will be administered.",
+          "measure": "Ctrough",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "description": "Frequency of anti-BL-B01D1 antibody (ADA) will be investigated.",
+          "measure": "Anti-drug antibody (ADA)",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "description": "Frequency of anti-BL-B01D1 neutralizing antibodies will be investigated.",
+          "measure": "Neutralizing Antibody(NAb)",
+          "timeFrame": "Up to approximately 24 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Baili-Bio (Chengdu) Pharmaceutical Co., Ltd."
+        }
+      ],
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Sichuan Baili Pharmaceutical Co., Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2029-12",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-28",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-26",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2029-12",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-06-15",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-10",
+      "studyFirstPostDateStruct": {
+        "date": "2026-03-30",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-03-25",
+      "studyFirstSubmitQcDate": "2026-03-25"
+    }
+  }
+}

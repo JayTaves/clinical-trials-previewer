@@ -1,0 +1,549 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000077146",
+          "term": "Irinotecan"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "first line: irinotecan 65mg/m2 d1,8. Cisplatin 30mg/m2，d1,8, 21days/cycle×6 cycles Second-line: etoposide alone OR etoposide plus cisplatin, dosage will be same as first line or on investigator's discretion.",
+          "interventionNames": [
+            "Drug: Irinotecan",
+            "Drug: Cisplatin"
+          ],
+          "label": "Irinotecan plus Cisplatin",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "first line: etoposide 60mg/m2 d1-5 Cisplatin 75mg/m2，d1(recommended), or administer three times with same total daily dose , 21days/cycle×6 cycles Second-line: irinotecan alone or irinotecan plus cisplatin, dosage is same as first line or on investigator's discretion.",
+          "interventionNames": [
+            "Drug: Etoposide",
+            "Drug: Cisplatin"
+          ],
+          "label": "Etoposide plus Cisplatin",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Irinotecan plus Cisplatin"
+          ],
+          "description": "40mg",
+          "name": "Irinotecan",
+          "otherNames": [
+            "Ai Li"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Etoposide plus Cisplatin"
+          ],
+          "description": "5ml：0.1g",
+          "name": "Etoposide",
+          "otherNames": [
+            "H32025583"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Etoposide plus Cisplatin",
+            "Irinotecan plus Cisplatin"
+          ],
+          "description": "6ml：30mg",
+          "name": "Cisplatin",
+          "otherNames": [
+            "Nuo Xin"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Hefei",
+          "country": "China",
+          "facility": "The First Affiliated Hospital of AnHui Medical University",
+          "geoPoint": {
+            "lat": 31.86389,
+            "lon": 117.28083
+          },
+          "state": "Anhui",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Fuzhou",
+          "country": "China",
+          "facility": "FuJian Provincial Tumor Hospital",
+          "geoPoint": {
+            "lat": 26.06139,
+            "lon": 119.30611
+          },
+          "state": "Fujian",
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Guangzhou",
+          "country": "China",
+          "facility": "Guangdong General Hospital",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          },
+          "state": "Guangdong",
+          "status": "ACTIVE_NOT_RECRUITING"
+        },
+        {
+          "city": "Nanning",
+          "country": "China",
+          "facility": "Cancer Hospital Affiliated To GuangXi Medical University",
+          "geoPoint": {
+            "lat": 22.81667,
+            "lon": 108.31667
+          },
+          "state": "Guangxi",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Shijiazhuang",
+          "country": "China",
+          "facility": "Fourth hospital of hebei medical university",
+          "geoPoint": {
+            "lat": 38.04139,
+            "lon": 114.47861
+          },
+          "state": "Hebei",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Haerbin",
+          "country": "China",
+          "facility": "The First Affiliated Hospital of HaErBin Medical University",
+          "state": "Heilongjiang",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Zhengzhou",
+          "country": "China",
+          "facility": "HeNan Provincial Tumor Hospital",
+          "geoPoint": {
+            "lat": 34.75778,
+            "lon": 113.64861
+          },
+          "state": "Henan",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Wuhan",
+          "country": "China",
+          "facility": "WuHan Tongji Hospital",
+          "geoPoint": {
+            "lat": 30.58333,
+            "lon": 114.26667
+          },
+          "state": "Hubei",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Changsha",
+          "country": "China",
+          "facility": "HuNan Provincial Tumor Hospital",
+          "geoPoint": {
+            "lat": 28.19874,
+            "lon": 112.97087
+          },
+          "state": "Hunan",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Nanjing",
+          "country": "China",
+          "facility": "JiangSu Provincial Tumor Hospital",
+          "geoPoint": {
+            "lat": 32.06167,
+            "lon": 118.77778
+          },
+          "state": "Jiangsu",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Nanchang",
+          "country": "China",
+          "facility": "The First Affiliated Hospital of NanChang University",
+          "geoPoint": {
+            "lat": 28.68396,
+            "lon": 115.85306
+          },
+          "state": "Jiangxi",
+          "status": "ACTIVE_NOT_RECRUITING"
+        },
+        {
+          "city": "Shenyang",
+          "country": "China",
+          "facility": "LiaoNing Provincial Tumor Hospital",
+          "geoPoint": {
+            "lat": 41.79222,
+            "lon": 123.43278
+          },
+          "state": "Liaoning",
+          "status": "ACTIVE_NOT_RECRUITING"
+        },
+        {
+          "city": "Jinan",
+          "country": "China",
+          "facility": "ShanDong Provincial Tumor Hospital",
+          "geoPoint": {
+            "lat": 36.66833,
+            "lon": 116.99722
+          },
+          "state": "Shandong",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Linyi",
+          "country": "China",
+          "facility": "Linyi cancer hospital",
+          "geoPoint": {
+            "lat": 35.06306,
+            "lon": 118.34278
+          },
+          "state": "Shandong",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Changhai Hospital of Shanghai",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "state": "Shanghai Municipality",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "East Hospital Affiliated To Tongji University",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "state": "Shanghai Municipality",
+          "status": "ACTIVE_NOT_RECRUITING"
+        },
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai Chest hospital of Shanghai Jiaotong University",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "state": "Shanghai Municipality",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Hangzhou",
+          "country": "China",
+          "facility": "Hangzhou First People's Hospital",
+          "geoPoint": {
+            "lat": 30.29365,
+            "lon": 120.16142
+          },
+          "state": "Zhejiang",
+          "status": "ACTIVE_NOT_RECRUITING"
+        },
+        {
+          "city": "Hangzhou",
+          "country": "China",
+          "facility": "The second affiliated hospital of zhejiang university school of medicine",
+          "geoPoint": {
+            "lat": 30.29365,
+            "lon": 120.16142
+          },
+          "state": "Zhejiang",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Hangzhou",
+          "country": "China",
+          "facility": "ZheJiang Provincial Tumor Hospital",
+          "geoPoint": {
+            "lat": 30.29365,
+            "lon": 120.16142
+          },
+          "state": "Zhejiang",
+          "status": "ACTIVE_NOT_RECRUITING"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is aimed to evaluate the progression-free survival(PFS) and also survival of IP and EP (head-to-head) as the first line therapy for extensive stage small-cell lung cancer and to explore the reasonable first-line therapy for Chinese population. An open-label, multi-center study will be conducted with dynamic randomization of approximately 1:1 ratio with an estimation of 308 eligible participants.",
+      "detailedDescription": "evaluate the progression-free survival(PFS) and also survival of IP and EP (head-to-head) as the first line therapy for extensive stage small-cell lung cancer and to explore the reasonable first-line therapy for Chinese population.\n\nAn open-label, multi-center study will be conducted with dynamic randomization of approximately 1:1 ratio with an estimation of 308 eligible participants."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 308,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE4"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Cytologically or histologically confirmed extensive stage small-cell lung cancer (remote metastasis and/or contralateral lymph-node involvement; not those with simple ipsilateral pleural effusion);\n* No prior radiotherapy, chemotherapy or surgery;\n* At least one measurable lesion, CT≥20mm, spiral CT≥10mm(diameter);\n* ECOG PS 0-1;\n* Age 18-70;\n* Life expectancy \\> three months;\n* In general normal function of heart, liver, kidney and bone marrow;\n* WBC C\\>4.0×10(9)/L, NEUT\\>1.50×10(9)/L, PLT\\>100×10(9)/L, Hb\\>95g/L;\n* Liver function: TBIL \\< 1.5 x UL normal range; ALT and AST \\< 1.5 x UL normal range;\n* Kidney function: normal serum creatinine level;\n* Signed an informed consent and will comply with the study protocol and follow-up plans.\n\nExclusion Criteria:\n\n* Failed to meet the entry criteria of pathology and clinical stage;\n* Have received prior chemotherapy or target treatment;\n* Currently receiving other anticancer therapy;\n* No measurable lesions or lesions cannot be assessed;\n* Patients with acute or chronic medical or psychiatric condition, or laboratory abnormalities that may impact the judgment of the investigator and the result of the study, determined by investigator they may include:\n\nUncontrolled tumor metastasis in central nerve system; Uncontrolled hypertension, unstable angina, MI history, or congestive heart-failure, uncontrolled arrhythmia, ischemic vascular disease within the 12 months prior to study treatment; Myocardial ischemia by ECG or valvular heart disease; Grade 3 or above peripheral neuropathy; Active stage of infection by bacteria, fungi or virus; Pregnant or breast feeding woman; History of uncontrolled mental disease.\n\n* Not able to discontinue NSAIDs treatment;\n* Other active malignant tumors except non-melanoma skin cancer, in-situ cervical carcinoma and cured early prostatic carcinoma;\n* Patients with allergies, known or may be allergic to drugs in research;\n* Patients with poor compliance to treatment and follow-up;\n* Patients with UGT1A1-6 and UGT1A1-28 gene mutation;\n* With clinical symptoms of brain metastasis(patient with stable clinical performance and no need to treat can be included in the trial);\n* Chest, abdominal or pericardial effusion that needs anti-cancer intervention;\n* Accompanied with Grade ≥2 diarrhea;\n* Participated in other clinical trials within one month before randomization;\n* Investigator's judgment to exclude.",
+      "healthyVolunteers": false,
+      "maximumAge": "70 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Irinotecan Plus Cisplatin Compared With Etoposide Plus Cisplatin for Extensive Stage Small-cell Lung Cancer",
+      "nctId": "NCT02348450",
+      "officialTitle": "Irinotecan Plus Cisplatin Compared With Etoposide Plus Cisplatin for Extensive Stage Small-cell Lung Cancer: a Multi-center, Randomized, Open Label Study",
+      "orgStudyIdInfo": {
+        "id": "CTONG1404"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Guangdong Association of Clinical Trials"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Progression free survival of first line therapy",
+          "timeFrame": "24 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Overall survival",
+          "timeFrame": "36 months"
+        },
+        {
+          "measure": "Objective Response Rate",
+          "timeFrame": "24 months"
+        },
+        {
+          "measure": "Number of patients experience adverse events",
+          "timeFrame": "36 months"
+        },
+        {
+          "measure": "Progression free survival of second line therapy",
+          "timeFrame": "24 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Guangdong Association of Clinical Trials"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2018-12",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2016-12-05",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-12-02",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2017-02",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2015-02"
+      },
+      "statusVerifiedDate": "2016-12",
+      "studyFirstPostDateStruct": {
+        "date": "2015-01-28",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2014-10-23",
+      "studyFirstSubmitQcDate": "2015-01-22"
+    }
+  }
+}

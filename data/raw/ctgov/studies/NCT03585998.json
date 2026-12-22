@@ -1,0 +1,303 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000613593",
+          "term": "durvalumab"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Concurrent radiotherapy with chemotherapy (Etoposide/Cisplatin) with durvalumab, and followed by consolidation durvalumab",
+          "interventionNames": [
+            "Drug: Durvalumab"
+          ],
+          "label": "Study arm",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Study arm"
+          ],
+          "description": "Concurrent radiotherapy Maintenance therapy",
+          "name": "Durvalumab",
+          "otherNames": [
+            "Etoposide",
+            "Cisplatin"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Samsung Medical Center",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "state": "MA",
+          "zip": "06351"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a single arm Phase II study, in which 4 cycles of chemotherapy (Etoposide and Cisplatin) and durvalumab with thoracic radiotherapy (52.2Gy, 2.1Gy/Fx) start at the 3rd cycle of chemotherapy and durvalumab for limited disease-small cell lung cancer. Four weeks after completion of concurrent chemoradiation therapy, patients will receive durvalumab consolidation monotherapy every 4 weeks until progression of disease or unacceptable toxicity up to the maximum duration of 2 years since enrollment."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 51,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Written informed consent and any locally-required authorization obtained from the subject prior to performing any protocol-related procedures, including screening evaluations\n2. Histologically confirmed small cell lung cancer\n3. Limited disease, defined as disease confined to one hemithorax, the mediastinum, and the bilateral supraclavicular fossae.\n4. Age \\> 19 years at time of study entry\n5. ECOG performance status of 0 to 1\n6. Body weight \\>30kg\n7. Adequate normal organ and marrow function as defined below:\n\n   * Haemoglobin ≥ 9.0 g/dL\n   * Absolute neutrophil count (ANC ≥ 1.5 (or 1.0) x (\\> 1500 per mm3)\n   * Platelet count ≥ 100 (or 75) x 109/L (\\>75,000 per mm3)\n   * Serum bilirubin ≤ 1.5 x institutional upper limit of normal (ULN).\n   * AST (SGOT)/ALT (SGPT) ≤ 2.5 x institutional upper limit of normal unless liver metastases are present, in which case it must be ≤ 5x ULN\n   * Serum creatinine CL\\>40 mL/min by the Cockcroft-Gault formula (Cockcroft and Gault 1976) or by 24-hour urine collection for determination of creatinine clearance:\n\n   Males: Creatinine CL (mL/min) =Weight (kg) x (140 - Age)/ 72 x serum creatinine (mg/dL) Females: Creatinine CL (mL/min) = Weight (kg) x (140 - Age) x 0.85/ 72 x serum creatinine (mg/dL)\n8. Evidence of post-menopausal status or negative urinary or serum pregnancy test for female pre-menopausal patients. Women will be considered post-menopausal if they have been amenorrheic for 12 months without an alternative medical cause. The following age-specific requirements apply:\n\n   * Women \\<50 years of age would be considered post-menopausal if they have been amenorrheic for 12 months or more following cessation of exogenous hormonal treatments and if they have luteinizing hormone and follicle-stimulating hormone levels in the post-menopausal range for the institution or underwent surgical sterilization (bilateral oophorectomy or hysterectomy).\n   * Women ≥50 years of age would be considered post-menopausal if they have been amenorrheic for 12 months or more following cessation of all exogenous hormonal treatments, had radiation-induced menopause with last menses \\>1 year ago, had chemotherapy-induced menopause with last menses \\>1 year ago, or underwent surgical sterilization (bilateral oophorectomy, bilateral salpingectomy or hysterectomy).\n9. Subject is willing and able to comply with the protocol for the duration of the study including undergoing treatment and scheduled visits and examinations including follow up.\n\nExclusion Criteria:\n\n1. Involvement in the planning and/or conduct of the study (applies to both AstraZeneca staff and/or staff at the study site)\n2. Patients with extensive disease small-cell lung cancer\n3. Patients who previously received radiotherapy to the thorax or chemotherapy for small cell lung cancer\n4. Participation in another clinical study with an investigational product at any time\n5. Concurrent enrolment in another clinical study, unless it is an observational (non-interventional) clinical study or during the follow-up period of an interventional study\n6. Any unresolved toxicity NCI CTCAE Grade ≥2 from previous anticancer therapy with the exception of alopecia, vitiligo, and the laboratory values defined in the inclusion criteria\n\n   * Patients with Grade ≥2 neuropathy will be evaluated on a case-by-case basis after consultation with the Study Physician.\n   * Patients with irreversible toxicity not reasonably expected to be exacerbated by treatment with durvalumab may be included only after consultation with the Study Physician.\n7. Any concurrent chemotherapy, IP, biologic, or hormonal therapy for cancer treatment. Concurrent use of hormonal therapy for non-cancer-related conditions (eg, hormone replacement therapy) is acceptable.\n8. Major surgical procedure (as defined by the Investigator) within 28 days prior to the first dose of IP. Note: Local surgery of isolated lesions for palliative intent is acceptable.\n9. History of allogenic organ transplantation.\n10. Active or prior documented autoimmune or inflammatory disorders (including inflammatory bowel disease \\[eg, colitis or Crohn's disease\\], diverticulitis \\[with the exception of diverticulosis\\], systemic lupus erythematosus, Sarcoidosis syndrome, or Wegener syndrome \\[granulomatosis with polyangiitis, Graves' disease, rheumatoid arthritis, hypophysitis, uveitis, etc\\]). The following are exceptions to this criterion:\n\n    * Patients with vitiligo or alopecia\n    * Patients with hypothyroidism (eg, following Hashimoto syndrome) stable on hormone replacement\n    * Any chronic skin condition that does not require systemic therapy\n    * Patients without active disease in the last 5 years may be included but only after consultation with the study physician\n    * Patients with celiac disease controlled by diet alone\n11. Uncontrolled illness, including but not limited to, ongoing or active infection, symptomatic congestive heart failure, uncontrolled hypertension, unstable angina pectoris, cardiac arrhythmia, interstitial lung disease, serious chronic gastrointestinal conditions associated with diarrhea, or psychiatric illness/social situations that would limit compliance with study requirement, substantially increase risk of incurring AEs or compromise the ability of the patient to give written informed consent\n12. History of another primary malignancy except for\n\n    * Malignancy treated with curative intent and with no known active disease ≥3 years before the first dose of IP and of low potential risk for recurrence\n    * Adequately treated non-melanoma skin cancer or lentigo maligna without evidence of disease\n    * Adequately treated carcinoma in situ without evidence of disease\n    * Adequately treated early gastric cancer\n13. Mean QT interval corrected for heart rate using Fridericia's formula (QTcF) ≥470 ms calculated from 3 ECGs (within 15 minutes at 5 minutes apart)\n14. History of active primary immunodeficiency\n15. Active infection including tuberculosis (clinical evaluation that includes clinical history, physical examination and radiographic findings, and TB testing in line with local practice), hepatitis B (known positive HBV surface antigen (HBsAg) result), hepatitis C, or human immunodeficiency virus (positive HIV 1/2 antibodies). Patients with a past or resolved HBV infection (defined as the presence of hepatitis B core antibody \\[anti-HBc\\] and absence of HBsAg) are eligible. Patients positive for hepatitis C (HCV) antibody are eligible only if polymerase chain reaction is negative for HCV RNA.\n16. Current or prior use of immunosuppressive medication within 14 days before the first dose of durvalumab. The following are exceptions to this criterion:\n\n    * Intranasal, inhaled, topical steroids, or local steroid injections (eg, intra articular injection)\n    * Systemic corticosteroids at physiologic doses not to exceed \\<\\<10 mg/day\\>\\> of prednisone or its equivalent\n    * Steroids as premedication for hypersensitivity reactions (eg, CT scan premedication)\n    * Steroids as antiemetics for 5FU/cisplatin chemotherapy\n17. Receipt of live attenuated vaccine within 30 days prior to the first dose of IP. Note: Patients, if enrolled, should not receive live vaccine whilst receiving IP and up to 30 days after the last dose of IP.\n18. Female patients who are pregnant or breastfeeding or male or female patients of reproductive potential who are not willing to employ effective birth control from screening to 90 days after the last dose of durvalumab monotherapy.\n19. Known allergy or hypersensitivity to any of the study drugs or any of the study drug excipients.\n20. Prior randomisation or treatment in a previous durvalumab clinical study regardless of treatment arm assignment.\n21. Judgment by the investigator that the patient is unsuitable to participate in the study and the patient is unlikely to comply with study procedures, restrictions and requirements.",
+      "healthyVolunteers": false,
+      "minimumAge": "19 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Chemoradiation With Durvalumab Followed by Durvalumab Maintenance for Limited Disease Small Cell Lung Cancer",
+      "nctId": "NCT03585998",
+      "officialTitle": "Phase II Trial of Durvalumab (MEDI4736) Maintenance Therapy After Concurrent Chemoradiation Therapy With Durvalumab (MEDI4736) for Limited Disease-small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "2018-01-103"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Samsung Medical Center"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "To evaluate the efficacy of consolidation immunotherapy (Durvalumab) after durvalumab/Etoposide/cisplatin based-CCRT for LD-SCLC",
+          "measure": "Progression free survival",
+          "timeFrame": "1 year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "To evaluate the efficacy of consolidation immunotherapy (Durvalumab) after durvalumab/Etoposide/cisplatin based-CCRT for LD-SCLC",
+          "measure": "Overall survival",
+          "timeFrame": "1 year"
+        },
+        {
+          "description": "To evaluate the safety and tolerability of consolidation immunotherapy (Durvalumab) after durvalumab/Etoposide/cisplatin based-CCRT for LD-SCLC",
+          "measure": "Safety analysis (AEs according to CTCAE version 4.03)",
+          "timeFrame": "1 year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Park S, Noh JM, Choi YL, Chi SA, Kim K, Jung HA, Lee SH, Ahn JS, Ahn MJ, Sun JM. Durvalumab with chemoradiotherapy for limited-stage small-cell lung cancer. Eur J Cancer. 2022 Jul;169:42-53. doi: 10.1016/j.ejca.2022.03.034. Epub 2022 Apr 29.",
+          "pmid": "35500460",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Samsung Medical Center"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Samsung Medical Center",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2021-12-19",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "ACTIVE_NOT_RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-03-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-02-27",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2021-06-19",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2018-06-19",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2020-02",
+      "studyFirstPostDateStruct": {
+        "date": "2018-07-13",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-06-19",
+      "studyFirstSubmitQcDate": "2018-07-12"
+    }
+  }
+}

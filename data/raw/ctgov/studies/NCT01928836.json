@@ -1,0 +1,285 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "1. Aged 40 to 75 years;\n2. Male smoker (≥400 cig/year), female smoker or non-smoker;\n3. Visible lung nodule lesion in the chest (based on local CT result);\n4. Without the indication of biopsy (bronchoscope or percutaneous transthoracic) or surgery.",
+          "label": "Non-suspected lung cancer group"
+        },
+        {
+          "description": "1. Aged 40 to 75 years;\n2. Male smoker (≥400 cig/year), female smoker or non-smoker;\n3. Visible lung cancer lesion in the chest (based on local CT result);\n4. With the indication of biopsy (bronchoscope or percutaneous transthoracic) or surgery.",
+          "label": "Suspected lung cancer group"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Neoplasms"
+      ],
+      "keywords": [
+        "Carcinoma, Non-Small-Cell Lung",
+        "Small Cell Lung Carcinoma",
+        "Biological Markers",
+        "ROC Curve",
+        "Delayed Diagnosis"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "Peking Union Medical College Hospital",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "zip": "100730"
+        },
+        {
+          "city": "Chongqing",
+          "country": "China",
+          "facility": "Third Military Medical University",
+          "geoPoint": {
+            "lat": 29.56026,
+            "lon": 106.55771
+          },
+          "zip": "400037"
+        },
+        {
+          "city": "Hangzhou",
+          "country": "China",
+          "facility": "First Affiliated Hospital of Zhejiang University",
+          "geoPoint": {
+            "lat": 30.29365,
+            "lon": 120.16142
+          },
+          "zip": "310003"
+        },
+        {
+          "city": "Nanjing",
+          "country": "China",
+          "facility": "Nanjing PLA General Hospital",
+          "geoPoint": {
+            "lat": 32.06167,
+            "lon": 118.77778
+          },
+          "zip": "210002"
+        },
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai Zhongshan Hospital",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "zip": "200032"
+        },
+        {
+          "city": "Zhengzhou",
+          "country": "China",
+          "facility": "Henan Provincial Hospital",
+          "geoPoint": {
+            "lat": 34.75778,
+            "lon": 113.64861
+          },
+          "zip": "450000"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to verify clinical utility of a simple blood test comprising of four protein- based markers for risk stratification of patients presenting symptoms related to lung cancer.",
+      "detailedDescription": "The study is a multicenter, prospective case-control research. Totally 1,200 cases will be collected in the hospitals, with 600 cases in control group, which are not suspected as lung cancer from chest CT, and other 600 in suspected group. When inclusion into the two groups, clinical information and 10mL blood sample of the patient will be recorded and tested for cancer biomarkers, biochemical detection and cardiovascular disease biomarkers, etc. The correlation between cancer biomarker panel, CT scan result and clinical pathological diagnosis will be investigated through cases follow up. The sample size estimated above was set up according to sensitivity and specificity of biomarkers in pre-study, based on lung cancer incidence of the population. To compare the diagnostic accuracy among different cancer biomarkers through T-test, Mann-Whitney U and receiver operating characteristic (ROC) curve with SPSS 15.0 software. In statistic analysis, 0.05 is set as the p value for significance. Effectiveness of the four biomarkers panel in lung cancer diagnoses and staging will be analyzed."
+    },
+    "designModule": {
+      "bioSpec": {
+        "description": "10mL blood sample of the patient will be tested for cancer biomarkers, biochemical detection and cardiovascular disease biomarkers, etc.",
+        "retention": "SAMPLES_WITHOUT_DNA"
+      },
+      "designInfo": {
+        "observationalModel": "CASE_CONTROL",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 764,
+        "type": "ACTUAL"
+      },
+      "patientRegistry": true,
+      "studyType": "OBSERVATIONAL",
+      "targetDuration": "1 Year"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Non-suspected lung cancer group (600 cases)\n\n  1. Aged 40 to 75 years;\n  2. Male smoker (≥400 cig/year), female smoker or non-smoker;\n  3. Visible lung nodule lesion in the chest (based on local CT result);\n  4. Without the indication of biopsy (bronchoscope or percutaneous transthoracic) or surgery.\n* Suspected lung cancer group (600 cases)\n\n  1. Aged 40 to 75 years;\n  2. Male smoker (≥400 cig/year), female smoker or non-smoker;\n  3. Visible lung cancer lesion in the chest (based on local CT result);\n  4. With the indication of biopsy (bronchoscope or percutaneous transthoracic) or surgery.\n\nExclusion Criteria:\n\n* Histopathological diagnosis result is unavailable, including patients only have cytology results of pleural effusion;\n* Already treated by chemotherapy or surgery",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "40 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Totally 1,200 cases will be collected in the hospitals, with 600 cases in control group, which are not suspected as lung cancer from chest CT, and other 600 in suspected group."
+    },
+    "identificationModule": {
+      "acronym": "LCBP",
+      "briefTitle": "Risk Stratification of Patients Using the Lung Cancer Biomarker Panel in China",
+      "nctId": "NCT01928836",
+      "officialTitle": "Multicenter Study for Risk Stratification of Patients Presenting With Symptoms Related to Lung Cancer Using the Lung Cancer Biomarker Panel (LCBP) in China",
+      "orgStudyIdInfo": {
+        "id": "CAALC-001-LCBP"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Chinese Alliance Against Lung Cancer"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Incidence rate of lung cancer",
+          "timeFrame": "Up to 1 year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Yang D, Zhang X, Powell CA, Ni J, Wang B, Zhang J, Zhang Y, Wang L, Xu Z, Zhang L, Wu G, Song Y, Tian W, Hu JA, Zhang Y, Hu J, Hong Q, Song Y, Zhou J, Bai C. Probability of cancer in high-risk patients predicted by the protein-based lung cancer biomarker panel in China: LCBP study. Cancer. 2018 Jan 15;124(2):262-270. doi: 10.1002/cncr.31020. Epub 2017 Sep 20.",
+          "pmid": "28940455",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Yang D, Zhou J, Zeng T, Yang Z, Wang X, Hu J, Song Y, Chen L, Peer D, Wang X, Bai C. Serum chemokine network correlates with chemotherapy in non-small cell lung cancer. Cancer Lett. 2015 Aug 28;365(1):57-67. doi: 10.1016/j.canlet.2015.05.001. Epub 2015 May 11.",
+          "pmid": "25976768",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "Shanghai Zhongshan Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "Peking Union Medical College Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "Nanjing PLA General Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "Third Military Medical University"
+        },
+        {
+          "class": "OTHER",
+          "name": "First Affiliated Hospital of Zhejiang University"
+        },
+        {
+          "class": "OTHER",
+          "name": "Henan Provincial People's Hospital"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Chinese Alliance Against Lung Cancer"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Chinese Alliance Against Lung Cancer",
+        "type": "SPONSOR_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2015-01",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2015-05-27",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2015-05-24",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2014-01",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2012-10"
+      },
+      "statusVerifiedDate": "2015-05",
+      "studyFirstPostDateStruct": {
+        "date": "2013-08-27",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2013-08-20",
+      "studyFirstSubmitQcDate": "2013-08-22"
+    }
+  }
+}

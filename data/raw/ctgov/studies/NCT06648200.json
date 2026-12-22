@@ -1,0 +1,382 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D012008",
+          "term": "Recurrence"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D019216",
+          "term": "Metals, Heavy"
+        },
+        {
+          "id": "D004602",
+          "term": "Elements"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D028561",
+          "term": "Transition Elements"
+        },
+        {
+          "id": "D008670",
+          "term": "Metals"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000656314",
+          "term": "toripalimab"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D010984",
+          "term": "Platinum"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "In this arm, patients with extensive-stage small cell lung cancer or relapsed within more than 6 months after SCLC radical treatment will receive 4 circles of toripalimab combined with platinum-based doublet chemotherapy. Then patients received maintenance treatment with toripalimab until the disease progressed.",
+          "interventionNames": [
+            "Drug: Toripalimab",
+            "Drug: Etoposide",
+            "Drug: Platinum"
+          ],
+          "label": "Therapy With Toripalimab Combined With Platinum-based Doublet Chemotherapy",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "In this arm, patients with extensive-stage small cell lung cancer or relapsed within more than 6 months after SCLC radical treatment will receive 4 circles of toripalimab and JS004 combined with platinum-based doublet chemotherapy. Then patients received maintenance treatment with toripalimab and JS004 until the disease progressed.",
+          "interventionNames": [
+            "Drug: JS004",
+            "Drug: Toripalimab",
+            "Drug: Etoposide",
+            "Drug: Platinum"
+          ],
+          "label": "Therapy With Toripalimab and JS004 Combined With Platinum-based Doublet Chemotherapy",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Therapy With Toripalimab and JS004 Combined With Platinum-based Doublet Chemotherapy"
+          ],
+          "description": "Specified dose on specified days.",
+          "name": "JS004",
+          "otherNames": [
+            "tifcemalimab"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Therapy With Toripalimab Combined With Platinum-based Doublet Chemotherapy",
+            "Therapy With Toripalimab and JS004 Combined With Platinum-based Doublet Chemotherapy"
+          ],
+          "description": "Specified dose on specified days.",
+          "name": "Toripalimab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Therapy With Toripalimab Combined With Platinum-based Doublet Chemotherapy",
+            "Therapy With Toripalimab and JS004 Combined With Platinum-based Doublet Chemotherapy"
+          ],
+          "description": "Specified dose on specified days.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Therapy With Toripalimab Combined With Platinum-based Doublet Chemotherapy",
+            "Therapy With Toripalimab and JS004 Combined With Platinum-based Doublet Chemotherapy"
+          ],
+          "description": "Specified dose on specified days.",
+          "name": "Platinum",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer Extensive Stage",
+        "Small Cell Lung Cancer Recurrent"
+      ],
+      "keywords": [
+        "small cell lung cancer",
+        "Toripalimab",
+        "JS004",
+        "Extensive-stage",
+        "Recurrent"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai Pulmonary Hospital",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "state": "China",
+          "zip": "200433"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "For extensive-stage small cell lung cancer (SCLC), platinum-chemotherapy (cisplatin or carboplatin) combined with etoposide as the first-line treatment is recommended. However, the recurrence rate is extremely high after the initial first-line treatment. For those who relapse or progress within more than six minths after the end of the-first-line treatment, chose the current guideline recommendation trearment plan has the poor prognosis. A new immunotherapeutic strategy is needed to achieve better anti-tumor effects. JS004 is a new antibody targeting B and T lymphocyte attenuator (BTLA), which restrains immune cells; function and leads to immune escape of tumor cells. The combination of PD-1 and BTLA antibodies has shown a good therapeutic effect in solid tumors. This trial aims to investigate the efficacy and safety of the therapeutic regimen of toripalimab and JS004 combined with platinum-based doublet chemotherapy in extensive-stage SCLC or relapsed within more than six months after radical treatment SCLC."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "All enrolled patients were randomly assigned to one of two groups. Patients in group 1 received toripalimab combined with etoposide and platinum Chemotherapy; patients in group 2 received toripalimab and JS004 combined with etoposide and platinum Chemotherapy.",
+        "maskingInfo": {
+          "masking": "SINGLE",
+          "whoMasked": [
+            "PARTICIPANT"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 100,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. The patient shall sign the Informed Consent Form;\n2. Aged 18 ≥ years;\n3. Histological or cytological diagnosis of SCLC by needle biopsy or EBUS, and extensive stage or recurrent confirmed by imageological examinations or relapsed within more than six months after radical treatment SCLC;\n4. Eastern Cooperative Oncology Group (ECOG) performance-status score of 0 or 1;\n5. Life expectancy is at least 12 weeks;\n6. At least 1 measurable lesion according to RECIST 1.1;\n7. Patients with good function of other main organs (liver, kidney, blood system, etc.);\n8. Fertile female patients must voluntarily use effective contraceptives from the start of the trial to within 30 days after its completion, and urine or serum pregnancy test results within 7 days prior to enrollment are negative;\n9. Unsterilized male patients must voluntarily use effective contraception during the trial period and for 30 days after its conclusion.\n\nExclusion Criteria:\n\n1. Patients with a malignancy other than SCLC within five years prior to the start of this trial;\n2. Participants with any unstable systemic disease (including uncontrolled hypertension, severe arrhythmia, etc.);\n3. With activate or suspectable autoimmune disease, or autoimmune paracancer syndrome requiring systemic treatment;\n4. Participants who are allergic to the test drug or any auxiliary materials;\n5. Participants with active hepatitis B, hepatitis C or HIV;\n6. Participants with Interstitial lung disease currently;\n7. Pregnant or lactating women;\n8. Any malabsorption;\n9. Participants suffering from nervous system diseases or mental diseases that cannot cooperate;\n10. Other factors that researchers think it is not suitable for enrollment.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Toripalimab and JS004 Combined With Platinum-based Chemotherapy for Relapsed and Extensive-stage Small Cell Lung Cancer",
+      "nctId": "NCT06648200",
+      "officialTitle": "Toripalimab and JS004 Combined With Platinum-based Chemotherapy for Relapsed and Extensive-stage Small Cell Lung Cancer: a Single-center, Randomized Trial",
+      "orgStudyIdInfo": {
+        "id": "LungMate-031"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Shanghai Pulmonary Hospital, Shanghai, China"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "description": "The researchers will consider whether IPD is available to other researchers only after the paper is published.",
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "It is defined as the time (months) from randomization to the first occurrence of disease progression according to RECIST 1.1 or death from any cause short of progression.",
+          "measure": "Progression-free survival (PFS)",
+          "timeFrame": "up to 60 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "ORR is defined according to the RECIST v1.1 criteria.",
+          "measure": "Objective response rate (ORR)",
+          "timeFrame": "up to 30 months"
+        },
+        {
+          "description": "TRAE is defined and classified according to NCI-CTCAE v5.0 in all participants.",
+          "measure": "Treatment-related adverse event (TRAE)",
+          "timeFrame": "Up to 30 months"
+        },
+        {
+          "description": "It is defined as the time (months) from randomization to the death generated by any cause.",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "up to 60 months"
+        },
+        {
+          "description": "The assessment is made according to the Quality of Life Scale for Lung Cancer Patients (EORTC-QLQ-C30 , Version 3). EORTC's QLQ-C30 (V3.0) is a core scale for lung cancer patients, with a total of 43 items. Among them, Item 29 and 30 are divided into seven grades, which are assigned with 1 to 7 scores according to the answer options.",
+          "measure": "Health related quality of life (HRQol)：EORTC-QLQ-C30",
+          "timeFrame": "up to 5 months"
+        },
+        {
+          "description": "The assessment is made according to the Quality of Life Scale for Lung Cancer Patients (LC13, Version 3).The items are divided into 4 grades: Not at All, A Little, Quite a Bit, and Very Much, assigned with 1 to 4 scores respectively. The higher score, the worse quality.",
+          "measure": "Health related quality of life (HRQol)：LC13",
+          "timeFrame": "up to 5 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Shanghai Pulmonary Hospital, Shanghai, China"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Shanghai Pulmonary Hospital, Shanghai, China",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2026-08-29",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-10",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2026-08-29",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2024-11-18",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-10",
+      "studyFirstPostDateStruct": {
+        "date": "2024-10-18",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-10-09",
+      "studyFirstSubmitQcDate": "2024-10-16"
+    }
+  }
+}

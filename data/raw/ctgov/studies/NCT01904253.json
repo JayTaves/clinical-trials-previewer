@@ -1,0 +1,494 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000613803",
+          "term": "trifluridine tipiracil drug combination"
+        },
+        {
+          "id": "C055866",
+          "term": "amrubicin"
+        },
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Drug: TAS-102"
+          ],
+          "label": "TAS-102",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Investigator Choice of Amrubicin (Japan only) or Topotecan (Europe and Japan)",
+          "interventionNames": [
+            "Drug: Amrubicin (Japan)",
+            "Drug: Topotecan (Japan/Europe)"
+          ],
+          "label": "Investigator Choice of Amrubicin or Topotecan",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "TAS-102"
+          ],
+          "description": "35 mg/m2/dose, orally, twice daily on days 1-5 and 8-12 of each 28-day cycle. Number of cycles: until at least one of the discontinuation criteria is met.",
+          "name": "TAS-102",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Investigator Choice of Amrubicin or Topotecan"
+          ],
+          "description": "Patients will receive treatment administered according to the country-specific approved prescribing information",
+          "name": "Amrubicin (Japan)",
+          "otherNames": [
+            "Calsed"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Investigator Choice of Amrubicin or Topotecan"
+          ],
+          "description": "Patients will receive treatment administered according to the country-specific approved prescribing information",
+          "name": "Topotecan (Japan/Europe)",
+          "otherNames": [
+            "Hycamptin",
+            "Hycamtin"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer (SCLC)"
+      ],
+      "keywords": [
+        "Second line Small Cell Lung Cancer, (SCLC), Refractory or Sensitive to First line Platinum based chemotherapy"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Mannheim",
+          "country": "Germany",
+          "facility": "Klinikum Mannheim GmbH Universitaetsklinikum",
+          "geoPoint": {
+            "lat": 49.4891,
+            "lon": 8.46694
+          },
+          "state": "Baden-Wurttemberg"
+        },
+        {
+          "city": "Berlin",
+          "country": "Germany",
+          "facility": "Lungenklinik Heckeshorn- HELIOS Kliniken GmbH",
+          "geoPoint": {
+            "lat": 52.52437,
+            "lon": 13.41053
+          }
+        },
+        {
+          "city": "Großhansdorf",
+          "country": "Germany",
+          "facility": "LungenClinic Grosshansdorf",
+          "geoPoint": {
+            "lat": 53.66528,
+            "lon": 10.28552
+          }
+        },
+        {
+          "city": "Koplin",
+          "country": "Germany",
+          "facility": "Klinikum Koeln-Merheim",
+          "geoPoint": {
+            "lat": 52.11667,
+            "lon": 13.91667
+          }
+        },
+        {
+          "city": "Mainz",
+          "country": "Germany",
+          "facility": "St. Hildegardis-Krankenhaus- Katholisches Klinikum Mainz",
+          "geoPoint": {
+            "lat": 49.98185,
+            "lon": 8.28008
+          }
+        },
+        {
+          "city": "München",
+          "country": "Germany",
+          "facility": "LMU-Campus Innenstadt",
+          "geoPoint": {
+            "lat": 51.60698,
+            "lon": 13.31243
+          }
+        },
+        {
+          "city": "Orbassano",
+          "country": "Italy",
+          "facility": "Azienda Ospedaliero-Universitaria S. Luigi Gonzaga",
+          "geoPoint": {
+            "lat": 45.00547,
+            "lon": 7.53813
+          },
+          "state": "Turin"
+        },
+        {
+          "city": "Aviano",
+          "country": "Italy",
+          "facility": "IRCCS Centro di Riferimento Oncologico di Aviano, Divisione Oncologia Medica A",
+          "geoPoint": {
+            "lat": 46.07056,
+            "lon": 12.59472
+          }
+        },
+        {
+          "city": "Bari",
+          "country": "Italy",
+          "facility": "Istituto Tumori Giovanni Paolo II IRCCS Ospedale Oncologico Bari",
+          "geoPoint": {
+            "lat": 41.12066,
+            "lon": 16.86982
+          }
+        },
+        {
+          "city": "Catania",
+          "country": "Italy",
+          "facility": "Azienda Ospedaliera Univ. Policlinico Gaspare Rodolico",
+          "geoPoint": {
+            "lat": 37.49223,
+            "lon": 15.07041
+          }
+        },
+        {
+          "city": "Cremona",
+          "country": "Italy",
+          "facility": "Azienda Ospedaliera Instituti Ospitalieri di Cremona",
+          "geoPoint": {
+            "lat": 45.13325,
+            "lon": 10.02129
+          }
+        },
+        {
+          "city": "Florence",
+          "country": "Italy",
+          "facility": "Azienda Ospedaliera Universitaria Careggi",
+          "geoPoint": {
+            "lat": 43.77925,
+            "lon": 11.24626
+          }
+        },
+        {
+          "city": "Milan",
+          "country": "Italy",
+          "facility": "IEO Istituto Europeo di Oncologia",
+          "geoPoint": {
+            "lat": 42.78235,
+            "lon": 12.59836
+          }
+        },
+        {
+          "city": "Monza",
+          "country": "Italy",
+          "facility": "Azienda Ospedaliera San Gerardo U.O Oncologia Medica",
+          "geoPoint": {
+            "lat": 45.58005,
+            "lon": 9.27246
+          }
+        },
+        {
+          "city": "Reggio Emilia",
+          "country": "Italy",
+          "facility": "Arcispedale S. Maria Nuova Azienda Ospedaliera di Reggio Emilia",
+          "geoPoint": {
+            "lat": 44.69825,
+            "lon": 10.63125
+          }
+        },
+        {
+          "city": "Sondalo",
+          "country": "Italy",
+          "facility": "A.O.V.V. Ospedale Eugenio Morelli-Sondalo",
+          "geoPoint": {
+            "lat": 46.32983,
+            "lon": 10.3269
+          }
+        },
+        {
+          "city": "Chiba",
+          "country": "Japan",
+          "facility": "National Cancer Center Hospital East",
+          "geoPoint": {
+            "lat": 35.6,
+            "lon": 140.11667
+          },
+          "zip": "277-8577"
+        },
+        {
+          "city": "Fukuoka",
+          "country": "Japan",
+          "facility": "National Kyushi Cancer Center",
+          "geoPoint": {
+            "lat": 33.6,
+            "lon": 130.41667
+          },
+          "zip": "811-1395"
+        },
+        {
+          "city": "Hyōgo",
+          "country": "Japan",
+          "facility": "Hyogo Cancer Center",
+          "geoPoint": {
+            "lat": 43.36667,
+            "lon": 144.43333
+          },
+          "zip": "673-8588"
+        },
+        {
+          "city": "Saitama",
+          "country": "Japan",
+          "facility": "Saitama Cancer Center",
+          "geoPoint": {
+            "lat": 35.90807,
+            "lon": 139.65657
+          },
+          "zip": "362-0806"
+        },
+        {
+          "city": "Shizuoka",
+          "country": "Japan",
+          "facility": "Shizuoka Cancer Center",
+          "geoPoint": {
+            "lat": 34.98333,
+            "lon": 138.38333
+          },
+          "zip": "411-8777"
+        },
+        {
+          "city": "Tokyo",
+          "country": "Japan",
+          "facility": "Nippon Medical School Hospital",
+          "geoPoint": {
+            "lat": 35.6895,
+            "lon": 139.69171
+          },
+          "zip": "113-8603"
+        },
+        {
+          "city": "Tokyo",
+          "country": "Japan",
+          "facility": "Cancer Institute Hospital of Japanese Foundation for Cancer Research",
+          "geoPoint": {
+            "lat": 35.6895,
+            "lon": 139.69171
+          },
+          "zip": "135-8550"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this trial is to compare the effects of TAS-102 with either amrubicin or topotecan (drugs used in Small Cell Lung Cancer) on lung cancer to find out the effects on survival, how much time may pass without disease progression, and the safety of TAS-102.",
+      "detailedDescription": "This is a multicenter, open-label, two-arm, randomized Phase 2 study of TAS-102 versus Investigator's choice of therapy in patients requiring second-line chemotherapy for SCLC refractory or sensitive to first-line platinum-based chemotherapy. Investigator's choice of therapy is defined as second-line chemotherapy with IV topotecan (Europe/Japan) or IV amrubicin (Japan). Patients will be stratified by response to first-line platinum-based chemotherapy (sensitive vs refractory). Sensitive patients are defined as patients who did not progress within 90 days after the last dose, and refractory patients are defined as patients who never responded or who responded but had radiologic progression \\< 90 days after the last dose."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 18,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Has provided written informed consent\n2. Is ≥18 years of age for patients enrolled in Europe; or ≥20 years of age for patients enrolled in Japan\n3. Has definitive histologically or cytologically confirmed SCLC (limited or extensive disease)\n4. Has progressed or had recurrence within 30 days prior to randomization\n5. Has at least one measurable lesion, as defined by RECIST criteria version 1.1\n6. ECOG performance status of 0, 1, or 2\n7. Is able to take medications orally\n8. Has adequate organ function (bone marrow, kidney and liver)\n9. Women of childbearing potential must have a negative pregnancy test and must agree to adequate birth control if conception is possible. Males must agree to adequate birth control.\n\nExclusion Criteria:\n\n1. Has cerebral metastases (unless metastases have been treated and controlled, metastases have been stable for at least 2-months post-intervention, and patient is not receiving corticosteroid treatment)\n2. Certain serious illnesses or medical condition(s)\n3. Has had certain other recent treatment e.g. major surgery, anticancer therapy, extended field radiation, received investigational agent, within the specified time frames prior to study drug administration\n4. Has received TAS-102\n5. Has unresolved toxicity of greater than or equal to CTCAE Grade 2 attributed to any prior therapies\n6. Is a pregnant or lactating female",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Phase 2 Study Comparing TAS-102 Versus Topotecan or Amrubicin to Treat Small Cell Lung Cancer Following Platinum-Based Chemotherapy",
+      "nctId": "NCT01904253",
+      "officialTitle": "An Open-Label, Randomized, Phase 2 Study Comparing TAS-102 Versus Topotecan or Amrubicin in Patients Requiring Second-Line Chemotherapy for Small Cell Lung Cancer That is Refractory or Sensitive to First-Line Platinum-Based Chemotherapy",
+      "orgStudyIdInfo": {
+        "id": "TPU-TAS-102-201"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Taiho Oncology, Inc."
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2012-004793-26",
+          "type": "EUDRACT_NUMBER"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Tumor assessments will be performed using Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1 every 6 weeks during study treatment, and every 8 weeks after treatment is completed. Tumor assessments will be performed from Day 1, Cycle 1 until radiologic progression develops or the start of new anticancer treatment, for up to 12 months after the last patient is randomized or until the target number of events (deaths) is met.",
+          "measure": "Progression-free survival",
+          "timeFrame": "Every 6 weeks from the start of study treatment (Day 1, Cycle 1). Tumor assessments will be performed until radiologic progression develops or the start of new anticancer treatment."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Overall survival",
+          "timeFrame": "Survival status will be collected at 8-week intervals until death, for up to 12 months after the first dose of study medication for the last patient randomized or until the target number of events (deaths) is met, whichever is later."
+        },
+        {
+          "description": "Standard safety monitoring will be performed and adverse events will be graded using the National Cancer Institute (NCI) Common Terminology Criteria for Adverse Events (CTCAE) version 4.03",
+          "measure": "Safety monitoring including adverse events, vital signs, and laboratory assessments",
+          "timeFrame": "Through 30 days following last administration of study medication or until initiation of new anticancer treatment"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Scagliotti G, Nishio M, Satouchi M, Valmadre G, Niho S, Galetta D, Cortinovis D, Benedetti F, Yoshihara E, Makris L, Inoue A, Kubota K. A phase 2 randomized study of TAS-102 versus topotecan or amrubicin in patients requiring second-line chemotherapy for small cell lung cancer refractory or sensitive to frontline platinum-based chemotherapy. Lung Cancer. 2016 Oct;100:20-23. doi: 10.1016/j.lungcan.2016.06.023. Epub 2016 Jun 27.",
+          "pmid": "27597276",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Taiho Pharmaceutical Co., Ltd."
+        }
+      ],
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Taiho Oncology, Inc."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2014-06",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-09-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-08-30",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2014-06",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2013-07"
+      },
+      "statusVerifiedDate": "2024-08",
+      "studyFirstPostDateStruct": {
+        "date": "2013-07-22",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2013-07-12",
+      "studyFirstSubmitQcDate": "2013-07-17",
+      "whyStopped": "The preliminary data does not suggest any safety signal, but an ad hoc interim analysis showed an imbalance of PFS between the two arms"
+    }
+  }
+}

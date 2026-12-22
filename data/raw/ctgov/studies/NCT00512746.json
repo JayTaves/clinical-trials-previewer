@@ -1,0 +1,444 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D011230",
+          "term": "Precancerous Conditions"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D019411",
+          "term": "Clinical Laboratory Techniques"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        },
+        {
+          "id": "D060733",
+          "term": "Electromagnetic Radiation"
+        },
+        {
+          "id": "D055590",
+          "term": "Electromagnetic Phenomena"
+        },
+        {
+          "id": "D060328",
+          "term": "Magnetic Phenomena"
+        },
+        {
+          "id": "D055585",
+          "term": "Physical Phenomena"
+        },
+        {
+          "id": "D011827",
+          "term": "Radiation"
+        },
+        {
+          "id": "D011839",
+          "term": "Radiation, Ionizing"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D003584",
+          "term": "Cytological Techniques"
+        },
+        {
+          "id": "D014965",
+          "term": "X-Rays"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Screened arm",
+          "interventionNames": [
+            "Other: cytology and cytometry specimen collection procedure",
+            "Other: Chest x ray",
+            "Procedure: Autofluorescence bronchoscopy",
+            "Procedure: CT scan"
+          ],
+          "label": "Surveillance",
+          "type": "OTHER"
+        },
+        {
+          "description": "Control arm",
+          "interventionNames": [
+            "Other: Chest x ray"
+          ],
+          "label": "Control",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Surveillance"
+          ],
+          "description": "Samples tested and further interventions added if positive",
+          "name": "cytology and cytometry specimen collection procedure",
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "Control",
+            "Surveillance"
+          ],
+          "description": "Patients not diagnosed with lung cancer during the course of the study, will be offered an exit chest x-ray after 5 years or sooner if they withdraw from the trial before 5 years. This could help identify a lung cancer that may not have been associated with symptoms earlier.",
+          "name": "Chest x ray",
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "Surveillance"
+          ],
+          "description": "The bronchial tree will be inspected first under white light and then under blue light. All areas that appear abnormal will initially be documented and only sampled when the bronchoscopic examination has been completed.",
+          "name": "Autofluorescence bronchoscopy",
+          "otherNames": [
+            "AFB"
+          ],
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Surveillance"
+          ],
+          "description": "All patients with abnormal sputum cytology and/or cytometry will undergo low dose spiral CT without contrast.",
+          "name": "CT scan",
+          "type": "PROCEDURE"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer",
+        "Precancerous Condition"
+      ],
+      "keywords": [
+        "small cell lung cancer",
+        "non-small cell lung cancer",
+        "precancerous condition"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Cambridge",
+          "country": "United Kingdom",
+          "facility": "Papworth Hospital",
+          "geoPoint": {
+            "lat": 52.2,
+            "lon": 0.11667
+          },
+          "state": "England",
+          "zip": "CB23 3RE"
+        },
+        {
+          "city": "Coventry",
+          "country": "United Kingdom",
+          "facility": "Walsgrave Hospital",
+          "geoPoint": {
+            "lat": 52.40656,
+            "lon": -1.51217
+          },
+          "state": "England",
+          "zip": "CV2 2DX"
+        },
+        {
+          "city": "Leeds",
+          "country": "United Kingdom",
+          "facility": "Leeds General Infirmary",
+          "geoPoint": {
+            "lat": 53.79648,
+            "lon": -1.54785
+          },
+          "state": "England",
+          "zip": "LS1 3EX"
+        },
+        {
+          "city": "Leicester",
+          "country": "United Kingdom",
+          "facility": "University Hospitals of Leicester NHS Trust",
+          "geoPoint": {
+            "lat": 52.6386,
+            "lon": -1.13169
+          },
+          "state": "England",
+          "zip": "LE3 9QP"
+        },
+        {
+          "city": "London",
+          "country": "United Kingdom",
+          "facility": "Chelsea Westminster Hospital",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          },
+          "state": "England",
+          "zip": "SW10 9NH"
+        },
+        {
+          "city": "London",
+          "country": "United Kingdom",
+          "facility": "Royal Brompton Hospital",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          },
+          "state": "England",
+          "zip": "SW3 6NP"
+        },
+        {
+          "city": "London",
+          "country": "United Kingdom",
+          "facility": "University College Hospital - London",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          },
+          "state": "England",
+          "zip": "WC1E 5DB"
+        },
+        {
+          "city": "Manchester",
+          "country": "United Kingdom",
+          "facility": "Wythenshawe Hospital",
+          "geoPoint": {
+            "lat": 53.48095,
+            "lon": -2.23743
+          },
+          "state": "England",
+          "zip": "M23 9LT"
+        },
+        {
+          "city": "Sunderland",
+          "country": "United Kingdom",
+          "facility": "Sunderland Royal Hospital",
+          "geoPoint": {
+            "lat": 54.90465,
+            "lon": -1.38222
+          },
+          "state": "England",
+          "zip": "SR4 7TP"
+        },
+        {
+          "city": "Belfast",
+          "country": "United Kingdom",
+          "facility": "Respiratory Research Office Belfast City Hospital",
+          "geoPoint": {
+            "lat": 54.59682,
+            "lon": -5.92541
+          },
+          "state": "Northern Ireland",
+          "zip": "BT9 7AB"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "RATIONALE: Screening tests or exams may help doctors find lung cancer sooner, when it may be easier to treat.\n\nPURPOSE: This randomized clinical trial is studying screening tests or exams to see how well they work compared to usual care in finding early stage lung cancer in current or past smokers with chronic obstructive pulmonary disease.",
+      "detailedDescription": "OBJECTIVES:\n\nPrimary\n\n* To show that the proportion of lung cancer diagnosed at stage I or II is significantly greater in the surveillance arm than in the control arm.\n\nSecondary\n\n* Establish whether sputum cytology and/or cytometry can be employed to stratify patients with chronic obstructive pulmonary disease (COPD) according to their risk of developing incidence lung cancer.\n* Identify patients with pre-invasive lesions in their airways and examine the risk of developing lung cancer in patients harboring these lesions.\n* Provide an opportunity to archive blood samples from patients under surveillance to enable the identification of markers of disease progression.\n* Examine the compliance of regular screening among patients in this high-risk group.\n* Determine the proportion of patients in which it is not possible to provide a sputum screening result.\n\nOUTLINE: This is a randomized, controlled, multicenter study. Patients are stratified according to recruiting site, age, gender, smoking history (current vs ex-smoker) and severity of chronic obstructive pulmonary disease (COPD) (mild vs moderate). Patients are randomized to 1 of 2 arms.\n\n* Control arm: Patients are managed according to the usual practice of their hospital or general practice for their COPD treatment. They undergo no particular investigations except those that may arise due to a change in their clinical condition. Those patients who are not diagnosed with lung cancer during the course of the study are offered a chest x-ray after 5 years of follow-up.\n* Surveillance arm: Patients undergo surveillance for 5 years. A sputum sample is collected for cytology and cytometry. If the sputum sample is normal the patient is asked to provide a sputum sample annually. If the sputum sample is abnormal the patient undergoes an annual spiral CT scan followed by autofluorescence bronchoscopy. At bronchoscopy, the following samples are taken: bronchial washings, bronchial brushings, and bronchial biopsies. Bronchoscopy is repeated every 4-12 months depending upon the histology results. If an invasive lesion is found, the patient is referred for treatment via the normal hospital systems. Any remaining sputum sample is stored frozen as part of the tissue bank associated with this trial.\n\nPeer Reviewed and Funded or Endorsed by Cancer Research UK."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "SCREENING"
+      },
+      "enrollmentInfo": {
+        "count": 1569,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "DISEASE CHARACTERISTICS:\n\nInclusion criteria:\n\n* Meets 1 of the following criteria:\n\n  * Current smoker, defined as ≥ a 20 pack year smoking history and/or 20 year duration of smoking\n  * Ex-smoker who has quit smoking within the past 8 years AND has ≥ a 20 pack year smoking history and/or 20 year duration of smoking\n* Mild to moderate chronic obstructive pulmonary disease (COPD) as defined by the GOLD criteria\n\n  * Mild COPD: FEV\\_1/forced vital capacity (FVC) \\< 70%; FEV\\_1 ≥ 80% of predicted\\*\n  * Moderate COPD: FEV\\_1/FVC \\< 70%; FEV\\_1 50-80% of predicted\\* NOTE: \\*Spirometric values will be obtained post bronchodilator according to the recommendations in the GOLD criteria\n\nExclusion criteria:\n\n* Inadequate lung function (FEV\\_1 \\< 50% of predicted after bronchodilator)\n\nPATIENT CHARACTERISTICS:\n\nInclusion criteria:\n\n* Life expectancy must be at least 5 years\n\nExclusion criteria:\n\n* History of malignant disease within the past 5 years except non-melanomatous skin cancers\n* Other serious co-morbidity\n* Evidence of severe or uncontrolled systemic diseases that, in the view of the investigator, makes it undesirable for the patient to participate in this trial\n* Any disorder making reliable informed consent impossible\n* Unlikely to co-operate with a 5 year follow-up\n\nPRIOR CONCURRENT THERAPY:\n\n* Patients may receive all concurrent therapy deemed to provide adequate care as decided by their medical doctors",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Screening for Lung Cancer in Current or Past Smokers With Chronic Obstructive Pulmonary Disease",
+      "nctId": "NCT00512746",
+      "officialTitle": "A Randomised Controlled Trial of Surveillance for the Early Detection of Lung Cancer in an at Risk Group [Lung-SEARCH Trial]",
+      "orgStudyIdInfo": {
+        "id": "CDR0000558413"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "University College, London"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "CRUK-BRD/06/10"
+        },
+        {
+          "id": "EU-20738"
+        },
+        {
+          "id": "ISRCTN80745975"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "In the control arm, it is expected that only 15% of cancers will be detected early. In the surveillance arm, we expect that at the time of the first screen, the detection rate of prevalence cancers will be about 3%, from data reported in CT screening studies",
+          "measure": "Proportion of lung cancer that is diagnosed as stage I or II",
+          "timeFrame": "5 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Uptake of screening (the proportion of patients in the surveillance arm who undergo annual screening, among those invited to attend)",
+          "timeFrame": "5 Years"
+        },
+        {
+          "measure": "Proportion of patients in the surveillance arm who have abnormal sputum cytology",
+          "timeFrame": "5 Years"
+        },
+        {
+          "measure": "Proportion of patients in the surveillance arm who have abnormal sputum cytometry",
+          "timeFrame": "5 Years"
+        },
+        {
+          "measure": "Death from lung cancer",
+          "timeFrame": "Up to 15 years"
+        },
+        {
+          "measure": "Proportion of failed sputum samples (i.e., where it is not possible to obtain adequate sputum samples)",
+          "timeFrame": "5 Years"
+        },
+        {
+          "measure": "Prevalence of pre-invasive disease in patients in the surveillance arm with abnormal cytometry",
+          "timeFrame": "5 Years"
+        },
+        {
+          "measure": "Number of patients in the surveillance arm with pre-invasive lesions who develop lung cancer locally and at remote sites within the lung",
+          "timeFrame": "5 Years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Spiro SG, Hackshaw A; LungSEARCH Collaborative Group. Research in progress--LungSEARCH: a randomised controlled trial of surveillance for the early detection of lung cancer in a high-risk group. Thorax. 2016 Jan;71(1):91-3. doi: 10.1136/thoraxjnl-2015-207433. Epub 2015 Jul 2.",
+          "pmid": "26138736",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "University College, London"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2011-12-21",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2011-12-20",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2011-03",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2007-08"
+      },
+      "statusVerifiedDate": "2011-12",
+      "studyFirstPostDateStruct": {
+        "date": "2007-08-08",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2007-08-06",
+      "studyFirstSubmitQcDate": "2007-08-06"
+    }
+  }
+}

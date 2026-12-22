@@ -1,0 +1,250 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D003841",
+          "term": "Deoxycytidine"
+        },
+        {
+          "id": "D003562",
+          "term": "Cytidine"
+        },
+        {
+          "id": "D011741",
+          "term": "Pyrimidine Nucleosides"
+        },
+        {
+          "id": "D011743",
+          "term": "Pyrimidines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000093542",
+          "term": "Gemcitabine"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "gemcitabine 1000mg/m2，d1，d8，Q3W",
+          "interventionNames": [
+            "Drug: gemcitabine"
+          ],
+          "label": "gemcitabine",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "observation",
+          "interventionNames": [
+            "Other: observation group"
+          ],
+          "label": "observation group",
+          "type": "OTHER"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "gemcitabine"
+          ],
+          "description": "gemcitabine 1000mg/m2，d1，d8，Q3W",
+          "name": "gemcitabine",
+          "otherNames": [
+            "gemcitabine 1000mg/m2，d1，d8，Q3W"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "observation group"
+          ],
+          "description": "observation group",
+          "name": "observation group",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Progression free Survival"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Cancer hospital Fudan University",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "state": "Shanghai Municipality",
+          "status": "RECRUITING",
+          "zip": "200032"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to Evaluate and compare safety and efficacy of Gemcitabine Maintenance Treatment in Patients With Extensive SCLC Patients Receiving Etoposide Combined With Platinum Based First-line Chemotherapy",
+      "detailedDescription": "from the first cycle of treatment (day one) to two month after the last cycle"
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 160,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. ≥18 years\n2. PS=0,1,2\n3. Patients who were diagnosed by the histologic, cytologic diagnosis of extensive small cell lung cancer\n4. Patients received Etoposide combined with platinum based first-line chemotherapy 6 cycles and there is evidence show the patent is PR/CR/SD\n5. Expected lifetime\\>12 weeks\n6. Signed written informed consent\n\nExclusion Criteria:\n\nSmall cell lung cancer non small cell hybrid Women during pregnancy or lactation previously treated with two or more than two kinds of treatment Any non remission of \\>CTCAE caused tumor treatment past grade 2 toxicity Ccr\\<30 ml/min (calculated by Cockcroft-Gault formula) hepatic insufficiency：\n\n1. Tbil\\> 1.5×ULN\n2. ALT and AST \\> 2.5×ULN (Patients with liver metastasis\\>5×ULN) Alkaline phosphatase\\>2.5 ×ULN(Patients with liver metastasis\\>5×ULN)\n3. Severe symptomatic heart disease\n4. Symptomatic brain metastases\n5. In the last 5 years have been or are suffering from other histological types of malignant tumor\n6. There are serious or uncontrolled systemic diseases\n7. During the study period planned radiotherapy on target lesion\n8. During the study period, plans to use other antineoplastic therapy\n9. Clinical study on treatment of 30 days beginning period prior to participate in any study drug",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Study of Gemcitabine Maintenance Treatment in Patients With Extensive SCLC Patients",
+      "nctId": "NCT02039518",
+      "officialTitle": "Randomized Controlled Trial of Gemcitabine Maintenance Treatment in Patients With Extensive SCLC Patients Receiving Etoposide Combined With Platinum Based First-line Chemotherapy",
+      "orgStudyIdInfo": {
+        "id": "WXH-gemcitabine-SCLC"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Fudan University"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Progression-free survival (PFS)",
+          "timeFrame": "from the first cycle of treatment (day one) to two month after the last cycle"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Fudan University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Fudan University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2017-06",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2014-01-17",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2014-01-15",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2017-06",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2013-12"
+      },
+      "statusVerifiedDate": "2014-01",
+      "studyFirstPostDateStruct": {
+        "date": "2014-01-17",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2013-12-30",
+      "studyFirstSubmitQcDate": "2014-01-15"
+    }
+  }
+}

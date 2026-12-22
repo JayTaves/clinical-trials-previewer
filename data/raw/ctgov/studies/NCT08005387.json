@@ -1,0 +1,375 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D007090",
+          "term": "Image Interpretation, Computer-Assisted"
+        },
+        {
+          "id": "D003952",
+          "term": "Diagnostic Imaging"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D011856",
+          "term": "Radiographic Image Enhancement"
+        },
+        {
+          "id": "D007089",
+          "term": "Image Enhancement"
+        },
+        {
+          "id": "D010781",
+          "term": "Photography"
+        },
+        {
+          "id": "D011859",
+          "term": "Radiography"
+        },
+        {
+          "id": "D014056",
+          "term": "Tomography, X-Ray"
+        },
+        {
+          "id": "D014054",
+          "term": "Tomography"
+        },
+        {
+          "id": "D001706",
+          "term": "Biopsy"
+        },
+        {
+          "id": "D003581",
+          "term": "Cytodiagnosis"
+        },
+        {
+          "id": "D003584",
+          "term": "Cytological Techniques"
+        },
+        {
+          "id": "D019411",
+          "term": "Clinical Laboratory Techniques"
+        },
+        {
+          "id": "D013048",
+          "term": "Specimen Handling"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D014057",
+          "term": "Tomography, X-Ray Computed"
+        },
+        {
+          "id": "D000073890",
+          "term": "Liquid Biopsy"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants will receive standard low-dose computed tomography (LDCT) lung cancer screening and undergo a blood draw for liquid biopsy testing.",
+          "interventionNames": [
+            "Diagnostic Test: Low-Dose Computed Tomography (LDCT)",
+            "Diagnostic Test: Liquid Biopsy"
+          ],
+          "label": "ARM 1 (LDCT + LB)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants will receive standard low-dose computed tomography (LDCT) lung cancer screening without liquid biopsy testing.",
+          "interventionNames": [
+            "Diagnostic Test: Low-Dose Computed Tomography (LDCT)"
+          ],
+          "label": "ARM 2 (LDCT Only)",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "ARM 1 (LDCT + LB)",
+            "ARM 2 (LDCT Only)"
+          ],
+          "description": "Low-dose computed tomography (LDCT) is a noninvasive imaging test that uses low-dose radiation to screen for lung cancer in individuals at increased risk. Participants assigned to both study arms will undergo LDCT screening as part of the study.",
+          "name": "Low-Dose Computed Tomography (LDCT)",
+          "type": "DIAGNOSTIC_TEST"
+        },
+        {
+          "armGroupLabels": [
+            "ARM 1 (LDCT + LB)"
+          ],
+          "description": "A blood sample is collected for DELFI liquid biopsy testing and analyzed for circulating biomarkers associated with lung cancer. The test is performed in addition to standard low-dose computed tomography (LDCT) screening.",
+          "name": "Liquid Biopsy",
+          "type": "DIAGNOSTIC_TEST"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer (NSCLC)",
+        "Lung Cancer (SCLC)",
+        "Lung Neoplasms",
+        "Lung Cancer Screening"
+      ],
+      "keywords": [
+        "lung cancer",
+        "Liquid Biopsy",
+        "Small Cell Lung Cancer",
+        "Non-Small Cell Lung Cancer",
+        "Early Cancer Detection",
+        "Lung Cancer Screening",
+        "Low-Dose Computed Tomography",
+        "Lung Neoplasms"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "Baylor College of Medicine",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "zip": "77030"
+        },
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "Baylor St. Luke's Medical Center (BSLMC)",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "zip": "77030"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The LANTERN Trial is a randomized, two-arm controlled study evaluating whether the addition of a blood-based liquid biopsy test to standard low-dose computed tomography (LDCT) lung cancer screening improves screening participation and enhances lung cancer detection among individuals eligible for lung cancer screening. Participants will be randomized to receive either LDCT plus liquid biopsy or LDCT alone. The study will assess screening completion, feasibility, participant-reported outcomes, and lung cancer detection outcomes.",
+      "detailedDescription": "Lung cancer remains the leading cause of cancer-related mortality, and low-dose computed tomography (LDCT) screening has been shown to reduce lung cancer mortality among high-risk individuals. Despite established screening recommendations, uptake of LDCT screening remains suboptimal in many eligible populations.\n\nThe LANTERN Trial is a randomized, two-arm controlled study designed to evaluate whether the addition of a blood-based liquid biopsy test to standard LDCT screening can improve participation in lung cancer screening and support the detection of lung cancer among screening-eligible individuals. Participants will be randomized to receive either LDCT screening plus liquid biopsy testing or LDCT screening alone.\n\nThe study will evaluate the impact of the combined screening approach on screening completion, feasibility of implementing liquid biopsy in a screening program, participant-reported outcomes, and lung cancer detection. Findings from this study may help inform strategies to improve the effectiveness and accessibility of lung cancer screening programs."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Eligible participants will be randomized 1:1 to either low-dose computed tomography (LDCT) screening plus liquid biopsy or LDCT screening alone. Outcomes related to screening completion, feasibility, and lung cancer detection will be compared between the parallel study groups.",
+        "maskingInfo": {
+          "masking": "NONE",
+          "maskingDescription": "This is an open-label study. Participants and study personnel are aware of the assigned screening strategy (LDCT plus liquid biopsy or LDCT alone)."
+        },
+        "primaryPurpose": "SCREENING"
+      },
+      "enrollmentInfo": {
+        "count": 500,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Eligible for LDCT-based LCS with no chest CT in the prior 12 months.\n* Age: 50-80 years\n* \\>20 pack-years smoking history\n* Willing to provide a blood sample\n* English or Spanish speaking\n\nExclusion Criteria:\n\n* Symptoms suggestive of lung cancer\n* Chest CT chest or PET/CT within the prior 12 months\n* Cancer diagnosis within the past 5 years (excluding non-melanoma skin cancer)",
+      "healthyVolunteers": false,
+      "maximumAge": "80 Years",
+      "minimumAge": "50 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "LANTERN",
+      "briefTitle": "Longitudinal Analysis of Nodule Detection and Treatment Using Emerging Technologies for Respiratory Neoplasms",
+      "nctId": "NCT08005387",
+      "officialTitle": "Longitudinal Analysis of Nodule Detection and Treatment Using Emerging Technologies for Respiratory Neoplasms (LANTERN Trial); A Randomized Two-armed Controlled Trial for Lung Cancer Screening (With and Without Liquid Biopsy to Inform and Expanded Program)",
+      "orgStudyIdInfo": {
+        "id": "H-60111"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Baylor College of Medicine"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "Baylor College of Medicine",
+          "id": "H-60111",
+          "type": "OTHER"
+        },
+        {
+          "domain": "Baylor College of Medicine",
+          "id": "LANTERN",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "To compare the proportion of participants who complete low-dose computed tomography (LDCT) lung cancer screening among those randomized to LDCT plus liquid biopsy versus LDCT alone.",
+          "measure": "Low-Dose Computed Tomography (LDCT) Screening Completion Rate Assessed by Medical Record Review and Participant Follow-up",
+          "timeFrame": "6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Proportion of participants randomized to the LDCT plus liquid biopsy arm who complete liquid biopsy testing.",
+          "measure": "Proportion of Participants Completing Liquid Biopsy (LB) Blood Sample Collection, Assessed Through Study Records",
+          "timeFrame": "6 months"
+        },
+        {
+          "description": "Participant satisfaction with the lung cancer screening process and liquid biopsy testing, as applicable.",
+          "measure": "Participant Satisfaction with the Lung Cancer Screening Navigation Program Assessed by Participant Questionnaire (Range: 1-4)",
+          "timeFrame": "6 months"
+        },
+        {
+          "description": "Change in cancer worry scores from baseline to follow-up among study participants.",
+          "measure": "Change in Cancer Worry Scale (CWS) Score From Baseline to 6 Months",
+          "timeFrame": "6 months"
+        },
+        {
+          "description": "Proportion of participants with one or more lung nodules identified on low-dose computed tomography (LDCT) screening.",
+          "measure": "Proportion of Participants with Lung Nodules Detected on Low-Dose Computed Tomography (LDCT) Screening",
+          "timeFrame": "Up to 6 months"
+        },
+        {
+          "description": "Proportion of participants diagnosed with Stage I or Stage II lung cancer.",
+          "measure": "Proportion of Participants Diagnosed with Early-Stage Lung Cancer Through Low-Dose Computed Tomography (LDCT) Screening",
+          "timeFrame": "Up to 6 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": true,
+      "isFdaRegulatedDrug": false,
+      "isUnapprovedDevice": true,
+      "isUsExport": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Merck Sharp & Dohme LLC"
+        },
+        {
+          "class": "OTHER",
+          "name": "Baylor College of Medicine"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Baylor College of Medicine"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Baylor College of Medicine",
+        "type": "SPONSOR_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2029-07-01",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-12-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-12-10",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2029-06-01",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2027-01-01",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2026-12",
+      "studyFirstPostDateStruct": {
+        "date": "2026-12-21",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-12-01",
+      "studyFirstSubmitQcDate": "2026-12-10"
+    }
+  }
+}

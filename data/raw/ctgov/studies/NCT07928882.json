@@ -1,0 +1,353 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Yishen Qutong Granules administered at 10g per dose, three times daily, in conjunction with immunotherapy plus etoposide and platinum-based first-line treatment.",
+          "interventionNames": [
+            "Drug: Yishen Qutong Granules"
+          ],
+          "label": "Treatment group(Yishen Qutong Granules)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "In parallel with immunotherapy plus etoposide and platinum-based first-line treatment, administer a simulated formulation of Yishen Qutong Granules (1/10 Yishen Qutong Granules), 10g per dose, three times daily.",
+          "interventionNames": [
+            "Drug: Yishen Qutong Simulant Granules"
+          ],
+          "label": "Control group(Placebo)",
+          "type": "PLACEBO_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Treatment group(Yishen Qutong Granules)"
+          ],
+          "description": "The patent prescription of Professor Feng Li, the head of the Department of Traditional Chinese Medicine at the Cancer Hospital of the Chinese Academy of Medical Sciences.",
+          "name": "Yishen Qutong Granules",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Control group(Placebo)"
+          ],
+          "description": "Yishen Qutong Simulant Granules is a preparation with one-tenth the dosage of Yishen Qutong Granules.",
+          "name": "Yishen Qutong Simulant Granules",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "SCLC, Extensive Stage"
+      ],
+      "keywords": [
+        "Traditional Chinese Medicine",
+        "Extensive-stage small cell lung cancer (SCLC)",
+        "multicenter randomized controlled trial",
+        "Clinical trial"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "National Cancer Center/Cancer Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "state": "Beijing Municipality",
+          "zip": "100021"
+        },
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "Cancer Hospital, Chinese Academy of Medical Sciences/Peking Union Medical College",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "state": "Chaoyang",
+          "zip": "100021"
+        },
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "National Cancer Center/Cancer Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "zip": "100700"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Small cell lung cancer (SCLC) is a highly aggressive neuroendocrine malignancy. Approximately 70% of patients are diagnosed with extensive-stage disease, and only a subset of patients benefit from immunotherapy. Under the leadership of Academician Sun Yan, the principal investigator, our research group previously relied on the Big Data Platform of the National Cancer Center and undertook major projects including those from the National Administration of Traditional Chinese Medicine, the Beijing Administration of Traditional Chinese Medicine for collaborative of major and difficult diseases with integrated traditional Chinese and Western medicine, as well as the National Key R\\&D Program. A randomized controlled trial (RCT) of 600 cases demonstrated that the traditional Chinese medicine \"Fuzheng Jiedu Huayu\" (strengthening vital energy, detoxifying, and resolving stasis) combined with chemotherapy and immunotherapy synergistically improved progression-free survival and disease control rate in patients with extensive-stage SCLC. Building on this foundation, the current project will enroll 224 patients with extensive-stage SCLC (1:1 ratio). On the basis of first-line treatment with immunotherapy plus platinum-based agents and etoposide, patients will be administered either \"Fuzheng Jiedu Huayu\" traditional Chinese medicine or a placebo. The study will employ objective response rate, progression-free survival, and overall survival as outcome measures, conducting a multicenter, large-sample RCT. Additionally, a multimodal database of no less than 1000 cases will be established, striving to obtain an IND approval, thereby contributing to the realization of the goal set forth in the \"Healthy China 2030\" Planning Outline: \"By 2030, increase the overall 5-year cancer survival rate by 15%.\""
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "TRIPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 224,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Meets the diagnostic criteria for ES-SCLC by pathology and imaging, as well as the diagnostic criteria of Traditional Chinese Medicine for Kidney Deficiency and Vital Essence Depletion with Stasis-Toxin Stagnation.\n2. No prior Western medical anti-tumor therapy, with evaluable lesions;\n3. Planned to receive at least 2 cycles of immunotherapy + platinum + etoposide regimen.\n4. Age 18 years or older, with an expected survival of ≥3 months;\n5. No history of other prior primary malignancies or malignancy merging.\n6. Karnofsky performance status score ≥ 60;\n7. Normal cognitive function and able to cooperate in completing the questionnaire;\n8. Voluntarily accept the treatment regimen of this study and sign the informed consent form.\n\nExclusion Criteria:\n\n1. Pregnant or lactating women, or patients with severe diseases of the heart, lung, liver, kidney, blood, or other systems;\n2. Participants in other clinical trials.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Clinical Study on Fuzheng Jiedu Huayu Therapy in Combination With Chemotherapy and Immunotherapy for Improving Survival Rates in Extensive-Stage Small Cell Lung Cancer",
+      "nctId": "NCT07928882",
+      "officialTitle": "Clinical Study on Fuzheng Jiedu Huayu Therapy in Combination With Chemotherapy and Immunotherapy for Improving Survival Rates in Extensive-Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "SF2026-1-4022"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Cancer Institute and Hospital, Chinese Academy of Medical Sciences"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "description": "The project involves some patents that will not be disclosed at this time.",
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Objective response rate = (complete response + partial response) / total number of patients × 100%.",
+          "measure": "Objective Response Rate, ORR",
+          "timeFrame": "The patient underwent a chest CT scan every two treatment cycles to evaluate antitumor efficacy."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The NRS scoring method divides pain into 10 levels, using a scoring range of 0-10. Patients need to choose a level based on their own feelings to represent their pain intensity. The specific classifications are as follows: Grade 0: indicates no pain or no symptoms. Grades 1-3: indicate mild pain, usually not affecting sleep. Grades 4-6: indicate moderate pain, sleep may be affected. Grades 7-10: indicate severe pain, seriously affecting sleep and quality of life.",
+          "measure": "Numerical Rating Scale",
+          "timeFrame": "Before treatment commencement, and at 21 days, 43 days, and 90 days after commencement"
+        },
+        {
+          "description": "The EORTC QLQ-C30 is a 30-item questionnaire evaluating cancer patients' quality of life across multiple dimensions, including physical, emotional, cognitive, and social functioning, as well as symptom burden (e.g., fatigue, pain, nausea). Scores range from 0 to 100, with higher scores in functional scales and global health status indicating better quality of life, and higher scores in symptom scales indicating worse symptoms.",
+          "measure": "QLQ-C30 scale point",
+          "timeFrame": "Before treatment commencement, and at 21 days, 43 days, and 90 days after commencement"
+        },
+        {
+          "description": "The period from the commencement of treatment until the patient's death from any cause.",
+          "measure": "Overall Survival, OS",
+          "timeFrame": "On days 43, 90, 133, 233, 365, 450 and 540 following the commencement of treatment."
+        },
+        {
+          "description": "Assessment was conducted using the BFI scale and the Fatigue-Related Quality of Life (FACIT-F scale).",
+          "measure": "Cancer-related fatigue state",
+          "timeFrame": "Before treatment commencement, and at 21 days, 43 days, and 90 days after."
+        },
+        {
+          "description": "Karnofsky Performance Status、Eastern Cooperative Oncology Group Performance Status",
+          "measure": "Physical Condition Score",
+          "timeFrame": "Before treatment commencement, and at 21 days, 43 days, and 90 days after commencement"
+        },
+        {
+          "description": "Anxiety levels will be assessed using the HADS-A scale, while depression levels will be evaluated using the HADS-D scale.",
+          "measure": "Emotional state",
+          "timeFrame": "Before treatment commencement, and at 21 days, 43 days, and 90 days after commencement"
+        },
+        {
+          "description": "Time from randomization to first radiographic tumor progression.",
+          "measure": "progression-free survival，PFS",
+          "timeFrame": "On days 43, 90, 133, 233, 365, 450 and 540 following the commencement of treatment."
+        },
+        {
+          "description": "The effective rate of Traditional Chinese Medicine syndromes = (number of markedly effective cases + number of effective cases) / total number of cases in the group × 100%.",
+          "measure": "Evaluation of Syndrome and Symptom Points of Traditional Chinese Medicine",
+          "timeFrame": "Before treatment commencement, and at 21 days, 43 days, and 90 days after commencement"
+        },
+        {
+          "description": "Lung Cancer Subscale (FACT-L) - Lung Cancer-Specific Items and St. George's Respiratory Questionnaire (SGRQ)",
+          "measure": "Assess the impact of lung disease on patients",
+          "timeFrame": "Before treatment commencement, and at 21 days, 43 days, and 90 days after commencement"
+        },
+        {
+          "description": "Includes commonly used tumor markers for small cell lung cancer: progastrin-releasing peptide (ProGRP) and neuron-specific enolase (NSE), as well as carcinoembryonic antigen (CEA).",
+          "measure": "Tumor markers",
+          "timeFrame": "Before treatment initiation, and on Days 43, 90, 133, 233, 365 , 450,and 540."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Kim SY, Park HS, Chiang AC. Small Cell Lung Cancer: A Review. JAMA. 2025 Jun 3;333(21):1906-1917. doi: 10.1001/jama.2025.0560.",
+          "pmid": "40163214",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Tomic K, Vranic S. Small cell lung cancer (SCLC): At the door of targeted therapies. Biomol Biomed. 2025 Aug 29;26(1):1-4. doi: 10.17305/bb.2025.13195.",
+          "pmid": "40884462",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Zhu L, Qin J. Predictive biomarkers for immunotherapy response in extensive-stage SCLC. J Cancer Res Clin Oncol. 2024 Jan 20;150(1):22. doi: 10.1007/s00432-023-05544-x.",
+          "pmid": "38245636",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Chen Y, Li H, Fan Y. Shaping the tumor immune microenvironment of SCLC: Mechanisms, and opportunities for immunotherapy. Cancer Treat Rev. 2023 Nov;120:102606. doi: 10.1016/j.ctrv.2023.102606. Epub 2023 Aug 7.",
+          "pmid": "37579532",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Zugazagoitia J, Paz-Ares L. Extensive-Stage Small-Cell Lung Cancer: First-Line and Second-Line Treatment Options. J Clin Oncol. 2022 Feb 20;40(6):671-680. doi: 10.1200/JCO.21.01881. Epub 2022 Jan 5.",
+          "pmid": "34985925",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Shields MD, Chiang AC, Byers LA. Top advances of the year: Small cell lung cancer. Cancer. 2025 Mar 15;131(6):e35770. doi: 10.1002/cncr.35770.",
+          "pmid": "40040254",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Xie M, Vuko M, Rodriguez-Canales J, Zimmermann J, Schick M, O'Brien C, Paz-Ares L, Goldman JW, Garassino MC, Gay CM, Heymach JV, Jiang H, Barrett JC, Stewart RA, Lai Z, Byers LA, Rudin CM, Shrestha Y. Molecular classification and biomarkers of outcome with immunotherapy in extensive-stage small-cell lung cancer: analyses of the CASPIAN phase 3 study. Mol Cancer. 2024 May 30;23(1):115. doi: 10.1186/s12943-024-02014-x.",
+          "pmid": "38811992",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Qin K, Gay CM, Byers LA, Zhang J. The current and emerging immunotherapy paradigm in small-cell lung cancer. Nat Cancer. 2025 Jun;6(6):954-966. doi: 10.1038/s43018-025-00992-5. Epub 2025 Jun 5.",
+          "pmid": "40473974",
+          "type": "BACKGROUND"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "Beijing Chest Hospital, Capital Medical University"
+        },
+        {
+          "class": "OTHER",
+          "name": "Peking University Cancer Hospital & Institute"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Cancer Institute and Hospital, Chinese Academy of Medical Sciences"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Cancer Institute and Hospital, Chinese Academy of Medical Sciences",
+        "type": "SPONSOR_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2028-12-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-04",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2027-01-01",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2026-10",
+      "studyFirstPostDateStruct": {
+        "date": "2026-11-10",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-11-04",
+      "studyFirstSubmitQcDate": "2026-11-04"
+    }
+  }
+}

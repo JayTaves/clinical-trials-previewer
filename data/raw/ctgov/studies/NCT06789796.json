@@ -1,0 +1,262 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Iparomlimab and Tuvonralimab + placebo for QL1604, intravenous infusion (IV), every 3 weeks",
+          "interventionNames": [
+            "Drug: Iparomlimab and Tuvonralimab (QL1706)",
+            "Drug: placebo for QL1604"
+          ],
+          "label": "QL1706 group",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "QL1604 + placebo for Iparomlimab and Tuvonralimab, IV, every 3 weeks",
+          "interventionNames": [
+            "Drug: QL1604",
+            "Drug: placebo for Iparomlimab and Tuvonralimab (QL1706)"
+          ],
+          "label": "QL1604 group",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "QL1706 group"
+          ],
+          "description": "5mg/kg , every 3 weeks",
+          "name": "Iparomlimab and Tuvonralimab (QL1706)",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "QL1706 group"
+          ],
+          "description": "every 3 weeks",
+          "name": "placebo for QL1604",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "QL1604 group"
+          ],
+          "description": "200mg, every 3 weeks",
+          "name": "QL1604",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "QL1604 group"
+          ],
+          "description": "every 3 weeks",
+          "name": "placebo for Iparomlimab and Tuvonralimab (QL1706)",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {},
+    "descriptionModule": {
+      "briefSummary": "The study is being conducted to evaluate the efficacy and safety of QL1706 versus QL1604 monotherapy as consolidation treatment in patients with limited-stage small cell lung cancer (LS-SCLC) who have not experienced disease progression after concurrent or sequential chemoradiotherapy.\n\nQL1706 (Iparomlimab and Tuvonralimab) is a single bifunctional MabPair product against PD-1 and CTLA-4. QL1604 is a monoclonal antibody against PD-1."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 636,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* The patient must be aged between 18 and 75 years (inclusive of boundary values), and both males and females are eligible.\n* Pathologically confirmed LS-SCLC \\[I-III stage SCLC (any T, any N, M0)\\], according to the American Joint Committee on Cancer (AJCC, 8th edition) staging manual.\n* Received 4 cycles of chemotherapy concurrent or sequential with radiotherapy. Chemotherapy must contain platinum and etoposide. Radiotherapy must be either total 60-70 Gy over 6 weeks for the QD regimen or total 45 Gy over 3 weeks for BID schedules.\n* Patients must have achieved a complete response (CR), partial response (PR), or stable disease (SD) after receiving curative platinum-based CRT and must not have developed progressive disease (PD) prior to study entry.\n\nExclusion Criteria:\n\n* Mixed SCLC and non-small cell lung cancer (NSCLC).\n* Extensive-stage SCLC.\n* Active or prior documented autoimmune or inflammatory disorders.\n* Received other chemotherapy regimens besides etoposide and platinum-based therapy.\n* Active or prior documented autoimmune or inflammatory disorders.\n* Presence of interstitial lung disease or active non-infectious pneumonia (excluding grade 1 radiation pneumonitis not treated with corticosteroids).",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "a Study of QL1706 or QL1604 in Patients With Limited-stage Small Cell Lung Cancer After Chemoradiotherapy.",
+      "nctId": "NCT06789796",
+      "officialTitle": "A Randomized, Double-blind Phase III Clinical Study of QL1706 Versus QL1604 as Consolidation Treatment in Patients With Limited-stage Small Cell Lung Cancer Who Have Not Experienced Disease Progression After Concurrent or Sequential Chemoradiotherapy.",
+      "orgStudyIdInfo": {
+        "id": "QL1706-310"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Qilu Pharmaceutical Co., Ltd."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "To compare and evaluate the efficacy of QL1706 versus QL1604 as consolidation therapy after chemoradiotherapy (CRT) for patients with LS-SCLC as measured by Blinded Independent Review Committee (BIRC)-assessed PFS",
+          "measure": "Progression-free survival (PFS)",
+          "timeFrame": "up to 2 years"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of QL1706 versus QL1604 as consolidation therapy after CRT for patients with LS-SCLC as measured by OS",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "up to 5 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "To compare and evaluate the efficacy of QL1706 versus QL1604 as consolidation therapy after CRT for patients with LS-SCLC as measured by ORR",
+          "measure": "objective response rate (ORR)",
+          "timeFrame": "up to 2 years"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of QL1706 versus QL1604 as consolidation therapy after CRT for patients with LS-SCLC as measured by DCR",
+          "measure": "disease control rate (DCR)",
+          "timeFrame": "up to 2 years"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of QL1706 versus QL1604 as consolidation therapy after CRT for patients with LS-SCLC as measured by DoR",
+          "measure": "duration of response (DoR)",
+          "timeFrame": "up to 2 years"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of QL1706 versus QL1604 as consolidation therapy after CRT for patients with LS-SCLC as measured by Investigator-assessed PFS",
+          "measure": "PFS",
+          "timeFrame": "up to 2 years"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of QL1706 versus QL1604 as consolidation therapy after CRT for patients with LS-SCLC as measured by 1-year OS rate",
+          "measure": "1-year OS rate",
+          "timeFrame": "up to 1 year"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of QL1706 versus QL1604 as consolidation therapy after CRT for patients with LS-SCLC as measured by 2-year OS rate",
+          "measure": "2-year OS rate",
+          "timeFrame": "up to 2 years"
+        },
+        {
+          "description": "To compare and evaluate the safety of QL1706 versus QL1604 as consolidation therapy after CRT for patients with LS-SCLC as measured by the incidence of adverse events (Percentage of participants with treatment-related adverse events as assessed by CTCAEv5.0.) and abnormal laboratory parameters.",
+          "measure": "adverse events",
+          "timeFrame": "up to 2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Qilu Pharmaceutical Co., Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2030-03",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-02-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-02-07",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2028-03",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2025-02",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2025-01",
+      "studyFirstPostDateStruct": {
+        "date": "2025-01-23",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-01-17",
+      "studyFirstSubmitQcDate": "2025-01-17"
+    }
+  }
+}

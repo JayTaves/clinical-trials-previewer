@@ -1,0 +1,609 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000730814",
+          "term": "Tiragolumab"
+        },
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2025-09-15",
+            "type": "ACTUAL"
+          }
+        }
+      },
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Induction treatment with tiragolumab plus atezolizumab and CE will be administered on a 21-day cycle for 4 cycles. Following the induction phase, participants will continue maintenance therapy with tiragolumab plus atezolizumab for 21-day cycles.",
+          "interventionNames": [
+            "Drug: Tiragolumab",
+            "Drug: Atezolizumab",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Tiragolumab + Atezolizumab + Carboplatin and Etoposide",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Induction treatment with placebo plus atezolizumab and CE will be administered on a 21-day cycle for 4 cycles. Following the induction phase, participants will continue maintenance therapy with placebo plus atezolizumab for 21-day cycles",
+          "interventionNames": [
+            "Drug: Atezolizumab",
+            "Drug: Carboplatin",
+            "Drug: Etoposide",
+            "Drug: Tiragolumab Matching Placebo"
+          ],
+          "label": "Placebo + Atezolizumab + Carboplatin and Etoposide",
+          "type": "PLACEBO_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Tiragolumab + Atezolizumab + Carboplatin and Etoposide"
+          ],
+          "description": "Tiragolumab at a fixed dose of 600 milligrams (mg), administered by intravenous (IV) infusion, every 3 weeks (Q3W) on Day 1 of each 21-day cycle.",
+          "name": "Tiragolumab",
+          "otherNames": [
+            "MTIG7192A"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo + Atezolizumab + Carboplatin and Etoposide",
+            "Tiragolumab + Atezolizumab + Carboplatin and Etoposide"
+          ],
+          "description": "Atezolizumab at a fixed dose of 1200 mg, administered by IV infusion, Q3W on Day 1 of each 21-day cycle.",
+          "name": "Atezolizumab",
+          "otherNames": [
+            "Tecentriq"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo + Atezolizumab + Carboplatin and Etoposide",
+            "Tiragolumab + Atezolizumab + Carboplatin and Etoposide"
+          ],
+          "description": "Carboplatin administered IV to achieve an initial target area under the concentration time curve (AUC) of 5 mg/mL/min, Q3W on Day 1 of each 21-day cycle for 4 cycles.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo + Atezolizumab + Carboplatin and Etoposide",
+            "Tiragolumab + Atezolizumab + Carboplatin and Etoposide"
+          ],
+          "description": "Etoposide 100 mg/m\\^2, administered by IV infusion, Q3W on Day 1, 2 and 3 of each 21-day cycle for 4 cycles.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo + Atezolizumab + Carboplatin and Etoposide"
+          ],
+          "description": "Matching placebo, administered by IV infusion, Q3W on Day 1 of each 21-day cycle.",
+          "name": "Tiragolumab Matching Placebo",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Carcinoma"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "Beijing Cancer Hospital",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "zip": "100142"
+        },
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "Beijing Chest Hospital",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "zip": "101149"
+        },
+        {
+          "city": "Bengbu",
+          "country": "China",
+          "facility": "the First Affiliated Hospital of Bengbu Medical College",
+          "geoPoint": {
+            "lat": 32.94083,
+            "lon": 117.36083
+          },
+          "zip": "233000"
+        },
+        {
+          "city": "Changchun",
+          "country": "China",
+          "facility": "the First Hospital of Jilin University",
+          "geoPoint": {
+            "lat": 43.88,
+            "lon": 125.32278
+          },
+          "zip": "130021"
+        },
+        {
+          "city": "Fuzhou",
+          "country": "China",
+          "facility": "Fujian Provincial Cancer Hospital",
+          "geoPoint": {
+            "lat": 26.06139,
+            "lon": 119.30611
+          },
+          "zip": "350014"
+        },
+        {
+          "city": "Guangzhou",
+          "country": "China",
+          "facility": "Cancer Center of Guangzhou Medical University",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          },
+          "zip": "510000"
+        },
+        {
+          "city": "Hangzhou",
+          "country": "China",
+          "facility": "Sir Run Run Shaw Hospital, School of Medicine, Zhejiang University",
+          "geoPoint": {
+            "lat": 30.29365,
+            "lon": 120.16142
+          },
+          "zip": "310016"
+        },
+        {
+          "city": "Hangzhou",
+          "country": "China",
+          "facility": "Zhejiang Cancer Hospital",
+          "geoPoint": {
+            "lat": 30.29365,
+            "lon": 120.16142
+          },
+          "zip": "310022"
+        },
+        {
+          "city": "Harbin",
+          "country": "China",
+          "facility": "Harbin Medical University Cancer Hospital",
+          "geoPoint": {
+            "lat": 45.75,
+            "lon": 126.65
+          },
+          "zip": "150081"
+        },
+        {
+          "city": "Nanchang",
+          "country": "China",
+          "facility": "The 1st Affiliated Hospital of Nanchang Unversity",
+          "geoPoint": {
+            "lat": 28.68396,
+            "lon": 115.85306
+          },
+          "zip": "330006"
+        },
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai Chest Hospital",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "zip": "200000"
+        },
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Zhongshan Hospital Fudan University",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "zip": "200032"
+        },
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Fudan University Shanghai Cancer Center",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "zip": "200120"
+        },
+        {
+          "city": "Shantou",
+          "country": "China",
+          "facility": "Cancer Hospital of Shantou University Medical College",
+          "geoPoint": {
+            "lat": 23.35489,
+            "lon": 116.67876
+          },
+          "zip": "515041"
+        },
+        {
+          "city": "Wuhan",
+          "country": "China",
+          "facility": "Wuhan Union Hospital Tongji Medical College, Huazhong University of Science and Technology",
+          "geoPoint": {
+            "lat": 30.58333,
+            "lon": 114.26667
+          },
+          "zip": "430022"
+        },
+        {
+          "city": "Zhengzhou",
+          "country": "China",
+          "facility": "Henan Cancer Hospital",
+          "geoPoint": {
+            "lat": 34.75778,
+            "lon": 113.64861
+          },
+          "zip": "450008"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this multicenter study in China is to evaluate the safety and efficacy of tiragolumab plus atezolizumab and carboplatin and etoposide (CE) compared with placebo plus atezolizumab and CE in participants with untreated extensive-stage small cell lung cancer."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 123,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Eastern Cooperative Oncology Group (ECOG) Performance Status of 0 or 1\n* Histologically or cytologically confirmed Extensive-Stage Small Cell Lung Cancer (ES-SCLC) per the modified Veterans Administration Lung Study Group (VALG) staging system\n* No prior systemic treatment for ES-SCLC\n* For participants who have received prior chemoradiotherapy for limited-stage SCLC must have had treatment with curative intent and a treatment-free interval of at least 6 months between the last dose/cycle of chemotherapy, thoracic radiotherapy, or chemoradiotherapy and the diagnosis of ES-SCLC\n* Measurable diseases as defined by RECIST v1.1\n* Submission of a pre-treatment tumor tissue sample\n* Adequate hematologic and end-organ function\n* Participants not receiving therapeutic anticoagulation with International Normalized Ratio (INR) and Activated Clotting Time (aPTT) \\</= 1.5 x ULN\n* Participants receiving therapeutic anticoagulation: stable anticoagulant regimen\n* Negative Human Immunodeficiency Virus (HIV) test at screening\n* Negative hepatitis B surface antigen (HBsAg) test at screening\n* Positive hepatitis B surface antibody (HBsAb) test at screening, or negative HBsAb at screening accompanied by either of the following: negative total hepatitis B core antibody (HBcAb) and/or positive total HBcAb test followed by a negative hepatitis B virus (HBV) DNA test\n* Negative hepatitis C virus (HCV) antibody test at screening, or positive HCV antibody test followed by a negative HCV RNA test\n* Negative Epstein-Barr virus (EBV) viral capsid antigen (VCA) IgM test or negative EBV polymerase chain reaction (PCR) test at screening\n* For women of childbearing potential: agreement to remain abstinent (refrain from heterosexual intercourse) or use contraception, and agreement to refrain from donating eggs\n* For men: agreement to remain abstinent (refrain from heterosexual intercourse) or use contraceptive methods, and agreement to refrain from donating sperm.\n\nExclusion Criteria:\n\n* Symptomatic or actively progressing central nervous system (CNS) metastases\n* Spinal cord compression\n* Leptomeningeal disease\n* Uncontrolled pleural effusion, pericardial effusion, or ascites\n* Uncontrolled or symptomatic hypercalcemia\n* Known clinically significant liver disease, including active viral, alcoholic, or other hepatitis, cirrhosis, and inherited liver disease, or current alcohol abuse\n* Malignancies other than SCLC within 5 years prior to randomization\n* Active or history of autoimmune disease or immune deficiencies\n* History of idiopathic pulmonary fibrosis, organizing pneumonia, drug-induced pneumonitis, or idiopathic pneumonitis, or evidence of active pneumonitis on screening chest Computer Tomography (CT) scan\n* Known active tuberculosis, Current treatment with anti-viral therapy for HBV or HCV\n* Severe chronic or active infection\n* Treatment with therapeutic oral or IV antibiotics\n* Significant cardiovascular disease\n* Major surgical procedure other than for diagnosis\n* Prior allogeneic bone marrow transplantation or solid organ transplant\n* Any other diseases, metabolic dysfunction, physical examination finding, or clinical laboratory finding giving reasonable suspicion of a disease or condition\n* Administration of a live, attenuated vaccine\n* Prior treatment with CD137 agonists, T-cell co-stimulating, or immune checkpoint blockade therapies\n* Treatment with systemic immunostimulatory agents\n* Treatment with systemic immunosuppressive medications\n* History of severe allergic anaphylactic reactions to chimeric or humanized antibodies or fusion proteins\n* Known hypersensitivity to Chinese Hamster Ovary (CHO) cell products or to any component of the tiragolumab or atezolizumab formulations\n* History of allergic reactions to carboplatin or etoposide\n* Pregnancy or breastfeeding, or intention of becoming pregnant during study treatment or within 5 months after the final dose of atezolizumab or within 90 days after the final dose of tiragolumab or for 6 months after the final dose of carboplatin or etoposide.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "SKYSCRAPER-02C",
+      "briefTitle": "Study of Atezolizumab Plus Carboplatin and Etoposide With or Without Tiragolumab in Participants With Untreated Extensive-Stage Small Cell Lung Cancer",
+      "nctId": "NCT04665856",
+      "officialTitle": "A Phase III, Randomized, Double-Blind, Placebo-Controlled Study of Atezolizumab Plus Carboplatin and Etoposide With or Without Tiragolumab in Patients With Untreated Extensive-Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "YO42373"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Hoffmann-La Roche"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "description": "For eligible studies, qualified researchers may request access to individual patient level clinical data. See Roche's commitment to transparency of clinical study information here: https://go.roche.com/data\\_sharing",
+      "ipdSharing": "YES"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "PFS was defined as the time from randomization to the first occurrence of PD, as assessed by the investigator according to Response Evaluation Criteria in Solid Tumors, Version 1.1 (RECIST v1.1), or death from any cause, whichever occurred first in the PAS. PD was defined as at least a 20% increase in the sum of diameters (SOD) of target lesions, taking as reference the smallest SOD at prior timepoints (including baseline). Additionally, the sum must also demonstrate an absolute increase of ≥ 5 millimeters (mm) and unequivocal progression of existing non-target lesions. Kalpan-Meier (K-M) method was used to estimate median PFS.",
+          "measure": "Investigator-assessed Progression-free Survival (PFS) in the Primary Analysis Set (PAS)",
+          "timeFrame": "From randomization to first occurrence of PD or death from any cause, whichever occurred first (up to approximately 32.3 months)"
+        },
+        {
+          "description": "OS was defined as the time from randomization to death from any cause in the PAS. K-M method was used to estimate median OS.",
+          "measure": "Overall Survival (OS) in the PAS",
+          "timeFrame": "From randomization to death from any cause (up to approximately 32.3 months)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "PFS was defined as the time from randomization to the first occurrence of PD, as assessed by the investigator according to RECIST v1.1, or death from any cause, whichever occurred first in the FAS. PD was defined as at least a 20% increase in the SOD of target lesions, taking as reference the smallest SOD at prior timepoints (including baseline). Additionally, the sum must also demonstrate an absolute increase of ≥ 5 mm and unequivocal progression of existing non-target lesions. K-M method was used to estimate median PFS.",
+          "measure": "Investigator-assessed PFS in the FAS",
+          "timeFrame": "From randomization to first occurrence of PD or death from any cause, whichever occurred first (up to approximately 32.3 months)"
+        },
+        {
+          "description": "OS was defined as the time from randomization to death from any cause in the FAS. K-M method was used to estimate median OS.",
+          "measure": "OS in the FAS",
+          "timeFrame": "From randomization to death from any cause (up to approximately 32.3 months)"
+        },
+        {
+          "description": "ORR was defined as the percentage of participants with an objective response (OR), characterized by a confirmed complete response (CR) or partial response (PR) on two consecutive occasions ≥4 weeks apart, as assessed by the investigator according to RECIST v.1.1 in the PAS. CR was defined as the disappearance of all target and non-target lesions \\& normalization of tumor marker level. Additionally, any pathological lymph nodes (whether target or non-target) must have a reduction in short axis to \\<10 mm. PR was defined as at least a 30% decrease in the SOD of all target lesions, taking as reference the baseline SOD, in the absence of CR. Percentages have been rounded off.",
+          "measure": "Investigator-assessed Confirmed Objective Response Rate (ORR) in the PAS",
+          "timeFrame": "Up to approximately 32.3 months"
+        },
+        {
+          "description": "ORR was defined as the percentage of participants with an OR, characterized by a confirmed CR or PR on two consecutive occasions ≥4 weeks apart, as assessed by the investigator according to RECIST v.1.1 in the FAS. CR was defined as the disappearance of all target and non-target lesions \\& normalization of tumor marker level. Additionally, any pathological lymph nodes (whether target or non-target) must have a reduction in short axis to \\<10 mm. PR was defined as at least a 30% decrease in the SOD of all target lesions, taking as reference the baseline SOD, in the absence of CR. Percentages have been rounded off.",
+          "measure": "Investigator-assessed Confirmed ORR in the FAS",
+          "timeFrame": "Up to approximately 32.3 months"
+        },
+        {
+          "description": "DOR was defined as the time from the first occurrence of a documented OR to PD, as determined by the investigator according to RECIST v1.1 or death from any cause, whichever occurred first in the PAS. OR was defined as either a CR or a PR on 2 consecutive occasions ≥ 4 weeks apart. CR was defined as disappearance of all target and non-target lesions \\& normalization of tumor marker level. Additionally, any lymph nodes (whether target or non-target) must have a reduction in short axis to \\< 10 mm. PR was defined as at least a 30% decrease in the SOD of all target lesions, taking as reference the baseline SOD, in the absence of CR. PD was defined as at least a 20% increase in the SOD of target lesions, taking as reference the smallest SOD at prior timepoints (including baseline). Additionally, the SOD must also demonstrate an absolute increase of ≥5 mm or unequivocal progression of existing non-target lesions. K-M method was used to estimate the median DOR.",
+          "measure": "Investigator-assessed Duration of Response (DOR) in the PAS",
+          "timeFrame": "From first occurrence of a documented OR to PD or death from any cause, whichever occurred first (up to approximately 32.3 months)"
+        },
+        {
+          "description": "DOR was defined as the time from the first occurrence of a documented OR to PD, as determined by the investigator according to RECIST v1.1 or death from any cause, whichever occurred first in the FAS. OR was defined as either a CR or a PR on 2 consecutive occasions ≥ 4 weeks apart. CR was defined as disappearance of all target and non-target lesions \\& normalization of tumor marker level. Additionally, any lymph nodes (whether target or non-target) must have a reduction in short axis to \\< 10 mm. PR was defined as at least a 30% decrease in the SOD of all target lesions, taking as reference the baseline SOD, in the absence of CR. PD was defined as at least a 20% increase in the SOD of target lesions, taking as reference the smallest SOD at prior timepoints (including baseline). Additionally, the SOD must also demonstrate an absolute increase of ≥5 mm or unequivocal progression of existing non-target lesions. K-M method was used to estimate the median DOR.",
+          "measure": "Investigator-assessed DOR in the FAS",
+          "timeFrame": "From first occurrence of a documented OR to PD or death from any cause, whichever occurred first (up to approximately 32.3 months)"
+        },
+        {
+          "description": "PFS rate at 6 months and 12 months was defined as the percentage of participants who did not experience PD as determined by the investigator according to RECIST v1.1, or death from any cause at Months 6 and 12 in the PAS. PFS was defined as the time from randomization to the first occurrence of PD, as determined by the investigator according to RECIST v1.1, or death from any cause, whichever occurred first in the PAS. PD was defined as at least a 20% increase in the SOD of target lesions, taking as reference the smallest SOD at prior timepoints (including baseline). Additionally, the SOD must also demonstrate an absolute increase of ≥ 5 mm or unequivocal progression of existing non-target lesions. K-M method was used to estimate the PFS rate. Percentages have been rounded off.",
+          "measure": "Investigator-assessed PFS Rates at 6 Months and 12 Months in the PAS",
+          "timeFrame": "At Months 6 and 12"
+        },
+        {
+          "description": "PFS rate at 6 months and 12 months was defined as the percentage of participants who did not experience PD, as determined by the investigator according to RECIST v1.1 or death from any cause, at Months 6 and 12 in the FAS. PFS was defined as the time from randomization to the first occurrence of PD, as determined by the investigator according to RECIST v1.1, or death from any cause, whichever occurred first in the FAS. PD was defined as at least a 20% increase in the SOD of target lesions, taking as reference the smallest SOD at prior timepoints (including baseline). Additionally, the SOD must also demonstrate an absolute increase of ≥ 5 mm or unequivocal progression of existing non-target lesions. K-M method was used to estimate the PFS rate. Percentages have been rounded off.",
+          "measure": "Investigator-assessed PFS Rates at 6 Months and 12 Months in the FAS",
+          "timeFrame": "At Months 6 and 12"
+        },
+        {
+          "description": "OS rate at 12 months and 24 months was defined as the percentage of participants who did not experience death from any cause at the specified timepoints in the PAS. OS was defined as the time from randomization to death from any cause in the PAS. K-M method was used to estimate OS rate. Percentages have been rounded off.",
+          "measure": "OS Rate at 12 Months and 24 Months in the PAS",
+          "timeFrame": "At Months 12 and 24"
+        },
+        {
+          "description": "OS rate at 12 months and 24 months was defined as the percentage of participants who did not experience death from any cause at the specified timepoints in the FAS. OS was defined as the time from randomization to death from any cause in the FAS. K-M method was used to estimate OS rate. Percentages have been rounded off.",
+          "measure": "OS Rates at 12 Months and 24 Months in the FAS",
+          "timeFrame": "At Months 12 and 24"
+        },
+        {
+          "description": "TTCD=time from randomization to first confirmed clinically meaningful deterioration (CCMD) in PAS. EORTC QLQ-C30=cancer-specific instrument with 30 questions to evaluate 5 aspects of participant functioning (physical, emotional, role, cognitive, social), 3 symptom scales (fatigue, nausea, vomiting, pain), GHS/quality-of-life (QoL), \\& 6 single items (dyspnea, insomnia, appetite loss, constipation, diarrhea, financial difficulties). PF was scored on 4-point scale: 1=Not at all to 4=Very much. GHS/QoL was scored on 7-point scale: 1=Very poor to 7=Excellent. Scores were linearly transformed to range of 0-100. High score for PF or GHS/QoL scale=high/healthy level of functioning/better health-related quality-of-life (HRQoL). CCMD= ≥ 10-point decrease from baseline in PF or GHS scale score held for at least 2 consecutive assessments or an initial clinically meaningful decrease from baseline followed by death from any cause within 3 weeks. K-M method was used to estimate median TTCD.",
+          "measure": "Time to Confirmed Deterioration (TTCD) in Participant-reported Physical Functioning (PF) and Global Health Status (GHS), as Measured by European Organisation for Research and Treatment of Cancer Quality-of-life Core 30 (EORTC QLQ-C30) in the PAS",
+          "timeFrame": "Up to approximately 32.3 months"
+        },
+        {
+          "description": "TTCD was defined as time from randomization to first CCMD in FAS. EORTC QLQ-C30 is a cancer-specific instrument with 30 questions to evaluate 5 aspects of participant functioning (physical, emotional, role, cognitive, social), 3 symptom scales (fatigue, nausea, vomiting, pain), GHS/QoL, \\& 6 single items (dyspnea, insomnia, appetite loss, constipation, diarrhea, financial difficulties). PF was scored on 4-point scale: 1=Not at all to 4=Very much. GHS/QoL was scored on 7-point scale: 1=Very poor to 7=Excellent. Scores were linearly transformed to range of 0-100. High score for PF or GHS/QoL scale=high/healthy level of functioning/better HRQoL. CCMD was defined as ≥ 10-point decrease from baseline in PF or GHS scale score held for at least 2 consecutive assessments or an initial clinically meaningful decrease from baseline followed by death from any cause within 3 weeks. K-M method was used to estimate median TTCD.",
+          "measure": "TTCD in Participant-reported PF and GHS, as Measured by Respective Scales of EORTC QLQ-C30 in the FAS",
+          "timeFrame": "Up to approximately 32.3 months"
+        },
+        {
+          "description": "An AE was defined as any untoward medical occurrence in a clinical investigation participant administered a pharmaceutical product, regardless of causal attribution. An AE was therefore any unfavorable and unintended sign (including an abnormal laboratory finding), symptom, or disease temporally associated with the use of a medicinal product, whether or not considered related to the medicinal product. 1 participant randomized to the tiragolumab arm did not receive any dose of tiragolumab and was moved to the placebo arm for safety analysis.",
+          "measure": "Number of Participants With Adverse Events (AEs)",
+          "timeFrame": "Up to approximately 57 months"
+        },
+        {
+          "description": "CRS was defined as supraphysiologic response following administration of any immune therapy that results in activation/engagement of endogenous or infused T cells and/or other immune effector cells. Symptoms may be progressive, including fever at onset, and may also include hypotension, capillary leak (hypoxia), and end-organ dysfunction. Severity of CRS was determined per ASTCT Consensus Grading Criteria, which categorizes CRS into 5 grades: Grade 1: Fever (≥38◦Celsius), with/without constitutional symptoms, in absence of hypotension \\& hypoxia; Grade 2: Fever with hypotension not requiring vasopressors and/or hypoxia requiring low-flow oxygen; Grade 3: Fever with hypotension requiring one vasopressor, with/without vasopressin, and/or hypoxia requiring high-flow oxygen; Grade 4: Fever accompanied by hypotension requiring multiple vasopressors (excluding vasopressin) and/or hypoxia requiring positive-pressure ventilation; Grade 5: death due to CRS.",
+          "measure": "Number of Participants With Cytokine-release Syndrome (CRS), With Severity Determined by the American Society for Transplantation and Cell Therapy (ASTCT) Consensus Grading Scale",
+          "timeFrame": "Up to approximately 57 months"
+        },
+        {
+          "measure": "Serum Concentration of Tiragolumab at Specified Timepoints",
+          "timeFrame": "Pre-dose on Day 1 of Cycles 1, 2, 3, 4, 8, 12, 16; 30 minutes-end of infusion (EOI) on Day 1 of Cycle 1; Treatment discontinuation visit(TDV) (up to approximately 32.3 months) (1 Cycle=21 days)"
+        },
+        {
+          "measure": "Serum Concentration of Atezolizumab at Specified Timepoints",
+          "timeFrame": "Pre-dose on Day 1 of Cycles 1, 2, 3, 4, 8, 12, 16; 30 minutes-EOI on Day 1 of Cycle 1; TDV (up to approximately 32.3 months) (1 Cycle=21 days)"
+        },
+        {
+          "description": "Only sparse pharmacokinetic samples were collected in this study. With the focus on only Cmax and Cmin, there are no additional PK timepoints not reported.",
+          "measure": "Maximum Plasma Concentration (Cmax) of Tiragolumab",
+          "timeFrame": "30 mins-EOI on Day 1 of Cycle 1 (1 Cycle=21 days)"
+        },
+        {
+          "measure": "Minimum Plasma Concentration (Cmin) of Tiragolumab",
+          "timeFrame": "Pre-dose on Day 1 of Cycles 2, 3, 4, 8, 12, 16 (1 Cycle=21 days)"
+        },
+        {
+          "measure": "Cmax of Atezolizumab",
+          "timeFrame": "30 mins-EOI on Day 1 of Cycle 1 (1 Cycle= 21 days)"
+        },
+        {
+          "measure": "Cmin of Atezolizumab",
+          "timeFrame": "Pre-dose on Day 1 of Cycles 2, 3, 4, 8, 12, 16 (1 Cycle=21 days)"
+        },
+        {
+          "description": "Participants were considered to be ADA positive if they were ADA negative at baseline but developed an ADA response following tiragolumab administration (treatment-induced ADA response), or if they were ADA positive at baseline and the titer of one or more post-baseline samples was greater than the titer of the baseline sample by a scientifically reasonable margin such as at least 0.60 titer unit (t.u.) greater than the baseline titer result (treatment-enhanced ADA response). Participants with a positive post-baseline sample have been reported here.",
+          "measure": "Number of Participants With Anti-Drug Antibodies (ADAs) to Tiragolumab",
+          "timeFrame": "Up to approximately 32.3 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "isUsExport": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Hoffmann-La Roche"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2025-11-17",
+        "type": "ACTUAL"
+      },
+      "dispFirstPostDateStruct": {
+        "date": "2025-10-29",
+        "type": "ACTUAL"
+      },
+      "dispFirstSubmitDate": "2024-08-27",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-15",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2023-08-31",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2025-10-29",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2025-08-26",
+      "resultsFirstSubmitQcDate": "2025-10-15",
+      "startDateStruct": {
+        "date": "2020-12-21",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-09",
+      "studyFirstPostDateStruct": {
+        "date": "2020-12-14",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-12-07",
+      "studyFirstSubmitQcDate": "2020-12-07"
+    }
+  }
+}

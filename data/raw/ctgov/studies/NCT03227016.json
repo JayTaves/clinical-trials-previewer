@@ -1,0 +1,262 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D004791",
+          "term": "Enzyme Inhibitors"
+        },
+        {
+          "id": "D045504",
+          "term": "Molecular Mechanisms of Pharmacological Action"
+        },
+        {
+          "id": "D020228",
+          "term": "Pharmacologic Actions"
+        },
+        {
+          "id": "D020164",
+          "term": "Chemical Actions and Uses"
+        },
+        {
+          "id": "D000970",
+          "term": "Antineoplastic Agents"
+        },
+        {
+          "id": "D045506",
+          "term": "Therapeutic Uses"
+        },
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C521013",
+          "term": "veliparib"
+        },
+        {
+          "id": "D000067856",
+          "term": "Poly(ADP-ribose) Polymerase Inhibitors"
+        },
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Topotecan and Veliparib in increasing doses",
+          "interventionNames": [
+            "Drug: veliparib",
+            "Drug: Topotecan"
+          ],
+          "label": "Combination Topo/Veli",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Combination Topo/Veli"
+          ],
+          "description": "Topotecan at increasing doses (1x or 2x per day) will be administered in each cycle.",
+          "name": "veliparib",
+          "otherNames": [
+            "PARP inhibitor"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Combination Topo/Veli"
+          ],
+          "description": "Topotecan at dose 1.25 mg/m2 will be administered in each cycle.",
+          "name": "Topotecan",
+          "otherNames": [
+            "Hycamtin"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer SCLC"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "München Gauting",
+          "country": "Germany",
+          "facility": "Klinik München Gauting",
+          "status": "RECRUITING"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Phase I/II Study in Patients With Small Cell Lung Cancer (SCLC) of Veliparib in Combination With Topotecan",
+      "detailedDescription": "For this study sensitive or refractory SCLC patients (refractory to prior chemotherapy defined as having experienced no response or a relapse within 90 days after the end of chemotherapy) will be eligible. In total, around 130 patients will be enrolled, around 30 evaluable patients in phase I and 100 patients in phase II.\n\nThe study will consist of two parts:\n\nA preceding Phase I part will be performed to identify the Recommended Dose of veliparib to be administered in the Phase II part in combination with topotecan at the dose regimen of 1.25 mg/m2 (on days 1-5 of a 3 week cycle \\[d1-5q21d\\]). Each patient will be subjected to an initial cycle of topotecan monotherapy (1.25 mg/m2 on day 1-5 of a 3 week cycle); this run-in cycle shall prove topotecan tolerance of the candidates. Only patients who do not reveal any DLTs receive further treatment with combination therapy. In a dose-escalating 3+3 design the RD of veliparib for the subsequent Phase II part of the study will be defined during a maximum of 5 cycles combination therapy.\n\nThe Phase II part will follow upon completion of Phase I."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Subject must be ≥ 18 years of age\n* Subject with progressive or recurrent ED-SCLC after first line platinum-based therapy, which is either histologically or cytologically confirmed\n* Performance status (PS) 0-2 ECOG\n* Adequate bone marrow reserve\n* Total bilirubin \\< 2 x upper limit of normal\n* AST and ALT \\< 2.5 x upper limit of normal, or \\< 5 x upper limit of normal in case of liver metastases\n* Serum creatinine \\< 2 x upper limit of normal or creatinine clearance \\> 50 ml/min\n\nExclusion Criteria:\n\n* Other anti-cancer chemotherapy or radiotherapy\n* Symptomatic motor or sensory neuro-toxicities CTCAE \\> Grade 2 or any other unresolved toxicities from prior systemic anti-cancer therapy or radiotherapy CTCAE \\> Grade 1\n* Known hypersensitivity to topotecan or veliparib\n* Brain or meningeal metastasis (unless they are asymptomatic and not requiring systemic corticosteroid therapy)\n* Major surgery within 6 weeks prior to first treatment on study (subjects must have completely recovered from any previous surgery prior to first treatment on study).\n* History of cardiac events within the past 3 months\n* Uncontrolled severe hypertension\n* Abdominal or tracheo-oesophageal fistula, gastrointestinal perforation, or intra-abdominal abscess\n* Uncontrolled nausea / vomiting / diarrhea\n* Previous malignancy (other than SCLC) in the last 3 years, except basal cell cancer of the skin, pre-invasive cancer of the cervix, T1a prostate carcinoma or superficial bladder tumor \\[Ta, Tis and T1\\] that was cured in the opinion of the investigator.\n* History of organ allograft\n* Active (acute or chronic) or uncontrolled infection of bacterial, mycotic or viral genesis",
+      "healthyVolunteers": false,
+      "maximumAge": "85 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Study in Patients With SCLC of Veliparib in Combination With Topotecan",
+      "nctId": "NCT03227016",
+      "officialTitle": "Phase I/II Study in Patients With Small Cell Lung Cancer (SCLC) of Veliparib in Combination With Topotecan",
+      "orgStudyIdInfo": {
+        "id": "C-II-011"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Central European Society for Anticancer Drug Research"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "adverse events related to study drug(s) qualifying as Dose-Limiting Toxicities (DLT)",
+          "measure": "adverse events",
+          "timeFrame": "6 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "isUsExport": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Central European Society for Anticancer Drug Research"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2021-06",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-01-27",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-01-26",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2021-05",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2016-10",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2021-01",
+      "studyFirstPostDateStruct": {
+        "date": "2017-07-24",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2016-08-01",
+      "studyFirstSubmitQcDate": "2017-07-21"
+    }
+  }
+}

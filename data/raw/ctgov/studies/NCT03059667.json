@@ -1,0 +1,534 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        },
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients randomly assigned to the control arm will receive either:\n\n* topotecan (oral 2.3 mg/m² or IV 1.5 mg/m² day 1-4 recommended)\n* or re-induction by carboplatin - etoposide chemotherapy.",
+          "interventionNames": [
+            "Drug: Topotecan",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Arm A : chemotherapy",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Patients randomly assigned to the experimental arm will receive Anti PDL1 ATEZOLIZUMAB (MPDL3280A) at a fixed dose of 1200 mg IV every three weeks until progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: Atezolizumab"
+          ],
+          "label": "Arm B : immune therapy",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm B : immune therapy"
+          ],
+          "description": "Atezolizumab at 1200 mg IV every 3 weeks",
+          "name": "Atezolizumab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A : chemotherapy"
+          ],
+          "description": "oral 2.3 mg/m² or IV 1.5 mg/m² day 1-4 recommended",
+          "name": "Topotecan",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A : chemotherapy"
+          ],
+          "description": "In accordance with the summary of product characteristics.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A : chemotherapy"
+          ],
+          "description": "In accordance with the summary of product characteristics.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer",
+        "Small Cell Lung Cancer Limited Stage",
+        "Small Cell Lung Cancer Extensive Stage"
+      ],
+      "keywords": [
+        "Small Cell Lun cancer",
+        "IFCT",
+        "immune therapy"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Ambilly",
+          "country": "France",
+          "facility": "Annemasse - CH",
+          "geoPoint": {
+            "lat": 46.1952,
+            "lon": 6.2243
+          },
+          "zip": "74100"
+        },
+        {
+          "city": "Angers",
+          "country": "France",
+          "facility": "Angers - CHU",
+          "geoPoint": {
+            "lat": 47.47156,
+            "lon": -0.55202
+          },
+          "zip": "49000"
+        },
+        {
+          "city": "Colmar",
+          "country": "France",
+          "facility": "CH",
+          "geoPoint": {
+            "lat": 48.08078,
+            "lon": 7.35584
+          }
+        },
+        {
+          "city": "Grenoble",
+          "country": "France",
+          "facility": "CHRU Grenoble",
+          "geoPoint": {
+            "lat": 45.17869,
+            "lon": 5.71479
+          }
+        },
+        {
+          "city": "Le Mans",
+          "country": "France",
+          "facility": "Centre Hospitalier - Pneumologie",
+          "geoPoint": {
+            "lat": 48.0021,
+            "lon": 0.20251
+          },
+          "zip": "72000"
+        },
+        {
+          "city": "Lorient",
+          "country": "France",
+          "facility": "Lorient - CHBS",
+          "geoPoint": {
+            "lat": 47.74817,
+            "lon": -3.37177
+          }
+        },
+        {
+          "city": "Montpellier",
+          "country": "France",
+          "facility": "Montpellier - CHRU",
+          "geoPoint": {
+            "lat": 43.61093,
+            "lon": 3.87635
+          },
+          "zip": "34295"
+        },
+        {
+          "city": "Mulhouse",
+          "country": "France",
+          "facility": "Mulhouse - CH",
+          "geoPoint": {
+            "lat": 47.75205,
+            "lon": 7.32866
+          },
+          "zip": "68000"
+        },
+        {
+          "city": "Nice",
+          "country": "France",
+          "facility": "Centre Antoine Lacassagne",
+          "geoPoint": {
+            "lat": 43.70313,
+            "lon": 7.26608
+          }
+        },
+        {
+          "city": "Paris",
+          "country": "France",
+          "facility": "AP-HP Hopital Tenon - Pneumologie",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          },
+          "zip": "75020"
+        },
+        {
+          "city": "Paris",
+          "country": "France",
+          "facility": "APHP - Paris Bichat",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          },
+          "zip": "75877"
+        },
+        {
+          "city": "Paris",
+          "country": "France",
+          "facility": "GH Paris Saint-Joseph",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "city": "Pau",
+          "country": "France",
+          "facility": "CHG de Pau",
+          "geoPoint": {
+            "lat": 43.31117,
+            "lon": -0.35583
+          }
+        },
+        {
+          "city": "Pierre-Bénite",
+          "country": "France",
+          "facility": "HCL - Lyon Sud (Pneumologie)",
+          "geoPoint": {
+            "lat": 45.70359,
+            "lon": 4.82424
+          },
+          "zip": "69495"
+        },
+        {
+          "city": "Rouen",
+          "country": "France",
+          "facility": "Rouen - CHU",
+          "geoPoint": {
+            "lat": 49.44313,
+            "lon": 1.09932
+          },
+          "zip": "76000"
+        },
+        {
+          "city": "Saint-Quentin",
+          "country": "France",
+          "facility": "Centre Hospitalier",
+          "geoPoint": {
+            "lat": 49.84889,
+            "lon": 3.28757
+          }
+        },
+        {
+          "city": "Toulouse",
+          "country": "France",
+          "facility": "Toulouse - CHU Larrey",
+          "geoPoint": {
+            "lat": 43.60426,
+            "lon": 1.44367
+          }
+        },
+        {
+          "city": "Tours",
+          "country": "France",
+          "facility": "CHU Tours - Pneumologie",
+          "geoPoint": {
+            "lat": 47.39484,
+            "lon": 0.70398
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Chemotherapy still constitutes the backbone of small-cell lung cancer (SCLC) therapy, particularly in the extensive disease (ED) stage (ED-SCLC). Despite the fact that a substantial complete response rate could be achieved in SCLC patients receiving etoposide - cisplatin doublet, cure remains the exception. Overall survival in patients receiving this combination is 10 months and progression free survival 6.3 months. At time of progression two options are hitherto accepted: reinduction of carboplatin - etoposide doublet or, for patients unfit for reinduction, topotecan single-drug regimen. However, in both clinical cases, median survival hardly achieves 33 weeks. Consistent data using anti - PDL1 (Programmed death-ligand 1) or anti PD1 (programmed cell death 1) antibodies suggest that they are active as single drug regimens in many malignant diseases. Taking into account the rich tumor infiltrating lymphocyte in pathological specimens of SCLC, we can hypothesize that experimental use of ATEZOLIZUMAB (MPDL3280A) in patients is ethical pending that it demonstrates activity in the second line setting."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 73,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Histologically confirmed small-cell lung cancer.\n2. Extensive or limited disease according to the criteria of the Veteran's Administration Lung Cancer Group: (disease extended is defined as a disease beyond hemi thorax and supraclavicular lymph node areas. Tumor pleural effusion will be considered as extended disease).\n3. Targetable tumor lesions according to RECIST 1.1. Tumor involvement encompassed into a radiotherapy field is eligible as target pending that progression is documented.\n4. Tumor sample sent to IFCT for PD-L1 immunohistochemistry\n5. Previous platinum - etoposide treatment for at least 2 cycles.\n6. Demonstrated progression of the disease other than brain metastasis or carcinomatous meningitis.\n\n   For the patient relapsing more than one year after the end of the previous treatment, a new histological confirmation is required before randomization.\n7. Age over 18 years.\n8. Weight loss ≤ 10% during the last three months.\n9. Patients with brain metastases at diagnosis will be eligible pending that they have achieved brain response during the first line therapy (including brain radiotherapy is required) and remain in brain tumor response during the two months prior to randomization.\n10. Performance Status 0-2\n11. Creatinine clearance \\> 40 mL/min.\n12. Neutrophils ≥ 2,000 µL-1 and platelets ≥ 100,000 µL-1.\n13. Bilirubin ≤ 1.5 x normal.\n14. Transaminases, alkaline phosphatases ≤ 2.5 x ULN except in case of liver metastases (5 x ULN).\n15. Electrocardiogram without sign of progressive coronaropathy.\n16. No approved or investigational anti-cancer therapy concurrently or in the 5 years prior to start of study drug except the first line of treatment of the SCLC, including tumor embolization, chemotherapy, radiation therapy, immunotherapy, hormone therapy, biologic therapy, or anti angiogenic therapy (e.g., inhibitors of VEGF or VEGFR (Vascular Endothelial Growth Factor Receptor).\n17. Signed informed consent\n18. A female is eligible to enter and participate in this study if she is of:\n\nNon-childbearing potential (i.e., physiologically incapable of becoming pregnant), including any female who has undergone:\n\n* Hysterectomy.\n* Bilateral oophorectomy (ovariectomy).\n* Bilateral tubal ligation.\n* Or who is post-menopausal:\n* Patients not using hormone replacement therapy (HRT) must have experienced total cessation of menses for ≥1 year and be greater than 45 years in age, OR, in questionable cases, have a follicle stimulating hormone value \\>40 mIU/mL and an estradiol value \\<40 pg/mL (\\<140 pmol/L).\n* Subject using HRT must have experienced total cessation of menses for ≥ 1 year and be greater than 45 years of age OR have had documented evidence of menopause based on FSH (Follicle Stimulating Hormone) and estradiol concentrations prior to initiation of HRT (Hormone Replacement Therapy).\n\nChildbearing potential, including any female who has had a negative serum pregnancy test within 1 week prior to the first dose of study treatment, preferably as close to the first dose as possible, and agrees to use adequate contraception. Contraceptive methods acceptable to the IFCT, when used consistently and in accordance with both the product label and the instructions of the physician, are as follow:\n\n* An intrauterine device with a documented failure rate of less than 1% per year.\n* Male partner sterilization (vasectomy with documentation of azoospermia) prior to the female subject's entry and is the sole sexual partner for that female.\n* Complete abstinence from sexual intercourse for 14 days before exposure to investigational product, through the dosing period, and for at least 21 days after the last dose of investigational product.\n* Double-barrier contraception: condom and an occlusive cap (diaphragm or cervical/vault caps) with a vaginal spermicidal agent (foam/gel/film/cream/suppository)\n* Oral contraceptive, either combined or progestogen alone\n* Injectable progestogen\n* Implant of levonorgestrel\n* Estrogenic vaginal ring\n* Percutaneous contraceptive patches The contraceptive methods must be used during all the time of the treatment and must be maintained during 5 months after the end of the treatment in the Atezolizumab arm and 30 days for women, 90 days for men, after the end of the treatment in the chemotherapy arm.\n\nFemale patients who are lactating should discontinue nursing prior to the first dose of study drug and should refrain from nursing throughout the treatment period and for 15 days following the last dose of study drug.\n\nA male with a female partner of childbearing potential is eligible to enter and participate in the study if he uses a barrier method of contraception or abstinence during the study.\n\nExclusion Criteria:\n\n1. Non-small cell lung cancer or mixed small-cell lung cancer - non small cell cancer.\n2. Prior immunotherapy\n3. Last dose of the previous treatment received less than 21 days before randomization (washout period).\n4. Corticosteroid with a daily dose over 10 mg prednisolone or equivalent for more than 10 days during the previous month.\n5. Unstable angina or uncontrolled cardiac disease.\n6. Progressive infection (suggested by a fever associated with hyperleukocytosis, increase procalcitonin, and increase of C reactive protein without link with a paraneoplastic syndrome).\n7. Patient not able to follow the therapeutic program.\n8. Natremia \\< 125 mmol/L except in case of corrective treatment before the beginning of the therapy.\n9. Hypercalcemia despite corrective treatment (corrected calcemia = Ca++ (mmol) + \\[(40-alb (g)) x 0.025\\].\n10. Psychic or mental disease that do not allow the patient to give informed consent.\n11. Pregnant or lactating female.\n12. Systemic immunosuppressive therapy (eg cyclophosphamide, azathioprine, methotrexate, thalidomide and anti-tumor necrosis factor \\[TNF\\]) during the two weeks preceding the day 1 of cycle 1.\n13. Auto-immune disease. History of autoimmune disease, including myasthenia gravis, myositis, autoimmune hepatitis, systemic lupus erythematosus, rheumatoid arthritis, inflammatory bowel disease, vascular thrombosis associated with anti-phospholipid syndrome, Wegener's granulomatosis, Sjögren's syndrome, syndrome Guillain-Barré, multiple sclerosis, vasculitis or glomerulonephritis. Patients with a history of hypothyroidism origin autoimmune treated with a stable dose replacement therapy may be eligible for this study. Patients with controlled type 1 diabetes treated with insulin are eligible in this study.\n14. Idiopathic pulmonary fibrosis history, organizing pneumonia (eg, bronchiolitis obliterans), drug-induced lung disease, idiopathic pulmonary or active signs of pneumonia or interstitial lung infiltrate (any cause) detected on the lung scan selection\n15. Prior malignancy. Note: Patients who have had another malignancy and were treated more than 5 years ago and have since been considered cured, or patients with a history of basocellular skin carcinoma or in situ carcinoma of the uterine cervix are eligible.\n16. Presence of any concurrent disease or condition that would make the subject inappropriate for study participation including any unresolved or unstable, serious toxicity from prior administration of another investigational drug or any serious medical disorder that would interfere with the subject's safety, obtaining informed consent, or compliance with all study related procedures.\n17. Administration of a live attenuated vaccine during the four weeks preceding the day 1 of cycle 1, or administration of a vaccine of this type scheduled during the study. An influenza vaccine should be administered during the influenza season (approximately from October to March). Patients should not receive a live attenuated influenza vaccine during the four weeks preceding the day 1 of cycle 1, and shall not receive a vaccine of this type during the study.\n18. History of human immunodeficiency virus infection or chronic hepatitis B or C.\n19. Presence of active or uncontrolled infection.\n20. Psoriasis patients\n21. History of any one or more of the following cardiovascular conditions within the past 6 months:\n\n    * Coronary/peripheral artery bypass graft, cardiac angioplasty or stenting.\n    * Myocardial infarction.\n    * Severe/unstable angina pectoris.\n    * Symptomatic peripheral vascular disease, pulmonary embolism or untreated deep venous thrombosis (DVT), cerebrovascular accident or transient ischemic attack.\n    * Note: Subject with recent DVT who have been treated with therapeutic anti-coagulating agents for at least 6 weeks are eligible\n    * Class III or IV congestive heart failure, as defined by the New York Heart Association.\n22. Concurrent treatment with an investigational agent or participation in another clinical trial.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Immunotherapy as Second-line in Patient With Small Cell Lung Cancer",
+      "nctId": "NCT03059667",
+      "officialTitle": "A Randomized Non-comparative Phase II Study of Anti-PDL1 ATEZOLIZUMAB (MPDL3280A) or Chemotherapy as Second-line Therapy in Patients With Small Cell Lung Cancer (SCLC)",
+      "orgStudyIdInfo": {
+        "id": "IFCT-1603"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Intergroupe Francophone de Cancerologie Thoracique"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "measure": "Response rate according to tissue PD-L1 expression",
+          "timeFrame": "At 6 weeks"
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "Maximum changed in target lesions from baseline at 6 weeks",
+          "measure": "Response Rate in the experimental arm",
+          "timeFrame": "6 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Progression-free survival is defined as the time from randomization to first observation of progression or date of death (from any cause). Patients who did not progress or not die will be censored on the date of their last tumor assessment, i.e. on the last date that we really know that the patient was considered as \"progression free\".",
+          "measure": "Progression Free Survival",
+          "timeFrame": "approximately 36 weeks"
+        },
+        {
+          "description": "Overall survival, defined as the time from randomization until death due to any cause, will be the principal secondary endpoint. For patients who do not die, time to death will be censored at the time of last contact.",
+          "measure": "Overall Survival",
+          "timeFrame": "approximately 8 months"
+        },
+        {
+          "measure": "Compliance assessed by the number of cycle received by patient",
+          "timeFrame": "approximately 36 weeks"
+        },
+        {
+          "description": "The maximum grade will be summarized by frequency and proportion of total patients, by system organ class and NCI-CTC, Version 4.0 categories.",
+          "measure": "Safety assessed by the maximum grade will be summarized by frequency and proportion of total patients, by system organ class and NCI-CTC, Version 4.0 categories.",
+          "timeFrame": "approximately 36 weeks"
+        },
+        {
+          "measure": "Duration of response",
+          "timeFrame": "approximately 36 weeks"
+        },
+        {
+          "measure": "Quality of life assessed by scale",
+          "timeFrame": "approximately 36 weeks"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Negre E, Coffy A, Langlais A, Daures JP, Lavole A, Quoix E, Molinier O, Greillier L, Audigier-Valette C, Moro-Sibilot D, Westeel V, Morin F, Roch B, Pujol JL. Development and Validation of a Simplified Prognostic Score in SCLC. JTO Clin Res Rep. 2020 Feb 12;1(1):100016. doi: 10.1016/j.jtocrr.2020.100016. eCollection 2020 Mar.",
+          "pmid": "34589918",
+          "type": "DERIVED"
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "IFCT website",
+          "url": "https://www.ifct.fr/index.php/fr/la-recherche/item/2050-ifct-1603-petites-cellules"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Intergroupe Francophone de Cancerologie Thoracique"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2020-12-01",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2021-02-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-02-09",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2018-09-10",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2017-03-13",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2021-02",
+      "studyFirstPostDateStruct": {
+        "date": "2017-02-23",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-02-14",
+      "studyFirstSubmitQcDate": "2017-02-16"
+    }
+  }
+}

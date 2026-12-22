@@ -1,0 +1,355 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "BMS-986012 Dose Escalation Dose 1",
+          "interventionNames": [
+            "Drug: BMS-986012"
+          ],
+          "label": "Dose Escalation Dose 1",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "BMS-986012 Dose Escalation Dose 2",
+          "interventionNames": [
+            "Drug: BMS-986012"
+          ],
+          "label": "Dose Escalation Dose 2",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "BMS-986012 + Cisplatin + Etoposide",
+          "interventionNames": [
+            "Drug: BMS-986012",
+            "Drug: Cisplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Chemotherapy Combination",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Chemotherapy Combination",
+            "Dose Escalation Dose 1",
+            "Dose Escalation Dose 2"
+          ],
+          "name": "BMS-986012",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Chemotherapy Combination"
+          ],
+          "name": "Cisplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Chemotherapy Combination"
+          ],
+          "name": "Etoposide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Takatsuki-shi",
+          "country": "Japan",
+          "facility": "Local Institution",
+          "state": "Osaka",
+          "zip": "5698686"
+        },
+        {
+          "city": "Chuo-ku",
+          "country": "Japan",
+          "facility": "Local Institution",
+          "state": "Tokyo",
+          "zip": "1040045"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "A study to evaluate safety and tolerability of BMS-986012 in patients with small cell lung cancer"
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 7,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nFor more information regarding [name removed] Clinical Trial participation, please visit www.BMSStudyConnect.com\n\n* Histological or cytological confirmed small cell lung cancer (SCLC)\n* Eastern Cooperative Oncology Group Performance Status 0-1\n* at least one measurable lesion that is not amenable to resection.\n* Adequate organ function\n\nExclusion Criteria:\n\n* Symptomatic central nervous system (CNS) metastases\n* Grade ≥ 2 peripheral neuropathy\n* Uncontrolled or significant cardiac disease\n* Active or chronic infection with Human Immunodeficiency Virus(HIV), Hepatitis B Virus (HBV), or Hepatitis C Virus (HCV)\n\nOther protocol defined inclusion/exclusion criteria could apply",
+      "healthyVolunteers": false,
+      "minimumAge": "20 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Study of BMS-986012 in Subjects With Small Cell Lung Caner",
+      "nctId": "NCT02949895",
+      "officialTitle": "A Phase 1 Study of the Safety and Tolerability of BMS-986012 in Subjects With Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "CA001-045"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "[name removed]"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of participants with adverse events (AEs)",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Number of participants with serious adverse events (SAEs )",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Number of Discontinuations due to AEs",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Number of Deaths due to AEs",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "measure": "Number of participants with laboratory toxicity grade shift from baseline",
+          "timeFrame": "Up to 2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Maximum observed serum concentration (Cmax)",
+          "timeFrame": "Cycle 1(each cycle is 21 days) Day 1 up to 60 days after last dose"
+        },
+        {
+          "measure": "Time of maximum observed serum concentration(Tmax)",
+          "timeFrame": "Cycle 1(each cycle is 21 days) Day 1 up to 60 days after last dose"
+        },
+        {
+          "measure": "Area under the plasma concentration-time curve from time 0 to time of last quantifiable concentration(AUC(0-T))",
+          "timeFrame": "Cycle 1(each cycle is 21 days) Day 1 up to 60 days after last dose"
+        },
+        {
+          "measure": "Observed serum concentration at the end of a dosing interval(Ctau)",
+          "timeFrame": "Cycle 1(each cycle is 21 days) Day 1 up to 60 days after last dose"
+        },
+        {
+          "measure": "Area under the concentration-time curve in 1 dosing interval(AUC(TAU))",
+          "timeFrame": "Cycle 1(each cycle is 21 days) Day 1 up to 60 days after last dose"
+        },
+        {
+          "measure": "Characterization of Immunogenicity as measured by Anti-Drug Antibodies (ADA)",
+          "timeFrame": "Cycle 1(each cycle is 21 days) Day 1 up to 60 days after last dose"
+        },
+        {
+          "measure": "Best overall response (BOR)",
+          "timeFrame": "Cycle 1(each cycle is 21 days) Day 1 up to approximately 2 years"
+        },
+        {
+          "measure": "Duration of response (DOR)",
+          "timeFrame": "Cycle 1(each cycle is 21 days) Day 1 up to approximately 2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "[name removed]"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2017-08-29",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2019-08-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2019-08-08",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2017-08-29",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2016-11-29",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2019-08",
+      "studyFirstPostDateStruct": {
+        "date": "2016-10-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2016-10-28",
+      "studyFirstSubmitQcDate": "2016-10-28"
+    }
+  }
+}

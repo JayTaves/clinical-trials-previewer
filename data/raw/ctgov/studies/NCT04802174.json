@@ -1,0 +1,316 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C568606",
+          "term": "PM 01183"
+        },
+        {
+          "id": "C000598331",
+          "term": "berzosertib"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "submissionTracking": {
+        "estimatedResultsFirstSubmitDate": "2026-12-17",
+        "submissionInfos": [
+          {
+            "releaseDate": "2026-12-17"
+          }
+        ]
+      },
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Dose escalation of Berzosertib + lurbinectedin",
+          "interventionNames": [
+            "Drug: Lurbinectedin",
+            "Drug: Berzosertib"
+          ],
+          "label": "1/ Phase I",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Berzosertib + lurbinectedin at MTD",
+          "interventionNames": [
+            "Drug: Lurbinectedin",
+            "Drug: Berzosertib"
+          ],
+          "label": "2/ Phase II",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "1/ Phase I",
+            "2/ Phase II"
+          ],
+          "description": "Participants meeting inclusion and exclusion criteria will receive lurbinectedin (on day 1) and berzosertib (on day 1 and 2) administered every 21 days (1 cycle), either in the in-patient or out-patient setting, until disease progression or development of intolerable side effects.",
+          "name": "Lurbinectedin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "1/ Phase I",
+            "2/ Phase II"
+          ],
+          "description": "Participants meeting inclusion and exclusion criteria will receive lurbinectedin (on day 1) and berzosertib (on day 1 and 2) administered every 21 days (1 cycle), either in the in-patient or out-patient setting, until disease progression or development of intolerable side effects.",
+          "name": "Berzosertib",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "SCLC",
+        "Small Cell Cancer",
+        "Advanced Solid Tumor",
+        "High Grade Neuroendocrine Cancers"
+      ],
+      "keywords": [
+        "SCLC",
+        "HGNC",
+        "M6620"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Bethesda",
+          "country": "United States",
+          "facility": "National Institutes of Health Clinical Center",
+          "geoPoint": {
+            "lat": 38.98067,
+            "lon": -77.10026
+          },
+          "state": "Maryland",
+          "zip": "20892"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Background:\n\nSmall cell lung cancer (SCLC) and high-grade neuroendocrine cancers (HGNEC) are aggressive neuroendocrine cancers. At first, SCLC and HGNEC respond to chemotherapy. But then they relapse quickly and become resistant to treatment. Researchers want to see if a combination of drugs can help.\n\nObjective:\n\nTo see if the combination of lurbinectedin and berzosertib may be effective to shrink SCLC and HGNEC tumors, and to find the best dose of the combination.\n\nEligibility:\n\nAdults ages 18 and older with a solid tumor, SCLC, or HGNEC.\n\nDesign:\n\nParticipants will get lurbinectedin by intravenous (IV) catheter on Day 1 of each cycle (1 cycle = 21 days). They will get berzosertib by IV on Days 1 and 2 of each cycle.\n\nParticipants will continue to receive treatment as long as they are benefiting from treatment.\n\nParticipants will have physical exams and blood tests. Their symptoms, medicines, and ability to perform their normal activities will be reviewed.\n\nParticipants will have electrocardiograms to test heart function. Sticky pads will be placed on their chest, arms, and legs.\n\nParticipants will give blood and hair samples for research. They may have optional tumor biopsies.\n\nParticipants will have computed tomography (CT) scans to see if the treatment is effective.\n\nParticipants will have a follow-up visit 1 month after treatment ends. Then they will be followed by email or phone for the rest of their life.",
+      "detailedDescription": "Background:\n\nSmall cell lung cancer (SCLC) and high-grade neuroendocrine cancers (HGNEC) are aggressive neuroendocrine cancers with poor prognosis. Although responsive to chemotherapy initially, both tumor types relapse quickly and become refractory to treatment within a few months.\n\nReplication stress is an SCLC hallmark, driven by oncogenes that drive rapid and unscheduled proliferation (TP53 and RB1 inactivation, MYC amplification, etc.). HGNECs share similarities in morphology, biologic behavior with SCLC. Treatment paradigms have largely paralleled those established for SCLC.\n\nATR is the master regulator of replication stress response. Upon activation, the ATR CHK1 signaling leads to cell cycle arrest and promotes replication fork stabilization and restart.\n\nATR inhibition generates replication stress and disables cell cycle checkpoints to ultimately cause mitotic catastrophe and cell death. Many genotoxic agents currently used in cancer therapy are also potent inducers of replication stress.\n\nBerzosertib is a potent and selective kinase inhibitor of ATR, with demonstrated safety and anti-tumor activity as monotherapy and combination with multiple chemotherapeutics (including platinum, gemcitabine, and topoisomerase inhibitors) in high replication stress tumors.\n\nLurbinectedin is a recently approved second-line SCLC treatment which forms DNA adducts by covalently binding to the minor groove of DNA that kills cancer cells by inhibiting Pol-II and causing DNA damage\n\nWe hypothesize that a combination of ATR kinase inhibition with lurbinectedin will provide an attractive synergistic therapeutic option for SCLC and HGNEC.\n\nPrimary objectives:\n\nPhase I: To identify the maximum tolerated dose (MTD) of lurbinectedin in combination with berzosertib.\n\nPhase II: To assess the efficacy with respect to clinical response rate of a combination of lurbinectedin and berzosertib in previously treated participants with SCLC and HGNECs.\n\nEligibility:\n\nAll phases: Participants must be greater than or equal to 18 years of age and have a performance status (ECOG) less than or equal to 2. Participants must not have received chemotherapy or undergone major surgery within 2 weeks and radiotherapy within 24 hours prior to enrollment.\n\nPhase I: Participants with histologically confirmed solid tumors and progression on standard therapies. Participants with evaluable, but not measurable disease will be eligible for Phase I.\n\nPhase II: Participants with histological confirmation of SCLC or HGNEC. Participants must have measurable disease to be eligible for Phase II.\n\nDesign:\n\nThis is a Phase I/II, open label clinical trial identifying the maximum tolerated dose (MTD) of lurbinectedin in combination with berzosertib in a phase I trial, and assessing the efficacy with respect to clinical response rate of a combination of lurbinectedin and berzosertib as treatment of participants with recurrent SCLC and HGNEC.\n\nParticipants will receive lurbinectedin on day 1 and berzosertib on days 1 and 2, administered every 21 days (1 cycle), until disease progression or development of intolerable side effects.\n\nBlood, hair follicles, and tumor will be collected at various time points to support the exploratory objectives."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 37,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "* INCLUSION CRITERIA:\n* Both Phase I and Phase II:\n* \\>= 18 years of age.\n* ECOG performance status \\<= 2\n* Measurable disease, per RECIST 1.1. Individuals with evaluable, but not measurable disease will be eligible for Phase I.\n* Adequate organ functions\n\n  * Hemoglobin \\>= 9.0 g/dL\n  * Absolute neutrophil count \\>= 1.5x10\\^9/L\n  * Platelets \\>= 100x10\\^9/L\n  * Total Bilirubin \\<= 2.0 mg/dL\n  * Transaminases \\<= 2 x ULN or if liver metastases were present, \\<= 3 x ULN\n  * Creatinine \\<= 1.5 mg/dL or creatinine clearance by Cockcroft-Gault formula \\>= 60 mL/min\n* Ability to understand and the willingness to sign a written informed consent document.\n* Individuals of child-bearing potential (IOCBP) and individuals able to father a child must agree to use adequate contraception (hormonal or barrier method of birth control; abstinence) prior to study entry, during study participation and for 6 months after the last dose of berzosertib/lurbinectedin for IOCBP and for 4 months after lurbinectedin or 3 months after berzosertib for individuals able to father children.\n\nPhase I:\n\n* Histologically confirmed advanced solid cancers will be eligible.\n* At least one prior chemotherapy\n\nPhase II:\n\n\\- Histological confirmation of SCLC or HGNEC. Although NCI confirmation of pathology is not required prior to starting treatment, every effort will be made to obtain outside pathology to be reviewed by an NCI pathologist.\n\nEXCLUSION CRITERIA:\n\n* Individuals with tumor amenable to potentially curative therapy.\n* Currently receiving any other investigational agents.\n* Received chemotherapy, or undergone major surgery within the prior 2 weeks and radiotherapy within the last 24 hours.\n* History of allergic reactions attributed to compounds of similar chemical or biologic composition to (study agent) or other agents used in study.\n* Symptomatic brain metastases will be excluded from trial secondary to poor prognosis. However, individuals who have had treatment for their brain metastasis and whose brain disease is stable without steroid therapy for 1 week or on physiologic doses of steroids may be enrolled.\n* Requirement for any medications or substances that are strong inhibitors or inducers of CYP3A during the course of the study are ineligible.\n* Evidence of severe or uncontrolled systemic disease, or any concurrent condition, which could compromise participation in the study, including, but not limited to, active or uncontrolled infection, immune deficiencies, Hepatitis B, Hepatitis C, uncontrolled diabetes, uncontrolled hypertension, symptomatic congestive heart failure, unstable angina pectoris, myocardial infarction within the past 6 months, uncontrolled cardiac arrhythmia, stroke/cerebrovascular accident within the past 6 months, or psychiatric illness/social situations which would jeopardize compliance with the protocol.\n* HIV-positive on or off combination antiretroviral therapy are ineligible.\n* Pregnant individuals are excluded from this study.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Lurbinectedin With Berzosertib, an ATR Kinase Inhibitor in Small Cell Cancers and High-Grade Neuroendocrine Cancers",
+      "nctId": "NCT04802174",
+      "officialTitle": "A Phase I/II Trial of Lurbinectedin With Berzosertib, an ATR Kinase Inhibitor in Small Cell Cancers and High Grade Neuroendocrine Cancers",
+      "orgStudyIdInfo": {
+        "id": "10000176"
+      },
+      "organization": {
+        "class": "NIH",
+        "fullName": "National Institutes of Health Clinical Center (CC)"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "000176-C"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "accessCriteria": "Clinical data will be made available via subscription to BTRIS and with the permission of the study PI. @@@@@@Genomic data are made available via dbGaP through requests to the data custodians.",
+      "description": "All IPD recorded in the medical record will be shared with intramural investigators upon request. In addition, all large scale genomic sequencing data will be shared with subscribers to dbGaP.",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP",
+        "ICF"
+      ],
+      "ipdSharing": "YES",
+      "timeFrame": "Clinical data available during the study and indefinitely.@@@@@@Genomic data are available once genomic data are uploaded per protocol GDS plan for as long as database is active."
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Maximum tolerated dose (MTD) of lurbinectedin in combination with berzosertib.",
+          "measure": "MTD",
+          "timeFrame": "Phase I"
+        },
+        {
+          "description": "\\- Fraction of participants who experience a PR or CR in each cohort reported along with a 95% confidence interval. - Overall response rate for both cohorts combined, along with a 95% confidence interval.",
+          "measure": "Clinical response rate",
+          "timeFrame": "Phase II"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Dose level Adverse Events (AE) per CTCAE v5.0, by type and grade of toxicity.",
+          "measure": "Safety and tolerability",
+          "timeFrame": "Phase I"
+        },
+        {
+          "description": "GammaH2ax and POLII as possible markers for pharmacodynamic activity and evaluation of changes in the markers between baseline and end of treatment vs. response",
+          "measure": "Pharmacodynamic markers of response",
+          "timeFrame": "Phase I"
+        },
+        {
+          "description": "This will be evaluated using descriptive methods and reported as exploratory results. If any statistical tests are performed in these analyses, the results will be presented without adjustment for multiple comparisons but reported in the context of the number of tests performed.",
+          "measure": "Pharmacokinetic profile of Berzosertib and Lurbinectedin",
+          "timeFrame": "Phase I"
+        },
+        {
+          "description": "\\- Progression free survival will be determined from the on-study date until date of progression or death without progression, separately by cohort.",
+          "measure": "Progression-free survival (PFS)",
+          "timeFrame": "Phase II"
+        },
+        {
+          "description": "\\- Overall survival determined from the on-study date until date of death or last follow-up, separately by phase II cohort.",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "Phase II"
+        },
+        {
+          "description": "Duration of response to the combination in both platinum sensitive and refractory participants",
+          "measure": "Duration of response",
+          "timeFrame": "Phase II"
+        },
+        {
+          "description": "Grades and types of toxicity will be reported for all patients treated at the DLT.",
+          "measure": "Safety and tolerability of the MTD",
+          "timeFrame": "Phase II"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Schultz CW, Zhang Y, Elmeskini R, Zimmermann A, Fu H, Murai Y, Wangsa D, Kumar S, Takahashi N, Atkinson D, Saha LK, Lee CF, Elenbaas B, Desai P, Sebastian R, Sharma AK, Abel M, Schroeder B, Krishnamurthy M, Kumar R, Roper N, Aladjem M, Zenke FT, Ohler ZW, Pommier Y, Thomas A. ATR inhibition augments the efficacy of lurbinectedin in small-cell lung cancer. EMBO Mol Med. 2023 Aug 7;15(8):e17313. doi: 10.15252/emmm.202217313. Epub 2023 Jul 25.",
+          "pmid": "37491889",
+          "type": "DERIVED"
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "NIH Clinical Center Detailed Web Page",
+          "url": "https://clinicalstudies.info.nih.gov/cgi/detail.cgi?B_000176-C.html"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "NIH",
+        "name": "National Cancer Institute (NCI)"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-12-01",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-03-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-03-14",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2025-12-17",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2021-06-01",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-03-13",
+      "studyFirstPostDateStruct": {
+        "date": "2021-03-17",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-03-16",
+      "studyFirstSubmitQcDate": "2021-03-16"
+    }
+  }
+}

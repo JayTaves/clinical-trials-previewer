@@ -1,0 +1,323 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C568606",
+          "term": "PM 01183"
+        },
+        {
+          "id": "D000077146",
+          "term": "Irinotecan"
+        },
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Drug: Lurbinectedin"
+          ],
+          "label": "Lurbinectedin monotherapy",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: Irinotecan",
+            "Drug: Lurbinectedin"
+          ],
+          "label": "Lurbinectedin + Irinotecan combined therapy",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: Topotecan"
+          ],
+          "label": "Topotecan",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Lurbinectedin monotherapy"
+          ],
+          "description": "Lurbinectedin 3.2 mg/m2 administered by infusion on Day 1 of each cycle (q3wk)",
+          "name": "Lurbinectedin",
+          "otherNames": [
+            "PM01183"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Lurbinectedin + Irinotecan combined therapy"
+          ],
+          "description": "Irinotecan 75 mg/m² intravenously Days 1 \\& 8 q3wk",
+          "name": "Irinotecan",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Lurbinectedin + Irinotecan combined therapy"
+          ],
+          "description": "Lurbinectedin 2.0 mg/m2 administered by infusion on Day 1 of each cycle (q3wk)",
+          "name": "Lurbinectedin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Topotecan"
+          ],
+          "description": "Topotecan 1.2 mg/m² intravenously Days 1-5 q3wk",
+          "name": "Topotecan",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Relapsed Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Jilin City",
+          "country": "China",
+          "facility": "Jilin Provincial Tumor Hospital",
+          "geoPoint": {
+            "lat": 43.84652,
+            "lon": 126.5608
+          },
+          "status": "RECRUITING"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Multicenter, open-label, randomized, controlled phase III clinical trial to evaluate and compare the activity and safety of two experimental arms consisting of Lurbinectedin monotherapy or Lurbinectedin + Irinotecan combined therapy versus Topotecan comparator in Small-cell Lung Cancer (SCLC) patients who failed one prior platinum-containing line."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 180,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Being voluntary to sign the informed consent form, with good compliance with the study treatment regimen and visit schedule.\n2. Men or women ≥18 years of age.\n3. Histologically or cytologically confirmed SCLC.\n4. Life expectancy ≥12 weeks.\n5. Eastern Cooperative Oncology Group performance status (ECOG PS) score ≤2 (see Appendix I for the scoring criteria).\n6. One prior line of etoposide + platinum chemotherapy with/without anti-PD-1 or anti-PD-L1 (Note: at least 70% of the patients included in the study have to be pretreated with anti-PD-1 or anti-PD-L1)\n7. Chemotherapy-free interval (CTFI, i.e., the time from the last dose of first-line platinum-based chemotherapy to the occurrence of disease progression) ≥30 days.\n8. At least one measurable lesion (in accordance with RECIST 1.1 criteria).\n9. Adequate organ function as defined below:\n\n   1. Hemoglobin ≥ 9.0 g/dL (Red blood cell transfusion is allowed to be given more than 2 weeks prior to enrollment if blood transfusion is clinically indicated); absolute neutrophil count ≥ 2.0 × 109/L, and platelet count ≥ 100 × 109/L.\n   2. Alanine aminotransferase and aspartate aminotransferase ≤ 3.0 × ULN.\n   3. Total bilirubin ≤ 1.5 × ULN or direct bilirubin ≤ 1 × ULN.\n   4. Albumin ≥ 3.0 g/dL.\n   5. Calculated creatinine clearance (CrCL) ≥ 40 mL/min (using the Cockcroft-Gault formula, as detailed in Appendix IV).\n10. ≥ 3 weeks since the last anti-tumor therapy and recovery of adverse events (AEs) related to prior anti-tumor therapy to Grade ≤ 1, as judged by National Cancer Institute - Common Terminology Criteria for Adverse Events (NCI-CTCAE 5.0) (Except for anemia; and recovery to Grade ≤ 2 for sensory neuropathy, asthenia and alopecia).\n11. Female patients of childbearing potential must have a negative blood or urine pregnancy test prior to enrollment, and must accept to take highly effective contraceptive measures during the treatment with the investigational medicinal product and for 7 months after the last dose. Male patients with a female partner of childbearing potential must accept to take highly effective contraceptive measures during the treatment with the investigational medicinal product and for 4 months after the last dose.\n\nExclusion Criteria:\n\n1. Patients with central nervous system (CNS) metastases, unless that they have received corresponding treatment and have been shown by a repeated imaging examination to have stable disease (i.e., no evidence of disease progression) for at least 4 weeks (Note: the repeated imaging examination should be performed at screening), are asymptomatic, and do not need to receive steroid therapy within at least 7 days prior to the first dose of the investigational medicinal product.\n2. Platinum-naïve patients or patients pretreated with more than one prior chemotherapy regimen (including patients re-challenged with same initial regimen).\n3. Prior use of Lurbinectedin, Trabectedin, PM14 (Ecubebectedin), or topoisomerase I inhibitors (Irinotecan, Topotecan, etc.).\n4. Having received a strong or moderate CYP3A4 inhibitor within 2 weeks prior to the first dose of the investigational medicinal product (see Appendix III for details).\n5. Patients who have received prophylactic cranial irradiation (PCI) and radiotherapy (prophylactic and/or therapeutic) at other sites within 2 weeks prior to randomization.\n6. Patients with limited-stage disease who plan to receive local or regional treatment (including PCI, thoracic radiotherapy, or both) during the study (Note: patients with extensive-stage disease may receive radiotherapy during the study if they meet the requirements as described in Section 5.8.1).\n7. Patients who, at the screening visit, are about to receive radiotherapy, such as for painful bone metastasis and/or risk of spinal cord compression. Patients who have a history of bone marrow and/or stem cell transplantation and allogeneic transplantation.\n8. Having received a live vaccine or attenuated live vaccine within 30 days before the first dose of the investigation medicinal product (inactivated vaccines are allowed).\n9. Concomitant diseases:\n\n   1. Having unstable angina pectoris, myocardial infarction, congestive heart failure (CHF) of New York Heart Association (NYHA) class II or above, or clinically significant heart valve diseases within one year prior to screening.\n   2. Having symptomatic arrhythmia, or arrhythmia with unstable control and requiring continuous treatment at screening.\n   3. Patients requiring continuous oxygen inhalation within 2 weeks prior to randomization.\n   4. Patients with confirmed or suspected diffuse interstitial lung disease or pulmonary fibrosis.\n   5. Patients who have rapidly increasing pleural or pericardial effusion with significant symptoms, and/or need prompt local therapy within 7 days, at screening.\n   6. Hepatic cirrhosis with the Child-Pugh score (see Appendix II for the scoring criteria) of B or C.\n   7. Patients with Gilbert's disease.\n   8. Patients with persistent non-neoplastic chronic liver disease (of any etiology) requiring treatment, including those with positive hepatitis B surface antigen (HBsAg) and hepatitis B virus deoxyribonucleic acid (HBV-DNA) titer ≥ 500 IU/mL, those with positive hepatitis C antibody and hepatitis C virus ribonucleic acid (HCV-RNA) titer ≥ 100 IU/mL, and those having received hepatitis-related antiviral therapy within 6 months prior to the first dose of the investigational medicinal product.\n   9. Chronic inflammatory bowel disease or intestinal obstruction (including intestinal pseudo-obstruction, incomplete intestinal obstruction, enteroparalysis, etc.) in the past or at screening.\n   10. Patients with uncontrolled active infection who have received systemic intravenous anti-infective therapy within 1 week prior to randomization.\n   11. Having severe and uncured wounds, ulcers, fractures, and external drainage disposal at screening.\n   12. Patients with confirmed or suspected invasive fungal infection within 12 weeks prior to randomization who need systemic treatment.\n   13. Positive for human immunodeficiency virus (HIV) antibody at screening.\n   14. Patients with prior history of malignant tumors other than SCLC, except those who have undergone radical resection more than 3 years prior to randomization and have a sustained response after treatment (e.g., cervical carcinoma in situ, basal or squamous cell skin cancer, transitional cell bladder cancer in situ, etc.).\n   15. Any other major disease that, at the discretion of the investigator, can significantly increase the risk associated with participation in this study.\n10. Having a history of allergy or hypersensitivity to any of the investigational medicinal products or any of their excipients.\n11. Drug abuse, drug addiction or alcohol abuse (alcohol abuse is defined as drinking more than 14 units of alcohol per week within 3 months prior to signing the informed consent \\[1 unit = 350 mL of beer, or 45 mL of liquor, or 150 mL of wine\\]).\n12. Pregnant or lactating women and patients of childbearing age who cannot use highly effective contraceptive methods (regardless of gender) (see Inclusion Criterion #11).\n13. Those who cannot fully comply with the treatment plan or comply with the study protocol, as judged by the investigator.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Lurbinectedin or in Combination with Irinotecan Versus Topotecan in Patients with Relapsed SCLC",
+      "nctId": "NCT06496048",
+      "officialTitle": "A Phase III, Multicenter, Randomized, Open-label Study of Lurbinectedin As Monotherapy or in Combination with Irinotecan Versus Topotecan in Patients with Relapsed Small-cell Lung Cancer (SCLC)",
+      "orgStudyIdInfo": {
+        "id": "LY01017/CT-CHN-302"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Luye Pharma Group Ltd."
+      }
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "description": "Overall survival rate at 12 months is defined as the percentage of people who are still alive at 12 months after randomization",
+          "measure": "Overall survival rate at 12 month",
+          "timeFrame": "At 12 months"
+        },
+        {
+          "description": "Overall survival rate at 24 months is defined as the percentage of people who are still alive at 24 months after randomization",
+          "measure": "Overall survival rate at 24 months",
+          "timeFrame": "At 24 months"
+        },
+        {
+          "measure": "Progression-free survival rate at 6 months by IRC",
+          "timeFrame": "At 6 months"
+        },
+        {
+          "measure": "Progression-free survival rate at 6 months by IA",
+          "timeFrame": "At 6 months"
+        },
+        {
+          "measure": "Progression-free survival rate at 12 months by IRC",
+          "timeFrame": "At 12 months"
+        },
+        {
+          "measure": "Progression-free survival rate at 12 months by IA",
+          "timeFrame": "At 12 months"
+        },
+        {
+          "measure": "Duration of response by IRC",
+          "timeFrame": "From the date of first documentation of complete or partial response to the date of documented progression disease, death or last contact, up to 12 months after randomization of the last enrolled subject"
+        },
+        {
+          "measure": "Duration of response by IA",
+          "timeFrame": "From the date of first documentation of complete or partial response to the date of documented progression disease, death or last contact, up to 12 months after randomization of the last enrolled subject"
+        },
+        {
+          "measure": "Patient-reported outcomes",
+          "timeFrame": "At baseline and every six weeks (± one week) until end of treatment, up to 12 months after randomization of the last enrolled subject"
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "OS will be calculated calculated from the date of randomization until the date of death or the last contact date (in which case, OS time will be censored at that date)",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "from the date of randomization until the date of death or the last contact date, up to 12 months after randomization of the last enrolled subject"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Progression-free survival by IRC (Independent Review Committee)",
+          "timeFrame": "Time Frame: From the date of randomization to the date of progressive disease, death or last tumor assessment or further anticancer treatment, up to 12 months after randomization of the last enrolled subject"
+        },
+        {
+          "measure": "Progression-free survival by IA (Investigator Assessment)",
+          "timeFrame": "Time Frame: From the date of randomization to the date of progressive disease, death or last tumor assessment or further anticancer treatment, up to 12 months after randomization of the last enrolled subject"
+        },
+        {
+          "measure": "Overall response rate by IRC",
+          "timeFrame": "From the date of randomization to the date of death or the date of progressive disease, up to 12 months after randomization of the last enrolled subject"
+        },
+        {
+          "measure": "Overall response rate by IA",
+          "timeFrame": "From the date of randomization to the date of death or the date of progressive disease, up to 12 months after randomization of the last enrolled subject"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "isUsExport": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Luye Pharma Group Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2028-06-30",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-12-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-12-09",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2024-09-14",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-12",
+      "studyFirstPostDateStruct": {
+        "date": "2024-07-11",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-07-03",
+      "studyFirstSubmitQcDate": "2024-07-03"
+    }
+  }
+}

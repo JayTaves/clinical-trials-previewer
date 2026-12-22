@@ -1,0 +1,291 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000722210",
+          "term": "HLX07"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "HLX07+HLX 10+Chemotherapy (Carboplatin-Etoposide)",
+          "interventionNames": [
+            "Drug: HLX07",
+            "Drug: HLX10",
+            "Drug: carboplatin and etoposide"
+          ],
+          "label": "HLX07+HLX10+Chemotherapy",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "HLX07+HLX10+Chemotherapy"
+          ],
+          "description": "HLX07 is a recombinant humanized anti-EGFR monoclonal antibody injection, developed by Shanghai Henlius Biotech, Inc.",
+          "name": "HLX07",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "HLX07+HLX10+Chemotherapy"
+          ],
+          "description": "HLX10 is a recombinant humanized anti-PD-1 monoclonal antibody injection, developed by Shanghai Henlius Biotech, Inc.",
+          "name": "HLX10",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "HLX07+HLX10+Chemotherapy"
+          ],
+          "description": "chemotherapeutics",
+          "name": "carboplatin and etoposide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Changchun",
+          "country": "China",
+          "facility": "Jilin Cancer Hospital",
+          "geoPoint": {
+            "lat": 43.88,
+            "lon": 125.32278
+          },
+          "state": "Jilin",
+          "zip": "130000"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is conducted in patients with advanced metastatic small cell lung cancer (SCLC). This study includes a single arm: the patients will receive HLX07 combination therapy with HLX10 and chemotherapy (carboplatin+etoposide) as first-line treatment. All of eligible patients will receive study drug treatment until loss of clinical benefit, unacceptable toxicity, death, withdrawal of informed consent (whichever occurs first, HLX10 treatment up to 2 years)."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 20,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically diagnosed with ES-SCLC (according to the Veterans Administration Lung Study Group staging system)\n* No prior systemic therapy for ES-SCLC\n* Major organs are functioning well\n* Participant must keep contraception\n\nExclusion Criteria:\n\n* Histologically or cytologically confirmed mixed SCLC\n* Known history of severe allergy to any monoclonal antibody\n* Known hypersensitivity to carboplatin or etoposide\n* Pregnant or breastfeeding females\n* Patients with a known history of psychotropic drug abuse or drug addiction\n* Patients who have other factors that could lead to the early termination of this study based on the investigator's judgment",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Clinical Study to Evaluate the Efficacy and Safety of HLX07 Combination Therapy in Patients With Extensive Small Cell Lung Cancer",
+      "nctId": "NCT05354700",
+      "officialTitle": "An Open-label, Multicenter, Phase II Clinical Study to Evaluate the Efficacy and Safety of HLX07 (Recombinant Humanized Anti-EGFR Monoclonal Antibody Injection) + HLX10 (Recombinant Humanized Anti-PD-1 Monoclonal Antibody Injection) + Chemotherapy in Patients With Extensive Small Cell Lung Cancer (ES-SCLC)",
+      "orgStudyIdInfo": {
+        "id": "HLX07-SCLC201"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Shanghai Henlius Biotech"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Objective response rate by investigator assessment per RECIST 1.1",
+          "measure": "ORR",
+          "timeFrame": "up to 2 years"
+        },
+        {
+          "description": "Progression-free survival by investigator assessment per RECIST v1.1",
+          "measure": "PFS",
+          "timeFrame": "Up to 2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Shanghai Henlius Biotech"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2024-05-29",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "NOT_YET_RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-05-04",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-05-03",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2024-03-29",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2023-03-29",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2022-04",
+      "studyFirstPostDateStruct": {
+        "date": "2022-04-29",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-04-26",
+      "studyFirstSubmitQcDate": "2022-04-26"
+    }
+  }
+}

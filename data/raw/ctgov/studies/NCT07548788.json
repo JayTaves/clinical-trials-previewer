@@ -1,0 +1,307 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants in the intervention group receive Care \\& Connect (C\\&C), a 6-month lay navigation program, in addition to usual care. Trained lay navigators provide psychosocial and informational support and assist with health system navigation, including directing patients to appropriate resources, facilitating referrals to psychosocial services as appropriate, and connecting participants with relevant hospital and community resources.",
+          "interventionNames": [
+            "Behavioral: Care & Connect"
+          ],
+          "label": "Intervention Group",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants in the control group receive usual care, including routine treatment and follow up in outpatient oncology clinics. Usual care includes distress screening (whereby patients are invited to complete the Edmonton Symptom Assessment System-Revised as part of clinic visits), with results reviewed by clinic staff and communicated to oncologists for further assessment and referral to specialized services as needed. Participants may also be referred to specialized services based on clinical judgement or patient request and have access to standard informational and educational resources available through the hospital.",
+          "label": "Usual Care",
+          "type": "NO_INTERVENTION"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Intervention Group"
+          ],
+          "description": "6-month lay navigation program. Lay navigators provide basic psychosocial and informational support and health system navigation through phone call or video conference. Sessions held with patients are variable based on patients' needs.",
+          "name": "Care & Connect",
+          "type": "BEHAVIORAL"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer Non-Small Cell Cancer (NSCLC)",
+        "Lung Cancer Small Cell Lung Cancer (SCLC)",
+        "Patient Navigation"
+      ],
+      "keywords": [
+        "Lay navigation",
+        "Lung cancer",
+        "Access to care",
+        "Patient navigation",
+        "Feasibility",
+        "RCT",
+        "Pilot",
+        "Acceptability"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Toronto",
+          "country": "Canada",
+          "facility": "Princess Margaret Cancer Center, University Health Network",
+          "geoPoint": {
+            "lat": 43.65333,
+            "lon": -79.38389
+          },
+          "state": "Ontario",
+          "zip": "M5G 2C4"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Background: In Canada, lung cancer accounts for approximately 25% of cancer deaths each year. There are also known sociodemographic and racial inequities in the diagnosis and treatment of lung cancer. Studies have consistently found that patients with cancer have a high number of unmet needs, including psychological, physical, and informational. Navigation programs represent a potentially promising, equitable, and cost-effective approach to address the unmet needs of patients with lung cancer, but there is limited evidence about their effectiveness in patients with lung cancer. The investigators developed and have implemented a volunteer lay navigator program, Care and Connect (C\\&C), which aims to proactively reduce distress in patients, provide information and support, and increase access to treatment and supportive care resources. The proposed pilot randomized controlled trial (RCT) project plans to 1) assess the feasibility and acceptability of referral to C\\&C and, 2) examine the preliminary effectiveness of C\\&C.\n\nMethods: The current study is a 2-arm, parallel group, mixed methods, pilot RCT with a 1:1 allocation ratio and 3 timepoints: baseline (T0), 3 months (T1), 6 months (T2). It is designed to test the trial feasibility and acceptability of the C\\&C intervention in patients with lung cancer. In total, 50 participants will be randomized to receive the C\\&C intervention or usual care only (25 per arm). At each timepoint, data will be collected on participants' access to psychosocial (PSO) services, psychological wellbeing, and satisfaction with care through participant medical record and a survey. To gain additional insights regarding the acceptability, feasibility, and impact of C\\&C, a subset of 15 participants from the intervention group will be contacted for qualitative exit interviews.\n\nExpected outcomes: There is limited evidence about the effects of lay navigation programs on access to PSO services among patients with lung cancer. This work addresses this knowledge gap by evaluating the feasibility, acceptability, and preliminary impact of C\\&C on patients with lung cancer. The findings of the proposed work will expand the body of evidence supporting lay navigation to the lung cancer population, contributing to the evidence base for patient-centred care."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        },
+        "primaryPurpose": "SUPPORTIVE_CARE"
+      },
+      "enrollmentInfo": {
+        "count": 50,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patient with diagnosis of non-small cell lung cancer (NSCLC) or small cell lung cancer (SCLC) of any stage\n* Age ≥ 18\n* Have completed their first medical appointment at the Medical Oncology Lung Cancer Clinic at Princess Margaret Cancer Centre (PM), University Health Network\n* Cognitive capacity to consent and complete questionnaires\n\nExclusion Criteria:\n\n* Behavioural safety alert on medical record that would make their participation in Care \\& Connect inappropriate\n* Enrolment in another navigation study within University Health Network\n* Patients who come to PM for a clinical trial visit\n* Inability to communicate and read in English",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Lay Navigation Intervention for Patients With Lung Cancer",
+      "nctId": "NCT07548788",
+      "officialTitle": "Feasibility and Acceptability of the Care and Connect Program for Patients With Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "CAPCR#24-5089"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "University Health Network, Toronto"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "description": "HRQoL will be assessed with the Functional Assessment of Cancer Therapy - General (FACT-G). The FACT-G is a 27-item questionnaire that covers four HR-QOL sub-domains: physical, social, emotional, and functional well-being. Each of the questions will be scored on a scale from 0 (Not at all) to 4 (Very much) using a manual scoring template in which some items are reverse scored. The minimally important difference (MID) is 5 points for the FACT-G questionnaire. In other words, five points is the most minimal difference between the control group and treatment group scores that would indicate a clinically meaningful change. A positive change in points indicates better QOL.",
+          "measure": "Health related quality of life using the FACT-G",
+          "timeFrame": "This measure will be administered at baseline, 3 months and 6 months"
+        },
+        {
+          "description": "Perceived social support will be measured using the ENRICHD Social Support Instrument (ESSI). ESSI is a 7-item scale used to measure perceived social support. The first six items have a rating scale of 1 (none of the time) to 5 (all of the time) and the seventh is scored 4 for 'yes' and 2 for 'no'. Total scores range from 8 to 34. A lower total score reflects less support.",
+          "measure": "Perceived social support using the ESSI",
+          "timeFrame": "This measure will be administered at baseline, 3 months and 6 months"
+        },
+        {
+          "description": "Patient activation will be measured using the Patient Activation Measure-13 items (PAM-13). The PAM-13 measures patient activation through self-reports of knowledge, skills, and confidence related to self-management of one's own health care. This 13-item self-report assesses confidence in self-management and understanding of health condition. Each of the 13 items scored on a 5-point Likert scale. The primary outcome is an activation score derived from the 13 items (possible range of 0-100, higher scores indicating higher patient activation in self-management).",
+          "measure": "Patient activation using the PAM-13",
+          "timeFrame": "This measure will be administered at baseline, 3 months and 6 months"
+        },
+        {
+          "description": "This includes the number, duration, and date of psychosocial appointments that are received outside of the hospital setting during the study period. This will be self-reported by participants.",
+          "measure": "Access to psychosocial services outside of the hospital",
+          "timeFrame": "From study start date to the end of treatment at 6 months"
+        },
+        {
+          "description": "Healthcare utilization will be measured using the Health Care Utilization Questionnaire. The Health Care Utilization Questionnaire is a 12 item self-report instrument designed to capture participants' use of healthcare services during the study period. Responses are recorded as counts of service use and will be used to estimate overall healthcare utilization during the study period, with higher values indicating greater use of healthcare services.",
+          "measure": "Healthcare utilization using the Health Care Utilization Questionnaire",
+          "timeFrame": "This measure will be administered at baseline, 3 months and 6 months"
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "≥50% recruitment rate (#patients consented/ #patients eligible and approached)",
+          "measure": "Feasibility Assessed by Recruitment Rates",
+          "timeFrame": "From study start date to the end of treatment at 6 months"
+        },
+        {
+          "description": "≥80% baseline questionnaire completion rate (#patients who complete baseline questionnaire/ #patients consented)",
+          "measure": "Feasibility Assessed by Questionnaire Completion",
+          "timeFrame": "From study start date to the end of treatment at 6 months"
+        },
+        {
+          "description": "≥65% questionnaire completion rate at follow-up (i.e., 3- and 6-months) (#patients who complete each follow-up questionnaire/ #patients matched with a navigator or #patients who complete each follow-up questionnaire/ #patients randomized to the control group)",
+          "measure": "Feasibility Assessed by Questionnaire Completion",
+          "timeFrame": "From study start date to the end of treatment at 6 months"
+        },
+        {
+          "description": "≥65% of patients completing at least 1 session with a lay navigator",
+          "measure": "Feasibility Assessed by Protocol Adherence",
+          "timeFrame": "From study start date to the end of treatment at 6 months"
+        },
+        {
+          "description": "Intervention acceptability will be assessed using the Patient Satisfaction with Navigator-Interpersonal Relationship scale (PSN-I), a 9-item self-report measure of patients' satisfaction with the relationship with their navigator. Higher PSN-I scores indicate greater patient satisfaction. Acceptability is defined as ≥70% of participants scoring ≥30 on the PSN-I.",
+          "measure": "Acceptability",
+          "timeFrame": "This measure will be administered at 3 months and 6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "This outcome is operationalized as the proportion of patients and patient's number of sessions of specialized Psychosocial Oncology (PSO) services within the hospital setting during the study period. Data regarding PSO services use will be collected from participants' medical record.",
+          "measure": "Referral of Care to Psychosocial Oncology Services",
+          "timeFrame": "From study start date to the end of treatment at 6 months"
+        },
+        {
+          "description": "This outcome is operationalized as the proportion of patients and patient's number of sessions of specialized palliative care within the hospital setting during the study period. Data regarding palliative care use will be collected from participants' medical record.",
+          "measure": "Referral of Care to Palliative Services",
+          "timeFrame": "From study start date to the end of treatment at 6 months"
+        },
+        {
+          "description": "Depressive symptoms will be assessed using the Patient Health Questionnaire-9 (PHQ-9). The PHQ-9 is a 9-item measure of depression. A four-point Likert scale scores from 0 (not at all) to 3 (nearly every day), with a total score ranging from 0 to 27. Higher scores are related to higher depression severity.",
+          "measure": "Depressive symptoms using the PHQ-9",
+          "timeFrame": "This measure will be administered at baseline, 3 months and 6 months"
+        },
+        {
+          "description": "Generalized anxiety will be assessed using the Generalized Anxiety Disorder scale (GAD-7). The GAD-7 is a 7-item self-report measure designed to screen the severity of GAD symptoms. Items are scored on a four-point Likert scale ranging from 0 (not at all) to 3 (nearly every day) with a total score ranging from 0 to 21. Scores from 0-4 indicate minimal anxiety, 5-9 indicate mild anxiety, 10-14 indicate moderate anxiety, and 15-21 indicate severe anxiety.",
+          "measure": "Generalized anxiety symptoms using the GAD-7",
+          "timeFrame": "This measure will be administered at baseline, 3 months and 6 months"
+        },
+        {
+          "description": "Distress about death and dying will be assessed using the Death and Dying Distress Scale (DADDS). The DADDS is a 15-item self-report measure assessing specific concerns of advanced cancer patients about end of life, feeling a burden to others and wasted opportunities. It is scored on a six-point Likert scale from 0 (no distress) to 5 (very much distress), with a total score ranging from 0 to 75, a greater score indicating higher death anxiety and distress.",
+          "measure": "Distress about death and dying symptoms using the DADDS",
+          "timeFrame": "This measure will be administered at baseline, 3 months and 6 months"
+        },
+        {
+          "description": "Patient satisfaction with cancer care will be measured with the Patient Satisfaction with Cancer-Related Care Measure (PSCC). The PSCC is an 18-item questionnaire that addresses multiple domains, including: access/logistics, interpersonal skills of the provider, information gathering and reporting, and coordination of care. PSCC items are rated on 5-point Likert scales: \"1 = Strongly Agree\", \"2 = Agree\", \"3 = Neutral\", \"4 = Disagree\", and \"5 = Strongly Disagree\". A lower PSCC total score indicates higher satisfaction level. The PSCC questionnaire has a score range between a minimum of 18 (best score) and a maximum of 90 (worst score).",
+          "measure": "Patient satisfaction with cancer care using the PSCC",
+          "timeFrame": "This measure will be administered at baseline, 3 months and 6 months"
+        },
+        {
+          "description": "Patient satisfaction with cancer care will be measured with the Clinical Evaluation Questionnaire-Information Navigation and Support (CEQ-INS). CEQ-INS is a 19-item self-reported instrument with questions used 4-point Likert scale (1 'Not at All' to 4 'Very Much'). Higher scores correlate with higher patient satisfaction with the information and support provided from their care team.",
+          "measure": "Patient satisfaction with cancer care using the CEQ-INS",
+          "timeFrame": "This measure will be administered at baseline, 3 months and 6 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "University Health Network, Toronto"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "University Health Network, Toronto",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-12-01",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-27",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-24",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-06-01",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-05-06",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-11",
+      "studyFirstPostDateStruct": {
+        "date": "2026-04-23",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-04-14",
+      "studyFirstSubmitQcDate": "2026-04-21"
+    }
+  }
+}

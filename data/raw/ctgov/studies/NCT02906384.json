@@ -1,0 +1,227 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "PTV:25Gy/10F. Radiation technique: VMAT.",
+          "label": "routine PCI",
+          "type": "NO_INTERVENTION"
+        },
+        {
+          "description": "PTV 25Gy/10F. Hippocampus avoidance: decrease the dose to HAZ as the following criteria: Dmin\\<9Gy Dmax\\<16Gy.\n\nRadiation technique: VMAT.",
+          "interventionNames": [
+            "Radiation: hippocampus avoidance"
+          ],
+          "label": "HA-PCI",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "HA-PCI"
+          ],
+          "description": "conformal avoidance of the hippocampal neural stem-cell compartment during prophylactic cranial irradiation",
+          "name": "hippocampus avoidance",
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "hippocampus avoidance",
+        "volumetric modulated arc therapy",
+        "functional MRI",
+        "hopkins Verbal Learning Test",
+        "prophylactic cranial irradiation"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Hangzhou",
+          "country": "China",
+          "facility": "Zhejiang Cancer Hospital",
+          "geoPoint": {
+            "lat": 30.29365,
+            "lon": 120.16142
+          },
+          "state": "Zhejiang",
+          "status": "RECRUITING",
+          "zip": "310022"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a prospective, randomized phase-II study observing the memory preservation and functional brain MRI changes with conformal avoidance of the hippocampal neural stem-cell compartment during prophylactic cranial irradiation for small cell lung cancer patients.",
+      "detailedDescription": "Brain metastasis is rather high in small cell lung cancer patients. Prophylactic cranial irradiation(PCI) is the standardized treatment. However, cognitive dysfunction like memory damage is observed in quite a number of patients after brain irradiation, which may due to the hippocampus being irradiated. Thus, the investigators conduct the study by reducing the dose to the hippocampal neural stem-cell compartment (HAZ) during PCI.\n\nPatient Population: Age: 18-65y; small cell lung cancer undergoing PCI; Eastern Cooperative Oncology Group (ECOG) score: 0-1.\n\nThe patients are randomized to 2 arms:\n\nArm Routine PCI: PTV(planning target volume) 25Gy/10F. Arm Hippocampus avoidance PCI(HA-PCI): PTV 25Gray(Gy)/10Fraction(F), HAZ Dmin\\<9Gy Dmax\\<16Gy).\n\nMeasurements: Hopkins verbal learning test(HVLT) and functional brain magnetic resonance imaging."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 154,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Histologically conformed small cell lung cancer;\n2. Complete response (CR)/partial response (PR) after chemo-radiotherapy;\n3. ECOG (Eastern Cooperative Oncology Group) : 0-1;\n4. No imaging evidence of brain metastasis before PCI;\n5. Normal hemodynamic indices before the recruitment (including white blood cell count\\>4.0×109/L, neutrophil count\\>1.5×109/L, platelet count \\>100×109/L, hemoglobin≥90g/l, normal liver/kidney function);\n6. Able to understand this study and have signed informed consent.\n\nExclusion Criteria:\n\n1. Unable to receive MRI;\n2. Medical history of central nervous system, cognitive or psychological diseases;\n3. The expectation of life is less than 6 months;\n4. Female in pregnancy or lactating;\n5. The researchers consider the patient not appropriate to be enrolled.",
+      "healthyVolunteers": false,
+      "maximumAge": "65 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Memory and MRI Changes With Hippocampus Avoidance Prophylactic Cranial Irradiation(HA-PCI) for Small Cell Lung Cancer(SCLC)",
+      "nctId": "NCT02906384",
+      "officialTitle": "Memory Preservation and Functional Brain Magnetic Resonance Imaging Changes With Conformal Avoidance of the Hippocampal Neural Stem-cell Compartment During Prophylactic Cranial Irradiation for Small Cell Lung Cancer Patients: A Prospective, Randomized Phase-II Study",
+      "orgStudyIdInfo": {
+        "id": "ZJCH-HA-PCI"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Zhejiang Cancer Hospital"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "responses to Hopkins Verbal Learning Test",
+          "measure": "memory preservation",
+          "timeFrame": "2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Overall survival will be evaluated",
+          "measure": "overall survival",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "hippocampus metastasis rate will be recorded",
+          "measure": "hippocampus metastasis",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "changes of functional brain MRI will be recorded.",
+          "measure": "image changes of brain",
+          "timeFrame": "2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Zhejiang Cancer Hospital"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2020-10",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2016-10-10",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-10-06",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2018-10",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2016-10"
+      },
+      "statusVerifiedDate": "2016-10",
+      "studyFirstPostDateStruct": {
+        "date": "2016-09-20",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2016-09-09",
+      "studyFirstSubmitQcDate": "2016-09-19"
+    }
+  }
+}

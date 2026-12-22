@@ -1,0 +1,427 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D016543",
+          "term": "Central Nervous System Neoplasms"
+        },
+        {
+          "id": "D009423",
+          "term": "Nervous System Neoplasms"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D001932",
+          "term": "Brain Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        },
+        {
+          "id": "C000613593",
+          "term": "durvalumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2024-01-24",
+            "type": "ACTUAL"
+          }
+        }
+      },
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "4 cycles of induction treatment with Atezolizumab (1200 mg on Day 1) combined with carboplatin (5-6 AUC on Day 1) and etoposide (80-100 mg/m2 on Days 1-3). After 4 cycles of induction treatment, subjects will receive atezolizumab maintenance 1200 mg on Day 1 of each 3-week cycle.",
+          "interventionNames": [
+            "Drug: Carboplatin",
+            "Drug: Etoposide",
+            "Drug: Atezolizumab"
+          ],
+          "label": "Study Treatment Arm",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Study Treatment Arm"
+          ],
+          "description": "Carboplatin 5-6 mg/mL/min AUC will be delivered over 30 - 60 minutes intravenously on Day 1 of each 21 day Cycle after completion of atezolizumab. For 4 cycles.",
+          "name": "Carboplatin",
+          "otherNames": [
+            "paraplatin"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Study Treatment Arm"
+          ],
+          "description": "Etoposide 80-100 mg/m2 will be delivered over 60 minutes intravenously on Days 1-3 of each 21 day Cycle after completion of carboplatin (Day 1 only). For 4 cycles.",
+          "name": "Etoposide",
+          "otherNames": [
+            "VP-16"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Study Treatment Arm"
+          ],
+          "description": "Atezolizumab 1200 mg will be delivered over 60 (± 15) minutes intravenously on Day 1 of each 21 day Cycle for 4 cycles then continue as monotherapy maintenance with the same schedule.",
+          "name": "Atezolizumab",
+          "otherNames": [
+            "Imfinzi"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer",
+        "Brain Metastases"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Duarte",
+          "country": "United States",
+          "facility": "City of Hope",
+          "geoPoint": {
+            "lat": 34.13945,
+            "lon": -117.97729
+          },
+          "state": "California",
+          "zip": "91010"
+        },
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "University of Illinois Cancer Center",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "zip": "60612"
+        },
+        {
+          "city": "Anderson",
+          "country": "United States",
+          "facility": "St. Vincent Anderson Regional Hospital",
+          "geoPoint": {
+            "lat": 40.10532,
+            "lon": -85.68025
+          },
+          "state": "Indiana",
+          "zip": "46016"
+        },
+        {
+          "city": "Omaha",
+          "country": "United States",
+          "facility": "Nebraska Methodist Hospital",
+          "geoPoint": {
+            "lat": 41.25626,
+            "lon": -95.94043
+          },
+          "state": "Nebraska",
+          "zip": "68114"
+        },
+        {
+          "city": "Berkeley Heights",
+          "country": "United States",
+          "facility": "Summit Health",
+          "geoPoint": {
+            "lat": 40.68343,
+            "lon": -74.44265
+          },
+          "state": "New Jersey",
+          "zip": "07922"
+        },
+        {
+          "city": "Durham",
+          "country": "United States",
+          "facility": "Duke Cancer Institute",
+          "geoPoint": {
+            "lat": 35.99403,
+            "lon": -78.89862
+          },
+          "state": "North Carolina",
+          "zip": "27710"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a single arm, multicenter phase II trial for 60 patients with untreated extensive stage (ES) small cell lung cancer (SCLC) with asymptomatic brain metastases. Subjects will receive 4 cycles of induction treatment with Atezolizumab (1200 mg on Day 1) combined with carboplatin (5-6 AUC on Day 1) and etoposide (80-100 mg/m2 on Days 1-3). Each cycle equals 21 days. After 4 cycles of induction treatment, subjects will receive atezolizumab maintenance 1200 mg on Day 1 of each 3-week cycle. Subjects will receive treatment until disease progression, unacceptable drug-related toxicity, or withdrawal from study for any reason."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 3,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Written informed consent and HIPAA authorization for release of personal health information prior to registration. NOTE: HIPAA authorization may be included in the informed consent or obtained separately.\n2. Age ≥ 18 years with ability and willingness to provide informed consent.\n3. ECOG Performance Status of 0-2.\n4. Histological confirmation of Small Cell Lung Cancer- Extensive Stage (SCLC) per Veterans Administration Lung Study Group (VALG).\n5. At least one untreated asymptomatic brain metastasis that is measurable by RECIST 1.1 that has not been previously irradiated.\n6. No prior treatment for metastatic disease. EXCEPTION: A single cycle of chemotherapy (platinum/etoposide) with or without atezolizumab is allowed within 30 days prior to enrollment.\n7. Treatment-free for at least 6 months since last chemo/radiotherapy, among those treated (with curative intent) with prior chemo/radiotherapy for limited-stage SCLC.\n8. Any prior cancer treatment must be completed at least 6 months prior to registration and the subject must have recovered from all reversible acute toxic effects of the regimen (other than alopecia) to Grade ≤ 1 or baseline. NOTE: a single cycle of chemotherapy (platinum/etoposide) with or without atezolizumab is allowed within 30 days prior to enrollment. NOTE: Extracranial radiation is allowed.\n9. A concurrent diagnosis of a separate malignancy is allowed if clinically stable and does not require tumor-directed therapy.\n10. Demonstrate adequate organ function as defined in the table below\n\n    * Absolute Neutrophil Count (ANC) ≥ 1.5K/mm3 without GCSF\n    * Hemoglobin (Hgb) ≥ 9 g/dL (without transfusion)\n    * Lymphocyte Count: ≥ 500/µL\n    * Platelet Count: ≥ 100,000/µL without transfusion\n    * Calculated creatinine clearance ≥ 50 cc/min OR Serum Cr \\< 1.5 x institutional ULN\n    * Bilirubin ≤ 1.5 × upper limit of normal (ULN)\n    * Aspartate aminotransferase (AST) ≤ 2 × ULN without liver metastasis ≤ 5 × ULN with liver metastasis\n    * Alanine aminotransferase (ALT) ≤ 2 × ULN without liver metastasis ≤ 5 × ULN with liver metastasis\n11. Females of childbearing potential must have a negative serum pregnancy test within 3 days (72 hours) prior to enrollment. NOTE: Females are considered of childbearing potential unless they are surgically sterile (have undergone a hysterectomy or bilateral oophorectomy) or they are naturally postmenopausal for at least 12 consecutive months.\n12. Females of childbearing potential and males must be willing to abstain from heterosexual activity or to use 2 forms of effective methods of contraception, including at least one method with a failure of \\< 1% per year, from the time of informed consent until 150 days (5 months) after treatment discontinuation.\n13. Negative hepatitis B surface antigen (HBsAg) test, negative total hepatitis B core antibody (HBcAb) test, or positive total HBcAb test followed by a negative hepatitis B virus (HBV) DNA test. The HBV DNA test will be performed only for patients who have a positive total HBcAb test. Testing required at screening only if results are not known.\n14. Negative hepatitis C virus (HCV) antibody test, or positive HCV antibody test followed by a negative HCV RNA test. The HCV RNA test will be performed only for patients who have a positive HCV antibody test. A positive HCV RNA test is sufficient to diagnose active HCV infection in the absence of an HCV antibody test.\n15. As determined by the enrolling physician or protocol designee, ability of the subject to understand and comply with study procedures.\n\nExclusion Criteria:\n\n1. Known active CNS metastases which are symptomatic. CNS metastases are considered asymptomatic if the patient does not require high dose or escalating corticosteroids or anticonvulsant therapy. Steroid dose must be equivalent to 2 mg of dexamethasone or less daily.\n\n   * Prior steroid use as part of an anti-emetic regimen with chemotherapy is allowed.\n   * Patients must be on a stable dose of corticosteroid. No tapering or decreasing dose within 7 days of enrollment.\n2. Leptomeningeal disease. Discrete dural-based metastases will be allowed without evidence of leptomeningeal disease.\n3. Radiation therapy within 14 days prior to Day 1 of Cycle 1 Day 1. NOTE: Extracranial radiation is allowed.\n4. Uncontrolled or symptomatic hypercalcemia (ionized calcium \\> 1.5 mmol/L, calcium \\> 12 mg/dL or corrected serum calcium \\> ULN)\n5. Known auto-immune conditions requiring systemic immune suppression therapy other than prednisone \\< 10 mg daily (or equivalent).\n6. History of interstitial pneumonitis from any cause.\n7. Concurrent severe and/or uncontrolled medical conditions which may compromise participation in the study as assessed by site investigator.\n8. Current active infectious disease requiring systemic antibiotics, antifungal, or antiviral treatment on Cycle 1 Day 1. Patients receiving prophylactic antibiotics (e.g., for prevention of urinary tract infection or chronic obstructive pulmonary disease) are eligible. NOTE: Subjects with active tuberculosis are NOT eligible.\n9. Current use of medications specified by the protocol as prohibited for administration in combination with the study drugs. This includes patients with a condition requiring systemic treatment with either corticosteroids (\\>10 mg daily prednisone equivalents) or other immunosuppressive medications within 14 days prior to Cycle 1 Day 1. Inhaled or topical steroids and adrenal replacement doses \\>10 mg daily prednisone equivalents are permitted in the absence of active autoimmune disease. Patients who are receiving denosumab prior to enrollment must be willing and eligible to receive a bisphosphonate instead.\n10. History of myocardial infarction, NYHA class II or greater congestive heart failure, or unstable angina, cardiac or other vascular stenting, angioplasty, or surgery within 6 months prior to study enrollment.\n11. Known history of HIV seropositivity or known acquired immunodeficiency syndrome (AIDS), Testing not required at screening.\n12. Requirement for ongoing anticoagulation with heparin, low molecular weight heparin, or other oral anticoagulant (coumadin, DOAC).\n13. Uncontrolled pleural effusion, pericardial effusion, or ascites requiring recurrent drainage procedures (once monthly or more frequently). NOTE: Patients with indwelling catheters (e.g., PleurX®) are allowed.\n14. History of severe allergic, anaphylactic, or other hypersensitivity reactions to chimeric or humanized antibodies or fusion proteins.\n15. Known hypersensitivity or allergy to biopharmaceuticals produced in Chinese hamster ovary cells or any component of the atezolizumab formulation.\n16. History of allergic reactions to carboplatin or etoposide.\n17. Intolerance of atezolizumab or other PD-1/PD-L1 axis drug(s), or any other antibody or drug specifically targeting T-cell co-stimulation or immune checkpoint pathways, including prior therapy with anti-tumor vaccines or other immune-stimulatory anti-tumor agents.\n18. Active or history of autoimmune disease or immune deficiency, including, but not limited to, myasthenia gravis, myositis, autoimmune hepatitis, inflammatory bowel disease, antiphospholipid antibody syndrome, Wegener granulomatosis, Sjögren syndrome, Guillain-Barré syndrome, or multiple sclerosis, with the following exceptions:\n\n    * Patients with a history of autoimmune-related hypothyroidism who are on thyroid-replacement hormone are eligible for the study.\n    * Patients with controlled Type 1 diabetes mellitus who are on an insulin regimen are eligible for the study.\n    * Patients with eczema, psoriasis, lichen simplex chronicus, or vitiligo with dermatologic manifestations only (e.g., patients with psoriatic arthritis are excluded) are eligible for the study provided all of following conditions are met:\n\n      * Rash must cover \\< 10% of body surface area\n      * Disease is well controlled at baseline and requires only low-potency topical corticosteroids\n      * There has been no occurrence of acute exacerbations of the underlying condition requiring psoralen plus ultraviolet A radiation, methotrexate, retinoids, biologic agents, oral calcineurin inhibitors\n19. Treatment with a live, attenuated vaccine within 4 weeks prior to initiation of study treatment, or anticipation of need for such a vaccine during atezolizumab treatment or within 5 months after the final dose of atezolizumab.\n20. Pregnant or breastfeeding (NOTE: breast milk cannot be stored for future use while the mother is being treated on study).\n21. Treatment with any investigational drug within 28 days prior to Cycle 1 Day 1.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Chemotherapy and Atezolizumab for Patients With Extensive Stage Small Cell Lung Cancer (SCLC) With Untreated, Asymptomatic Brain Metastases",
+      "nctId": "NCT04610684",
+      "officialTitle": "Chemotherapy and Atezolizumab for Patients With Extensive Stage Small Cell Lung Cancer (SCLC) With Untreated, Asymptomatic Brain Metastases",
+      "orgStudyIdInfo": {
+        "id": "HCRN LUN19-427"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Hoosier Cancer Research Network"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Intracranial PFS is defined as the time from Day 1 of treatment until the criteria for intracranial disease progression is met as defined by RANO-BM or death as a result of any cause, whichever comes first. Progression disease is defined as at least a 20% increase in the sum of the diameters of target lesions, taking as reference the smallest sum on study (this includes the baseline sum if that is the smallest on study). In addition to the relative increase of 20%, the sum must also demonstrate an absolute increase of at least 5 mm. (Note: the appearance of one or more new lesions is also considered progressions).",
+          "measure": "Intracranial Progression Free Survival (iPFS)",
+          "timeFrame": "From C1D1 until death or up to a maximum of 6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "ORR will include complete response (CR) + partial response (PR) as determined by RECIST 1.1. Complete response is defined as disappearance of all target lesions. Any pathological lymph nodes (whether target or non-target) must have reduction in short axis to \\<10 mm.Partial response is defined as at least a 30% decrease in the sum of the diameters of target lesions, taking as reference the baseline sum diameters.",
+          "measure": "Overall Response Rate (ORR)",
+          "timeFrame": "From C1D1 until death or up to a maximum of 6 months"
+        },
+        {
+          "description": "Extracranial PFS is defined as the time from Day 1 of treatment until the criteria for extracranial disease progression is met as defined by RECIST 1.1 or death as a result of any cause, whichever comes first.Progression disease is defined as at least a 20% increase in the sum of the diameters of target lesions, taking as reference the smallest sum on study (this includes the baseline sum if that is the smallest on study). In addition to the relative increase of 20%, the sum must also demonstrate an absolute increase of at least 5 mm. (Note: the appearance of one or more new lesions is also considered progressions).",
+          "measure": "Extracranial Progression Free Survival (PFS)",
+          "timeFrame": "From C1D1 until death or up to a maximum of 6 months"
+        },
+        {
+          "description": "OS is defined as the time from Day 1 of treatment until death as a result of any cause.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "From C1D1 until death or up to a maximum of 9 months"
+        },
+        {
+          "description": "Toxicity of atezolizumab has been evaluated when administered with carboplatin and etoposide in subjects with untreated SCLC brain metastases.Toxicity will be graded by Common Toxicity Criteria for Adverse Events (CTCAE V5).",
+          "measure": "Toxicity of Atezolizumab Plus Carboplatin and Etoposide",
+          "timeFrame": "From C1D1 until death or up to a maximum of 9 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "isUsExport": true,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Genentech, Inc."
+        },
+        {
+          "class": "OTHER",
+          "name": "Duke University"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Hoosier Cancer Research Network"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Hoosier Cancer Research Network",
+        "type": "SPONSOR_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2022-09-20",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-03-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-02-15",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2022-07-15",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2024-03-13",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2024-01-02",
+      "resultsFirstSubmitQcDate": "2024-02-15",
+      "startDateStruct": {
+        "date": "2021-01-05",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-02",
+      "studyFirstPostDateStruct": {
+        "date": "2020-10-30",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-10-26",
+      "studyFirstSubmitQcDate": "2020-10-26",
+      "whyStopped": "Lack of Enrollment"
+    }
+  }
+}

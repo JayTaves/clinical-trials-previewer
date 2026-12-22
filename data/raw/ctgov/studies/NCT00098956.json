@@ -1,0 +1,295 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        },
+        {
+          "id": "C044965",
+          "term": "trioctyl phosphine oxide"
+        },
+        {
+          "id": "C054852",
+          "term": "7-hydroxystaurosporine"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "removedCountries": [
+        "United States"
+      ],
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients receive topotecan IV over 30 minutes on days 1-5 and UCN-01 IV over 3 hours on day 1. Treatment repeats every 21 days for up to 6 courses in the absence of disease progression or unacceptable toxicity. Patients achieving CR or PR receive 2 additional courses beyond CR or PR.",
+          "interventionNames": [
+            "Drug: topotecan hydrochloride",
+            "Drug: 7-hydroxystaurosporine"
+          ],
+          "label": "Treatment (topotecan hydrochloride, UCN-01)",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Treatment (topotecan hydrochloride, UCN-01)"
+          ],
+          "description": "Given IV",
+          "name": "topotecan hydrochloride",
+          "otherNames": [
+            "hycamptamine",
+            "Hycamtin",
+            "SKF S-104864-A",
+            "TOPO"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (topotecan hydrochloride, UCN-01)"
+          ],
+          "description": "Given IV",
+          "name": "7-hydroxystaurosporine",
+          "otherNames": [
+            "UCN-01"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive Stage Small Cell Lung Cancer",
+        "Recurrent Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Toronto",
+          "country": "Canada",
+          "facility": "Princess Margaret Hospital Phase 2 Consortium",
+          "geoPoint": {
+            "lat": 43.65333,
+            "lon": -79.38389
+          },
+          "state": "Ontario",
+          "zip": "M5G 2M9"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase II trial is studying how well giving UCN-01 together with topotecan works in treating patients with small cell lung cancer that relapsed or progressed after previous chemotherapy. Drugs used in chemotherapy, such as topotecan, work in different ways to stop the growth of tumor cells, either by killing the cells or by stopping them from dividing. UCN-01 may stop the growth of tumor cells by blocking some of the enzymes needed for cell growth. It may also increase the effectiveness of topotecan by making tumor cells more sensitive to the drug. Giving UCN-01 together with topotecan may kill more tumor cells.",
+      "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. To determine the anti tumour activity of UCN-01 in combination with topotecan in patients with SCLC who relapsed or progressed \\>= 3 months after completing first-line platinum-based chemotherapy (patient with sensitive disease) using objective response rates (complete and partial).\n\nSECONDARY OBJECTIVES:\n\nI. To determine the anti tumour activity of UCN-01 in combination with topotecan with regards to stable disease rate, median and overall survival rates as well as to determine the safety and tolerability of this combination.\n\nOUTLINE: This is a multicenter study.\n\nPatients receive topotecan IV over 30 minutes on days 1-5 and UCN-01 IV over 3 hours on day 1. Treatment repeats every 21 days for up to 6 courses in the absence of disease progression or unacceptable toxicity. Patients achieving complete response (CR) or partial response (PR) receive 2 additional courses beyond CR or PR.\n\nPatients are followed for survival."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 19,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients must have histologically confirmed extensive stage small cell lung cancer that is incurable but amenable to treatment with chemotherapy\n* Patients must have measurable disease as defined by the Response Evaluation Criteria in Solid Tumours (RECIST); they must have either measurable disease outside the field or progression post radiation therapy\n* Patient must have received ONLY first-line platinum-based chemotherapy and relapsed or progressed \\>= 3 months post completion of therapy (patients with chemo-sensitive disease)\n* Patient must have completed any prior chemotherapy at least 3 months before study entry, have completed surgery or radiotherapy at least 4 weeks before study entry and must have recovered from the toxic effects from any prior therapy; patient must not have had more than 40% of their bone marrow radiated\n* ECOG performance status =\\< 2 (Karnofsky \\>= 60%)\n* Leucocytes \\>= 3 x 10\\^9/L OR\n* ANC \\>= 1.5 x 10\\^9/L\n* Platelets \\>= 100 x 10\\^9/L\n* Total serum bilirubin =\\< 1.5 x UNL\n* AST/ALT =\\< 3 x UNL (=\\< 5 x UNL if documented liver metastases)\n* Creatinine =\\< institutional upper limit of normal OR creatinine clearance \\>= 50 ml/min/1.73m\\^2 for patients with creatinine levels above institutional normal\n* The effects of UCN-01 on the developing human fetus are unknown; for this reason, women of childbearing potential and men must agree to use adequate contraception (hormonal or barrier method of birth control) prior to study entry and for the duration of study participation; contraception should be continued at least 3 months after the last dose of UCN-01; should a woman become pregnant or suspect she is pregnant while participating in this study, she should inform her treating physician immediately\n* Ability to understand and the willingness to sign a written informed consent document\n\nExclusion Criteria:\n\n* Patients who have had prior therapy with a topoisomerase I inhibitor (topotecan or irinotecan) will be excluded\n* Patients who have had other chemotherapy regimens other than first-line platinum-based chemotherapy will be excluded\n* Patients may not be receiving any other investigational agents\n* Patients may not be receiving concurrent radiation therapy while on study treatment\n* Patients with uncontrolled/symptomatic CNS metastases; routine CT scans are not required to rule these out except when there is clinical suspicion of CNS disease\n* History of allergic reactions attributed to compounds of similar chemical or biologic composition to UCN-01 or other agents used in study\n* Because of cardiopulmonary toxicity seen in patients on other studies, patients with a history of coronary artery disease and/or symptomatic cardiac dysfunction should be excluded\n* Because UCN-01 may cause hyperglycemia, patients with insulin dependent diabetes mellitus will be excluded; patients with diet-controlled diabetes mellitus or those on oral hypoglycemic agents can be entered at the discretion of the investigator\n* Uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements\n* Pregnant women are excluded from this study because UCN-01 is a serine-threonine kinase inhibitor with the potential for teratogenic or abortifacient effects; because there is an unknown but potential risk for adverse events in nursing infants secondary to treatment of the mother with UCN-01, breastfeeding should be discontinued if the mother is treated with UCN-01; these potential risks may also apply to other agents used in this study\n* Because patients with immune deficiency are at increased risk of lethal infections when treated with marrow-suppressive therapy, HIV-positive patients receiving combination anti-retroviral therapy are excluded from the study because of possible pharmacokinetic interactions with UCN-01 or other agents administered during the study; appropriate studies will be undertaken in patients receiving combination anti-retroviral therapy when indicated\n* Patients may not have had any other active malignancy in the past 5 years except for cervical carcinoma in situ and non-melanomatous skin cancer",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "7-hydroxystaurosporine and Topotecan Hydrochloride in Treating Patients With Relapsed or Progressed Small Cell Lung Cancer",
+      "nctId": "NCT00098956",
+      "officialTitle": "A Phase II Study of UCN-01 in Combination With Topotecan in Patients With SCLC Who Relapsed or Progressed &gt;= 3 Months After Completing First-Line Platinum-Based Chemotherapy",
+      "orgStudyIdInfo": {
+        "id": "NCI-2012-03092"
+      },
+      "organization": {
+        "class": "NIH",
+        "fullName": "National Cancer Institute (NCI)"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "CTRP (Clinical Trial Reporting Program)",
+          "id": "NCI-2012-03092",
+          "type": "REGISTRY"
+        },
+        {
+          "id": "6992"
+        },
+        {
+          "domain": "Princess Margaret Hospital Phase 2 Consortium",
+          "id": "PHL032",
+          "type": "OTHER"
+        },
+        {
+          "domain": "CTEP",
+          "id": "6992",
+          "type": "OTHER"
+        },
+        {
+          "id": "N01CM62203",
+          "link": "https://reporter.nih.gov/quickSearch/N01CM62203",
+          "type": "NIH"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Per Response Evaluation Criteria In Solid Tumors Criteria (RECIST v1.0) for target lesions and assessed by MRI: Complete Response (CR), Disappearance of all target lesions; Partial Response (PR), \\>=30% decrease in the sum of the longest diameter of target lesions; Objective Response (OR) = CR + PR.",
+          "measure": "Objective Response Rates (Complete and Partial) Evaluated Using RECIST Criteria",
+          "timeFrame": "Up to 5 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Per Response Evaluation Criteria In Solid Tumours Criteria (RECIST v1.0) for target lesions and assessed by MRI: Complete Response (CR), disappearance of all target lesions; Partial Response (PR), at least 30% decrease in the sum of the longest diameter of target lesions; Objective Response (OR) = CR + PR.",
+          "measure": "Stable Disease Rate Evaluated Using RECIST Criteria",
+          "timeFrame": "Up to 5 years"
+        },
+        {
+          "measure": "Duration of Responses",
+          "timeFrame": "From the time measurement criteria are met for CR or PR (whichever is first recorded) until the first date that recurrent or progressive disease is objectively documented, assessed up to 5 years"
+        },
+        {
+          "measure": "Progression-free Survival",
+          "timeFrame": "From the date of enrollment to progression, death or last contact, or last tumor assessment before the start of further anti-tumor therapy, assessed up to 5 years"
+        },
+        {
+          "measure": "Overall Survival",
+          "timeFrame": "From the date of enrollment to death or last contact, assessed up to 5 years"
+        },
+        {
+          "measure": "Adverse Events, Graded Using the CTCAE Version 3.0",
+          "timeFrame": "Up to 5 years"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "NIH",
+        "name": "National Cancer Institute (NCI)"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2010-06",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2018-07-23",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2018-07-20",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2010-06",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2015-09-09",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2015-08-10",
+      "resultsFirstSubmitQcDate": "2015-08-10",
+      "startDateStruct": {
+        "date": "2005-01"
+      },
+      "statusVerifiedDate": "2018-07",
+      "studyFirstPostDateStruct": {
+        "date": "2004-12-09",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2004-12-08",
+      "studyFirstSubmitQcDate": "2004-12-08"
+    }
+  }
+}

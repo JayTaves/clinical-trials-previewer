@@ -1,0 +1,300 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D016543",
+          "term": "Central Nervous System Neoplasms"
+        },
+        {
+          "id": "D009423",
+          "term": "Nervous System Neoplasms"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D001932",
+          "term": "Brain Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D003606",
+          "term": "Dacarbazine"
+        },
+        {
+          "id": "D014226",
+          "term": "Triazenes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D007093",
+          "term": "Imidazoles"
+        },
+        {
+          "id": "D001393",
+          "term": "Azoles"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000077204",
+          "term": "Temozolomide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "temozolomide oral 150mg/m2 d1-5/28d for 12 cycles",
+          "interventionNames": [
+            "Drug: temozolomide"
+          ],
+          "label": "temozolomide",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "prophylaxis cranial radiotherapy,25-30Gy/10Fra",
+          "interventionNames": [
+            "Radiation: prophylaxis cranial radiotherapy"
+          ],
+          "label": "prophylaxis cranial radiotherapy",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "temozolomide"
+          ],
+          "name": "temozolomide",
+          "otherNames": [
+            "Temozolomide Capsules"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "prophylaxis cranial radiotherapy"
+          ],
+          "description": "2",
+          "name": "prophylaxis cranial radiotherapy",
+          "otherNames": [
+            "PCI"
+          ],
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer",
+        "Metastatic Carcinoma"
+      ],
+      "keywords": [
+        "limited small cell lung cancer",
+        "brain metastases",
+        "prophylactic cranial radiotherapy",
+        "temozolomide"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Guangzhou",
+          "country": "China",
+          "facility": "The first affiliated hospital of Guangzhou MC",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          },
+          "state": "Guangdong",
+          "status": "RECRUITING",
+          "zip": "510120"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "To investigate the response of temozolomide versus prophylactic cranial radiotherapy in preventing brain metastases in completed or partial remission limited small cell lung cancer patients.",
+      "detailedDescription": "We'd like to investigate the 2-year incidence rate of brain metastases in completed or partial remission limited small cell lung cancer patients who received temozolomide only for 12 months or 25-30Gy prophylactic cranial radiotherapy in preventing brain metastases."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 426,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Histological or cytological diagnosis of small-cll lung cancer histology\n2. 18 years or older\n3. Eastern Cooperative Oncology Group (ECOG) Performance Status no more than 2\n4. Local stage SCLC without distant metastases\n5. After 1st-line chemotherapy (EP or IP) at least 4 cycles\n6. After radical radiotherapy for primary tumor and lymph node drainage area:including concurrent or sequence chemoradiotherapy\n7. CR or PR assessment by RECIST(1.0) before randomized\n8. Haemoglobin 10.0 g/dl, Absolute neutrophil count (ANC) 1.5\\^9/L, platelets 100 x 10\\^9/L\n9. Total bilirubin 1.5 x upper limit of normal (ULN) alanine aminotransferase (ALT) and aspartate aminotransferase (AST) \\< 2.5 x ULN in the absence of liver metastases, or \\< 5 x ULN in case of liver metastases\n10. Creatinine clearance 60ml/min (calculated according to Cockcroft-gault formula)\n\nExclusion Criteria:\n\n1. Mixed non-small cell lung cancer histology\n2. Neck and supraclavicular lymph node metastasis\n3. Be allergic to temozolomide or intolerable to radiotherapy\n4. Any unstable systemic disease\n5. Pregnant or lactating women",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Temozolomide in Preventing Brain Metastases in Small Cell Lung Cancer",
+      "nctId": "NCT02605811",
+      "officialTitle": "Radiation Versus Temozolomide in Preventing Brain Metastases in Limited Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "GACA1501"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Guangzhou Medical University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "2-year incidence of brain metastases",
+          "timeFrame": "2 year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Guangzhou Medical University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Guangzhou Medical University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2021-12",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2019-03-28",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2019-03-27",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2019-12",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2015-09"
+      },
+      "statusVerifiedDate": "2019-03",
+      "studyFirstPostDateStruct": {
+        "date": "2015-11-16",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2015-11-12",
+      "studyFirstSubmitQcDate": "2015-11-13"
+    }
+  }
+}

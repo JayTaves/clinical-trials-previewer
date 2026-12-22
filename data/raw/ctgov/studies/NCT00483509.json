@@ -1,0 +1,353 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D003630",
+          "term": "Daunorubicin"
+        },
+        {
+          "id": "D018943",
+          "term": "Anthracyclines"
+        },
+        {
+          "id": "D009279",
+          "term": "Naphthacenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D000617",
+          "term": "Aminoglycosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C464839",
+          "term": "tumor necrosis factor-alpha, CNGRC fusion protein, human"
+        },
+        {
+          "id": "D004317",
+          "term": "Doxorubicin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "NGR-hTNF plus doxorubicin",
+          "interventionNames": [
+            "Drug: NGR-hTNF",
+            "Drug: Doxorubicin"
+          ],
+          "label": "A: NGR-hTNF + doxorubicin",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "A: NGR-hTNF + doxorubicin"
+          ],
+          "description": "iv q3W 0.8 mcg/sqm NGR-hTNF",
+          "name": "NGR-hTNF",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "A: NGR-hTNF + doxorubicin"
+          ],
+          "description": "iv q3W 75 mg/sqm doxorubicin 60 minutes after NGR-hTNF infusion",
+          "name": "Doxorubicin",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "NGR-hTNF",
+        "SCLC"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Rozzano",
+          "country": "Italy",
+          "facility": "Istituto Clinico Humanitas",
+          "geoPoint": {
+            "lat": 45.38193,
+            "lon": 9.1559
+          },
+          "state": "Milan",
+          "zip": "20089"
+        },
+        {
+          "city": "Orbassano",
+          "country": "Italy",
+          "facility": "Azienda Ospedaliera Universitaria San Luigi Gonzaga",
+          "geoPoint": {
+            "lat": 45.00547,
+            "lon": 7.53813
+          },
+          "state": "Turin",
+          "zip": "10043"
+        },
+        {
+          "city": "Genoa",
+          "country": "Italy",
+          "facility": "Azienda Ospedaliera Universitaria San Martino",
+          "geoPoint": {
+            "lat": 44.40478,
+            "lon": 8.94439
+          },
+          "zip": "16132"
+        },
+        {
+          "city": "Genoa",
+          "country": "Italy",
+          "facility": "Istituto Nazionale per la Ricerca sul Cancro",
+          "geoPoint": {
+            "lat": 44.40478,
+            "lon": 8.94439
+          },
+          "zip": "16132"
+        },
+        {
+          "city": "Milan",
+          "country": "Italy",
+          "facility": "Fondazione San Raffaele del Monte Tabor",
+          "geoPoint": {
+            "lat": 45.46427,
+            "lon": 9.18951
+          },
+          "zip": "20132"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The main objective of the trial is to document the progression free survival (PFS) in advanced or metastatic small cell lung carcinoma (SCLC) patients previously treated with at least one therapeutic regimen",
+      "detailedDescription": "This is a phase II, open-label, non-randomized study that will be conducted in patients affected by advanced or metastatic SCLC, previously treated with at least one therapeutic regimen, that will be conducted using Simon's two-stage design method."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 28,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients ≥ 18 years affected by SCLC previously treated with at least one therapeutic regimen (including doxorubicin). However, in case of patient already pretreated with doxorubicin, a previous cumulative dose of doxorubicin \\< 300 mg/m\\^2 is recommended and the current treatment has to be stopped when a maximum cumulative dose of doxorubicin 550 mg/m\\^2 is reached.\n* Cytology or histology confirmed SCLC at first diagnosis (patient with recurrent disease do not require a confirmatory biopsy to be eligible)\n* Measurable disease, defined as ≥ 1 unidimensional measurable lesion ≥ 20 mm by conventional techniques or ≥ 10 mm by CT scan according to RECIST criteria\n* ECOG Performance status 0 - 2\n* Adequate baseline bone marrow, hepatic and renal function, defined as follows:\n\n  * Neutrophils \\> 1.5 x 10\\^9/L and platelets \\> 100 x 10\\^9/L\n  * Bilirubin \\< 1.5 x ULN\n  * AST and/or ALT \\< 2.5 x ULN in absence of liver metastasis\n  * AST and/or ALT \\< 5 x ULN in presence of liver metastasis\n  * Serum creatinine \\< 1.5 x ULN\n* Normal cardiac function (LVEF ≥ 55%) and absence of uncontrolled hypertension\n* Patients may have had prior therapy providing the following conditions are met:\n\n  \\- Chemotherapy, radiation therapy, hormonal therapy or immunotherapy: wash-out period of 28 days before start treatment\n\n  \\- Surgery: wash-out period of 14 days before start treatment\n* Patients must give written informed consent to participate in the study\n\nExclusion Criteria:\n\n* Concurrent anticancer therapy\n* Patients may not receive any other investigational agents while on study\n* Patients with myocardial infarction within the last six (6) months, unstable angina, New York Heart Association (NYHA) grade II or greater congestive heart failure, or serious cardiac arrhythmia requiring medication\n* Uncontrolled hypertension\n* Prolonged QTc interval (congenital or acquired)\n* Patient with significant peripheral vascular disease\n* Previous signs of cardiotoxicity doxorubicin related\n* Clinical signs of CNS involvement\n* Patients with active or uncontrolled systemic disease/infections or with serious illness or medical conditions, which is incompatible with the protocol\n* Known hypersensitivity/allergic reaction or contraindications to human albumin preparations or to any of the excipients\n* Known hypersensitivity/allergic reaction or contraindications to anthracyclines\n* Any psychological, familial, sociological or geographical condition potentially hampering compliance with the study protocol\n* Pregnancy or lactation. Patients - both males and females - with reproductive potential (i.e. menopausal for less than 1-year and not surgically sterilized) must practice effective contraceptive measures throughout the study. Women of childbearing potential must provide a negative pregnancy test (serum or urine) within 14 days prior to registration.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "NGR007",
+      "briefTitle": "Study of NGR-hTNF in Combination With Doxorubicin in Patients Affected by Metastatic Small Cell Lung Carcinoma",
+      "nctId": "NCT00483509",
+      "officialTitle": "NGR007: A Phase II Study of NGR-hTNF Administered in Combination With Doxorubicin Every 3 Weeks in Patients Affected by Advanced or Metastatic Small Cell Lung Carcinoma (SCLC) Previously Treated With at Least One Therapeutic Regimen",
+      "orgStudyIdInfo": {
+        "id": "NGR007"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "AGC Biologics S.p.A."
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2006-005700-14",
+          "type": "EUDRACT_NUMBER"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Defined as the time from the date of randomization until disease progression, or death due to any cause or the last patient was known to be alive. Progression is defined using Response Evaluation Criteria In Solid Tumors Criteria (Recist v1.1), as a 20% increase in the sum of the diameters of target lesions, taking as reference the smallest sum on study (this includes the baseline sum if that is the smallest on study). In addition the appearance of one or more new lesions was also considered progression",
+          "measure": "Antitumour Activity Defined as Progression Free Survival (PFS)",
+          "timeFrame": "From the date of randomization until the date of first documented progression or date of death from any cause, whichever came first, assessed up to 150 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "evaluated according to Response evaluation criteria in solid tumors (RECIST V1.0) for target lesions and assessed by MRI:\n\n* Complete Response (CR):Disappearance of all target lesions\n* Partial Response (PR): At least a 30% decrease in the sum of the longest diameter (LD) of target lesions, taking as reference the base line sum LD\n* Progressive Disease (PD): At least a 20% increase in the sum of LD of target lesions, taking as reference the smallest sum LD recorded since the treatment started or the appearance of one or more new lesions.\n\nStable Disease (SD): Neither sufficient shrinkage to qualify for PR nor sufficient increase to qualify for PD, taking as reference the smallest sum LD since the treatment started.",
+          "measure": "Tumor Growth Control Rate (TGCR)",
+          "timeFrame": "Assessed every 6-12 weeks, up to 150 weeks"
+        },
+        {
+          "description": "Overall Survival was defined as the time from the baseline CT scan to death due to any cause, or the last date the patient was known to be alive.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "Through study completion, an average of 3 years"
+        },
+        {
+          "description": "To document possible modifications on vessels permeability by imaging techniques",
+          "measure": "Experimental Imaging Study (DCE-MRI)",
+          "timeFrame": "during the study"
+        },
+        {
+          "description": "Evaluation according to NCI common terminology criteria for adverse events (version 3.0)",
+          "measure": "Number of Adverse Events, Reported by Severity and Relation to Treatment",
+          "timeFrame": "Through study completion, an average of 3 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Gregorc V, Cavina R, Novello S, Grossi F, Lazzari C, Capelletto E, Genova C, Salini G, Lambiase A, Santoro A. NGR-hTNF and Doxorubicin as Second-Line Treatment of Patients with Small Cell Lung Cancer. Oncologist. 2018 Oct;23(10):1133-e112. doi: 10.1634/theoncologist.2018-0292. Epub 2018 Aug 3.",
+          "pmid": "30076277",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "AGC Biologics S.p.A."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2011-05-17",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2019-10-04",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2019-09-12",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2010-09-22",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2019-10-04",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2019-04-16",
+      "resultsFirstSubmitQcDate": "2019-09-12",
+      "startDateStruct": {
+        "date": "2007-02-14",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2019-09",
+      "studyFirstPostDateStruct": {
+        "date": "2007-06-07",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2007-06-06",
+      "studyFirstSubmitQcDate": "2007-06-06"
+    }
+  }
+}

@@ -1,0 +1,409 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D050198",
+          "term": "Phenoxypropanolamines"
+        },
+        {
+          "id": "D011412",
+          "term": "Propanolamines"
+        },
+        {
+          "id": "D000605",
+          "term": "Amino Alcohols"
+        },
+        {
+          "id": "D000438",
+          "term": "Alcohols"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D020005",
+          "term": "Propanols"
+        },
+        {
+          "id": "D000588",
+          "term": "Amines"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D011433",
+          "term": "Propranolol"
+        },
+        {
+          "id": "D004358",
+          "term": "Drug Therapy"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients with previously untreated extensive-stage small cell lung cancer (ES-SCLC) will receive oral propranolol hydrochloride at escalating dose levels (10 mg BID, 10 mg TID, and 20 mg BID) using a 3+3 design, in combination with adebrelimab and platinum-based chemotherapy every 3 weeks for 4-6 cycles. This will be followed by maintenance treatment with propranolol hydrochloride and adebrelimab for up to 2 years or until disease progression, unacceptable toxicity, or other protocol-defined discontinuation criteria are met. Safety, tolerability, dose-limiting toxicities, and the recommended Phase II dose will be evaluated.",
+          "interventionNames": [
+            "Drug: Propranolol Hydrochloride",
+            "Drug: Adebrelimab",
+            "Drug: Chemotherapy"
+          ],
+          "label": "Extensive-Stage SCLC Cohort",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients with resectable early-stage (T1-2N0M0) SCLC will receive neoadjuvant propranolol hydrochloride at escalating dose levels (10 mg BID, 10 mg TID, and 20 mg BID) using a 3+3 dose-escalation design, in combination with adebrelimab and platinum-based chemotherapy every 3 weeks for 3-4 cycles, followed by surgical resection. Postoperatively, patients will continue treatment with propranolol hydrochloride and adebrelimab for up to 1 year. Safety, tolerability, dose-limiting toxicities, surgical feasibility, and pathological response will be evaluated.",
+          "interventionNames": [
+            "Drug: Propranolol Hydrochloride",
+            "Drug: Adebrelimab",
+            "Drug: Chemotherapy"
+          ],
+          "label": "Resectable Early-Stage (T1-2N0M0) SCLC Cohort",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Extensive-Stage SCLC Cohort",
+            "Resectable Early-Stage (T1-2N0M0) SCLC Cohort"
+          ],
+          "description": "Propranolol hydrochloride is administered orally at three planned dose levels: 10 mg twice daily (BID), 10 mg three times daily (TID), and 20 mg twice daily (BID). Dose escalation follows a conventional 3+3 design in both study cohorts to evaluate safety, dose-limiting toxicities, and the recommended Phase II dose (RP2D).",
+          "name": "Propranolol Hydrochloride",
+          "otherNames": [
+            "Inderal"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Extensive-Stage SCLC Cohort",
+            "Resectable Early-Stage (T1-2N0M0) SCLC Cohort"
+          ],
+          "description": "Adebrelimab is administered intravenously at a dose of 1200 mg on Day 1 of each 21-day cycle in combination with propranolol hydrochloride and platinum-etoposide chemotherapy. In the extensive-stage SCLC cohort, adebrelimab is continued as maintenance therapy for up to 2 years. In the resectable early-stage SCLC cohort, adebrelimab is administered as neoadjuvant treatment followed by postoperative therapy for up to 1 year, according to the study protocol.",
+          "name": "Adebrelimab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Extensive-Stage SCLC Cohort",
+            "Resectable Early-Stage (T1-2N0M0) SCLC Cohort"
+          ],
+          "description": "Platinum-based doublet chemotherapy consists of etoposide plus either carboplatin or cisplatin.\n\nEtoposide: 100 mg/m² intravenously on Days 1-3 of each 21-day cycle.\n\nCarboplatin: AUC 5 intravenously on Day 1 of each 21-day cycle; or\n\nCisplatin: 75 mg/m² intravenously on Day 1 of each 21-day cycle.",
+          "name": "Chemotherapy",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer (SCLC)"
+      ],
+      "keywords": [
+        "Small Cell Lung Cancer",
+        "Propranolol",
+        "Beta-Adrenergic Blockade",
+        "Adebrelimab",
+        "Immune Checkpoint Inhibitors"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Changsha",
+          "country": "China",
+          "facility": "The Second Xiangya Hospital of Central south University",
+          "geoPoint": {
+            "lat": 28.19874,
+            "lon": 112.97087
+          },
+          "state": "Hunan",
+          "status": "RECRUITING",
+          "zip": "410011"
+        },
+        {
+          "city": "Changsha",
+          "country": "China",
+          "facility": "Hunan Cancer Hospital",
+          "geoPoint": {
+            "lat": 28.19874,
+            "lon": 112.97087
+          },
+          "state": "Hunan",
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Changsha",
+          "country": "China",
+          "facility": "The Third Xiangya Hospital of Central South University",
+          "geoPoint": {
+            "lat": 28.19874,
+            "lon": 112.97087
+          },
+          "state": "Hunan",
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Changsha",
+          "country": "China",
+          "facility": "Xiangya Hospital, Central South University",
+          "geoPoint": {
+            "lat": 28.19874,
+            "lon": 112.97087
+          },
+          "state": "Hunan",
+          "status": "NOT_YET_RECRUITING"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a prospective multicenter, open-label, Phase I clinical study designed to evaluate the safety, tolerability, and preliminary efficacy of propranolol hydrochloride in combination with adebrelimab and platinum-based chemotherapy in patients with small cell lung cancer (SCLC).The study includes two cohorts: patients with previously untreated extensive-stage SCLC and patients with resectable early-stage (T1-2N0M0) SCLC. Propranolol hydrochloride is a beta- adrenergic blocking agent which is associated with augment of immune cell responses. Propranolol hydrochloride may improve the responses of immune checkpoint inhibitors in treating patients with SCLC."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "This study includes two parallel, non-randomized cohorts: patients with extensive-stage small cell lung cancer and patients with resectable early-stage (T1-2N0M0) small cell lung cancer. Both cohorts are conducted concurrently and undergo protocol-defined dose escalation. The cohorts are evaluated separately and are not intended for direct comparative analysis.",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 18,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Written informed consent must be obtained prior to any study-related procedures\n2. Age ≥18 years and ≤75 years.\n3. Eastern Cooperative Oncology Group (ECOG) performance status score of 0-1\n4. Life expectancy ≥12 weeks.\n5. Histologically or cytologically confirmed extensive-stage (ES) SCLC or T1-2N0M0 stage SCLC patients(9th UICC/AJCC TNM staging). Extensive-stage patients not amenable to local therapy include both recurrent and treatment-naïve patients not suitable for local treatment (surgery and definitive concurrent chemoradiotherapy), who have not previously received systemic therapy for advanced/metastatic disease.\n6. At least one measurable lesion according to Response Evaluation Criteria in Solid Tumors (RECIST) Version 1.1. Lesions located within prior radiation fields may be considered measurable if progression has been documented (within 28 days prior to first treatment).\n7. Asymptomatic or symptomatic brain metastases that have been locally treated and are stable are allowed in ES-SCLC cohort, provided the subject meets the following conditions: Measurable disease outside the central nervous system (CNS) No CNS symptoms, or symptoms stable for at least 2 weeks No corticosteroid treatment required, or corticosteroids discontinued at least 7 days prior to first dose, or stable corticosteroid dose at ≤10 mg/day prednisone (or equivalent) for at least 7 days prior to first dose\n8. Laboratory Parameters (within 14 days prior to first treatment) Hematologic: Absolute neutrophil count (ANC) ≥1.5×10⁹/L; platelet count ≥100×10⁹/L; hemoglobin ≥9.0 g/dL (without transfusion or erythropoietin administration within 7 days). Hepatic: Total bilirubin (TBIL) ≤1.5×upper limit of normal (ULN); alanine aminotransferase (ALT) and aspartate aminotransferase (AST) ≤2.5×ULN (in absence of hepatic metastases). For patients with hepatic metastases: ALT or AST ≤5×ULN. Renal: Serum creatinine (Cr) ≤1.5×ULN or creatinine clearance ≥60 mL/min (by Cockcroft-Gault formula), and urinalysis showing urine protein (UPRO) \\<2+ or 24-hour urine protein \\<1 g. Coagulation: Within 7 days prior to study treatment: International normalized ratio (INR) ≤1.5×ULN or prothrombin time (PT) ≤1.5×ULN; if subject is receiving anticoagulant therapy, PT within the intended therapeutic range of the anticoagulant is acceptable.\n9. New York Heart Association (NYHA) Class \\<3; left ventricular ejection fraction (LVEF) ≥50%; baseline electrocardiogram (ECG) showing no PR interval prolongation or atrioventricular block.\n10. For women of childbearing potential (WOCBP), a negative urine or serum pregnancy test must be obtained within 3 days prior to first study drug administration (Cycle 1 Day 1). If urine pregnancy test results cannot be confirmed as negative, a serum pregnancy test is required. Non-childbearing potential is defined as postmenopausal for at least 1 year, or surgically sterile (bilateral oophorectomy, hysterectomy, or tubal ligation). All subjects (male and female) with reproductive potential must use highly effective contraception (failure rate \\<1% per year) throughout the treatment period and for 120 days (or 180 days) after the last dose of study drug.\n\nExclusion Criteria:\n\n1. Concurrent participation in another interventional clinical study or receiving other investigational drugs, unless participating in an observational clinical study.\n2. Prior exposure to any anti-PD-1 or anti-PD-L1, PD-L2, CD137, CTLA-4 antibody therapy, or any other antibody or drug specifically targeting T-cell co-stimulation or checkpoint pathways.\n3. Systemic treatment with Chinese patent medicines with anti-tumor indications or immunomodulatory drugs (including thymosin, interferon, and interleukins; except for local administration to control pleural effusion or ascites) within 2 weeks prior to first dose.\n4. Current use of oral or intravenous beta-blockers (e.g., atenolol, bisoprolol, carvedilol, labetalol, metoprolol, nadolol, sotalol, etc.) that cannot be safely switched to non-beta-blocker alternatives. Current subjects should have a washout period of at least 14 days with adequate transition period.\n5. Contraindications to Beta-Blocker Use Hypersensitivity to any component of this product Bronchial asthma or risk of bronchospasm Ketoacidosis and metabolic acidosis Severe or symptomatic bradycardia, atrioventricular block (Grade II or III), sinoatrial block, sick sinus syndrome Cardiogenic shock Right heart dysfunction caused by pulmonary hypertension Congestive heart failure (NYHA Class III or IV) Hypotension (systolic blood pressure \\<100 mmHg) Prolonged fasting state Severe peripheral circulatory failure (e.g., gangrene) Symptomatic peripheral arterial disease or Raynaud's syndrome, untreated pheochromocytoma Unstable angina or Prinzmetal's angina Concurrent use of rizatriptan benzoate Severe chronic obstructive pulmonary disease (COPD) Uncontrolled Type I or Type II diabetes mellitus (glycated hemoglobin \\[HbA1C\\] \\>8.5 or fasting glucose \\>160 mg/dL at screening)\n6. Hepatic encephalopathy, hepatorenal syndrome, or Child-Pugh Class B or more severe cirrhosis.\n7. Malignant bowel obstruction (within 3 months prior to informed consent signing) or history of the following conditions: inflammatory bowel disease or extensive intestinal resection (partial colectomy or extensive small bowel resection with concurrent chronic diarrhea), Crohn's disease, or ulcerative colitis.\n8. Completion of palliative radiotherapy within 7 days prior to first study drug administration.\n9. Clinically active diverticulitis, intra-abdominal abscess, or gastrointestinal obstruction.\n10. History of psychoactive drug abuse or drug addiction.\n11. Known hypersensitivity to active ingredients or excipients of the study drug.\n12. Known history of primary immunodeficiency, or ongoing systemic corticosteroid therapy or any other form of immunosuppressive therapy.\n13. Use of immunosuppressive drugs within 4 weeks prior to first study treatment, excluding intranasal, inhaled, or other routes of topical corticosteroids, or physiological doses of systemic corticosteroids (i.e., not exceeding 10 mg/day prednisone or equivalent dose of other corticosteroids), or corticosteroids used for prevention of contrast agent allergy.\n14. Failure to recover adequately (i.e., to Grade ≤1 or baseline, excluding fatigue or alopecia) from any intervention-induced toxicities and/or complications prior to starting treatment.\n15. Receipt of live attenuated vaccines within 4 weeks prior to first study treatment or planned vaccination during the study (inactivated influenza vaccine for seasonal influenza is allowed within 4 weeks prior to first dose; however, live attenuated influenza vaccine is not permitted).\n16. Major surgery (craniotomy, thoracotomy, or laparotomy) within 4 weeks prior to first study treatment, or expectation of requiring major surgery during study treatment; laparoscopic exploratory surgery within 2 weeks prior to first study treatment.\n17. Known symptomatic central nervous system metastases and/or carcinomatous meningitis. Exception may be made for subjects with previously treated brain metastases if the subject's condition is stable (no evidence of radiographic progression for at least 4 weeks prior to first dose of trial treatment, confirmed by repeat imaging showing no new brain metastases or enlargement of existing brain metastases), and no corticosteroid treatment is required for at least 14 days prior to first dose of trial treatment. This exception does not include carcinomatous meningitis, which should be excluded regardless of clinical stability.\n18. Clinically uncontrolled pleural effusion or ascites (subjects who do not require drainage of effusion or in whom effusion does not significantly increase 3 days after stopping drainage may be enrolled).\n19. Bone metastases with risk of paraplegia.\n20. Known or suspected autoimmune disease or history of such disease within the past 2 years (subjects with vitiligo, psoriasis, alopecia, or Graves' disease not requiring systemic treatment within the past 2 years, hypothyroidism requiring only thyroid hormone replacement therapy, and Type 1 diabetes mellitus requiring only insulin replacement therapy may be enrolled).\n21. Known active tuberculosis.\n22. Known history of allogeneic organ transplantation or allogeneic hematopoietic stem cell transplantation.\n23. Known history of human immunodeficiency virus (HIV) infection (i.e., HIV antibody positive).\n24. Known acute or chronic active hepatitis B virus (HBsAg positive with HBV DNA viral load ≥200 IU/mL or ≥10³ copies/mL) or acute or chronic active hepatitis C virus (HCV antibody positive with HCV RNA positive).\n25. Active syphilis infection requiring treatment.\n26. Interstitial lung disease requiring corticosteroid therapy.\n27. Active or poorly controlled severe infection.\n28. Severe cardiovascular disease (e.g., myocardial infarction, arterial thromboembolism, cerebrovascular thromboembolism); angina requiring treatment; symptomatic peripheral vascular disease; NYHA Class 3 or 4 congestive heart failure; or uncontrolled Grade ≥3 hypertension (diastolic blood pressure ≥100 mmHg or systolic blood pressure ≥160 mmHg) despite antihypertensive treatment.\n29. History of other primary malignancies within 5 years, except for: Malignancies in complete remission for at least 2 years prior to enrollment with no other treatment required during the study Adequately treated non-melanoma skin cancer or lentigo maligna with no evidence of disease recurrence Adequately treated carcinoma in situ with no evidence of disease recurrence\n30. Pregnant or lactating female patients.\n31. Other acute or chronic medical conditions, psychiatric conditions, or laboratory abnormalities that may: increase the risk associated with study participation or study drug administration, or interfere with the interpretation of study results, and which, in the judgment of the investigator, render the patient ineligible for participation in this study.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "BRIO-SCLC",
+      "briefTitle": "Propranolol Hydrochloride Combined With Adebrelimab and Platinum-Based Chemotherapy in Small Cell Lung Cancer",
+      "nctId": "NCT07886047",
+      "officialTitle": "Study of Propranolol Hydrochloride in Combination With Adebrelimab and Platinum-Based Chemotherapy in Patients With Small Cell Lung Cancer (BRIO-SCLC)",
+      "orgStudyIdInfo": {
+        "id": "LYG20260075"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Second Xiangya Hospital of Central South University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Objective response rate is defined as the proportion of participants with extensive-stage small cell lung cancer who achieve a best overall response of complete response (CR) or partial response (PR), as assessed by investigators according to Response Evaluation Criteria in Solid Tumors (RECIST), version 1.1.",
+          "measure": "Objective Response Rate (ORR) in the Extensive-Stage SCLC Cohort",
+          "timeFrame": "Through study completion, up to 24 months."
+        },
+        {
+          "description": "Disease control rate is defined as the proportion of participants with extensive-stage small cell lung cancer who achieve a best overall response of complete response (CR), partial response (PR), or stable disease (SD), as assessed by investigators according to RECIST version 1.1.",
+          "measure": "Disease Control Rate (DCR) in the Extensive-Stage SCLC Cohort",
+          "timeFrame": "Through study completion, up to 24 months."
+        },
+        {
+          "description": "Safety will be evaluated by the number and percentage of participants experiencing treatment-emergent adverse events (TEAEs), including serious adverse events (SAEs) and immune-related adverse events (irAEs). Adverse events will be graded according to the National Cancer Institute Common Terminology Criteria for Adverse Events (NCI CTCAE), version 5.0.",
+          "measure": "Incidence and Severity of Treatment-Emergent Adverse Events in the Extensive-Stage SCLC Cohort",
+          "timeFrame": "Through study completion, up to 24 months."
+        },
+        {
+          "description": "The R0 resection rate is defined as the proportion of participants scheduled for surgery who successfully undergo complete surgical resection with microscopically negative margins (R0) following neoadjuvant treatment with propranolol hydrochloride, adebrelimab, and platinum-based chemotherapy.",
+          "measure": "R0 Resection Rate in the Resectable Early-Stage SCLC Cohort",
+          "timeFrame": "Perioperative"
+        },
+        {
+          "description": "The incidence and severity of treatment-related adverse events and perioperative complications will be assessed in participants with resectable early-stage small cell lung cancer (SCLC). Safety during neoadjuvant therapy will be evaluated based on adverse events (AEs), serious adverse events (SAEs), and immune-related adverse events (irAEs), with severity graded according to the National Cancer Institute Common Terminology Criteria for Adverse Events (NCI CTCAE), version 5.0. Perioperative complications will be assessed based on the occurrence and severity of intraoperative and postoperative complications, including perioperative mortality.",
+          "measure": "Incidence and Severity of Treatment-Related Adverse Events and Perioperative Complications in the Resectable Early-Stage SCLC Cohort",
+          "timeFrame": "Through study completion, up to 12 months."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Progression-free survival is defined as the time from the first dose of study treatment to the first documented disease progression, as assessed by investigators according to RECIST version 1.1, or death from any cause, whichever occurs first.",
+          "measure": "Progression-Free Survival (PFS) in the Extensive-Stage SCLC Cohort",
+          "timeFrame": "Through study completion, up to 24 months."
+        },
+        {
+          "description": "Overall survival is defined as the time from the first dose of study treatment to death from any cause. Participants who are alive at the time of analysis will be censored at the date they were last known to be alive.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "Through study completion, up to 24 months."
+        },
+        {
+          "description": "Pathological complete response is defined as the absence of residual viable tumor cells in the resected primary tumor and regional lymph nodes (ypT0N0) following neoadjuvant treatment. The pCR rate is calculated as the proportion of participants achieving pCR among those who undergo surgical resection.",
+          "measure": "Pathological Complete Response (pCR) Rate in the Resectable Early-Stage SCLC Cohort",
+          "timeFrame": "Perioperative"
+        },
+        {
+          "description": "Major pathological response is defined as 10% or less residual viable tumor cells in the resected primary tumor following neoadjuvant treatment. The MPR rate is calculated as the proportion of participants achieving MPR among those who undergo surgical resection.",
+          "measure": "Major Pathological Response (MPR) Rate in the Resectable Early-Stage SCLC Cohort",
+          "timeFrame": "Perioperative"
+        },
+        {
+          "description": "Disease-free survival is defined as the time from surgical resection to the first occurrence of disease recurrence, a second primary malignancy, or death from any cause, whichever occurs first. Participants without an event will be censored at the date of the last adequate disease assessment.",
+          "measure": "Disease-Free Survival (DFS) in the Resectable Early-Stage SCLC Cohort",
+          "timeFrame": "Through study completion, up to 12 months."
+        },
+        {
+          "description": "Number and percentage of participants experiencing protocol-defined DLTs at each propranolol dose level, assessed separately in both cohorts.",
+          "measure": "Incidence of Dose-Limiting Toxicities (DLTs)",
+          "timeFrame": "Up to 24 months"
+        },
+        {
+          "description": "RP2D determined based on the 3+3 dose-escalation rules, observed DLTs, and overall safety and tolerability.",
+          "measure": "Recommended Phase II Dose (RP2D) of Propranolol Hydrochloride",
+          "timeFrame": "1 year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Shanghai Shengdi Pharmaceutical Co., Ltd"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Second Xiangya Hospital of Central South University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Second Xiangya Hospital of Central South University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2029-12-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-17",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2028-12-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-05-29",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-10",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-21",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-10-11",
+      "studyFirstSubmitQcDate": "2026-10-17"
+    }
+  }
+}

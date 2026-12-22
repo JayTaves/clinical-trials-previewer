@@ -1,0 +1,305 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D003606",
+          "term": "Dacarbazine"
+        },
+        {
+          "id": "D014226",
+          "term": "Triazenes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D007093",
+          "term": "Imidazoles"
+        },
+        {
+          "id": "D001393",
+          "term": "Azoles"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000722917",
+          "term": "fluzoparib"
+        },
+        {
+          "id": "D000077204",
+          "term": "Temozolomide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Drug: Fluzoparib",
+            "Drug: temozolomide"
+          ],
+          "label": "Experimental A (part 1) : Fluzoparib + temozolomide",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: Fluzoparib",
+            "Drug: temozolomide",
+            "Biological: SHR-1316"
+          ],
+          "label": "Experimental B (part 2) : Fluzoparib + temozolomide + SHR-1316",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Experimental A (part 1) : Fluzoparib + temozolomide",
+            "Experimental B (part 2) : Fluzoparib + temozolomide + SHR-1316"
+          ],
+          "description": "Given PO",
+          "name": "Fluzoparib",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Experimental A (part 1) : Fluzoparib + temozolomide",
+            "Experimental B (part 2) : Fluzoparib + temozolomide + SHR-1316"
+          ],
+          "description": "Given PO",
+          "name": "temozolomide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Experimental B (part 2) : Fluzoparib + temozolomide + SHR-1316"
+          ],
+          "description": "Given injection",
+          "name": "SHR-1316",
+          "type": "BIOLOGICAL"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Chengdu",
+          "country": "China",
+          "facility": "West China Hospital of Sichuan University",
+          "geoPoint": {
+            "lat": 30.66667,
+            "lon": 104.06667
+          },
+          "state": "Sichuan",
+          "zip": "610015"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This research study is a multicentre phase Ⅰb/Ⅱ Study to evaluate the efficacy and safety of the combination of Fluzoparib (SHR-3162) and temozolomide with or without SHR-1316 in small cell lung cancer"
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Fluzoparib (SHR-3162) combined with temozolomide or Fluzoparib (SHR-3162) and temozolomide with SHR-1316",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 25,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Subjects who have recurrent small cell lung cancer confirmed by histology or cytology.\n2. Failed one prior line of platinum-based chemotherapy.\n3. Subjects must have measurable disease, at least one lesion, by Computed Tomography (CT) or Magnetic Resonance Imaging (MRI) per RECIST 1.1 criteria (within 28 days prior to administration of study treatment) ;\n4. Freshly acquired samples or archived specimens within 12 months before randomization must be provided.\n5. Eastern Cooperative Oncology Group (ECOG) performance status of 0-1.\n6. Participant must have a life expectancy ≥ 12 weeks.\n\nExclusion Criteria:\n\n1. Active or untreated central nervous system (CNS) metastases.\n2. Uncontrolled pleural effusion, pericardial effusion, or ascites requiring recurrent drainage procedures.\n3. History of autoimmune disease.\n4. Positive test result for human immunodeficiency virus (HIV).\n5. Active hepatitis B or hepatitis C.\n6. Severe infections.\n7. Subjects with a condition requiring systemic treatment with either corticosteroids (\\>10 mg daily prednisone equivalent) or other immunosuppressive medications within 14 days of first administration of study treatment.\n8. Significant cardiovascular disease.\n9. History or current evidence of any condition, therapy, or laboratory abnormality that might confound the results of the study, interfere with the subject's participation for the full duration of the study, or is not in the best interest of the subject to participate, in the opinion of the treating investigator.",
+      "healthyVolunteers": false,
+      "maximumAge": "70 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study of Fluzoparib (SHR-3162) and Temozolomide With or Without SHR-1316 in Treating Patients With Replapsed Small Cell Lung Cancer",
+      "nctId": "NCT04400188",
+      "officialTitle": "A Phase Ⅰb/Ⅱ Study of Fluzoparib (SHR-3162) and Temozolomide With or Without SHR-1316 in Treating Patients With Replapsed Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "SHR-3162-Ib-115"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Jiangsu HengRui Medicine Co., Ltd."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Phase Ⅰb: Number of Subjects Experienced Any Dose-Limiting Toxicity (DLT) over the DLT period.",
+          "timeFrame": "At the end of Cycle1 (each cycle is 21 days )"
+        },
+        {
+          "measure": "Phase Ⅰb: Determination of Recommended Phase II dose (RP2D) of Escalating Dose of Fluzoparib and temozolomide with or without SHR-1316.",
+          "timeFrame": "Up to approximately 2 Years"
+        },
+        {
+          "measure": "Phase Ⅱ: Progression Free Survival (PFS) at four months.",
+          "timeFrame": "Up to approximately 2 Years"
+        },
+        {
+          "description": "Progression Free Survival, defined as the time from randomization to first assessment of disease progression or death, whichever is earlier.",
+          "measure": "Phase Ⅱ: Progression Free Survival (PFS) as Assessed by the Investigator according to RECIST v1.1.",
+          "timeFrame": "Up to approximately 2 Years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Objective Response Rate, determined using RECIST v1.1 criteria, defined as best overall response (complete or partial response) across all assessment time points.",
+          "measure": "Objective Response Rate",
+          "timeFrame": "up to approximately 2 Years"
+        },
+        {
+          "description": "Duration of Response, determined using RECIST v1.1 criteria.",
+          "measure": "Duration of Response",
+          "timeFrame": "Up to approximately 2 Years"
+        },
+        {
+          "description": "Disease Control Rate, determined using RECIST v1.1 criteria.",
+          "measure": "Disease Control Rate",
+          "timeFrame": "Up to approximately 2 Years"
+        },
+        {
+          "description": "Time to Response, defined as the time from randomization to PR or CR.",
+          "measure": "Time to Response",
+          "timeFrame": "Up to approximately 2 Years"
+        },
+        {
+          "description": "Overall survival is the time interval from the date of randomization to death due to any reason or lost of follow-up.",
+          "measure": "Overall survival and overall survival at 6 months, 9months and 12 months",
+          "timeFrame": "Up to approximately 1 Year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Jiangsu HengRui Medicine Co., Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2022-01-15",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-06-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-06-27",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2022-01-15",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2020-06-11",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2025-06",
+      "studyFirstPostDateStruct": {
+        "date": "2020-05-22",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-05-07",
+      "studyFirstSubmitQcDate": "2020-05-19"
+    }
+  }
+}

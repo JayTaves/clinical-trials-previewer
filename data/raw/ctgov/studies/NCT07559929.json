@@ -1,0 +1,353 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000656314",
+          "term": "toripalimab"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Drug: DXC006",
+            "Drug: Toripalimab"
+          ],
+          "label": "DXC006 + ICI",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: DXC006",
+            "Drug: Carboplatin"
+          ],
+          "label": "DXC006 + Platinum(Carboplatin )",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: DXC006",
+            "Drug: Cisplatin"
+          ],
+          "label": "DXC006 + Platinum(Cisplatin )",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "DXC006 + ICI",
+            "DXC006 + Platinum(Carboplatin )",
+            "DXC006 + Platinum(Cisplatin )"
+          ],
+          "description": "Participants receive DXC006 intravenously on Day 1 every 3 weeks.",
+          "name": "DXC006",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "DXC006 + ICI"
+          ],
+          "description": "Participants receive Toripalimab intravenously on Day 1 every 3 weeks.",
+          "name": "Toripalimab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "DXC006 + Platinum(Carboplatin )"
+          ],
+          "description": "Participants receive Carboplatin intravenously on Day 1 every 3 weeks (up to 6 cycles).",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "DXC006 + Platinum(Cisplatin )"
+          ],
+          "description": "Participants receive Cisplatin intravenously on Day 1 every 3 weeks (up to 6 cycles).",
+          "name": "Cisplatin",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Guangzhou",
+          "country": "China",
+          "facility": "Sun Yat-sen University Cancer Center",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          },
+          "state": "Guangdong",
+          "status": "RECRUITING",
+          "zip": "510060"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a Phase Ib/II, open-label clinical study designed to evaluate the safety, tolerability, preliminary anti-tumor activity, recommended Phase 2 dose (RP2D), pharmacokinetic (PK) characteristics, and immunogenicity of DXC006 in combination with an immune checkpoint inhibitor (ICI) or platinum-based chemotherapy in patients with small cell lung cancer (SCLC)."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 200,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Voluntarily signed informed consent and willingness to comply with the protocol requirements.\n2. Male or female.\n3. Age ≥18 years and ≤75 years.\n4. Life expectancy ≥3 months.\n5. Eastern Cooperative Oncology Group (ECOG) performance status score of 0-2.\n6. Histologically or cytologically confirmed small cell lung cancer (SCLC).\n7. Toxicity from prior anti-tumor therapy has resolved to ≤ Grade 1 as defined by NCI-CTCAE version 6.0 (except alopecia); peripheral neuropathy must have completely resolved.\n8. Adequate hepatic, renal, coagulation, and cardiac function.\n9. The participant and their spouse agree to use effective barrier or pharmacologic contraception (excluding rhythm method) from the time of signing the informed consent until 6 months after the last dose of study treatment.\n\nExclusion Criteria:\n\n1. Histologically or cytologically confirmed combined SCLC, NSCLC, sarcomatoid carcinoma, or large cell neuroendocrine carcinoma.\n2. Within 14 days prior to the first dose: underwent plasmapheresis; received systemic corticosteroid therapy at a daily dose \\>10 mg prednisone or equivalent (or equivalent anti-inflammatory activity) for more than 3 consecutive days (short-term use for prevention of contrast media allergy is permitted).\n3. Prior allogeneic hematopoietic stem cell transplantation (HSCT) or history of solid organ transplantation.\n4. Prior treatment with CD56-targeted therapy.\n5. Symptomatic brain metastases or leptomeningeal metastases.\n6. History of severe or life-threatening immune-related adverse events or infusion-related reactions (including permanent discontinuation of immuno-oncology therapy due to intolerance).\n7. Active autoimmune disease or immunodeficiency, or a history of such conditions.\n8. Evidence of significant cardiovascular risk.\n9. Dyspnea or current requirement for continuous supplemental oxygen therapy, or current active pneumonitis or interstitial lung disease (except mild cases as determined by the investigator).\n10. History of other primary malignancies, with the exception of malignancies that have been cured and have a very low risk of recurrence within 5 years, such as basal cell carcinoma or squamous cell carcinoma of the skin, or carcinoma in situ of the cervix or breast.\n11. Severe non-healing wound, ulcer, or bone fracture; or major surgery within 28 days prior to dosing, or anticipated major surgery during the study period.\n12. History of hypersensitivity to any component or excipient of DXC006, immune checkpoint inhibitors, or platinum-based chemotherapy.\n13. Active hepatitis B (HBV-DNA above the upper limit of normal at the central laboratory or \\>1000 copies/mL); hepatitis C infection (positive hepatitis C antibody or positive HCV RNA PCR result).\n14. Known positive serology for human immunodeficiency virus (HIV); active syphilis (patients with positive syphilis antibody only are eligible); potential active pulmonary tuberculosis (chest imaging within 3 months prior to the first dose suggestive of active tuberculosis infection).\n15. Active bleeding within 30 days prior to screening, or risk of major gastrointestinal bleeding or hemoptysis as determined by the investigator; or hereditary bleeding tendency, coagulopathy, or bleeding symptoms requiring other medical intervention.\n16. Severe arterial or venous thromboembolic events within 6 months prior to study drug administration, such as cerebrovascular accident (including transient ischemic attack), deep vein thrombosis, or pulmonary embolism.\n17. Positive serum pregnancy test or currently breastfeeding female participants.\n18. Active infection requiring medical therapy (CTCAE Grade ≥2); uncontrollable pleural effusion, ascites, or pericardial effusion requiring repeated drainage.\n19. Administration of live attenuated vaccines within 28 days prior to the first dose.\n20. Other conditions that, in the judgment of the investigator, may affect the patient's participation in the study.\n21. Poor general condition, such as requirement for mechanical ventilation and/or intravenous catecholamine infusion, and/or severe neurological impairment, coma, and/or quadriplegia with complete loss of communication ability (deafness, blindness, aphasia); uncontrolled seizures; other psychiatric disorders that may affect study participation.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study of DXC006 With Immune Checkpoint Inhibitors or Platinum for Small Cell Lung Cancer.",
+      "nctId": "NCT07559929",
+      "officialTitle": "A Phase Ib/II Study to Evaluate the Safety and Efficacy of DXC006 for Injection Combined With Immune Checkpoint Inhibitors or Platinum-Based Agents in Patients With Small Cell Lung Cancer.",
+      "orgStudyIdInfo": {
+        "id": "DXC006-002"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Hangzhou DAC Biotechnology Co., Ltd."
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Progression Free Survival (PFS)",
+          "timeFrame": "From date of enrollment until the date of first documented progression or date of death from any cause, whichever came first, assessed up to 2 year."
+        },
+        {
+          "measure": "6-month progression-free survival rate",
+          "timeFrame": "From date of enrollment until the date of first documented progression or date of death from any cause, whichever came first, assessed up to 6 months."
+        },
+        {
+          "measure": "Recommended Phase 2 Dose (RP2D)",
+          "timeFrame": "Final RP2D confirmation upon completion of the Phase Ib (up to 12 months)."
+        },
+        {
+          "measure": "Measurement of objective response rate (ORR) per RECIST 1.1",
+          "timeFrame": "From date of enrollment until the date of first documented progression or date of death from any cause, whichever came first, assessed up to 2 year."
+        },
+        {
+          "measure": "Measurement of disease control rate (DCR)",
+          "timeFrame": "From date of enrollment until the date of first documented progression or date of death from any cause, whichever came first, assessed up to 2 year."
+        },
+        {
+          "measure": "Incidence of Adverse Events (AEs)",
+          "timeFrame": "After first infusion of study drug, through study completion an average of 2 year."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Maximum observed serum or plasma concentration (Cmax)",
+          "timeFrame": "Through study completion an average of 1 year."
+        },
+        {
+          "measure": "Maximum serum drug time（Tmax）",
+          "timeFrame": "Through study completion an average of 1 year."
+        },
+        {
+          "measure": "Apparent volume of distribution(Vd)",
+          "timeFrame": "Through study completion an average of 1 year."
+        },
+        {
+          "measure": "Volume of distribution at steady state (Vss)",
+          "timeFrame": "Through study completion an average of 1 year."
+        },
+        {
+          "measure": "Terminal phase elimination half life (t½)",
+          "timeFrame": "Through study completion an average of 1 year."
+        },
+        {
+          "measure": "Area under the serum or plasma concentration time curve from 0 to the last measurable point (AUC0-t).",
+          "timeFrame": "Through study completion an average of 1 year."
+        },
+        {
+          "measure": "Area under the serum or plasma concentration time curve from 0 to infinity (AUC0-inf)",
+          "timeFrame": "Through study completion an average of 1 year."
+        },
+        {
+          "measure": "Clearance (CL)",
+          "timeFrame": "Through study completion an average of 1 year."
+        },
+        {
+          "measure": "Ctrough",
+          "timeFrame": "Through study completion an average of 1 year."
+        },
+        {
+          "measure": "Anti-drug antibodies (ADA)",
+          "timeFrame": "Through study completion an average of 1 year."
+        },
+        {
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "From date of enrollment until the date of first documented progression or date of death from any cause, whichever came first, assessed up to 2 year."
+        },
+        {
+          "measure": "Duration of response (DOR)",
+          "timeFrame": "From date of enrollment until the date of first documented progression or date of death from any cause, whichever came first, assessed up to 2 year."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Hangzhou DAC Biotechnology Co., Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2030-12-30",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-21",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2028-06-01",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-08-19",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-09",
+      "studyFirstPostDateStruct": {
+        "date": "2026-04-30",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-04-24",
+      "studyFirstSubmitQcDate": "2026-04-24"
+    }
+  }
+}

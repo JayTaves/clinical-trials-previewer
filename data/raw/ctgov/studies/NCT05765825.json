@@ -1,0 +1,450 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D011878",
+          "term": "Radiotherapy"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants will receive the following treatment regimens: The induction period consists of 4 cycles of 21 days each. Low-dose radiotherapy(LDRT) at 15Gy/5f will be performed concurrently from Day 1 to Day 5 (D1-D5) of Cycle 1. An efficacy assessment will be performed at the end of Cycle 2. For patients with primary lung lesions (intrathoracic lesions) evaluated as small PR (tumor shrinkage \\< 80%)/SD/PD, ldrt at 15Gy/5f will be performed in addition to serplulimab with chemotherapy in Cycle 3. For subjects evaluated as PD/SD/PR with extrathoracic residual metastases, ldrt at 15Gy/5f will be performed in addition to serplulimab with chemotherapy in Cycle 4. After the induction period, the subjects will continue to receive maintenance treatment with serplulimab.",
+          "interventionNames": [
+            "Drug: serplulimab",
+            "Drug: Cisplatin",
+            "Drug: Carboplatin",
+            "Drug: Etoposide",
+            "Radiation: Thoracic radiation therapy (TRT)"
+          ],
+          "label": "LDRT concurrent cisplatin/carboplatin + etoposide + serplulimab",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "LDRT concurrent cisplatin/carboplatin + etoposide + serplulimab"
+          ],
+          "description": "Serplulimab will be administered by intravenous infusion at a dose of 4.5mg/kg on Day 1 of each 21-day cycle until unacceptable toxicity or loss of clinical benefit as determined by the investigator after an integrated assessment of radiographic and biochemical data, and clinical status.",
+          "name": "serplulimab",
+          "otherNames": [
+            "HLX10"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "LDRT concurrent cisplatin/carboplatin + etoposide + serplulimab"
+          ],
+          "description": "Cisplatin will be administered as intravenous infusion at a dose of 75 mg per meter squared (75 mg/m\\^2) after completion of serplulimab on Day 1 of each 21-day cycle during the induction phase (Cycles 1-4).",
+          "name": "Cisplatin",
+          "otherNames": [
+            "Cisplatin injection"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "LDRT concurrent cisplatin/carboplatin + etoposide + serplulimab"
+          ],
+          "description": "Carboplatin will be administered as intravenous infusion at a dose of area under the concentration-time curve (AUC) of 5 mg/mL/min on Day 1 of each 21-day cycle during the induction phase (Cycles 1-4).",
+          "name": "Carboplatin",
+          "otherNames": [
+            "Carboplatin injection"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "LDRT concurrent cisplatin/carboplatin + etoposide + serplulimab"
+          ],
+          "description": "Etoposide will be administered intravenously at a dose of 100 mg/m\\^2 on Days 1, 2 and 3 of each 21-day cycle during the induction phase (Cycles 1-4).",
+          "name": "Etoposide",
+          "otherNames": [
+            "Etoposide injection"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "LDRT concurrent cisplatin/carboplatin + etoposide + serplulimab"
+          ],
+          "description": "Participants will receive concurrent low-dose radiotherapy treatment, in once daily fractions, 3 Gy per fraction, to a target dose of 15 Gy in 5 fractions from Day 1-Day 5 in the first cycle, third cycle（ For patients with primary lung lesions (intrathoracic lesions) evaluated as small PR (tumor shrinkage \\< 80%)/SD/PD），forth cycle（for subjects evaluated as PD/SD/PR with extrathoracic residual metastases).",
+          "name": "Thoracic radiation therapy (TRT)",
+          "otherNames": [
+            "low-dose radiotherapy"
+          ],
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small-cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Chongqing",
+          "country": "China",
+          "facility": "Chongqing University cancer hospital",
+          "geoPoint": {
+            "lat": 29.56026,
+            "lon": 106.55771
+          },
+          "state": "Chongqing Municipality",
+          "zip": "400030"
+        },
+        {
+          "city": "Shantou",
+          "country": "China",
+          "facility": "Cancer Hospital of Shantou University Medical College",
+          "geoPoint": {
+            "lat": 23.35489,
+            "lon": 116.67876
+          },
+          "state": "Guangdong",
+          "zip": "515041"
+        },
+        {
+          "city": "Wuhan",
+          "country": "China",
+          "facility": "Union Hospital, Tongji Medical College, Huazhong University of Science and Technology",
+          "geoPoint": {
+            "lat": 30.58333,
+            "lon": 114.26667
+          },
+          "state": "Hubei",
+          "zip": "430022"
+        },
+        {
+          "city": "Shenyang",
+          "country": "China",
+          "facility": "LiaoNing Cancer Hospital & Institute",
+          "geoPoint": {
+            "lat": 41.79222,
+            "lon": 123.43278
+          },
+          "state": "Liaoning",
+          "zip": "110801"
+        },
+        {
+          "city": "Jinan",
+          "country": "China",
+          "facility": "Shandong Provincial Hospital",
+          "geoPoint": {
+            "lat": 36.66833,
+            "lon": 116.99722
+          },
+          "state": "Shandong",
+          "zip": "250021"
+        },
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Fudan University Shanghai Cancer Center",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "state": "Shanghai Municipality",
+          "zip": "200032"
+        },
+        {
+          "city": "Chengdu",
+          "country": "China",
+          "facility": "China West Hospital",
+          "geoPoint": {
+            "lat": 30.66667,
+            "lon": 104.06667
+          },
+          "state": "Sichuan",
+          "zip": "610000"
+        },
+        {
+          "city": "Guiyang",
+          "country": "China",
+          "facility": "GuiZhou Provincial People's Hospital",
+          "geoPoint": {
+            "lat": 26.58333,
+            "lon": 106.71667
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a Phase II, single arm, multicenter study designed to evaluate the safety and efficacy of low-dose radiotherapy (LDRT) concurrent cisplatin/carboplatin plus etoposide with serplulimab in participants who have extensive-stage small cell lung cancer (ES-SCLC) and are chemotherapy-navïe for their extensive-stage disease.",
+      "detailedDescription": "Enrolled patients will receive the following treatment regimen: LDRT-concurrent cisplatin/carboplatin plus etoposide in combination with serplulimab. The induction period consists of 4 cycles of 21 days each. Low-dose radiotherapy at 15Gy/5f will be performed concurrently from Day 1 to Day 5 (D1-D5) of Cycle 1. An efficacy assessment will be performed at the end of Cycle 2 and one week before the start of Cycle 3. For patients with primary lung lesions (intrathoracic lesions) evaluated as small PR (tumor shrinkage \\< 80%)/SD/PD, low-dose radiotherapy at 15Gy/5f will be performed in addition to serplulimab with chemotherapy in Cycle 3. For subjects evaluated as PD/SD/PR with extrathoracic residual metastases, low-dose radiotherapy at 15Gy/5f will be performed in addition to serplulimab with chemotherapy in Cycle 4. Definition of extrathoracic lesions for radiotherapy: Metastases to liver, metastases to adrenals and metastases to lymph nodes (at the discretion of the investigator).\n\nAfter the induction period, the subjects will continue to receive maintenance treatment with serplulimab. Prophylactic cranial irradiation (PCI) is allowed for treatment according to local standard of care. Patients will be treated until loss of clinical benefit, unacceptable toxicity, withdrawal of informed consent, or death, whichever occurs first."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 61,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Main Inclusion Criteria:\n\n1. Histologically or cytologically confirmed ES-SCLC\n2. No prior treatment for ES-SCLC\n3. Measurable disease, as defined by RECIST v1.1. Previously irradiated lesions can be considered as measurable disease only if progressive disease has been unequivocally documented at that site since radiation.\n4. ECOG performance status of 0 or 1\n5. Life expectancy \\>= 3 months\n6. Adequate hematologic and end-organ function\n7. For participants receiving therapeutic anticoagulation: stable anticoagulant regimen\n8. Negative human immunodeficiency virus (HIV) test at screening\n9. Negative hepatitis B surface antigen (HBsAg) test at screening\n10. Positive hepatitis B surface antibody (HBsAb) test at screening, or negative HBsAb at screening accompanied by either of the following: Negative total hepatitis B core antibody (HBcAb), or positive total HBcAb test followed by a negative hepatitis B virus (HBV) DNA test. The HBV DNA test will be performed only for participants who have a negative HBsAg test, a negative HBsAb test, and a positive total HBcAb test.\n11. Negative hepatitis C virus (HCV) antibody test at screening, or positive HCV antibody test followed by a negative HCV RNA test at screening. The HCV RNA test will be performed only for participants who have a positive HCV antibody test.\n12. For women of childbearing potential: agreement to remain abstinent (refrain from heterosexual intercourse) or use contraception\n13. For men: agreement to remain abstinent (refrain from heterosexual intercourse) or use a condom, and agreement to refrain from donating sperm\n\nMain Exclusion Criteria:\n\n1. Symptomatic, untreated, or actively progressing central nervous system (CNS) metastases\n2. Participants with pulmonary artery invasion\n3. History of leptomeningeal disease\n4. Uncontrolled tumor-related pain\n5. Uncontrolled pleural effusion, pericardial effusion, or ascites requiring recurrent drainage procedures\n6. Uncontrolled or symptomatic hypercalcemia\n7. Active or history of autoimmune disease or immune deficiency\n8. History of idiopathic pulmonary fibrosis, organizing pneumonia, drug-induced pneumonitis, or idiopathic pneumonitis, or evidence of active pneumonitis on screening chest computed tomography (CT) scan\n9. Active tuberculosis\n10. Significant cardiovascular disease within 3 months prior to initiation of study treatment, unstable arrhythmia, or unstable angina\n11. History of malignancy other than small cell lung cancer (SCLC) within 5 years prior to screening, with the exception of malignancies with a negligible risk of metastasis or death",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Study of Low-Dose Radiotherapy Concurrent Chemotherapy With Serplulimab for Patients With ES-SCLC",
+      "nctId": "NCT05765825",
+      "officialTitle": "Phase II, Single-Arm Study of Low-Dose Radiotherapy (LDRT) Concurrent Cisplatin/Carboplatin Plus Etoposide With Serplulimab for Patients With Extensive-Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "SPUR"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Sichuan University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "The time from the date of first dosing of serplulimab to the first appearance of objective disease progression (according to RECIST1.1) or death from any cause (if it occurs before disease progression).",
+          "measure": "Progression-free survival (PFS)",
+          "timeFrame": "Baseline up to approximately 24 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "PFS rate at 6 months and 1 year, defined as the proportion of patients who have not experienced disease progression or death from any cause at 6 months and 1 year separately, as determined by the investigator according to RECIST v1.1.",
+          "measure": "PFS Rate at 6 Months and 1 Year",
+          "timeFrame": "Baseline up to 1 year"
+        },
+        {
+          "description": "The time from the date of first dosing of serplulimab to death from any cause.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "Baseline up to approximately 24 months"
+        },
+        {
+          "description": "OS rate at 1 year and 2 years, defined as the proportion of patients who have not experienced death from any cause at 1 year and 2 years.",
+          "measure": "OS Rate at 1 Year and 2 Years",
+          "timeFrame": "Baseline to 2 years or death, whichever occurs first."
+        },
+        {
+          "description": "defined as the time from the first occurrence of a documented objective response to disease progression or death from any cause (whichever occurs first), as determined by the investigator according to RECIST v1.1.",
+          "measure": "Duration of response (DOR)",
+          "timeFrame": "Baseline to disease progression or death from any cause (whichever occurs first)(up to approximately 24 months)"
+        },
+        {
+          "description": "defined as the proportion of participants who have a best overall response of CR or PR or stable disease (SD), as determined by the investigator according to RECIST v1.1.",
+          "measure": "Disease control rate (DCR)",
+          "timeFrame": "Baseline up to approximately 24 months"
+        },
+        {
+          "description": "• The incidence and severity of adverse events, with severity determined according to the U.S. National Cancer Institute (NCI) Common Terminology Criteria for Adverse Events version 5.0 (CTCAEv5.0)",
+          "measure": "Percentage of Participants With Adverse Event",
+          "timeFrame": "Baseline up to approximately 36 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Sichuan University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Sichuan University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2026-12-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-04-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-04-23",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2024-07-31",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2023-03-07",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-04",
+      "studyFirstPostDateStruct": {
+        "date": "2023-03-13",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2023-03-01",
+      "studyFirstSubmitQcDate": "2023-03-01"
+    }
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D020123",
+          "term": "Sirolimus"
+        },
+        {
+          "id": "D018942",
+          "term": "Macrolides"
+        },
+        {
+          "id": "D007783",
+          "term": "Lactones"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000068338",
+          "term": "Everolimus"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "removedCountries": [
+        "United Kingdom"
+      ],
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Drug: Everolimus"
+          ],
+          "label": "Daily dosing RAD001",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: Everolimus"
+          ],
+          "label": "Weekly dosing RAD001",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Daily dosing RAD001",
+            "Weekly dosing RAD001"
+          ],
+          "description": "RAD001 will be supplied by Novartis as tablets in 3 different dosage strengths, 2.5, 5 and 10 mg. The drug will be packaged in blisters containing 10 tablets per blister. Blisters and packaging will be compliant with local regulations and be printed in local language.",
+          "name": "Everolimus",
+          "otherNames": [
+            "RAD001"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Small-Cell Lung Cancer",
+        "SCLC",
+        "Advanced Lung Cancer",
+        "RAD",
+        "RAD001",
+        "Chemotherapy",
+        "Cisplatin",
+        "Etoposide"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Fayetteville",
+          "country": "United States",
+          "facility": "Highlands Oncology Group",
+          "geoPoint": {
+            "lat": 36.06258,
+            "lon": -94.15743
+          },
+          "state": "Arkansas",
+          "zip": "72703"
+        },
+        {
+          "city": "Aurora",
+          "country": "United States",
+          "facility": "University of Colorado Health Sciences Center",
+          "geoPoint": {
+            "lat": 39.72943,
+            "lon": -104.83192
+          },
+          "state": "Colorado",
+          "zip": "80045"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Dana Faber Cancer Institute",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02115"
+        },
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "MD Anderson Cancer Center",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "zip": "77030-4009"
+        },
+        {
+          "city": "San Antonio",
+          "country": "United States",
+          "facility": "Cancer Therapy and Research Center at UTHSCSA",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          },
+          "state": "Texas",
+          "zip": "78229"
+        },
+        {
+          "city": "Paris",
+          "country": "France",
+          "facility": "Novartis Investigative Site",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study aims to establish a tolerable dose level and regimen of RAD001 in combination with cisplatin and etoposide (standard-of-care chemotherapy) in patients with extensive stage small-cell lung cancer (SCLC) who have not previously been treated with systemic chemotherapy."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 20,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion criteria:\n\n* Patients with histologically or cytologically confirmed diagnosis of extensive disease small-cell lung cancer (ED SCLC)\n* Age ≥ 18 years\n* WHO Performance Status Grade ≤ 1 (ie. ability to perform normal daily functions)\n* Adequate bone marrow, liver and renal function\n\nExclusion criteria:\n\n* Chronic steroid treatment\n* Prior treatment with chemotherapy for advanced lung cancer\n* Prior treatment with mTOR inhibitors\n* Active bleeding conditions, skin conditions, gastrointestinal disorders, mouth ulcers, eye conditions, chronic liver or kidney disorders, uncontrolled diabetes, infections or other severe medical conditions\n* Symptomatic or uncontrolled brain metastases\n* Other cancers within the past 5 years\n* Pregnant or breastfeeding women\n\nOther protocol-defined inclusion/exclusion criteria may apply.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Safety of RAD001 in Combination With Cisplatin and Etoposide in Lung Cancer Patients",
+      "nctId": "NCT00466466",
+      "officialTitle": "A Phase Ib Study Investigating the Combination of RAD001 With Cisplatin and Etoposide in Patients With Extensive-stage Small-cell Lung Cancer Not Previously Treated With Chemotherapy",
+      "orgStudyIdInfo": {
+        "id": "CRAD001C2116"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Novartis"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Dose limiting toxicity (DLT) rate will be measured at End-of-Cycle 1",
+          "timeFrame": "Day 21"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Relative dose intensity (RDI) of carboplatin and paclitaxel will be evaluated upon completion of the dose escalation within each regimen",
+          "timeFrame": "within 6 cycles (Day 126)"
+        },
+        {
+          "measure": "PK parameters derived from the PK profile of treatment drugs when administered alone or in combination will be evaluated during the first 6 cycles",
+          "timeFrame": "During the first 6 cycles"
+        },
+        {
+          "measure": "Overall tumor response",
+          "timeFrame": "Every 6-8 weeks"
+        }
+      ]
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Results for CRAD001C2116 can be found on the Novartis Clinical Trial Results Website",
+          "url": "https://www.novctrd.com/ctrdweb/trialresult/trialresults/pdf?trialResultId=4726"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "[name removed]"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2020-12-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-12-17",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2010-11",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2007-04"
+      },
+      "statusVerifiedDate": "2011-11",
+      "studyFirstPostDateStruct": {
+        "date": "2007-04-27",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2007-04-26",
+      "studyFirstSubmitQcDate": "2007-04-26"
+    }
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Drug selection based on organoid drug sensitivity testing",
+          "interventionNames": [
+            "Drug: Organoid Drug Sensitivity Testing-Guided Therapy"
+          ],
+          "label": "Organoid-Guided Personalized Therapy",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Intravenous topotecan",
+          "interventionNames": [
+            "Drug: Topotecan"
+          ],
+          "label": "Standard Topotecan Chemotherapy",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Organoid-Guided Personalized Therapy"
+          ],
+          "description": "Personalized drug selection (chemotherapy/targeted therapy/immunotherapy) based on ex vivo organoid drug response testing",
+          "name": "Organoid Drug Sensitivity Testing-Guided Therapy",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Standard Topotecan Chemotherapy"
+          ],
+          "description": "Intravenous topotecan 1.25 mg/m² daily on days 1-5 of each 21-day cycle",
+          "name": "Topotecan",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small Cell Lung Cancer (ES-SCLC)",
+        "Extensive-stage Small Cell Lung Cancer (SCLC)",
+        "Small Cell Lung Cancer ( SCLC )"
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study aims to provide personalized treatment options for patients with extensive-stage small cell lung cancer (SCLC) whose disease has worsened after initial chemotherapy.\n\nResearchers will use a novel approach called \"tumor organoid drug sensitivity testing\":\n\nA small sample of the patient's tumor (from biopsy or fluid) is grown into miniature 3D tumor models (\"organoids\") in the lab.\n\nThese organoids are exposed to various FDA-approved second-line drugs (including chemotherapy and newer targeted/immunotherapy drugs if available).\n\nThe most effective drug for each patient's organoids will be recommended for their treatment.\n\n128 participants will be randomly assigned to one of two groups:Experimental Group: Receive organoid-guided personalized therapy; Control Group: Receive standard second-line chemotherapy (Topotecan).\n\nThe study will compare: How long the cancer remains controlled (Progression-Free Survival); Overall survival time; Treatment response rates and side effects.\n\nPotential benefits: May identify more effective treatments for individual patients; Could extend time without cancer progression.\n\nRisks: Organoid testing requires an additional tumor biopsy/fluid collection; Possible side effects from second-line drugs."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 128,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Aged 18 years or older.\n2. Pathologically confirmed extensive-stage small cell lung cancer (ES-SCLC) (AJCC 9th edition, Stage IV).\n3. Previously received first-line platinum-based systemic chemotherapy and experienced recurrence or progression during first-line treatment or within ≤ 6 months after completion of first-line treatment.\n4. Availability of sufficient tumor tissue or malignant serous effusion for organoid culture.\n5. Presence of measurable lesions based on RECIST 1.1.\n6. Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.\n7. Adequate bone marrow and organ function, confirmed by baseline blood count, blood biochemistry, and urine biochemistry tests.\n8. Asymptomatic and stable central nervous system (CNS) metastases are allowed.\n9. Expected survival of at least 3 months.\n10. For male participants: Agreement to use effective contraception during treatment and for at least 180 days after the last dose of study treatment; prohibition of sperm donation during this period.\n11. For female participants: Not pregnant or breastfeeding, and meeting at least one of the following:\n\n    Women of non-childbearing potential; or Agreement to use effective contraception during treatment and for at least 180 days after the last dose of study treatment; or Women of childbearing potential must have a negative serum or urine pregnancy test (with a minimum sensitivity of 25 IU/L or HCG equivalent units) within 72 hours before initiating treatment.\n12. Voluntary participation with signed informed consent and willingness to comply with study follow-up procedures.\n\nExclusion Criteria:\n\n1. Mixed tumor pathology or lack of histological confirmation.\n2. Previous receipt of second-line or higher systemic anti-tumor therapy for ES-SCLC.\n3. Symptomatic or progressive brain metastases, or meningeal metastases.\n4. History of other malignant tumors that are progressive or require active treatment within the past 5 years.\n5. Presence of active infections, severe organ dysfunction, or other contraindications to anti-tumor treatment.\n6. Inability to obtain tumor tissue or insufficient malignant serous effusion for collection.\n7. Expected survival of less than 3 months.\n8. Inability to complete standardized clinical diagnosis/treatment or regular follow-up.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Organoid-guided vs Topotecan Therapy in Relapsed Extensive-Stage Small Cell Lung Cancer",
+      "nctId": "NCT07106528",
+      "officialTitle": "Organoid-Based Drug Sensitivity Model Guided Personalized Precision Treatment for Extensive-Stage Small Cell Lung Cancer: A Prospective, Multicenter, Randomized Controlled Trial",
+      "orgStudyIdInfo": {
+        "id": "K8538"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Peking Union Medical College Hospital"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "From the date of randomization to the date of first recording of disease progression ( RECIST v1.1 ) or all-cause death, whichever occurred first.",
+          "measure": "Progression-Free Survival (PFS)",
+          "timeFrame": "From date of randomization until the date of first documented progression (RECIST v1.1) or death from any cause, whichever occurs first, assessed up to 100 months."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "From date of randomization until the date of death from any cause",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "From date of randomization until the date of death from any cause, assessed up to 100 months."
+        },
+        {
+          "description": "From date of randomization until the date of first documented progression, assessed by RECIST v1.1 criteria at 6- to 8-week",
+          "measure": "Objective Response Rate (ORR)",
+          "timeFrame": "From date of randomization until the date of first documented progression, assessed by RECIST v1.1 criteria at 6- to 8-week intervals up to 100 months."
+        },
+        {
+          "description": "From date of first documented objective response (CR or PR per RECIST v1.1) until the date of first documented progression or death from any cause, whichever occurs first",
+          "measure": "Duration of Response (DOR)",
+          "timeFrame": "From date of first documented objective response (CR or PR per RECIST v1.1) until the date of first documented progression or death from any cause, whichever occurs first, assessed up to 100 months."
+        },
+        {
+          "description": "The incidence of treatment-related adverse events ≥ grade 3 ( CTCAE v5.0 ).",
+          "measure": "Grade ≥3 Adverse Events",
+          "timeFrame": "From date of first treatment administration until 3 months after last dose, assessed by CTCAE v5.0 criteria."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "isUsExport": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Peking Union Medical College Hospital"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2028-12",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-08-06",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-08-05",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-12",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2025-08",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2025-07",
+      "studyFirstPostDateStruct": {
+        "date": "2025-08-06",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-07-22",
+      "studyFirstSubmitQcDate": "2025-08-05"
+    }
+  }
+}

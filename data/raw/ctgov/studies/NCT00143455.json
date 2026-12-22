@@ -1,0 +1,939 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C075609",
+          "term": "PE regimen"
+        },
+        {
+          "id": "D000077146",
+          "term": "Irinotecan"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "removedCountries": [
+        "Ireland"
+      ],
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Drug: Etoposide + cisplatin"
+          ],
+          "label": "B",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: Irinotecan + cisplatin"
+          ],
+          "label": "A",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "B"
+          ],
+          "description": "etoposide 100 mg/m2 days 1, 2 and 3 cisplatin 80 mg/m2 day 1 3 week cycle",
+          "name": "Etoposide + cisplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "A"
+          ],
+          "description": "irinotecan 65 mg/m2 day 1 and 8 cisplatin 80mg/m2 day 1 3 week cycle",
+          "name": "Irinotecan + cisplatin",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Carcinoma"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Wels",
+          "country": "Austria",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 48.16667,
+            "lon": 14.03333
+          },
+          "zip": "A-4600"
+        },
+        {
+          "city": "Ghent",
+          "country": "Belgium",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 51.05,
+            "lon": 3.71667
+          },
+          "zip": "9000"
+        },
+        {
+          "city": "Leuven",
+          "country": "Belgium",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 50.87959,
+            "lon": 4.70093
+          },
+          "zip": "3000"
+        },
+        {
+          "city": "Liège",
+          "country": "Belgium",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 50.63373,
+            "lon": 5.56749
+          },
+          "zip": "4000"
+        },
+        {
+          "city": "Brno-Bohunice",
+          "country": "Czechia",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 49.16734,
+            "lon": 16.57751
+          },
+          "zip": "625 00"
+        },
+        {
+          "city": "Olomouc",
+          "country": "Czechia",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 49.59552,
+            "lon": 17.25175
+          },
+          "zip": "775 20"
+        },
+        {
+          "city": "Ostrava - Poruba",
+          "country": "Czechia",
+          "facility": "Pfizer Investigational Site",
+          "zip": "708 52"
+        },
+        {
+          "city": "Prague",
+          "country": "Czechia",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 50.08804,
+            "lon": 14.42076
+          },
+          "zip": "150 06"
+        },
+        {
+          "city": "Prague",
+          "country": "Czechia",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 50.08804,
+            "lon": 14.42076
+          },
+          "zip": "180 81"
+        },
+        {
+          "city": "Ústí nad Labem",
+          "country": "Czechia",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 50.6607,
+            "lon": 14.03227
+          },
+          "zip": "401 13"
+        },
+        {
+          "city": "Alexandria",
+          "country": "Egypt",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 31.20176,
+            "lon": 29.91582
+          }
+        },
+        {
+          "city": "Cairo",
+          "country": "Egypt",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 30.06263,
+            "lon": 31.24967
+          }
+        },
+        {
+          "city": "Amiens",
+          "country": "France",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 49.9,
+            "lon": 2.3
+          },
+          "zip": "80054"
+        },
+        {
+          "city": "Bobigny",
+          "country": "France",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 48.90982,
+            "lon": 2.45012
+          },
+          "zip": "93009"
+        },
+        {
+          "city": "Bordeaux",
+          "country": "France",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          },
+          "zip": "33076"
+        },
+        {
+          "city": "Brest",
+          "country": "France",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 48.39029,
+            "lon": -4.48628
+          },
+          "zip": "29200"
+        },
+        {
+          "city": "Caen",
+          "country": "France",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 49.18585,
+            "lon": -0.35912
+          },
+          "zip": "14076"
+        },
+        {
+          "city": "Limoges",
+          "country": "France",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 45.83362,
+            "lon": 1.24759
+          },
+          "zip": "87042"
+        },
+        {
+          "city": "Marseille",
+          "country": "France",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          },
+          "zip": "13273"
+        },
+        {
+          "city": "Meaux",
+          "country": "France",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 48.96014,
+            "lon": 2.87885
+          }
+        },
+        {
+          "city": "Mulhouse",
+          "country": "France",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 47.75205,
+            "lon": 7.32866
+          },
+          "zip": "68070"
+        },
+        {
+          "city": "Pierre-Bénite",
+          "country": "France",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 45.70359,
+            "lon": 4.82424
+          },
+          "zip": "69310"
+        },
+        {
+          "city": "Rennes",
+          "country": "France",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 48.11109,
+            "lon": -1.67431
+          },
+          "zip": "35033"
+        },
+        {
+          "city": "Rouen",
+          "country": "France",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 49.44313,
+            "lon": 1.09932
+          },
+          "zip": "76031"
+        },
+        {
+          "city": "Saint-Brieuc",
+          "country": "France",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 48.51513,
+            "lon": -2.76838
+          },
+          "zip": "22015"
+        },
+        {
+          "city": "Saint-Etienne",
+          "country": "France",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 45.43389,
+            "lon": 4.39
+          },
+          "zip": "42055"
+        },
+        {
+          "city": "Saint-Pierre",
+          "country": "France",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 43.29282,
+            "lon": 5.40682
+          },
+          "zip": "97448"
+        },
+        {
+          "city": "Villefranche-sur-Saône",
+          "country": "France",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 45.98967,
+            "lon": 4.71961
+          },
+          "zip": "69655"
+        },
+        {
+          "city": "Villejuif",
+          "country": "France",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 48.7939,
+            "lon": 2.35992
+          },
+          "zip": "94805"
+        },
+        {
+          "city": "Bad Berka",
+          "country": "Germany",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 50.89982,
+            "lon": 11.28245
+          },
+          "zip": "99437"
+        },
+        {
+          "city": "Berlin",
+          "country": "Germany",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 52.52437,
+            "lon": 13.41053
+          },
+          "zip": "14165"
+        },
+        {
+          "city": "Bovenden-Lenglern",
+          "country": "Germany",
+          "facility": "Pfizer Investigational Site",
+          "zip": "37120"
+        },
+        {
+          "city": "Ebensfeld",
+          "country": "Germany",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 50.0664,
+            "lon": 10.95835
+          },
+          "zip": "96250"
+        },
+        {
+          "city": "Gauting",
+          "country": "Germany",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 48.06919,
+            "lon": 11.37703
+          },
+          "zip": "82131"
+        },
+        {
+          "city": "Göttingen",
+          "country": "Germany",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 51.53443,
+            "lon": 9.93228
+          },
+          "zip": "37075"
+        },
+        {
+          "city": "Großhansdorf",
+          "country": "Germany",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 53.66528,
+            "lon": 10.28552
+          },
+          "zip": "22927"
+        },
+        {
+          "city": "Hamburg",
+          "country": "Germany",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 53.55073,
+            "lon": 9.99302
+          },
+          "zip": "21057"
+        },
+        {
+          "city": "Heidelberg",
+          "country": "Germany",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 49.40768,
+            "lon": 8.69079
+          },
+          "zip": "69126"
+        },
+        {
+          "city": "Hemer",
+          "country": "Germany",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 51.38707,
+            "lon": 7.77019
+          },
+          "zip": "58656"
+        },
+        {
+          "city": "Löwenstein",
+          "country": "Germany",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 49.09558,
+            "lon": 9.38
+          },
+          "zip": "74245"
+        },
+        {
+          "city": "München",
+          "country": "Germany",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 51.60698,
+            "lon": 13.31243
+          },
+          "zip": "81675"
+        },
+        {
+          "city": "Bologna",
+          "country": "Italy",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 44.49381,
+            "lon": 11.33875
+          },
+          "zip": "40139"
+        },
+        {
+          "city": "Perugia",
+          "country": "Italy",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 43.1122,
+            "lon": 12.38878
+          },
+          "zip": "06122"
+        },
+        {
+          "city": "Amsterdam",
+          "country": "Netherlands",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 52.37403,
+            "lon": 4.88969
+          },
+          "zip": "1091 HA"
+        },
+        {
+          "city": "Breda",
+          "country": "Netherlands",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 51.58656,
+            "lon": 4.77596
+          },
+          "zip": "4819 EV"
+        },
+        {
+          "city": "Groningen",
+          "country": "Netherlands",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 53.21917,
+            "lon": 6.56667
+          },
+          "zip": "9700 RM"
+        },
+        {
+          "city": "Maastricht",
+          "country": "Netherlands",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 50.84833,
+            "lon": 5.68889
+          },
+          "zip": "6229 HX"
+        },
+        {
+          "city": "Nieuwegein",
+          "country": "Netherlands",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 52.02917,
+            "lon": 5.08056
+          },
+          "zip": "3435 CM"
+        },
+        {
+          "city": "Lodz",
+          "country": "Poland",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 51.77058,
+            "lon": 19.47395
+          },
+          "zip": "93-509"
+        },
+        {
+          "city": "Otwock",
+          "country": "Poland",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 52.10577,
+            "lon": 21.26129
+          },
+          "zip": "05-400"
+        },
+        {
+          "city": "Poznan",
+          "country": "Poland",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 52.40692,
+            "lon": 16.92993
+          },
+          "zip": "60-569"
+        },
+        {
+          "city": "Warsaw",
+          "country": "Poland",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 52.22977,
+            "lon": 21.01178
+          },
+          "zip": "02-781"
+        },
+        {
+          "city": "Moscow",
+          "country": "Russia",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 55.75204,
+            "lon": 37.61781
+          },
+          "zip": "121356"
+        },
+        {
+          "city": "Moscow 115 478",
+          "country": "Russia",
+          "facility": "Pfizer Investigational Site"
+        },
+        {
+          "city": "Saint Petersburg",
+          "country": "Russia",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          },
+          "zip": "189646"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "state": "BARCELONA",
+          "zip": "08907"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "state": "Madrid",
+          "zip": "28040"
+        },
+        {
+          "city": "Aarau",
+          "country": "Switzerland",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 47.39254,
+            "lon": 8.04422
+          },
+          "zip": "CH-5001"
+        },
+        {
+          "city": "Basel",
+          "country": "Switzerland",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 47.55839,
+            "lon": 7.57327
+          },
+          "zip": "CH-4031"
+        },
+        {
+          "city": "Bellinzona",
+          "country": "Switzerland",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 46.19278,
+            "lon": 9.01703
+          },
+          "zip": "CH-6500"
+        },
+        {
+          "city": "Bern",
+          "country": "Switzerland",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 46.94809,
+            "lon": 7.44744
+          },
+          "zip": "CH-3010"
+        },
+        {
+          "city": "Ch-4101 Bruderholz",
+          "country": "Switzerland",
+          "facility": "Pfizer Investigational Site"
+        },
+        {
+          "city": "Thun",
+          "country": "Switzerland",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 46.75118,
+            "lon": 7.62166
+          },
+          "zip": "CH-3600"
+        },
+        {
+          "city": "Taichung",
+          "country": "Taiwan",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 24.1469,
+            "lon": 120.6839
+          },
+          "zip": "407"
+        },
+        {
+          "city": "Taipei",
+          "country": "Taiwan",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 25.05306,
+            "lon": 121.52639
+          },
+          "zip": "100"
+        },
+        {
+          "city": "Taipei",
+          "country": "Taiwan",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 25.05306,
+            "lon": 121.52639
+          }
+        },
+        {
+          "city": "Taoyuan",
+          "country": "Taiwan",
+          "facility": "Pfizer Investigational Site",
+          "geoPoint": {
+            "lat": 24.99368,
+            "lon": 121.29696
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "To compare the effects of irinotecan hydrochloride with cisplatin to the \"standard\" regimen etoposide plus cisplatin on overall survival, in chemotherapy-naive patients with newly diagnosed Extensive Disease-Small Cell Lung Cancer (ED-SCLC)."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 485,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically proven Small Cell Lung Cancer (SCLC)\n* WHO performance status : 0, 1\n\nExclusion Criteria:\n\n* No previous radiotherapy is allowed except on bone metastases when newly diagnosed. Radiotherapy is not allowed for vena cava syndrome, a stent is recommended ;\n* No prior surgery on the primary tumor except for palliative purpose (stent for vena cava syndrome).",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Study Of Irinotecan Hydrochloride (Campto(R)) And Cisplatin Versus Etoposide And Cisplatin In Small Cell Lung Cancer",
+      "nctId": "NCT00143455",
+      "officialTitle": "Open Label, Randomised Multicentre Phase III Study Of Irinotecan Hydrochloride (Campto (Registered)) And Cisplatin Versus Etoposide And Cisplatin In Chemotherapy Naive Patients With Extensive Disease - Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "XRP4174D-3001"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Pfizer"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "OS was defined as the time from date of randomization to date of death due to any cause. For a subject not expiring, the OS time was censored on the last date of contact that they were known to be alive. The Kaplan-Meier method was used to analyze variables of duration and event associated with possible censoring and estimate the medians survival by treatment groups. The confidence intervals for the medians were calculated using the Brookmeyer and Crowley's method.",
+          "measure": "Overall Survival (OS) for the Full Analysis Population (FAP)",
+          "timeFrame": "Baseline to date of death (every 3 weeks for up to 6 months on study treatment and every 2 months for a minimum of 13 months post study treatment)"
+        },
+        {
+          "description": "OS was defined as the time from date of randomization to date of death due to any cause. For a subject not expiring, the OS time was censored on the last date of contact that they were known to be alive. The Kaplan-Meier method was used to analyze variables of duration and event associated with possible censoring and estimate the medians survival by treatment groups. The confidence intervals for the medians were calculated using the Brookmeyer and Crowley's method.",
+          "measure": "Overall Survival for the Per Protocol (PP) Population",
+          "timeFrame": "Baseline to date of death (every 3 weeks for up to 6 months on study treatment and every 2 months for a minimum of 13 months post study treatment)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Objective disease response = subjects with confirmed complete response (CR) or partial response (PR) according to the Response Evaluation Criteria in Solid Tumors (RECIST). A CR was defined as the disappearance of all target lesions. A PR was defined as a ≥ 30% decrease in the sum of the longest dimensions of the target lesions taking as a reference the baseline sum longest dimensions.",
+          "measure": "Number of Subjects With Overall Confirmed Response",
+          "timeFrame": "Baseline to first documentation of confirmed response (every 9 weeks for up to 6 months on study treatment and every 2 months in follow up until progression)"
+        },
+        {
+          "description": "DR was defined as the time from start of the first documentation of objective tumor response (CR or PR) to the first documentation of objective tumor progression. The Kaplan-Meier method was used to analyze variables of duration and event associated with possible censoring and estimate the medians survival by treatment groups. The confidence intervals for the medians were calculated using the Brookmeyer and Crowley's method.",
+          "measure": "Duration of Response (DR)",
+          "timeFrame": "Baseline to first documentation of confirmed response (every 9 weeks for up to 6 months on study treatment and every 2 months in follow up until progression)"
+        },
+        {
+          "description": "TTP was defined as the time from date of randomization to the date of the first documentation of tumor progression. The Kaplan-Meier method was used to analyze variables of duration and event associated with possible censoring and estimate the medians survival by treatment groups. The confidence intervals for the medians were calculated using the Brookmeyer and Crowley's method.",
+          "measure": "Time to Tumor Progression (TTP)",
+          "timeFrame": "Baseline to date of progression (every 9 weeks for up to 6 months on study treatment and every 2 months for a minimum of 13 months post study treatment until progression)"
+        },
+        {
+          "description": "The EORTC QLQ-C30 scales include 5 functional scales (physical, role, cognitive, emotional, and social), a global health status/QL scale and 9 symptom scales: nausea and vomiting, pain, fatigue, dyspnea, insomnia, appetite loss, constipation, diarrhea and financial difficulties. All scales and single-item measures range from 0 to 100. A high score for a functional scale represents a high/healthy level of functioning, for the global health status/QL represents a high QL (better patient state), and for a symptom scale/item represents a high level of symptomatology/problems (worse patient state).",
+          "measure": "European Organization for Research and Treatment of Cancer Quality of Life (EORTC QLQ-C30)",
+          "timeFrame": "Baseline, at every cycle (Day -1, Day 1 of cycle before treatment), at the end of the treatment, and every 2 months during follow-up"
+        },
+        {
+          "description": "Improvement of ≥ 1 tumor related symptom = clinical benefit responder. Pain improvement = decrease of ≥ 1 National Cancer Institute (NCI) grade from baseline of ≥ 1 symptom of NCI pain category, without pain symptom worsening. Cough, dyspnea and hemoptysis improvement = decrease of ≥ 1 NCI grade from baseline. Positive weight change ≥ 5 percent gain from baseline. Positive analgesic consumption = change from baseline from opioid to non-opioid category.",
+          "measure": "Tumor Related Symptoms (Pain, Dyspnea, Cough, Hemoptysis, Weight, and the Use of Opioids and Non-Opioids Analgesics)",
+          "timeFrame": "Every 3 weeks for up to 6 months on study treatment"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "To obtain contact information for a study center near you, click here.",
+          "url": "https://trialinfoemail.pfizer.com/pages/landing.aspx?StudyID=XRP4174D-3001&StudyName=Study%20Of%20Irinotecan%20Hydrochloride%20%28Campto%28R%29%29%20And%20Cisplatin%20Versus%20Etoposide%20And%20Cisplatin%20In%20Small%20Cell%20Lung%20Cancer"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Pfizer"
+      },
+      "responsibleParty": {
+        "oldOrganization": "Pfizer Inc"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2008-12",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2010-02-18",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2010-02-10",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2008-12",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2010-01-21",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2009-12-11",
+      "resultsFirstSubmitQcDate": "2009-12-11",
+      "startDateStruct": {
+        "date": "2002-06"
+      },
+      "statusVerifiedDate": "2010-02",
+      "studyFirstPostDateStruct": {
+        "date": "2005-09-02",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2005-09-01",
+      "studyFirstSubmitQcDate": "2005-09-01"
+    }
+  }
+}

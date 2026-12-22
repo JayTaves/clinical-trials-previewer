@@ -1,0 +1,258 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C028223",
+          "term": "1,2-O-isopropylidene-D-glucofuranose"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "250 subjects with suspected or confirmed lung cancer undergoing surgical resection, will receive 13-C-glucose prior to surgery",
+          "interventionNames": [
+            "Other: 13-C-glucose"
+          ],
+          "label": "Group 1 (Experimental Group)"
+        },
+        {
+          "description": "250 subjects with suspected or confirmed lung cancer undergoing surgical resection, will not receive 13-C-glucose prior to surgery",
+          "label": "Group 2 (Control Group)"
+        },
+        {
+          "description": "250 healthy subjects (must be at least 30 years of age and have no prior history of diagnosed lung cancer) will provide 1 blood sample and 1 urine sample.",
+          "label": "Group 3 (Healthy Subjects)"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Group 1 (Experimental Group)"
+          ],
+          "description": "10 grams of 13-C-glucose intravenously, as a 30-minute \"piggyback\" infusion, 2 to 6 hours prior to scheduled surgical resection of primary lung cancer.",
+          "name": "13-C-glucose",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Carcinoma, Non-Small Cell Lung",
+        "Carcinoma, Small Cell Lung"
+      ],
+      "keywords": [
+        "lung cancer",
+        "non-small cell lung cancer",
+        "small cell lung cancer",
+        "cancer metabolism"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Louisville",
+          "country": "United States",
+          "facility": "James Graham Brown Cancer Center, University of Louisville",
+          "geoPoint": {
+            "lat": 38.25424,
+            "lon": -85.75941
+          },
+          "state": "Kentucky",
+          "zip": "40202"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to learn more about the metabolic properties of lung cancer cells.",
+      "detailedDescription": "It has long been known that cancer cells absorb and break down substances in the body differently than healthy, non-cancer cells. This process of absorbing and breaking down substances is known as metabolism and is increased in cancer cells. Recent research suggests that this increased metabolic activity makes it easier for cancer cells to multiply. The objective of the study is to characterize the metabolism of glucose by lung tumors by serum metabolite analysis, using a variant of glucose (sugar) which makes up 1% of glucose in nature."
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "CASE_CONTROL",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 249,
+        "type": "ACTUAL"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Lung Cancer Patients (Groups 1 \\& 2)\n\nInclusion Criteria:\n\n* patients with suspected, clinically diagnosed, or histologically diagnosed lung cancer. Occasionally, other cancers (including metastatic cancers to the lung) may be resected for the study as negative controls for NSCLC, as warranted by the particulars of the case.\n* patients must have general medical conditions to allow them to undergo surgical resection of their primary tumor\n\nExclusion Criteria:\n\n* history of diabetes for the experimental group (surgery + glucose); patients with a history of diabetes are allowed in the control group (surgery/no glucose)\n* known hepatitis C or HIV (AIDS)\n\nHealthy Subjects (Group 3)\n\nInclusion Criteria:\n\n* at least 30 years of age\n* preferably be fasting for 12 hours (minimum 8 hours) prior to enrollment\n\nExclusion Criteria:\n\n* prior history of diagnosed lung cancer\n* known hepatitis C or HIV (AIDS)",
+      "healthyVolunteers": true,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "* Group 1 (experimental group): 250 lung cancer patients undergoing surgery, with 13-C-glucose infusion);\n* Group 2 (control group): 250 lung cancer patients undergoing surgery, without 13-C-glucose infusion); and\n* Group 3 (healthy subjects): 250 subjects to provide 1 blood sample and 1 urine sample."
+    },
+    "identificationModule": {
+      "briefTitle": "Metabolomic Analysis of Lung Cancer",
+      "nctId": "NCT00263731",
+      "officialTitle": "Preoperative Metabolomic Analysis of Primary Lung Cancer: A Translational Clinical Trial of the Brown Cancer Center",
+      "orgStudyIdInfo": {
+        "id": "523.05"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "University of Louisville"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "James Graham Brown Cancer Center Clinical Trials Office",
+          "id": "BCC-LUN-05-002",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "metabolic profiles of cancerous vs. healthy lung tissue",
+          "timeFrame": "after 13-C-glucose infusion"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "glycolytic metabolism in plasma",
+          "timeFrame": "before and after 13-C-glucose infusion"
+        },
+        {
+          "measure": "metabolic markers in urine",
+          "timeFrame": "collected during surgery"
+        },
+        {
+          "measure": "metabolic markers in serum",
+          "timeFrame": "before and after 13-C-glucose infusion"
+        },
+        {
+          "measure": "metabolic markers in bronchoalveolar fluid",
+          "timeFrame": "during diagnostic bronchoscopy or during surgery"
+        },
+        {
+          "measure": "metabolic markers in expired breath",
+          "timeFrame": "during surgery"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "James Graham Brown Cancer Center",
+          "url": "http://www.browncancercenter.org"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "James Graham Brown Cancer Center"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "University of Louisville"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "University of Louisville",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2020-09-24",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2022-05-09",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-05-06",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2020-09-24",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2005-12"
+      },
+      "statusVerifiedDate": "2022-05",
+      "studyFirstPostDateStruct": {
+        "date": "2005-12-09",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2005-12-07",
+      "studyFirstSubmitQcDate": "2005-12-08"
+    }
+  }
+}

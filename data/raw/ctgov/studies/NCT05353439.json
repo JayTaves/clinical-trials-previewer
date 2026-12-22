@@ -1,0 +1,617 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D003581",
+          "term": "Cytodiagnosis"
+        },
+        {
+          "id": "D003584",
+          "term": "Cytological Techniques"
+        },
+        {
+          "id": "D019411",
+          "term": "Clinical Laboratory Techniques"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D003949",
+          "term": "Diagnostic Techniques, Surgical"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        },
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D001706",
+          "term": "Biopsy"
+        },
+        {
+          "id": "D013048",
+          "term": "Specimen Handling"
+        },
+        {
+          "id": "C582435",
+          "term": "pembrolizumab"
+        },
+        {
+          "id": "C000593333",
+          "term": "tazemetostat"
+        },
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients receive tazemetostat PO BID for 7 days prior to cycle 1 and then on days 1-21 of each cycle, pembrolizumab IV over 30 minutes on day 1 of each cycle, and topotecan IV over 30 minutes on days 1-3 or days 1-5 of each cycle. Cycles repeat every 21 days for 2 years in the absence of disease progression or unacceptable toxicity. Patients undergo CT scan throughout the study and undergo biopsy and collection of blood on study.",
+          "interventionNames": [
+            "Procedure: Biopsy Procedure",
+            "Procedure: Biospecimen Collection",
+            "Procedure: Computed Tomography",
+            "Biological: Pembrolizumab",
+            "Drug: Tazemetostat Hydrobromide",
+            "Drug: Topotecan Hydrochloride"
+          ],
+          "label": "Treatment (tazemetostat, pembrolizumab, topotecan)",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Treatment (tazemetostat, pembrolizumab, topotecan)"
+          ],
+          "description": "Undergo biopsy",
+          "name": "Biopsy Procedure",
+          "otherNames": [
+            "Biopsy",
+            "BIOPSY_TYPE",
+            "Bx"
+          ],
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (tazemetostat, pembrolizumab, topotecan)"
+          ],
+          "description": "Undergo collection of blood",
+          "name": "Biospecimen Collection",
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Sample Collection",
+            "Specimen Collection"
+          ],
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (tazemetostat, pembrolizumab, topotecan)"
+          ],
+          "description": "Undergo CT scan",
+          "name": "Computed Tomography",
+          "otherNames": [
+            "CAT",
+            "CAT Scan",
+            "Computed Axial Tomography",
+            "Computerized Axial Tomography",
+            "Computerized axial tomography (procedure)",
+            "Computerized Tomography",
+            "Computerized Tomography (CT) scan",
+            "CT",
+            "CT Scan",
+            "Diagnostic CAT Scan",
+            "Diagnostic CAT Scan Service Type",
+            "tomography"
+          ],
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (tazemetostat, pembrolizumab, topotecan)"
+          ],
+          "description": "Given IV",
+          "name": "Pembrolizumab",
+          "otherNames": [
+            "BCD-201",
+            "GME 751",
+            "GME751",
+            "Keytruda",
+            "Lambrolizumab",
+            "MK 3475",
+            "MK-3475",
+            "MK3475",
+            "Pembrolizumab Biosimilar BCD-201",
+            "Pembrolizumab Biosimilar GME751",
+            "Pembrolizumab Biosimilar QL2107",
+            "Pembrolizumab Biosimilar RPH-075",
+            "Pembrolizumab Biosimilar SB27",
+            "QL2107",
+            "RPH 075",
+            "RPH-075",
+            "RPH075",
+            "SB 27",
+            "SB-27",
+            "SB27",
+            "SCH 900475",
+            "SCH-900475",
+            "SCH900475"
+          ],
+          "type": "BIOLOGICAL"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (tazemetostat, pembrolizumab, topotecan)"
+          ],
+          "description": "Given PO",
+          "name": "Tazemetostat Hydrobromide",
+          "otherNames": [
+            "EPZ-6438 Monohydrobromide",
+            "Tazemetostat Monohydrobromide",
+            "TAZVERIK"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (tazemetostat, pembrolizumab, topotecan)"
+          ],
+          "description": "Given IV",
+          "name": "Topotecan Hydrochloride",
+          "otherNames": [
+            "Evotopin",
+            "Hycamptamine",
+            "Hycamtin",
+            "Nogitecan Hydrochloride",
+            "Potactasol",
+            "SKF S 104864 A",
+            "SKF S-104864-A",
+            "SKF S104864A",
+            "Topotec",
+            "Topotecan HCl",
+            "topotecan hydrochloride (oral)"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive Stage Lung Small Cell Carcinoma",
+        "Limited Stage Lung Small Cell Carcinoma",
+        "Platinum-Resistant Lung Small Cell Carcinoma",
+        "Platinum-Sensitive Lung Small Cell Carcinoma",
+        "Recurrent Extensive Stage Lung Small Cell Carcinoma",
+        "Recurrent Lung Small Cell Carcinoma"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "Keck Medicine of USC Koreatown",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90020"
+        },
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "Los Angeles General Medical Center",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90033"
+        },
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "USC / Norris Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90033"
+        },
+        {
+          "city": "Newport Beach",
+          "country": "United States",
+          "facility": "USC Norris Oncology/Hematology-Newport Beach",
+          "geoPoint": {
+            "lat": 33.61891,
+            "lon": -117.92895
+          },
+          "state": "California",
+          "zip": "92663"
+        },
+        {
+          "city": "Sacramento",
+          "country": "United States",
+          "facility": "University of California Davis Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 38.58157,
+            "lon": -121.4944
+          },
+          "state": "California",
+          "zip": "95817"
+        },
+        {
+          "city": "Washington D.C.",
+          "country": "United States",
+          "facility": "MedStar Georgetown University Hospital",
+          "geoPoint": {
+            "lat": 38.89511,
+            "lon": -77.03637
+          },
+          "state": "District of Columbia",
+          "zip": "20007"
+        },
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "Northwestern University",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "zip": "60611"
+        },
+        {
+          "city": "Lexington",
+          "country": "United States",
+          "facility": "University of Kentucky/Markey Cancer Center",
+          "geoPoint": {
+            "lat": 37.98869,
+            "lon": -84.47772
+          },
+          "state": "Kentucky",
+          "zip": "40536"
+        },
+        {
+          "city": "Baltimore",
+          "country": "United States",
+          "facility": "Johns Hopkins University/Sidney Kimmel Cancer Center",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          },
+          "state": "Maryland",
+          "zip": "21287"
+        },
+        {
+          "city": "Bethesda",
+          "country": "United States",
+          "facility": "NCI - Center for Cancer Research",
+          "geoPoint": {
+            "lat": 38.98067,
+            "lon": -77.10026
+          },
+          "state": "Maryland",
+          "zip": "20892"
+        },
+        {
+          "city": "The Bronx",
+          "country": "United States",
+          "facility": "Montefiore Medical Center-Einstein Campus",
+          "geoPoint": {
+            "lat": 40.84985,
+            "lon": -73.86641
+          },
+          "state": "New York",
+          "zip": "10461"
+        },
+        {
+          "city": "The Bronx",
+          "country": "United States",
+          "facility": "Montefiore Medical Center - Moses Campus",
+          "geoPoint": {
+            "lat": 40.84985,
+            "lon": -73.86641
+          },
+          "state": "New York",
+          "zip": "10467"
+        },
+        {
+          "city": "Clemmons",
+          "country": "United States",
+          "facility": "Wake Forest University at Clemmons",
+          "geoPoint": {
+            "lat": 36.02153,
+            "lon": -80.382
+          },
+          "state": "North Carolina",
+          "zip": "27012"
+        },
+        {
+          "city": "Winston-Salem",
+          "country": "United States",
+          "facility": "Wake Forest University Health Sciences",
+          "geoPoint": {
+            "lat": 36.09986,
+            "lon": -80.24422
+          },
+          "state": "North Carolina",
+          "zip": "27157"
+        },
+        {
+          "city": "Dallas",
+          "country": "United States",
+          "facility": "UT Southwestern/Simmons Cancer Center-Dallas",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          },
+          "state": "Texas",
+          "zip": "75390"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase I trial tests the safety, side effects, and best dose of tazemetostat in combination with topotecan and pembrolizumab in treating patients with small cell lung cancer that has come back after a period of improvement (recurrent). Tazemetostat may stop the growth of tumor cells by blocking some of the enzymes needed for cell growth. Chemotherapy drugs, such as topotecan, work in different ways to stop the growth of tumor cells, either by killing the cells, by stopping them from dividing, or by stopping them from spreading. Immunotherapy with monoclonal antibodies, such as pembrolizumab, may help the body's immune system attack the cancer, and may interfere with the ability of tumor cells to grow and spread. Giving tazemetostat in combination with topotecan and pembrolizumab may shrink or stabilize recurrent small cell lung cancer.",
+      "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. To determine the maximum tolerated dose (MTD) of tazemetostat hydrobromide (tazemetostat) in combination with topotecan hydrochloride (topotecan) and pembrolizumab in patients with recurrent extensive stage (ES)-small cell lung cancer (SCLC), by reviewing dose-limiting toxicities (DLTs) in cycle 1 (21 days). (Dose-Escalation Cohort) II. To select the recommended phase II dose (RP2D) for a combination of tazemetostat, topotecan and pembrolizumab, based on pharmacodynamic (PD) parameters as well as overall efficacy and tolerability. (Dose-Escalation Cohort) III. To evaluate safety and tolerability of tazemetostat in combination with topotecan and pembrolizumab. (Expansion Cohort)\n\nSECONDARY OBJECTIVES:\n\nI. To observe and record anti-tumor activity. II. To determine in a very preliminary fashion, the efficacy of a combination of tazemetostat, topotecan and pembrolizumab in recurrent ES-SCLC by assessing overall response rate (ORR), progression-free survival (PFS), duration of response (DOR) and overall survival (OS).\n\nEXPLORATORY OBJECTIVES:\n\nI. To perform molecular profiling assays on malignant and normal tissues, including, but not limited to ribonucleic acid (RNA) sequencing (RNA-Seq).\n\nII. To assess modulation of EZH2 targets including SLFN11 and MHC among others. III. To identify potential predictive biomarkers of response. IV. To identify mechanisms of drug sensitivity and resistance using deoxyribonucleic acid (DNA)- and RNA-based assessment platforms.\n\nV. To contribute genetic analysis data from de-identified biospecimens to Genomic Data Commons (GDC), a well annotated cancer molecular and clinical data repository, for current and future research; specimens will be annotated with key clinical data, including presentation, diagnosis, staging, summary treatment, and if possible, outcome.\n\nVI. To bank formalin-fixed, paraffin-embedded (FFPE) tissue, blood (for cell-free DNA analysis), and nucleic acids obtained from patients at the Early-Phase and Experimental Clinical Trials Biospecimen Bank (EET Biobank) at Nationwide Children's Hospital.\n\nVII. To characterize circulating cell-free DNA (cfDNA).\n\nOUTLINE: This is a dose-escalation study of tazemetostat followed by a dose-expansion study.\n\nPatients receive tazemetostat orally (PO) twice daily (BID) for 7 days prior to cycle 1 and then on days 1-21 of each cycle, pembrolizumab intravenously (IV) over 30 minutes on day 1 of each cycle, and topotecan IV over 30 minutes on days 1-3 or days 1-5 of each cycle. Cycles repeat every 21 days for 2 years in the absence of disease progression or unacceptable toxicity. Patients undergo computed tomography (CT) scan throughout the study and undergo biopsy and collection of blood on study.\n\nAfter completion of study treatment, patients are followed every 3 months after removal from study treatment until study closure or death, whichever occurs first."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 22,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients enrolled to the primary cohort must have limited- or extensive-disease SCLC at diagnosis, with relapse at study entry with measurable disease per Response Evaluation Criteria in Solid Tumors (RECIST) 1.1, and with prior therapy with platinum doublet. Patients with extensive stage disease should have received chemo-immunotherapy. Both platinum-sensitive and platinum-resistant patients will be included\n* Age \\>= 18 years. Because no dosing or adverse event data are currently available on the use of pembrolizumab in combination with tazemetostat and topotecan in patients \\< 18 years of age, children are excluded from this study\n* Eastern Cooperative Oncology Group (ECOG) performance status =\\< 2 (Karnofsky \\>= 70%)\n* Leukocytes \\>= 3000/mcL\n* Absolute neutrophil count \\>= 1,500/mcL\n* Platelets \\>= 100,000/mcL\n* Hemoglobin \\>= 9 g/dL or \\>= 5.6 mmol/L\n* Total bilirubin =\\< 1.5 institutional upper limit of normal (ULN) OR direct bilirubin =\\< ULN for patients with total bilirubin levels \\> 1.5 × ULN\n* Aspartate aminotransferase (AST) (serum glutamic-oxaloacetic transaminase \\[SGOT\\])/alanine aminotransferase (ALT) (serum glutamate pyruvate transaminase \\[SGPT\\]) =\\< 2.5 x institutional ULN\n* Creatinine =\\< 1.5 institutional ULN OR glomerular filtration rate (GFR) \\>= 60 mL/min/1.73 m\\^2 unless data exists supporting safe use at lower kidney function values, no lower than 30 mL/min/1.73 m\\^2\n\n  * Note: Creatinine clearance (CrCl) should be calculated per institutional standard. Glomerular filtration rate (GFR) can also be used in place of creatinine or CrCl\n* International normalized ratio (INR) or prothrombin time (PT) =\\< 1.5 × ULN unless patient is receiving anticoagulant therapy as long as PT or partial thromboplastin time (PTT) is within therapeutic range of intended use of anticoagulants\n* Activated (a)PTT =\\< 1.5 × ULN unless patient is receiving anticoagulant therapy as long as PT or PTT is within therapeutic range of intended use of anticoagulants\n* Human immunodeficiency virus (HIV)-infected patients on effective anti-retroviral therapy with undetectable viral load (CD4 count of greater than 250 cells/mcL) within 6 months are eligible for this trial. They must not be receiving prophylactic therapy for an opportunistic infection\n* For patients with evidence of chronic hepatitis B virus (HBV) infection, the HBV viral load must be undetectable on suppressive therapy, if indicated\n* Patients with a history of hepatitis C virus (HCV) infection must have been treated and cured. For patients with HCV infection who are currently on treatment, they are eligible if they have an undetectable HCV viral load\n* Patients with treated brain metastases are eligible if they are symptomatically stable while off steroid therapy for a minimum of 7 days\n* Patients should be class 2B or better on the New York Heart Association Functional Classification\n* Ability to understand and the willingness to sign a written informed consent document\n* The effects of pembrolizumab and tazemetostat on the developing human fetus are unknown. For this reason and because monoclonal antibodies, EZH2 inhibitors as well as other therapeutic agents used in this trial are known to be teratogenic, women of child-bearing potential and men must agree to use adequate contraception (hormonal or barrier method of birth control; abstinence) prior to study entry and for the duration of study treatment and for 6 months after the last dose of study treatment. Should a woman become pregnant or suspect she is pregnant while she or her partner is participating in this study, she should inform her treating physician immediately. Men treated or enrolled on this protocol must also agree to use adequate contraception prior to the study, for the duration of study participation, and 3 months after completion of study treatment administration\n\nExclusion Criteria:\n\n* Patients who have had chemotherapy, immune checkpoint inhibitors, or radiotherapy within 2 weeks (6 weeks for nitrosoureas or mitomycin C) prior to entering the study.\n\n  * Note: Patients who have had palliative radiotherapy may be included as long as they have recovered from any radiotherapy related adverse events (allow at least 3 days between radiotherapy completion and study treatment)\n* Patients who have not recovered from adverse events due to prior anti-cancer therapy (i.e., have residual toxicities \\> grade 1).\n\n  * Note: Patients with =\\< grade 2 neuropathy or =\\< grade 2 alopecia are an exception to this criterion and may qualify for the study\n  * Note: If patients received major surgery, they must have recovered adequately from the toxicity and/or complications from the intervention prior to starting therapy\n* Untreated immunodeficiency or receiving systemic steroid therapy or any other form of immunosuppressive therapy within 7 days prior to the first dose of trial treatment. The use of physiologic doses of corticosteroids may be approved after consultation with the study principal investigator (PI)\n* Patients who are receiving any other investigational agents\n* Patients with symptomatic brain metastasis are not eligible due to their extremely poor prognosis and since it is unclear whether the investigational agent penetrates the blood-brain barrier. However, subjects who have had treatment for their brain metastasis and are symptomatically stable while off steroid therapy for a minimum of 7 days may be enrolled. The use of physiologic doses of corticosteroids may be approved after consultation with the study PI\n* History of allergic reactions attributed to compounds of similar chemical or biologic composition to pembrolizumab and tazemetostat or other agents used in study\n* Has an active autoimmune disease that has required systemic treatment in the past 2 years (i.e., with use of disease modifying agents, corticosteroids, or immunosuppressive drugs). Replacement therapy (e.g., thyroxine, insulin, or physiologic corticosteroid replacement therapy for adrenal or pituitary insufficiency, etc.) is not considered a form of systemic treatment\n* Has a history of (non-infectious) pneumonitis that required steroids or current pneumonitis\n* Patients with uncontrolled intercurrent illness but not limited to, ongoing or active infection, interstitial lung disease or active, non-infectious pneumonitis, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements\n* Patients with psychiatric illness/social situations that would limit compliance with study requirements\n* Pregnant women are excluded from this study because pembrolizumab as a monoclonal antibody, and tazemetostat as a EZH2 inhibitor may have the potential for teratogenic or abortifacient effects. Because there is an unknown but potential risk for adverse events in nursing infants secondary to treatment of the mother with pembrolizumab or tazemetostat, breastfeeding should be discontinued if the mother is treated with these agents and for 1 week after the last dose of tazemetostat. These potential risks may also apply to other agents used in this study\n* Has known active hepatitis B (e.g., hepatitis B surface antigen \\[HBsAg\\] reactive) or hepatitis C\n* Has received a live vaccine within 30 days of planned treatment start. Seasonal flu vaccines that do not contain live virus are permitted\n* Has thrombocytopenia, neutropenia, or anemia of grade \\>= 3 (per Common Terminology Criteria for Adverse Events \\[CTCAE\\] 5.0 criteria) or any prior history of myeloid malignancies, including myelodysplastic syndrome (MDS)\n* Has abnormalities known to be associated with MDS (e.g. del 5q, chromosome \\[chr\\] 7 abnormality \\[abn\\]) and myeloproliferative neoplasm (MPN) (e.g. JAK2 V617F) observed in cytogenetic testing and DNA sequencing\n* Has a prior history of T-cell lymphoblastic lymphoma (T-LBL), T-cell acute leukemia (T-ALL) or B-cell acute lymphoblastic leukemia (B-ALL)",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Testing of Tazemetostat in Combination With Topotecan and Pembrolizumab in Patients With Recurrent Small Cell Lung Cancer",
+      "nctId": "NCT05353439",
+      "officialTitle": "Phase I Dose Escalation and Expansion Study of Tazemetostat in Combination With Topotecan and Pembrolizumab in Recurrent Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "NCI-2022-03215"
+      },
+      "organization": {
+        "class": "NIH",
+        "fullName": "National Cancer Institute (NCI)"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "CTRP (Clinical Trial Reporting Program)",
+          "id": "NCI-2022-03215",
+          "type": "REGISTRY"
+        },
+        {
+          "id": "22-C-0005"
+        },
+        {
+          "domain": "National Cancer Institute LAO",
+          "id": "10445",
+          "type": "OTHER"
+        },
+        {
+          "domain": "CTEP",
+          "id": "10445",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "description": "NCI is committed to sharing data in accordance with NIH policy. For more details on how clinical trial data is shared, access the link to the NIH data sharing policy page.",
+      "ipdSharing": "YES",
+      "url": "https://grants.nih.gov/policy/sharing.htm"
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "description": "Here is the number of participants with serious and/or non-serious adverse events assessed by the Common Terminology Criteria for Adverse Events (CTCAE v50). A non-serious adverse event is any untoward medical occurrence. A serious adverse event is an adverse event or suspected adverse reaction that results in death, a life-threatening adverse drug experience, hospitalization, disruption of the ability to conduct normal life functions, congenital anomaly/birth defect or important medical events that jeopardize the patient or subject and may require medical or surgical intervention to prevent one of the previous outcomes mentioned.",
+          "measure": "Number of Participants With Serious and/or Non-serious Adverse Events Assessed by the Common Terminology Criteria for Adverse Events (CTCAE v5.0)",
+          "timeFrame": "From the first study intervention, Study Day 1 of Cycle 1 through 30 days after the study agent (s) was/were administered, an average of 112.33 days or 3.22 months"
+        },
+        {
+          "description": "A DLT is the occurrence of any of the following toxicities, if determined by the Investigator to be possibly, probably or definitely related to study drug administration: Grade 4 nonhematologic toxicity (not laboratory), Neutropenia grade 4 for \\>7 days, Grade 3 nonhematologic toxicity (not laboratory) lasting \\>3 days despite optimal supportive care, Any grade 3 or 4 nonhematologic laboratory value if medical intervention is required, the abnormality leads to a hospitalization, or the abnormality persists for \\>1 week. Febrile neutropenia Grade 3 or Grade 4, Thrombocytopenia \\<25,000/mm\\^3 if associated with a bleeding event which does not result in hemodynamic instability but requires an elective platelet transfusion, or a life-threatening bleeding event which results in urgent intervention and admission to an Intensive Care Unit. Prolonged delay (.2 weeks) in starting Cycle 2 due to treatment-related toxicity. Grade 5 toxicity.",
+          "measure": "Number of Participants With a Dose Limiting Toxicity (DLT)",
+          "timeFrame": "Cycle 1 (21 days)"
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "Maximum tolerated dose (MTD) is the highest dose level with observed toxicity rate less than 33%.",
+          "measure": "Maximum Tolerated Dose (Dose-escalation Cohort) of Tazemetostat in Combination With Topotecan and Pembrolizumab",
+          "timeFrame": "Up to 21 days (cycle 1)"
+        },
+        {
+          "description": "The incidence of adverse events will be reported by type and grade, for the participants in the expansion cohort. Adverse events were assessed by the Common Terminology Criteria for Adverse Events (CTCAE v5.0). A non-serious adverse event is any untoward medical occurrence. A serious adverse event is an adverse event or suspected adverse reaction that results in death, a life-threatening adverse drug experience, hospitalization, disruption of the ability to conduct normal life functions, congenital anomaly/birth defect or important medical events that jeopardize the patient or subject and may require medical or surgical intervention to prevent one of the previous outcomes mentioned. Grade 1 is mild. Grade 2 is moderate. Grade 3 is serious. Grade 4 is life-threatening. Grade 5 is death related to adverse event.",
+          "measure": "Incidence of Adverse Events (Expansion Cohort) by Type and Grade in the Expansion Cohort",
+          "timeFrame": "Up to 3 years"
+        },
+        {
+          "description": "Adverse events were assessed by the Common Terminology Criteria for Adverse Events (CTCAE v5.0). A non-serious adverse event is any untoward medical occurrence. A serious adverse event is an adverse event or suspected adverse reaction that results in death, a life-threatening adverse drug experience, hospitalization, disruption of the ability to conduct normal life functions, congenital anomaly/birth defect or important medical events that jeopardize the patient or subject and may require medical or surgical intervention to prevent one of the previous outcomes mentioned. Grade 1 is mild. Grade 2 is moderate. Grade 3 is serious. Grade 4 is life-threatening. Grade 5 is death related to adverse event.",
+          "measure": "Incidence of Grade 3 or Above Adverse Events by Type Related or Possibly Related to Study Treatment in the Dose Escalation Cohort",
+          "timeFrame": "Start of treatment through 30 days post last dose, an average of 112.33 days or 3.22 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "ORR will be estimated based on participants evaluable for response and will be presented along with a 95% confidence interval. ORR was assessed by the Immune Related Response Evaluation Criteria in Solid Tumors (iRECIST) criteria. Complete Response (CR) is disappearance of all target lesions. Partial Response (PR) is at least a 30% decrease in the sum of the diameters of target lesions. Stable Disease (SD) is neither sufficient shrinkage to qualify for PR nor sufficient increase to qualify for PD. Progressive Disease (PD) is at least a 20% increase in the sum of diameters of target lesions.",
+          "measure": "Overall Response Rate (ORR) (Expansion Cohort)",
+          "timeFrame": "Up to 3 years"
+        },
+        {
+          "description": "PFS will be estimated using the Kaplan-Meier method, resulting in median survival times with 95% confidence interval. PFS is defined as the duration of time from start of treatment to time of progression or death. PFS was assessed by the Immune Related Response Evaluation Criteria in Solid Tumors (iRECIST) criteria. Progression is defined as at least 1 20% increase in the sum of the diameters of target lesions. Appearance of one or more new lesions is also progression.",
+          "measure": "Progression-free Survival (PFS) (Expansion Cohort)",
+          "timeFrame": "From the on-study date until the date of progression or death without progression, assessed up to 3 years"
+        },
+        {
+          "description": "OS will be estimated using the Kaplan-Meier method, resulting in median survival times with 95% confidence interval. OS is determined from the on-study date until the date of death without progression. Progression was assessed by the Immune Related Response Evaluation Criteria in Solid Tumors (iRECIST) criteria and is defined as at least a 20% increase in the sum of the diameters of target lesions. Appearance of one or more new lesions is also progression.",
+          "measure": "Overall Survival (OS) (Expansion Cohort)",
+          "timeFrame": "From the on-study date until the date of death or last follow-up, assessed up to 3 years"
+        },
+        {
+          "description": "DOR will be estimated using the Kaplan-Meier method, resulting in median survival times with 95% confidence interval. DOR is calculated from the first date of response to the date of progression. Response was assessed by the Immune Related Response Evaluation Criteria in Solid Tumors (iRECIST) criteria. Progression is defined as at least a 20% increase in the sum of the diameters of target lesions. Appearance of one or more new lesions is also progression.",
+          "measure": "Duration of Response (DOR) (Expansion Cohort)",
+          "timeFrame": "From the first date of response to the date of progression, assessed up to 3 years"
+        },
+        {
+          "description": "RNA Seq molecular profiling will be performed on malignant and normal tissue obtained by biopsy.",
+          "measure": "Gene Expression Estimated by the Ribonucleic Acid (RNA) Sequencing in Participants With Recurrent Extensive Stage Small Cell Lung Cancer (ES-SCLC) (Dose Expansion)",
+          "timeFrame": "Baseline, post Tazemetostat (Day 1 Cycle 1/(1 cycle =21 days), and post 3-drug combination"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "NIH",
+        "name": "National Cancer Institute (NCI)"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-03-13",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-12-08",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-17",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2026-02-11",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2026-11-10",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2026-09-22",
+      "resultsFirstSubmitQcDate": "2026-10-16",
+      "startDateStruct": {
+        "date": "2022-07-27",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-09",
+      "studyFirstPostDateStruct": {
+        "date": "2022-04-29",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-04-23",
+      "studyFirstSubmitQcDate": "2022-04-23"
+    }
+  }
+}

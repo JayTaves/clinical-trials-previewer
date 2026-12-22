@@ -1,0 +1,246 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C553458",
+          "term": "apatinib"
+        },
+        {
+          "id": "D000077146",
+          "term": "Irinotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients use Apatinib Mesylate tablets combined with Irinotecan.",
+          "interventionNames": [
+            "Drug: Apatinib",
+            "Drug: Irinotecan"
+          ],
+          "label": "experimental group",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients use Irinotecan",
+          "interventionNames": [
+            "Drug: Irinotecan"
+          ],
+          "label": "controlled group",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "experimental group"
+          ],
+          "description": "Apatinib Mmesylate tablets 250mg/d, po, there's totally 4-6 cycles(21days per cycle)",
+          "name": "Apatinib",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "controlled group",
+            "experimental group"
+          ],
+          "description": "Irinotecan 80mg/m2 d1, d8, vi, there's totally 4-6 cycles(21days per cycle)",
+          "name": "Irinotecan",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "SCLC",
+        "apatinib",
+        "Irinotecan"
+      ]
+    },
+    "contactsLocationsModule": {},
+    "descriptionModule": {
+      "briefSummary": "The aim of the study is to evaluate the safety and efficacy of apatinib mesylate tablets and chemotherapy drug Irinotecan in treatment of recurrent SCLC stage IIIB\\&IV patients. It is a randomized controlled clinical trial.",
+      "detailedDescription": "Apatinib mesylate is a new inhibitor of VEGFR-2 tyrosine kinase targeting the intracellular ATPbinding site of the receptor.\n\nThis research needs participants satisfied following criteria:\n\n1. Aged between 18 and 70；\n2. Locally advanced/metastatic small lung cancer (IIIB/IV) confirmed by pathology with measurable lesions；\n3. Patients who was treated by platinum chemotherapy drugs（including sensitive recurrency and resistant recurrency）\n4. ECOG：0-2；\n5. the function of primary organs is normal.\n6. Patients voluntarily entered the study and signed informed consent form (ICF).\n\nThe primary goal of this research choose ORR, DCR and adverse effects as main curative effect criteria. PFS, OS and QoL as secondary curative effect criteria."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "experimental group: Irinotecan 80mg/m2 d1,d8 vi, apatinib mesylate tablets(250mg/d) po, 4-6 cycle（21d per cycle）; controlled group: Irinotecan 80mg/m2 d1,d8 vi, 4-6 cycle（21d per cycle）;",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 90,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Locally advanced/metastatic small lung cancer (IIIb / IV) confirmed by pathology with measurable lesions ；\n2. Patients was treated by platinum chemotherapy drugs and was diagnosed to PD；\n3. ECOG：0-2；\n4. Anticipated survival time more than 3 months；\n5. Fertile woman must perform a pregnancy test (serum or urine) 7 days before screened, or voluntarily adopt proper methods of contraception during the observation period and 8 week after the last given apatinib. For man, surgical sterilization should be performed, or voluntarily adopt proper methods of contraception during the observation period and 8 week after the last given apatinib；\n6. Patients voluntarily entered the study and signed informed consent form (ICF).\n7. The function in main organs of patients is normal.\n\nExclusion Criteria:\n\n1. Blend cancer type with NSCLC or else；\n2. Brain MRI, CT or venography confirmed that there are brain hemorrhage symptoms;\n3. MRI, CT or venography confirmed that tumor invaded big vessels;\n4. Patients with uncontrollable hypertension (systolic blood pressure\\> 140 mmHg, diastolic blood pressure\\> 90 mmHg, despite optimal drug therapy).；\n5. Patients with with grade Ⅱ myocardial ischemia or myocardial infarction, poor control of arrhythmias (including QTc interval male ≥ 450 ms, female ≥470 ms)；\n6. Abnormal coagulation (INR\\>1.5 or PT\\>ULN+4, or APTT\\>1.5 ULN), bleeding tendency or receiving coagulation therapy;\n7. Urine protein≥++, or urine protein in 24 hours≥1.0g;\n8. Received big surgery, had bone fracture or ulcer in 4 weeks;\n9. Unhealed bone fracture or wound for long time;\n10. Patients with active hepatitis B virus or hepatitis C virus infection；\n11. Patients who received systemic antibiotic treatment of serious infections;\n12. Pregnant and lactational woman or patients do not receive contraception;\n13. Patients who are prone to bleed or use anticoagulant drugs.\n14. Patients who have other uncured malignant tumors.\n15. Patients who experienced bleeding symptoms of clinical significance within 3 months before screening, or with confirmed bleeding tendency such as hemorrhage of digestive tract, hemorrhagic gastric ulcer, baseline occult blood in stool ++ and above, or vasculitis, etc；\n16. Random 12 months before the artery/vein thrombosis events, such as cerebrovascular accident (including transient ischemic attack, cerebral hemorrhage, cerebral infarction), deep vein thrombosis and pulmonary embolism, etc.；\n17. Known history of hypersensitivity to apatinib or any of it components.",
+      "healthyVolunteers": false,
+      "maximumAge": "70 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Mesylate Apatinib Combined With Irinotecan in Treatment of Recurrent Small Cell Lung Cancer",
+      "nctId": "NCT03651219",
+      "officialTitle": "Mesylate Apatinib Combined With Irinotecan in Treatment of Recurrent Small Cell Lung Cancer: A Randomized Controlled Clinical Trial",
+      "orgStudyIdInfo": {
+        "id": "20171301"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Beijing Chest Hospital"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "time from take apatinib to withdrawal from experiment due to adverse reaction of apatinib",
+          "measure": "duration of treatment",
+          "timeFrame": "two years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Secondary study endpoint",
+          "measure": "progress free survival and overall survival",
+          "timeFrame": "two years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Jiangsu HengRui Medicine Co., Ltd."
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Beijing Chest Hospital"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2020-08-08",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "NOT_YET_RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2018-08-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2018-08-27",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2019-08-08",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2018-09-08",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2018-08",
+      "studyFirstPostDateStruct": {
+        "date": "2018-08-29",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-08-03",
+      "studyFirstSubmitQcDate": "2018-08-27"
+    }
+  }
+}

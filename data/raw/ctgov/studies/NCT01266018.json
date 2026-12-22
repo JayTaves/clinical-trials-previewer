@@ -1,0 +1,368 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C512527",
+          "term": "ADI PEG20"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Cohort 1 comprised subjects with \"sensitive\" disease, defined as subjects who were treated with 1 previous line of chemotherapy and maintained an appropriate response for 90 days or more. Subjects received 4 administrations of ADI-PEG 20 (320 IU/m\\^2) followed by 1 week of follow-up in each treatment cycle.",
+          "interventionNames": [
+            "Drug: ADI-PEG 20 (Arginine deiminase pegylated)"
+          ],
+          "label": "Cohort 1: Sensitive Disease",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Cohort 2 comprised subjects with \"refractory\" disease, defined as subjects who either (a) were treated with 1 previous line of chemotherapy and either had no response or progressed \\< 90 days after completing treatment or (b) required third-line therapy, i.e., had completed 2 previous lines of chemotherapy, regardless of response. Subjects received 4 administrations of ADI-PEG 20 (320 IU/m\\^2) followed by 1 week of follow-up in each treatment cycle.",
+          "interventionNames": [
+            "Drug: ADI-PEG 20 (Arginine deiminase pegylated)"
+          ],
+          "label": "Cohort 2: Refractory Disease",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Cohort 1: Sensitive Disease",
+            "Cohort 2: Refractory Disease"
+          ],
+          "description": "ADI-PEG 20 was administered intramuscularly (IM) at a fixed dose of 320 IU/m\\^2 (36.8 mg/m\\^2) once weekly for 4 weeks followed by a 1-week follow-up (1 cycle)",
+          "name": "ADI-PEG 20 (Arginine deiminase pegylated)",
+          "otherNames": [
+            "ADI",
+            "Arginine deiminase pegylated"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "small cell lung cancer",
+        "SCLC",
+        "ADI-PEG 20",
+        "arginine deiminase pegylated"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "New York",
+          "country": "United States",
+          "facility": "Memorial Sloan-Kettering Cancer Center",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          },
+          "state": "New York",
+          "zip": "10065"
+        },
+        {
+          "city": "Durham",
+          "country": "United States",
+          "facility": "Duke University Medical Center",
+          "geoPoint": {
+            "lat": 35.99403,
+            "lon": -78.89862
+          },
+          "state": "North Carolina",
+          "zip": "27710"
+        },
+        {
+          "city": "Brussels",
+          "country": "Belgium",
+          "facility": "University Clinic Saint-Luc",
+          "geoPoint": {
+            "lat": 50.85045,
+            "lon": 4.34878
+          },
+          "zip": "B-1200"
+        },
+        {
+          "city": "Frankfurt",
+          "country": "Germany",
+          "facility": "Krankenhaus Nordwest",
+          "geoPoint": {
+            "lat": 49.68333,
+            "lon": 10.53333
+          },
+          "zip": "D-60488"
+        },
+        {
+          "city": "Tainan",
+          "country": "Taiwan",
+          "facility": "National Cheng Kung University Hospital",
+          "geoPoint": {
+            "lat": 22.99259,
+            "lon": 120.20507
+          },
+          "zip": "704"
+        },
+        {
+          "city": "Taipei",
+          "country": "Taiwan",
+          "facility": "National Taiwan University Hospital",
+          "geoPoint": {
+            "lat": 25.05306,
+            "lon": 121.52639
+          },
+          "zip": "10002"
+        },
+        {
+          "city": "Taoyuan",
+          "country": "Taiwan",
+          "facility": "Chang Gung Memorial Hospital - LinKou Branch",
+          "geoPoint": {
+            "lat": 24.99368,
+            "lon": 121.29696
+          },
+          "zip": "333"
+        },
+        {
+          "city": "West Smithfield",
+          "country": "United Kingdom",
+          "facility": "St. Bartholomew's Hospital",
+          "state": "London",
+          "zip": "EC1A 7BE"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This was a 2-arm, open-label, phase 2 study of pegylated arginine deiminase (ADI-PEG) 20 in subjects with relapsed sensitive or refractory small cell lung cancer (SCLC). ADI-PEG 20 was administered intramuscularly (IM) at a fixed dose of 320 IU/m\\^2 once weekly for a 4-week cycle. The primary objective was to assess clinical efficacy with a primary endpoint of tumor response by Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1 after 4 weeks. Secondary objectives were to assess the safety, pharmacodynamics, and immunogenicity of ADI-PEG 20, as well as clinical efficacy with a secondary endpoint of overall survival.",
+      "detailedDescription": "Subjects were enrolled sequentially (non-randomized) into two separate cohorts in parallel. Cohort 1 comprised subjects with \"sensitive\" disease and Cohort 2 comprised subjects with \"refractory\" disease. Both cohorts received the same treatment regimen consisting of 4 weekly IM administrations of ADI-PEG 20 (320 IU/m\\^2), followed by a 1-week follow-up (1 cycle). No dose adjustment was allowed. Additional treatment cycles were permitted in the absence of disease progression requiring other therapeutic interventions.\n\nEach cohort was to be enrolled in 2 stages. In the first stage, 15 subjects were to be accrued in Cohort 1 and 12 subjects in Cohort 2. If ≥ 3 subjects met the primary endpoint in Cohort 1, then an additional 13 subjects were to be accrued in the second stage. If ≤ 2 subjects met the primary endpoint in Cohort 1, then the study was to be terminated and declared negative for Cohort 1. If ≥ 1 subject met the primary endpoint in Cohort 2, then an additional 4 subjects were to be accrued in the second stage. If no subjects met the primary endpoint in Cohort 2, then the study was to be terminated and declared negative. Additionally, if at any time a death or two grade 4 adverse events (AEs) that were definitely related or probably related to the study drug occurred, then the study was to be stopped."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 22,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Subjects must have had histologically documented SCLC\n2. Assigned to one of two cohorts based on the following characteristics: Cohort 1: \"Sensitive\" disease subjects who had 1 previous line of chemotherapy and maintained an appropriate response for 90 days or more; or Cohort 2: \"Refractory\" disease subjects, who had (a) 1 previous line of chemotherapy and either had no response or progressed in less than 90 days after completing treatment or (b) any subject (\"sensitive\" or \"refractory\") in need of third-line therapy, i.e., who completed or failed 2 previous lines of chemotherapy\n3. Measurable disease using RECIST version 1.1\n4. Argininosuccinate synthetase (ASS) tumor expression was either negative or \\< 5% + tumor cells by immunohistochemistry analysis\n5. Eastern Cooperative Oncology Group (ECOG) performance score of 0 to 2\n6. Laboratory parameters for vital functions in the normal range. Laboratory abnormalities that were not clinically significant were generally permitted, except for the following laboratory parameters, which were to be within the ranges specified:\n\n   * Neutrophil count: ≥ 1.5 x 10\\^9/L\n   * Lymphocyte count: ≥ 0.5 x 10\\^9/L\n   * Platelet count: ≥ 50 x 10\\^9/L\n   * Serum creatinine: ≤ 1.5 x upper limit of normal (ULN) (or creatinine clearance ≥ 60 mL/min)\n   * Serum bilirubin: ≤ 2 mg/dL (or ≤ 34 µmol/L)\n   * Serum uric acid: ≤ 8 mg/dL (or ≤ 0.48 mmol/L)\n   * International normalized ratio (INR): ≤ 1.5\n   * Partial thromboplastin time: ≤ 1.5 x ULN\n7. Age ≥ 18 years\n8. Able and willing to give valid written informed consent\n\nExclusion Criteria:\n\n1. Previous treatment with ADI-PEG 20\n2. Known allergy to pegylated products\n3. History of uncontrolled seizures\n4. Serious illnesses, e.g., serious infections requiring antibiotics, bleeding disorders, or any condition that in the opinion of the Investigator would interfere with the ability of the patient to fulfill the study requirements\n5. Metastatic disease to the central nervous system, unless treated and stable\n6. Known immunodeficiency or human immunodeficiency virus (HIV) positivity\n7. Participation in another clinical trial involving another investigational agent within 3 weeks prior to first dosing of study agent\n8. Any other malignancy that required protocol-specified restricted concomitant therapy\n9. Mental impairment that may have compromised the ability to give informed consent and comply with the requirements of the study\n10. Lack of availability for clinical follow-up assessment\n11. Pregnancy or breast feeding\n12. Refusal or inability to use effective means of contraception for men and women of childbearing potential for the duration of the study",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Study of ADI-PEG 20 in Patients With Relapsed Sensitive or Refractory Small Cell Lung Cancer",
+      "nctId": "NCT01266018",
+      "officialTitle": "Phase II Study of ADI-PEG 20 in Patients With Relapsed Sensitive or Refractory Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "LUD2009-007"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Ludwig Institute for Cancer Research"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "Duke University Medical Center",
+          "id": "Pro00022622",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Tumor responses were evaluated using any appropriate imaging type and were categorized according to Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1. Per RECIST for target lesions and assessed by MRI:\n\nComplete Response (CR): Disappearance of all target lesions \\[no evidence of disease\\]; Partial Response (PR): ≥ 30% decrease in the sum of the longest diameter of target lesions; Progressive Disease (PD): ≥ 20% increase in the sum of the longest diameter of target lesions; Stable Disease (SD): small changes that do not meet above criteria.",
+          "measure": "Best Overall Response",
+          "timeFrame": "Every 4 to 8 weeks for up to 16 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Analysis of treatment-emergent adverse events (TEAEs) reported from clinical laboratory tests, physical examinations, and vital signs.",
+          "measure": "Assessment of Safety of Arginine Deiminase Pegylated (ADI-PEG) 20",
+          "timeFrame": "Every 1 to 4 weeks for up to 16 weeks"
+        },
+        {
+          "description": "Blood samples were collected from all subjects at enrollment, prior to each treatment, and at the end of study to evaluate changes in plasma arginine and citrulline levels following administration of ADI-PEG 20. Disease state (ie, relapsed sensitive vs refractory) was not considered relevant to this analysis and as such samples were collected without regard for cohort assignment.",
+          "measure": "Assessment of Pharmacodynamics of ADI-PEG 20",
+          "timeFrame": "Every 1 to 4 weeks for up to 16 weeks"
+        },
+        {
+          "description": "Blood samples were collected for all subjects at enrollment, prior to each treatment, and at the end of study to evaluate changes in ADI-PEG 20 antibody titer in peripheral blood over time. Disease state (ie, relapsed sensitive vs refractory) was not considered relevant to this analysis and as such samples were collected without regard for cohort assignment.",
+          "measure": "Assessment of Immunogenicity of ADI-PEG 20",
+          "timeFrame": "Every 1 to 4 weeks for up to 16 weeks"
+        },
+        {
+          "description": "Overall survival was measured from the initial date of treatment to the recorded date of death. Because the study was terminated prematurely, no statistical analyses of overall survival data were performed.",
+          "measure": "Assessment of Overall Survival",
+          "timeFrame": "Every 4 weeks for up to 16 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "Memorial Sloan Kettering Cancer Center"
+        },
+        {
+          "class": "OTHER",
+          "name": "Duke University"
+        },
+        {
+          "class": "OTHER",
+          "name": "St. Bartholomew's Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "Krankenhaus Nordwest"
+        },
+        {
+          "class": "OTHER",
+          "name": "Saint-Luc University Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "National Taiwan University Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "National Cheng-Kung University Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "Chang Gung Memorial Hospital"
+        },
+        {
+          "class": "OTHER_GOV",
+          "name": "Austin Health"
+        },
+        {
+          "class": "INDUSTRY",
+          "name": "Polaris Group"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Ludwig Institute for Cancer Research"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2014-01",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2022-10-25",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-10-03",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2014-01",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2017-06-06",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2016-11-30",
+      "resultsFirstSubmitQcDate": "2017-05-10",
+      "startDateStruct": {
+        "date": "2011-01"
+      },
+      "statusVerifiedDate": "2022-10",
+      "studyFirstPostDateStruct": {
+        "date": "2010-12-24",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2010-12-22",
+      "studyFirstSubmitQcDate": "2010-12-23",
+      "whyStopped": "Lack of efficacy in Cohort 2; slow enrollment in Cohort 1"
+    }
+  }
+}

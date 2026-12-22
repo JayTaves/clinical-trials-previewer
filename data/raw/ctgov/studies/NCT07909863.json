@@ -1,0 +1,236 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D004358",
+          "term": "Drug Therapy"
+        },
+        {
+          "id": "D011878",
+          "term": "Radiotherapy"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients receive Adebrelimab (1200 mg IV Q3W) combined with standard chemotherapy (EC or EP regimen) for 4 induction cycles. Concurrent low-dose radiotherapy (5 Gy per fraction for 5 fractions) is administered during Cycle 1 or Cycle 2. Following induction, patients without disease progression (non-PD) continue to receive Adebrelimab (1200 mg IV Q3W) as maintenance therapy for up to 2 years, or until disease progression, unacceptable toxicity, or withdrawal of consent.",
+          "interventionNames": [
+            "Combination Product: Adebrelimab + Chemotherapy + Radiotherapy"
+          ],
+          "label": "Experimental Group",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Experimental Group"
+          ],
+          "description": "Participants receive a two-phase treatment regimen. Induction (4 fixed cycles, q3w): Adebrelimab (1200 mg IV over 60 minutes, Day 1) followed by investigator's choice of standard platinum-etoposide chemotherapy (EC regimen: Carboplatin AUC=5 on Day 1 + Etoposide 100 mg/m² on Days 1-3; or EP regimen: Cisplatin 75 mg/m² on Day 1 + Etoposide 100 mg/m² on Days 1-3). Concurrent hypofractionated radiotherapy to the primary lung lesion (5 Gy per fraction for 5 fractions) is administered during Cycle 1 or Cycle 2. Maintenance: Patients without disease progression after 4 cycles continue Adebrelimab (1200 mg IV, q3w) for up to 2 years, until disease progression (per RECIST v1.1), unacceptable grade ≥3 immune-related toxicity, or withdrawal of consent.",
+          "name": "Adebrelimab + Chemotherapy + Radiotherapy",
+          "type": "COMBINATION_PRODUCT"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer (SCLC)",
+        "SCLC, Extensive Stage"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Tianjin",
+          "country": "China",
+          "facility": "Tianjin Medical University Cancer Institute and Hospital",
+          "geoPoint": {
+            "lat": 39.14222,
+            "lon": 117.17667
+          },
+          "state": "Tianjin Municipality",
+          "zip": "300000"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a phase II study evaluating a novel combination therapy for untreated extensive-stage small cell lung cancer. The treatment involves an initial induction phase with the drug Adebrelimab plus standard chemotherapy and low-dose radiotherapy, followed by an Adebrelimab maintenance phase. The primary objective is to assess the efficacy of this approach in prolonging overall survival (OS) and to evaluate its safety in approximately 25 patients.",
+      "detailedDescription": "This is an exploratory Phase II clinical trial for previously untreated extensive-stage small cell lung cancer (ES-SCLC). The study evaluates a two-phase treatment strategy: patients first receive induction therapy with Adebrelimab combined with standard chemotherapy (EC or EP regimen) and concurrent low-dose radiotherapy (5 Gy × 5 fractions); patients achieving disease control then proceed to the maintenance phase with Adebrelimab for up to 2 years. The primary objective is to assess the regimen's efficacy in prolonging overall survival (OS). Secondary objectives include evaluating progression-free survival (PFS), objective response rate (ORR), and safety. The study plans to enroll approximately 25 patients."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE",
+          "maskingDescription": "This is an open-label study. No masking (blinding) is used."
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 25,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 1.Patients with pathologically confirmed extensive-stage small cell lung cancer (ES-SCLC) according to VALG staging.\n* 2\\. No prior systemic therapy for extensive-stage small cell lung cancer.\n* 3\\. Presence of measurable lesions as defined by RECIST 1.1. A previously irradiated lesion may be considered measurable only if clear progression occurs after radiotherapy and this previously irradiated lesion is not the only lesion.\n* 4\\. Aged 18-75 years.\n* 5\\. ECOG performance status: 0-2.\n* 6\\. Expected survival ≥3 months.\n* 7\\. Adequate hematological and organ function, i.e., meeting the following criteria:\n\n  a) Hematology (no blood transfusion or blood products and no use of G-CSF or other hematopoietic growth factors for correction within 14 days): i. Absolute neutrophil count (ANC) ≥1.5×10\\^9/L (1,500/mm\\^3); ii. Platelet count (PLT) ≥100×10\\^9/L (100,000/mm\\^3); iii. Hemoglobin (HB) ≥80 g/L. b) Renal: i. Calculated creatinine clearance (CrCl) ≥50 mL/min; ii. Urine protein \\<2+ or 24-hour urine protein \\<1.0 g. c) Hepatic: i. Serum total bilirubin (TBil) ≤1.5×ULN; ii. AST and ALT ≤2.5×ULN; iii. Serum albumin (ALB) ≥28 g/L. d) Coagulation: i. International normalized ratio (INR) and activated partial thromboplastin time (APTT) ≤1.5×ULN.\n\n  e) Cardiac: i. Left ventricular ejection fraction (LVEF) ≥50%.\n* 8\\. Female patients must meet one of the following conditions:\n\n  1. Menopause (defined as no menstruation for at least 1 year and no other confirmed cause other than menopause); or\n  2. Surgical sterilization (oophorectomy and/or hysterectomy); or\n  3. Fertile but must meet:\n\n  i. Serum pregnancy test within 3 days before drug administration must be negative; ii. Agree to use contraceptive measures with an annual failure rate \\<1% (from signing the ICF until at least 6 months after the last dose of the study drug); iii. Must not breastfeed.\n* 9\\. Male patients must take contraceptive measures as follows: when the partner is a woman of childbearing potential or the partner is pregnant, the male patient must remain abstinent or use a condom during the study treatment period and for at least 6 months after the last dose of the study drug to prevent embryonic exposure to the drug.\n* 10\\. Participants voluntarily agree to participate in this study, sign the informed consent form (ICF), have good compliance, and are willing to cooperate with follow-up.\n\nExclusion Criteria:\n\n* 1\\. Patients with symptomatic brain metastases. Patients may be enrolled if symptoms remain clinically stable for at least 1 month after treatment of brain metastasis lesions and no steroids or anticonvulsants have been used for at least 1 month before study entry.\n* 2\\. Patients who have previously received thoracic radiotherapy for limited-stage SCLC.\n* 3\\. Prior use of anti-angiogenic drugs such as anlotinib, apatinib, and bevacizumab, or related immunotherapy drugs targeting PD-1, PD-L1, etc.\n* 4\\. Factors affecting oral medication (e.g., inability to swallow, post-gastrointestinal resection, chronic diarrhea, and intestinal obstruction, etc.).\n* 5\\. Uncontrolled pleural effusion, pericardial effusion, or ascites requiring repeated drainage.\n* 6\\. Imaging shows that the tumor has invaded the periphery of major blood vessels, or the investigator judges that during the subsequent study period the tumor is highly likely to invade major blood vessels and cause fatal massive bleeding.\n* 7\\. History of severe bleeding tendency or coagulation dysfunction, including but not limited to: clinically significant hemoptysis within 3 months before enrollment (\\>1 tablespoon per day); or clinically significant bleeding symptoms or bleeding tendency within 4 weeks before grouping, such as gastrointestinal bleeding, bleeding gastric ulcer (including gastrointestinal perforation and/or fistula; however, patients with gastrointestinal perforation or fistula that has been surgically resected may be allowed to enroll), unhealed wounds, ulcers, or fractures, etc.\n* 8\\. Major surgical treatment, incisional biopsy, or significant traumatic injury within 28 days before grouping.\n* 9\\. Arterial/venous thrombotic events within 6 months before grouping, such as cerebrovascular accident (including transient ischemic attack), deep vein thrombosis, and pulmonary embolism.\n* 10.Active autoimmune disease requiring systemic treatment (e.g., disease-modifying drugs, corticosteroids, or immunosuppressants) within 2 years before the first dose.\n* 11.Other conditions that increase the risk of participating in the study or are related to the study drug and, according to the investigator's judgment, may make the patient unsuitable for inclusion in the study.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Low-Dose Radiotherapy Plus Adebrelimab and Chemotherapy for Extensive-Stage Small Cell Lung Cancer",
+      "nctId": "NCT07909863",
+      "officialTitle": "A Single-arm, Single-center, Phase II Clinical Study of Low-dose Radiotherapy Combined With Adebrelimab and Chemotherapy as First-line Treatment for Extensive-stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "E20261258"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Tianjin Medical University Cancer Institute and Hospital"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "OS is defined as the time from enrollment to death from any cause.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "From enrollment until death from any cause, assessed up to approximately 24 months."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "PFS is defined as the time from enrollment to objective tumor progression (per RECIST v1.1) or death from any cause, whichever occurs first.",
+          "measure": "Progression-Free Survival (PFS)",
+          "timeFrame": "From enrollment until disease progression or death, assessed up to approximately 24 months."
+        },
+        {
+          "description": "ORR is defined as the proportion of patients achieving a confirmed Complete Response (CR) or Partial Response (PR) as assessed by the Independent Review Committee (IRC) according to RECIST v1.1. Patients must have measurable disease at baseline.",
+          "measure": "Objective Response Rate (ORR)",
+          "timeFrame": "Assessed at baseline, after induction, and every 3 months during maintenance, up to approximately 24 months."
+        },
+        {
+          "description": "Incidence, severity, and frequency of adverse events (AEs) and serious adverse events (SAEs), graded according to the National Cancer Institute Common Terminology Criteria for Adverse Events (NCI CTCAE) version 6.0.",
+          "measure": "Safety and Tolerability",
+          "timeFrame": "From enrollment until 90 days after the last dose of study treatment."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Tianjin Medical University Cancer Institute and Hospital"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2028-09-01",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-04",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-03",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-09-01",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-11-15",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2026-09",
+      "studyFirstPostDateStruct": {
+        "date": "2026-11-02",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-10-27",
+      "studyFirstSubmitQcDate": "2026-10-27"
+    }
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D003606",
+          "term": "Dacarbazine"
+        },
+        {
+          "id": "D014226",
+          "term": "Triazenes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D007093",
+          "term": "Imidazoles"
+        },
+        {
+          "id": "D001393",
+          "term": "Azoles"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000077204",
+          "term": "Temozolomide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients in the study will receive the following for the duration of the study:First-line chemotherapy according to the NCCN guidelines. The study will consist of 21-day cycles, to a maximum of 6 cycles of therapy for the first-line chemotherapy. Radiotherapy was allowed. Follow-up until disease progression.",
+          "interventionNames": [
+            "Drug: first-line chemotherapy",
+            "Radiation: Prophylactic cranial irradiation",
+            "Radiation: thoracic radiotherapy"
+          ],
+          "label": "BSC group",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients will receive platinum-based first-line chemotherapy according to the NCCN guidelines. The study will consist of 21-day cycles, to a maximum of 6 cyclesfor the first-line chemotherapy. After first-line treatment, temozolomide will be given alone as maintenance therapy in all patients who have achieved study entry hematologic criteria and who do not have progressive disease or severe toxicity. During temozolomide maintenance therapy, patients will receive temozolomide at 150mg/m2/d for 5 days of a 28-day cycle orally daily. Temozolomide maintenance therapy will continue until progressive disease or irreversible toxicity occurs.\n\nRe-staging will be performed every 2 cycles (every 8 weeks) during the study, radiotherapy was allowed.",
+          "interventionNames": [
+            "Drug: Temozolomide",
+            "Drug: first-line chemotherapy",
+            "Radiation: Prophylactic cranial irradiation",
+            "Radiation: thoracic radiotherapy"
+          ],
+          "label": "TMZ group",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "TMZ group"
+          ],
+          "description": "Temozolomide is a nonclassic oral alkylating agent. Temozolomide will be given alone as maintenance therapy in patients who have achieved study entry hematologic criteria and who do not have progressive disease or severe toxicity. During temozolomide maintenance therapy, patients will receive temozolomide at 150mg/m2/d for 5 days of a 28-day cycle orally daily. Temozolomide maintenance therapy will continue until progressive disease or irreversible toxicity occurs.",
+          "name": "Temozolomide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "BSC group",
+            "TMZ group"
+          ],
+          "description": "first-line chemotherapy must be platinum-based: cisplatin(75mg/m2 for d1) or carboplatin（AUC 5 for d1) combined with etoposide（100mg/m2 for d1-d3）",
+          "name": "first-line chemotherapy",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "BSC group",
+            "TMZ group"
+          ],
+          "description": "Prophylactic cranial irradiation was allowed if necessary",
+          "name": "Prophylactic cranial irradiation",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "BSC group",
+            "TMZ group"
+          ],
+          "description": "thoracic radiotherapy was allowed if necessary",
+          "name": "thoracic radiotherapy",
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Small Cell Lung Carcinoma"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "Chinese PLA General Hospital",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "state": "Beijing Municipality",
+          "status": "RECRUITING",
+          "zip": "100853"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Temozolomide may delay progression in sequence with chemotherapy. This open-label, randomized,multicenter phase II trial was designed to evaluate the role of Temozolomide following 4 or 6 cycles of platinum-based first-line chemotherapy in patients with newly diagnosed estensive-stage SCLC."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 132,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Cytologically and/or histologically confirmed small-cell lung cancer with extensive-stage disease\n* Patients must have measurable disease, this can include brain metastases\n* Eastern Cooperative Oncology Group (ECOG) Performance Status of 0-1\n* Adequate bone marrow function, as defined by: absolute neutrophil count (ANC) \\>1,500/µL; platelets \\>100,000/µL; hemoglobin \\>=9.0 g/dL\n* Normal organ function, defined as follows: aspartate aminotransferase (AST) and alanine aminotransferase (ALT) \\<=2.5 × the upper limit of normal (ULN), or AST and ALT \\<=5 × the ULN if liver function abnormalities are due to underlying malignancy; total serum bilirubin \\<=1.5 × the ULN; serum creatinine \\<=1.5 × the ULN\n* the time interval from the data of the last chemotherapy to random must be between 3 and 7 weeks\n* Women of childbearing potential and men with partners of childbearing potential must agree to use a form of birth control that is acceptable to their physician to prevent pregnancy during treatment\n* Patients must be informed of the investigational nature of this study and sign an informed consent form\n\nExclusion Criteria:\n\n* Patients who are pregnant or breastfeeding\n* Patients receiving other investigational agents\n* Patients with leptomeningeal involvement\n* Uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, or psychiatric illness/social situations that would limit compliance with study requirements\n* Acquired Immune Deficiency Syndrome (AIDS) based upon current CDC definition or HIV-positive patients on combination antiretroviral therapy. However, HIV testing is not required for entry into this protocol. The need to exclude patients with AIDS from this protocol is necessary because these patients are at increased risk of lethal infections when treated with marrow- suppressive therapy. Excluding patients on HAART is necessary due to the potential for pharmacokinetic interactions with temozolomide.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Temozolomide as Maintenance Therapy Following Induction Chemotherapy in Extensive Stage Small Cell Lung Cancer",
+      "nctId": "NCT02772107",
+      "orgStudyIdInfo": {
+        "id": "301PLAGH"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Chinese PLA General Hospital"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "from the data of randomized to the date of disease progression or the patient dies",
+          "measure": "PFS of the maintenance therapy",
+          "timeFrame": "2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "from the date of first-line chemotherapy to the date of disease progression",
+          "measure": "PFS",
+          "timeFrame": "2 years"
+        },
+        {
+          "description": "Number of Participants with Adverse Events as a Measure of Safety and Tolerability",
+          "measure": "Number of participants with treatment-related adverse events as assessed by CTCAE v4.0",
+          "timeFrame": "2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Chinese PLA General Hospital"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Chinese PLA General Hospital",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2018-01",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2016-05-17",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-05-15",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2017-06",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2015-12"
+      },
+      "statusVerifiedDate": "2016-05",
+      "studyFirstPostDateStruct": {
+        "date": "2016-05-13",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2016-05-07",
+      "studyFirstSubmitQcDate": "2016-05-12"
+    }
+  }
+}

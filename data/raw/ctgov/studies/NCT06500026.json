@@ -1,0 +1,283 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants receive BL-B01D1 as intravenous infusion for the first cycle (3 weeks). Participants with clinical benefit could receive additional treatment for more cycles. The administration will be terminated because of disease progression or intolerable toxicity occurring or other reasons.",
+          "interventionNames": [
+            "Drug: BL-B01D1"
+          ],
+          "label": "BL-B01D1",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants receive Topotecan as intravenous infusion for the first cycle (3 weeks). Participants with clinical benefit could receive additional treatment for more cycles. The administration will be terminated because of disease progression or intolerable toxicity occurring or other reasons.",
+          "interventionNames": [
+            "Drug: Topotecan"
+          ],
+          "label": "Topotecan",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "BL-B01D1"
+          ],
+          "description": "Administration by intravenous infusion for a cycle of 3 weeks.",
+          "name": "BL-B01D1",
+          "otherNames": [
+            "iza-bren",
+            "izalontamab brengitecan",
+            "BMS-986507"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Topotecan"
+          ],
+          "description": "Administration by intravenous infusion for a cycle of 3 weeks.",
+          "name": "Topotecan",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Guangzhou",
+          "country": "China",
+          "facility": "Sun Yat-sen University Cancer Center",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          },
+          "state": "Guangdong"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This trial is a registered phase III, randomized, open-label, multicenter study to evaluate the efficacy and safety of BL-B01D1 in patients with recurrent small cell lung cancer after failure of anti-PD-1/PD-L1 Monoclonal Antibodies and platinum-based chemotherapy."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 722,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Voluntarily sign the informed consent and follow the requirements of the protocol;\n2. Age ≥18 years old;\n3. Expected survival time ≥3 months;\n4. Patients with recurrent small-cell lung cancer after failure of anti-PD-1/PD-L1 monoclonal antibodies and platinum-based chemotherapy;\n5. Consent to provide archival tumor tissue samples or fresh tissue samples of primary or metastatic lesions within 3 years;\n6. Must have at least one measurable lesion according to RECIST v1.1 definition;\n7. ECOG 0 or 1;\n8. Toxicity of previous antineoplastic therapy has returned to ≤ grade 1 defined by NCI-CTCAE v5.0;\n9. No severe cardiac dysfunction, left ventricular ejection fraction ≥50%;\n10. The organ function level must meet the requirements on the premise that blood transfusion is not allowed within 14 days before the screening period, and no cell growth factor drugs are allowed;\n11. A serum pregnancy test must be performed within 7 days before the start of treatment for premenopausal fertile women, and the result must be negative and must not be lactating; All enrolled patients should take adequate barrier contraception during the entire treatment cycle and for 6 months after the end of treatment.\n\nExclusion Criteria:\n\n1. The patient has histological or cytologic evidence of non-small cell lung cancer or mixed components of small cell lung cancer/non-small cell lung cancer;\n2. Prior to randomization, chemotherapy, targeted therapy, or biological therapy were used within 4 weeks or 5 half-lives, small molecule targeted therapy was used within 5 days, or palliative radiotherapy was used within 2 weeks;\n3. Patients with recurrent small cell lung cancer who are eligible for curative local therapy;\n4. Received chemotherapy with TOP I inhibitor;\n5. Received anti-EGFR and/or HER3 antibody /ADC drugs;\n6. History of severe heart disease or cerebrovascular disease;\n7. Unstable thrombotic events requiring therapeutic intervention within 6 months before screening; Infusion-related thrombosis was excluded;\n8. Complete left bundle branch block, III degree atrioventricular block, frequent and uncontrollable arrhythmia;\n9. Diagnosis of active malignancy within 3 years before randomization;\n10. Hypertension poorly controlled by two antihypertensive drugs;\n11. Patients with poor glycemic control;\n12. A history of ILD requiring steroid therapy, or current ILD or grade ≥2 radiation pneumonitis;\n13. Complicated pulmonary diseases leading to clinically severe respiratory function impairment;\n14. Patients with active central nervous system metastases;\n15. Severe infection within 4 weeks before randomization; There was evidence of pulmonary infection or active pulmonary inflammation requiring clinical intervention within 2 weeks before randomization;\n16. Patients with massive or symptomatic effusions or poorly controlled effusions;\n17. Imaging examination showed that the tumor had invaded or enveloped the large blood vessels in the abdomen, chest, neck, and pharynx;\n18. Severe unhealed wound, ulcer, or fracture within 4 weeks before signing the informed consent;\n19. Subjects with clinically significant bleeding or obvious bleeding tendency within 4 weeks before signing the informed consent;\n20. Patients with inflammatory bowel disease, extensive bowel resection history, immune enteritis history, intestinal obstruction, chronic diarrhea or Gilbert's syndrome;\n21. Patients with a history of allergy to recombinant humanized antibodies or to any of the excipients of BL-B01D1;\n22. Human immunodeficiency virus antibody positive, active hepatitis B virus infection or hepatitis C virus infection;\n23. A history of severe neurological or mental illness;\n24. Subjects who were scheduled to receive live vaccine or received live vaccine within 28 days before study randomization;\n25. Other circumstances that were assessed by the investigator as inappropriate for participation in the trial.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study Comparing BL-B01D1 With Topotecan in Patients With Recurrent Small Cell Lung Cancer(PANKU-Lung03)",
+      "nctId": "NCT06500026",
+      "officialTitle": "A Phase III Randomized Controlled Clinical Study Comparing BL-B01D1 With Topotecan in Patients With Recurrent Small Cell Lung Cancer After Failure of Anti-PD-1/PD-L1 Monoclonal Antibodies and Platinum-based Chemotherapy",
+      "orgStudyIdInfo": {
+        "id": "BL-B01D1-304"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Sichuan Baili Pharmaceutical Co., Ltd."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Overall survival (OS) is defined as the time between the subject's randomization date and subject's death.",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "Up to approximately 24 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Progression-free survival (PFS) as assessed by BIRC is defined as the time between the date subjects are randomized and the first observation of disease progression (based on BICR's image-based assessment) or death.",
+          "measure": "Progression-free survival (PFS)",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "description": "Objective response rate (ORR) is defined as the number of CR and PR in the treatment and control groups divided by the number of that group in the full analysis set (FAS).",
+          "measure": "Objective Response Rate (ORR)",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "description": "Disease Control Rate (DCR) : Percentage of all randomized subjects who rated the best overall response (BOR) as complete response (CR), partial response (PR), and disease stabilization (SD) according to RECIST 1.1 criteria.",
+          "measure": "Disease Control Rate (DCR)",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "description": "Duration of Response (DOR) : defined as the period from the date when tumor response is first recorded to the date when objective tumor progression is first recorded or the date of death.",
+          "measure": "Duration of Response (DOR)",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "description": "TEAE is defined as any unfavorable and unintended change in the structure, function, or chemistry of the body temporally emerging, or any worsening (i.e., any clinically significant adverse change in frequency and/or intensity) of a pre-existing condition during the treatment of BL-B01D1. The type, frequency and severity of TEAE will be evaluated during the treatment of BL-B01D1.",
+          "measure": "Treatment Emergent Adverse Event (TEAE)",
+          "timeFrame": "Up to approximately 24 months"
+        },
+        {
+          "description": "Frequency of anti-BL-B01D1 antibody (ADA) will be investigated.",
+          "measure": "Anti-drug antibody (ADA)",
+          "timeFrame": "Up to approximately 24 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Zhao Y, Zhao H, Wang Q, Yang K, Li Y, Fu Z, Yang W, He Z, Wang Y, Ma Y, Yang Y, Fang W, Xiao S, Zhu H, Zhu Y, Zhang L, Huang Y. Izalontamab Brengitecan (Iza-Bren), a First-in-Class EGFR-HER3 Bispecific Antibody-Drug Conjugate in Extensive-Stage Small Cell Lung Cancer: Results From a Phase Ib Study. J Clin Oncol. 2026 Jul 24:JCO2600243. doi: 10.1200/JCO-26-00243. Online ahead of print.",
+          "pmid": "42497381",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Baili-Bio (Chengdu) Pharmaceutical Co., Ltd."
+        }
+      ],
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Sichuan Baili Pharmaceutical Co., Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2026-12",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-04-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-04-15",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2026-12",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2024-08-07",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-04",
+      "studyFirstPostDateStruct": {
+        "date": "2024-07-15",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-07-08",
+      "studyFirstSubmitQcDate": "2024-07-08"
+    }
+  }
+}

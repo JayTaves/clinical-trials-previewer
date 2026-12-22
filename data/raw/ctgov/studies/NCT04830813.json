@@ -1,0 +1,261 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000705608",
+          "term": "chiauranib"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients take Chiauranib capsules 50mg, orally once daily, 21 days as a cycle until objective disease progression.",
+          "interventionNames": [
+            "Drug: Chiauranib"
+          ],
+          "label": "Chiauranib",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants received Chiauranib placebo capsule matching Chiauranib orally once daily until objective disease progression.",
+          "interventionNames": [
+            "Drug: Placebo"
+          ],
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Chiauranib"
+          ],
+          "description": "Patients take Chiauranib capsules 50mg, orally once daily, 21 days as a cycle until objective disease progression.",
+          "name": "Chiauranib",
+          "otherNames": [
+            "CS2164"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo"
+          ],
+          "description": "Participants received Chiauranib placebo capsule matching Chiauranib orally once daily until objective disease progression.",
+          "name": "Placebo",
+          "otherNames": [
+            "Simulation tablet of Chiauranib"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "Cancer Hospital, Chinese Academy of Medical Sciences",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "state": "Beijing Municipality",
+          "zip": "100000"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Chiauranib , which simultaneously targets against VEGFR/Aurora B/CSF-1R, several key kinases involved in tumor angiogenesis, tumor cell mitosis, and chronic inflammatory microenvironment.",
+      "detailedDescription": "Chiauranib is a novel orally active multi-target inhibitor that simultaneously inhibits the angiogenesis-related kinases (VEGFR2, VEGFR1, VEGFR3, PDGFRa and c-Kit), mitosis-related kinase Aurora B and chronic inflammationrelated kinase CSF-1R in a high potency manner with the IC50 at a single-digit nanomolar range. In particular, Chiauranib showed very high selectivity in the kinase inhibition profile with little activity on off-target non-receptor kinases, proteins, GPCR and ion channels, indicative of a better drug safety profile in terms of clinical relevance.\n\nIn July 2017, the sponsor initiated a phase Ib/II trial (CAR105). As of October 9, 2020, a total of 42 subjects entered the safety analysis and 41 subjects entered the efficacy analysis. The results of the phased trial analysis show the preliminary efficacy of this product in the treatment of SCLC at ≥3 lines.\n\nThis clinical trial is studying the efficacy and safety of chiauranib works in treating patients with relapsed or refractory small cell lung cancer, in the meantime, exploreing the latent biomarkers accompany with chiauranib, as well as the relevancy of which and clinical benefit."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 184,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female, age ≥ 18 years and ≤75 years;\n* Cytologically or histologically confirmed small cell lung cancer;\n* Patients have received at least 2 different systemic chemotherapy regimens (contained platinum based regimen) , and progressed or relapsed\n* At least one measurable lesion that can be accurately assessed ( RECIST1.1 criteria). If the only site of measurable disease is in a previously irradiated area, the patient must have documented progression of disease in this area.\n* Eastern Cooperative Oncology Group (ECOG) Performance Status of 0 or 1.\n* Laboratory criteria are as follows:\n\n  * Complete blood count: absolute neutrophil count (ANC) ≥1.5×10\\^9/L ; platelets ≥75×10\\^9/L; hemoglobin (Hb) ≥80g/L ;\n  * Biochemistry test: total bilirubin≤1.5×ULN; alanine aminotransferase (ALT) , aspartate aminotransferase(AST)≤2.5×ULN(ALT,AST≦5×ULN if liver involved); serum creatinine(cr)≤1.5×ULN;\n  * Coagulation test: International Normalized Ratio (INR) \\< 1.5.\n* Life expectancy of at least 3 months.\n* All patients must have given signed, informed consent prior to registration on study.\n\nExclusion Criteria:\n\n* Patients who known to brain metastases with neurological symptoms;\n* Screening period imaging shows that the tumor has invaded the periphery of important blood vessels or the investigator judges that the tumor is likely to invade important blood vessels and cause hemorrhage during the trial\n* Pleural fluid, ascites, pericardial effusion with clinical symptoms or need to be drained during the screening period\n* Patients with second primary cancer, except: adequately treated basal cell or squamous cell skin cancer, curatively treated in-situ cancer of the cervix, unless received curative treatment and with documented evidence of no recurrence during the past five years\n* Patients who have been used aurora kinase inhibitors, or VEGF/VEGFR inhibitors\n* Patients have used any anti-cancer therapy, including adiotherapy, chemotherapy, immunotherapy, target therapy, and other anti-tumor treatments within 28 days before the first dose\n* Patients have used experimental drugs or devices within 28 days before the first dose\n* Patients received major surgical operations within 28 days before the first dose, or patients with serious non-healing wounds, ulcer or fracture at the time of screening\n* With the exception of alopecia, any ongoing toxicities (\\>CTCAE grade 1) caused by previous cancer therapy\n* Patients with uncontrolled or significant cardiovascular disease, including:\n\n  * Grade II or higher Congestive heart failure, unstable angina pectoris, myocardial infarction (NYHA Classification) within 6 months prior to study entry; or arrhythmia requiring treatment, or Left Ventricular Ejection Fraction (LVEF) \\< 50% during screening stage.\n  * Primary cardiomyopathy (dilated cardiomyopathy, hypertrophic cardiomyocyte, arrhythmogenic right ventricular cardiomyopathy, restrictive cardiomyopathy, et,al).\n  * History of significant QT interval prolongation, or Corrected QT Interval QTc≥450ms(male),QTc≥470ms（female）at screening.\n  * patient's treatment record of using at least 2 antihypertensive drugs at the same Within 14 days before the first dose, or uncontrolled hypertension (\\> 140/90 mmHg) during the screening period.\n* Obstructive atelectasis that requires chest radiotherapy or surgery during the screening period or CT or MRI of the chest during the screening period shows interstitial lung disease or pulmonary fibrosis or lung inflammation that requires treatment, or within 6 months before the first dose history of pneumonia requiring oral or intravenous steroid treatment\n* Patients with factors that could affect oral medication (such as dysphagia，chronic diarrhea, intestinal obstruction, After small bowel resection,etc), or undergone gastrectomy, or history of gastrointestinal perforation\n* Proteinuria positive(≥1g/24h)\n* Active bleeding within 2 months before the first dose, or anticoagulant drugs are being taken during the screening period, or the investigator judges that there is a high risk of bleeding during the screening period\n* History of deep vein thrombosis or pulmonary embolism within 6 months before the first dose\n* Active infections that require systemic treatment (oral, intravenous infusion) during the screening period\n* Screening for HIV antibody positive\n* Screening test for hepatitis B surface antigen (HBsAg) or hepatitis B core antibody (HBcAb) positive with virus replication, hepatitis C antibody (HCV-Ab) positive with virus replication\n* Any mental or cognitive disorder, that would impair the ability to understand the informed consent document, or the compliance of study\n* Candidates with drug and alcohol abuse\n* Women of childbearing potential not willing to use and utilize an adequate method of contraception (such as intrauterine device, contraceptive and condom) throughout treatment and for at least 12 weeks after the last dose; pregnant or breastfeeding women; the result of urine pregnancy test was positive at screening; Man participants not willing to use and utilize an adequate method of contraception throughout treatment.\n* Any other condition which is inappropriate for the study according to investigators' judgment.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Phase 3 Clinical Study of Chiauranib Capsule in Patients With Small-cell Lung Cancer",
+      "nctId": "NCT04830813",
+      "officialTitle": "A Randomized, Double-blind, Placebo-controlled, Multicenter Phase 3 Clinical Study of Chiauranib Capsule in Patients With Progressed or Relapsed Small-cell Lung Cancer After 2 Lines Chemotherapy (CHIS)",
+      "orgStudyIdInfo": {
+        "id": "CAR302"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Chipscreen Biosciences, Ltd."
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Progression-free survival",
+          "measure": "PFS",
+          "timeFrame": "From date of the first dose of study drug until the date of first documented progression or relapse or date of death from any cause, whichever came first, assessed up to 24 months"
+        },
+        {
+          "description": "Overall survival",
+          "measure": "OS",
+          "timeFrame": "From date of the first dose of study drug until the date of death from any cause, assessed up to 24 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Objective reponse rate",
+          "measure": "ORR",
+          "timeFrame": "Up to a minimum 24 weeks after the last participant's first dose, or progression, or 75% subjects died"
+        },
+        {
+          "description": "Duration of response",
+          "measure": "DOR",
+          "timeFrame": "from the date of first documented objective response until the date of first documented progression or date of death from any cause, whichever came first, assessed up to 24 months"
+        },
+        {
+          "description": "Disease-control rate",
+          "measure": "DCR",
+          "timeFrame": "Up to a minimum 24 weeks after the last participant's first dose, or progression, or 75% subjects died"
+        },
+        {
+          "description": "Safety",
+          "measure": "percentage of AEs",
+          "timeFrame": "28 days after the last participant 's last medication or new anti-tumor therapy"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Chipscreen Biosciences, Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2024-04-01",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-12-09",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-12-04",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2024-04-01",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2021-03-05",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-11",
+      "studyFirstPostDateStruct": {
+        "date": "2021-04-05",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-03-29",
+      "studyFirstSubmitQcDate": "2021-03-31"
+    }
+  }
+}

@@ -1,0 +1,872 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D014057",
+          "term": "Tomography, X-Ray Computed"
+        },
+        {
+          "id": "D007090",
+          "term": "Image Interpretation, Computer-Assisted"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D011856",
+          "term": "Radiographic Image Enhancement"
+        },
+        {
+          "id": "D007089",
+          "term": "Image Enhancement"
+        },
+        {
+          "id": "D010781",
+          "term": "Photography"
+        },
+        {
+          "id": "D011859",
+          "term": "Radiography"
+        },
+        {
+          "id": "D014056",
+          "term": "Tomography, X-Ray"
+        },
+        {
+          "id": "D014054",
+          "term": "Tomography"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D036542",
+          "term": "Tomography, Spiral Computed"
+        },
+        {
+          "id": "D003952",
+          "term": "Diagnostic Imaging"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Device: low-dose helical computed tomography"
+          ],
+          "label": "Low-Dose CT",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Device: chest radiography"
+          ],
+          "label": "Chest X-ray",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Low-Dose CT"
+          ],
+          "description": "A LDCT is a computerized tomography image with low-dose technique without contrast. The scan is done from the neck to the diaphragm in one breath-hold.",
+          "name": "low-dose helical computed tomography",
+          "otherNames": [
+            "LDCT"
+          ],
+          "type": "DEVICE"
+        },
+        {
+          "armGroupLabels": [
+            "Chest X-ray"
+          ],
+          "description": "The chest x-ray in this study was a single posterior-anterior film done with the participant upright.",
+          "name": "chest radiography",
+          "otherNames": [
+            "CXR"
+          ],
+          "type": "DEVICE"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer"
+      ],
+      "keywords": [
+        "small cell lung cancer",
+        "non-small cell lung cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Birmingham",
+          "country": "United States",
+          "facility": "University of Alabama at Birmingham",
+          "geoPoint": {
+            "lat": 33.52066,
+            "lon": -86.80249
+          },
+          "state": "Alabama",
+          "zip": "35233"
+        },
+        {
+          "city": "La Jolla",
+          "country": "United States",
+          "facility": "Univeristy of California, San Diego",
+          "geoPoint": {
+            "lat": 32.84727,
+            "lon": -117.2742
+          },
+          "state": "California",
+          "zip": "92093-0658"
+        },
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "Jonsson Comprehensive Cancer Center, UCLA",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90095-1781"
+        },
+        {
+          "city": "Denver",
+          "country": "United States",
+          "facility": "University of Colorado Denver",
+          "geoPoint": {
+            "lat": 39.73915,
+            "lon": -104.9847
+          },
+          "state": "Colorado",
+          "zip": "80262"
+        },
+        {
+          "city": "Washington D.C.",
+          "country": "United States",
+          "facility": "Georgetown University Medical Center",
+          "geoPoint": {
+            "lat": 38.89511,
+            "lon": -77.03637
+          },
+          "state": "District of Columbia",
+          "zip": "20007"
+        },
+        {
+          "city": "Jacksonville",
+          "country": "United States",
+          "facility": "Mayo Clinic",
+          "geoPoint": {
+            "lat": 30.33218,
+            "lon": -81.65565
+          },
+          "state": "Florida",
+          "zip": "32224"
+        },
+        {
+          "city": "Tampa",
+          "country": "United States",
+          "facility": "H. Lee Moffitt Cancer Center and Research Institute",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          },
+          "state": "Florida",
+          "zip": "33612-9497"
+        },
+        {
+          "city": "Atlanta",
+          "country": "United States",
+          "facility": "Emory University School of Medicine",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          },
+          "state": "Georgia",
+          "zip": "30322"
+        },
+        {
+          "city": "Honolulu",
+          "country": "United States",
+          "facility": "Pacific Health Research & Education Institute",
+          "geoPoint": {
+            "lat": 21.30694,
+            "lon": -157.85833
+          },
+          "state": "Hawaii",
+          "zip": "96813"
+        },
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "Northwestern University",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "zip": "60611"
+        },
+        {
+          "city": "Iowa City",
+          "country": "United States",
+          "facility": "University of Iowa",
+          "geoPoint": {
+            "lat": 41.66113,
+            "lon": -91.53017
+          },
+          "state": "Iowa",
+          "zip": "52242-1011"
+        },
+        {
+          "city": "Louisville",
+          "country": "United States",
+          "facility": "Jewish Hopsital Heart and Lung Institute",
+          "geoPoint": {
+            "lat": 38.25424,
+            "lon": -85.75941
+          },
+          "state": "Kentucky",
+          "zip": "40202"
+        },
+        {
+          "city": "New Orleans",
+          "country": "United States",
+          "facility": "Ochsner Medical Foundation Hospital",
+          "geoPoint": {
+            "lat": 29.95465,
+            "lon": -90.07507
+          },
+          "state": "Louisiana",
+          "zip": "70121"
+        },
+        {
+          "city": "Baltimore",
+          "country": "United States",
+          "facility": "Johns Hopkins University",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          },
+          "state": "Maryland",
+          "zip": "21231"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Brigham and Women's Hospital",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02115"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Beth Israel Deaconess Medical Center",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02215"
+        },
+        {
+          "city": "Ann Arbor",
+          "country": "United States",
+          "facility": "University of Michigan Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 42.27756,
+            "lon": -83.74088
+          },
+          "state": "Michigan",
+          "zip": "48109-0942"
+        },
+        {
+          "city": "Detroit",
+          "country": "United States",
+          "facility": "Henry Ford Health System",
+          "geoPoint": {
+            "lat": 42.33143,
+            "lon": -83.04575
+          },
+          "state": "Michigan",
+          "zip": "48202"
+        },
+        {
+          "city": "Minneapolis",
+          "country": "United States",
+          "facility": "University of Minnesota School of Public Health",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          },
+          "state": "Minnesota",
+          "zip": "55455"
+        },
+        {
+          "city": "Rochester",
+          "country": "United States",
+          "facility": "Mayo Clinic Cancer Center",
+          "geoPoint": {
+            "lat": 44.02163,
+            "lon": -92.4699
+          },
+          "state": "Minnesota",
+          "zip": "55905"
+        },
+        {
+          "city": "St Louis",
+          "country": "United States",
+          "facility": "Washington University School of Medicine",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          },
+          "state": "Missouri",
+          "zip": "63108"
+        },
+        {
+          "city": "Lebanon",
+          "country": "United States",
+          "facility": "Dartmouth-Hitchcock Medical Center",
+          "geoPoint": {
+            "lat": 43.64229,
+            "lon": -72.25176
+          },
+          "state": "New Hampshire",
+          "zip": "03756-0002"
+        },
+        {
+          "city": "Hamilton",
+          "country": "United States",
+          "facility": "Cancer Institute of New Jersey at Hamilton",
+          "geoPoint": {
+            "lat": 40.20706,
+            "lon": -74.08125
+          },
+          "state": "New Jersey",
+          "zip": "08690"
+        },
+        {
+          "city": "Winston-Salem",
+          "country": "United States",
+          "facility": "Wake Forest University",
+          "geoPoint": {
+            "lat": 36.09986,
+            "lon": -80.24422
+          },
+          "state": "North Carolina",
+          "zip": "27106"
+        },
+        {
+          "city": "Youngstown",
+          "country": "United States",
+          "facility": "St Elizabeth Health Center",
+          "geoPoint": {
+            "lat": 41.09978,
+            "lon": -80.64952
+          },
+          "state": "Ohio",
+          "zip": "44504"
+        },
+        {
+          "city": "Philadelphia",
+          "country": "United States",
+          "facility": "University of Pennsylvania Medical Center",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          },
+          "state": "Pennsylvania",
+          "zip": "19104"
+        },
+        {
+          "city": "Pittsburgh",
+          "country": "United States",
+          "facility": "University of Pittsburgh Medical Center",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          },
+          "state": "Pennsylvania",
+          "zip": "15236"
+        },
+        {
+          "city": "Providence",
+          "country": "United States",
+          "facility": "Brown University, Rhode Island Hospital",
+          "geoPoint": {
+            "lat": 41.82399,
+            "lon": -71.41283
+          },
+          "state": "Rhode Island",
+          "zip": "02908-4735"
+        },
+        {
+          "city": "Charleston",
+          "country": "United States",
+          "facility": "Medical University of South Carolina",
+          "geoPoint": {
+            "lat": 32.77632,
+            "lon": -79.93275
+          },
+          "state": "South Carolina",
+          "zip": "29425"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Vanderbilt University",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37232-6838"
+        },
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "University of Texas - MD Anderson Cancer Center",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "zip": "77030-4009"
+        },
+        {
+          "city": "Salt Lake City",
+          "country": "United States",
+          "facility": "University of Utah Health Sciences Center",
+          "geoPoint": {
+            "lat": 40.76078,
+            "lon": -111.89105
+          },
+          "state": "Utah",
+          "zip": "84112"
+        },
+        {
+          "city": "Marshfield",
+          "country": "United States",
+          "facility": "Marshfield Clinic Research Foundation",
+          "geoPoint": {
+            "lat": 44.66885,
+            "lon": -90.1718
+          },
+          "state": "Wisconsin",
+          "zip": "54449"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "RATIONALE: Effective screening tests should help doctors detect lung cancer early and plan curative treatment. It is not yet known whether low-dose helical computed tomography (LDCT) screening is more effective than chest radiography (CXR) screening in reducing death from lung cancer.\n\nPURPOSE: Randomized clinical trial to compare the effectiveness of LDCT scan with that of CXR in screening individuals who are at high risk for developing lung cancer.",
+      "detailedDescription": "OBJECTIVES:\n\n* Compare whether screening with low-dose helical CT scan vs chest x-ray reduces lung cancer-specific mortality in participants who are at high risk for developing lung cancer.\n\nOUTLINE:\n\nNLST participants were randomized to either low-dose helical CT or chest x-ray in equal proportions. A total of 53,454 participants were enrolled (26,722 in low-dose CT and 26,732 in chest radiography) at 33 screening centers across the United States. Screening was offered three times (at baseline and two annual follow-up examinations). The primary endpoint of the study was lung cancer mortality. The study arms were compared with regard to overall mortality, lung cancer incidence, and screening-related complications.\n\nAll low-dose scanners and chest x-ray machines were certified for use and met NLST protocol requirements and American College of Radiology guidelines. Low-dose CT acquisitions and chest radiographs were interpreted by trained radiologists. Participants and their health care provider were informed of study examination results. Participants with abnormalities suspicious for lung cancer were contacted for information regarding diagnostic evaluation. Medical records were collected on diagnostic evaluation, medical complications, and initial treatment.\n\nParticipants were then contacted at least annually by mail or telephone.\n\nThe National Lung Screening Trial (NLST) represents the union of two NCI-sponsored efforts, the NCI Lung Screening Study and the American College of Radiology Imaging Network (ACRIN)."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "SCREENING"
+      },
+      "enrollmentInfo": {
+        "count": 53454,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age 55-74 years (pack-years = packs per day \\* years smoked)\n* 30 or more pack-years of cigarette smoking history\n* Former smokers: quit smoking within the previous 15 years\n* Ability to lie on the back with arms raised over the head\n* Signed informed consent form\n\nExclusion Criteria:\n\n* Metallic implants or devices in the chest or back, such as pacemakers or Harrington fixation rods\n* Treatment for, or evidence of, any cancer other than nonmelanoma skin cancer or carcinoma in situ (with the exception of transitional cell carcinoma in situ or bladder carcinoma in situ) in the 5 years prior to eligibility assessment\n* History of lung cancer\n* History of removal of any portion of the lung, excluding needle biopsy\n* Requirement for home oxygen supplementation\n* Participation in another cancer screening trial\n* Participation in a cancer prevention study, other than a smoking cessation study\n* Unexplained weight loss of more than 15 pounds in the 12 months prior to eligibility assessment\n* Recent hemoptysis\n* Pneumonia or acute respiratory infection treated with antibiotics in the 12 weeks prior to eligibility assessment\n* Chest CT examination in the 18 months prior to eligibility assessment",
+      "healthyVolunteers": true,
+      "maximumAge": "74 Years",
+      "minimumAge": "55 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "NLST",
+      "briefTitle": "National Lung Screening Trial (NLST) Screening",
+      "nctId": "NCT00047385",
+      "nctIdAliases": [
+        "NCT00028808"
+      ],
+      "officialTitle": "National Lung Screening Trial A Randomized Trial Comparing Low-dose Helical CT With Chest Xray for Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "NCI-2012-02002"
+      },
+      "organization": {
+        "class": "NIH",
+        "fullName": "National Cancer Institute (NCI)"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "U01CA079778",
+          "link": "https://reporter.nih.gov/quickSearch/U01CA079778",
+          "type": "NIH"
+        },
+        {
+          "id": "U01CA080098",
+          "link": "https://reporter.nih.gov/quickSearch/U01CA080098",
+          "type": "NIH"
+        },
+        {
+          "id": "N1CN25476A-85-0-1",
+          "link": "https://reporter.nih.gov/quickSearch/N1CN25476A-85-0-1",
+          "type": "NIH"
+        },
+        {
+          "domain": "10 contracts to NCI",
+          "id": "NIH/NCI",
+          "type": "OTHER"
+        },
+        {
+          "domain": "PDQ [Physician Database Query]",
+          "id": "CDR0000257938",
+          "type": "REGISTRY"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Lung cancer deaths confirmed in participants by Endpoint Verification if available, otherwise by death certificate.",
+          "measure": "Lung Cancer Deaths",
+          "timeFrame": "All events through December 31, 2009; median follow-up 6.5 years."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Deaths from all causes were compared between the low-dose CT group and the chest radiography group among all randomized participants.",
+          "measure": "Deaths From All Causes in All Randomized Participants.",
+          "timeFrame": "All events through December 31, 2009; median follow-up 6.5 years."
+        },
+        {
+          "description": "Lung cancer diagnoses confirmed by medical record abstraction.",
+          "measure": "Lung Cancer Diagnoses",
+          "timeFrame": "All events through December 31, 2009; median follow-up 6.5 years"
+        },
+        {
+          "description": "Number of participants who experienced complications during diagnostic work-up of a screening CT or CXR that was suspicious for lung cancer.",
+          "measure": "Complications of Diagnostic Evaluation Following a Positive Screening Test.",
+          "timeFrame": "One year from screening examination"
+        },
+        {
+          "description": "Results of radiologist's interpretation of images from LDCT or CXR screening exam at T0.",
+          "measure": "T0 (Baseline) Screening Results",
+          "timeFrame": "T0 (at study entry)"
+        },
+        {
+          "description": "Results of radiologist's interpretation of images from LDCT or CXR screening exam at T1. Includes a comparison with images from T0 screen.",
+          "measure": "T1 Screening Results",
+          "timeFrame": "T1 (one year after entry)"
+        },
+        {
+          "description": "Results of radiologist's interpretation of images from LDCT or CXR screening exam at T2. Includes a comparison with images from T0 and T1 screens.",
+          "measure": "T2 Screening Results",
+          "timeFrame": "T2 (two years after entry)"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "National Lung Screening Trial Research Team; Aberle DR, Berg CD, Black WC, Church TR, Fagerstrom RM, Galen B, Gareen IF, Gatsonis C, Goldin J, Gohagan JK, Hillman B, Jaffe C, Kramer BS, Lynch D, Marcus PM, Schnall M, Sullivan DC, Sullivan D, Zylak CJ. The National Lung Screening Trial: overview and study design. Radiology. 2011 Jan;258(1):243-53. doi: 10.1148/radiol.10091808. Epub 2010 Nov 2.",
+          "pmid": "21045183",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Cody DD, Kim HJ, Cagnon CH, Larke FJ, McNitt-Gray MM, Kruger RL, Flynn MJ, Seibert JA, Judy PF, Wu X. Normalized CT dose index of the CT scanners used in the National Lung Screening Trial. AJR Am J Roentgenol. 2010 Jun;194(6):1539-46. doi: 10.2214/AJR.09.3268.",
+          "pmid": "20489094",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Clark KW, Gierada DS, Marquez G, Moore SM, Maffitt DR, Moulton JD, Wolfsberger MA, Koppel P, Phillips SR, Prior FW. Collecting 48,000 CT exams for the lung screening study of the National Lung Screening Trial. J Digit Imaging. 2009 Dec;22(6):667-80. doi: 10.1007/s10278-008-9145-9. Epub 2008 Sep 6.",
+          "pmid": "18777192",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Gierada DS, Garg K, Nath H, Strollo DC, Fagerstrom RM, Ford MB. CT quality assurance in the lung screening study component of the National Lung Screening Trial: implications for multicenter imaging trials. AJR Am J Roentgenol. 2009 Aug;193(2):419-24. doi: 10.2214/AJR.08.1995.",
+          "pmid": "19620438",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "National Lung Screening Trial Research Team; Aberle DR, Adams AM, Berg CD, Black WC, Clapp JD, Fagerstrom RM, Gareen IF, Gatsonis C, Marcus PM, Sicks JD. Reduced lung-cancer mortality with low-dose computed tomographic screening. N Engl J Med. 2011 Aug 4;365(5):395-409. doi: 10.1056/NEJMoa1102873. Epub 2011 Jun 29.",
+          "pmid": "21714641",
+          "type": "RESULT"
+        },
+        {
+          "citation": "Singh S, Pinsky P, Fineberg NS, Gierada DS, Garg K, Sun Y, Nath PH. Evaluation of reader variability in the interpretation of follow-up CT scans at lung cancer screening. Radiology. 2011 Apr;259(1):263-70. doi: 10.1148/radiol.10101254. Epub 2011 Jan 19.",
+          "pmid": "21248232",
+          "type": "RESULT"
+        },
+        {
+          "citation": "National Lung Screening Trial Research Team; Aberle DR, Adams AM, Berg CD, Clapp JD, Clingan KL, Gareen IF, Lynch DA, Marcus PM, Pinsky PF. Baseline characteristics of participants in the randomized national lung screening trial. J Natl Cancer Inst. 2010 Dec 1;102(23):1771-9. doi: 10.1093/jnci/djq434. Epub 2010 Nov 22.",
+          "pmid": "21119104",
+          "type": "RESULT"
+        },
+        {
+          "citation": "Park ER, Ostroff JS, Rakowski W, Gareen IF, Diefenbach MA, Feibelmann S, Rigotti NA. Risk perceptions among participants undergoing lung cancer screening: baseline results from the National Lung Screening Trial. Ann Behav Med. 2009 Jun;37(3):268-79. doi: 10.1007/s12160-009-9112-9. Epub 2009 Aug 27.",
+          "pmid": "19711141",
+          "type": "RESULT"
+        },
+        {
+          "citation": "Gierada DS, Pilgram TK, Ford M, Fagerstrom RM, Church TR, Nath H, Garg K, Strollo DC. Lung cancer: interobserver agreement on interpretation of pulmonary findings at low-dose CT screening. Radiology. 2008 Jan;246(1):265-72. doi: 10.1148/radiol.2461062097. Epub 2007 Nov 16.",
+          "pmid": "18024436",
+          "type": "RESULT"
+        },
+        {
+          "citation": "Fan Y, Wang Y, Li X, Wu H, Pan H, Jiang Y, Meng Z, Wang J, Chen J, Zhou Q, Qiao Y. Stage shift, histological differentiation, and survival patterns of lung squamous cell carcinoma versus adenocarcinoma in low-dose CT screening. Cancer Epidemiol. 2026 Aug 11;104:103197. doi: 10.1016/j.canep.2026.103197. Online ahead of print.",
+          "pmid": "42580153",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Langenbach IL, Hadzic I, Zeleznik R, Langenbach MC, Maintz D, Mayrhofer T, Lu MT, Aerts HJWL, Foldyna B. Association of Epicardial Adipose Tissue Changes on Serial Chest CT Scans with Mortality: Insights from the National Lung Screening Trial. Radiology. 2025 Feb;314(2):e240473. doi: 10.1148/radiol.240473.",
+          "pmid": "39964263",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Zhong D, Sidorenkov G, Jacobs C, de Jong PA, Gietema HA, Stadhouders R, Nackaerts K, Aerts JG, Prokop M, Groen HJM, de Bock GH, Vliegenthart R, Heuvelmans MA. Lung Nodule Management in Low-Dose CT Screening for Lung Cancer: Lessons from the NELSON Trial. Radiology. 2024 Oct;313(1):e240535. doi: 10.1148/radiol.240535.",
+          "pmid": "39436294",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Marcinkiewicz AM, Buchwald M, Shanbhag A, Bednarski BP, Killekar A, Miller RJH, Builoff V, Lemley M, Berman DS, Dey D, Slomka PJ. AI for Multistructure Incidental Findings and Mortality Prediction at Chest CT in Lung Cancer Screening. Radiology. 2024 Sep;312(3):e240541. doi: 10.1148/radiol.240541.",
+          "pmid": "39287522",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Miller RJH, Killekar A, Shanbhag A, Bednarski B, Michalowska AM, Ruddy TD, Einstein AJ, Newby DE, Lemley M, Pieszko K, Van Kriekinge SD, Kavanagh PB, Liang JX, Huang C, Dey D, Berman DS, Slomka PJ. Predicting mortality from AI cardiac volumes mass and coronary calcium on chest computed tomography. Nat Commun. 2024 Mar 29;15(1):2747. doi: 10.1038/s41467-024-46977-3.",
+          "pmid": "38553462",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Venkadesh KV, Aleef TA, Scholten ET, Saghir Z, Silva M, Sverzellati N, Pastorino U, van Ginneken B, Prokop M, Jacobs C. Prior CT Improves Deep Learning for Malignancy Risk Estimation of Screening-detected Pulmonary Nodules. Radiology. 2023 Aug;308(2):e223308. doi: 10.1148/radiol.223308.",
+          "pmid": "37526548",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Xu K, Khan MS, Li TZ, Gao R, Terry JG, Huo Y, Lasko TA, Carr JJ, Maldonado F, Landman BA, Sandler KL. AI Body Composition in Lung Cancer Screening: Added Value Beyond Lung Cancer Detection. Radiology. 2023 Jul;308(1):e222937. doi: 10.1148/radiol.222937.",
+          "pmid": "37489991",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Kinsey CM, Billatos E, Mori V, Tonelli B, Cole BF, Duan F, Marques H, de la Bruere I, Onieva J, San Jose Estepar R, Cleveland A, Idelkope D, Stevenson C, Bates JHT, Aberle D, Spira A, Washko G, San Jose Estepar R. A simple assessment of lung nodule location for reduction in unnecessary invasive procedures. J Thorac Dis. 2021 Jul;13(7):4207-4216. doi: 10.21037/jtd-20-3093.",
+          "pmid": "34422349",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Tammemagi MC, Ten Haaf K, Toumazis I, Kong CY, Han SS, Jeon J, Commins J, Riley T, Meza R. Development and Validation of a Multivariable Lung Cancer Risk Prediction Model That Includes Low-Dose Computed Tomography Screening Results: A Secondary Analysis of Data From the National Lung Screening Trial. JAMA Netw Open. 2019 Mar 1;2(3):e190204. doi: 10.1001/jamanetworkopen.2019.0204.",
+          "pmid": "30821827",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Wong JYY, Bassig BA, Seow WJ, Hu W, Ji BT, Blair A, Silverman DT, Lan Q. Lung cancer risk in welders and foundry workers with a history of heavy smoking in the USA: The National Lung Screening Trial. Occup Environ Med. 2017 Jun;74(6):440-448. doi: 10.1136/oemed-2016-104168. Epub 2017 Jan 9.",
+          "pmid": "28069970",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Patz EF Jr, Greco E, Gatsonis C, Pinsky P, Kramer BS, Aberle DR. Lung cancer incidence and mortality in National Lung Screening Trial participants who underwent low-dose CT prevalence screening: a retrospective cohort analysis of a randomised, multicentre, diagnostic screening trial. Lancet Oncol. 2016 May;17(5):590-9. doi: 10.1016/S1470-2045(15)00621-X. Epub 2016 Mar 18.",
+          "pmid": "27009070",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Marcus PM, Doria-Rose VP, Gareen IF, Brewer B, Clingan K, Keating K, Rosenbaum J, Rozjabek HM, Rathmell J, Sicks J, Miller AB. Did death certificates and a death review process agree on lung cancer cause of death in the National Lung Screening Trial? Clin Trials. 2016 Aug;13(4):434-8. doi: 10.1177/1740774516638345. Epub 2016 Mar 22.",
+          "pmid": "27006427",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Tanner NT, Gebregziabher M, Hughes Halbert C, Payne E, Egede LE, Silvestri GA. Racial Differences in Outcomes within the National Lung Screening Trial. Implications for Widespread Implementation. Am J Respir Crit Care Med. 2015 Jul 15;192(2):200-8. doi: 10.1164/rccm.201502-0259OC.",
+          "pmid": "25928649",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Clark MA, Gorelick JJ, Sicks JD, Park ER, Graham AL, Abrams DB, Gareen IF. The Relations Between False Positive and Negative Screens and Smoking Cessation and Relapse in the National Lung Screening Trial: Implications for Public Health. Nicotine Tob Res. 2016 Jan;18(1):17-24. doi: 10.1093/ntr/ntv037. Epub 2015 Mar 6.",
+          "pmid": "25746779",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Black WC. Computed tomography screening for lung cancer in the National Lung Screening Trial: a cost-effectiveness analysis. J Thorac Imaging. 2015 Mar;30(2):79-87. doi: 10.1097/RTI.0000000000000136.",
+          "pmid": "25635704",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Black WC, Gareen IF, Soneji SS, Sicks JD, Keeler EB, Aberle DR, Naeim A, Church TR, Silvestri GA, Gorelick J, Gatsonis C; National Lung Screening Trial Research Team. Cost-effectiveness of CT screening in the National Lung Screening Trial. N Engl J Med. 2014 Nov 6;371(19):1793-802. doi: 10.1056/NEJMoa1312547.",
+          "pmid": "25372087",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Osinusi A, Kohli A, Marti MM, Nelson A, Zhang X, Meissner EG, Silk R, Townsend K, Pang PS, Subramanian GM, McHutchison JG, Fauci AS, Masur H, Kottilil S. Re-treatment of chronic hepatitis C virus genotype 1 infection after relapse: an open-label pilot study. Ann Intern Med. 2014 Nov 4;161(9):634-8. doi: 10.7326/M14-1211.",
+          "pmid": "25364884",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Pinsky PF, Gierada DS, Hocking W, Patz EF Jr, Kramer BS. National Lung Screening Trial findings by age: Medicare-eligible versus under-65 population. Ann Intern Med. 2014 Nov 4;161(9):627-33. doi: 10.7326/M14-1484.",
+          "pmid": "25199624",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Aberle DR, DeMello S, Berg CD, Black WC, Brewer B, Church TR, Clingan KL, Duan F, Fagerstrom RM, Gareen IF, Gatsonis CA, Gierada DS, Jain A, Jones GC, Mahon I, Marcus PM, Rathmell JM, Sicks J; National Lung Screening Trial Research Team. Results of the two incidence screenings in the National Lung Screening Trial. N Engl J Med. 2013 Sep 5;369(10):920-31. doi: 10.1056/NEJMoa1208962.",
+          "pmid": "24004119",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "National Lung Screening Trial Research Team; Church TR, Black WC, Aberle DR, Berg CD, Clingan KL, Duan F, Fagerstrom RM, Gareen IF, Gierada DS, Jones GC, Mahon I, Marcus PM, Sicks JD, Jain A, Baum S. Results of initial low-dose computed tomographic screening for lung cancer. N Engl J Med. 2013 May 23;368(21):1980-91. doi: 10.1056/NEJMoa1209120.",
+          "pmid": "23697514",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Singh SP, Gierada DS, Pinsky P, Sanders C, Fineberg N, Sun Y, Lynch D, Nath H. Reader variability in identifying pulmonary nodules on chest radiographs from the national lung screening trial. J Thorac Imaging. 2012 Jul;27(4):249-54. doi: 10.1097/RTI.0b013e318256951e.",
+          "pmid": "22627615",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Matsuoka S, Washko GR, Dransfield MT, Yamashiro T, San Jose Estepar R, Diaz A, Silverman EK, Patz S, Hatabu H. Quantitative CT measurement of cross-sectional area of small pulmonary vessel in COPD: correlations with emphysema and airflow limitation. Acad Radiol. 2010 Jan;17(1):93-9. doi: 10.1016/j.acra.2009.07.022. Epub 2009 Sep 30.",
+          "pmid": "19796970",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Dransfield MT, Washko GR, Foreman MG, Estepar RS, Reilly J, Bailey WC. Gender differences in the severity of CT emphysema in COPD. Chest. 2007 Aug;132(2):464-70. doi: 10.1378/chest.07-0863. Epub 2007 Jun 15.",
+          "pmid": "17573503",
+          "type": "DERIVED"
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "Web site for additional information",
+          "url": "http://www.cancer.gov/nlst"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "NETWORK",
+          "name": "American College of Radiology Imaging Network"
+        }
+      ],
+      "leadSponsor": {
+        "class": "NIH",
+        "name": "National Cancer Institute (NCI)"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2010-10",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2014-05-20",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2014-05-02",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2010-10",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2012-07-06",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2012-05-30",
+      "resultsFirstSubmitQcDate": "2012-05-30",
+      "startDateStruct": {
+        "date": "2002-08"
+      },
+      "statusVerifiedDate": "2012-10",
+      "studyFirstPostDateStruct": {
+        "date": "2003-01-27",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2002-10-03",
+      "studyFirstSubmitQcDate": "2003-01-26"
+    }
+  }
+}

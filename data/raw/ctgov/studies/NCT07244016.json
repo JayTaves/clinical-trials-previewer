@@ -1,0 +1,171 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small-cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Zhengzhou",
+          "country": "China",
+          "facility": "Henan Cancer Hosipital",
+          "geoPoint": {
+            "lat": 34.75778,
+            "lon": 113.64861
+          },
+          "state": "Henan",
+          "status": "RECRUITING",
+          "zip": "450000"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a prospective observational clinical study designed to predict the therapeutic efficacy of first-line treatment with tislelizumab combined with standard chemotherapy in patients with ES-SCLC using TCR repertoire technology. The study plans to enroll 40 treatment-naive patients with ES-SCLC.",
+      "detailedDescription": "The advancement of Next-Generation Sequencing (NGS) technology has facilitated the detection of T-cell immune repertoires across various solid tumor types, and a growing body of research indicates that T-cell immune repertoires hold potential as biomarkers for immunotherapy; in the field of non-small cell lung cancer (NSCLC), previous studies have suggested that the characteristics of the baseline T-cell receptor (TCR) repertoire and changes in the TCR repertoire before and after immunotherapy are associated with immunotherapeutic efficacy, while such exploration remains lacking in the field of small cell lung cancer (SCLC). Due to limitations in cost and experimental methods, the currently available TCR databases contain limited information, encompassing only a small fraction of antigen-TCR binding pairs, and furthermore, these binding pair data fail to cover all antigens that any given TCR might potentially bind to; to address this issue, the research community has explored the use of machine learning models to predict the antigen specificity of unknown and experimentally unvalidated TCRs, which has shown feasibility. This study, as a prospective observational clinical study designed to predict the therapeutic efficacy of first-line treatment with tislelizumab combined with standard chemotherapy in patients with extensive-stage small cell lung cancer (ES-SCLC) using TCR repertoire technology, plans to enroll 40 treatment-naive patients with ES-SCLC, and aims to predict the neoantigen-specific TCR repertoire by analyzing tumor neoantigens, integrating T-cell repertoire data and HLA class I detection information, and leveraging the Multimodal-AIR-BERT machine learning model, with the hypothesis that the parameters of this predicted TCR repertoire may exhibit a stronger correlation with immunotherapeutic efficacy."
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 40,
+        "type": "ESTIMATED"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically proven ES-SCLC (American Joint Cancer Commission (7th Edition) Stage IV SCLC \\[any T, any N and M1a/b\\]), or T3-4 patients who are unable to be included in a tolerable radiotherapy program due to wide multiple incidences or excessive tumor volume.\n* Patients with brain metastases must have asymptomatic or stable steroid and anticonvulsant treatment for at least 1 month before study treatment. Patients with suspected brain metastasis during screening should undergo brain CT/MRI examination before enrollment of the study.\n* Have at least one measurable tumour lesion according to RECIST v1.1.\n* aged ≥18 years\n* Eastern Cooperative Oncology Group (ECOG) physical status score of 0-1\n\nExclusion Criteria:\n\n* Have a history of chest radiotherapy or plan to undergo intensive chest radiotherapy before systemic treatment. Radiotherapy outside the chest (i.e., bone metastasis) is allowed for palliative care purposes, however, must be done before the first medication of the study drug\n* Previous non-infectious pneumonia requiring systemic glucocorticoid therapy or current non-infectious pneumonia combined with mild to moderate interstitial pneumonia, inactive interstitial pneumonia.\n* Presence of unmitigated toxicity from prior antineoplastic therapy, with unmitigated defined as failure to recover to NCI CTCAE version 5.0 grade 0 or 1 (except alopecia areata) or failure to recover to levels specified in the inclusion/exclusion criteria.\n* History of known allogeneic organ transplantation and allogeneic haematopoietic stem cell transplantation; history of organ or haematopoietic stem cell transplantation requiring immunosuppression.\n* Patients with chronic hepatitis B or chronic hepatitis B virus carriers with HBV DNA ≥500 IU/mL (2500 copies/mL), or hepatitis C patients.\n* Other circumstances as determined by the investigator.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Histologically proven ES-SCLC (American Joint Cancer Commission (7th Edition) Stage IV SCLC \\[any T, any N and M1a/b\\]), or T3-4 patients who are unable to be included in a tolerable radiotherapy program due to wide multiple incidences or excessive tumor volume."
+    },
+    "identificationModule": {
+      "acronym": "ES-SCLC",
+      "briefTitle": "Clinical Study on Using TCR to Predict the Effect of Tislelizumab + Chemotherapy in the First-line Treatment of ES-SCLC",
+      "nctId": "NCT07244016",
+      "officialTitle": "Clinical Study on Using T Cell Repertoire Technology to Predict the Therapeutic Effect of Tislelizumab + Standard Chemotherapy in the First-line Treatment of Extensive-stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "HXNY-TI-001"
+      },
+      "organization": {
+        "class": "OTHER_GOV",
+        "fullName": "Henan Cancer Hospital"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Time from enrollment to either radiological progression or death",
+          "measure": "Progress-free survival time",
+          "timeFrame": "From date of enrollment until the date of first documented progression or date of death from any cause, whichever came first, assessed up to 24 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER_GOV",
+        "name": "Henan Cancer Hospital"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-07-01",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-11-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-11-21",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2026-12-30",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2025-02-20",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2025-02",
+      "studyFirstPostDateStruct": {
+        "date": "2025-11-24",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-05-08",
+      "studyFirstSubmitQcDate": "2025-11-21"
+    }
+  }
+}

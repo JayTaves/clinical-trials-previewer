@@ -1,0 +1,244 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D007507",
+          "term": "Therapeutic Irrigation"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D018893",
+          "term": "Bronchoalveolar Lavage"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients undergo bronchoscopy with bronchoalveolar lavage over 45 minutes",
+          "interventionNames": [
+            "Procedure: Bronchoscopy with Bronchoalveolar Lavage",
+            "Other: Laboratory Biomarker Analysis"
+          ],
+          "label": "Bronchoscopy with bronchoalveolar lavage",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Bronchoscopy with bronchoalveolar lavage"
+          ],
+          "description": "Undergo bronchoscopy with bronchoalveolar lavage",
+          "name": "Bronchoscopy with Bronchoalveolar Lavage",
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Bronchoscopy with bronchoalveolar lavage"
+          ],
+          "description": "Laboratory Biomarker Analysis",
+          "name": "Laboratory Biomarker Analysis",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Non-Small Cell Lung Carcinoma",
+        "Small Cell Lung Carcinoma"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Vanderbilt-Ingram Cancer Center",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37232"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This pilot clinical trial studies how well bronchoscopy with bronchoalveolar lavage works in identifying biomarkers of response to immune checkpoint inhibitors in patients with non-small cell or small cell lung cancer. Bronchoscopy uses a thin, tube-like instrument inserted through the nose or mouth to view the inside of the trachea, air passages, and lungs. Bronchoalveolar lavage washes out the bronchi and alveoli by flushing with a fluid. Bronchoscopy with bronchoalveolar lavage may make it easier to help determine biomarkers that are more present in some cancers than others that will help determine which individuals have a greater or lesser chance of benefiting from immunotherapy.",
+      "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. To discover predictive immune biomarkers of response to immune checkpoint inhibitor therapy in individuals with primary lung cancer.\n\nSECONDARY OBJECTIVES:\n\nI. To determine biomarkers that may be predictive of treatment related adverse events, specifically pneumonitis.\n\nII. To further elucidate lung immunologic microenvironment by performing single cell analysis in addition to mass cytometry (Cytof) on cells of bronchoalveolar lavage.\n\nOUTLINE:\n\nPatients undergo bronchoscopy with bronchoalveolar lavage over 45 minutes.\n\nAfter completion of study, patients are followed up at 3, 6, 12, and 24 months."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "DIAGNOSTIC"
+      },
+      "enrollmentInfo": {
+        "count": 9,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Confirmed diagnosis of non-small cell lung cancer (NSCLC) or small cell lung cancer (SCLC)\n* Candidate to undergo immune checkpoint inhibitor (ICI) therapy for SCLC or NSCLC (ICI as any line of chemotherapy is acceptable) as deemed by individual's treating oncologist\n* Enrollment into this study may occur in tandem with other clinical therapeutics trials occurring at Vanderbilt University Medical Center (VUMC) as long as this trial does not violate protocol or inclusion criteria of that study\n\nExclusion Criteria:\n\n* Coagulopathy with international normalized ratio (INR) \\> 2.0 or\n* Coagulopathy with platelets (Plt) \\< 10 k\n* Prior therapy with anti-PD-1, anti-PD-L1, anti-PD-L2, anti-CD137, or anti-CTLA-4 antibody (including ipilimumab or any other antibody or drug specifically targeting T-cell co-stimulation or checkpoint pathways)\n* Subjects with an active or recent history of a known or suspected autoimmune disease or recent history of a syndrome that required systemic corticosteroids/immunosuppressive medications\n* Respiratory failure requiring greater than 6 Lpm supplemental oxygen (O2) by nasal cannula or mechanical ventilation within the past six weeks\n* Inability to perform informed consent due to any medical or psychiatric condition",
+      "healthyVolunteers": false,
+      "minimumAge": "19 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Bronchoscopy With Bronchoalveolar Lavage in Identifying Biomarkers of Response to Immune Checkpoint Inhibitors in Patients With Non-small Cell or Small Cell Lung Cancer",
+      "nctId": "NCT02937402",
+      "officialTitle": "Predictors of Response to Immune Checkpoint Inhibitors in Non-small Cell and Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "VICC THO 16108"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Vanderbilt-Ingram Cancer Center"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "NCI, Clinical Trials Reporting Program",
+          "id": "NCI-2016-01469",
+          "type": "REGISTRY"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Biomarker response to immune checkpoint inhibitor therapy as measured by Response Evaluation Criteria in Solid Tumors version 1.1 criteria",
+          "timeFrame": "Up to 24 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "NIH",
+          "name": "National Cancer Institute (NCI)"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Vanderbilt-Ingram Cancer Center"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Vanderbilt-Ingram Cancer Center",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2019-08-20",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2019-09-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2019-09-05",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2019-07-08",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2018-04-05",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2019-09",
+      "studyFirstPostDateStruct": {
+        "date": "2016-10-18",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2016-10-14",
+      "studyFirstSubmitQcDate": "2016-10-14",
+      "whyStopped": "Slow accrual"
+    }
+  }
+}

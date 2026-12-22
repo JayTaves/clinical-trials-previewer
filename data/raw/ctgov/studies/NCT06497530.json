@@ -1,0 +1,322 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C568606",
+          "term": "PM 01183"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Induction phase：participants will receive Serplulimab on Day 1 of each 21-day cycle in combination with carboplatin on Day 1 and etoposide on Days 1, 2, and 3 of each 21-day cycle for 4 cycles.\n\nMaintenance phase：participants will receive Serplulimab on Day 1 of each 21-day cycle in combination with Lurbinectedin on Day 1 of each 21-day cycle.",
+          "interventionNames": [
+            "Drug: Serplulimab",
+            "Drug: Lurbinectedin",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Experimental Treatment",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Experimental Treatment"
+          ],
+          "description": "Serplulimab will be administered intravenously at a dose of 4.5 mg/kg on Day 1 of each 21-day cycle for 4 cycles in the induction phase.\n\nSerplulimab will be administered intravenously at a dose of 4.5 mg/kg on Day 1 of each 21-day cycle in the maintenance phase.",
+          "name": "Serplulimab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Experimental Treatment"
+          ],
+          "description": "Lurbinectedin will be administered intravenously at a fixed dose of 4 mg on Day 1 of each 21-day cycle in the maintenance phase.",
+          "name": "Lurbinectedin",
+          "otherNames": [
+            "PM01183"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Experimental Treatment"
+          ],
+          "description": "Carboplatin will be administered according to the standard of care treatment for 4 cycles in the induction phase.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Experimental Treatment"
+          ],
+          "description": "Etoposide will be administered according to the standard of care treatment for 4 cycles in the induction phase.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-Stage Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Guangzhou",
+          "country": "China",
+          "facility": "The first affiliated hospital of Guangzhou medical university",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          },
+          "state": "Guangdong",
+          "status": "RECRUITING",
+          "zip": "51000"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a single-arm, open-lable exploratory study of Lurbinectedin in combination with Serplulimab as maintenance therapy in participants with extensive-stage small-cell lung cancer (ES-SCLC) after first-line induction therapy with carboplatin, etoposide, and Serplulimab. The study consists of 2 phases: an induction phase and a maintenance phase. Participants need to have an ongoing response or stable disease per the Response Evaluation Criteria in Solid Tumor (RECIST) v1.1 criteria after completion of 4 cycles of carboplatin, etoposide, and Serplulimab induction treatment in order to be considered for eligibility screening for the maintenance phase. Eligible participants will receive lurbinectedin plus Serplulimab in the maintenance phase."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria for the Induction Phase:\n\n* Fully informed about the study and voluntarily signed a written informed consent form, and able to comply with the requirements and restrictions listed in the informed consent form;\n* Male or female with age ≥ 18 years;\n* Eastern Cooperative Oncology Group (ECOG) performance status (PS) of 0-1;\n* Histologically or cytologically confirmed diagnosis of extensive-stage small cell lung cancer (ES-SCLC) and has not received any systemic treatment for ES-SCLC;\n* At least one measurable lesion (according to RECIST 1.1 criteria);\n* Having adequate bone marrow, hepatic, renal and metabolic function, meaning the functional level of the organs meets the following requirements:\n* Platelet count (PLT) ≥ 100×10\\^9/L; Hemoglobin (Hb) ≥ 90 g/L; Absolute neutrophil count (ANC) ≥ 2.0×10\\^9/L;\n* Regardless of whether liver metastasis is present, alanine aminotransferase (ALT) and aspartate aminotransferase (AST) ≤ 3.0×upper limit of normal (ULN);\n* Alkaline phosphatase (ALP) ≤ 5×ULN;\n* Total bilirubin (TBIL) ≤ 1.5×ULN, and direct bilirubin ≤ 1.0×ULN;\n* Serum creatinine ≤ 1.5×ULN or creatinine clearance rate ≥ 30 mL/min (calculated using the Cockcroft-Gault formula);\n* Creatine phosphokinase (CPK) ≤ 2.5×ULN;\n* Albumin ≥ 3.0 g/dL.\n* Women of childbearing potential(WOCBP) must have a negative serum pregnancy test before enrollment. WOCBP must use effective contraceptive measure during the trial drug treatment and for 6 months after the last administration. Male patients (with partners of WOCBP) must use effective contraceptive measure during the trial drug treatment and for 4 months after the last administration;\n* Human immunodeficiency virus (HIV)-negative, with no active hepatitis B virus (HBV) or hepatitis C virus (HCV) infection.\n\nExclusion Criteria for the Induction Phase:\n\n* Have a history of central nervous system (CNS) metastasis or related history;\n* Have a history of active autoimmune disease or immunodeficiency, or related history;\n* Have a history of malignancies other than SCLC within 5 years before enrollment;\n* Previous treatment with immune checkpoint inhibitors or lurbinectedin;\n* Have a history of idiopathic pulmonary fibrosis or pneumonia, or active pneumonia detected in CT screening;\n* Treatment with any other investigational product within 28 days before enrollment.\n\nInclusion Criteria for the Maintenance Phase:\n\n* Have a continuous response or stable disease according to RECIST 1.1 criteria after 4 cycles of induction therapy;\n* Toxicity from the induction therapy phase has recovered to ≤ Grade 1;\n* Have sufficient bone marrow and organ function.\n\nExclusion Criteria for the Maintenance Phase:\n\n* Have a history of central nervous system (CNS) metastasis or related history;\n* Has received chest consolidation radiotherapy;\n* Severe infection within 2 weeks before enrollment.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Maintenance Lurbinectedin in Combination With Serplulimab for Patients With ES-SCLC",
+      "nctId": "NCT06497530",
+      "officialTitle": "An Exploratory Study of Maintenance Lurbinectedin in Combination With Serplulimab for Patients With Extensive-Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "CROC-24-02"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Guangzhou Institute of Respiratory Disease"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "description": "Individual participant data (IPD) will not be shared",
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "progression-free survival (PFS) is defined as the time from the initiation of maintenance therapy to the date of first documented disease progression (as assessed according to RECIST v1.1) or death whichever occurs first.",
+          "measure": "Progression-Free Survival (PFS)",
+          "timeFrame": "Initiation of maintenance therapy to the date of first documented disease progression or death whichever occurs first (up to approximately 24 months)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Overall survival (OS) is defined as the time from the initiation of maintenance therapy to the date of death from any cause.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "Initiation of maintenance therapy to the date of death from any cause (up to approximately 24 months)"
+        },
+        {
+          "description": "Objective response rate (ORR) is defined as the proportion of participants with a complete response（CR） or partial response（PR） according to RECIST v1.1.",
+          "measure": "Objective Response Rate (ORR)",
+          "timeFrame": "up to approximately 24 months"
+        },
+        {
+          "description": "Duration of Response (DOR) (for participants with a confirmed objective response) is defined as the time from the first occurrence of a documented confirmed objective response until disease progression according to RECIST v1.1 or death from any cause, whichever occurs first.",
+          "measure": "Duration of Response (DOR)",
+          "timeFrame": "up to approximately 24 months"
+        },
+        {
+          "description": "Percentage of participants with adverse events",
+          "measure": "Percentage of Participants With Adverse Events",
+          "timeFrame": "up to approximately 24 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Guangzhou Institute of Respiratory Disease"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Guangzhou Institute of Respiratory Disease",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2026-12",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-06-08",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-06-04",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2026-12",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2024-12-01",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-06",
+      "studyFirstPostDateStruct": {
+        "date": "2024-07-11",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-07-05",
+      "studyFirstSubmitQcDate": "2024-07-05"
+    }
+  }
+}

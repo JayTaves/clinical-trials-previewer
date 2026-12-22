@@ -1,0 +1,327 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "C066228",
+          "term": "lobaplatin"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Chemotherapy:etoposide plus lobaplatin (EL)",
+          "interventionNames": [
+            "Drug: etoposide plus lobaplatin"
+          ],
+          "label": "Etoposide plus Lobaplatin group",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Chemotherapy:etoposide plus cisplatin (EP)",
+          "interventionNames": [
+            "Drug: etoposide plus cisplatin"
+          ],
+          "label": "Etoposide plus Cisplatin group",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Etoposide plus Lobaplatin group"
+          ],
+          "description": "Thoracic intensity modulated radiation therapy (IMRT) + etoposide plus lobaplatin",
+          "name": "etoposide plus lobaplatin",
+          "otherNames": [
+            "EL"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Etoposide plus Cisplatin group"
+          ],
+          "description": "Thoracic intensity modulated radiation therapy (IMRT) + etoposide plus Cisplatin",
+          "name": "etoposide plus cisplatin",
+          "otherNames": [
+            "EP"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Guiyang",
+          "country": "China",
+          "facility": "The affiliated hospital of Guizhou medical university",
+          "geoPoint": {
+            "lat": 26.58333,
+            "lon": 106.71667
+          },
+          "state": "Guizhou",
+          "status": "RECRUITING",
+          "zip": "550004"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This randomized phase II study compare survival outcomes and toxicity of two chemotherapy regimens (etoposide plus lobaplatin or etoposide plus cisplatin) in combination with concurrent thoracic radiation therapy (TRT) for limited stage small cell lung cancer.",
+      "detailedDescription": "Lobaplatin is a platinum complex with DNA alkylating activity that was developed by ASTA Medica (Degussa) for the treatment of cancer. Lobaplatin as the third-generation platinum antineoplastic agent, showed promising antineoplastic effects in variety of preclinical test tumor models. A randomized, multicenter phase III study showed that Lobaplatin plus etoposide (EL) regimen is not inferiority to cisplatin plus etoposide (EP) regimen in terms of PFS, the tolerance and QOL with EL regimen are better than that with EP regimen. Thus, we perform this study was to compare the efficacy and safety of EL and EP regimens concurrently with thoracic radiotherapy in patients with limited-stage SCLC."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 118,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically confirmed SCLC\n* Newly diagnosed SCLC\n* Either sex, age between 18 to 75 years\n* Limited stage: AJCC (8th edition) Stage I-III (T any, N any, M0) that can be safely treated with definitive radiation doses. Excludes T3-4 due to multiple lung nodules that are too extensive or have tumor/nodal volume that is too large to be encompassed in a tolerable radiation plan.\n* Performance status ECOG grade 0-1. Patients with PS 2 whose general condition is explained by obstructive/bulky disease likely to improve after the first cycle of chemotherapy can be included at the discretion of the local investigator. Patients with PS 2 as a result of comorbid conditions will be excluded.\n* Adequate bone marrow, liver and renal function as defined below:neutrophils ≥ 1.5 × 109/L, platelets 80 × 109/L, hemoglobin ≥80 g/L, AST and ALT ≤2× the upper limit of the institutional normal range, total bilirubin ≤1.25× the upper limit of the institutional normal range, and creatinine concentration ≤120 μmol/L\n* No history of thoracic surgery, radiation therapy, or chemotherapy\n* Had measurable or assessable disease\n\nExclusion Criteria:\n\n* Pregnancy or lactation at the time of enrollment\n* Previous malignancy or other concomitant malignant disease\n* Malignant pleural or pericardial effusions",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Etoposide Plus Lobaplatin Versus Etoposide Plus Cisplatin for Patients With Limited Small-cell Lung Cancer",
+      "nctId": "NCT03613597",
+      "officialTitle": "A Randomized Phase II Trial of Etoposide Plus Lobaplatin Versus Etoposide Plus Cisplatin in Combination With Concurrent Thoracic Radiotherapy for Patients With Limited Small-cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "L-SCLC-001"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Guizhou Medical University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "PFS is defined as the duration of time from start of treatment to time of progression or death, whichever occurs first.",
+          "measure": "Progression-free survival(PFS)",
+          "timeFrame": "up to 12 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Overall survival is defined as the time interval from date of diagnosis to date of death from any cause",
+          "measure": "Overall survival(OS)",
+          "timeFrame": "up to 24 months"
+        },
+        {
+          "description": "To assess and record nausea, vomiting, hematologic toxicity,radiation oesophagitis and other treantment complications by CTCAE v4.0",
+          "measure": "Treatment toxicities",
+          "timeFrame": "up to 12 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Wang M, Ma Z, Li Q, Yang W, Chen X, Geng Y, Luo D, Hu Y, Wu B, Jiang W, Su S, Ouyang W, Lu B. Preliminary results of randomized phase II study of etoposide plus lobaplatin or etoposide plus cisplatin with concurrent thoracic radiotherapy in the treatment of limited-stage small cell lung cancer. Anticancer Drugs. 2023 Nov 1;34(10):1183-1189. doi: 10.1097/CAD.0000000000001501. Epub 2023 Jan 24.",
+          "pmid": "36727741",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Guizhou Medical University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Guizhou Medical University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2022-01-01",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-02-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-02-03",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2021-01-01",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2018-06-01",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2020-02",
+      "studyFirstPostDateStruct": {
+        "date": "2018-08-03",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-07-22",
+      "studyFirstSubmitQcDate": "2018-07-29"
+    }
+  }
+}

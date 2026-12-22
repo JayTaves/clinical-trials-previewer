@@ -1,0 +1,1111 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C521013",
+          "term": "veliparib"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants in Phase 1 will be sequentially assigned to ascending dose levels of veliparib in combination with carboplatin/etoposide for up to four 21-day cycles.\n\nParticipants without evidence of disease progression will continue on veliparib monotherapy at 400 mg BID continuous dosing (21-day cycles) until disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: Veliparib",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Phase 1: Veliparib + Carboplatin + Etoposide",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants will receive veliparib 240 mg in combination with carboplatin/etoposide for four to six 21-day cycles followed by veliparib monotherapy at 400 mg BID continuous dosing (21-day cycles) until disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: Veliparib",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Phase 2: Veliparib + Carboplatin + Etoposide -> Veliparib",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants will receive veliparib 240 mg in combination with carboplatin/etoposide for four to six 21-day cycles followed by placebo monotherapy continuous dosing (21-day cycles) until disease progression or unacceptable toxicity occurs.",
+          "interventionNames": [
+            "Drug: Veliparib",
+            "Drug: Carboplatin",
+            "Drug: Etoposide",
+            "Drug: Placebo"
+          ],
+          "label": "Phase 2: Veliparib + Carboplatin + Etoposide -> Placebo",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants will receive placebo in combination with carboplatin/etoposide for four to six 21-day cycles followed by placebo monotherapy continuous dosing (21-day cycles) until disease progression or unacceptable toxicity occurs.",
+          "interventionNames": [
+            "Drug: Carboplatin",
+            "Drug: Etoposide",
+            "Drug: Placebo"
+          ],
+          "label": "Phase 2: Placebo + Carboplatin + Etoposide -> Placebo",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Phase 1: Veliparib + Carboplatin + Etoposide",
+            "Phase 2: Veliparib + Carboplatin + Etoposide -> Placebo",
+            "Phase 2: Veliparib + Carboplatin + Etoposide -> Veliparib"
+          ],
+          "description": "Capsules administered orally twice a day according to the dosing schedule.",
+          "name": "Veliparib",
+          "otherNames": [
+            "ABT-888"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Phase 1: Veliparib + Carboplatin + Etoposide",
+            "Phase 2: Placebo + Carboplatin + Etoposide -> Placebo",
+            "Phase 2: Veliparib + Carboplatin + Etoposide -> Placebo",
+            "Phase 2: Veliparib + Carboplatin + Etoposide -> Veliparib"
+          ],
+          "description": "Administered by intravenous infusion on Day 1 of each 21-day cycle over approximately 30 minutes at a target area under the curve (AUC) 5 mg/mL\\*minute.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Phase 1: Veliparib + Carboplatin + Etoposide",
+            "Phase 2: Placebo + Carboplatin + Etoposide -> Placebo",
+            "Phase 2: Veliparib + Carboplatin + Etoposide -> Placebo",
+            "Phase 2: Veliparib + Carboplatin + Etoposide -> Veliparib"
+          ],
+          "description": "Administered by intravenous infusion on Days 1 to 3 of every 21-day cycle over approximately 60 minutes at 100 mg/m².",
+          "name": "Etoposide",
+          "otherNames": [
+            "VP-16"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Phase 2: Placebo + Carboplatin + Etoposide -> Placebo",
+            "Phase 2: Veliparib + Carboplatin + Etoposide -> Placebo"
+          ],
+          "description": "Placebo to veliparib administered orally twice a day according to the dosing schedule.",
+          "name": "Placebo",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Extensive Stage Smal Cell Lung Cancer",
+        "ABT-888",
+        "Veliparib",
+        "PARP - Poly (ADP) ribose polymerase"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Scottsdale",
+          "country": "United States",
+          "facility": "Mayo Clinic - Scottsdale /ID# 129127",
+          "geoPoint": {
+            "lat": 33.50921,
+            "lon": -111.89903
+          },
+          "state": "Arizona",
+          "zip": "85259"
+        },
+        {
+          "city": "Aurora",
+          "country": "United States",
+          "facility": "Univ of Colorado Cancer Center /ID# 129220",
+          "geoPoint": {
+            "lat": 39.72943,
+            "lon": -104.83192
+          },
+          "state": "Colorado",
+          "zip": "80045"
+        },
+        {
+          "city": "Atlanta",
+          "country": "United States",
+          "facility": "Emory University Hospital /ID# 141682",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          },
+          "state": "Georgia",
+          "zip": "30322"
+        },
+        {
+          "city": "Augusta",
+          "country": "United States",
+          "facility": "Georgia Regents University /ID# 148567",
+          "geoPoint": {
+            "lat": 33.47097,
+            "lon": -81.97484
+          },
+          "state": "Georgia",
+          "zip": "30912"
+        },
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "Northwestern University Feinberg School of Medicine /ID# 137088",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "zip": "60611-2927"
+        },
+        {
+          "city": "Lansing",
+          "country": "United States",
+          "facility": "Herbert Herman Cancer Center /ID# 167020",
+          "geoPoint": {
+            "lat": 42.73253,
+            "lon": -84.55553
+          },
+          "state": "Michigan",
+          "zip": "48912"
+        },
+        {
+          "city": "Canton",
+          "country": "United States",
+          "facility": "Gabrail Cancer Center Research /ID# 129216",
+          "geoPoint": {
+            "lat": 40.79895,
+            "lon": -81.37845
+          },
+          "state": "Ohio",
+          "zip": "44718"
+        },
+        {
+          "city": "Pittsburgh",
+          "country": "United States",
+          "facility": "Allegheny General Hospital /ID# 147328",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          },
+          "state": "Pennsylvania",
+          "zip": "15212"
+        },
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "University of Texas MD Anderson Cancer Center /ID# 129213",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "zip": "77030"
+        },
+        {
+          "city": "Wollongong",
+          "country": "Australia",
+          "facility": "Southern Medical Day Care Ctr /ID# 155498",
+          "geoPoint": {
+            "lat": -34.424,
+            "lon": 150.89345
+          },
+          "state": "New South Wales",
+          "zip": "2500"
+        },
+        {
+          "city": "Douglas",
+          "country": "Australia",
+          "facility": "The Townsville Hospital /ID# 155499",
+          "geoPoint": {
+            "lat": -19.32394,
+            "lon": 146.75234
+          },
+          "state": "Queensland",
+          "zip": "4814"
+        },
+        {
+          "city": "Frankston",
+          "country": "Australia",
+          "facility": "Peninsula & South Eastern Haem /ID# 155497",
+          "geoPoint": {
+            "lat": -38.14458,
+            "lon": 145.12291
+          },
+          "state": "Victoria",
+          "zip": "3199"
+        },
+        {
+          "city": "Wodonga",
+          "country": "Australia",
+          "facility": "Border Medical /ID# 157894",
+          "geoPoint": {
+            "lat": -36.12179,
+            "lon": 146.88809
+          },
+          "state": "Victoria",
+          "zip": "3690"
+        },
+        {
+          "city": "Woluwe-Saint-Lambert",
+          "country": "Belgium",
+          "facility": "Cliniques Universitaires Saint Luc /ID# 151024",
+          "geoPoint": {
+            "lat": 50.84389,
+            "lon": 4.42912
+          },
+          "state": "Brussels Capital",
+          "zip": "1200"
+        },
+        {
+          "city": "Liège",
+          "country": "Belgium",
+          "facility": "CHU de Liege /ID# 151025",
+          "geoPoint": {
+            "lat": 50.63373,
+            "lon": 5.56749
+          },
+          "state": "Liege",
+          "zip": "4000"
+        },
+        {
+          "city": "Edegem",
+          "country": "Belgium",
+          "facility": "UZ Antwerp /ID# 151026",
+          "geoPoint": {
+            "lat": 51.15662,
+            "lon": 4.44504
+          },
+          "zip": "2650"
+        },
+        {
+          "city": "Mons",
+          "country": "Belgium",
+          "facility": "C.H.U.de Mons Borinage /ID# 151023",
+          "geoPoint": {
+            "lat": 50.45413,
+            "lon": 3.95229
+          },
+          "zip": "7000"
+        },
+        {
+          "city": "Namur",
+          "country": "Belgium",
+          "facility": "CHU UCL Namur /ID# 151022",
+          "geoPoint": {
+            "lat": 50.4669,
+            "lon": 4.86746
+          },
+          "zip": "5000"
+        },
+        {
+          "city": "Calgary",
+          "country": "Canada",
+          "facility": "University of Calgary /ID# 152544",
+          "geoPoint": {
+            "lat": 51.05011,
+            "lon": -114.08529
+          },
+          "state": "Alberta",
+          "zip": "T2N 4Z6"
+        },
+        {
+          "city": "Edmonton",
+          "country": "Canada",
+          "facility": "Cross Cancer Institute /ID# 132883",
+          "geoPoint": {
+            "lat": 53.55014,
+            "lon": -113.46871
+          },
+          "state": "Alberta",
+          "zip": "T6G 1Z2"
+        },
+        {
+          "city": "Hamilton",
+          "country": "Canada",
+          "facility": "Juravinski Cancer Clinic /ID# 152543",
+          "geoPoint": {
+            "lat": 43.25011,
+            "lon": -79.84963
+          },
+          "state": "Ontario",
+          "zip": "L8V 1C3"
+        },
+        {
+          "city": "Montreal",
+          "country": "Canada",
+          "facility": "Hopital du Sacre Coeur Montreal /ID# 154436",
+          "geoPoint": {
+            "lat": 45.50884,
+            "lon": -73.58781
+          },
+          "state": "Quebec",
+          "zip": "H4J 1C5"
+        },
+        {
+          "city": "Nová Ves pod Pleší",
+          "country": "Czechia",
+          "facility": "Nemocnice Na Plesi s.r.o. /ID# 149825",
+          "geoPoint": {
+            "lat": 49.83176,
+            "lon": 14.27523
+          },
+          "state": "Pribram",
+          "zip": "262 04"
+        },
+        {
+          "city": "Nový Jičín",
+          "country": "Czechia",
+          "facility": "Nemocnice Novy Jicin /ID# 149838",
+          "geoPoint": {
+            "lat": 49.59438,
+            "lon": 18.01028
+          },
+          "zip": "741 01"
+        },
+        {
+          "city": "Ostrava",
+          "country": "Czechia",
+          "facility": "Vitkovicka nemocnice a. s. /ID# 149839",
+          "geoPoint": {
+            "lat": 49.83465,
+            "lon": 18.28204
+          },
+          "zip": "703 84"
+        },
+        {
+          "city": "Pardubice",
+          "country": "Czechia",
+          "facility": "Multiscan s.r.o. /ID# 150887",
+          "geoPoint": {
+            "lat": 50.04075,
+            "lon": 15.77659
+          },
+          "zip": "530-03"
+        },
+        {
+          "city": "Limoges",
+          "country": "France",
+          "facility": "CHU Dupuytren /ID# 153622",
+          "geoPoint": {
+            "lat": 45.83362,
+            "lon": 1.24759
+          },
+          "state": "Franche-Comte",
+          "zip": "87042"
+        },
+        {
+          "city": "Le Mans",
+          "country": "France",
+          "facility": "Centre Hospitalier Le Mans /ID# 158103",
+          "geoPoint": {
+            "lat": 48.0021,
+            "lon": 0.20251
+          },
+          "state": "Sarthe",
+          "zip": "72037"
+        },
+        {
+          "city": "Créteil",
+          "country": "France",
+          "facility": "Centre Hosp Intercommunal de Creteil /ID# 157970",
+          "geoPoint": {
+            "lat": 48.79266,
+            "lon": 2.46569
+          },
+          "state": "Val-de-Marne",
+          "zip": "94000"
+        },
+        {
+          "city": "Budapest XII",
+          "country": "Hungary",
+          "facility": "Orszagos Koranyi Pulmonologiai Intezet /ID# 151351",
+          "state": "Budapest",
+          "zip": "1122"
+        },
+        {
+          "city": "Szombathely",
+          "country": "Hungary",
+          "facility": "Markusovszky Egyetemi Oktatókórház /ID# 158806",
+          "geoPoint": {
+            "lat": 47.23088,
+            "lon": 16.62155
+          },
+          "state": "Vas County",
+          "zip": "9700"
+        },
+        {
+          "city": "Debrecen",
+          "country": "Hungary",
+          "facility": "Debreceni Egyetem Klinikai Központ /ID# 151354",
+          "geoPoint": {
+            "lat": 47.53167,
+            "lon": 21.62444
+          },
+          "zip": "4032"
+        },
+        {
+          "city": "Farkasgyepű",
+          "country": "Hungary",
+          "facility": "Veszprem Megyei Tudogyogyintez /ID# 158807",
+          "geoPoint": {
+            "lat": 47.2,
+            "lon": 17.63333
+          },
+          "zip": "8582"
+        },
+        {
+          "city": "Győr",
+          "country": "Hungary",
+          "facility": "Petz Aladar Megyei Oktato Korh /ID# 155352",
+          "geoPoint": {
+            "lat": 47.68333,
+            "lon": 17.63512
+          },
+          "zip": "9023"
+        },
+        {
+          "city": "Kékesteto",
+          "country": "Hungary",
+          "facility": "Matrahaza Gyogyintezet /ID# 151355",
+          "zip": "3233"
+        },
+        {
+          "city": "Székesfehérvár",
+          "country": "Hungary",
+          "facility": "Fejer Megyei Szent Gyorgy Korh /ID# 151352",
+          "geoPoint": {
+            "lat": 47.18995,
+            "lon": 18.41034
+          },
+          "zip": "8000"
+        },
+        {
+          "city": "Szolnok",
+          "country": "Hungary",
+          "facility": "Jasz-Nagykun-Szolnok Megyei /ID# 155090",
+          "geoPoint": {
+            "lat": 47.18066,
+            "lon": 20.19835
+          },
+          "zip": "5004"
+        },
+        {
+          "city": "Groningen",
+          "country": "Netherlands",
+          "facility": "Universitair Medisch Centrum Groningen /ID# 131252",
+          "geoPoint": {
+            "lat": 53.21917,
+            "lon": 6.56667
+          },
+          "zip": "9713 GZ"
+        },
+        {
+          "city": "Harderwijk",
+          "country": "Netherlands",
+          "facility": "Ziekenhuis St. Jansdal /ID# 151974",
+          "geoPoint": {
+            "lat": 52.34167,
+            "lon": 5.62083
+          },
+          "zip": "3844 DG"
+        },
+        {
+          "city": "Heerlen",
+          "country": "Netherlands",
+          "facility": "Atrium-Orbis Zuyderland Medisch Centrum /ID# 149830",
+          "geoPoint": {
+            "lat": 50.88365,
+            "lon": 5.98154
+          },
+          "zip": "6419 PC"
+        },
+        {
+          "city": "Rotterdam",
+          "country": "Netherlands",
+          "facility": "Erasmus Medisch Centrum /ID# 131251",
+          "geoPoint": {
+            "lat": 51.9225,
+            "lon": 4.47917
+          },
+          "zip": "3015 CE"
+        },
+        {
+          "city": "Zwolle",
+          "country": "Netherlands",
+          "facility": "Isala /ID# 151975",
+          "geoPoint": {
+            "lat": 52.5125,
+            "lon": 6.09444
+          },
+          "zip": "8025 AB"
+        },
+        {
+          "city": "Craiova",
+          "country": "Romania",
+          "facility": "S.C. Centrul de Oncologie Sf. Nectarie S.R.L. /ID# 161137",
+          "geoPoint": {
+            "lat": 44.31667,
+            "lon": 23.8
+          },
+          "state": "Dolj",
+          "zip": "200347"
+        },
+        {
+          "city": "Timișoara",
+          "country": "Romania",
+          "facility": "Oncocenter Oncologie Clinica S /ID# 151694",
+          "geoPoint": {
+            "lat": 45.75372,
+            "lon": 21.22571
+          },
+          "state": "Timiș County",
+          "zip": "300166"
+        },
+        {
+          "city": "Cluj-Napoca",
+          "country": "Romania",
+          "facility": "S.C. Radiotherapy Center Cluj /ID# 165137",
+          "geoPoint": {
+            "lat": 46.76667,
+            "lon": 23.6
+          },
+          "zip": "407280"
+        },
+        {
+          "city": "Moscow",
+          "country": "Russia",
+          "facility": "NN Blokhin Russian Cancer /ID# 152329",
+          "geoPoint": {
+            "lat": 55.75204,
+            "lon": 37.61781
+          },
+          "state": "Moscow",
+          "zip": "115478"
+        },
+        {
+          "city": "Yekaterinburg",
+          "country": "Russia",
+          "facility": "Sverdlovsk Regional Oncology Center Dispensary /ID# 152328",
+          "geoPoint": {
+            "lat": 56.85733,
+            "lon": 60.61529
+          },
+          "state": "Sverdlovsk Oblast",
+          "zip": "620043"
+        },
+        {
+          "city": "Belgorod",
+          "country": "Russia",
+          "facility": "Belgorod Oncology Dispensary /ID# 152330",
+          "geoPoint": {
+            "lat": 50.60343,
+            "lon": 36.58091
+          },
+          "zip": "308001"
+        },
+        {
+          "city": "Moscow",
+          "country": "Russia",
+          "facility": "Univercity Headache Clynic,LTD /ID# 161708",
+          "geoPoint": {
+            "lat": 55.75204,
+            "lon": 37.61781
+          },
+          "zip": "109028"
+        },
+        {
+          "city": "Murmansk",
+          "country": "Russia",
+          "facility": "Murmansk RCH P.A. Bayandina /ID# 152331",
+          "geoPoint": {
+            "lat": 68.96778,
+            "lon": 33.09922
+          },
+          "zip": "183047"
+        },
+        {
+          "city": "Saint Petersburg",
+          "country": "Russia",
+          "facility": "Road Hospital Open Joint Stock Company Russian Railways /ID# 152731",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          },
+          "zip": "195271"
+        },
+        {
+          "city": "Saransk",
+          "country": "Russia",
+          "facility": "Ogarev Mordovia State Univ /ID# 152327",
+          "geoPoint": {
+            "lat": 54.18485,
+            "lon": 45.17166
+          },
+          "zip": "430005"
+        },
+        {
+          "city": "Busan",
+          "country": "South Korea",
+          "facility": "Dong-A University Hospital /ID# 153187",
+          "geoPoint": {
+            "lat": 35.10168,
+            "lon": 129.03004
+          },
+          "state": "Busan Gwang Yeogsi",
+          "zip": "49201"
+        },
+        {
+          "city": "Cheongju-si",
+          "country": "South Korea",
+          "facility": "Chungbuk National Univ Hosp /ID# 153186",
+          "geoPoint": {
+            "lat": 36.63722,
+            "lon": 127.48972
+          },
+          "zip": "361-240"
+        },
+        {
+          "city": "Jeonnam",
+          "country": "South Korea",
+          "facility": "Chonnam National University Hwasun Hospital /ID# 153188",
+          "zip": "58128"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Asan Medical Center /ID# 153185",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "05505"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital Stanta Creu i Sant Pau /ID# 151254",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "zip": "08025"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hosp Univ Quiron Dexues /ID# 130302",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "zip": "08028"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario Gregori /ID# 164982",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28009"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hosp Univ 12 de Octubre /ID# 151252",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28041"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hosp Univ Madrid Sanchinarro /ID# 130301",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28050"
+        },
+        {
+          "city": "Majadahonda",
+          "country": "Spain",
+          "facility": "Hosp Univ Puerta de Hierro Maj /ID# 151253",
+          "geoPoint": {
+            "lat": 40.47353,
+            "lon": -3.87182
+          },
+          "zip": "28222"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The study seeks to assess the efficacy of veliparib (ABT-888) in combination with carboplatin and etoposide in participants with extensive disease small cell lung cancer (ED SCLC).",
+      "detailedDescription": "This is a Phase 1, open-label, dose-escalation/Phase 2 randomized double-blind study of veliparib in combination with carboplatin and etoposide and maintenance veliparib monotherapy.\n\nParticipants in Phase 1 will be sequentially assigned to ascending dose levels of veliparib in combination with standard carboplatin/etoposide regimen for up to four 21-day cycles based on the observed toxicities. The study design for Phase 1 will follow a traditional \"3 + 3\" dose-escalation protocol.\n\nOnce the veliparib recommended Phase 2 dose (RPTD) and schedule is determined, enrollment into Phase 2 will begin. Participants from the Phase 1 dose-escalation portion of the study are not eligible for enrollment into the Phase 2 portion. Participants in Phase 2 will be randomized in a 1:1:1 ratio to carboplatin, etoposide, placebo followed by placebo maintenance (Arm C), or carboplatin, etoposide, veliparib followed by either veliparib (Arm A) or placebo (Arm B) maintenance. Randomization for Phase 2 will be stratified by baseline lactate dehydrogenase (LDH) level (\\> upper limit of normal \\[ULN\\] vs. ≤ ULN), and gender."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "maskingDescription": "Phase 1 was open-label, phase 2 was conducted in a double-blind manner.",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 221,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Subject with histologically or cytologically confirmed extensive-stage disease SCLC which is newly diagnosed and chemotherapy naive\n2. Phase 1 ONLY: histologically or cytologically confirmed advanced/metastatic solid tumors for which carboplatin/etoposide treatment is considered appropriate.\n3. Subject in Phase 2 only: must have measurable disease per RECIST 1.1.\n4. Subjects with ED SCLC must consent to provide available archived formalin fixed paraffin embedded (FFPE) tissue sample of SCLC lesion (primary or metastatic) for central review and biomarker analysis.\n5. Subject has an Eastern Cooperative Oncology Group (ECOG) performance score of 0 to 1.\n6. Subject must have adequate hematologic, renal and hepatic function.\n\nExclusion Criteria:\n\n1. Phase 1 ONLY: Subject has had any prior anti-cancer therapy other than:\n\n   Hormonal, non-myelosuppressive, biologic, targeted, or immune therapy (must be completed ≥ 4 weeks prior to Cycle 1 Day -2).\n\n   One line of cytotoxic chemotherapy (must be completed ≥ 4 weeks prior to Cycle 1 Day -2).\n\n   Adjuvant/neoadjuvant radiotherapy (must be completed ≥ 12 months prior to Cycle 1 Day -2, with field not involving \\> 10% of bone marrow reserve).\n2. Phase 2 ONLY: Subject has had any prior chemotherapy, radiotherapy, investigational anti-cancer agents or biologic therapy for the disease under study. Single non-target lesion irradiation with intent of symptom palliation is allowed if ≥ 4 weeks prior Cycle 1 Day -2.\n3. Subject has current central nervous system (CNS) or leptomeningeal metastases or history of CNS or leptomeningeal metastases.\n4. Subject has a history of seizures within 12 months of Cycle 1 Day-2 or diagnosed neurological condition placing subject at the increased risk of seizures.\n5. Subject has received anti-cancer Chinese medicine or anti-cancer herbal remedies within 14 days prior to Cycle 1 Day-2.\n6. Subject has had major surgery within 6 weeks prior to Cycle 1 Day-2 (subjects must have completely recovered from any previous surgery prior Cycle 1 Day-2).\n7. Subject has clinically significant and uncontrolled major medical condition(s) including but not limited to:\n\n   * Uncontrolled nausea/vomiting/diarrhea;\n   * Active uncontrolled infection;\n   * History of hepatitis B (HBV) with surface antigen (HBsAg) positivity within 3 months prior to the date of informed consent for this study (if no test has been performed within 3 months, it must be done at screening);\n   * History of hepatitis C (HCV) with HCV ribonucleic acid (RNA) positivity within 3 months prior to the date of informed consent for this study (if no test has been performed within 3 months it must be done at screening);\n   * Symptomatic congestive heart failure (Yew York Heart Association \\[NYHA\\] class ≥ II);\n   * Unstable angina pectoris or cardiac arrhythmia (except atrial fibrillation);\n   * Psychiatric illness/social situation that would limit compliance with study requirements;\n   * Any other medical condition, which in the opinion of the Investigator, places the subject at an unacceptably high risk for toxicities.\n8. The subject has a history of another active cancer within the past 3 years except cervical cancer in situ, in situ carcinoma of the bladder, squamous or basal cell carcinoma of the skin or another in situ cancer that is considered cured by the investigator (e.g., in situ prostate cancer, breast DCIS).",
+      "healthyVolunteers": false,
+      "maximumAge": "99 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Dose Escalation and Double-blind Study of Veliparib in Combination With Carboplatin and Etoposide in Treatment-naive Extensive Stage Disease Small Cell Lung Cancer",
+      "nctId": "NCT02289690",
+      "officialTitle": "A Phase 1 Dose Escalation and Phase 2 Randomized Double-Blind Study of Veliparib in Combination With Carboplatin and Etoposide as a Therapy of Treatment-Naïve Extensive Stage Disease Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "M14-361"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "AbbVie"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2014-001764-35",
+          "type": "EUDRACT_NUMBER"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "accessCriteria": "Access to this clinical trial data can be requested by any qualified researchers who engage in rigorous, independent scientific research, and will be provided following review and approval of a research proposal and Statistical Analysis Plan (SAP) and execution of a Data Sharing Agreement (DSA). For more information on the process, or to submit a request, visit the following link.",
+      "description": "AbbVie is committed to responsible data sharing regarding the clinical trials we sponsor. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information (e.g., protocols and clinical study reports), as long as the trials are not part of an ongoing or planned regulatory submission. This includes requests for clinical trial data for unlicensed products and indications.",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP",
+        "CSR",
+        "ANALYTIC_CODE"
+      ],
+      "ipdSharing": "YES",
+      "timeFrame": "Data requests can be submitted at any time and the data will be accessible for 12 months, with possible extensions considered.",
+      "url": "https://www.abbvie.com/our-science/clinical-trials/clinical-trials-data-and-information-sharing/data-and-information-sharing-with-qualified-researchers.html"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "A DLT was defined as any of the following drug-related toxicities, graded according to the Common Toxicity Criteria for Adverse Events (CTCAE), V.4.0:\n\n1. Events associated with treatment delay \\>14 days in initiating Cycle 2 therapy:\n\n   Grade 4 thrombocytopenia, neutropenia, or febrile neutropenia, or Grade 3 febrile neutropenia with fever for \\> 7 days\n2. Grade ≥ 3 non-hematologic toxicity with ≥ 2 grade increase from baseline and attributed to veliparib treatment, excluding nausea or vomiting for ≤ 48 hours or inadequately treated, electrolyte abnormalities resolving in ≤ 24 hours, hypersensitivity reactions or alopecia\n3. Grade 2 non-hematologic toxicity of ≥ 2 grade increase from baseline, attributed to veliparib treatment requiring delay of \\>14 days in initiation of Cycle 2\n4. Any toxicity of ≥ 2-grade increase from baseline, attributed to veliparib and requiring a dose modification in Cycle 1 or omission of carboplatin, \\>1 daily etoposide dose, or \\>30% veliparib doses in Cycle 1",
+          "measure": "Phase 1: Number of Participants With Dose-limiting Toxicities (DLTs)",
+          "timeFrame": "Cycle 1 Day -2 to pre-dose on Cycle 2 Day 1 (23 days)"
+        },
+        {
+          "description": "Plasma concentrations of veliparib were determined using a validated online solid-phase extraction followed by high-performance liquid chromatography with tandem mass spectrometric detection (HPLC LC-MS/MS). The lower limit of quantitation (LLOQ) for veliparib was established at ≥ 1.05 ng/mL.",
+          "measure": "Phase 1: Maximum Observed Plasma Concentration (Cmax) of Veliparib",
+          "timeFrame": "Cycle 1 Day 1 predose and at 1, 2, 3, 5, 8, and 24 hours post-dose"
+        },
+        {
+          "description": "Plasma concentrations of veliparib were determined using a validated online solid-phase extraction followed by high-performance liquid chromatography with tandem mass spectrometric detection (HPLC LC-MS/MS). The lower limit of quantitation (LLOQ) for veliparib was established at ≥ 1.05 ng/mL.",
+          "measure": "Phase 1: Time to Maximum Observed Plasma Concentration (Tmax) of Veliparib",
+          "timeFrame": "Cycle 1 Day 1 predose and at 1, 2, 3, 5, 8, and 24 hours post-dose"
+        },
+        {
+          "description": "The area under the plasma concentration-time curve from time 0 to 8 hours post-dose for veliparib was estimated using non-compartmental methods.",
+          "measure": "Phase 1: Area Under the Plasma Concentration-time Curve From Time 0 to 8 Hours Post-dose (AUC[0-8]) of Veliparib",
+          "timeFrame": "Cycle 1 Day 1 predose and at 1, 2, 3, 5, 8, and 24 hours post-dose"
+        },
+        {
+          "description": "The area under the plasma concentration-time curve from time 0 to 12 hours post-dose for veliparib was estimated using non-compartmental methods. AUC(0-12) was calculated by assuming the concentration at 12 hours post-dose was the same as the pre-dose concentration.",
+          "measure": "Phase 1: Area Under the Plasma Concentration-time Curve From Time 0 to 12 Hours Post-dose (AUC[0-12]) of Veliparib",
+          "timeFrame": "Cycle 1 Day 1 predose and at 1, 2, 3, 5, 8, and 24 hours post-dose"
+        },
+        {
+          "description": "Plasma concentrations of veliparib were determined using a validated online solid-phase extraction followed by high-performance liquid chromatography with tandem mass spectrometric detection (HPLC LC-MS/MS). The lower limit of quantitation (LLOQ) for veliparib was established at ≥ 1.05 ng/mL.\n\nDose normalized Cmax is calculated as Cmax / veliparib dose in mg.",
+          "measure": "Phase 1: Dose-normalized Maximum Observed Plasma Concentration of Veliparib",
+          "timeFrame": "Cycle 1 Day 1 predose and at 1, 2, 3, 5, 8, and 24 hours post-dose"
+        },
+        {
+          "description": "The area under the plasma concentration-time curve from time 0 to 8 hours post-dose for veliparib was estimated using non-compartmental methods. Dose normalized AUC(0-8) is calculated as AUC(0-8) / veliparib dose in mg.",
+          "measure": "Phase 1: Dose-normalized Area Under the Plasma Concentration-time Curve From Time 0 to 8 Hours Post-dose of Veliparib",
+          "timeFrame": "Cycle 1 Day 1 predose and at 1, 2, 3, 5, 8, and 24 hours post-dose"
+        },
+        {
+          "description": "The area under the plasma concentration-time curve from time 0 to 12 hours post-dose for veliparib was estimated using non-compartmental methods. AUC(0-12) was calculated by assuming the concentration at 12 hours post-dose was the same as the pre-dose concentration. Dose normalized AUC(0-12) is calculated as AUC(0-12) / veliparib dose in mg.",
+          "measure": "Phase 1: Dose-normalized Area Under the Plasma Concentration-time Curve From Time 0 to 12 Hours Post-dose of Veliparib",
+          "timeFrame": "Cycle 1 Day 1 predose and at 1, 2, 3, 5, 8, and 24 hours post-dose"
+        },
+        {
+          "description": "Etoposide plasma concentrations were determined using liquid chromatography with tandem mass spectrometric detection with a lower limit of quantitation 160 ng/mL.",
+          "measure": "Phase 1: Maximum Observed Plasma Concentration (Cmax) of Etoposide With and Without Veliparib",
+          "timeFrame": "Cycle 1 Day 1 (coadministered with veliparib and carboplatin), and on Cycle 2 Day 1 (co-administered with carboplatin but in the absence of veliparib) at 55 minutes (5 minutes before the end of infusion) and 3, 5, 8, and 24 hours post-dose."
+        },
+        {
+          "description": "Etoposide plasma concentrations were determined using liquid chromatography with tandem mass spectrometric detection with a lower limit of quantitation 160 ng/mL.",
+          "measure": "Phase 1: Time to Maximum Observed Plasma Concentration (Tmax) of Etoposide With and Without Veliparib",
+          "timeFrame": "Cycle 1 Day 1 (coadministered with veliparib and carboplatin), and on Cycle 2 Day 1 (co-administered with carboplatin but in the absence of veliparib) at 55 minutes (5 minutes before the end of infusion) and 3, 5, 8, and 24 hours post-dose."
+        },
+        {
+          "description": "The area under the plasma concentration-time curve from 0 to the last measurable concentration (24 hours) of etoposide was estimated using using non-compartmental methods.",
+          "measure": "Phase 1: Area Under the Concentration-time Curve From Time 0 to Time of Last Measurable Concentration (AUC[0-t]) of Etoposide With and Without Veliparib",
+          "timeFrame": "Cycle 1 Day 1 (coadministered with veliparib and carboplatin), and on Cycle 2 Day 1 (co-administered with carboplatin but in the absence of veliparib) at 55 minutes (5 minutes before the end of infusion) and 3, 5, 8, and 24 hours post-dose."
+        },
+        {
+          "description": "The area under the plasma concentration-time curve from 0 to infinity for etoposide was estimated using using non-compartmental methods.",
+          "measure": "Phase 1: Area Under the Concentration-time Curve From Time 0 to Infinity (AUC[0-∞]) of Etoposide With and Without Veliparib",
+          "timeFrame": "Cycle 1 Day 1 (coadministered with veliparib and carboplatin), and on Cycle 2 Day 1 (co-administered with carboplatin but in the absence of veliparib) at 55 minutes (5 minutes before the end of infusion) and 3, 5, 8, and 24 hours post-dose."
+        },
+        {
+          "description": "The terminal half-life of etoposide was estimated using using non-compartmental methods. Values reported represent the harmonic mean ± pseudo-standard deviation.",
+          "measure": "Phase 1: Terminal Phase Elimination Half-life (t1/2) of Etoposide With and Without Veliparib",
+          "timeFrame": "Cycle 1 Day 1 (coadministered with veliparib and carboplatin), and on Cycle 2 Day 1 (co-administered with carboplatin but in the absence of veliparib) at 55 minutes (5 minutes before the end of infusion) and 3, 5, 8, and 24 hours post-dose."
+        },
+        {
+          "description": "Etoposide plasma concentrations were determined using liquid chromatography with tandem mass spectrometric detection with a lower limit of quantitation 160 ng/mL. Dose normalized Cmax is calculated as Cmax / etoposide dose in mg/m².",
+          "measure": "Phase 1: Dose-normalized Maximum Observed Plasma Concentration (Cmax) of Etoposide With and Without Veliparib",
+          "timeFrame": "Cycle 1 Day 1 (coadministered with veliparib and carboplatin), and on Cycle 2 Day 1 (co-administered with carboplatin but in the absence of veliparib) at 55 minutes (5 minutes before the end of infusion) and 3, 5, 8, and 24 hours post-dose."
+        },
+        {
+          "description": "The area under the plasma concentration-time curve from 0 to the last measurable concentration (24 hours) of etoposide was estimated using using non-compartmental methods. Dose normalized AUC(0-t) is calculated as AUC(0-t) / etoposide dose in mg/m².",
+          "measure": "Phase 1: Dose-normalized Area Under the Concentration-time Curve From Time 0 to Time of Last Measurable Concentration (AUC[0-t]) of Etoposide With and Without Veliparib",
+          "timeFrame": "Cycle 1 Day 1 (coadministered with veliparib and carboplatin), and on Cycle 2 Day 1 (co-administered with carboplatin but in the absence of veliparib) at 55 minutes (5 minutes before the end of infusion) and 3, 5, 8, and 24 hours post-dose."
+        },
+        {
+          "description": "The area under the plasma concentration-time curve from 0 to infinity for etoposide was estimated using using non-compartmental methods. Dose normalized AUC(0-∞) is calculated as AUC(0-∞) / etoposide dose in mg/m².",
+          "measure": "Phase 1: Dose-normalized Area Under the Concentration-time Curve From Time 0 to Infinity (AUC[0-∞]) of Etoposide With and Without Veliparib",
+          "timeFrame": "Cycle 1 Day 1 (coadministered with veliparib and carboplatin), and on Cycle 2 Day 1 (co-administered with carboplatin but in the absence of veliparib) at 55 minutes (5 minutes before the end of infusion) and 3, 5, 8, and 24 hours post-dose."
+        },
+        {
+          "description": "Progression-free survival (PFS) is defined as the time from the date of randomization to the date of earliest radiographic disease progression or death provided no radiographic disease progression occurred.\n\nIf a participant did not have an event of disease progression and had not died on or prior to the cutoff for PFS analysis, the participant's data was censored at the date of their last disease assessment or randomization date provided participant did not have any post-baseline disease assessment.\n\nDisease assessments were performed using computed tomography according to Response Evaluation Criteria in Solid Tumors (RECIST) Version 1.1.\n\nProgressive Disease (PD) was defined as at least a 20% increase in the size of target lesions and an absolute increase of at least 5 mm taking as reference the smallest lesion size recorded since the treatment started (baseline or after), or the appearance of one or more new lesions.",
+          "measure": "Phase 2: Progression-free Survival",
+          "timeFrame": "From randomization up to the date the 126th PFS event was reached; Median time on follow-up was 7.3, 7.1, and 8.9 months in each treatment group respectively."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Overall survival (OS) is defined as the time from the date of randomization to the date of death. If a participant did not die on or prior to the cut-off for OS analysis, the participant's data were censored at the date of their last known alive date, which is defined as the last date of the last survival follow-up visit, the start date of the last AE, the start date or end date of the last dose of any study drugs, the last lab and vital sign collection date, or the last disease assessment date, whichever occurred last.",
+          "measure": "Phase 2: Overall Survival",
+          "timeFrame": "From randomization until the end of study; median time on follow-up was 10.0, 8.6, and 11.7 months in each treatment group respectively."
+        },
+        {
+          "description": "Objective response rate (ORR) is defined as the percentage of participants with objective response (confirmed) as assessed by the investigator using RECIST version 1.1. Objective response includes both complete response (CR) and partial response (PR). Response must be confirmed at a subsequent tumor assessment at least 28 days apart. Participants with no post-baseline confirmed response were counted as non-responders.\n\nCR: Disappearance of all target and non-target lesions. Any pathological lymph nodes (whether target or non-target) must have reduction in short axis to \\< 10 mm. No new lesions.\n\nPR: At least a 30% decrease in the sum of diameters of target lesions, taking as reference the baseline sum diameters, and no new lesions.",
+          "measure": "Phase 2: Objective Response Rate",
+          "timeFrame": "Tumor assessments were performed every 6 weeks for the first 30 weeks and every 9 weeks thereafter until disease progression; median time on follow-up was 7.3, 7.1, and 8.9 months in each group respectively."
+        },
+        {
+          "description": "The intensity of each adverse event (AE) was assessed utilizing the National Cancer Institute Common Terminology Criteria for Adverse Events (NCI CTCAE) Version 4.0, and according to the following: Grade 1 (Mild): AE is transient and easily tolerated by the participant; Grade 2 (Moderate): AE causes the participant discomfort and interrupts the participant's usual activities; Grade 3/4 (Severe): The adverse event causes considerable interference with the participant's usual activities and may be incapacitating or life-threatening; Grade 5: Death.\n\nSerious adverse events were those that resulted in death, were life-threatening, required hospitalization or prolongation of hospitalization, resulted in congenital anomaly, or persistent or significant disability/incapacity.",
+          "measure": "Phase 1: Number of Participants With Adverse Events",
+          "timeFrame": "From first dose of any study drug to 30 days after the last dose; the median duration of treatment with veliparib across all groups in Phase 1 was 127.5 days."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "isUsExport": false,
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Atrafi F, Groen HJM, Byers LA, Garralda E, Lolkema MP, Sangha RS, Viteri S, Chae YK, Camidge DR, Gabrail NY, Hu B, Tian T, Nuthalapati S, Hoening E, He L, Komarnitsky P, Calles A. A Phase I Dose-Escalation Study of Veliparib Combined with Carboplatin and Etoposide in Patients with Extensive-Stage Small Cell Lung Cancer and Other Solid Tumors. Clin Cancer Res. 2019 Jan 15;25(2):496-505. doi: 10.1158/1078-0432.CCR-18-2014. Epub 2018 Oct 16.",
+          "pmid": "30327308",
+          "type": "RESULT"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "AbbVie"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2019-04-17",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": true,
+        "nctId": "NCT03123211",
+        "statusForNctId": "NO_LONGER_AVAILABLE"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2020-05-14",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-05-04",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2019-04-17",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2020-05-14",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2020-04-14",
+      "resultsFirstSubmitQcDate": "2020-05-04",
+      "startDateStruct": {
+        "date": "2014-10-13",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2020-05",
+      "studyFirstPostDateStruct": {
+        "date": "2014-11-13",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2014-11-10",
+      "studyFirstSubmitQcDate": "2014-11-10"
+    }
+  }
+}

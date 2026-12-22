@@ -1,0 +1,233 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C531958",
+          "term": "lenvatinib"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Duration of response time less than 3 months",
+          "interventionNames": [
+            "Drug: IBI-322 Plus Lenvatinib"
+          ],
+          "label": "Cohort A",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Duration of response time between 3 and 6 months",
+          "interventionNames": [
+            "Drug: IBI-322 Plus Lenvatinib"
+          ],
+          "label": "Cohort B",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Duration of response time more than 6 months",
+          "interventionNames": [
+            "Drug: IBI-322 Plus Lenvatinib"
+          ],
+          "label": "Cohort C",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Cohort A",
+            "Cohort B",
+            "Cohort C"
+          ],
+          "description": "IBI322 is based on the \"3+3\" model, with a dose ascent starting from 10mg",
+          "name": "IBI-322 Plus Lenvatinib",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Changsha",
+          "country": "China",
+          "facility": "Hunan Cancer hospital",
+          "geoPoint": {
+            "lat": 28.19874,
+            "lon": 112.97087
+          },
+          "state": "Hunan",
+          "status": "RECRUITING"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study aimed to explore the efficacy and biomarker explanation of IBI-322 Plus Lenvatinib on extensive stage small cell lung cancer who failed from first line PD-(L)1 inhibitors."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 83,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "* Eligible subjects selected for this study must meet all of the following criteria:\n\n  1. Sign written informed consent before implementing any trial-related procedures;\n  2. Age ≥18 years old and ≤75 years old;\n  3. No limit on the gender;\n  4. Patients with extensive stage SCLC diagnosed by pathology (as staged by the American Veterans Lung Cancer Association (VALG)), who do not have an imaging response during first-line treatment with PD-(L)1 inhibitors, or who progress after imaging reactions on first-line therapy (the most recent regimen prior to enrollment must contain PD-(L)1 inhibitors);\n  5. According to the Response Evaluation Criteria for Solid Tumors (RECIST V1.1), there must be at least one lesion that can be measured by imaging. Lesions located within the radiation field of previous radiation therapy can be considered as measurable lesions if progress is confirmed;\n  6. ECOG score 0-1 points;\n  7. Expected survival time\\> 3 months;\n  8. Sufficient organ function, subjects need to meet the following laboratory indicators:\n\n  <!-- -->\n\n  1. The absolute value of neutrophils (ANC) ≥1.5x109/L when no granulocyte colony-stimulating factor is used in the past 14 days;\n  2. In the case of no blood transfusion in the past 14 days, platelets ≥100×109/L;\n  3. In the past 14 days without blood transfusion or erythropoietin, hemoglobin\\>9g/dL;\n  4. Total bilirubin≤1.5×upper limit of normal (ULN);\n  5. Aspartate aminotransferase (AST) and alanine aminotransferase (ALT) within ≤2.5×ULN (subjects with liver metastases are allowed to have ALT or AST ≤5×ULN);\n  6. Serum creatinine ≤1.5×ULN and creatinine clearance rate (calculated by Cockcroft-Gault formula) ≥50ml/min;\n  7. Good coagulation function, defined as International Normalized Ratio (INR) or Prothrombin Time (PT) ≤ 1.5 times ULN;\n  8. Normal thyroid function is defined as thyroid-stimulating hormone (TSH) within the normal range. If the baseline TSH is out of the normal range, subjects whose total T3 (or FT3) and FT4 are within the normal range can also be included in the group;\n  9. Myocardial enzyme spectrum is within the normal range (for example, simple laboratory abnormalities that are judged by the investigator to be of no clinical significance are also allowed to be included in the group).\n\nExclusion Criteria:\n\n* Patients with contraindication of chemotherapy Pregnant or breast feeding women",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Efficacy and Biomarker Explanation of IBI-322 Plus Lenvatinib on Extensive Stage Small Cell Lung Cancer",
+      "nctId": "NCT05296603",
+      "officialTitle": "Efficacy and Biomarker Explanation of IBI-322 Plus Lenvatinib on Extensive Stage Small Cell Lung Cancer Who Failed From First Line PD-(L)-1 Inhibitors: Multiple Cohorts Perspective Study",
+      "orgStudyIdInfo": {
+        "id": "BELIEVE"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Hunan Province Tumor Hospital"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Defined as the proportion of subjects in complete remission (CR) and partial remission (PR) to the total subjects",
+          "measure": "ORR",
+          "timeFrame": "12 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Defined as the time from the beginning of treatment to the first imaging disease progression or death (whichever occurs first)",
+          "measure": "PFS",
+          "timeFrame": "1year"
+        },
+        {
+          "description": "Defined as the time from the start of treatment to the death of the subject due to any cause.",
+          "measure": "OS",
+          "timeFrame": "1 year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Hunan Province Tumor Hospital"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Hunan Province Tumor Hospital",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2025-12-25",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-01-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-01-08",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2024-10-30",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2021-12-03",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-01",
+      "studyFirstPostDateStruct": {
+        "date": "2022-03-25",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-03-15",
+      "studyFirstSubmitQcDate": "2022-03-16"
+    }
+  }
+}

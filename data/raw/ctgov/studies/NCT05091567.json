@@ -1,0 +1,1316 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        },
+        {
+          "id": "C568606",
+          "term": "PM 01183"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2025-12-05",
+            "type": "ACTUAL"
+          }
+        }
+      },
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Induction phase: participants will receive standard of care atezolizumab on Day 1 of each 21-day cycle in combination with carboplatin on Day 1 and etoposide on Days 1, 2, and 3 of each 21-day cycle for 4 cycles.\n\nMaintenance phase: participants will receive atezolizumab on Day 1 of each 21-day cycle in combination with lurbinectedin on Day 1 of each 21-day cycle.",
+          "interventionNames": [
+            "Drug: Atezolizumab",
+            "Drug: Lurbinectedin",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Arm A: Atezolizumab+Lurbinectedin",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Induction phase: participants will receive standard of care atezolizumab on Day 1 of each 21-day cycle in combination with carboplatin on Day 1 and etoposide on Days 1, 2, and 3 of each 21-day cycle for 4 cycles.\n\nMaintenance phase: participants will receive atezolizumab on Day 1 of each 21-day cycle.",
+          "interventionNames": [
+            "Drug: Atezolizumab",
+            "Drug: Carboplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Arm B: Atezolizumab",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm A: Atezolizumab+Lurbinectedin",
+            "Arm B: Atezolizumab"
+          ],
+          "description": "Atezolizumab will be administered intravenously at a fixed dose of 1200 mg on Day 1 of each 21-day cycle for 4 cycles in the induction phase. Atezolizumab will be administered intravenously at a fixed dose of 1200 mg on Day 1 of each 21-day cycle in the maintenance phase.",
+          "name": "Atezolizumab",
+          "otherNames": [
+            "Tecentriq, RO5541267"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A: Atezolizumab+Lurbinectedin"
+          ],
+          "description": "Lurbinectedin 3.2 mg/m² will be administered intravenously on Day 1 of each 21-day cycle in the maintenance phase.",
+          "name": "Lurbinectedin",
+          "otherNames": [
+            "PM01183/JZP712"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A: Atezolizumab+Lurbinectedin",
+            "Arm B: Atezolizumab"
+          ],
+          "description": "Carboplatin will be administered according to the standard of care treatment for 4 cycles in the induction phase.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A: Atezolizumab+Lurbinectedin",
+            "Arm B: Atezolizumab"
+          ],
+          "description": "Etoposide will be administered according to the standard of care treatment for 4 cycles in the induction phase.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Marietta",
+          "country": "United States",
+          "facility": "Northwest Georgia Oncology Centers, a Service of WellStar Cobb Hospital",
+          "geoPoint": {
+            "lat": 33.9526,
+            "lon": -84.54993
+          },
+          "state": "Georgia",
+          "zip": "30060"
+        },
+        {
+          "city": "Peoria",
+          "country": "United States",
+          "facility": "Illinois Cancer Care",
+          "geoPoint": {
+            "lat": 40.69365,
+            "lon": -89.58899
+          },
+          "state": "Illinois",
+          "zip": "61615"
+        },
+        {
+          "city": "Scarborough",
+          "country": "United States",
+          "facility": "New England Cancer Specialists",
+          "geoPoint": {
+            "lat": 43.57814,
+            "lon": -70.32172
+          },
+          "state": "Maine",
+          "zip": "04074"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Dana Farber Cancer Institute",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02215"
+        },
+        {
+          "city": "Grand Rapids",
+          "country": "United States",
+          "facility": "Cancer & Hematology Centers of Western Michigan",
+          "geoPoint": {
+            "lat": 42.96336,
+            "lon": -85.66809
+          },
+          "state": "Michigan",
+          "zip": "49503"
+        },
+        {
+          "city": "Westbury",
+          "country": "United States",
+          "facility": "Clinical Research Alliance",
+          "geoPoint": {
+            "lat": 40.75566,
+            "lon": -73.58763
+          },
+          "state": "New York",
+          "zip": "11590"
+        },
+        {
+          "city": "Columbus",
+          "country": "United States",
+          "facility": "The Mark H. Zangmeister Ctr",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          },
+          "state": "Ohio",
+          "zip": "43219"
+        },
+        {
+          "city": "Providence",
+          "country": "United States",
+          "facility": "Rhode Island Hospital",
+          "geoPoint": {
+            "lat": 41.82399,
+            "lon": -71.41283
+          },
+          "state": "Rhode Island",
+          "zip": "02903"
+        },
+        {
+          "city": "Charleston",
+          "country": "United States",
+          "facility": "Hollings Cancer Center",
+          "geoPoint": {
+            "lat": 32.77632,
+            "lon": -79.93275
+          },
+          "state": "South Carolina",
+          "zip": "29425"
+        },
+        {
+          "city": "Chattanooga",
+          "country": "United States",
+          "facility": "Greco-Hainesworth Centers for Research",
+          "geoPoint": {
+            "lat": 35.04563,
+            "lon": -85.30968
+          },
+          "state": "Tennessee",
+          "zip": "37403"
+        },
+        {
+          "city": "Germantown",
+          "country": "United States",
+          "facility": "West Clinic",
+          "geoPoint": {
+            "lat": 35.08676,
+            "lon": -89.81009
+          },
+          "state": "Tennessee",
+          "zip": "38138"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Sarah Cannon Research Institute / Tennessee Oncology",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37203"
+        },
+        {
+          "city": "Anderlecht",
+          "country": "Belgium",
+          "facility": "Institut Jules Bordet",
+          "geoPoint": {
+            "lat": 50.83619,
+            "lon": 4.31454
+          },
+          "zip": "1070"
+        },
+        {
+          "city": "Hasselt",
+          "country": "Belgium",
+          "facility": "Jessa Zkh (Campus Virga Jesse)",
+          "geoPoint": {
+            "lat": 50.93106,
+            "lon": 5.33781
+          },
+          "zip": "3500"
+        },
+        {
+          "city": "Leuven",
+          "country": "Belgium",
+          "facility": "UZ Leuven Gasthuisberg",
+          "geoPoint": {
+            "lat": 50.87959,
+            "lon": 4.70093
+          },
+          "zip": "3000"
+        },
+        {
+          "city": "Mechelen",
+          "country": "Belgium",
+          "facility": "AZ St Maarten Campus Leopoldstr",
+          "geoPoint": {
+            "lat": 51.02574,
+            "lon": 4.47762
+          },
+          "zip": "2800"
+        },
+        {
+          "city": "Mont-godinne",
+          "country": "Belgium",
+          "facility": "CHU UCL Mont-Godinne",
+          "zip": "5530"
+        },
+        {
+          "city": "Sint-Niklaas",
+          "country": "Belgium",
+          "facility": "Vitaz",
+          "geoPoint": {
+            "lat": 51.16509,
+            "lon": 4.1437
+          },
+          "zip": "9100"
+        },
+        {
+          "city": "Bad Berka",
+          "country": "Germany",
+          "facility": "Zentralklinik Bad Berka GmbH",
+          "geoPoint": {
+            "lat": 50.89982,
+            "lon": 11.28245
+          },
+          "zip": "99437"
+        },
+        {
+          "city": "Berlin",
+          "country": "Germany",
+          "facility": "Evang. Lungenklinik Berlin Klinik für Pneumologie",
+          "geoPoint": {
+            "lat": 52.52437,
+            "lon": 13.41053
+          },
+          "zip": "13125"
+        },
+        {
+          "city": "Berlin",
+          "country": "Germany",
+          "facility": "Helios Klinikum Emil von Behring GmbH",
+          "geoPoint": {
+            "lat": 52.52437,
+            "lon": 13.41053
+          },
+          "zip": "14165"
+        },
+        {
+          "city": "Chemnitz",
+          "country": "Germany",
+          "facility": "Klinikum Chemnitz gGmbH",
+          "geoPoint": {
+            "lat": 50.8357,
+            "lon": 12.92922
+          },
+          "zip": "09116"
+        },
+        {
+          "city": "Essen",
+          "country": "Germany",
+          "facility": "KEM/Evang. Kliniken Essen Mitte gGmbH",
+          "geoPoint": {
+            "lat": 51.45657,
+            "lon": 7.01228
+          },
+          "zip": "45136"
+        },
+        {
+          "city": "Georgsmarienhütte",
+          "country": "Germany",
+          "facility": "Niels-Stensen-Kliniken Franziskus-Hospital Harderberg GmbH",
+          "geoPoint": {
+            "lat": 52.20296,
+            "lon": 8.0448
+          },
+          "zip": "49124"
+        },
+        {
+          "city": "Großhansdorf",
+          "country": "Germany",
+          "facility": "LungenClinic Großhansdorf GmbH",
+          "geoPoint": {
+            "lat": 53.66528,
+            "lon": 10.28552
+          },
+          "zip": "22927"
+        },
+        {
+          "city": "Halle",
+          "country": "Germany",
+          "facility": "Krankenhaus Martha-Maria Halle-Doelau gGmbH",
+          "geoPoint": {
+            "lat": 51.48158,
+            "lon": 11.97947
+          },
+          "zip": "06120"
+        },
+        {
+          "city": "Immenhausen",
+          "country": "Germany",
+          "facility": "Fachklinik für Lungenerkrankungen",
+          "geoPoint": {
+            "lat": 51.42763,
+            "lon": 9.48017
+          },
+          "zip": "34376"
+        },
+        {
+          "city": "Lübeck",
+          "country": "Germany",
+          "facility": "Universitätsklinikum Schleswig-Holstein",
+          "geoPoint": {
+            "lat": 53.86893,
+            "lon": 10.68729
+          },
+          "zip": "23538"
+        },
+        {
+          "city": "München-Gauting",
+          "country": "Germany",
+          "facility": "Asklepios Klinik Gauting",
+          "zip": "82131"
+        },
+        {
+          "city": "Athens",
+          "country": "Greece",
+          "facility": "Sotiria Thoracic Diseases Hospital of Athens",
+          "geoPoint": {
+            "lat": 37.98376,
+            "lon": 23.72784
+          },
+          "zip": "115 27"
+        },
+        {
+          "city": "Athens",
+          "country": "Greece",
+          "facility": "Errikos Dynan Hospital",
+          "geoPoint": {
+            "lat": 37.98376,
+            "lon": 23.72784
+          },
+          "zip": "11526"
+        },
+        {
+          "city": "Larissa",
+          "country": "Greece",
+          "facility": "University Hospital of Larissa",
+          "geoPoint": {
+            "lat": 39.62847,
+            "lon": 22.42112
+          },
+          "zip": "411 10"
+        },
+        {
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "facility": "Euromedical General Clinic of Thessaloniki",
+          "geoPoint": {
+            "lat": 40.64072,
+            "lon": 22.93493
+          },
+          "zip": "546 45"
+        },
+        {
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "facility": "Ag. Loukas Hospital",
+          "geoPoint": {
+            "lat": 40.64072,
+            "lon": 22.93493
+          },
+          "zip": "55236"
+        },
+        {
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "facility": "Diavalkaniko Hospital",
+          "geoPoint": {
+            "lat": 40.64072,
+            "lon": 22.93493
+          },
+          "zip": "570 01"
+        },
+        {
+          "city": "Budapest",
+          "country": "Hungary",
+          "facility": "Orszagos Koranyi Pulmonologiai Intezet",
+          "geoPoint": {
+            "lat": 47.49835,
+            "lon": 19.04045
+          },
+          "zip": "1121"
+        },
+        {
+          "city": "Pécs",
+          "country": "Hungary",
+          "facility": "Pécsi Tudományegyetem",
+          "geoPoint": {
+            "lat": 46.07617,
+            "lon": 18.22814
+          },
+          "zip": "7623"
+        },
+        {
+          "city": "Szolnok",
+          "country": "Hungary",
+          "facility": "Jasz-Nagykun-Szolnok Megyei Hetenyi Geza Korhaz-Rend.Int.",
+          "geoPoint": {
+            "lat": 47.18066,
+            "lon": 20.19835
+          },
+          "zip": "5000"
+        },
+        {
+          "city": "Törökbálint",
+          "country": "Hungary",
+          "facility": "Tudogyogyintezet Torokbalint",
+          "geoPoint": {
+            "lat": 47.42931,
+            "lon": 18.91356
+          },
+          "zip": "2045"
+        },
+        {
+          "city": "Ravenna",
+          "country": "Italy",
+          "facility": "AUSL della Romagna",
+          "geoPoint": {
+            "lat": 44.41344,
+            "lon": 12.20121
+          },
+          "state": "Emilia-Romagna",
+          "zip": "48121"
+        },
+        {
+          "city": "Genoa",
+          "country": "Italy",
+          "facility": "ASL 3 Genovese",
+          "geoPoint": {
+            "lat": 44.40478,
+            "lon": 8.94439
+          },
+          "state": "Liguria",
+          "zip": "16125"
+        },
+        {
+          "city": "Milan",
+          "country": "Italy",
+          "facility": "Irccs Istituto Europeo di Oncologia (IEO)",
+          "geoPoint": {
+            "lat": 45.46427,
+            "lon": 9.18951
+          },
+          "state": "Lombardy",
+          "zip": "20141"
+        },
+        {
+          "city": "Milan",
+          "country": "Italy",
+          "facility": "Azienda Socio Sanitaria Territoriale Niguarda (Ospedale Niguarda Ca' Granda)",
+          "geoPoint": {
+            "lat": 45.46427,
+            "lon": 9.18951
+          },
+          "state": "Lombardy",
+          "zip": "20162"
+        },
+        {
+          "city": "Torrette Di Ancona",
+          "country": "Italy",
+          "facility": "Azienda Ospedaliero Universitaria Ospedali Riuniti",
+          "state": "The Marches",
+          "zip": "60126"
+        },
+        {
+          "city": "Morelia",
+          "country": "Mexico",
+          "facility": "Antiguo Hospital Civil de Guadalajara Fray Antonio Alcalde",
+          "geoPoint": {
+            "lat": 19.70078,
+            "lon": -101.18443
+          },
+          "zip": "58260"
+        },
+        {
+          "city": "Gda?sk",
+          "country": "Poland",
+          "facility": "Uniwersyteckie Centrum Kliniczne",
+          "zip": "80-214"
+        },
+        {
+          "city": "Krakow",
+          "country": "Poland",
+          "facility": "Krakowski Szpital Specjalistyczny im sw. Jana Paw?a II",
+          "geoPoint": {
+            "lat": 50.06143,
+            "lon": 19.93658
+          },
+          "zip": "31-202"
+        },
+        {
+          "city": "Olsztyn",
+          "country": "Poland",
+          "facility": "Warminsko-Mazurskie Centrum Chorób P?uc w Olsztynie",
+          "geoPoint": {
+            "lat": 53.78376,
+            "lon": 20.49272
+          },
+          "zip": "10-357"
+        },
+        {
+          "city": "Otwock",
+          "country": "Poland",
+          "facility": "Mazowieckie Centrum Leczenia Chorob Pluc i Gruzlicy",
+          "geoPoint": {
+            "lat": 52.10577,
+            "lon": 21.26129
+          },
+          "zip": "05-400"
+        },
+        {
+          "city": "Poznan",
+          "country": "Poland",
+          "facility": "Wielkopolskie Centrum Pulmonologii i Torakochirurgii w Poznaniu",
+          "geoPoint": {
+            "lat": 52.40692,
+            "lon": 16.92993
+          },
+          "zip": "60-569"
+        },
+        {
+          "city": "Warsaw",
+          "country": "Poland",
+          "facility": "Centrum Onkologii Instytut im.Marii Sklodowskiej-Curie",
+          "geoPoint": {
+            "lat": 52.22977,
+            "lon": 21.01178
+          },
+          "zip": "02-781"
+        },
+        {
+          "city": "Cheongju-si",
+          "country": "South Korea",
+          "facility": "Chungbuk National University Hospital",
+          "geoPoint": {
+            "lat": 36.63722,
+            "lon": 127.48972
+          },
+          "zip": "28644"
+        },
+        {
+          "city": "Daegu",
+          "country": "South Korea",
+          "facility": "Chilgok Kyungpook National University Medical Center",
+          "geoPoint": {
+            "lat": 35.87102,
+            "lon": 128.60121
+          },
+          "zip": "702-210"
+        },
+        {
+          "city": "Gyeongsangnam-do",
+          "country": "South Korea",
+          "facility": "Samsung Changwon Hospital",
+          "zip": "51353"
+        },
+        {
+          "city": "Gyeongsangnam-do",
+          "country": "South Korea",
+          "facility": "Gyeongsang National University Hospital",
+          "zip": "52727"
+        },
+        {
+          "city": "Seongnam-si",
+          "country": "South Korea",
+          "facility": "Seoul National University Bundang Hospital",
+          "geoPoint": {
+            "lat": 37.43861,
+            "lon": 127.13778
+          },
+          "zip": "13605"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Asan Medical Center",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "05505"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Samsung Medical Center",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "06351"
+        },
+        {
+          "city": "Ulsan",
+          "country": "South Korea",
+          "facility": "Ulsan University Hosiptal",
+          "geoPoint": {
+            "lat": 35.53917,
+            "lon": 129.31239
+          },
+          "zip": "44033"
+        },
+        {
+          "city": "A Coruña",
+          "country": "Spain",
+          "facility": "Complejo Hospitalario Universitario A Coruña (CHUAC)",
+          "geoPoint": {
+            "lat": 43.37135,
+            "lon": -8.396
+          },
+          "state": "LA Coruna",
+          "zip": "15006"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital del Mar",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "zip": "08003"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Vall d'Hebron Institute of Oncology (VHIO), Barcelona",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "zip": "08035"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital de la Santa Creu i Sant Pau",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "zip": "08041"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario 12 de Octubre",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28041"
+        },
+        {
+          "city": "Málaga",
+          "country": "Spain",
+          "facility": "Hospital Clinico Universitario Virgen de la Victoria",
+          "geoPoint": {
+            "lat": 36.72016,
+            "lon": -4.42034
+          },
+          "zip": "29010"
+        },
+        {
+          "city": "Seville",
+          "country": "Spain",
+          "facility": "Hospital Universitario Virgen del Rocio",
+          "geoPoint": {
+            "lat": 37.38283,
+            "lon": -5.97317
+          },
+          "zip": "41013"
+        },
+        {
+          "city": "Kaohsiung City",
+          "country": "Taiwan",
+          "facility": "E-DA Hospital",
+          "geoPoint": {
+            "lat": 22.61626,
+            "lon": 120.31333
+          },
+          "zip": "824"
+        },
+        {
+          "city": "Taichung",
+          "country": "Taiwan",
+          "facility": "Taichung Veterans General Hospital",
+          "geoPoint": {
+            "lat": 24.1469,
+            "lon": 120.6839
+          },
+          "zip": "407"
+        },
+        {
+          "city": "Tainan",
+          "country": "Taiwan",
+          "facility": "National Cheng Kung University Hospital",
+          "geoPoint": {
+            "lat": 22.99259,
+            "lon": 120.20507
+          },
+          "zip": "00704"
+        },
+        {
+          "city": "Taipei",
+          "country": "Taiwan",
+          "facility": "Taipei Veterans General Hospital",
+          "geoPoint": {
+            "lat": 25.05306,
+            "lon": 121.52639
+          },
+          "zip": "112"
+        },
+        {
+          "city": "Ankara",
+          "country": "Turkey (Türkiye)",
+          "facility": "Gülhane E?itim Ve Ara?t?rma Hastanesi",
+          "geoPoint": {
+            "lat": 39.91987,
+            "lon": 32.85427
+          },
+          "zip": "06010"
+        },
+        {
+          "city": "Ankara",
+          "country": "Turkey (Türkiye)",
+          "facility": "Ankara Bilkent City Hospital",
+          "geoPoint": {
+            "lat": 39.91987,
+            "lon": 32.85427
+          },
+          "zip": "06490"
+        },
+        {
+          "city": "Ankara",
+          "country": "Turkey (Türkiye)",
+          "facility": "Memorial Ankara Hastanesi",
+          "geoPoint": {
+            "lat": 39.91987,
+            "lon": 32.85427
+          },
+          "zip": "06520"
+        },
+        {
+          "city": "Ankara",
+          "country": "Turkey (Türkiye)",
+          "facility": "Liv Hospital Ankara",
+          "geoPoint": {
+            "lat": 39.91987,
+            "lon": 32.85427
+          },
+          "zip": "06680"
+        },
+        {
+          "city": "Bursa",
+          "country": "Turkey (Türkiye)",
+          "facility": "Uludag Uni Hospital",
+          "geoPoint": {
+            "lat": 40.19559,
+            "lon": 29.06013
+          },
+          "zip": "16059"
+        },
+        {
+          "city": "Denizli",
+          "country": "Turkey (Türkiye)",
+          "facility": "Pamukkale University School Of Medicine",
+          "geoPoint": {
+            "lat": 37.77417,
+            "lon": 29.0875
+          },
+          "zip": "20070"
+        },
+        {
+          "city": "Diyarbakır",
+          "country": "Turkey (Türkiye)",
+          "facility": "Dicle University Faculty of Medicine",
+          "geoPoint": {
+            "lat": 37.91363,
+            "lon": 40.21721
+          },
+          "zip": "21280"
+        },
+        {
+          "city": "Edirne",
+          "country": "Turkey (Türkiye)",
+          "facility": "Trakya Universitesi Tip Fakultesi, Medikal Onkoloji Bilim Dali, Balkan Yerleskesi",
+          "geoPoint": {
+            "lat": 41.67719,
+            "lon": 26.55597
+          },
+          "zip": "22030"
+        },
+        {
+          "city": "Istanbul",
+          "country": "Turkey (Türkiye)",
+          "facility": "Ba?c?lar Medipol Mega Üniversite Hastanesi",
+          "geoPoint": {
+            "lat": 41.01384,
+            "lon": 28.94966
+          },
+          "zip": "34214"
+        },
+        {
+          "city": "Istanbul",
+          "country": "Turkey (Türkiye)",
+          "facility": "Istanbul Uni Cerrahpasa Medical Faculty Hospital",
+          "geoPoint": {
+            "lat": 41.01384,
+            "lon": 28.94966
+          },
+          "zip": "34300"
+        },
+        {
+          "city": "Istanbul",
+          "country": "Turkey (Türkiye)",
+          "facility": "Ac?badem Altunizade Hastanesi",
+          "geoPoint": {
+            "lat": 41.01384,
+            "lon": 28.94966
+          },
+          "zip": "34660"
+        },
+        {
+          "city": "Izmir",
+          "country": "Turkey (Türkiye)",
+          "facility": "Izmir Medical Point Hospital",
+          "geoPoint": {
+            "lat": 38.41273,
+            "lon": 27.13838
+          },
+          "zip": "35101"
+        },
+        {
+          "city": "İzmit",
+          "country": "Turkey (Türkiye)",
+          "facility": "Kocaeli University Faculty of Medicine",
+          "geoPoint": {
+            "lat": 40.76499,
+            "lon": 29.92928
+          },
+          "zip": "31380"
+        },
+        {
+          "city": "Kadiköy",
+          "country": "Turkey (Türkiye)",
+          "facility": "Goztepe Prof.Dr. Suleyman Yalcin City Hospital",
+          "geoPoint": {
+            "lat": 41.06639,
+            "lon": 41.01294
+          },
+          "zip": "34722"
+        },
+        {
+          "city": "Samsun",
+          "country": "Turkey (Türkiye)",
+          "facility": "Medikal Park Samsun",
+          "geoPoint": {
+            "lat": 41.27976,
+            "lon": 36.3361
+          },
+          "zip": "55200"
+        },
+        {
+          "city": "Selçuklu",
+          "country": "Turkey (Türkiye)",
+          "facility": "TC Necmettin Erbakan University Meram Medical Faculty Hospital",
+          "geoPoint": {
+            "lat": 37.8842,
+            "lon": 32.49222
+          },
+          "zip": "42080"
+        },
+        {
+          "city": "Blackpool",
+          "country": "United Kingdom",
+          "facility": "Blackpool Victoria Hospital",
+          "geoPoint": {
+            "lat": 53.81667,
+            "lon": -3.05
+          },
+          "zip": "FY3 8NR"
+        },
+        {
+          "city": "GB Manchester",
+          "country": "United Kingdom",
+          "facility": "Christie NHS Foundation Trust",
+          "zip": "M20 4BX"
+        },
+        {
+          "city": "Hull",
+          "country": "United Kingdom",
+          "facility": "Castle Hill Hospital",
+          "geoPoint": {
+            "lat": 53.7446,
+            "lon": -0.33525
+          },
+          "zip": "HU16 5JQ"
+        },
+        {
+          "city": "Leeds",
+          "country": "United Kingdom",
+          "facility": "St James University Hospital",
+          "geoPoint": {
+            "lat": 53.79648,
+            "lon": -1.54785
+          },
+          "zip": "LS9 7TF"
+        },
+        {
+          "city": "Leicester",
+          "country": "United Kingdom",
+          "facility": "Leicester Royal Infirmary",
+          "geoPoint": {
+            "lat": 52.6386,
+            "lon": -1.13169
+          },
+          "zip": "LE1 5WW"
+        },
+        {
+          "city": "London",
+          "country": "United Kingdom",
+          "facility": "Guy's Hospital",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          },
+          "zip": "SE1 9RT"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Study GO43104 is a Phase III, randomized, open-label, multicenter study of lurbinectedin in combination with atezolizumab compared with atezolizumab alone administered as maintenance therapy in participants with extensive-stage small-cell lung cancer (ES-SCLC) after first-line induction therapy with carboplatin, etoposide, and atezolizumab. The study consists of 2 phases: an induction phase and a maintenance phase. Participants need to have an ongoing response or stable disease per the Response Evaluation Criteria in Solid Tumor (RECIST) v1.1 criteria after completion of 4 cycles of carboplatin, etoposide, and atezolizumab induction treatment in order to be considered for eligibility screening for the maintenance phase. Eligible participants will be randomized in a 1:1 ratio to receive either lurbinectedin plus atezolizumab or atezolizumab in the maintenance phase."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 660,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria for the Induction Phase:\n\n* ECOG PS of 0 or 1\n* No prior systemic therapy for ES-SCLC\n* Treatment-free for at least 6 months since last chemo/radiotherapy, among those treated (with curative intent) with prior chemo/radiotherapy for limited-stage SCLC\n* Histologically or cytologically confirmed ES-SCLC\n* Adequate hematologic and end-organ function to receive 4 cycles of induction treatment with carboplatin, etoposide and atezolizumab\n* Measurable disease, as defined by RECIST v1.1\n* Negative HIV test and no evidence of active Hepatitis B or Hepatitis C at screening\n\nExclusion Criteria for the Induction Phase:\n\n* Presence or history of CNS metastases\n* Active or history of autoimmune disease or deficiency\n* History of malignancies other than SCLC within 5 years prior to enrollment\n* Prior treatment with CD137 agonists or immune checkpoint blockade therapies, including anti-CTLA-4, anti-PD-1, and anti-PD-L1 therapeutic antibodies, or lurbinectedin or trabectedin\n* History of idiopathic pulmonary fibrosis, organizing pneumonia, drug induced pneumonitis, or idiopathic pneumonitis, or evidence of active pneumonitis on screening chest computed tomography (CT) scan\n* Treatment with investigational therapy within 28 days prior to enrollment\n\nInclusion Criteria for the Maintenance Phase:\n\n* ECOG PS of 0 or 1\n* Ongoing response or stable disease per RECIST 1.1 after 4 cycles of induction therapy\n* Toxicities attributed to prior induction anti-cancer therapy or PCI resolved to Grade \\<=1\n* Adequate hematologic and end-organ function\n\nExclusion Criteria for the Maintenance Phase:\n\n* Presence or history of CNS metastases\n* Receiving consolidative chest radiation\n* Severe infection within 2 weeks prior to randomization into the maintenance\n* Treatment with therapeutic oral or IV antibiotics at the time of randomization",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "IMforte",
+      "briefTitle": "A Phase III, Open-Label Study of Maintenance Lurbinectedin in Combination With Atezolizumab Compared With Atezolizumab in Participants With Extensive-Stage Small-Cell Lung Cancer",
+      "nctId": "NCT05091567",
+      "officialTitle": "A Phase III, Randomized, Open-Label, Multicenter Study of Lurbinectedin in Combination With Atezolizumab Compared With Atezolizumab as Maintenance Therapy in Participants With Extensive-Stage Small-Cell Lung Cancer (ES-SCLC) Following First-Line Induction Therapy With Carboplatin, Etoposide and Atezolizumab",
+      "orgStudyIdInfo": {
+        "id": "GO43104"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Hoffmann-La Roche"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "CTIS (EU)",
+          "id": "2023-503868-16-00",
+          "type": "REGISTRY"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "description": "For eligible studies, qualified researchers may request access to individual patient level clinical data. See Roche's commitment to transparency of clinical study information here: https://go.roche.com/data\\_sharing",
+      "ipdSharing": "YES"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "PFS was defined as the time from randomization to the date of first documented PD as determined by the IRF according to Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST v1.1) or death, whichever occurs first. PD was defined as appearance of a new lesion(s), unequivocal progression in non-target lesion(s) or at least a 20% increase in the sum of diameters (SOD) of target lesions, taking as reference the smallest sum on the study including baseline (nadir). In addition to the relative increase of 20%, the sum must also demonstrate an absolute increase of at least 5 millimetres (mm).",
+          "measure": "Randomized Phase: Independent Review Facility (IRF) - Assessed Progression Free Survival (PFS)",
+          "timeFrame": "Up to 26 months"
+        },
+        {
+          "description": "OS was defined as the time from randomization to the date of death from any cause.",
+          "measure": "Randomized Phase: Overall Survival (OS)",
+          "timeFrame": "Up to 26 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "PFS was defined as the time from randomization to the date of first documented PD as assessed by investigator according to RECIST v1.1 or death, whichever occurs first. PD was defined as appearance of a new lesion(s), unequivocal progression in non-target lesion(s) or at least a 20% increase in the SOD of target lesions, taking as reference the smallest sum on the study including baseline (nadir). In addition to the relative increase of 20%, the sum must also demonstrate an absolute increase of at least 5 mm.",
+          "measure": "Randomized Phase: Investigator-assessed PFS",
+          "timeFrame": "Up to 26 months"
+        },
+        {
+          "description": "ORR was defined as the percentage of participants with an objective tumor response of complete response (CR) or partial response (PR) as determined by the IRF using RECIST v.1.1. CR was defined as the disappearance of all target and non-target lesions or any pathological lymph nodes (whether target or non-target) have a reduction in short axis to \\< 10 mm. PR was defined as at least a 30% decrease in the sum of diameters (SOD) of target lesions, taking as reference the baseline SOD. Percentages have been rounded off.",
+          "measure": "Randomized Phase: Confirmed Objective Response Rate (ORR) as Determined by the IRF",
+          "timeFrame": "Up to 26 months"
+        },
+        {
+          "description": "ORR was defined as the percentage of participants with an objective tumor response of CR or PR as determined by the investigator using RECIST v.1.1. CR was defined as the disappearance of all target and non-target lesions. Any pathological lymph nodes (whether target or non-target) have a reduction in short axis to \\< 10 mm. PR was defined as at least a 30% decrease in the SOD of target lesions, taking as reference the baseline SOD.",
+          "measure": "Randomized Phase: Confirmed ORR as Determined by the Investigator",
+          "timeFrame": "Up to 26 months"
+        },
+        {
+          "description": "DOR was calculated for participants who had a best confirmed OR of CR/PR. DOR= time from first occurrence of a documented OR until the time of documented PD as determined by IRF assessment using RECIST v1.1 or death from any cause, whichever occurs first. CR=disappearance of all target and non-target lesions or any pathological lymph nodes (whether target or non-target) having a reduction in short axis to \\<10 mm. PR= at least a 30% decrease in the SOD of target lesions, taking as reference the baseline SOD. PD was defined as appearance of a new lesion(s), unequivocal progression in non-target lesion(s) or at least a 20% increase in the SOD of target lesions, taking as reference the smallest sum on the study including baseline (nadir). In addition to the relative increase of 20%, the sum must also demonstrate an absolute increase of at least 5 mm.",
+          "measure": "Randomized Phase: Duration of Response (DOR) as Determined by the IRF",
+          "timeFrame": "Up to 26 months"
+        },
+        {
+          "description": "DOR was calculated for participants who had a best confirmed OR of CR/PR. DOR= time from first occurrence of a documented OR until the time of documented PD as determined by investigator using RECIST v1.1 or death from any cause, whichever occurs first. CR=disappearance of all target and non-target lesions or any pathological lymph nodes (whether target or non-target) having a reduction in short axis to \\<10 mm. PR= at least a 30% decrease in the SOD of target lesions, taking as reference the baseline SOD. PD was defined as appearance of a new lesion(s), unequivocal progression in non-target lesion(s) or at least a 20% increase in the SOD of target lesions, taking as reference the smallest sum on the study including baseline (nadir). In addition to the relative increase of 20%, the sum must also demonstrate an absolute increase of at least 5 mm.",
+          "measure": "Randomized Phase: DOR as Determined by the Investigator",
+          "timeFrame": "Up to 26 months"
+        },
+        {
+          "description": "PFS rate at 6 months and 12 months was defined as the percentage of participants who had not experienced PD as determined by the IRF according to RECIST v1.1 or death from any cause at 6 months and 12 months after randomization. PD was defined as appearance of a new lesion(s), unequivocal progression in non-target lesion(s) or at least a 20% increase in the SOD of target lesions, taking as reference the smallest sum on the study including baseline (nadir). In addition to the relative increase of 20%, the sum must also demonstrate an absolute increase of at least 5 mm. Percentages have been rounded off.",
+          "measure": "Randomized Phase: Percentage of Participants With PFS as Determined by the IRF at 6 Months and 12 Months",
+          "timeFrame": "Months 6 and 12"
+        },
+        {
+          "description": "PFS rate at 6 months and 12 months was defined as the percentage of participants who had not experienced PD as determined by the investigator according to RECIST v1.1 or death from any cause at 6 months and 12 months after randomization. PD was defined as appearance of a new lesion(s), unequivocal progression in non-target lesion(s) or at least a 20% increase in the SOD of target lesions, taking as reference the smallest sum on the study including baseline (nadir). In addition to the relative increase of 20%, the sum must also demonstrate an absolute increase of at least 5 mm. Percentages have been rounded off.",
+          "measure": "Randomized Phase: Percentage of Participants With PFS Determined by Investigator at 6 Months and 12 Months",
+          "timeFrame": "Months 6 and 12"
+        },
+        {
+          "description": "OS rate at 12 months and 24 months was defined as the percentage of participants who had not experienced death from any cause at 12 months and 24 months after randomization. Percentages have been rounded off.",
+          "measure": "Randomized Phase: Percentage of Participants With OS at 12 Months and 24 Months",
+          "timeFrame": "Months 12 and 24"
+        },
+        {
+          "description": "An AE =any unfavorable \\& unintended sign (including abnormal laboratory values/abnormal clinical test results), symptoms/disease temporally associated with the use of a pharmaceutical product, whether considered related to the pharmaceutical product. SAE=any significant hazard, contraindication, side effect that is fatal or life-threatening, requires hospitalization or prolongation of existing hospitalization, results in persistent or significant disability/incapacity, is a congenital anomaly/birth defect, is medically significant or requires intervention to prevent one or other of the outcomes listed above. AESI= drug induced liver injury, suspected transmission of infectious agent via study treatment, hepatitis, systemic lupus erythematosus, hypersensitivity, etc. AESIs may include events not specified in the protocol.",
+          "measure": "Randomized Phase: Number of Participants With Adverse Events (AEs), Serious Adverse Events (SAEs) and Adverse Events of Special Interest (AESI)",
+          "timeFrame": "Up to 26 months"
+        },
+        {
+          "description": "For determining post-baseline incidence, participants were considered to be ADA-positive if they were ADA-negative or had missing data at baseline but developed at least one positive post-baseline ADA result during the randomized phase, or if they were ADA-positive at baseline and the titer of 1 or more post-baseline samples was at least 0.60 titer units (t.u.) greater than the baseline titer result.",
+          "measure": "Randomized Phase: Number of Participants With Anti-Drug Antibodies (ADAs) to Atezolizumab",
+          "timeFrame": "Up to 26 months"
+        },
+        {
+          "description": "EORTC QLQ-C30=30 questions assessing 5 aspects of participant functioning(physical,emotional,role,cognitive \\&social),3 symptom scales,GHS/QoL \\& 6 single items.PF scale=5 questions about participants PF \\& daily activities(strenuous activities,long walks,short walks,bed/chair rest \\& needing help with eating,dressing,washing themselves/using the toilet).PF scale scored on 4-point scale(1=Not at All-4=Very Much).GHS/QoL scored on 7-point scale(1=Very Poor- 7=Excellent).Scores were linearly transformed to a range of 0-100,higher scores=higher response level \\& better QoL.TTCD for PF \\& GHS/QoL=time from the date of randomization until first confirmed clinically meaningful deterioration,which is decrease from baseline in PF/GHS score that must be held for at least 2 consecutive assessments/initial decrease above baseline followed by death attributable to cancer progression within 6 weeks of the last deteriorated assessment.Score change≥10-point change in subscale score,considered meaningful.",
+          "measure": "Randomized Phase: Time to Confirmed Deterioration (TTCD) in Physical Functioning (PF) and Global Health Status (GHS) as Measured by the European Organisation for Research and Treatment of Cancer Quality of Life Questionnaire-Core 30 (EORTC QLQC30)",
+          "timeFrame": "Up to 26 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Paz-Ares L, Borghaei H, Liu SV, Peters S, Herbst RS, Stencel K, Majem M, Sendur MAN, Czyzewicz G, Caro RB, Lee KH, Johnson ML, Karadurmus N, Grohe C, Baka S, Csoszi T, Ahn JS, Califano R, Yang TY, Kemal Y, Ballinger M, Cuchelkar V, Graupner V, Lin YC, Chakrabarti D, Bhatt K, Cai G, Iannone R, Reck M; IMforte investigators. Efficacy and safety of first-line maintenance therapy with lurbinectedin plus atezolizumab in extensive-stage small-cell lung cancer (IMforte): a randomised, multicentre, open-label, phase 3 trial. Lancet. 2025 Jun 14;405(10495):2129-2143. doi: 10.1016/S0140-6736(25)01011-6. Epub 2025 Jun 2.",
+          "pmid": "40473449",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Jazz Pharmaceuticals"
+        }
+      ],
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Hoffmann-La Roche"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2028-02-28",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-12-08",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-12-04",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2024-07-29",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2025-12-29",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2025-11-21",
+      "resultsFirstSubmitQcDate": "2025-12-09",
+      "startDateStruct": {
+        "date": "2021-11-18",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-12",
+      "studyFirstPostDateStruct": {
+        "date": "2021-10-25",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-10-12",
+      "studyFirstSubmitQcDate": "2021-10-12"
+    }
+  }
+}

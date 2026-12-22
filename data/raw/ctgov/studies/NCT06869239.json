@@ -1,0 +1,375 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D045504",
+          "term": "Molecular Mechanisms of Pharmacological Action"
+        },
+        {
+          "id": "D020228",
+          "term": "Pharmacologic Actions"
+        },
+        {
+          "id": "D020164",
+          "term": "Chemical Actions and Uses"
+        },
+        {
+          "id": "D000074322",
+          "term": "Antineoplastic Agents, Immunological"
+        },
+        {
+          "id": "D000970",
+          "term": "Antineoplastic Agents"
+        },
+        {
+          "id": "D045506",
+          "term": "Therapeutic Uses"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D000082082",
+          "term": "Immune Checkpoint Inhibitors"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "PD-L1 inhibitor maintenance following high-dose hyperfractionated simultaneous integrated boost radiotherapy concurrent chemotherapy in patients with limited-stage small cell lung cancer",
+          "interventionNames": [
+            "Drug: Etoposide + cisplatin/carboplatin",
+            "Radiation: Thoracic radiotherapy",
+            "Radiation: Prophylactic cranial irradiation (PCI)",
+            "Drug: PD-L1 inhibitor"
+          ],
+          "label": "PD-L1 inhibitor after chemoradiotherapy"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "PD-L1 inhibitor after chemoradiotherapy"
+          ],
+          "description": "Four courses of intravenous cisplatin (75 mg/m² of body surface area on day 1 or divided into 3 days of each cycle) or carboplatin (area under the curve of 5 mg/mL per min on day 1 of each cycle) and intravenous etoposide (100 mg/m² of body surface area on days 1-3) every 3 weeks",
+          "name": "Etoposide + cisplatin/carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "PD-L1 inhibitor after chemoradiotherapy"
+          ],
+          "description": "High-dose, accelerated, hyperfractionated, twice-daily thoracic radiotherapy (54 Gy in 30 fractions) concurrent with chemotherapy initiated at the beginning of cycles 1-3",
+          "name": "Thoracic radiotherapy",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "PD-L1 inhibitor after chemoradiotherapy"
+          ],
+          "description": "PCI (25Gy in 10 fractions, once daily over two weeks) 3-4 weeks post-chemoradiotherapy for patients achieving PR or CR",
+          "name": "Prophylactic cranial irradiation (PCI)",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "PD-L1 inhibitor after chemoradiotherapy"
+          ],
+          "description": "Maintenance therapy with PD-L1 inhibitors (Durvalumab 1500 mg Q4W or Atezolizumab 1200 mg Q3W or Sugemalimab 1200 mg Q3W or Adebrelimab 1200 mg Q3W) post-PCI until disease progression, death, or intolerable toxicity, up to 2 years",
+          "name": "PD-L1 inhibitor",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Limited-stage Small Cell Lung Cancer (LS-SCLC)"
+      ],
+      "keywords": [
+        "LS-SCLC",
+        "immunotherapy",
+        "liquid biopsy",
+        "high-dose radiotherapy"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "Peking University Cancer Hospital & Institute",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "state": "Beijing Municipality",
+          "status": "RECRUITING",
+          "zip": "100142"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study aims to explore the efficacy and safety of immunotherapy (PD-L1 inhibitor) maintenance following high-dose hyperfractionated simultaneous integrated boost radiotherapy concurrent chemotherapy in patients with limited-stage small cell lung cancer (LS-SCLC). This study is a prospective observational study. Additionally, liquid biopsy technology will be employed to identify biomarkers that can predict the efficacy of PD-L1 inhibitor after chemoradiotherapy in LS-SCLC."
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 65,
+        "type": "ESTIMATED"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 1\\. Age 18-75 years, male or female;\n* 2\\. Histologically or cytologically confirmed limited-stage small cell lung cancer (LS-SCLC) (AJCC, 8th edition);\n* 3\\. No more than 2 cycles of chemotherapy or no previous systemic therapy;\n* 4\\. ECOG PS 0-1;\n* 5\\. Measurable disease, as defined by RECIST v1.1 (tumor lesions long axis≥10mm, lymph nodes short axis ≥15mm);\n* 6\\. Life expectancy ≥3 months;\n* 7\\. Adequate pulmonary function;\n* 8\\. Adequate hematologic and end-organ function, defined by the following criteria:\n\n  1. Hematology\n\n     * Hemoglobin (HGB) ≥90 g/L;\n     * Absolute neutrophil count (ANC) ≥ 1.5 x 10\\^9/L;\n     * Platelet count (PLT) ≥ 100 x 10\\^9/L;\n     * White blood cell count (WBC) ≥ 3.0 x 10\\^9/L;\n  2. Serum chemistry\n\n     * Serum albumin (ALB) ≥ 30 g/L;\n     * Alanine aminotransferase (ALT) and aspartate aminotransferase (AST) \\< 3 x ULN;\n     * Total bilirubin (TBIL) ≤1.5 ULN; Note: Patients diagnosed with Gilbert's syndrome (persistent or recurrent hyperbilirubinemia \\[mainly unconjugated bilirubin\\] without evidence of hemolysis or liver pathology) after consultation with their physician can be allowed;\n     * Creatinine ≤ 1.5 ULN;\n* 9\\. Women of childbearing age must have taken reliable contraceptive measures or undergone a negative pregnancy test (serum or urine) within 7 days prior to enrollment. Both men and women of childbearing age must agree to maintain adequate contraceptive measures throughout the study and for 6 months following the completion of treatment;\n* 10\\. Patients must voluntarily participate in this study, sign the informed consent form, demonstrate good compliance, and actively cooperate with follow-up procedures.\n\nExclusion Criteria:\n\n* 1\\. Histological mixture of SCLC and NSCLC components;\n* 2\\. Extensive-stage SCLC;\n* 3\\. Patients with a history of allogeneic organ transplantation or allogeneic hematopoietic stem cell transplantation, or those planned for transplantation;\n* 4\\. Treatment with immunosuppressive medications (including but not limited to prednisone, cyclophosphamide, azathioprine, methotrexate, thalidomide, and anti-tumor necrosis factor agents) within 14 days prior to the first dose of PD-L1 inhibitor, except for intranasal and inhaled corticosteroids or low-dose systemic steroids (i.e., ≤10 mg/day prednisolone or equivalent);\n* 5\\. History of hypersensitivity to etoposide, cisplatin, PD-L1 antibody, or excipients in the formulation; or history of severe allergic reactions to other monoclonal antibodies;\n* 6\\. Treatment with a live, attenuated vaccine within 4 weeks prior to initiation of study treatment, or anticipation of need for such a vaccine during study treatment;\n* 7\\. Active or history of autoimmune disease or immune deficiency (including but not limited to autoimmune hepatitis, interstitial pneumonitis, uveitis, enteritis, hypophysitis, vasculitis, nephritis, hyperthyroidism, hypothyroidism);\n\nNote:\n\n* Patients with vitiligo or alopecia are eligible for this study;\n* Patients with stable hypothyroidism undergoing hormone replacement therapy (e.g., Hashimoto's syndrome) are eligible for this study;\n\n  * 8\\. Poorly controlled asthma despite systemic treatment, such as bronchodilators; Note: Patients with complete remission of asthma during childhood and no need for any intervention in adulthood can be allowed;\n  * 9\\. Urinalysis shows proteinuria ≥ ++ or confirmed 24-hour urine protein ≥ 1.0g;\n  * 10\\. Malignancies other than LS-SCLC, with the following exceptions:\n* Adequately treated basal or squamous cell skin cancer or carcinoma in situ of the cervix;\n* Malignancy that has been treated with curative intent, with no known active disease for ≥5 years prior to the first dose of the study treatment, and with a low potential risk of recurrence;\n\n  * 11\\. Human immunodeficiency virus (HIV) infection or known to have acquired immunodeficiency syndrome (AIDS);\n  * 12\\. Significant cardiovascular disease within 6 months prior to enrollment, such as myocardial infarction, severe/unstable angina, New York Heart Association cardiac disease (class II or greater), poorly controlled arrhythmias (including QTcF interval \\>450 ms for males and \\>470 ms for females, with QTcF interval calculated using the Fridericia formula), and symptomatic congestive heart failure;\n  * 13\\. Severe infections within 4 weeks prior to first dose of study treatment, including but not limited to infections requiring intravenous antibiotics, antifungal, or antiviral agents , or unexplained fever ≥38.5°C occurring during the screening period or before the first dose of the study treatment;\n  * 14\\. Active tuberculosis, hepatitis B (HBV-DNA ≥ 500 IU/ml), hepatitis C (positive hepatitis C antibody and HCV-RNA above the lower limit of detection of the assay), or co-infection with both hepatitis B and C;\n  * 15\\. Treatment with any other investigational agent with therapeutic intent within 4 weeks prior to the first dose of the study treatment;\n  * 16\\. History of abuse of psychotropic drugs or drug addiction;\n  * 17\\. Patients with other severe physical or mental illnesses or abnormal laboratory test results that may increase the risk of participating in the study, or interfere with the study results, as well as those whom the investigator deems unsuitable for participation in the study for other reasons.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "LS-SCLC with PD-L1 inhibitor after Chemoradiotherapy"
+    },
+    "identificationModule": {
+      "briefTitle": "Prediction of Response to PD-L1 Inhibitor After Chemoradiotherapy in Limited-Stage Small-Cell Lung Cancer Using Multi-omics-based Liquid Biopsy",
+      "nctId": "NCT06869239",
+      "officialTitle": "Prediction of Response to PD-L1 Inhibitor After Chemoradiotherapy in Limited-Stage Small-Cell Lung Cancer Using Multi-omics-based Liquid Biopsy",
+      "orgStudyIdInfo": {
+        "id": "BRWEP2024W032150110"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Peking University Cancer Hospital & Institute"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "accessCriteria": "Request by email to PI",
+      "description": "IPD related to article disclosure data",
+      "infoTypes": [
+        "STUDY_PROTOCOL"
+      ],
+      "ipdSharing": "YES",
+      "timeFrame": "Available after publication"
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "measure": "Blood biomarker analysis",
+          "timeFrame": "Up to 3 years"
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "The time from enrollment to disease progression or death due to any cause, whichever occurs first.",
+          "measure": "Progression-free survival",
+          "timeFrame": "From enrollment to disease progression or death due to any cause, whichever occurs first, assessed up to 3 years."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The time from enrollment to death due to any cause.",
+          "measure": "Overall survival",
+          "timeFrame": "The time from enrollment to death due to any cause, assessed up to 3 years."
+        },
+        {
+          "description": "The percentage of participants who have a CR or a PR, as determined by investigators according to RECIST v1.1.",
+          "measure": "Objective response rate",
+          "timeFrame": "Up to 3 years"
+        },
+        {
+          "description": "The percentage of participants who have a CR, a PR or a SD, as determined by investigators according to RECIST v1.1.",
+          "measure": "Disease control rate",
+          "timeFrame": "Up to 3 years"
+        },
+        {
+          "measure": "Incidence and severity of adverse events",
+          "timeFrame": "From enrollment to 30 days after the end of study treatment."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "isUsExport": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Peking University Cancer Hospital & Institute"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2028-01-03",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-03-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-03-05",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-01-03",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2025-02-25",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2025-02",
+      "studyFirstPostDateStruct": {
+        "date": "2025-03-11",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-03-05",
+      "studyFirstSubmitQcDate": "2025-03-05"
+    }
+  }
+}

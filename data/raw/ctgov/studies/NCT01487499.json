@@ -1,0 +1,242 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Subjects with limited stage SCLC treated sequentially with cisplatin.",
+          "interventionNames": [
+            "Drug: Cisplatin"
+          ],
+          "label": "patients with limited stage SCLC",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "No intervention",
+          "label": "Historical Controls",
+          "type": "NO_INTERVENTION"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "patients with limited stage SCLC"
+          ],
+          "description": "40 mg in 40 mL of normal saline for each of 4 bronchoscopies",
+          "name": "Cisplatin",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Gainesville",
+          "country": "United States",
+          "facility": "University of Florida",
+          "geoPoint": {
+            "lat": 29.65163,
+            "lon": -82.32483
+          },
+          "state": "Florida",
+          "zip": "32610"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This project proposes to use bronchoscopic intratumoral chemotherapy for small cell lung cancer in two fashions:\n\n1. to implement a prospective clinical trial to test the feasibility and efficacy of intralesional chemotherapy as consolidative therapy immediately following standard systemic chemotherapy and radiation therapy for patients with limited stage SCLC by comparing tumor growth and survival rates of the treatment group and compare the outcomes to historical controls\n2. to implement a prospective clinical trial to test the feasibility and efficacy as measured by tumor growth and survival rates of intralesional chemotherapy for patients with recurrent SCLC after standard treatment.",
+      "detailedDescription": "Subjects will receive standard of care treatment for SCLC with added treatment of Cisplatin injection via endobronchial ultrasound aided bronchoscopy a total of four times. Outcome measurements of tumor growth and survival will be compared to subjects receiving standard of care treatment only."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 4,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria: Competent adult English speaking subjects\n\n* With limited stage SCLC who have completed standard of care treatment who are responders with no evidence of disseminated disease other than CNS metastasis,\n* With recurrent disseminated SCLC after standard of care treatment with symptoms related to central tumor obstruction,\n* With recurrent limited stage SCLC with mediastinal/hilar recurrence not previously treated with intratumoral cisplatin\n\nExclusion Criteria:\n\n* Subjects who do not meet the inclusion criteria\n* Subjects who, in the opinion of the investigator, are at risk undergoing a bronchoscopy",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "SCLC",
+      "briefTitle": "Bronchoscopic Intratumoral Chemotherapy for Small Cell Lung Cancer (SCLC)",
+      "nctId": "NCT01487499",
+      "officialTitle": "Bronchoscopic Intratumoral Chemotherapy for Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "SCLC"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "University of Florida"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "The Organization for Research and Treatment of Cancer Response Evaluation Criteria in Solid Tumors (RECIST) system will be used to grade the response to therapy.",
+          "measure": "Solid Tumor Growth After Completion of Interventional Bronchoscopies",
+          "timeFrame": "18 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Progression-free Survival",
+          "timeFrame": "18 months"
+        },
+        {
+          "description": "Subjects will be followed for 5 years or the remainder of the subject's life in order to determine long-term 5 year survival rates.",
+          "measure": "Overall Survival",
+          "timeFrame": "5 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "University of Florida"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2015-03",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2015-06-11",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2015-05-15",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2015-03",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2015-03-25",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2015-03-16",
+      "resultsFirstSubmitQcDate": "2015-03-16",
+      "startDateStruct": {
+        "date": "2011-12"
+      },
+      "statusVerifiedDate": "2015-05",
+      "studyFirstPostDateStruct": {
+        "date": "2011-12-07",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2011-12-01",
+      "studyFirstSubmitQcDate": "2011-12-05",
+      "whyStopped": "Unable to enroll adequate number of participants"
+    }
+  }
+}

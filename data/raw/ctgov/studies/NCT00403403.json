@@ -1,0 +1,300 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D061067",
+          "term": "Antibodies, Monoclonal, Humanized"
+        },
+        {
+          "id": "D000911",
+          "term": "Antibodies, Monoclonal"
+        },
+        {
+          "id": "D000906",
+          "term": "Antibodies"
+        },
+        {
+          "id": "D007136",
+          "term": "Immunoglobulins"
+        },
+        {
+          "id": "D007162",
+          "term": "Immunoproteins"
+        },
+        {
+          "id": "D001798",
+          "term": "Blood Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D012712",
+          "term": "Serum Globulins"
+        },
+        {
+          "id": "D005916",
+          "term": "Globulins"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000068258",
+          "term": "Bevacizumab"
+        },
+        {
+          "id": "D004358",
+          "term": "Drug Therapy"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "removedCountries": [
+        "United States"
+      ],
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Chemotherapy = cisplatin (or carboplatin) + etoposide",
+          "interventionNames": [
+            "Drug: Chemotherapy",
+            "Drug: Placebo"
+          ],
+          "label": "Placebo+Chemotherapy",
+          "type": "PLACEBO_COMPARATOR"
+        },
+        {
+          "description": "Chemotherapy = cisplatin (or carboplatin) + etoposide",
+          "interventionNames": [
+            "Drug: Bevacizumab",
+            "Drug: Chemotherapy"
+          ],
+          "label": "Bevacizumab+Chemotherapy",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Bevacizumab+Chemotherapy"
+          ],
+          "description": "Bevacizumab 15 mg/kg by intravenous (IV) infusion on Day 1 of each of the first four 21-day cycles during chemotherapy, followed by single agent administration until disease progression, unacceptable toxicity, discontinuation from study, or death.",
+          "name": "Bevacizumab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Bevacizumab+Chemotherapy",
+            "Placebo+Chemotherapy"
+          ],
+          "description": "Chemotherapy = cisplatin (or carboplatin) + etoposide. Cisplatin 75 mg/m² IV on Day 1 of each of the first four 21-day cycles OR carboplatin (area under the curve \\[AUC\\]=5 mg/mL/min, per Calvert formula) IV on Day 1 of each of the first four 21-day cycles; etoposide 100 mg/m² on Days 1-3 of each of the first four 21-day cycles.",
+          "name": "Chemotherapy",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo+Chemotherapy"
+          ],
+          "description": "Placebo 15 mg/kg by intravenous (IV) infusion on Day 1 of each of the first four 21-day cycles during chemotherapy, followed by single agent administration until disease progression, unacceptable toxicity, discontinuation from study, or death.",
+          "name": "Placebo",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "SCLC",
+        "SALUTE",
+        "Lung Cancer",
+        "Avastin"
+      ]
+    },
+    "contactsLocationsModule": {},
+    "descriptionModule": {
+      "briefSummary": "This is a placebo-controlled, double-blind, multicenter, randomized study for preliminary evaluation of the efficacy and safety of combining bevacizumab with cisplatin (or carboplatin) and etoposide in patients with previously untreated extensive-stage small cell lung cancer (SCLC)."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 102,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically documented small cell carcinoma of the bronchus, classified as extensive-stage disease\n* Measurable disease or lesions\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0, 1, or 2\n\nExclusion Criteria:\n\n* Life expectancy of \\< 12 weeks\n* Current, recent, or planned participation in another experimental drug study\n* Ongoing or active infection\n* Active malignancy other than SCLC or superficial basal/squamous cell carcinoma within the previous 5 years\n* Prior systemic therapy, radiation therapy, or surgery for SCLC\n* Inadequate bone marrow function, renal function, or hepatic function\n* Serum sodium of \\< 120 mg/dL\n* Inadequately controlled hypertension\n* History of hypertensive crisis or hypertensive encephalopathy\n* New York Heart Association Class II or greater congestive heart failure\n* History of myocardial infarction or unstable angina within 6 months prior to study enrollment\n* History of stroke or transient ischemic attack within 6 months prior to study enrollment\n* Known central nervous system disease, except for brain metastases treated with whole-brain radiotherapy\n* Significant vascular disease or recent peripheral arterial thrombosis within 6 months prior to study enrollment\n* History of hemoptysis within 4 weeks prior to study enrollment\n* Evidence of bleeding diathesis or coagulopathy in the absence of therapeutic anticoagulation\n* Major surgical procedure, open biopsy, or significant traumatic injury within 28 days prior to study enrollment or anticipation of a need for a major surgical procedure during the course of the study\n* Core biopsy or other minor surgical procedure, including placement of a vascular access device, within 7 days prior to Day 1\n* History of abdominal fistula or gastrointestinal perforation within 6 months prior to study enrollment\n* Serious, non-healing wound, active ulcer, or untreated bone fracture\n* Known hypersensitivity to any component of bevacizumab\n* Pregnant (positive pregnancy test) or lactating",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study of Bevacizumab in Previously Untreated Extensive-Stage Small Cell Lung Cancer (SALUTE)",
+      "nctId": "NCT00403403",
+      "officialTitle": "A Placebo-Controlled, Double-Blind, Multicenter, Randomized, Phase II Study of Bevacizumab in Previously Untreated Extensive-Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "AVF3995g"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Genentech, Inc."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Duration of PFS, defined as the time from randomization to disease progression or on-study death, whichever occurred first.",
+          "measure": "Progression-free Survival (PFS)",
+          "timeFrame": "Randomization until progression or lost to follow-up (up to 2 years)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Duration of overall survival from randomization until death or loss to follow-up",
+          "measure": "Overall Survival",
+          "timeFrame": "Randomization until death or lost of follow-up (up to 27 months)"
+        },
+        {
+          "description": "Objective response was defined as a complete or partial response (per RECIST) determined by two investigator assessments conducted at least 4 weeks apart.\n\nComplete Response (CR), Partial Response (PR), Incomplete Response (IR), Stable Disease (SD) (per RECIST):\n\nTarget Lesions Non-Target Lesions New Lesions Overall Response CR CR No CR CR IR/SD No PR PR Non-PD No PR",
+          "measure": "Percentage of Participants With an Objective Response",
+          "timeFrame": "Randomization until progression or lost to follow-up (up to 2 years)"
+        },
+        {
+          "description": "Objective response was defined as a complete or partial response (per RECIST) determined by two investigator assessments conducted at least 4 weeks apart.\n\nComplete Response (CR), Partial Response (PR), Incomplete Response (IR), Stable Disease (SD) (per RECIST):\n\nTarget Lesions Non-Target Lesions New Lesions Overall Response CR CR No CR CR IR/SD No PR PR Non-PD No PR",
+          "measure": "Number of Participants With an Objective Response",
+          "timeFrame": "Randomization until progression or lost to follow-up (up to 2 years)"
+        },
+        {
+          "description": "Duration of response was defined as time from the first response date to disease progression or on-study death (i.e., death occurring any time from randomization to 30 days after the final treatment with bevacizumab/placebo). Objective response was defined as a complete or partial response (per RECIST) determined by two investigator assessments conducted at least 4 weeks apart.",
+          "measure": "Duration of Objective Response",
+          "timeFrame": "Randomization until progression or lost to follow-up (up to 2 years)"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Genentech, Inc."
+      },
+      "responsibleParty": {
+        "oldOrganization": "Genentech, Inc."
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2009-06",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2011-04-29",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2011-04-27",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2009-02",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2011-02-25",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2010-01-28",
+      "resultsFirstSubmitQcDate": "2011-02-01",
+      "startDateStruct": {
+        "date": "2007-03"
+      },
+      "statusVerifiedDate": "2011-04",
+      "studyFirstPostDateStruct": {
+        "date": "2006-11-23",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2006-11-21",
+      "studyFirstSubmitQcDate": "2006-11-21"
+    }
+  }
+}

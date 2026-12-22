@@ -1,0 +1,408 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D018358",
+          "term": "Neuroendocrine Tumors"
+        },
+        {
+          "id": "D017599",
+          "term": "Neuroectodermal Tumors"
+        },
+        {
+          "id": "D009373",
+          "term": "Neoplasms, Germ Cell and Embryonal"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009380",
+          "term": "Neoplasms, Nerve Tissue"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D018278",
+          "term": "Carcinoma, Neuroendocrine"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C487081",
+          "term": "belinostat"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Belinostat dose escalation",
+          "interventionNames": [
+            "Drug: Belinostat",
+            "Drug: Cisplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "1",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Belinostat UGT1A1 wild type/\\*28 variant",
+          "interventionNames": [
+            "Drug: Belinostat",
+            "Drug: Cisplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "2",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Belinostat UGT1A1\\*60 or 2/3/4 variant",
+          "interventionNames": [
+            "Drug: Belinostat",
+            "Drug: Cisplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "3",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "1",
+            "2",
+            "3"
+          ],
+          "description": "6 cycles of belinostat 400 mg/m2/24h X2 administered by CIV",
+          "name": "Belinostat",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "1",
+            "2",
+            "3"
+          ],
+          "description": "6 cycles at 60mg/m2 IV on day 2",
+          "name": "Cisplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "1",
+            "2",
+            "3"
+          ],
+          "description": "6 cycles 80 mg/m2 IV daily X3 beginning day 2.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Carcinoma Neuroendocrine",
+        "Small Cell Lung Carcinoma",
+        "Malignant Epithelial Neoplasms"
+      ],
+      "keywords": [
+        "Solid Tumors",
+        "Histone deacetylase inhibitors",
+        "EP &amp; Belinostat",
+        "Phase I",
+        "SCLC",
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Bethesda",
+          "country": "United States",
+          "facility": "National Institutes of Health Clinical Center, 9000 Rockville Pike",
+          "geoPoint": {
+            "lat": 38.98067,
+            "lon": -77.10026
+          },
+          "state": "Maryland",
+          "zip": "20892"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "BACKGROUND:\n\n* The histone deacetylase (HDAC) inhibitors are a novel class of anticancer agent. These agents lead to the increased acetylation of both histone and non-histone proteins, which leads to rapid cell death in many tumor models. It is thought that the cell death observed with this class of agents may be mediated, in part, through the selective acetylation of histone proteins resulting in increased expression of specific genes.\n* For solid tumors in general, cell death in preclinical models has not translated to activity in patients. For this reason, studies increasingly have combined chemotherapy with HDAC inhibitors to achieve additive and potentially synergistic effects on cancer cells.\n* This protocol will study a continuous infusion of the HDAC inhibitor belinostat in combination with cisplatin and etoposide for patients with advanced cancer.\n\nOBJECTIVES:\n\n* To determine a safe and tolerable phase 2 dose for the combination of belinostat with cisplatin and etoposide.\n* Evaluate molecular markers of HDAC inhibition.\n\nELIGIBILITY:\n\n* The protocol will be open to all patients with recurrent or advanced cancer (small-cell lung cancer and other advanced cancers) for whom standard therapy offers no curative potential.\n* Age greater than or equal to 18 years\n* ECOG Performance Status 0-2\n\nDESIGN:\n\n* The study will begin with belinostat 400 mg/m (2)/24h administered by continuous IV infusion on days 1 and 2, cisplatin at 80 mg/m (2) IV on day 2, and etoposide at 100 mg/m (2) IV daily times 3 on days 2 - 4. Dose escalation of belinostat will follow according to traditional 3 patient cohorts.\n* Treatment schedule and dose escalation schemata.",
+      "detailedDescription": "BACKGROUND:\n\n* The histone deacetylase (HDAC) inhibitors are a novel class of anticancer agent. These agents lead to the increased acetylation of both histone and non-histone proteins, which leads to rapid cell death in many tumor models. It is thought that the cell death observed with this class of agents may be mediated, in part, through the selective acetylation of histone proteins resulting in increased expression of specific genes.\n* For solid tumors in general, cell death in preclinical models has not translated to activity in patients. For this reason, studies increasingly have combined chemotherapy with HDAC inhibitors to achieve additive and potentially synergistic effects on cancer cells.\n* This protocol will study a continuous infusion of the HDAC inhibitor belinostat in combination with cisplatin and etoposide for patients with advanced cancer.\n\nOBJECTIVES:\n\n* To determine a safe and tolerable phase 2 dose for the combination of belinostat with cisplatin and etoposide.\n* Evaluate molecular markers of HDAC inhibition.\n* To explore the results of administering the dose of belinostat based on the patients' UGT1A1 \\*28 or \\*60 genotype, which is a characteristic that may be associated with toxicity.\n\nELIGIBILITY:\n\n* The protocol will be open to all patients with recurrent or advanced cancer (small-cell lung cancer and other advanced cancers) for whom standard therapy offers no curative potential.\n* Age greater than or equal to 18 years\n* ECOG Performance Status 0-2\n\nDESIGN:\n\n* The study will begin with belinostat 400 mg/m (2)/24h administered by continuous IV infusion on days 1 and 2, cisplatin at 60 mg/m(2) IV on day 2, and etoposide at 80 mg/ (2) IV daily times 3 on days 2 - 4. Dose escalation of belinostat will follow according to traditional 3 patient cohorts.\n* With Amendment M, dosing will be based on UGT1A1 status, at either 400 mg/m(2) or\n\n  600 mg/m(2)"
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 28,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "-INCLUSION CRITERIA:\n\n1. Patients must have histologic or cytologic confirmation of cancer for which there is no known standard therapy capable of extending life expectancy.\n2. Patients must be greater than or equal to 4 weeks from cytotoxic chemotherapy, except greater than or equal to 6 weeks for mitomycin C or nitrosoureas, and greater than or equal to 8 weeks from prior UCN01; greater than or equal to 4 weeks from monoclonal antibody therapy (cetuximab, bevacizumab); greater than or equal to 4 weeks from prior experimental therapy; greater than or equal 2 weeks from radiation or hormonal therapy; greater than or equal to 2 weeks from sorafenib, sunitinib or temsirolimus treatment. Patients with prostate cancer may continue ongoing LhRH agonist therapy. Patients with bone metastases or hypercalcemia who began intravenous bisphosphonate treatment prior to study entry may continue this treatment while on study.\n3. ECOG performance status 0-2.\n4. Life expectancy of 3 months or greater.\n5. Patients must have acceptable organ and marrow function as defined below:\n\n   * absolute neutrophil count greater than or equal to 1,500/ mm(3)\n   * platelets greater than or equal to 100,000/ mm(3)\n   * total bilirubin less than or equal to 1.2 mg/dL (except patients with Gilbert's Syndrome)\n   * AST (SGOT) and ALT(SGPT) less than or equal to 2.5 times institutional upper limit of normal\n   * creatinine less than or equal to 1.5 times institutional upper limit of normal\n\n   OR\n\n   \\- creatinine clearance \\>50 mL/min/1.73 m(2) for patients with creatinine levels above institutional normal.\n6. Women of child-bearing potential and men must agree to use adequate contraception (hormonal or barrier method of birth control; abstinence) prior to study entry, during the study, and for 3 months after study participation. Should a woman become pregnant or suspect she is pregnant while participating in this study, she should inform her treating physician immediately.\n7. Age greater than or equal to 18 years.\n8. Ability to understand and the willingness to sign a written informed consent document.\n9. Willing to comply with study procedures and follow-up.\n\nEXCLUSION CRITERIA:\n\n1. Patients who have not recovered (CTCAE less than or equal to grade 1) from adverse events due to prior treatments, except for alopecia or base stable grade 2 tinnitus (not interfering with ADL s) or stable grade 2 sensory neuropathy without pain or motor component, and not interfering with ADL s.\n2. Patients may not have received more than 2 prior cytotoxic regimens.\n3. Patients may not be receiving any other investigational agent with therapeutic anticancer intent.\n4. Patients may not have taken another histone deacetylase inhibitor (i.e. valproic acid, vorinostat) for at least 2 weeks prior to enrollment.\n5. Patients with history of CNS metastasis may not be enrolled on the study, unless control has been achieved with either radiation or surgical resection at least 3 months prior to enrollment on study.\n6. Patients who have had radiation to the pelvis or other bone marrow-bearing sites will be considered on a case by case basis and may be excluded if the bone marrow reserve is not considered adequate (\\>25% of bone marrow).\n7. Uncontrolled medical illness including, but not limited to ongoing or active infection, chronic or acute hepatitis, renal failure, symptomatic congestive heart failure, myocardial infarction unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements.\n8. HIV-positive patients.\n9. Patients with acute or chronic hepatitis.\n10. Pregnant patients may not receive this experimental therapy.\n11. Significant cardiovascular disease, myocardial infarction within the past 6 months, unstable angina, unstable arrhythmia or a need for anti-arrhythmic therapy (use of medication to control heart rate in patients with atrial fibrillation is allowed, if stable medication for at least last month prior to randomization and medication not listed as causing Torsade de Points), or evidence of acute ischemia on ECG.\n12. Baseline prolongation of QT/QTc interval, i.e., defined as an average QTc interval \\> 450 msec; Long QT Syndrome; or the required use of concomitant medication that may cause Torsade de Pointes.",
+      "healthyVolunteers": false,
+      "maximumAge": "99 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Phase I Study of Belinostat in Combination With Cisplatin and Etoposide in Adults With Small Cell Lung Carcinoma and Other Advanced Cancers",
+      "nctId": "NCT00926640",
+      "officialTitle": "A Phase I Study of Belinostat in Combination With Cisplatin and Etoposide in Adults With a Focus on Small Cell Lung Cancer and Other Cancers of Neuroendocrine Origin",
+      "orgStudyIdInfo": {
+        "id": "090173"
+      },
+      "organization": {
+        "class": "NIH",
+        "fullName": "National Institutes of Health Clinical Center (CC)"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "09-C-0173"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Safety and tolerability",
+          "timeFrame": "Dose Limiiting Toxicity"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Markers of HDAC",
+          "timeFrame": "End of treatment"
+        },
+        {
+          "measure": "Tumor response",
+          "timeFrame": "Disease Progression"
+        },
+        {
+          "measure": "miRNA and CGH",
+          "timeFrame": "End of treatment"
+        },
+        {
+          "measure": "Increased acetylation in PBMCs",
+          "timeFrame": "End of treatment"
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Akerley W, McCoy J, Hesketh PJ, Goodwin JW, Bearden JD, Atkins JN, Chansky K, Crowley JJ, Gandara DR; SWOG. Gemcitabine and irinotecan for patients with untreated extensive stage small cell lung cancer: SWOG 0119. J Thorac Oncol. 2007 Jun;2(6):526-30. doi: 10.1097/JTO.0b013e318060d2dc.",
+          "pmid": "17545848",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Bevins RL, Zimmer SG. It's about time: scheduling alters effect of histone deacetylase inhibitors on camptothecin-treated cells. Cancer Res. 2005 Aug 1;65(15):6957-66. doi: 10.1158/0008-5472.CAN-05-0836.",
+          "pmid": "16061681",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Camphausen K, Scott T, Sproull M, Tofilon PJ. Enhancement of xenograft tumor radiosensitivity by the histone deacetylase inhibitor MS-275 and correlation with histone hyperacetylation. Clin Cancer Res. 2004 Sep 15;10(18 Pt 1):6066-71. doi: 10.1158/1078-0432.CCR-04-0537.",
+          "pmid": "15447991",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Peer CJ, Hall OM, Sissung TM, Piekarz R, Balasubramaniam S, Bates SE, Figg WD. A population pharmacokinetic/toxicity model for the reduction of platelets during a 48-h continuous intravenous infusion of the histone deacetylase inhibitor belinostat. Cancer Chemother Pharmacol. 2018 Sep;82(3):565-570. doi: 10.1007/s00280-018-3631-7. Epub 2018 Jun 27.",
+          "pmid": "29951694",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "NIH",
+        "name": "National Cancer Institute (NCI)"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2018-04-20",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2018-10-19",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2018-10-18",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2017-06-16",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2009-07-01"
+      },
+      "statusVerifiedDate": "2018-04-20",
+      "studyFirstPostDateStruct": {
+        "date": "2009-06-23",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2009-06-20",
+      "studyFirstSubmitQcDate": "2009-06-20"
+    }
+  }
+}

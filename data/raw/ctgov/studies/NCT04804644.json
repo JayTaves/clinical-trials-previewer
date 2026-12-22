@@ -1,0 +1,3094 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D016543",
+          "term": "Central Nervous System Neoplasms"
+        },
+        {
+          "id": "D009423",
+          "term": "Nervous System Neoplasms"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D001932",
+          "term": "Brain Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D019411",
+          "term": "Clinical Laboratory Techniques"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        },
+        {
+          "id": "D013057",
+          "term": "Spectrum Analysis"
+        },
+        {
+          "id": "D002623",
+          "term": "Chemistry Techniques, Analytical"
+        },
+        {
+          "id": "D000547",
+          "term": "Amantadine"
+        },
+        {
+          "id": "D000218",
+          "term": "Adamantane"
+        },
+        {
+          "id": "D001952",
+          "term": "Bridged-Ring Compounds"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D009483",
+          "term": "Neuropsychological Tests"
+        },
+        {
+          "id": "D011581",
+          "term": "Psychological Tests"
+        },
+        {
+          "id": "D004191",
+          "term": "Behavioral Disciplines and Activities"
+        },
+        {
+          "id": "D011878",
+          "term": "Radiotherapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        },
+        {
+          "id": "D013238",
+          "term": "Stereotaxic Techniques"
+        },
+        {
+          "id": "D019635",
+          "term": "Neurosurgical Procedures"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D013048",
+          "term": "Specimen Handling"
+        },
+        {
+          "id": "D009682",
+          "term": "Magnetic Resonance Spectroscopy"
+        },
+        {
+          "id": "D008559",
+          "term": "Memantine"
+        },
+        {
+          "id": "D000073216",
+          "term": "Mental Status and Dementia Tests"
+        },
+        {
+          "id": "D016634",
+          "term": "Radiosurgery"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients undergo SRS over 1 day (in some cases several days). Patients undergo blood sample collection and MRI throughout the study.",
+          "interventionNames": [
+            "Procedure: Biospecimen Collection",
+            "Procedure: Magnetic Resonance Imaging",
+            "Other: Neurocognitive Assessment",
+            "Radiation: Stereotactic Radiosurgery",
+            "Other: Survey Administration"
+          ],
+          "label": "Arm I (SRS)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients also undergo HA-WBRT QD for 2 weeks in the absence of disease progression or unacceptable toxicity. Patients will also receive memantine PO QD or BID for up to 24 weeks in the absence of disease progression or unacceptable toxicity. Patients undergo blood sample collection and MRI throughout the study.",
+          "interventionNames": [
+            "Procedure: Magnetic Resonance Imaging",
+            "Drug: Memantine Hydrochloride",
+            "Other: Neurocognitive Assessment",
+            "Other: Survey Administration",
+            "Radiation: Whole-Brain Radiotherapy"
+          ],
+          "label": "Arm II (HA-WBRT, memantine)",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm I (SRS)"
+          ],
+          "description": "Undergo blood sample collection",
+          "name": "Biospecimen Collection",
+          "otherNames": [
+            "Biological Sample Collection",
+            "Biospecimen Collected",
+            "Specimen Collection"
+          ],
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Arm I (SRS)",
+            "Arm II (HA-WBRT, memantine)"
+          ],
+          "description": "Undergo MRI",
+          "name": "Magnetic Resonance Imaging",
+          "otherNames": [
+            "Magnetic Resonance",
+            "Magnetic Resonance Imaging (MRI)",
+            "Magnetic resonance imaging (procedure)",
+            "Magnetic Resonance Imaging Scan",
+            "Medical Imaging, Magnetic Resonance / Nuclear Magnetic Resonance",
+            "MR",
+            "MR Imaging",
+            "MRI",
+            "MRI Scan",
+            "MRIs",
+            "NMR Imaging",
+            "NMRI",
+            "Nuclear Magnetic Resonance Imaging",
+            "sMRI",
+            "Structural MRI"
+          ],
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Arm II (HA-WBRT, memantine)"
+          ],
+          "description": "Given PO",
+          "name": "Memantine Hydrochloride",
+          "otherNames": [
+            "Ebixia",
+            "Namenda"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm I (SRS)",
+            "Arm II (HA-WBRT, memantine)"
+          ],
+          "description": "Ancillary studies",
+          "name": "Neurocognitive Assessment",
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "Arm I (SRS)"
+          ],
+          "description": "Undergo SRS",
+          "name": "Stereotactic Radiosurgery",
+          "otherNames": [
+            "SRS",
+            "Stereotactic External Beam Irradiation",
+            "stereotactic external-beam radiation therapy",
+            "Stereotactic Radiation Therapy",
+            "Stereotactic Radiotherapy",
+            "stereotaxic radiation therapy",
+            "stereotaxic radiosurgery"
+          ],
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "Arm I (SRS)",
+            "Arm II (HA-WBRT, memantine)"
+          ],
+          "description": "Ancillary studies",
+          "name": "Survey Administration",
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "Arm II (HA-WBRT, memantine)"
+          ],
+          "description": "Undergo HA-WBRT",
+          "name": "Whole-Brain Radiotherapy",
+          "otherNames": [
+            "WBRT",
+            "whole-brain radiation therapy"
+          ],
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Metastatic Lung Small Cell Carcinoma",
+        "Metastatic Malignant Neoplasm in the Brain",
+        "Recurrent Lung Small Cell Carcinoma",
+        "Stage IV Lung Cancer AJCC v8"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Phoenix",
+          "country": "United States",
+          "facility": "Mayo Clinic Hospital in Arizona",
+          "geoPoint": {
+            "lat": 33.44838,
+            "lon": -112.07404
+          },
+          "state": "Arizona",
+          "zip": "85054"
+        },
+        {
+          "city": "Anaheim",
+          "country": "United States",
+          "facility": "Kaiser Permanente-Anaheim",
+          "geoPoint": {
+            "lat": 33.83529,
+            "lon": -117.9145
+          },
+          "state": "California",
+          "zip": "92806"
+        },
+        {
+          "city": "Bellflower",
+          "country": "United States",
+          "facility": "Kaiser Permanente-Bellflower",
+          "geoPoint": {
+            "lat": 33.88168,
+            "lon": -118.11701
+          },
+          "state": "California",
+          "zip": "90706"
+        },
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "Kaiser Permanente Los Angeles Medical Center",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90027"
+        },
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "Los Angeles General Medical Center",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90033"
+        },
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "USC / Norris Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90033"
+        },
+        {
+          "city": "Ontario",
+          "country": "United States",
+          "facility": "Kaiser Permanente-Ontario",
+          "geoPoint": {
+            "lat": 34.06334,
+            "lon": -117.65089
+          },
+          "state": "California",
+          "zip": "91761"
+        },
+        {
+          "city": "Aurora",
+          "country": "United States",
+          "facility": "UCHealth University of Colorado Hospital",
+          "geoPoint": {
+            "lat": 39.72943,
+            "lon": -104.83192
+          },
+          "state": "Colorado",
+          "zip": "80045"
+        },
+        {
+          "city": "Colorado Springs",
+          "country": "United States",
+          "facility": "UCHealth Memorial Hospital Central",
+          "geoPoint": {
+            "lat": 38.83388,
+            "lon": -104.82136
+          },
+          "state": "Colorado",
+          "zip": "80909"
+        },
+        {
+          "city": "Colorado Springs",
+          "country": "United States",
+          "facility": "Memorial Hospital North",
+          "geoPoint": {
+            "lat": 38.83388,
+            "lon": -104.82136
+          },
+          "state": "Colorado",
+          "zip": "80920"
+        },
+        {
+          "city": "Greenwich",
+          "country": "United States",
+          "facility": "Smilow Cancer Hospital Care Center at Greenwich",
+          "geoPoint": {
+            "lat": 41.02649,
+            "lon": -73.62846
+          },
+          "state": "Connecticut",
+          "zip": "06830"
+        },
+        {
+          "city": "Guilford",
+          "country": "United States",
+          "facility": "Smilow Cancer Hospital Care Center - Guilford",
+          "geoPoint": {
+            "lat": 41.28899,
+            "lon": -72.68176
+          },
+          "state": "Connecticut",
+          "zip": "06437"
+        },
+        {
+          "city": "New Haven",
+          "country": "United States",
+          "facility": "Smilow Cancer Center/Yale-New Haven Hospital",
+          "geoPoint": {
+            "lat": 41.30815,
+            "lon": -72.92816
+          },
+          "state": "Connecticut",
+          "zip": "06510"
+        },
+        {
+          "city": "New Haven",
+          "country": "United States",
+          "facility": "Yale University",
+          "geoPoint": {
+            "lat": 41.30815,
+            "lon": -72.92816
+          },
+          "state": "Connecticut",
+          "zip": "06520"
+        },
+        {
+          "city": "Trumbull",
+          "country": "United States",
+          "facility": "Smilow Cancer Hospital Care Center-Trumbull",
+          "geoPoint": {
+            "lat": 41.24287,
+            "lon": -73.20067
+          },
+          "state": "Connecticut",
+          "zip": "06611"
+        },
+        {
+          "city": "Waterford",
+          "country": "United States",
+          "facility": "Smilow Cancer Hospital Care Center - Waterford",
+          "geoPoint": {
+            "lat": 41.3417,
+            "lon": -72.13597
+          },
+          "state": "Connecticut",
+          "zip": "06385"
+        },
+        {
+          "city": "Lewes",
+          "country": "United States",
+          "facility": "Beebe Medical Center",
+          "geoPoint": {
+            "lat": 38.77456,
+            "lon": -75.13935
+          },
+          "state": "Delaware",
+          "zip": "19958"
+        },
+        {
+          "city": "Newark",
+          "country": "United States",
+          "facility": "Delaware Clinical and Laboratory Physicians PA",
+          "geoPoint": {
+            "lat": 39.68372,
+            "lon": -75.74966
+          },
+          "state": "Delaware",
+          "zip": "19713"
+        },
+        {
+          "city": "Newark",
+          "country": "United States",
+          "facility": "Helen F Graham Cancer Center",
+          "geoPoint": {
+            "lat": 39.68372,
+            "lon": -75.74966
+          },
+          "state": "Delaware",
+          "zip": "19713"
+        },
+        {
+          "city": "Newark",
+          "country": "United States",
+          "facility": "Medical Oncology Hematology Consultants PA",
+          "geoPoint": {
+            "lat": 39.68372,
+            "lon": -75.74966
+          },
+          "state": "Delaware",
+          "zip": "19713"
+        },
+        {
+          "city": "Newark",
+          "country": "United States",
+          "facility": "Christiana Care Health System-Christiana Hospital",
+          "geoPoint": {
+            "lat": 39.68372,
+            "lon": -75.74966
+          },
+          "state": "Delaware",
+          "zip": "19718"
+        },
+        {
+          "city": "Rehoboth Beach",
+          "country": "United States",
+          "facility": "Beebe Health Campus",
+          "geoPoint": {
+            "lat": 38.72095,
+            "lon": -75.07601
+          },
+          "state": "Delaware",
+          "zip": "19971"
+        },
+        {
+          "city": "Wilmington",
+          "country": "United States",
+          "facility": "Christiana Care Health System-Wilmington Hospital",
+          "geoPoint": {
+            "lat": 39.74595,
+            "lon": -75.54659
+          },
+          "state": "Delaware",
+          "zip": "19801"
+        },
+        {
+          "city": "Coral Gables",
+          "country": "United States",
+          "facility": "UM Sylvester Comprehensive Cancer Center at Coral Gables",
+          "geoPoint": {
+            "lat": 25.72149,
+            "lon": -80.26838
+          },
+          "state": "Florida",
+          "zip": "33146"
+        },
+        {
+          "city": "Deerfield Beach",
+          "country": "United States",
+          "facility": "UM Sylvester Comprehensive Cancer Center at Deerfield Beach",
+          "geoPoint": {
+            "lat": 26.31841,
+            "lon": -80.09977
+          },
+          "state": "Florida",
+          "zip": "33442"
+        },
+        {
+          "city": "Gainesville",
+          "country": "United States",
+          "facility": "UF Health Cancer Institute - Gainesville",
+          "geoPoint": {
+            "lat": 29.65163,
+            "lon": -82.32483
+          },
+          "state": "Florida",
+          "zip": "32610"
+        },
+        {
+          "city": "Miami",
+          "country": "United States",
+          "facility": "University of Miami Miller School of Medicine-Sylvester Cancer Center",
+          "geoPoint": {
+            "lat": 25.77427,
+            "lon": -80.19366
+          },
+          "state": "Florida",
+          "zip": "33136"
+        },
+        {
+          "city": "Tampa",
+          "country": "United States",
+          "facility": "Moffitt Cancer Center-International Plaza",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          },
+          "state": "Florida",
+          "zip": "33607"
+        },
+        {
+          "city": "Tampa",
+          "country": "United States",
+          "facility": "Moffitt Cancer Center - McKinley Campus",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          },
+          "state": "Florida",
+          "zip": "33612"
+        },
+        {
+          "city": "Tampa",
+          "country": "United States",
+          "facility": "Moffitt Cancer Center",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          },
+          "state": "Florida",
+          "zip": "33612"
+        },
+        {
+          "city": "Wesley Chapel",
+          "country": "United States",
+          "facility": "Moffitt Cancer Center at Wesley Chapel",
+          "geoPoint": {
+            "lat": 28.23973,
+            "lon": -82.32787
+          },
+          "state": "Florida",
+          "zip": "33544"
+        },
+        {
+          "city": "Atlanta",
+          "country": "United States",
+          "facility": "Emory University Hospital Midtown",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          },
+          "state": "Georgia",
+          "zip": "30308"
+        },
+        {
+          "city": "Atlanta",
+          "country": "United States",
+          "facility": "Emory University Hospital/Winship Cancer Institute",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          },
+          "state": "Georgia",
+          "zip": "30322"
+        },
+        {
+          "city": "Atlanta",
+          "country": "United States",
+          "facility": "Emory Saint Joseph's Hospital",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          },
+          "state": "Georgia",
+          "zip": "30342"
+        },
+        {
+          "city": "Atlanta",
+          "country": "United States",
+          "facility": "Northside Hospital",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          },
+          "state": "Georgia",
+          "zip": "30342"
+        },
+        {
+          "city": "Canton",
+          "country": "United States",
+          "facility": "Northside Hospital-Cherokee",
+          "geoPoint": {
+            "lat": 34.23676,
+            "lon": -84.49076
+          },
+          "state": "Georgia",
+          "zip": "30115"
+        },
+        {
+          "city": "Cumming",
+          "country": "United States",
+          "facility": "Northside Hospital-Forsyth",
+          "geoPoint": {
+            "lat": 34.20732,
+            "lon": -84.14019
+          },
+          "state": "Georgia",
+          "zip": "30041"
+        },
+        {
+          "city": "Savannah",
+          "country": "United States",
+          "facility": "Memorial Health University Medical Center",
+          "geoPoint": {
+            "lat": 32.08354,
+            "lon": -81.09983
+          },
+          "state": "Georgia",
+          "zip": "31404"
+        },
+        {
+          "city": "Aurora",
+          "country": "United States",
+          "facility": "Rush-Copley Medical Center",
+          "geoPoint": {
+            "lat": 41.76058,
+            "lon": -88.32007
+          },
+          "state": "Illinois",
+          "zip": "60504"
+        },
+        {
+          "city": "Centralia",
+          "country": "United States",
+          "facility": "Centralia Oncology Clinic",
+          "geoPoint": {
+            "lat": 38.52505,
+            "lon": -89.1334
+          },
+          "state": "Illinois",
+          "zip": "62801"
+        },
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "Rush MD Anderson Cancer Center",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "zip": "60612"
+        },
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "University of Chicago Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "zip": "60637"
+        },
+        {
+          "city": "Danville",
+          "country": "United States",
+          "facility": "Carle at The Riverfront",
+          "geoPoint": {
+            "lat": 40.12448,
+            "lon": -87.63002
+          },
+          "state": "Illinois",
+          "zip": "61832"
+        },
+        {
+          "city": "Decatur",
+          "country": "United States",
+          "facility": "Cancer Care Specialists of Illinois - Decatur",
+          "geoPoint": {
+            "lat": 39.84031,
+            "lon": -88.9548
+          },
+          "state": "Illinois",
+          "zip": "62526"
+        },
+        {
+          "city": "Decatur",
+          "country": "United States",
+          "facility": "Decatur Memorial Hospital",
+          "geoPoint": {
+            "lat": 39.84031,
+            "lon": -88.9548
+          },
+          "state": "Illinois",
+          "zip": "62526"
+        },
+        {
+          "city": "DeKalb",
+          "country": "United States",
+          "facility": "Northwestern Medicine Cancer Center Kishwaukee",
+          "geoPoint": {
+            "lat": 41.92947,
+            "lon": -88.75036
+          },
+          "state": "Illinois",
+          "zip": "60115"
+        },
+        {
+          "city": "Effingham",
+          "country": "United States",
+          "facility": "Carle Physician Group-Effingham",
+          "geoPoint": {
+            "lat": 39.12004,
+            "lon": -88.54338
+          },
+          "state": "Illinois",
+          "zip": "62401"
+        },
+        {
+          "city": "Effingham",
+          "country": "United States",
+          "facility": "Crossroads Cancer Center",
+          "geoPoint": {
+            "lat": 39.12004,
+            "lon": -88.54338
+          },
+          "state": "Illinois",
+          "zip": "62401"
+        },
+        {
+          "city": "Geneva",
+          "country": "United States",
+          "facility": "Northwestern Medicine Cancer Center Delnor",
+          "geoPoint": {
+            "lat": 41.88753,
+            "lon": -88.30535
+          },
+          "state": "Illinois",
+          "zip": "60134"
+        },
+        {
+          "city": "Mattoon",
+          "country": "United States",
+          "facility": "Carle Physician Group-Mattoon/Charleston",
+          "geoPoint": {
+            "lat": 39.48309,
+            "lon": -88.37283
+          },
+          "state": "Illinois",
+          "zip": "61938"
+        },
+        {
+          "city": "New Lenox",
+          "country": "United States",
+          "facility": "UC Comprehensive Cancer Center at Silver Cross",
+          "geoPoint": {
+            "lat": 41.51198,
+            "lon": -87.96561
+          },
+          "state": "Illinois",
+          "zip": "60451"
+        },
+        {
+          "city": "O'Fallon",
+          "country": "United States",
+          "facility": "Cancer Care Center of O'Fallon",
+          "geoPoint": {
+            "lat": 38.59227,
+            "lon": -89.91121
+          },
+          "state": "Illinois",
+          "zip": "62269"
+        },
+        {
+          "city": "O'Fallon",
+          "country": "United States",
+          "facility": "HSHS Saint Elizabeth's Hospital",
+          "geoPoint": {
+            "lat": 38.59227,
+            "lon": -89.91121
+          },
+          "state": "Illinois",
+          "zip": "62269"
+        },
+        {
+          "city": "Peoria",
+          "country": "United States",
+          "facility": "OSF Saint Francis Medical Center",
+          "geoPoint": {
+            "lat": 40.69365,
+            "lon": -89.58899
+          },
+          "state": "Illinois",
+          "zip": "61637"
+        },
+        {
+          "city": "Urbana",
+          "country": "United States",
+          "facility": "Carle Cancer Center",
+          "geoPoint": {
+            "lat": 40.11059,
+            "lon": -88.20727
+          },
+          "state": "Illinois",
+          "zip": "61801"
+        },
+        {
+          "city": "Urbana",
+          "country": "United States",
+          "facility": "The Carle Foundation Hospital",
+          "geoPoint": {
+            "lat": 40.11059,
+            "lon": -88.20727
+          },
+          "state": "Illinois",
+          "zip": "61801"
+        },
+        {
+          "city": "Warrenville",
+          "country": "United States",
+          "facility": "Northwestern Medicine Cancer Center Warrenville",
+          "geoPoint": {
+            "lat": 41.81781,
+            "lon": -88.1734
+          },
+          "state": "Illinois",
+          "zip": "60555"
+        },
+        {
+          "city": "Avon",
+          "country": "United States",
+          "facility": "IU Health West Hospital",
+          "geoPoint": {
+            "lat": 39.76282,
+            "lon": -86.39972
+          },
+          "state": "Indiana",
+          "zip": "46123"
+        },
+        {
+          "city": "Carmel",
+          "country": "United States",
+          "facility": "IU Health North Hospital",
+          "geoPoint": {
+            "lat": 39.97837,
+            "lon": -86.11804
+          },
+          "state": "Indiana",
+          "zip": "46032"
+        },
+        {
+          "city": "Goshen",
+          "country": "United States",
+          "facility": "Goshen Center for Cancer Care",
+          "geoPoint": {
+            "lat": 41.58227,
+            "lon": -85.83444
+          },
+          "state": "Indiana",
+          "zip": "46526"
+        },
+        {
+          "city": "Indianapolis",
+          "country": "United States",
+          "facility": "Indiana University/Melvin and Bren Simon Cancer Center",
+          "geoPoint": {
+            "lat": 39.76838,
+            "lon": -86.15804
+          },
+          "state": "Indiana",
+          "zip": "46202"
+        },
+        {
+          "city": "Indianapolis",
+          "country": "United States",
+          "facility": "IU Health Methodist Hospital",
+          "geoPoint": {
+            "lat": 39.76838,
+            "lon": -86.15804
+          },
+          "state": "Indiana",
+          "zip": "46202"
+        },
+        {
+          "city": "Ames",
+          "country": "United States",
+          "facility": "Mary Greeley Medical Center",
+          "geoPoint": {
+            "lat": 42.03471,
+            "lon": -93.61994
+          },
+          "state": "Iowa",
+          "zip": "50010"
+        },
+        {
+          "city": "Ames",
+          "country": "United States",
+          "facility": "McFarland Clinic - Ames",
+          "geoPoint": {
+            "lat": 42.03471,
+            "lon": -93.61994
+          },
+          "state": "Iowa",
+          "zip": "50010"
+        },
+        {
+          "city": "Lexington",
+          "country": "United States",
+          "facility": "Baptist Health Lexington",
+          "geoPoint": {
+            "lat": 37.98869,
+            "lon": -84.47772
+          },
+          "state": "Kentucky",
+          "zip": "40503"
+        },
+        {
+          "city": "Louisville",
+          "country": "United States",
+          "facility": "The James Graham Brown Cancer Center at University of Louisville",
+          "geoPoint": {
+            "lat": 38.25424,
+            "lon": -85.75941
+          },
+          "state": "Kentucky",
+          "zip": "40202"
+        },
+        {
+          "city": "Louisville",
+          "country": "United States",
+          "facility": "UofL Health Medical Center Northeast",
+          "geoPoint": {
+            "lat": 38.25424,
+            "lon": -85.75941
+          },
+          "state": "Kentucky",
+          "zip": "40245"
+        },
+        {
+          "city": "Baton Rouge",
+          "country": "United States",
+          "facility": "Mary Bird Perkins Cancer Center",
+          "geoPoint": {
+            "lat": 30.44332,
+            "lon": -91.18747
+          },
+          "state": "Louisiana",
+          "zip": "70809"
+        },
+        {
+          "city": "Annapolis",
+          "country": "United States",
+          "facility": "Luminis Health Anne Arundel Medical Center",
+          "geoPoint": {
+            "lat": 38.97859,
+            "lon": -76.49184
+          },
+          "state": "Maryland",
+          "zip": "21401"
+        },
+        {
+          "city": "Baltimore",
+          "country": "United States",
+          "facility": "University of Maryland/Greenebaum Cancer Center",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          },
+          "state": "Maryland",
+          "zip": "21201"
+        },
+        {
+          "city": "Baltimore",
+          "country": "United States",
+          "facility": "MedStar Franklin Square Medical Center/Weinberg Cancer Institute",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          },
+          "state": "Maryland",
+          "zip": "21237"
+        },
+        {
+          "city": "Bel Air",
+          "country": "United States",
+          "facility": "UM Upper Chesapeake Medical Center",
+          "geoPoint": {
+            "lat": 39.53594,
+            "lon": -76.34829
+          },
+          "state": "Maryland",
+          "zip": "21014"
+        },
+        {
+          "city": "Columbia",
+          "country": "United States",
+          "facility": "Central Maryland Radiation Oncology in Howard County",
+          "geoPoint": {
+            "lat": 39.24038,
+            "lon": -76.83942
+          },
+          "state": "Maryland",
+          "zip": "21044"
+        },
+        {
+          "city": "Easton",
+          "country": "United States",
+          "facility": "University of Maryland Shore Medical Center at Easton",
+          "geoPoint": {
+            "lat": 38.77428,
+            "lon": -76.07633
+          },
+          "state": "Maryland",
+          "zip": "21601"
+        },
+        {
+          "city": "Glen Burnie",
+          "country": "United States",
+          "facility": "UM Baltimore Washington Medical Center/Tate Cancer Center",
+          "geoPoint": {
+            "lat": 39.16261,
+            "lon": -76.62469
+          },
+          "state": "Maryland",
+          "zip": "21061"
+        },
+        {
+          "city": "Ocean Pines",
+          "country": "United States",
+          "facility": "TidalHealth Richard A Henson Cancer Institute",
+          "geoPoint": {
+            "lat": 38.39539,
+            "lon": -75.15574
+          },
+          "state": "Maryland",
+          "zip": "21811"
+        },
+        {
+          "city": "Salisbury",
+          "country": "United States",
+          "facility": "TidalHealth Peninsula Regional",
+          "geoPoint": {
+            "lat": 38.36067,
+            "lon": -75.59937
+          },
+          "state": "Maryland",
+          "zip": "21801"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Boston Medical Center",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02118"
+        },
+        {
+          "city": "Ann Arbor",
+          "country": "United States",
+          "facility": "Trinity Health Saint Joseph Mercy Hospital Ann Arbor",
+          "geoPoint": {
+            "lat": 42.27756,
+            "lon": -83.74088
+          },
+          "state": "Michigan",
+          "zip": "48106"
+        },
+        {
+          "city": "Bay City",
+          "country": "United States",
+          "facility": "McLaren Cancer Institute-Bay City",
+          "geoPoint": {
+            "lat": 43.59447,
+            "lon": -83.88886
+          },
+          "state": "Michigan",
+          "zip": "48706"
+        },
+        {
+          "city": "Brighton",
+          "country": "United States",
+          "facility": "Trinity Health IHA Medical Group Hematology Oncology - Brighton",
+          "geoPoint": {
+            "lat": 42.52948,
+            "lon": -83.78022
+          },
+          "state": "Michigan",
+          "zip": "48114"
+        },
+        {
+          "city": "Brighton",
+          "country": "United States",
+          "facility": "Trinity Health Medical Center - Brighton",
+          "geoPoint": {
+            "lat": 42.52948,
+            "lon": -83.78022
+          },
+          "state": "Michigan",
+          "zip": "48114"
+        },
+        {
+          "city": "Canton",
+          "country": "United States",
+          "facility": "Trinity Health IHA Medical Group Hematology Oncology - Canton",
+          "geoPoint": {
+            "lat": 42.30865,
+            "lon": -83.48216
+          },
+          "state": "Michigan",
+          "zip": "48188"
+        },
+        {
+          "city": "Canton",
+          "country": "United States",
+          "facility": "Trinity Health Medical Center - Canton",
+          "geoPoint": {
+            "lat": 42.30865,
+            "lon": -83.48216
+          },
+          "state": "Michigan",
+          "zip": "48188"
+        },
+        {
+          "city": "Caro",
+          "country": "United States",
+          "facility": "Caro Cancer Center",
+          "geoPoint": {
+            "lat": 43.49073,
+            "lon": -83.39885
+          },
+          "state": "Michigan",
+          "zip": "48723"
+        },
+        {
+          "city": "Chelsea",
+          "country": "United States",
+          "facility": "Chelsea Hospital",
+          "geoPoint": {
+            "lat": 42.31807,
+            "lon": -84.02181
+          },
+          "state": "Michigan",
+          "zip": "48118"
+        },
+        {
+          "city": "Chelsea",
+          "country": "United States",
+          "facility": "Trinity Health IHA Medical Group Hematology Oncology - Chelsea Hospital",
+          "geoPoint": {
+            "lat": 42.31807,
+            "lon": -84.02181
+          },
+          "state": "Michigan",
+          "zip": "48118"
+        },
+        {
+          "city": "Detroit",
+          "country": "United States",
+          "facility": "Wayne State University/Karmanos Cancer Institute",
+          "geoPoint": {
+            "lat": 42.33143,
+            "lon": -83.04575
+          },
+          "state": "Michigan",
+          "zip": "48201"
+        },
+        {
+          "city": "Farmington Hills",
+          "country": "United States",
+          "facility": "Weisberg Cancer Treatment Center",
+          "geoPoint": {
+            "lat": 42.48531,
+            "lon": -83.37716
+          },
+          "state": "Michigan",
+          "zip": "48334"
+        },
+        {
+          "city": "Flint",
+          "country": "United States",
+          "facility": "McLaren Cancer Institute-Flint",
+          "geoPoint": {
+            "lat": 43.01253,
+            "lon": -83.68746
+          },
+          "state": "Michigan",
+          "zip": "48532"
+        },
+        {
+          "city": "Lansing",
+          "country": "United States",
+          "facility": "Karmanos Cancer Institute at McLaren Greater Lansing",
+          "geoPoint": {
+            "lat": 42.73253,
+            "lon": -84.55553
+          },
+          "state": "Michigan",
+          "zip": "48910"
+        },
+        {
+          "city": "Lapeer",
+          "country": "United States",
+          "facility": "McLaren Cancer Institute-Lapeer Region",
+          "geoPoint": {
+            "lat": 43.05142,
+            "lon": -83.31883
+          },
+          "state": "Michigan",
+          "zip": "48446"
+        },
+        {
+          "city": "Livonia",
+          "country": "United States",
+          "facility": "Trinity Health Saint Mary Mercy Livonia Hospital",
+          "geoPoint": {
+            "lat": 42.36837,
+            "lon": -83.35271
+          },
+          "state": "Michigan",
+          "zip": "48154"
+        },
+        {
+          "city": "Marlette",
+          "country": "United States",
+          "facility": "Saint Mary's Oncology/Hematology Associates of Marlette",
+          "geoPoint": {
+            "lat": 43.32697,
+            "lon": -83.08022
+          },
+          "state": "Michigan",
+          "zip": "48453"
+        },
+        {
+          "city": "Mount Clemens",
+          "country": "United States",
+          "facility": "McLaren Cancer Institute-Macomb",
+          "geoPoint": {
+            "lat": 42.59726,
+            "lon": -82.87798
+          },
+          "state": "Michigan",
+          "zip": "48043"
+        },
+        {
+          "city": "Mount Pleasant",
+          "country": "United States",
+          "facility": "McLaren Cancer Institute-Central Michigan",
+          "geoPoint": {
+            "lat": 43.59781,
+            "lon": -84.76751
+          },
+          "state": "Michigan",
+          "zip": "48858"
+        },
+        {
+          "city": "Petoskey",
+          "country": "United States",
+          "facility": "McLaren Cancer Institute-Northern Michigan",
+          "geoPoint": {
+            "lat": 45.37334,
+            "lon": -84.95533
+          },
+          "state": "Michigan",
+          "zip": "49770"
+        },
+        {
+          "city": "Port Huron",
+          "country": "United States",
+          "facility": "McLaren-Port Huron",
+          "geoPoint": {
+            "lat": 42.97086,
+            "lon": -82.42491
+          },
+          "state": "Michigan",
+          "zip": "48060"
+        },
+        {
+          "city": "Saginaw",
+          "country": "United States",
+          "facility": "MyMichigan Medical Center Saginaw",
+          "geoPoint": {
+            "lat": 43.41947,
+            "lon": -83.95081
+          },
+          "state": "Michigan",
+          "zip": "48601"
+        },
+        {
+          "city": "Saginaw",
+          "country": "United States",
+          "facility": "Oncology Hematology Associates of Saginaw Valley PC",
+          "geoPoint": {
+            "lat": 43.41947,
+            "lon": -83.95081
+          },
+          "state": "Michigan",
+          "zip": "48604"
+        },
+        {
+          "city": "Tawas City",
+          "country": "United States",
+          "facility": "MyMichigan Medical Center Tawas",
+          "geoPoint": {
+            "lat": 44.26946,
+            "lon": -83.5147
+          },
+          "state": "Michigan",
+          "zip": "48764"
+        },
+        {
+          "city": "West Branch",
+          "country": "United States",
+          "facility": "Saint Mary's Oncology/Hematology Associates of West Branch",
+          "geoPoint": {
+            "lat": 44.27641,
+            "lon": -84.23861
+          },
+          "state": "Michigan",
+          "zip": "48661"
+        },
+        {
+          "city": "Ypsilanti",
+          "country": "United States",
+          "facility": "Trinity Health IHA Medical Group Hematology Oncology Ann Arbor Campus",
+          "geoPoint": {
+            "lat": 42.24115,
+            "lon": -83.61299
+          },
+          "state": "Michigan",
+          "zip": "48197"
+        },
+        {
+          "city": "Bemidji",
+          "country": "United States",
+          "facility": "Sanford Joe Lueken Cancer Center",
+          "geoPoint": {
+            "lat": 47.47356,
+            "lon": -94.88028
+          },
+          "state": "Minnesota",
+          "zip": "56601"
+        },
+        {
+          "city": "Burnsville",
+          "country": "United States",
+          "facility": "Minnesota Oncology - Burnsville",
+          "geoPoint": {
+            "lat": 44.76774,
+            "lon": -93.27772
+          },
+          "state": "Minnesota",
+          "zip": "55337"
+        },
+        {
+          "city": "Coon Rapids",
+          "country": "United States",
+          "facility": "Mercy Hospital",
+          "geoPoint": {
+            "lat": 45.11997,
+            "lon": -93.28773
+          },
+          "state": "Minnesota",
+          "zip": "55433"
+        },
+        {
+          "city": "Coon Rapids",
+          "country": "United States",
+          "facility": "Minnesota Oncology - Coon Rapids",
+          "geoPoint": {
+            "lat": 45.11997,
+            "lon": -93.28773
+          },
+          "state": "Minnesota",
+          "zip": "55433"
+        },
+        {
+          "city": "Edina",
+          "country": "United States",
+          "facility": "Fairview Southdale Hospital",
+          "geoPoint": {
+            "lat": 44.88969,
+            "lon": -93.34995
+          },
+          "state": "Minnesota",
+          "zip": "55435"
+        },
+        {
+          "city": "Edina",
+          "country": "United States",
+          "facility": "Minnesota Oncology - Edina",
+          "geoPoint": {
+            "lat": 44.88969,
+            "lon": -93.34995
+          },
+          "state": "Minnesota",
+          "zip": "55435"
+        },
+        {
+          "city": "Fridley",
+          "country": "United States",
+          "facility": "Unity Hospital",
+          "geoPoint": {
+            "lat": 45.08608,
+            "lon": -93.26328
+          },
+          "state": "Minnesota",
+          "zip": "55432"
+        },
+        {
+          "city": "Maple Grove",
+          "country": "United States",
+          "facility": "Fairview Clinics and Surgery Center Maple Grove",
+          "geoPoint": {
+            "lat": 45.07246,
+            "lon": -93.45579
+          },
+          "state": "Minnesota",
+          "zip": "55369"
+        },
+        {
+          "city": "Maple Grove",
+          "country": "United States",
+          "facility": "Minnesota Oncology - Maple Grove",
+          "geoPoint": {
+            "lat": 45.07246,
+            "lon": -93.45579
+          },
+          "state": "Minnesota",
+          "zip": "55369"
+        },
+        {
+          "city": "Maplewood",
+          "country": "United States",
+          "facility": "Minnesota Oncology Hematology PA-Maplewood",
+          "geoPoint": {
+            "lat": 44.95302,
+            "lon": -92.99522
+          },
+          "state": "Minnesota",
+          "zip": "55109"
+        },
+        {
+          "city": "Minneapolis",
+          "country": "United States",
+          "facility": "Abbott-Northwestern Hospital",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          },
+          "state": "Minnesota",
+          "zip": "55407"
+        },
+        {
+          "city": "Monticello",
+          "country": "United States",
+          "facility": "Monticello Cancer Center",
+          "geoPoint": {
+            "lat": 45.30552,
+            "lon": -93.79414
+          },
+          "state": "Minnesota",
+          "zip": "55362"
+        },
+        {
+          "city": "Saint Cloud",
+          "country": "United States",
+          "facility": "Coborn Cancer Center at Saint Cloud Hospital",
+          "geoPoint": {
+            "lat": 45.5608,
+            "lon": -94.16249
+          },
+          "state": "Minnesota",
+          "zip": "56303"
+        },
+        {
+          "city": "Saint Paul",
+          "country": "United States",
+          "facility": "Regions Hospital",
+          "geoPoint": {
+            "lat": 44.94441,
+            "lon": -93.09327
+          },
+          "state": "Minnesota",
+          "zip": "55101"
+        },
+        {
+          "city": "Saint Paul",
+          "country": "United States",
+          "facility": "United Hospital",
+          "geoPoint": {
+            "lat": 44.94441,
+            "lon": -93.09327
+          },
+          "state": "Minnesota",
+          "zip": "55102"
+        },
+        {
+          "city": "Stillwater",
+          "country": "United States",
+          "facility": "Lakeview Hospital",
+          "geoPoint": {
+            "lat": 45.05636,
+            "lon": -92.80604
+          },
+          "state": "Minnesota",
+          "zip": "55082"
+        },
+        {
+          "city": "Woodbury",
+          "country": "United States",
+          "facility": "Minnesota Oncology Hematology PA-Woodbury",
+          "geoPoint": {
+            "lat": 44.92386,
+            "lon": -92.95938
+          },
+          "state": "Minnesota",
+          "zip": "55125"
+        },
+        {
+          "city": "Cape Girardeau",
+          "country": "United States",
+          "facility": "Saint Francis Medical Center",
+          "geoPoint": {
+            "lat": 37.30588,
+            "lon": -89.51815
+          },
+          "state": "Missouri",
+          "zip": "63703"
+        },
+        {
+          "city": "Farmington",
+          "country": "United States",
+          "facility": "Parkland Health Center - Farmington",
+          "geoPoint": {
+            "lat": 37.78088,
+            "lon": -90.42179
+          },
+          "state": "Missouri",
+          "zip": "63640"
+        },
+        {
+          "city": "Joplin",
+          "country": "United States",
+          "facility": "Freeman Health System",
+          "geoPoint": {
+            "lat": 37.08423,
+            "lon": -94.51328
+          },
+          "state": "Missouri",
+          "zip": "64804"
+        },
+        {
+          "city": "Sainte Genevieve",
+          "country": "United States",
+          "facility": "Sainte Genevieve County Memorial Hospital",
+          "geoPoint": {
+            "lat": 37.98144,
+            "lon": -90.04178
+          },
+          "state": "Missouri",
+          "zip": "63670"
+        },
+        {
+          "city": "Springfield",
+          "country": "United States",
+          "facility": "Mercy Hospital Springfield",
+          "geoPoint": {
+            "lat": 37.21533,
+            "lon": -93.29824
+          },
+          "state": "Missouri",
+          "zip": "65804"
+        },
+        {
+          "city": "St Louis",
+          "country": "United States",
+          "facility": "Missouri Baptist Medical Center",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          },
+          "state": "Missouri",
+          "zip": "63131"
+        },
+        {
+          "city": "Sullivan",
+          "country": "United States",
+          "facility": "Missouri Baptist Sullivan Hospital",
+          "geoPoint": {
+            "lat": 38.2081,
+            "lon": -91.16042
+          },
+          "state": "Missouri",
+          "zip": "63080"
+        },
+        {
+          "city": "Sunset Hills",
+          "country": "United States",
+          "facility": "BJC Outpatient Center at Sunset Hills",
+          "geoPoint": {
+            "lat": 38.53894,
+            "lon": -90.40734
+          },
+          "state": "Missouri",
+          "zip": "63127"
+        },
+        {
+          "city": "Billings",
+          "country": "United States",
+          "facility": "Billings Clinic Cancer Center",
+          "geoPoint": {
+            "lat": 45.78329,
+            "lon": -108.50069
+          },
+          "state": "Montana",
+          "zip": "59101"
+        },
+        {
+          "city": "Great Falls",
+          "country": "United States",
+          "facility": "Benefis Sletten Cancer Institute",
+          "geoPoint": {
+            "lat": 47.50024,
+            "lon": -111.30081
+          },
+          "state": "Montana",
+          "zip": "59405"
+        },
+        {
+          "city": "Kalispell",
+          "country": "United States",
+          "facility": "Logan Health Medical Center",
+          "geoPoint": {
+            "lat": 48.19579,
+            "lon": -114.31291
+          },
+          "state": "Montana",
+          "zip": "59901"
+        },
+        {
+          "city": "Camden",
+          "country": "United States",
+          "facility": "Cooper Hospital University Medical Center",
+          "geoPoint": {
+            "lat": 39.92595,
+            "lon": -75.11962
+          },
+          "state": "New Jersey",
+          "zip": "08103"
+        },
+        {
+          "city": "Canandaigua",
+          "country": "United States",
+          "facility": "Sands Cancer Center",
+          "geoPoint": {
+            "lat": 42.87423,
+            "lon": -77.28804
+          },
+          "state": "New York",
+          "zip": "14424"
+        },
+        {
+          "city": "Lake Success",
+          "country": "United States",
+          "facility": "Northwell Health/Center for Advanced Medicine",
+          "geoPoint": {
+            "lat": 40.77066,
+            "lon": -73.71763
+          },
+          "state": "New York",
+          "zip": "11042"
+        },
+        {
+          "city": "Mount Kisco",
+          "country": "United States",
+          "facility": "Northern Westchester Hospital",
+          "geoPoint": {
+            "lat": 41.20426,
+            "lon": -73.72708
+          },
+          "state": "New York",
+          "zip": "10549"
+        },
+        {
+          "city": "New York",
+          "country": "United States",
+          "facility": "NYP/Columbia University Medical Center/Herbert Irving Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          },
+          "state": "New York",
+          "zip": "10032"
+        },
+        {
+          "city": "Oswego",
+          "country": "United States",
+          "facility": "Upstate Cancer Center Radiation Oncology at Oswego",
+          "geoPoint": {
+            "lat": 43.45535,
+            "lon": -76.5105
+          },
+          "state": "New York",
+          "zip": "13126"
+        },
+        {
+          "city": "Rochester",
+          "country": "United States",
+          "facility": "Wilmot Cancer Institute Radiation Oncology at Greece",
+          "geoPoint": {
+            "lat": 43.15478,
+            "lon": -77.61556
+          },
+          "state": "New York",
+          "zip": "14606"
+        },
+        {
+          "city": "Rochester",
+          "country": "United States",
+          "facility": "University of Rochester",
+          "geoPoint": {
+            "lat": 43.15478,
+            "lon": -77.61556
+          },
+          "state": "New York",
+          "zip": "14642"
+        },
+        {
+          "city": "Syracuse",
+          "country": "United States",
+          "facility": "State University of New York Upstate Medical University",
+          "geoPoint": {
+            "lat": 43.04812,
+            "lon": -76.14742
+          },
+          "state": "New York",
+          "zip": "13210"
+        },
+        {
+          "city": "Syracuse",
+          "country": "United States",
+          "facility": "Upstate Cancer Center at Hill Radiation Oncology",
+          "geoPoint": {
+            "lat": 43.04812,
+            "lon": -76.14742
+          },
+          "state": "New York",
+          "zip": "13210"
+        },
+        {
+          "city": "The Bronx",
+          "country": "United States",
+          "facility": "Montefiore Medical Center-Einstein Campus",
+          "geoPoint": {
+            "lat": 40.84985,
+            "lon": -73.86641
+          },
+          "state": "New York",
+          "zip": "10461"
+        },
+        {
+          "city": "The Bronx",
+          "country": "United States",
+          "facility": "Montefiore Medical Center-Weiler Hospital",
+          "geoPoint": {
+            "lat": 40.84985,
+            "lon": -73.86641
+          },
+          "state": "New York",
+          "zip": "10461"
+        },
+        {
+          "city": "The Bronx",
+          "country": "United States",
+          "facility": "Montefiore Medical Center - Moses Campus",
+          "geoPoint": {
+            "lat": 40.84985,
+            "lon": -73.86641
+          },
+          "state": "New York",
+          "zip": "10467"
+        },
+        {
+          "city": "Verona",
+          "country": "United States",
+          "facility": "Upstate Cancer Center at Verona",
+          "geoPoint": {
+            "lat": 43.13812,
+            "lon": -75.57073
+          },
+          "state": "New York",
+          "zip": "13478"
+        },
+        {
+          "city": "Webster",
+          "country": "United States",
+          "facility": "Wilmot Cancer Institute at Webster",
+          "geoPoint": {
+            "lat": 43.21229,
+            "lon": -77.42999
+          },
+          "state": "New York",
+          "zip": "14580"
+        },
+        {
+          "city": "Winston-Salem",
+          "country": "United States",
+          "facility": "Wake Forest University Health Sciences",
+          "geoPoint": {
+            "lat": 36.09986,
+            "lon": -80.24422
+          },
+          "state": "North Carolina",
+          "zip": "27157"
+        },
+        {
+          "city": "Bismarck",
+          "country": "United States",
+          "facility": "Sanford Bismarck Medical Center",
+          "geoPoint": {
+            "lat": 46.80833,
+            "lon": -100.78374
+          },
+          "state": "North Dakota",
+          "zip": "58501"
+        },
+        {
+          "city": "Fargo",
+          "country": "United States",
+          "facility": "Sanford Broadway Medical Center",
+          "geoPoint": {
+            "lat": 46.87719,
+            "lon": -96.7898
+          },
+          "state": "North Dakota",
+          "zip": "58122"
+        },
+        {
+          "city": "Fargo",
+          "country": "United States",
+          "facility": "Sanford Roger Maris Cancer Center",
+          "geoPoint": {
+            "lat": 46.87719,
+            "lon": -96.7898
+          },
+          "state": "North Dakota",
+          "zip": "58122"
+        },
+        {
+          "city": "Avon",
+          "country": "United States",
+          "facility": "UH Seidman Cancer Center at UH Avon Health Center",
+          "geoPoint": {
+            "lat": 41.45171,
+            "lon": -82.03542
+          },
+          "state": "Ohio",
+          "zip": "44011"
+        },
+        {
+          "city": "Cincinnati",
+          "country": "United States",
+          "facility": "University of Cincinnati Cancer Center-UC Medical Center",
+          "geoPoint": {
+            "lat": 39.12711,
+            "lon": -84.51439
+          },
+          "state": "Ohio",
+          "zip": "45219"
+        },
+        {
+          "city": "Cleveland",
+          "country": "United States",
+          "facility": "Case Western Reserve University",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          },
+          "state": "Ohio",
+          "zip": "44106"
+        },
+        {
+          "city": "Columbus",
+          "country": "United States",
+          "facility": "Ohio State University Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          },
+          "state": "Ohio",
+          "zip": "43210"
+        },
+        {
+          "city": "Columbus",
+          "country": "United States",
+          "facility": "Riverside Methodist Hospital",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          },
+          "state": "Ohio",
+          "zip": "43214"
+        },
+        {
+          "city": "Columbus",
+          "country": "United States",
+          "facility": "Grant Medical Center",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          },
+          "state": "Ohio",
+          "zip": "43215"
+        },
+        {
+          "city": "Delaware",
+          "country": "United States",
+          "facility": "Delaware Health Center-Grady Cancer Center",
+          "geoPoint": {
+            "lat": 40.29867,
+            "lon": -83.06797
+          },
+          "state": "Ohio",
+          "zip": "43015"
+        },
+        {
+          "city": "Delaware",
+          "country": "United States",
+          "facility": "Grady Memorial Hospital",
+          "geoPoint": {
+            "lat": 40.29867,
+            "lon": -83.06797
+          },
+          "state": "Ohio",
+          "zip": "43015"
+        },
+        {
+          "city": "Mentor",
+          "country": "United States",
+          "facility": "UH Seidman Cancer Center at Lake Health Mentor Campus",
+          "geoPoint": {
+            "lat": 41.66616,
+            "lon": -81.33955
+          },
+          "state": "Ohio",
+          "zip": "44060"
+        },
+        {
+          "city": "Perrysburg",
+          "country": "United States",
+          "facility": "Mercy Health - Perrysburg Hospital",
+          "geoPoint": {
+            "lat": 41.557,
+            "lon": -83.62716
+          },
+          "state": "Ohio",
+          "zip": "43551"
+        },
+        {
+          "city": "Toledo",
+          "country": "United States",
+          "facility": "Mercy Health - Saint Anne Hospital",
+          "geoPoint": {
+            "lat": 41.66394,
+            "lon": -83.55521
+          },
+          "state": "Ohio",
+          "zip": "43623"
+        },
+        {
+          "city": "West Chester",
+          "country": "United States",
+          "facility": "University of Cincinnati Cancer Center-West Chester",
+          "geoPoint": {
+            "lat": 39.33172,
+            "lon": -84.40716
+          },
+          "state": "Ohio",
+          "zip": "45069"
+        },
+        {
+          "city": "Oklahoma City",
+          "country": "United States",
+          "facility": "University of Oklahoma Health Sciences Center",
+          "geoPoint": {
+            "lat": 35.46756,
+            "lon": -97.51643
+          },
+          "state": "Oklahoma",
+          "zip": "73104"
+        },
+        {
+          "city": "Allentown",
+          "country": "United States",
+          "facility": "Saint Luke's Cancer Center - Allentown",
+          "geoPoint": {
+            "lat": 40.60843,
+            "lon": -75.49018
+          },
+          "state": "Pennsylvania",
+          "zip": "18104"
+        },
+        {
+          "city": "Altoona",
+          "country": "United States",
+          "facility": "UPMC Altoona",
+          "geoPoint": {
+            "lat": 40.51868,
+            "lon": -78.39474
+          },
+          "state": "Pennsylvania",
+          "zip": "16601"
+        },
+        {
+          "city": "Beaver",
+          "country": "United States",
+          "facility": "UPMC-Heritage Valley Health System Beaver",
+          "geoPoint": {
+            "lat": 40.69534,
+            "lon": -80.30478
+          },
+          "state": "Pennsylvania",
+          "zip": "15009"
+        },
+        {
+          "city": "Bethlehem",
+          "country": "United States",
+          "facility": "Saint Luke's University Hospital-Bethlehem Campus",
+          "geoPoint": {
+            "lat": 40.62593,
+            "lon": -75.37046
+          },
+          "state": "Pennsylvania",
+          "zip": "18015"
+        },
+        {
+          "city": "Carlisle",
+          "country": "United States",
+          "facility": "Carlisle Regional Cancer Center",
+          "geoPoint": {
+            "lat": 40.20148,
+            "lon": -77.18887
+          },
+          "state": "Pennsylvania",
+          "zip": "17015"
+        },
+        {
+          "city": "Chadds Ford",
+          "country": "United States",
+          "facility": "Christiana Care Health System-Concord Health Center",
+          "geoPoint": {
+            "lat": 39.87178,
+            "lon": -75.59132
+          },
+          "state": "Pennsylvania",
+          "zip": "19317"
+        },
+        {
+          "city": "Chambersburg",
+          "country": "United States",
+          "facility": "Chambersburg Hospital",
+          "geoPoint": {
+            "lat": 39.93759,
+            "lon": -77.6611
+          },
+          "state": "Pennsylvania",
+          "zip": "17201"
+        },
+        {
+          "city": "Danville",
+          "country": "United States",
+          "facility": "Geisinger Medical Center",
+          "geoPoint": {
+            "lat": 40.96342,
+            "lon": -76.61273
+          },
+          "state": "Pennsylvania",
+          "zip": "17822"
+        },
+        {
+          "city": "Easton",
+          "country": "United States",
+          "facility": "Saint Luke's Hospital-Anderson Campus",
+          "geoPoint": {
+            "lat": 40.68843,
+            "lon": -75.22073
+          },
+          "state": "Pennsylvania",
+          "zip": "18045"
+        },
+        {
+          "city": "Ephrata",
+          "country": "United States",
+          "facility": "Ephrata Cancer Center",
+          "geoPoint": {
+            "lat": 40.17982,
+            "lon": -76.17884
+          },
+          "state": "Pennsylvania",
+          "zip": "17522"
+        },
+        {
+          "city": "Erie",
+          "country": "United States",
+          "facility": "UPMC Hillman Cancer Center Erie",
+          "geoPoint": {
+            "lat": 42.12922,
+            "lon": -80.08506
+          },
+          "state": "Pennsylvania",
+          "zip": "16505"
+        },
+        {
+          "city": "Erie",
+          "country": "United States",
+          "facility": "Saint Vincent Hospital",
+          "geoPoint": {
+            "lat": 42.12922,
+            "lon": -80.08506
+          },
+          "state": "Pennsylvania",
+          "zip": "16544"
+        },
+        {
+          "city": "Farrell",
+          "country": "United States",
+          "facility": "UPMC Cancer Center at UPMC Horizon",
+          "geoPoint": {
+            "lat": 41.21228,
+            "lon": -80.49674
+          },
+          "state": "Pennsylvania",
+          "zip": "16121"
+        },
+        {
+          "city": "Gettysburg",
+          "country": "United States",
+          "facility": "Adams Cancer Center",
+          "geoPoint": {
+            "lat": 39.83093,
+            "lon": -77.2311
+          },
+          "state": "Pennsylvania",
+          "zip": "17325"
+        },
+        {
+          "city": "Greensburg",
+          "country": "United States",
+          "facility": "UPMC Cancer Centers - Arnold Palmer Pavilion",
+          "geoPoint": {
+            "lat": 40.30146,
+            "lon": -79.53893
+          },
+          "state": "Pennsylvania",
+          "zip": "15601"
+        },
+        {
+          "city": "Harrisburg",
+          "country": "United States",
+          "facility": "UPMC Pinnacle Cancer Center/Community Osteopathic Campus",
+          "geoPoint": {
+            "lat": 40.2737,
+            "lon": -76.88442
+          },
+          "state": "Pennsylvania",
+          "zip": "17109"
+        },
+        {
+          "city": "Lebanon",
+          "country": "United States",
+          "facility": "Sechler Family Cancer Center",
+          "geoPoint": {
+            "lat": 40.34093,
+            "lon": -76.41135
+          },
+          "state": "Pennsylvania",
+          "zip": "17042"
+        },
+        {
+          "city": "Lewisburg",
+          "country": "United States",
+          "facility": "Geisinger Medical Oncology-Lewisburg",
+          "geoPoint": {
+            "lat": 40.96453,
+            "lon": -76.88441
+          },
+          "state": "Pennsylvania",
+          "zip": "17837"
+        },
+        {
+          "city": "Monroeville",
+          "country": "United States",
+          "facility": "UPMC Cancer Center - Monroeville",
+          "geoPoint": {
+            "lat": 40.42118,
+            "lon": -79.7881
+          },
+          "state": "Pennsylvania",
+          "zip": "15146"
+        },
+        {
+          "city": "Philadelphia",
+          "country": "United States",
+          "facility": "Thomas Jefferson University Hospital",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          },
+          "state": "Pennsylvania",
+          "zip": "19107"
+        },
+        {
+          "city": "Philadelphia",
+          "country": "United States",
+          "facility": "Jefferson Torresdale Hospital",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          },
+          "state": "Pennsylvania",
+          "zip": "19114"
+        },
+        {
+          "city": "Pittsburgh",
+          "country": "United States",
+          "facility": "Allegheny General Hospital",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          },
+          "state": "Pennsylvania",
+          "zip": "15212"
+        },
+        {
+          "city": "Pittsburgh",
+          "country": "United States",
+          "facility": "UPMC-Magee Womens Hospital",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          },
+          "state": "Pennsylvania",
+          "zip": "15213"
+        },
+        {
+          "city": "Pittsburgh",
+          "country": "United States",
+          "facility": "UPMC-Presbyterian Hospital",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          },
+          "state": "Pennsylvania",
+          "zip": "15213"
+        },
+        {
+          "city": "Pittsburgh",
+          "country": "United States",
+          "facility": "UPMC-Saint Margaret",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          },
+          "state": "Pennsylvania",
+          "zip": "15215"
+        },
+        {
+          "city": "Pittsburgh",
+          "country": "United States",
+          "facility": "UPMC-Shadyside Hospital",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          },
+          "state": "Pennsylvania",
+          "zip": "15232"
+        },
+        {
+          "city": "Pittsburgh",
+          "country": "United States",
+          "facility": "UPMC-Passavant Hospital",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          },
+          "state": "Pennsylvania",
+          "zip": "15237"
+        },
+        {
+          "city": "Pittsburgh",
+          "country": "United States",
+          "facility": "UPMC-Saint Clair Hospital Cancer Center",
+          "geoPoint": {
+            "lat": 40.44062,
+            "lon": -79.99589
+          },
+          "state": "Pennsylvania",
+          "zip": "15243"
+        },
+        {
+          "city": "Quakertown",
+          "country": "United States",
+          "facility": "Saint Luke's Hospital - Upper Bucks Campus",
+          "geoPoint": {
+            "lat": 40.44177,
+            "lon": -75.34157
+          },
+          "state": "Pennsylvania",
+          "zip": "18951"
+        },
+        {
+          "city": "Quakertown",
+          "country": "United States",
+          "facility": "Saint Luke's Hospital-Quakertown Campus",
+          "geoPoint": {
+            "lat": 40.44177,
+            "lon": -75.34157
+          },
+          "state": "Pennsylvania",
+          "zip": "18951"
+        },
+        {
+          "city": "Stroudsburg",
+          "country": "United States",
+          "facility": "Saint Luke's Hospital - Monroe Campus",
+          "geoPoint": {
+            "lat": 40.98676,
+            "lon": -75.19462
+          },
+          "state": "Pennsylvania",
+          "zip": "18360"
+        },
+        {
+          "city": "Wilkes-Barre",
+          "country": "United States",
+          "facility": "Geisinger Wyoming Valley/Henry Cancer Center",
+          "geoPoint": {
+            "lat": 41.24591,
+            "lon": -75.88131
+          },
+          "state": "Pennsylvania",
+          "zip": "18711"
+        },
+        {
+          "city": "Williamsport",
+          "country": "United States",
+          "facility": "Divine Providence Hospital",
+          "geoPoint": {
+            "lat": 41.24119,
+            "lon": -77.00108
+          },
+          "state": "Pennsylvania",
+          "zip": "17754"
+        },
+        {
+          "city": "York",
+          "country": "United States",
+          "facility": "WellSpan Health-York Cancer Center",
+          "geoPoint": {
+            "lat": 39.9626,
+            "lon": -76.72774
+          },
+          "state": "Pennsylvania",
+          "zip": "17403"
+        },
+        {
+          "city": "York",
+          "country": "United States",
+          "facility": "WellSpan Health-York Hospital",
+          "geoPoint": {
+            "lat": 39.9626,
+            "lon": -76.72774
+          },
+          "state": "Pennsylvania",
+          "zip": "17403"
+        },
+        {
+          "city": "York",
+          "country": "United States",
+          "facility": "UPMC Memorial",
+          "geoPoint": {
+            "lat": 39.9626,
+            "lon": -76.72774
+          },
+          "state": "Pennsylvania",
+          "zip": "17408"
+        },
+        {
+          "city": "Florence",
+          "country": "United States",
+          "facility": "McLeod Regional Medical Center",
+          "geoPoint": {
+            "lat": 34.19543,
+            "lon": -79.76256
+          },
+          "state": "South Carolina",
+          "zip": "29506"
+        },
+        {
+          "city": "Gaffney",
+          "country": "United States",
+          "facility": "Gibbs Cancer Center-Gaffney",
+          "geoPoint": {
+            "lat": 35.07179,
+            "lon": -81.64982
+          },
+          "state": "South Carolina",
+          "zip": "29341"
+        },
+        {
+          "city": "Greenwood",
+          "country": "United States",
+          "facility": "Self Regional Healthcare",
+          "geoPoint": {
+            "lat": 34.1954,
+            "lon": -82.16179
+          },
+          "state": "South Carolina",
+          "zip": "29646"
+        },
+        {
+          "city": "Greer",
+          "country": "United States",
+          "facility": "Gibbs Cancer Center-Pelham",
+          "geoPoint": {
+            "lat": 34.93873,
+            "lon": -82.22706
+          },
+          "state": "South Carolina",
+          "zip": "29651"
+        },
+        {
+          "city": "Spartanburg",
+          "country": "United States",
+          "facility": "Spartanburg Medical Center",
+          "geoPoint": {
+            "lat": 34.94957,
+            "lon": -81.93205
+          },
+          "state": "South Carolina",
+          "zip": "29303"
+        },
+        {
+          "city": "Union",
+          "country": "United States",
+          "facility": "SMC Center for Hematology Oncology Union",
+          "geoPoint": {
+            "lat": 34.71541,
+            "lon": -81.62371
+          },
+          "state": "South Carolina",
+          "zip": "29379"
+        },
+        {
+          "city": "Sioux Falls",
+          "country": "United States",
+          "facility": "Sanford Cancer Center Oncology Clinic",
+          "geoPoint": {
+            "lat": 43.54369,
+            "lon": -96.72796
+          },
+          "state": "South Dakota",
+          "zip": "57104"
+        },
+        {
+          "city": "Sioux Falls",
+          "country": "United States",
+          "facility": "Avera Cancer Institute",
+          "geoPoint": {
+            "lat": 43.54369,
+            "lon": -96.72796
+          },
+          "state": "South Dakota",
+          "zip": "57105"
+        },
+        {
+          "city": "Sioux Falls",
+          "country": "United States",
+          "facility": "Sanford USD Medical Center - Sioux Falls",
+          "geoPoint": {
+            "lat": 43.54369,
+            "lon": -96.72796
+          },
+          "state": "South Dakota",
+          "zip": "57117-5134"
+        },
+        {
+          "city": "Conroe",
+          "country": "United States",
+          "facility": "MD Anderson in The Woodlands",
+          "geoPoint": {
+            "lat": 30.31188,
+            "lon": -95.45605
+          },
+          "state": "Texas",
+          "zip": "77384"
+        },
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "UT MD Anderson Cancer Center",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "zip": "77030"
+        },
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "MD Anderson West Houston",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "zip": "77079"
+        },
+        {
+          "city": "League City",
+          "country": "United States",
+          "facility": "UT MD Anderson - League City",
+          "geoPoint": {
+            "lat": 29.50745,
+            "lon": -95.09493
+          },
+          "state": "Texas",
+          "zip": "77573"
+        },
+        {
+          "city": "Sugar Land",
+          "country": "United States",
+          "facility": "MD Anderson in Sugar Land",
+          "geoPoint": {
+            "lat": 29.61968,
+            "lon": -95.63495
+          },
+          "state": "Texas",
+          "zip": "77478"
+        },
+        {
+          "city": "Richmond",
+          "country": "United States",
+          "facility": "VCU Massey Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 37.55376,
+            "lon": -77.46026
+          },
+          "state": "Virginia",
+          "zip": "23298"
+        },
+        {
+          "city": "Antigo",
+          "country": "United States",
+          "facility": "Langlade Hospital and Cancer Center",
+          "geoPoint": {
+            "lat": 45.14025,
+            "lon": -89.15234
+          },
+          "state": "Wisconsin",
+          "zip": "54409"
+        },
+        {
+          "city": "Appleton",
+          "country": "United States",
+          "facility": "ThedaCare Regional Cancer Center",
+          "geoPoint": {
+            "lat": 44.26193,
+            "lon": -88.41538
+          },
+          "state": "Wisconsin",
+          "zip": "54911"
+        },
+        {
+          "city": "La Crosse",
+          "country": "United States",
+          "facility": "Gundersen Lutheran Medical Center",
+          "geoPoint": {
+            "lat": 43.80136,
+            "lon": -91.23958
+          },
+          "state": "Wisconsin",
+          "zip": "54601"
+        },
+        {
+          "city": "Madison",
+          "country": "United States",
+          "facility": "University of Wisconsin Carbone Cancer Center - Eastpark Medical Center",
+          "geoPoint": {
+            "lat": 43.07305,
+            "lon": -89.40123
+          },
+          "state": "Wisconsin",
+          "zip": "53718"
+        },
+        {
+          "city": "Madison",
+          "country": "United States",
+          "facility": "University of Wisconsin Carbone Cancer Center - University Hospital",
+          "geoPoint": {
+            "lat": 43.07305,
+            "lon": -89.40123
+          },
+          "state": "Wisconsin",
+          "zip": "53792"
+        },
+        {
+          "city": "Menomonee Falls",
+          "country": "United States",
+          "facility": "Froedtert Menomonee Falls Hospital",
+          "geoPoint": {
+            "lat": 43.1789,
+            "lon": -88.11731
+          },
+          "state": "Wisconsin",
+          "zip": "53051"
+        },
+        {
+          "city": "Milwaukee",
+          "country": "United States",
+          "facility": "Medical College of Wisconsin",
+          "geoPoint": {
+            "lat": 43.0389,
+            "lon": -87.90647
+          },
+          "state": "Wisconsin",
+          "zip": "53226"
+        },
+        {
+          "city": "New Richmond",
+          "country": "United States",
+          "facility": "Cancer Center of Western Wisconsin",
+          "geoPoint": {
+            "lat": 45.12302,
+            "lon": -92.53659
+          },
+          "state": "Wisconsin",
+          "zip": "54017"
+        },
+        {
+          "city": "Oak Creek",
+          "country": "United States",
+          "facility": "Drexel Town Square Health Center",
+          "geoPoint": {
+            "lat": 42.88585,
+            "lon": -87.86314
+          },
+          "state": "Wisconsin",
+          "zip": "53154"
+        },
+        {
+          "city": "Rhinelander",
+          "country": "United States",
+          "facility": "Aspirus Cancer Care - James Beck Cancer Center",
+          "geoPoint": {
+            "lat": 45.63662,
+            "lon": -89.41208
+          },
+          "state": "Wisconsin",
+          "zip": "54501"
+        },
+        {
+          "city": "Stevens Point",
+          "country": "United States",
+          "facility": "Aspirus Cancer Care - Stevens Point",
+          "geoPoint": {
+            "lat": 44.52358,
+            "lon": -89.57456
+          },
+          "state": "Wisconsin",
+          "zip": "54481"
+        },
+        {
+          "city": "Wausau",
+          "country": "United States",
+          "facility": "Aspirus Regional Cancer Center",
+          "geoPoint": {
+            "lat": 44.95914,
+            "lon": -89.63012
+          },
+          "state": "Wisconsin",
+          "zip": "54401"
+        },
+        {
+          "city": "West Bend",
+          "country": "United States",
+          "facility": "Froedtert West Bend Hospital/Kraemer Cancer Center",
+          "geoPoint": {
+            "lat": 43.42528,
+            "lon": -88.18343
+          },
+          "state": "Wisconsin",
+          "zip": "53095"
+        },
+        {
+          "city": "Toronto",
+          "country": "Canada",
+          "facility": "University Health Network-Princess Margaret Hospital",
+          "geoPoint": {
+            "lat": 43.65333,
+            "lon": -79.38389
+          },
+          "state": "Ontario",
+          "zip": "M5G 2M9"
+        },
+        {
+          "city": "Québec",
+          "country": "Canada",
+          "facility": "CHU de Quebec-L'Hotel-Dieu de Quebec (HDQ)",
+          "geoPoint": {
+            "lat": 46.81228,
+            "lon": -71.21454
+          },
+          "state": "Quebec",
+          "zip": "G1R 2J6"
+        },
+        {
+          "city": "Regina",
+          "country": "Canada",
+          "facility": "Allan Blair Cancer Centre",
+          "geoPoint": {
+            "lat": 50.45008,
+            "lon": -104.6178
+          },
+          "state": "Saskatchewan",
+          "zip": "S4T 7T1"
+        },
+        {
+          "city": "Saskatoon",
+          "country": "Canada",
+          "facility": "Saskatoon Cancer Centre",
+          "geoPoint": {
+            "lat": 52.13238,
+            "lon": -106.66892
+          },
+          "state": "Saskatchewan",
+          "zip": "S7N 4H4"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase III trial compares the effect of stereotactic radiosurgery to standard of care memantine and whole brain radiation therapy that avoids the hippocampus (the memory zone of the brain) for the treatment of small cell lung cancer that has spread to the brain. Stereotactic radiosurgery is a specialized radiation therapy that delivers a single, high dose of radiation directly to the tumor and may cause less damage to normal tissue. Whole brain radiation therapy delivers a low dose of radiation to the entire brain including the normal brain tissue. Hippocampal avoidance during whole-brain radiation therapy (HA-WBRT) decreases the amount of radiation that is delivered to the hippocampus which is a brain structure that is important for memory. The drug, memantine, is also often given with whole brain radiotherapy because it may decrease the risk of side effects related to thinking and memory. Stereotactic radiosurgery may decrease side effects related to memory and thinking compared to standard of care HA-WBRT plus memantine.",
+      "detailedDescription": "PRIMARY OBJECTIVE:\n\nI. Determine whether stereotactic radiosurgery (SRS) relative to whole brain radiotherapy with hippocampal avoidance (HA-WBRT) plus memantine hydrochloride (memantine) for brain metastases from small cell lung cancer (SCLC) prevents cognitive function failure as measured by cognitive decline on a battery of tests: the Hopkins Verbal Learning Test - Revised (HVLT-R), Controlled Oral Word Association (COWA) test, and the Trail Making Test (TMT).\n\nSECONDARY OBJECTIVES:\n\nI. Determine whether SRS relative to HA-WBRT plus memantine for brain metastases from SCLC preserves cognitive function as separately measured by the HVLT-R, COWA, TMT Parts A and B, and Clinical Trial Battery Composite (CTB COMP).\n\nII. Assess perceived difficulties in cognitive abilities using Patient Reported Outcomes Measurement Information System (PROMIS) after SRS relative to HA-WBRT plus memantine for brain metastases from SCLC.\n\nIII. Assess symptom burden using the MD Anderson Symptom Inventory for brain tumor (MDASI-BT) after SRS relative to HA-WBRT plus memantine for brain metastases from SCLC.\n\nIV. Compare cumulative incidence of intracranial disease progression after SRS relative to HA-WBRT plus memantine for brain metastases from SCLC.\n\nV. Compare overall survival after SRS relative to HA-WBRT plus memantine for brain metastases from SCLC.\n\nVI. Compare cumulative incidence of neurologic death after SRS relative to HA-WBRT plus memantine for brain metastases from SCLC.\n\nVII. Compare the number of salvage procedures used to manage recurrent intracranial disease following SRS relative to HA-WBRT plus memantine for SCLC brain metastases.\n\nVIII. Compare adverse events between the treatment arms according to the National Cancer Institute (NCI) Common Terminology Criteria for Adverse Events (CTCAE) version (v)5.0 criteria.\n\nIX. Compare the risk of developing cerebral necrosis between SRS and HA-WBRT plus memantine in patients receiving concurrent immunotherapy.\n\nEXPLORATORY OBJECTIVES:\n\nI. Compare cumulative incidence of local brain recurrence, distant brain relapse, and leptomeningeal dissemination after SRS relative to HA-WBRT plus memantine for brain metastases from SCLC.\n\nII. Compare the cost of brain-related therapies and quality-adjusted life years in patients who receive SRS relative to HA-WBRT plus memantine for brain metastases from SCLC.\n\nIII. Evaluate the time delay to salvage WBRT or HA-WBRT in patients enrolled on the SRS arm.\n\nIV. Evaluate whether a time delay for chemotherapy has an effect on overall survival in patients receiving HA WBRT plus memantine relative to SRS for brain metastases from SCLC.\n\nV. Evaluate baseline magnetic resonance (MR) imaging biomarkers of white matter injury and hippocampal volumetry as potential predictors of cognitive decline and differential benefit from SRS relative to HA-WBRT plus memantine for brain metastases from SCLC.\n\nVI. Evaluate the correlation between neurocognitive functioning and patient-reported outcomes.\n\nVII. Collect serum, plasma and imaging studies for future translational research analyses.\n\nOUTLINE: Patients are randomized to 1 of 2 arms.\n\nARM I: Patients undergo SRS over 1 day (in some cases several days).\n\nARM II: Patients undergo HA-WBRT once daily (QD) for 2 weeks in the absence of disease progression or unacceptable toxicity. Patients also receive memantine orally (PO) QD or twice daily (BID) for up to 24 weeks in the absence of disease progression or unacceptable toxicity.\n\nPatients undergo blood sample collection and magnetic resonance imaging (MRI) throughout the study.\n\nAfter completion of study treatment, patients are followed up every 2-3 months for 1 year, and then every 6 months thereafter."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "SUPPORTIVE_CARE"
+      },
+      "enrollmentInfo": {
+        "count": 152,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Pathologically (histologically or cytologically) proven diagnosis of small cell lung cancer within 5 years of registration. If the original histologic proof of malignancy is greater than 5 years, then pathological (i.e., more recent) confirmation is required (e.g., from a systemic or brain metastasis);\n\n  * Patients with de novo or recurrent small cell lung cancer are permitted.\n* Brain metastases =\\< 4 cm in largest diameter and outside a 5-mm margin around either hippocampus must be visible on contrast-enhanced magnetic resonance imaging (MRI) performed =\\< 21 days prior to study entry.\n\n  * The total tumor volume must be 30 cm\\^3 or less. Lesion volume will be approximated by measuring the lesion's three perpendicular diameters on contrast enhanced, T1-weighted MRI and the product of those diameters will be divided by 2 to estimate the lesion volume (e.g. xyz/2). Alternatively, direct volumetric measurements via slice by slice contouring on a treatment planning software package can be used to calculate the total tumor volume.\n  * Brain metastases can be diagnosed synchronous to the initial diagnosis of small cell lung cancer or metachronous to the initial diagnosis and management of small cell lung cancer.\n  * Brain metastases must be diagnosed on MRI, which will include the following elements:\n\n    * REQUIRED MRI ELEMENTS\n\n      * Post gadolinium contrast-enhanced T1-weighted three-dimensional (3D) spoiled gradient (SPGR). Acceptable 3D SPGR sequences include magnetization prepared 3D gradient recalled echo (GRE) rapid gradient echo (MP-RAGE), turbo field echo (TFE) MRI, BRAVO (Brain Volume Imaging) or 3D Fast FE (field echo). The T1-weighted 3D scan should use the smallest possible axial slice thickness, not to exceed 1.5 mm.\n      * Pre-contrast T1 weighted imaging (3D imaging sequence strongly encouraged).\n      * A minimum of one axial T2 FLAIR (preferred) or T2 sequence is required. This can be acquired as a two dimensional (2D) or 3D image. If 2D, the images should be obtained in the axial plane.\n    * ADDITIONAL RECOMMENDATIONS\n\n      * Recommendation is that an axial T2 FLAIR (preferred) sequence be performed instead of a T2 sequence.\n      * Recommendation is that that pre-contrast 3D T1 be performed with the same parameters as the post-contrast 3D T1.\n      * Recommendation is that imaging be performed on a 3 Tesla (3T) MRI.\n      * Recommendation is that the study participants be scanned on the same MRI instrument at each time point.\n      * Recommendation is that if additional sequences are obtained, these should meet the criteria outlined in Kaufmann et al., 2020.\n      * If additional sequences are obtained, total imaging time should not exceed 60 minutes.\n      * If additional metastases not known at the time of registration/randomization or seen in the MRI used for eligibility are subsequently found on the radiation therapy (RT) planning MRI such that the total intacranial volume exceeds 30 cm\\^3, the patient is still considered eligible.\n* History/physical examination\n* Age \\>= 18\n* Karnofsky performance status of \\>= 70\n* Creatinine clearance \\>= 30 ml/min\n* Following the diagnosis of brain metastases, patients can initiate and treat with systemic (chemotherapy and/or immunotherapy) before enrollment only if their brain metastases are asymptomatic and not located in eloquent locations (e.g., brainstem, pre-/post-central gyrus, visual cortex). However, within 21 days prior to enrollment, brain MRI must be repeated to confirm eligibility.\n\n  * Patients with symptomatic brain metastases and/or brain metastases in eloquent locations (e.g., brainstem, pre-/post central gyrus, visual cortex) are eligible for enrollment on the trial; however, the specific treatment approach of starting with systemic therapy alone and delaying brain radiation is not recommended for these patients.\n* Concurrent immunotherapy with brain radiation (SRS or HA-WBRT) is permitted.\n* Negative urine or serum pregnancy test (in women of childbearing potential) within 14 days prior to registration. Women of childbearing potential and men who are sexually active must use contraception while on study.\n* Patients may have had prior intracranial surgical resection.\n* Because neurocognitive testing is the primary goal of this study, patients must be proficient in English or French Canadian.\n* The patient must provide study-specific informed consent prior to study entry.\n\n  * Patients with impaired decision-making capacity are not permitted on study.\n* ELIGIBILITY CRITERIA PRIOR TO STEP 2 REGISTRATION\n* The following baseline neurocognitive tests must be completed within 21 days prior to Step 2 registration: HVLT-R, TMT, and COWA. The neurocognitive test will be uploaded into RAVE for evaluation by Dr. Wefel. Once the upload is complete, within 3 business days a notification will be sent via email to the RA to proceed to Step 2.\n\n  * NOTE: Completed baseline neurocognitive tests can be uploaded at the time of Step 1 registration.\n* PRIOR TO STEP 2 REGISTRATION: The following baseline neurocognitive tests must be completed within 21 days prior to Step 2 registration: HVLT-R, TMT, and COWA. The neurocognitive tests will be uploaded into RAVE for evaluation by Dr. Wefel. Once the upload is complete, within 3 business days a notification will be sent via email to the RA to proceed to Step 2.\n\nNOTE: Completed baseline neurocognitive tests can be uploaded at the time of Step 1 registration.\n\nExclusion Criteria:\n\n* Planned infusion of cytotoxic chemotherapy on the same day as SRS or HA-WBRT treatment. Patients may have had prior chemotherapy. Concurrent immunotherapy is permitted.\n\n  * For patients receiving fractionated SRS on an every-other-day basis, planned infusion of cytotoxic chemotherapy is not permitted between SRS treatments.\n* Brainstem metastasis \\> 10 cm\\^3\n* Prior allergic reaction to memantine.\n* Patients with definitive leptomeningeal metastases.\n* Known history of demyelinating disease such as multiple sclerosis.\n* Contraindication to MR imaging such as implanted metal devices that are MRI-incompatible, allergy to MRI contrast that cannot be adequately addressed with pre-contrast medications, or foreign bodies that preclude MRI imaging. (Questions regarding MRI compatibility of implanted objects should be reviewed with the Radiology Department performing the MRI).\n* Current use of (other N-methyl-D-aspartate \\[NMDA\\] antagonists) amantadine, ketamine, or dextromethorphan.\n* Radiographic evidence of hydrocephalus or other architectural change of the ventricular system resulting in significant anatomic distortion of the hippocampus, including placement of external ventricular drain or ventriculoperitoneal shunt.\n\n  * Mild cases of hydrocephalus not resulting in significant anatomic distortion of the hippocampus are permitted.\n* Prior radiotherapy to the brain, including SRS, WBRT, or prophylactic cranial irradiation (PCI).",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Testing if High Dose Radiation Only to the Sites of Brain Cancer Compared to Whole Brain Radiation That Avoids the Hippocampus is Better at Preventing Loss of Memory and Thinking Ability",
+      "nctId": "NCT04804644",
+      "officialTitle": "Phase III Trial of Stereotactic Radiosurgery (SRS) Versus Hippocampal-Avoidant Whole Brain Radiotherapy (HA-WBRT) for Brain Metastases From Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "NRG-CC009"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "NRG Oncology"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "CTRP (Clinical Trial Reporting Program)",
+          "id": "NCI-2020-11651",
+          "type": "REGISTRY"
+        },
+        {
+          "domain": "NRG Oncology",
+          "id": "NRG-CC009",
+          "type": "OTHER"
+        },
+        {
+          "domain": "DCP",
+          "id": "NRG-CC009",
+          "type": "OTHER"
+        },
+        {
+          "domain": "CTEP",
+          "id": "NRG-CC009",
+          "type": "OTHER"
+        },
+        {
+          "id": "UG1CA189867",
+          "link": "https://reporter.nih.gov/quickSearch/UG1CA189867",
+          "type": "NIH"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "description": "NCI is committed to sharing data in accordance with NIH policy. For more details on how clinical trial data is shared, access the link to the NIH data sharing policy page.",
+      "ipdSharing": "YES",
+      "url": "https://grants.nih.gov/policy/sharing.htm"
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "measure": "Time to local brain recurrence (in brain lesions present at trial enrollment and treated with either stereotactic radiosurgery [SRS] or hippocampal-avoidant whole brain radiotherapy [HA-WBRT])",
+          "timeFrame": "Up to 10 years"
+        },
+        {
+          "measure": "Time to incidence of distant brain relapses",
+          "timeFrame": "Up to 10 years"
+        },
+        {
+          "measure": "Time to leptomeningeal dissemination",
+          "timeFrame": "Up to 10 years"
+        },
+        {
+          "measure": "White matter injury and hippocampal volume",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "Time delay to salvage WBRT or HA-WBRT in patients on the SRS arm",
+          "timeFrame": "Baseline to first salvage treatment, assessed up to 10 years"
+        },
+        {
+          "description": "Measured using the European Quality of Life Five Dimension Five Level Scale Questionnaire.",
+          "measure": "Cost and quality adjusted survival",
+          "timeFrame": "Up to 1 year"
+        },
+        {
+          "measure": "Correlation between neurocognitive function and patient-reported outcomes",
+          "timeFrame": "Up to 1 year"
+        },
+        {
+          "description": "Estimates of the primary outcome treatment effect and the corresponding 95% confidence intervals (CIs) by sex.",
+          "measure": "Estimates of treatment effect by sex",
+          "timeFrame": "Up to 10 years"
+        },
+        {
+          "description": "Estimates of the primary outcome treatment effect and the corresponding 95% CIs by race.",
+          "measure": "Estimates of treatment effect by race",
+          "timeFrame": "Up to 10 years"
+        },
+        {
+          "description": "Estimates of the primary outcome treatment effect and the corresponding 95% CIs by ethnicity.",
+          "measure": "Estimates of treatment effect by ethnicity",
+          "timeFrame": "Up to 10 years"
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "A failure is defined using the reliable change index (RCI) criteria, as measured by the Hopkins Verbal Learning Test - Revised (HVLT-R), Controlled Oral Word Association (COWA) test, and Trail Making Test (TMT) Parts A and B. The cumulative incidence approach will be used to estimate the percentage of failures while accounting for the competing risk of death.",
+          "measure": "Time to neurocognitive failure",
+          "timeFrame": "Up to 1 year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Neurocognitive function will be measured by the HVLT-R, COWA, and TMT. The HVLT-R has 3 parts that will be analyzed separately: Total Recall, Delayed Recall, and Delayed Recognition. The TMT also has 2 parts that will be analyzed separately: TMT Part A and TMT Part B. The COWA has a single outcome measure that will be analyzed. Standardized scores that adjust for age, education, and sex when necessary will be analyzed.",
+          "measure": "Preservation of neurocognitive function",
+          "timeFrame": "1 year"
+        },
+        {
+          "description": "Measured by Patient Reported Outcomes Measurement Information System (PROMIS). The total raw score for a PROMIS short form would be the sum of the values of the response to each question (therefore, for a short form which all questions are answered, the lowest possible score is 4 and the highest possible raw score is 20).",
+          "measure": "Perceived difficulties in cognition",
+          "timeFrame": "Up to 1 year"
+        },
+        {
+          "description": "Measured by MD Anderson Symptom Inventory for brain tumor (MDASI-BT). Four subscales (symptom severity, symptom interference, neurologic factor, and cognitive factor score) as well as certain individual items (fatigue, neurologic factor items, and cognitive factor items) of the MDASI-BT will be analyzed.",
+          "measure": "Symptom burden",
+          "timeFrame": "Up to 1 year"
+        },
+        {
+          "description": "Time to any intracranial progression will be measured from the date of randomization to the date of intracranial disease progression. Death without an event will be treated as a competing risk. Alive patients without an event will be censored at their last known follow-up time. The percentage of patients with a failure will be determined using cumulative incidence.",
+          "measure": "Time to intracranial disease progression",
+          "timeFrame": "From the date of randomization to the date of intracranial disease progression, assessed up to 10 years"
+        },
+        {
+          "description": "Overall survival will be measured from the date of randomization to the date of death, or, otherwise, the last follow-up date on which the patient was reported alive. The Kaplan-Meier method (Kaplan 1958) will be used to calculate the percentage of patients alive.",
+          "measure": "Overall survival",
+          "timeFrame": "From the date of randomization to the date of death, or otherwise, the last follow-up date on which the patient was reported alive, assessed up to 10 years"
+        },
+        {
+          "description": "Time to neurologic death will be measured from the date of randomization to the date of neurologic death. Death without an event will be treated as a competing risk. Alive patients without an event will be censored at their last known follow-up time. The percentage of patients with a failure will be determined using cumulative incidence.",
+          "measure": "Time to neurologic death",
+          "timeFrame": "From the date of randomization to the date of neurologic death, assessed up to 10 years"
+        },
+        {
+          "description": "Will be described by each arm.",
+          "measure": "Salvage procedures used to manage recurrent intracranial disease",
+          "timeFrame": "Up to 10 years"
+        },
+        {
+          "description": "Graded by Common Terminology Criteria for Adverse Events version 5.0. Counts and frequencies will be provided for the worst grade AE experienced by the patient by treatment arm.",
+          "measure": "Incidence of adverse events",
+          "timeFrame": "Up to 10 years"
+        },
+        {
+          "measure": "Development of cerebral necrosis",
+          "timeFrame": "Up to 10 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "NIH",
+          "name": "National Cancer Institute (NCI)"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "NRG Oncology"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2031-06-24",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-16",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2026-06-24",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2021-06-08",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-11",
+      "studyFirstPostDateStruct": {
+        "date": "2021-03-18",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-03-09",
+      "studyFirstSubmitQcDate": "2021-03-17"
+    }
+  }
+}

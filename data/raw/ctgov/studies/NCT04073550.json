@@ -1,0 +1,327 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000625192",
+          "term": "anlotinib"
+        },
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Anlotinib hydrochloride capsules given orally in fasting conditions , once daily in 21-day cycle (14 days on treatment from Day 1-14, 7 days off treatment from Day 15-21) and topotecan 1.5mg/m2 IV d1-5.",
+          "interventionNames": [
+            "Drug: Anlotinib",
+            "Drug: Topotecan"
+          ],
+          "label": "Experimental group",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Anlotinib hydrochloride placebo given orally in fasting conditions , once daily in 21-day cycle (14 days on treatment from Day 1-14, 7 days off treatment from Day 15-21) and topotecan 1.5mg/m2 IV d1-5.",
+          "interventionNames": [
+            "Drug: Placebos",
+            "Drug: Topotecan"
+          ],
+          "label": "Placebo group",
+          "type": "PLACEBO_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Experimental group"
+          ],
+          "description": "A multi-target receptor tyrosine kinase inhibitor.",
+          "name": "Anlotinib",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo group"
+          ],
+          "description": "Anlotinib blank analog capsule.",
+          "name": "Placebos",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Experimental group",
+            "Placebo group"
+          ],
+          "description": "A topoisomerase I inhibitor.",
+          "name": "Topotecan",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "Beijing Cancer Hospital",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "state": "Beijing Municipality",
+          "zip": "100083"
+        },
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "Cancer Hospital Chinese Academy of Medical Sciences",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "state": "Beijing Municipality",
+          "zip": "100083"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Anlotinib hydrochloride is a multi-targeted receptor tyrosine kinase inhibitor that targets angiogenesis-related kinases such as VEGFR1/2/3, FGFR1/2/3, and other tumor-associated kinases involved in cell proliferation such as PDGFRα/β, c-Kit, and Ret have significant inhibitory activities."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 184,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Small cell lung cancer patients.\n2. The clinical stage at baseline is extensive.\n3. A measurable lesion.\n4. Disease progression.\n5. ≥ 18 years old; Eastern Cooperative Oncology Group (ECOG) performance status of 0 to 1; Life expectancy ≥ 3 months.\n6. Adequate laboratory indicators.\n7. No pregnant or breastfeeding women, and a negative pregnancy test.\n8. Understood and signed an informed consent form.\n\nExclusion Criteria:\n\n1. Has used topotecan and anlotinib hydrochloride capsules.\n2. Has used other anti-angiogenic drugs and immunologically targeted drugs.\n3. Has other malignant tumors within 5 years.\n4. Symptomatic brain metastasis.\n5. Has a variety of factors affecting oral medications.\n6. Uncontrolled pleural effusion, pericardial effusion or ascites requiring repeated drainage.\n7. Spinal cord compression.\n8. Has received radiotherapy, chemotherapy, surgery less than 4 weeks before randomization.\n9. Adverse events caused by previous treatment did not recover to grade 1.\n10. Has received major surgical treatment within 4 weeks before randomization.\n11. Arteriovenous thrombosis occurred within 6 months.\n12. Has drug abuse history that unable to abstain from or mental disorders.\n13. Has severe or uncontrolled disease.\n14. Participated in other clinical trials within 4 weeks.\n15. Tumor invades the large blood vessels.\n16. Daily hemoptysis ≥2.5 mL within 1 month before the first dose.\n17. According to the investigators' judgement.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Study of Anlotinib Hydrochloride Capsule in Subjects With Small Cell Lung Cancer",
+      "nctId": "NCT04073550",
+      "officialTitle": "A Randomized, Double-Blind, Multicenter, Phase Ⅲ Study of Anlotinib Hydrochloride Capsule Combined With Topotecan Versus Placebo Combined With Topotecan in Subjects With Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "ALTN-12-III-01"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Chia Tai Tianqing Pharmaceutical Group Co., Ltd."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "PFS defined as the time from randomization until the first documented progressive disease (PD) or death from any cause; IRC defined as Independent Review Committee.",
+          "measure": "Progression Free Survival (PFS) evaluated by IRC",
+          "timeFrame": "up to 24 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "PFS defined as the time from randomization until the first documented progressive disease (PD) or death from any cause.",
+          "measure": "Progression Free Survival (PFS) evaluated by investigator",
+          "timeFrame": "up to 24 months"
+        },
+        {
+          "description": "OS defined as the time from randomization to death from any cause. Participants who do not die at the end of the extended follow-up period, or were lost to follow-up during the study, were censored at the last date they were known to be alive.",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "up to 24 months"
+        },
+        {
+          "description": "Percentage of Participants Achieving Complete Response (CR) and Partial Response (PR).",
+          "measure": "Overall Response Rate (ORR)",
+          "timeFrame": "up to 24 months"
+        },
+        {
+          "description": "Percentage of participants achieving complete response (CR) and partial response (PR) and stable disease (SD).",
+          "measure": "Disease Control Rate (DCR)",
+          "timeFrame": "up to 24 months"
+        },
+        {
+          "description": "The time when the patient first achieved complete or partial remission to disease progression.",
+          "measure": "Duration of Overall Response (DOR)",
+          "timeFrame": "up to 24 months"
+        },
+        {
+          "description": "The percentage of PFS at month 6.",
+          "measure": "PFS rate at month 6",
+          "timeFrame": "up to 6 months"
+        },
+        {
+          "description": "The percentage of OS at month 6.",
+          "measure": "OS rate at month 6",
+          "timeFrame": "up to 6 months"
+        },
+        {
+          "description": "The percentage of OS at month 12.",
+          "measure": "OS rate at month 12",
+          "timeFrame": "up to 12 months"
+        },
+        {
+          "description": "To evaluate the efficacy of of intracranial lesions.",
+          "measure": "The efficacy of intracranial lesions",
+          "timeFrame": "up to 24 months"
+        },
+        {
+          "description": "Safety data",
+          "measure": "Adverse Event (AE)",
+          "timeFrame": "up to 24 months"
+        },
+        {
+          "description": "Safety data",
+          "measure": "Serious Adverse Event (SAE)",
+          "timeFrame": "up to 24 months"
+        },
+        {
+          "description": "Safety data",
+          "measure": "Abnormal laboratory test index",
+          "timeFrame": "up to 24 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Chia Tai Tianqing Pharmaceutical Group Co., Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2022-07-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "NOT_YET_RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2019-08-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2019-08-27",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2021-07-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2019-10-31",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2019-08",
+      "studyFirstPostDateStruct": {
+        "date": "2019-08-29",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-08-27",
+      "studyFirstSubmitQcDate": "2019-08-27"
+    }
+  }
+}

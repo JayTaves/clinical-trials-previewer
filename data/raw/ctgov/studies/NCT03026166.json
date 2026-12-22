@@ -1,0 +1,732 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D061067",
+          "term": "Antibodies, Monoclonal, Humanized"
+        },
+        {
+          "id": "D000911",
+          "term": "Antibodies, Monoclonal"
+        },
+        {
+          "id": "D000906",
+          "term": "Antibodies"
+        },
+        {
+          "id": "D007136",
+          "term": "Immunoglobulins"
+        },
+        {
+          "id": "D007162",
+          "term": "Immunoproteins"
+        },
+        {
+          "id": "D001798",
+          "term": "Blood Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D012712",
+          "term": "Serum Globulins"
+        },
+        {
+          "id": "D005916",
+          "term": "Globulins"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000074324",
+          "term": "Ipilimumab"
+        },
+        {
+          "id": "D000077594",
+          "term": "Nivolumab"
+        },
+        {
+          "id": "C000620223",
+          "term": "rovalpituzumab tesirine"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants will receive 2 doses of 0.3 mg/kg rovalpituzumab tesirine by intravenous (IV) infusion 6 weeks apart (Day 1 of Cycles 1 and 3), and 2 doses of 360 mg nivolumab IV 3 weeks apart beginning on Cycle 2 (Day 1 of Cycles 2 and 3).\n\nParticipants will then receive maintenance therapy with 480 mg nivolumab IV once every 4 weeks from Cycle 4 until disease progression.",
+          "interventionNames": [
+            "Drug: Nivolumab",
+            "Drug: Rovalpituzumab tesirine"
+          ],
+          "label": "Rovalpituzumab Tesirine and Nivolumab",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants will receive 2 doses of 0.3 mg/kg rovalpituzumab tesirine IV 6 weeks apart (Day 1 of Cycles 1 and 3), nivolumab 1 mg/kg every 3 weeks for 4 cycles beginning on Cycle 2 (Day 1 of Cycles 2-5), and ipilimumab 1 mg/kg IV every 3 weeks for 4 cycles beginning on Cycle 2 (Day 1 of Cycles 2-5).\n\nAfter a 6-week washout, participants will then receive maintenance therapy with 480 mg nivolumab IV once every 4 weeks from Cycle 6 until disease progression.",
+          "interventionNames": [
+            "Drug: Ipilimumab",
+            "Drug: Nivolumab",
+            "Drug: Rovalpituzumab tesirine"
+          ],
+          "label": "Rovalpituzumab Tesirine and Nivolumab + Ipilimumab 1 mg/kg",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants will receive 2 doses of 0.3 mg/kg rovalpituzumab tesirine IV 6 weeks apart (Day 1 of Cycles 1 and 3), nivolumab 1 mg/kg every 3 weeks for 4 cycles beginning on Cycle 2 (Day 1 of Cycles 2-5), and ipilimumab 3 mg/kg IV every 3 weeks for 4 cycles beginning on Cycle 2 (Day 1 of Cycles 2-5).\n\nAfter an 8-week washout, participants will then receive maintenance therapy with 480 mg nivolumab IV once every 4 weeks from Cycle 6 until disease progression.",
+          "interventionNames": [
+            "Drug: Ipilimumab",
+            "Drug: Nivolumab",
+            "Drug: Rovalpituzumab tesirine"
+          ],
+          "label": "Rovalpituzumab Tesirine and Nivolumab + Ipilimumab 3 mg/kg",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Rovalpituzumab Tesirine and Nivolumab + Ipilimumab 1 mg/kg",
+            "Rovalpituzumab Tesirine and Nivolumab + Ipilimumab 3 mg/kg"
+          ],
+          "description": "Administered by intravenous infusion",
+          "name": "Ipilimumab",
+          "otherNames": [
+            "Yervoy®"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Rovalpituzumab Tesirine and Nivolumab",
+            "Rovalpituzumab Tesirine and Nivolumab + Ipilimumab 1 mg/kg",
+            "Rovalpituzumab Tesirine and Nivolumab + Ipilimumab 3 mg/kg"
+          ],
+          "description": "Administered by intravenous infusion",
+          "name": "Nivolumab",
+          "otherNames": [
+            "Opdivo®"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Rovalpituzumab Tesirine and Nivolumab",
+            "Rovalpituzumab Tesirine and Nivolumab + Ipilimumab 1 mg/kg",
+            "Rovalpituzumab Tesirine and Nivolumab + Ipilimumab 3 mg/kg"
+          ],
+          "description": "Administered by intravenous infusion",
+          "name": "Rovalpituzumab tesirine",
+          "otherNames": [
+            "SC16LD6.5"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Cancer",
+        "Extensive-Stage Small Cell Lung Cancer",
+        "Nivolumab",
+        "Ipilimumab",
+        "Rovalpituzumab tesirine"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "La Jolla",
+          "country": "United States",
+          "facility": "Ucsd /Id# 161030",
+          "geoPoint": {
+            "lat": 32.84727,
+            "lon": -117.2742
+          },
+          "state": "California",
+          "zip": "92093"
+        },
+        {
+          "city": "Orlando",
+          "country": "United States",
+          "facility": "Florida Hospital /ID# 161017",
+          "geoPoint": {
+            "lat": 28.53834,
+            "lon": -81.37924
+          },
+          "state": "Florida",
+          "zip": "32803"
+        },
+        {
+          "city": "Athens",
+          "country": "United States",
+          "facility": "University Cancer & Blood Cent /ID# 161028",
+          "geoPoint": {
+            "lat": 33.96095,
+            "lon": -83.37794
+          },
+          "state": "Georgia",
+          "zip": "30607"
+        },
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "University of Chicago /ID# 161006",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "zip": "60637-1443"
+        },
+        {
+          "city": "Fairway",
+          "country": "United States",
+          "facility": "The University of Kansas Clini /ID# 162915",
+          "geoPoint": {
+            "lat": 39.02223,
+            "lon": -94.6319
+          },
+          "state": "Kansas",
+          "zip": "66205"
+        },
+        {
+          "city": "St Louis",
+          "country": "United States",
+          "facility": "Washington University-School of Medicine /ID# 161011",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          },
+          "state": "Missouri",
+          "zip": "63110"
+        },
+        {
+          "city": "New Brunswick",
+          "country": "United States",
+          "facility": "Rutgers Cancer Institute of NJ /ID# 161032",
+          "geoPoint": {
+            "lat": 40.48622,
+            "lon": -74.45182
+          },
+          "state": "New Jersey",
+          "zip": "08903"
+        },
+        {
+          "city": "New York",
+          "country": "United States",
+          "facility": "Memorial Sloan Kettering Cancer Center /ID# 161010",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          },
+          "state": "New York",
+          "zip": "10065-6007"
+        },
+        {
+          "city": "Durham",
+          "country": "United States",
+          "facility": "Duke University Medical Center /ID# 161009",
+          "geoPoint": {
+            "lat": 35.99403,
+            "lon": -78.89862
+          },
+          "state": "North Carolina",
+          "zip": "27710-3000"
+        },
+        {
+          "city": "Portland",
+          "country": "United States",
+          "facility": "Oregon Health and Science University /ID# 161029",
+          "geoPoint": {
+            "lat": 45.52345,
+            "lon": -122.67621
+          },
+          "state": "Oregon",
+          "zip": "97239"
+        },
+        {
+          "city": "Charleston",
+          "country": "United States",
+          "facility": "Medical University of South Carolina /ID# 161007",
+          "geoPoint": {
+            "lat": 32.77632,
+            "lon": -79.93275
+          },
+          "state": "South Carolina",
+          "zip": "29425"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Tennessee Oncology, PLLC /ID# 161012",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37203"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Vanderbilt University Med Ctr /ID# 162916",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37232-6307"
+        },
+        {
+          "city": "Richmond",
+          "country": "United States",
+          "facility": "Virginia Cancer Institute /ID# 161025",
+          "geoPoint": {
+            "lat": 37.55376,
+            "lon": -77.46026
+          },
+          "state": "Virginia",
+          "zip": "23230"
+        },
+        {
+          "city": "Madison",
+          "country": "United States",
+          "facility": "University of Wisconsin Clinic /ID# 161013",
+          "geoPoint": {
+            "lat": 43.07305,
+            "lon": -89.40123
+          },
+          "state": "Wisconsin",
+          "zip": "53705"
+        },
+        {
+          "city": "Besançon",
+          "country": "France",
+          "facility": "CHU de Besancon - Jean Minjoz /ID# 165173",
+          "geoPoint": {
+            "lat": 47.24878,
+            "lon": 6.01815
+          },
+          "state": "Doubs",
+          "zip": "25000"
+        },
+        {
+          "city": "Lille",
+          "country": "France",
+          "facility": "Centre Oscar Lambret /ID# 165169",
+          "geoPoint": {
+            "lat": 50.63391,
+            "lon": 3.05512
+          },
+          "state": "Hauts-de-France",
+          "zip": "59020"
+        },
+        {
+          "city": "Villejuif",
+          "country": "France",
+          "facility": "Institut Gustave Roussy /ID# 165168",
+          "geoPoint": {
+            "lat": 48.7939,
+            "lon": 2.35992
+          },
+          "state": "Val-de-Marne",
+          "zip": "94800"
+        },
+        {
+          "city": "Avignon",
+          "country": "France",
+          "facility": "Institut Sainte Catherine /ID# 165172",
+          "geoPoint": {
+            "lat": 43.94834,
+            "lon": 4.80892
+          },
+          "zip": "84082"
+        },
+        {
+          "city": "Brest",
+          "country": "France",
+          "facility": "CHRU de Brest - Hospital Morva /ID# 165170",
+          "geoPoint": {
+            "lat": 48.39029,
+            "lon": -4.48628
+          },
+          "zip": "29609"
+        },
+        {
+          "city": "Marseille",
+          "country": "France",
+          "facility": "Hopital La Timone /ID# 165171",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          },
+          "zip": "13005"
+        },
+        {
+          "city": "Halle",
+          "country": "Germany",
+          "facility": "KH Martha-Maria Halle Dolau /ID# 165180",
+          "geoPoint": {
+            "lat": 51.48158,
+            "lon": 11.97947
+          },
+          "state": "Saxony-Anhalt",
+          "zip": "06120"
+        },
+        {
+          "city": "Gauting",
+          "country": "Germany",
+          "facility": "Asklepios Fachkliniken M. Gaut /ID# 165183",
+          "geoPoint": {
+            "lat": 48.06919,
+            "lon": 11.37703
+          },
+          "zip": "82131"
+        },
+        {
+          "city": "Großhansdorf",
+          "country": "Germany",
+          "facility": "Lungen Clinic Grosshansdorf /ID# 165182",
+          "geoPoint": {
+            "lat": 53.66528,
+            "lon": 10.28552
+          },
+          "zip": "22927"
+        },
+        {
+          "city": "Immenhausen",
+          "country": "Germany",
+          "facility": "Lungenfachklinik Immenhausen /ID# 165181",
+          "geoPoint": {
+            "lat": 51.42763,
+            "lon": 9.48017
+          },
+          "zip": "34376"
+        },
+        {
+          "city": "Rozzano",
+          "country": "Italy",
+          "facility": "Istituto Clinico Humanitas /ID# 165176",
+          "geoPoint": {
+            "lat": 45.38193,
+            "lon": 9.1559
+          },
+          "state": "Milano",
+          "zip": "20089"
+        },
+        {
+          "city": "Aviano",
+          "country": "Italy",
+          "facility": "Centro di Riferimento Oncologi /ID# 165174",
+          "geoPoint": {
+            "lat": 46.07056,
+            "lon": 12.59472
+          },
+          "zip": "33081"
+        },
+        {
+          "city": "Catania",
+          "country": "Italy",
+          "facility": "Azienda Ospedaliero Universitaria Policlinico Vittorio Emanuele /ID# 165178",
+          "geoPoint": {
+            "lat": 37.49223,
+            "lon": 15.07041
+          },
+          "zip": "95123"
+        },
+        {
+          "city": "Milan",
+          "country": "Italy",
+          "facility": "Istituto Europeo di Oncologia /ID# 165175",
+          "geoPoint": {
+            "lat": 45.46427,
+            "lon": 9.18951
+          },
+          "zip": "20141"
+        },
+        {
+          "city": "Modena",
+          "country": "Italy",
+          "facility": "AO Univ di Modena /ID# 165177",
+          "geoPoint": {
+            "lat": 44.64783,
+            "lon": 10.92539
+          },
+          "zip": "41100"
+        },
+        {
+          "city": "Pamplona",
+          "country": "Spain",
+          "facility": "Clinica Universitar de Navarra - Pamplona /ID# 165165",
+          "geoPoint": {
+            "lat": 42.81687,
+            "lon": -1.64323
+          },
+          "state": "Navarra, Comunidad",
+          "zip": "31008"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hosp Univ Quiron Dexues /ID# 165166",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "zip": "08028"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Genl Gregorio Maranon /ID# 165162",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28007"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario Fundacion Jimenez Diaz /ID# 165164",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28040"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario Madrid /ID# 165163",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28050"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to assess the safety and efficacy of rovalpituzumab tesirine administered in combination with nivolumab or nivolumab and ipilimumab in participants with extensive-stage small cell lung cancer (SCLC).",
+      "detailedDescription": "The study planned to enroll three cohorts with approximately 30 participants in each, including a dose-limiting toxicity (DLT) evaluation phase (the first 12 weeks of any treatment) and an expansion phase. Initially, up to 12 participants were to be enrolled into Cohort 1 in order to obtain 6 evaluable participants through the DLT evaluation period of 12 weeks. Safety data were reviewed by a Safety Monitoring Committee (SMC) for each cohort during the DLT evaluation phase before the next cohort opened. Once a new cohort was opened, the previously opened cohort was permitted to continue enrolling participants for the expansion phase for a total of 30 participants per cohort.\n\nOnly two of the planned three cohorts enrolled participants in the study based on the SMC recommendation after DLTs were identified in Cohort 2."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 42,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Participants with histologically or cytologically confirmed extensive-stage small cell lung cancer (SCLC) with progressive disease after at least one platinum-based chemotherapeutic regimen and with evaluable or measurable disease\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1\n* Adequate hematologic, hepatic, and renal function\n\nExclusion Criteria:\n\n* Has active, known, or suspected autoimmune disease\n* Had prior exposure to an immuno-oncology or pyrrolobenzodiazepine (PBD)-based drug",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study of Rovalpituzumab Tesirine Administered in Combination With Nivolumab and With or Without Ipilimumab for Adults With Extensive-Stage Small Cell Lung Cancer",
+      "nctId": "NCT03026166",
+      "officialTitle": "A Phase 1/2 Study on the Safety of Rovalpituzumab Tesirine Administered in Combination With Nivolumab or Nivolumab and Ipilimumab for Adults With Extensive-Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "M16-300"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "AbbVie"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2016-003686-26",
+          "type": "EUDRACT_NUMBER"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "accessCriteria": "Access to this clinical trial data can be requested by any qualified researchers who engage in rigorous, independent scientific research, and will be provided following review and approval of a research proposal and Statistical Analysis Plan (SAP) and execution of a Data Sharing Agreement (DSA). For more information on the process, or to submit a request, visit the following link.",
+      "description": "AbbVie is committed to responsible data sharing regarding the clinical trials we sponsor. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information (e.g., protocols and clinical study reports), as long as the trials are not part of an ongoing or planned regulatory submission. This includes requests for clinical trial data for unlicensed products and indications.",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP",
+        "CSR",
+        "ANALYTIC_CODE"
+      ],
+      "ipdSharing": "YES",
+      "timeFrame": "Data requests can be submitted at any time and the data will be accessible for 12 months, with possible extensions considered.",
+      "url": "https://www.abbvie.com/our-science/clinical-trials/clinical-trials-data-and-information-sharing/data-and-information-sharing-with-qualified-researchers.html"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Dose-limiting toxicities were defined as any of the following in the 12-week DLT-evaluation period, graded according to the National Cancer Institute's Common Terminology Criteria for Adverse Events (NCI CTCAE), version 4.03:\n\n* Grade 4 thrombocytopenia (or Grade 3 thrombocytopenia with bleeding) lasting more than 7 days and/or requiring platelet transfusion\n* Grade 4 neutropenia lasting more than 7 days, and/or requiring hematopoietic growth factor rescue, or any febrile neutropenia (Grade 3 or 4 neutropenia with concurrent fever ≥ 38.3°C)\n* Grade 4 anemia unrelated to underlying disease\n* Clinically significant Grade 3 or 4 non-hematologic laboratory abnormality that did not resolve to Grade 0/1 or baseline within 7 days\n* Grade 3 or 4 non-laboratory adverse event (AE), except fatigue, asthenia, nausea, or other manageable constitutional symptom",
+          "measure": "Number of Participants With Dose-limiting Toxicities (DLT)",
+          "timeFrame": "Up to 12 weeks"
+        },
+        {
+          "description": "The investigator rated the severity of each AE according to the NCI CTCAE Version 4.03 and according to the following:\n\nGrade 1: The AE is transient and easily tolerated by the subject (mild).\n\nGrade 2: The AE causes the subject discomfort and interrupts the subject's usual activities (moderate).\n\nGrade 3/4: The AE causes considerable interference with the subject's usual activities and may be incapacitating or life-threatening (severe).\n\nGrade 5: The AE resulted in death of the subject (severe).\n\nThe maximum severity AE for each participant is reported.\n\nA serious adverse event was defined as an AE meeting any of the following:\n\n* Death\n* Life-threatening\n* Resulted in hospitalization or prolongation of hospitalization\n* Resulted in congenital abnormality\n* Resulted in persistent or significant disability or incapacity\n* Was an important medical event requiring medical intervention to prevent a serious outcome.\n\nRelationship to study drug was assessed by the Investigator.",
+          "measure": "Number of Participants With Adverse Events (AEs)",
+          "timeFrame": "From the first dose of study drug until 100 days after the last dose of study drug; median duration of treatment was 65 days and 53 days in each cohort respectively."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Treatment response was assessed by radiographic tumor evaluations conducted by a central radiology review.\n\nObjective response rate (ORR) is defined as the percentage of participants whose best overall response is either a confirmed complete response (CR) or partial response (PR) according to Response Evaluation Criteria for Solid Tumors (RECIST) v1.1.\n\nComplete response (CR): Disappearance of all target lesions. Any pathological lymph nodes must have reduction in short axis to \\< 10 mm.\n\nPartial response (PR): A ≥ 30% decrease in the sum of diameters of target lesions, taking as reference the baseline sum diameters.\n\nCR or PR must have been confirmed at least 4 weeks (28 days) from the initial determination per RECIST v 1.1.",
+          "measure": "Objective Response Rate (ORR)",
+          "timeFrame": "Cohort 1: at Week 6, Week 13, and every 8 weeks thereafter; Cohort 2: at Week 6, Week 12, Week 18, and every 8 weeks thereafter, to the end of follow-up; median duration on follow-up was 31.7 and 48.0 weeks in each cohort respectively."
+        },
+        {
+          "description": "Duration of overall response is defined as the time from the date of first documented CR or PR, assessed by central radiology review and based on RECIST v. 1.1, to the documented date of progressive disease (PD) or death, whichever occurred first. Participants who neither progressed nor died were censored at the last evaluable disease assessment. Duration of response was evaluated using Kaplan-Meier methodology.\n\nProgressive disease was defined as at least a 20% increase in the sum of diameters of target lesions, taking as reference the smallest sum on study, with an absolute increase of at least 0.5 cm, or the unequivocal progression of non-target lesions, or the appearance of one or more new lesions.",
+          "measure": "Duration of Response (DOR)",
+          "timeFrame": "Cohort 1: at Week 6, Week 13, and every 8 weeks thereafter; Cohort 2: at Week 6, Week 12, Week 18 and every 8 weeks thereafter, to the end of follow-up; median duration on follow-up was 31.7 and 48.0 weeks in each cohort respectively."
+        },
+        {
+          "description": "Progression-free survival is defined as the time from the first dose date to the documented date of PD or death, whichever occurred first, based on central radiology review according to RECIST v 1.1. Progression-free survival was evaluated using Kaplan-Meier methodology. Participants who neither progressed nor died were censored at the last evaluable disease assessment.\n\nProgressive disease was defined as at least a 20% increase in the sum of diameters of target lesions, taking as reference the smallest sum on study, with an absolute increase of at least 0.5 cm, or the unequivocal progression of non-target lesions, or the appearance of one or more new lesions.",
+          "measure": "Progression-free Survival (PFS)",
+          "timeFrame": "From first dose of study drug to the end of follow-up; median duration on follow-up was 31.7 and 48.0 weeks in each cohort respectively."
+        },
+        {
+          "description": "Overall survival is defined as the time from the first dose date to death for any reason. Participants who were still alive were censored at the last known alive date. Overall survival was evaluated using Kaplan-Meier methodology.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "From first dose of study drug to the end of follow-up; median duration on follow-up was 31.7 and 48.0 weeks in each cohort respectively."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "isUsExport": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Bristol-Myers Squibb"
+        }
+      ],
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "AbbVie"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2019-07-03",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2020-07-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-07-01",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2019-07-03",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2020-07-01",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2020-06-12",
+      "resultsFirstSubmitQcDate": "2020-06-12",
+      "startDateStruct": {
+        "date": "2017-03-30",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2020-07",
+      "studyFirstPostDateStruct": {
+        "date": "2017-01-20",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2017-01-18",
+      "studyFirstSubmitQcDate": "2017-01-18",
+      "whyStopped": "Enrollment was stopped after the dose-limiting toxicity (DLT) evaluation phase of Cohort 2."
+    }
+  }
+}

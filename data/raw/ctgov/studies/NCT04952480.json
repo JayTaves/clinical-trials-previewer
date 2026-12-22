@@ -1,0 +1,249 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D004358",
+          "term": "Drug Therapy"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Concurrent with standard of care platinum doublet based chemotherapy (cisplatin + etoposide), radiation treatment plan will be delivered in three sequential phases with two scheduled replans during the treatment along with scaled dose limits for organs-at-risk: Phase 1 dose prescription = 14 Gy in 7 fractions; Phase 2 dose prescription = 10 Gy in 5 fractions starting the day after the final (7th) fraction is delivered; Phase 3 dose prescription = either a) 70 Gy in 35 fractions, or if this cannot be safely reached without exceeding the dose limit of an organ-at-risk, b) the maximum safe prescribe-able dose tolerance specified in the protocol. Either 3D conformal radiotherapy or IMRT planning and delivery techniques will be employed, including contouring relevant thoracic organs-at-risk. All CT simulation scans will be without contrast.",
+          "interventionNames": [
+            "Radiation: Dose-escalated adaptive radiotherapy",
+            "Drug: Chemotherapy"
+          ],
+          "label": "Dose-escalated adaptive chemoradiotherapy",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Dose-escalated adaptive chemoradiotherapy"
+          ],
+          "description": "Adaptive planning of Radiation Therapy with two re-plans of the treatment field through course of therapy with the shrinking treatment fields according to tumor response to escalate dose, as allowed by dose to organs-at-risk.",
+          "name": "Dose-escalated adaptive radiotherapy",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "Dose-escalated adaptive chemoradiotherapy"
+          ],
+          "description": "Concurrent standard of care platinum doublet based therapy",
+          "name": "Chemotherapy",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Small cell lung cancer",
+        "(Dose-escalated) Adaptive radiotherapy"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Edmonton",
+          "country": "Canada",
+          "facility": "Cross Cancer Institute",
+          "geoPoint": {
+            "lat": 53.55014,
+            "lon": -113.46871
+          },
+          "state": "Alberta",
+          "status": "RECRUITING",
+          "zip": "T6G 1Z2"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to find out what effects of using adaptive radiotherapy to deliver chest radiation has on the ability to control lung cancer and side effects.",
+      "detailedDescription": "This will be an open-label, single-arm, phase II study comparing dose escalated adaptive thoracic radiotherapy to historical control of standard of care single planned radiotherapy field for entire treatment course in patients with newly diagnosed limited stage small cell lung cancer eligible for concurrent chemoradiation with platinum doublet based chemotherapy, or extensive stage small cell lung cancer patients with radiation-targetable intra-thoracic disease and none or limited extra-thoracic disease that are eligible for up-front platinum doublet chemotherapy and are fit to receive concurrent radiotherapy.\n\nThe adaptive dose-escalated radiotherapy treatment plan will be delivered in three sequential phases with two scheduled replans during the treatment along with scaled dose limits for organs-at-risk. Up to 70 Gy in 35 fractions can be delivered to the disease without overdosing organs-at-risk, and treatment will last 5 - 7 weeks. Scheduled CT simulations for the replans will be at fraction 5 and fraction 10 to account for the expected rapidly shrinking tumour volumes. Participants will be followed for 24 months to investigate local failure rate, medium progression-free survival, overall survival, acute radiation toxicity, and late radiation toxicity. Follow-up after the study will be as per standard-of-care for secondary endpoints."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 31,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Minimum 18 years of age\n* Biopsy proven, newly diagnosed, untreated SCLC\n* Completed standard of care staging investigations including: CT chest/abdomen/pelvis, bone scan and/or or PET-CT scan, CT head or MRI brain, or chest X-ray\n* Eligible for platinum doublet chemotherapy\n* Eligible for thoracic radiotherapy, which can also include ipsilateral supraclavicular lymph node disease\n* Capable of providing written, informed consent prior to participation in the study. Patient's legally authorized representative (LAR) may sign on behalf of the patient.\n* Able and willing to comply with protocol rules and follow-up regimen\n* Performance status of ECOG 0-2\n* Pulmonary function tests showing FEV-1 \\>1.0L and DLCO \\> 50% predicted\n* Radiation-targetable intrathoracic disease\n\nExclusion Criteria:\n\n* No intrathoracic disease seen to target with radiation\n* Thoracic disease is contiguous to extra-thoracic sites, beyond ipsilateral supraclavicular lymph nodes\n* Mixed histology disease\n* Active serious infection requiring therapy\n* Brain metastasis that has not been symptomatically stable on dexamethasone\n* 4 or more sites of extrathoracic disease, even if 2 or more of these are present in the same organ system\n* Previous CNS or thoracic radiotherapy\n* Previous chemotherapy\n* Ineligibility for platinum doublet chemotherapy\n* Life expectancy of less than 3 months\n* Prior thoracic surgery\n* History of another primary malignancy other than cutaneous basal cell carcinoma unless disease-free for at least 5 years\n* Pregnant or breast-feeding\n* In LS-SCLC, patients that are not eligible for concurrent chemoradiotherapy\n* In ES-SCLC, patients that are not eligible for concurrent chemoradiotherapy under the experimental arm\n* CT contrast allergy or kidney disease with irreversibly low creatinine clearance inadequate for IV contrast administration (for the purposes of high quality contrast enhanced CT chest and abdomen for follow-up imaging)\n* Lack of intrathoracic disease or intrathoracic disease spread not feasible to treat with adaptive radiotherapy\n* Participant in development and conduct of the research study",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "DARTS",
+      "briefTitle": "Dose-escalated Adaptive Radiotherapy of Thoracic Disease for Small Cell Lung Cancer",
+      "nctId": "NCT04952480",
+      "officialTitle": "Dose-escalated Adaptive Radiotherapy of Thoracic Disease for Small Cell Lung Cancer (DARTS): A Prospective Phase II Trial Evaluating Local Control of Adaptive Dose-escalated Radiotherapy",
+      "orgStudyIdInfo": {
+        "id": "IIT-0015"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "AHS Cancer Control Alberta"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "The time from diagnostic biopsy to documented progression of intrathoracic disease as assessed by CT or X-ray imaging.",
+          "measure": "Local failure rate",
+          "timeFrame": "The local failure rate will be assessed at the time point of 24 months."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Time from diagnostic biopsy to first documented clinical or radiographic evidence of local progression or new metastatic disease.",
+          "measure": "Progression-free survival",
+          "timeFrame": "Median time to PFS in study population. Expected to be within 24 months."
+        },
+        {
+          "description": "Time from diagnostic biopsy to death of the patient.",
+          "measure": "Overall survival",
+          "timeFrame": "Median time to OS in study population. Expected to be within 24 months."
+        },
+        {
+          "description": "Toxicity during and in the 3 months after radiotherapy as defined by CTCAE v.5 for esophagus, skin, lung, heart, and subcutaneous tissue.",
+          "measure": "Acute radiation toxicity",
+          "timeFrame": "Expected to be within 3 months."
+        },
+        {
+          "description": "Toxicity seen 3 months after radiotherapy as defined by CTCAE v.5 for esophagus, skin, lung, heart, and subcutaneous tissue.",
+          "measure": "Late radiation toxicity",
+          "timeFrame": "Late toxicity will be assessed up to 24 months post-treatment."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "AHS Cancer Control Alberta"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2028-03",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-03",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-30",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2028-03",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2022-06-13",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-10",
+      "studyFirstPostDateStruct": {
+        "date": "2021-07-07",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-06-28",
+      "studyFirstSubmitQcDate": "2021-06-28"
+    }
+  }
+}

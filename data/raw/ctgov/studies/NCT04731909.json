@@ -1,0 +1,321 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000656314",
+          "term": "toripalimab"
+        },
+        {
+          "id": "C000625192",
+          "term": "anlotinib"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Toripalimab 240mg,d1,q3w+Anlotinib 12mg/d,d1-14,q3w+Etoposide 100mg/m2,d1-3,q3w+Cisplatin 75mg/m2 or Carboplatin AUC=5, d1, q3w,4-6 cycles in total. After the end of the first-line treatment, patients with CR, PR, and SD can continue to maintenance treatment with Toripalimab 240mg,d1,q3w+Anlotinib 12mg/d, was taken orally for 2 weeks and stopped for 1 week until the disease progressed.",
+          "interventionNames": [
+            "Drug: Toripalimab",
+            "Drug: Anlotinib",
+            "Drug: Cisplatin",
+            "Drug: Carboplatin"
+          ],
+          "label": "Toripalimab Combined With Anlotinib, Etoposide and Platinum",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Toripalimab Combined With Anlotinib, Etoposide and Platinum"
+          ],
+          "description": "Toripalimab 240mg,ivgtt,d1,q3w.",
+          "name": "Toripalimab",
+          "otherNames": [
+            "Toripalimab Injection",
+            "Teruipuli dankang Zhusheye",
+            "TuoYI",
+            "JS001"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Toripalimab Combined With Anlotinib, Etoposide and Platinum"
+          ],
+          "description": "Anlotinib 12 mg/d,d1-14,q3w,4-6 cycles in total. In maintenance treatment period, Anlotinib 12 mg/d,d1,Oral for 2 weeks and stop for 1 week.",
+          "name": "Anlotinib",
+          "otherNames": [
+            "Anlotinib Hydrochloride Capsules",
+            "FuKeWei"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Toripalimab Combined With Anlotinib, Etoposide and Platinum"
+          ],
+          "description": "75mg/m2,d1,q3w,4-6 cycles in total.",
+          "name": "Cisplatin",
+          "otherNames": [
+            "Cisplatin injection"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Toripalimab Combined With Anlotinib, Etoposide and Platinum"
+          ],
+          "description": "AUC=5,d1,q3w,4-6 cycles in total.",
+          "name": "Carboplatin",
+          "otherNames": [
+            "Carboplatin injection"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "SCLC, Extensive Stage",
+        "Lung Cancer",
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Anti-PD-1",
+        "Anti-angiogenesis",
+        "chemotherapy"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Chongqing",
+          "country": "China",
+          "facility": "Daping Hospital, Third Military Medical University",
+          "geoPoint": {
+            "lat": 29.56026,
+            "lon": 106.55771
+          },
+          "state": "Chongqing Municipality",
+          "status": "RECRUITING",
+          "zip": "400042"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "To evaluates the effectiveness and safety of Toripalimab combined with Anlotinib and chemotherapy for the first-line treatment of ES-SCLC, and maintenance therapy are Toripalimab combined with Anlotinib."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 80,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Patients must have the ability to understand and voluntarily sign informed consent;\n2. Age: 18-75 years old;\n3. Expected survival period ≥ 3 months;\n4. Small cell lung cancer confirmed by histology or cytology, extensive stage disease (American Joint Committee on Cancer (7th edition) stage IV SCLC \\[any T stage, any N stage and Mla/b\\]), or T3-4 adult patients(≥18 years old) who cannot be included in a tolerable radiotherapy plan due to a wide range of multiple lung nodules or the tumor/nodule size is too large;\n5. According to the RECIST 1.1 standard, the patient has at least one target lesion with a measurable diameter(The long diameter of CT scan of tumor lesions is ≥10 mm, the short diameter of CT scan of lymph node lesions is ≥15 mm, and the scan thickness is not more than 5 mm);\n6. ECOG PS: 0-2;\n7. Patients with brain metastases must be asymptomatic or stable on treatment with steroids and anticonvulsants within 1 month before study treatment;\n8. The patient must be considered suitable for platinum-based chemotherapy as the first-line treatment for SCLC, Chemotherapy must include either cisplatin or carboplatin, combined with etoposide;\n9. Laboratory test indicators must meet the following requirements: Hematology: white blood cells ≥4.0×10\\^9/L, neutrophils ≥2.0×10\\^9/L, platelet count ≥100×10\\^9/L, hemoglobin ≥90g/L. Liver function: serum bilirubin is lower than 1.5 times the maximum normal value; for patients without liver metastasis: ALT and AST are lower than 2.5 times the maximum normal value; for patients with liver metastasis: ALT and AST are lower than 5 times the maximum normal value ; Measured or calculated creatinine clearance: According to the Cockcroft-Gault formula (using actual body weight), patients receiving cisplatin treatment\\>60mL/min, and patients receiving carboplatin treatment\\>45mL/min;\n10. Good compliance and follow-up;\n11. The urine or serum pregnancy test results of premenopausal women were negative.\n\nExclusion Criteria:\n\n1. Participated in another clinical study within the last 4 weeks and received etoposide + platinum (cisplatin or carboplatin) administration;\n2. There is a medical contraindication to etoposide-platinum (carboplatin or cisplatin)-based chemotherapy;\n3. Patients who have previously received vascular endostatin (such as bevacizumab, Regorafenib, etc.) ;\n4. Allow radiation therapy outside the chest (ie, bone metastases) for the purpose of palliative care;\n5. Etoposide + platinum (cisplatin or carboplatin) received major surgery within 28 days before the first dose (defined by the investigator). Note: For the purpose of palliative care, local surgery on isolated lesions is acceptable;\n6. Patients with symptomatic brain metastases;\n7. People with hypertension who cannot be well controlled by a single antihypertensive drug (systolic blood pressure\\>140 mmHg, diastolic blood pressure\\>90 mmHg);\n8. Urine routine test showed urine protein ≥++ and confirmed 24-hour urine protein quantification\\>1.0g;\n9. Cardiovascular disease history: congestive heart failure\\> New York Heart Association (NYHA) standard II, patients with active coronary artery disease (those with myocardial infarction 6 months before enrollment can be enrolled), arrhythmia requiring treatment (Allows to take beta blockers or digoxin);\n10. Active severe clinical infections (\\>NCI-CTCAE 3.0 version 2 infection criteria), including tuberculosis (clinical evaluation, including clinical history, physical examination, imaging findings and TB examination in line with local clinical practice), hepatitis B (known HBV Surface antigen \\[HbsAg\\] positive), hepatitis C or human immunodeficiency virus (HIV 1/2 antibody positive). Patients who have previously had HBV infection or have been cured (defined as the presence of hepatitis B core IgG antibodies and the absence of HBsAg) are eligible. Hepatitis C virus (HCV) antibody-positive patients are only eligible if the HCV RNA polymerase chain reaction is negative;\n11. History of allogeneic organ transplantation;\n12. Patients with bleeding tendency or coagulation disorders, (14 days before randomization must meet: INR is within the normal range without the use of anticoagulants);\n13. In the past 2 years, there are active autoimmune diseases that require systemic treatment (such as corticosteroids or immunosuppressive drugs), and related alternative treatments (such as thyroxine, insulin, or physiological corticosteroid replacement for renal or pituitary insufficiency) are allowed treatment);\n14. Those who have received live vaccination within 4 weeks before the start of treatment;\n15. Patients requiring renal dialysis;\n16. Those who had suffered from tumors other than small cell lung cancer within 5 years before being enrolled in this study. Except: cervical carcinoma in situ, cured basal cell carcinoma, cured bladder epithelial tumor;\n17. Arteriovenous thrombosis events occurred within one year before screening, such as cerebrovascular accidents (including temporary ischemic attacks), deep vein thrombosis and pulmonary embolism, etc.;\n18. Pulmonary hemorrhage ≥ CTCAE grade 2 occurred within 4 weeks before the first use of the study drug;\n19. Bleeding from other parts of CTCAE Grade 3 or higher within 4 weeks before the first use of the study drug, including the following conditions: local active ulcer lesions and fecal occult blood (+ +); patients with a history of melena and hematemesis within 2 months; researcher People who think that massive gastrointestinal bleeding may occur;\n20. Severe unhealed wounds, ulcers or fractures;\n21. Uncorrected dehydration;\n22. Patients who are pregnant or breastfeeding;\n23. Drug abuse and medical, psychological or social conditions may interfere with patient participation in research or have an impact on the evaluation of research results;\n24. Known or suspected allergy to the test drug or any drug related to the test given;\n25. Any unstable conditions may endanger the safety of patients and affect their compliance with research;\n26. Patients with poor compliance;\n27. Researchers think it is inappropriate to participate in this trial.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Toripalimab Combined With Anlotinib, Etoposide and Platinum in the Treatment of Extensive-stage Small Cell Lung Cancer",
+      "nctId": "NCT04731909",
+      "officialTitle": "Clinical Study of Toripalimab Combined With Anlotinib, Etoposide and Platinum in the Treatment of Extensive-stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "ALT-SCLC-02"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Third Military Medical University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "description": "Any untoward medical occurrence that may present during treatment with a pharmaceutical product but which does not necessarily have a causal relationship with this treatment",
+          "measure": "Adverse Event (AE)",
+          "timeFrame": "up to 2 years"
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "Defined as the time interval from randomization to death. If the patient continues to survive or his life or death is unknown, the date of death will be reviewed using the latest point in time when the patient is still alive.",
+          "measure": "Overall Survival(OS)",
+          "timeFrame": "up to 2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "It is defined as the number of cases achieving CR, or PR, as a percentage of patients with evaluable efficacy. Disease remission and progress will be evaluated based on RECIST standards.",
+          "measure": "Objective response rate(ORR)",
+          "timeFrame": "up to 2 years"
+        },
+        {
+          "description": "The percentage of cases that achieved remission (PR+CR) and stable disease (SD) after treatment accounted for the number of evaluable cases. In short, DCR=CR+PR+SD. And the RECIST standard is to maintain at least 4 weeks.",
+          "measure": "Disease control rate(DCR)",
+          "timeFrame": "up to 2 years"
+        },
+        {
+          "description": "It is defined as the time interval from randomization of patients to disease progression or death, whichever comes first. There was no progress or the time of disease progression was not recorded when the trial was withdrawn, and the date of the last examination was used as the end date.",
+          "measure": "Progress Free Survival(PFS)",
+          "timeFrame": "up to 2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Third Military Medical University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Third Military Medical University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2023-06-30",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-02-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-02-08",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2022-06-01",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2018-10-01",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2021-02",
+      "studyFirstPostDateStruct": {
+        "date": "2021-02-01",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-01-27",
+      "studyFirstSubmitQcDate": "2021-01-27"
+    }
+  }
+}

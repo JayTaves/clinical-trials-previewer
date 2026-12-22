@@ -1,0 +1,280 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D012008",
+          "term": "Recurrence"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000077146",
+          "term": "Irinotecan"
+        },
+        {
+          "id": "C066228",
+          "term": "lobaplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Chemotherapy:irinotecan plus lobaplatin",
+          "interventionNames": [
+            "Drug: irinotecan plus lobaplatin"
+          ],
+          "label": "Arm A",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Chemotherapy:irinotecan",
+          "interventionNames": [
+            "Drug: irinotecan"
+          ],
+          "label": "Arm B",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm A"
+          ],
+          "description": "irinotecan plus lobaplatin chemotherapy",
+          "name": "irinotecan plus lobaplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm B"
+          ],
+          "description": "irinotecan chemotherapy alone",
+          "name": "irinotecan",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer"
+      ],
+      "keywords": [
+        "relapsed"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Guiyang",
+          "country": "China",
+          "facility": "The affiliated hospital of Guizhou medical university",
+          "geoPoint": {
+            "lat": 26.58333,
+            "lon": 106.71667
+          },
+          "state": "Guizhou",
+          "status": "RECRUITING",
+          "zip": "550004"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This randomized phase II study compare survival outcomes and toxicity of two chemotherapy regimens (irinotecan plus lobaplatin or irinotecan) for the second-line treatment of recurrent small-cell lung cancer.",
+      "detailedDescription": "The most widely applied first-line treatment mode for small-cell lung cancer (SCLC) patients was chemotherapy as initial treatment. Etoposide with cisplatin or carboplatin were considered the standard first-line regimen in SCLC. As for second-line chemotherapy, single regimen irinotecan or a combined regimen containing irinotecan were one of preferred regiems. While there still is no consensus on second-line therapy. Clinical studies have demonstrated that the combination of irinotecan and carboplatin or cisplatin did not improve outcome in recurrent SCLC patients compared with irinotecan alone. One of the main reasons is that carboplatin or cisplatin has been used in the first-line treatment, and SCLC showed cross-resistance to carboplatin and cisplatin.\n\nLobaplatin is a platinum complex with DNA alkylating activity that was developed by ASTA Medica (Degussa) for the treatment of cancer. Lobaplatin as the third-generation platinum antineoplastic agent, showed promising antineoplastic effects in variety of preclinical test tumor models, which overcomes some forms of cisplatin or carboplatin resistance in preclinical tumour models. Retrospective studies also have demonstrated the efficacy of Lobaplatin in patients with relapsed SCLC. Thus, we perform this randomized study to compare the efficacy and safety of irinotecan plus lobaplatin versus irinotecan in patients recurrent SCLC."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 72,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Relapsed SCLC\n* Etoposide with cisplatin or carboplatin was first-line chemotherapy in SCLC\n* At least 30 days after the completion of first-line chemotherapy\n* Either sex, age between 18 to 70 years\n* Expected life time ≥ 3 months\n* Performance status ECOG grade 0-1. Patients with PS 2 whose general condition is explained by obstructive/bulky disease likely to improve after the first cycle of chemotherapy can be included at the discretion of the local investigator. Patients with PS 2 as a result of comorbid conditions will be excluded.\n* Adequate bone marrow and organ function as defined below:\n\nNeutrophils ≥ 1.5 × 109/L, platelets 80 × 109/L, hemoglobin ≥80 g/L; AST and ALT ≤2× the upper limit of the institutional normal range, total bilirubin ≤1.25× the upper limit of the institutional normal range; Creatinineconcentration ≤120 μmol/L\n\n* Had measurable or assessable disease\n\nExclusion Criteria:\n\n* Concomitant with other malignant disease\n* Pregnancy or lactation at the time of enrollment\n* Any contraindications for chemotherapy\n* Received target therapy or immunotherapy",
+      "healthyVolunteers": false,
+      "maximumAge": "70 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Irinotecan Plus Lobaplatin Versus Irinotecan in the Second-line Treatment of Small Cell Lung Cancer",
+      "nctId": "NCT03613753",
+      "officialTitle": "A Randomized Phase II Trial of Irinotecan Plus Lobaplatin Versus Irinotecan for the Second-line Treatment of Relapsed Small-cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "R-SCLC-001"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Guizhou Medical University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Tumor Response will be evaluated using the RECIST 1.1 criteria.ORR is Partial response (PR) and complete response (CR).",
+          "measure": "Objective Response Rate (ORR)",
+          "timeFrame": ">4 weeks post treatment"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "To assess and record nausea, vomiting, hematologic toxicity,and other treantment complications by CTCAE v4.0",
+          "measure": "Treatment toxicities",
+          "timeFrame": "up to 12 months"
+        },
+        {
+          "description": "PFS is defined as the duration of time from start of treatment to time of progression or death, whichever occurs first.",
+          "measure": "Progression-free survival(PFS)",
+          "timeFrame": "up to 12 months"
+        },
+        {
+          "description": "Overall survival is defined as the time interval from date of diagnosis to date of death from any cause",
+          "measure": "Overall survival(OS)",
+          "timeFrame": "up to 12 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Guizhou Medical University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Guizhou Medical University",
+        "type": "SPONSOR_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2021-06-01",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-02-05",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-02-03",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2020-06-01",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2018-06-01",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2020-02",
+      "studyFirstPostDateStruct": {
+        "date": "2018-08-03",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-07-21",
+      "studyFirstSubmitQcDate": "2018-07-29"
+    }
+  }
+}

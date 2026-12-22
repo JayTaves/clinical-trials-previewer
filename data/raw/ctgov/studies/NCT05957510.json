@@ -1,0 +1,324 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients who met the inclusion criteria, did not meet the exclusion criteria, and agreed to accept the treatment plan of this study will undertake a combination chemotherapy regimen, comprised of serplulimab (300mg), etoposide (100 mg/m2), and carboplatin (AUC 5 mg/mL/min, up to 750mg). These agents will be administered intravenously in 3-week intervals over a span of 4 to 6 cycles.",
+          "interventionNames": [
+            "Drug: Serplulimab"
+          ],
+          "label": "Cohort 1",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients who met the specific inclusion criteria, did not meet the specific exclusion criteria, and agreed to accept the treatment of this study will undertake the same treatment as cohort 1 in the form of ' compassionate use '.",
+          "interventionNames": [
+            "Drug: Serplulimab"
+          ],
+          "label": "Cohort 2",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients with treatment contraindications or unwillingness to accept the treatment of this study will be treated with the clinical routine treatment recommended by the investigator.",
+          "interventionNames": [
+            "Drug: SOC"
+          ],
+          "label": "Cohort 3",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Cohort 1",
+            "Cohort 2"
+          ],
+          "description": "serplulimab 300mg, d1, q3w, iv. etoposide 100 mg/m2, d1-3, q3w, iv. carboplatin AUC 5 (up to 750mg), d1, q3w, iv.",
+          "name": "Serplulimab",
+          "otherNames": [
+            "etoposide",
+            "carboplatin"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Cohort 3"
+          ],
+          "description": "the treatment recommended by the investigator",
+          "name": "SOC",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer"
+      ],
+      "keywords": [
+        "transformed SCLC, EGFR-mutated NSCLC"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Guangzhou",
+          "country": "China",
+          "facility": "Guangdong Provincial Perople's Hospital",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          },
+          "state": "Guangdong"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This investigator-initiated, open-label, prospective Phase II clinical trial, planned to take place across multiple centers in China. We design this trial to evaluate the safety and efficacy of Serplulimab plus chemotherapy in SCLC transformed from EGFR-mutated NSCLC after treatment.",
+      "detailedDescription": "Participants with EGFR-mutant NSCLC who were transformed into SCLC after treatment and did not undergo systemic anticancer therapy after transformation will be divided into three cohorts. We plan to enroll 36 patients in the first cohort, and 18 patients in the second cohort. Participants in cohort 1 and cohort 2 will undertake a combination chemotherapy regimen, comprised of serplulimab (300mg), etoposide (100 mg/m2), and carboplatin (AUC 5 mg/mL/min, up to 750mg). These agents will be administered intravenously in 3-week intervals over a span of 4 to 6 cycles. Participants in cohort 3 will be treated with the clinical routine treatment recommended by the investigator."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 66,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Volunteer to participate in clinical studies.\n* Age 18-75 (including the cut-off value) when signing the Informed Consent Form (ICF)\n* Patients must provide pathological diagnosis reports and genetic testing reports before transformation, and the reports clearly indicate that they were non-small cell lung cancer containing EGFR mutations before transformation.\n* Patients must provide a pathological diagnosis report after transformation, as well as 10 unstained reports after transformation. The pathology of the patients after transformation was SCLC or high-grade neuroendocrine carcinoma or containing SCLC components.\n* Patients who have not received systemic therapy and anti-PD-1/L1 and CTLA-4 therapy after tissue type transformation. Patients are allowed to receive immunotherapy before transformation, but the last line of therapy cannot contain immunotherapy.\n* The end of previous anti-tumor treatment must be more than 2 weeks from the first medication in this study, and the treatment-related AE should be recovered to CTCAE 5.0 ≤ grade 1 (except for grade 2 alopecia).\n* At least one measurable target lesion based on Response Evaluation Criteria in Solid Tumors version 1.1 (RECIST v1.1) criteria identified within the four weeks leading up to the initial treatment dose\n* ECOG PS 0 or 1\n* Expected life expectancy of 12 weeks or more\n* Adequate organ function\n* The serum pregnancy test of female patients must be negative within 14 days before treatment, and effective contraceptive measures should be taken during treatment and within 6 months after treatment. Lactation is prohibited during treatment.\n* Male patients must agree to abstinence (avoid heterosexual intercourse) or take contraceptive measures.\n\nExclusion Criteria:\n\n* Patients cannot provide a pathology report after tissue type transformation.\n* Patients with a known history of severe allergies to any monoclonal antibody ( NCI-CTCAE 5.0 grade greater than grade 3 ); or known hypersensitivity to carboplatin/etoposide components.\n* Patients with known or screening findings of active central nervous system (CNS) metastases and/or cancerous meningitis (Exceptions will be made for patients with asymptomatic brain metastases or those who have had stable brain metastases for at least 4 weeks after treatment)\n* Patients who have received systemic therapy or other immune checkpoint inhibitors after tissue type transformation; patients who are preparing for or have previously received organ or bone marrow transplantation.\n* Any active infection requiring systemic anti-infectious therapy within 14 days before the first administration.\n* Myocardial infarction or poorly controlled arrhythmia has occurred within 6 months before the first administration; or according to the NYHA standard III-IV cardiac insufficiency or echocardiography left ventricular ejection fraction \\< 50 %; or pleural effusion, pericardial effusion or ascites requiring clinical intervention.\n* Patients have uncontrolled or symptomatic hypercalcemia; Patients have poor blood pressure control; patients with deep vein thrombosis, being treated with anticoagulant or platelet therapy, or previous deep vein thrombosis or severe bleeding caused by the use of anti-angiogenic drugs; Patients with known active or suspected autoimmune diseases (Patients in a stable state who do not require systemic immunosuppressive therapy are allowed to be enrolled).\n* Patients who have been and were screened and judged by the investigator to be likely to interfere with the detection and management of suspected drug-related lung toxicity; Patients who the investigator believes have any factors that are inappropriate for participating in this trial.\n* Patients with hepatitis B; or hepatitis C patients; or syphilis screening positive; or known human immunodeficiency virus ( HIV ) positive history or HIV screening positive; known history of mental drug abuse or drug abuse.\n* Other active malignancies tumors within 5 years or concurrently.\n* Patients who were vaccinated with live or attenuated vaccines within 28 days before the first dose, or had plans to vaccinate such vaccines during the study period (but inactivated virus vaccines for seasonal influenza are allowed) or who underwent major surgery.\n* Patients with spinal cord compression who have not been radically cured by surgery and/or radiotherapy. Received radical radiotherapy within 3 months before the first administration.\n* Patients who were participating in other clinical studies, or who participated in any other clinical trials (including drugs and devices, etc.) and received intervention within 3 months or 5 half-lives (whichever is longer) before screening.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Safety and Efficacy Evaluation of Serplulimab Plus Chemo in SCLC Transformed From EGFR-mutated NSCLC After Treatment",
+      "nctId": "NCT05957510",
+      "officialTitle": "Evaluation of Safety and Efficacy of Serplulimab Plus Chemotherapy in Patients With Histological Transformation From EGFR-mutated NSCLC to SCLC After Treatment: a Single-arm, Multicenter, Open-label Phase II Study",
+      "orgStudyIdInfo": {
+        "id": "CTONG2302 (HLX10IIT39)"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Guangdong Association of Clinical Trials"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "PFS is defined as the time from the start of treatment until the first documentation of disease progression or death due to any cause, whichever occurs first (based on RECIST v1.1).",
+          "measure": "Progression free survival (PFS)",
+          "timeFrame": "From date of first dosing to first documented progression or death from any cause, whichever came first, assessed up to 2 years."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Objective response rate (ORR) is the proportion of subjects with complete response (CR) or partial response (PR), based on RECIST v1.1.",
+          "measure": "Objective Response Rate",
+          "timeFrame": "Up to 2 years"
+        },
+        {
+          "description": "OS is the time from the date of first dosing date to death due to any cause.",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "Up to approximately 2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Huang J, Zhang XH, Cai Y, Yang D, Shi J, Xing P, Xu T, Wu L, Su W, Xu R, Wei T, Chen HJ, Yang JJ. Rationale and Design of a Phase II Trial of Combined Serplulimab and Chemotherapy in Patients with Histologically Transformed Small Cell Lung Cancer: a Prospective, Single-arm and Multicentre Study. Clin Oncol (R Coll Radiol). 2024 Jan;36(1):39-45. doi: 10.1016/j.clon.2023.11.030. Epub 2023 Nov 11.",
+          "pmid": "37977903",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "Guangdong Provincial People's Hospital"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Guangdong Association of Clinical Trials"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Guangdong Association of Clinical Trials",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2026-12-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-07-28",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-07-27",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2026-07-02",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2023-07-07",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-07",
+      "studyFirstPostDateStruct": {
+        "date": "2023-07-24",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2023-07-05",
+      "studyFirstSubmitQcDate": "2023-07-20"
+    }
+  }
+}

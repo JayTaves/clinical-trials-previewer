@@ -1,0 +1,802 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D018358",
+          "term": "Neuroendocrine Tumors"
+        },
+        {
+          "id": "D017599",
+          "term": "Neuroectodermal Tumors"
+        },
+        {
+          "id": "D009373",
+          "term": "Neoplasms, Germ Cell and Embryonal"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009380",
+          "term": "Neoplasms, Nerve Tissue"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D018278",
+          "term": "Carcinoma, Neuroendocrine"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000613593",
+          "term": "durvalumab"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "removedCountries": [
+        "Japan",
+        "Spain"
+      ],
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Successive cohorts of participants will be treated with escalating doses of IDE849 until the maximum tolerated dose and dose for expansion are determined",
+          "interventionNames": [
+            "Drug: IDE849"
+          ],
+          "label": "Part 1A IDE849 Monotherapy (Dose Escalation)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Multiple doses of IDE849 will be tested in combination with durvalumab or in combination with durvalumab + carboplatin to identify the optimal combination dose.",
+          "interventionNames": [
+            "Drug: IDE849",
+            "Drug: durvalumab",
+            "Drug: Carboplatin"
+          ],
+          "label": "Part 1B IDE849 + durvalumab, or IDE849 + durvalumab + carboplatin (Dose Escalation)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Multiple doses of IDE849 will be tested in combination with IDE161 to identify the optimal combination dose.",
+          "interventionNames": [
+            "Drug: IDE849",
+            "Drug: IDE161"
+          ],
+          "label": "Part 1B IDE849 + IDE161 (Dose Escalation)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Chosen monotherapy doses of IDE849 will be tested in additional participants.",
+          "interventionNames": [
+            "Drug: IDE849"
+          ],
+          "label": "Part 2 IDE849 Monotherapy RDE 1 for SCLC (Dose Expansion)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Chosen monotherapy doses of IDE849 will be tested in additional participants",
+          "interventionNames": [
+            "Drug: IDE849"
+          ],
+          "label": "Part 2 IDE849 Monotherapy RDE 2 for SCLC (Dose Expansion)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Chosen monotherapy doses of IDE849 will be tested in additional participants.",
+          "interventionNames": [
+            "Drug: IDE849"
+          ],
+          "label": "Part 2 IDE849 Monotherapy for NEC (Dose Expansion)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Chosen combination dose of IDE849 + durvalumab will be tested in additional participants.",
+          "interventionNames": [
+            "Drug: IDE849",
+            "Drug: durvalumab"
+          ],
+          "label": "Part 2 IDE849 + durvalumab (Dose Expansion)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Chosen combination dose of IDE849 + durvalumab + carboplatin will be tested in additional participants.",
+          "interventionNames": [
+            "Drug: IDE849",
+            "Drug: durvalumab",
+            "Drug: Carboplatin"
+          ],
+          "label": "Part 2 IDE849 + durvalumab + carboplatin (Dose Expansion)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Chosen combination dose of IDE849 + IDE161 will be testing in additional participants",
+          "interventionNames": [
+            "Drug: IDE849",
+            "Drug: IDE161"
+          ],
+          "label": "Part 2 IDE849 + IDE161 (Dose Expansion)",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Part 1A IDE849 Monotherapy (Dose Escalation)",
+            "Part 1B IDE849 + IDE161 (Dose Escalation)",
+            "Part 1B IDE849 + durvalumab, or IDE849 + durvalumab + carboplatin (Dose Escalation)",
+            "Part 2 IDE849 + IDE161 (Dose Expansion)",
+            "Part 2 IDE849 + durvalumab (Dose Expansion)",
+            "Part 2 IDE849 + durvalumab + carboplatin (Dose Expansion)",
+            "Part 2 IDE849 Monotherapy RDE 1 for SCLC (Dose Expansion)",
+            "Part 2 IDE849 Monotherapy RDE 2 for SCLC (Dose Expansion)",
+            "Part 2 IDE849 Monotherapy for NEC (Dose Expansion)"
+          ],
+          "description": "IV administration",
+          "name": "IDE849",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Part 1B IDE849 + durvalumab, or IDE849 + durvalumab + carboplatin (Dose Escalation)",
+            "Part 2 IDE849 + durvalumab (Dose Expansion)",
+            "Part 2 IDE849 + durvalumab + carboplatin (Dose Expansion)"
+          ],
+          "description": "IV administration",
+          "name": "durvalumab",
+          "otherNames": [
+            "durvalumab Injection [Imfinzi]"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Part 1B IDE849 + IDE161 (Dose Escalation)",
+            "Part 2 IDE849 + IDE161 (Dose Expansion)"
+          ],
+          "description": "oral administration",
+          "name": "IDE161",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Part 1B IDE849 + durvalumab, or IDE849 + durvalumab + carboplatin (Dose Escalation)",
+            "Part 2 IDE849 + durvalumab + carboplatin (Dose Expansion)"
+          ],
+          "description": "IV administration",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer",
+        "Neuroendocrine Carcinomas",
+        "Solid Tumor Show to Express DLL3"
+      ],
+      "keywords": [
+        "IDE849",
+        "Small Cell Lung Cancer",
+        "SCLC",
+        "anti-DLL3 immunoglobulin G1 monoclonal antibody",
+        "DLL3",
+        "Neuroendocrine Carcinomas",
+        "NEC",
+        "durvalumab",
+        "IDE161"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Denver",
+          "country": "United States",
+          "facility": "Sarah Cannon Research Institute at HealthONE",
+          "geoPoint": {
+            "lat": 39.73915,
+            "lon": -104.9847
+          },
+          "state": "Colorado",
+          "status": "RECRUITING",
+          "zip": "80218"
+        },
+        {
+          "city": "Orlando",
+          "country": "United States",
+          "facility": "Sarah Cannon Research Institute at Florida Cancer Specialists",
+          "geoPoint": {
+            "lat": 28.53834,
+            "lon": -81.37924
+          },
+          "state": "Florida",
+          "status": "RECRUITING",
+          "zip": "32827"
+        },
+        {
+          "city": "Atlanta",
+          "country": "United States",
+          "facility": "Piedmont Cancer Institute",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          },
+          "state": "Georgia",
+          "status": "RECRUITING",
+          "zip": "30309"
+        },
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "University of Chicago Medical Center",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "status": "RECRUITING",
+          "zip": "60637"
+        },
+        {
+          "city": "Fort Wayne",
+          "country": "United States",
+          "facility": "Fort Wayne Medical Oncology and Hematology, Inc. - Fort Wayne North Office",
+          "geoPoint": {
+            "lat": 41.1306,
+            "lon": -85.12886
+          },
+          "state": "Indiana",
+          "status": "RECRUITING",
+          "zip": "46825-1623"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Dana Farber Cancer Institute",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "status": "RECRUITING",
+          "zip": "02215-5450"
+        },
+        {
+          "city": "Grand Rapids",
+          "country": "United States",
+          "facility": "START Midwest",
+          "geoPoint": {
+            "lat": 42.96336,
+            "lon": -85.66809
+          },
+          "state": "Michigan",
+          "status": "RECRUITING",
+          "zip": "49546"
+        },
+        {
+          "city": "Lake Success",
+          "country": "United States",
+          "facility": "START Center for Cancer Research - Lake Success",
+          "geoPoint": {
+            "lat": 40.77066,
+            "lon": -73.71763
+          },
+          "state": "New York",
+          "status": "RECRUITING",
+          "zip": "11042"
+        },
+        {
+          "city": "New York",
+          "country": "United States",
+          "facility": "David H. Koch Center for Cancer Care at Memorial Sloan Kettering Cancer Center",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          },
+          "state": "New York",
+          "status": "RECRUITING",
+          "zip": "10021"
+        },
+        {
+          "city": "New York",
+          "country": "United States",
+          "facility": "Columbia University Medical Center - Herbert Irving Pavilion",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          },
+          "state": "New York",
+          "status": "RECRUITING",
+          "zip": "10032"
+        },
+        {
+          "city": "New York",
+          "country": "United States",
+          "facility": "Weill Medical College of Cornell University - Weill Greenberg Center",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          },
+          "state": "New York",
+          "status": "RECRUITING",
+          "zip": "10065"
+        },
+        {
+          "city": "Philadelphia",
+          "country": "United States",
+          "facility": "Sidney Kimmel Cancer Center at Thomas Jefferson University",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          },
+          "state": "Pennsylvania",
+          "status": "RECRUITING",
+          "zip": "19107"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Sarah Cannon Research Institute - Oncology Partners",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "status": "RECRUITING",
+          "zip": "37203"
+        },
+        {
+          "city": "Fort Worth",
+          "country": "United States",
+          "facility": "START Center for Cancer Research - Fort Worth",
+          "geoPoint": {
+            "lat": 32.72541,
+            "lon": -97.32085
+          },
+          "state": "Texas",
+          "status": "RECRUITING",
+          "zip": "76104"
+        },
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "The University of Texas MD Anderson Cancer Center",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "status": "RECRUITING",
+          "zip": "77030-4000"
+        },
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "Oncology Consultants, PA- Houston",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "status": "RECRUITING",
+          "zip": "77030"
+        },
+        {
+          "city": "Irving",
+          "country": "United States",
+          "facility": "Next Oncology Dallas",
+          "geoPoint": {
+            "lat": 32.81402,
+            "lon": -96.94889
+          },
+          "state": "Texas",
+          "status": "RECRUITING",
+          "zip": "75039"
+        },
+        {
+          "city": "Fairfax",
+          "country": "United States",
+          "facility": "NEXT Oncology Virginia",
+          "geoPoint": {
+            "lat": 38.84622,
+            "lon": -77.30637
+          },
+          "state": "Virginia",
+          "status": "RECRUITING",
+          "zip": "22031"
+        },
+        {
+          "city": "Seattle",
+          "country": "United States",
+          "facility": "Swedish Cancer Institute",
+          "geoPoint": {
+            "lat": 47.60621,
+            "lon": -122.33207
+          },
+          "state": "Washington",
+          "status": "RECRUITING",
+          "zip": "98104"
+        },
+        {
+          "city": "Tacoma",
+          "country": "United States",
+          "facility": "Northwest Medical Specialties, PLLC",
+          "geoPoint": {
+            "lat": 47.25288,
+            "lon": -122.44429
+          },
+          "state": "Washington",
+          "status": "RECRUITING",
+          "zip": "98405"
+        },
+        {
+          "city": "Camperdown",
+          "country": "Australia",
+          "facility": "Chris OBrien Lifehouse",
+          "geoPoint": {
+            "lat": -33.88965,
+            "lon": 151.17642
+          },
+          "state": "New South Wales",
+          "status": "RECRUITING",
+          "zip": "2050"
+        },
+        {
+          "city": "Frenchs Forest",
+          "country": "Australia",
+          "facility": "Cancer Care Northern Beaches",
+          "geoPoint": {
+            "lat": -33.74821,
+            "lon": 151.22322
+          },
+          "state": "New South Wales",
+          "status": "RECRUITING",
+          "zip": "2086"
+        },
+        {
+          "city": "Bedford Park",
+          "country": "Australia",
+          "facility": "Southern Oncology Clinical Research Unit",
+          "geoPoint": {
+            "lat": -35.02204,
+            "lon": 138.56815
+          },
+          "state": "South Australia",
+          "status": "RECRUITING",
+          "zip": "5042"
+        },
+        {
+          "city": "Malvern",
+          "country": "Australia",
+          "facility": "Cabrini Malvern Hospital",
+          "geoPoint": {
+            "lat": -37.86259,
+            "lon": 145.02811
+          },
+          "state": "Victoria",
+          "status": "RECRUITING",
+          "zip": "3144"
+        },
+        {
+          "city": "São Paulo",
+          "country": "Brazil",
+          "facility": "Barretos Cancer Hospital - Hospital of Love",
+          "geoPoint": {
+            "lat": -23.5475,
+            "lon": -46.63611
+          },
+          "status": "RECRUITING",
+          "zip": "14784-400"
+        },
+        {
+          "city": "São Paulo",
+          "country": "Brazil",
+          "facility": "Sao Jose do Rio Preto Regional Faculty of Medicine Foundation",
+          "geoPoint": {
+            "lat": -23.5475,
+            "lon": -46.63611
+          },
+          "status": "RECRUITING",
+          "zip": "15090-000"
+        },
+        {
+          "city": "Toronto",
+          "country": "Canada",
+          "facility": "Princess Margaret Cancer Centre - University Health Network",
+          "geoPoint": {
+            "lat": 43.65333,
+            "lon": -79.38389
+          },
+          "state": "Ontario",
+          "status": "RECRUITING",
+          "zip": "M5G 2M9"
+        },
+        {
+          "city": "Kutaisi",
+          "country": "Georgia",
+          "facility": "Vian JSC",
+          "geoPoint": {
+            "lat": 42.26791,
+            "lon": 42.69459
+          },
+          "status": "RECRUITING",
+          "zip": "4600"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "New Hospitals LLC",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "status": "RECRUITING",
+          "zip": "0114"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "LLC Todua Clinic",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "status": "RECRUITING",
+          "zip": "0119"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "Caucasus Medical Center LLC",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "status": "RECRUITING",
+          "zip": "0186"
+        },
+        {
+          "city": "Cheonju",
+          "country": "South Korea",
+          "facility": "Chungbuk National University Hospital",
+          "geoPoint": {
+            "lat": 36.6536,
+            "lon": 128.61359
+          },
+          "status": "RECRUITING",
+          "zip": "28644"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is Phase 1/2, multicenter, clinical study to evaluate the safety, efficacy, PK, and immunogenicity of IDE849 in subjects with DLL3-expressing tumors including SCLC.",
+      "detailedDescription": "This multicenter, open-label, Phase 1/2 study is designed to further characterize the safety, tolerability, pharmacokinetics (PK), immunogenicity, and preliminary anti-tumor activity of IDE849, an anti-DLL3 antibody-drug conjugate, alone and in combination with durvalumab or IDE161, in subjects with DLL3-expressing tumors including small-cell lung cancer (SCLC), high-grade neuroendocrine carcinomas (NEC), and other DLL3-positive solid tumors.\n\nPart 1 (Dose Escalation):\n\nPart 1A will evaluate IDE849 monotherapy, and Part 1B will evaluate IDE849 in combination with durvalumab or IDE161. This phase is designed to assess safety and tolerability, identify dose-limiting toxicities (DLTs), and determine the maximum tolerated dose (MTD) and recommended dose for expansion (RDE), in subjects with extensive-stage SCLC, high-grade NEC, or other DLL3-expressing tumors.\n\nPart 2 (Dose Expansion):\n\nPart 2 further will evaluate IDE849 alone or in combination at selected dose levels to characterize safety, PK, immunogenicity, and preliminary anti-tumor activity in defined cohorts of subjects with extensive-stage SCLC, high-grade NEC, or other DLL3-expressing tumors."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 262,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Are willing to participate in this clinical study, understand the study procedures, and are able to sign the written ICF.\n2. Subjects with histologically or cytologically confirmed ES- SCLC, neuroendocrine carcinoma (NEC), DLL3+ solid tumors, are eligible per protocol. Subjects must have radiologically progressed or recurred after previous standard treatment.\n\n   For SCLC, this includes platinum-based therapy and programmed death-1/programmed death-ligand 1 inhibitors (except for subjects who refuse, or are judged by the Investigator to be unsuitable, or were intolerant to immunotherapy and chemotherapy may enroll to receive monotherapy or IDE161 combination.\n3. Subjects with NEC, this includes\n\n   * High-grade gastroenteropancreatic NEC\n   * NEC of the prostate\n   * Small cell NEC of any other organ\n   * Merkel cell carcinoma\n   * Transformed non-small cell adenocarcinoma of the lung (including but not limited to epidermal growth factor receptor or Kirsten rat sarcoma viral oncogene homolog mutated adenocarcinoma of the lung post progression on targeted therapies\n   * Any other NEC that does not meet any of the indications noted above.\n4. Subjects with other solid tumors demonstrated to express moderate/high expression of DLL3 including metastatic melanoma, Grade 3 gastrointestinal and pancreatic NETs, and pulmonary carcinoids.\n\n   • metastatic melanoma\n5. Subjects will be required to provide blood/tumor tissue samples for biomarker testing.\n6. Have at least 1 measurable lesion according to Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1.\n7. Have Eastern Cooperative Oncology Group (ECOG) Performance Status (PS) score of 0 or 1.\n8. Have life expectancy \\> 3 months.\n9. Have adequate bone marrow and organ function within 7 days of the first dose (no use of any blood components and/or cell growth factors within 14 days prior to the start of the study treatment).\n10. Women of childbearing potential (WOCBP) must agree to take highly effective contraceptive measures from signing of consent through 8 months after the last dose of IDE849; men with partners of child-bearing potential must use effective contraception through 5 months after the last dose.\n\nExclusion Criteria:\n\n1. Have mixed SCLC and NSCLC histology are not allowed (SCLC with components of large cell NEC are eligible). Participants with limited stage SCLC are ineligible.\n2. Subjects with locally untreated (radiotherapy or surgery) or active central nervous system (CNS) tumor metastasis.\n3. Have had other malignancies within 2 years prior to the first dose, except adequately treated carcinoma in situ (cervical, breast, or other), basal cell or squamous cell skin cancer, localized prostate cancer after curative therapy with no recurrence, or papillary thyroid cancer after curative resection; other prior or concurrent malignancies may be eligible with Medical Monitor review and approval.\n4. Have uncontrolled tumor-associated pain.\n5. Have severe cardiovascular and cerebrovascular disease\n6. Have history of clinically significant bleeding within 3 months before the first study dose.\n7. Have history of interstitial pneumonitis during previous treatment; current noninfectious pneumonitis requiring steroid therapy; known or suspected interstitial pneumonitis as seen on screening imaging; other moderate to severe lung diseases seriously affecting respiratory function within 3 months before the first dose, including, but not limited to, idiopathic pulmonary fibrosis and organizing pneumonia/obliterative bronchiolitis.\n8. Have history of immunodeficiency, with a positive human immunodeficiency virus (HIV) test at screening (HIV antibody positive and HIV-RNA above the lower limit of detection of the analytical method).\n9. Subjects with known or suspected viral hepatitis.\n10. Have a history of active tuberculosis within 1 year before enrollment.\n11. For participants enrolling to receive the combination with durvalumab, must not be deemed by the Investigator to be unsuitable to receive immunotherapy, or have had any prior intolerance to PD-1/PD-L1 inhibitor therapy, or have had any prior Grade 2 or higher myocarditis or any other Grade 3 or higher immune-related AE. If the participant has had a prior immune-related AE, must have recovered to Grade \\< 1.\n12. For participants enrolling to receive the combination with IDE161, must not have had prior GI or upper bowel removal or any other gastrointestinal disorder or defect (eg, malabsorption disorder such as Crohn's disease or ulcerative colitis), that would interfere with absorption of IDE161.\n13. For patients receiving a combination with carboplatin, be deemed by the Investigator to be unsuitable to receive platinum-based chemotherapy, or have had intolerance to platinum-based chemotherapy\n14. Have received chemotherapy within 3 weeks of first dose of IMP; immunotherapy or biologic targeted antitumor treatments within 2 weeks before the first dose of IMP; for small molecule treatments within 2 weeks before the first dose of the IMP or within 5 half lives of the drug (whichever is longer); other investigational products within 4 weeks or within 5 half-lives of the drug (whichever is longer) unless, in the opinion of the Investigator and Sponsor, the medication will not interfere with the study. Participants who received an immunotherapy agent (eg, PD-1/PD-L1 inhibitor) immediately prior to study enrollment must have documented radiologic disease progression as per the Investigator prior to the first dose of IMP\n15. Administration of any of the following:\n\n    * Use of drugs that are inhibitors of P-gp, BCRP, and OATPIB1/OATP1B3\n    * Use of drugs with known risk of QT prolongation within 5 half-lives of their administration.\n16. For participants enrolling to receive the combination with IDE161:\n\n    * Use of drugs of narrow therapeutic index that are sensitive substrates of MATE2-K, BCRP, and P-gp\n    * Use of known moderate and strong CYP3A4/5 inducers and inhibitors is not permitted\n    * Administration of PPIs\n    * Use of an H2 blocking agent\n    * Use of a local antacid\n    * Use of drugs with a known risk of QT prolongation\n17. Have prior treatment with DLL3 ADC with a Topo1 inhibitor payload (except for participants enrolling to receive the IDE161 combination).\n18. For participants enrolling to receive the combination with durvalumab, have history of prior intolerance to PD-1/PD-L1 inhibitors.\n19. Have received \\> 30 Gy of chest radiotherapy within 8 weeks prior to the first dose of the IMP, \\> 30 Gy of non-chest radiotherapy within 14 days prior to the first dose (subjects who have completed radiotherapy for brain metastases within 14 days prior to the first dose can be enrolled and palliative radiotherapy for other sites of ≤ 30 Gy is allowed if completed more than 14 days prior to the first dose).\n20. Have undergone major surgery or experienced significant trauma within 4 weeks prior to the first dose.\n21. Female subjects who are pregnant, lactating, or planning to become pregnant during the study period to 8 months after the last dose of the IMP.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study of IDE849 in Patients With DLL3 Expressing Tumors Including Small Cell Lung Cancer",
+      "nctId": "NCT07174583",
+      "officialTitle": "A Multicenter Study Evaluating the Safety, Efficacy, and Pharmacokinetics of IDE849 in Patients With DLL3-Expressing Tumors Including Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "IDE849-001"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "IDEAYA Biosciences"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Incidence of dose-limiting toxicities, incidence and severity AEs and SAEs as measured by CTCAE V5.0.",
+          "measure": "Part 1A: Safety and Tolerability of IDE849 (Monotherapy)",
+          "timeFrame": "approximately 4 years total study duration"
+        },
+        {
+          "description": "Incidence of dose-limiting toxicities, incidence and severity AEs and SAEs as measured by CTCAE V5.0.",
+          "measure": "Part 1B: Safety and Tolerability of IDE849 in Combination with durvalumab or IDE161",
+          "timeFrame": "approximately 4 years total study duration"
+        },
+        {
+          "description": "Incidence and severity and relationship of AEs and SAEs as measured by CTCAE V5.0",
+          "measure": "Part 2: Safety and Tolerability of IDE849 (Monotherapy Dose Expansion)",
+          "timeFrame": "approximately 4 years total study duration"
+        },
+        {
+          "description": "Incidence and severity and relationship of AEs and SAEs graded as measured by CTCAE V 5.0.",
+          "measure": "Part 2: Safety and Tolerability of IDE849 in Combination with durvalumab or IDE161 or durvalumab + carboplatin (Dose Expansion)",
+          "timeFrame": "approximately 4 years total study duration"
+        },
+        {
+          "description": "ORR per RECIST v1.1, defined as the proportion of subjects with a Complete Response (CR) or Partial Response (PR) as assessed by the Investigator.",
+          "measure": "Part 2: Objective Response Rate (ORR) and Investigator Assessment of IDE849 ORR per RECIST 1.1",
+          "timeFrame": "approximately 4 years total study duration"
+        },
+        {
+          "description": "DOR per RECIST v1.1, defined as the time from the first documented Complete Response (CR) or Partial Response (PR) to disease progression or death, whichever occurs first, as assessed by the Investigator.",
+          "measure": "Part 2: Duration of Response (DOR) and Investigator Assessment of IDE849 DOR per RECIST 1.1",
+          "timeFrame": "approximately 4 years total study duration"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Part 1 and Part 2: Disease Control Rate (DCR) and Investigator Assessment of IDE849 DCR per RECIST 1.",
+          "timeFrame": "approximately 4 years total study duration"
+        },
+        {
+          "measure": "Part 2: Progression-Free Survival (PFS) PFS per RECIST1.1 PFS per RECIST1.1.",
+          "timeFrame": "approximately 4 years total study duration"
+        },
+        {
+          "description": "Overall Survival (OS) defined as the time from first dose of IDE849 to death due to any cause",
+          "measure": "Part 2: Overall Survival (OS)",
+          "timeFrame": "approximately 4 years total study duration"
+        },
+        {
+          "measure": "Part 1 and Part 2: Pharmacokinetics (PK) of IDE849 and in combination with durvalumab, durvalumab + carboplatin, and IDE161 Blood concentrations and PK parameters.",
+          "timeFrame": "approximately 4 years total study duration"
+        },
+        {
+          "measure": "Part 1 and Part 2: Dose-Exposure Response of IDE849 and in combination with durvalumab, durvalumab + carboplatin, and IDE161 Relationship between IDE849 dose level and systemic exposure based on plasma concentration data and pharmacokinetic parameters",
+          "timeFrame": "approximately 4 years total study duration"
+        },
+        {
+          "measure": "Part 1 and Part 2: Dose-Exposure Response of IDE849 and in combination with durvalumab and IDE161 Relationship between IDE849 dose level and systemic exposure based on plasma concentration data and pharmacokinetic parameters",
+          "timeFrame": "approximately 4 years total study duration"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "IDEAYA Biosciences"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2029-07",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-27",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-24",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2029-07",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2025-10-14",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-11",
+      "studyFirstPostDateStruct": {
+        "date": "2025-09-16",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-09-11",
+      "studyFirstSubmitQcDate": "2025-09-11"
+    }
+  }
+}

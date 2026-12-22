@@ -1,0 +1,322 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Procedure: Drug-eluting beads bronchial arterial chemoembolization",
+            "Drug: Serplulimab"
+          ],
+          "label": "Drug-eluting Beads Bronchial Arterial Chemoembolization Combined with Serplulimab",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: Serplulimab",
+            "Procedure: Intravenous chemotherapy"
+          ],
+          "label": "Irinotecan Single-agent Intravenous Chemotherapy Combined with Serplulimab",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Drug-eluting Beads Bronchial Arterial Chemoembolization Combined with Serplulimab"
+          ],
+          "description": "Drug-eluting beads bronchial arterial chemoembolization generally uses platinum-containing two-drug chemotherapy \"platinum (cisplatin, carboplatin, nedaplatin) combined treatment, and drug-loaded microspheres are loaded with irinotecan. The dose of chemotherapy drugs is set to 75mg/m2 of platinum, and the dose of chemotherapy through catheter infusion is reduced by 25%. The dose of drug-loaded drugs is irinotecan 80mg/ m2. Chemotherapy was perfused first, followed by embolization with drug-loaded microspheres, until the blood flow in the artery supplying the tumor slowed down and approached stagnation. The number of DEB-BACE treatments is determined by the investigator, and is given as needed according to the patient's condition, usually 1-2 times, with an interval of 28±10 days.",
+          "name": "Drug-eluting beads bronchial arterial chemoembolization",
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Drug-eluting Beads Bronchial Arterial Chemoembolization Combined with Serplulimab",
+            "Irinotecan Single-agent Intravenous Chemotherapy Combined with Serplulimab"
+          ],
+          "description": "Programmed cell death protein 1 inhibitor fixation was treated with serplulimab (Fuhong Hanlin Co., LTD.). It is administered by intravenous infusion, and the recommended dose is 200 mg, given once every 21 days. The medication will last for two years until disease progression or intolerable toxicity occurs. During immunotherapy, immunosuppressive agents will not be replaced and the dose will not be adjusted.",
+          "name": "Serplulimab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Irinotecan Single-agent Intravenous Chemotherapy Combined with Serplulimab"
+          ],
+          "description": "Intravenous chemotherapy with irinotecan 65mg/m2 on day 1 and day 8, given once every 21 days",
+          "name": "Intravenous chemotherapy",
+          "type": "PROCEDURE"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Carcinoma",
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Small Cell Lung Cancer",
+        "Programmed Cell Death Protein 1 Inhibitor",
+        "Serplulimab",
+        "Drug-eluting beads bronchial arterial chemoembolization"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Lishui",
+          "country": "China",
+          "facility": "Lishui central hospital",
+          "geoPoint": {
+            "lat": 28.46042,
+            "lon": 119.91029
+          },
+          "state": "Zhejiang",
+          "zip": "323000"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This project aims to conduct a prospective, single-center, randomized, open-label, two-arm study to compare the clinical efficacy and safety of bronchial arterial chemoembolization with drug-eluting beads (DEB-BACE) combined with serplulimab versus conventional intravenous chemotherapy combined with Serplulimab as first-line treatment for SCLC patients. The objective is to provide evidence-based support for clinical practice."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 56,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age more than 18 years old, regardless of gender;\n* SCLC diagnosis based on histopathology according to the Primary Lung Cancer Diagnosis and Treatment Guidelines (2018 edition);\n* TNM stage II-IV;\n* ECOG PS score ≤2;\n* Predicted survival time more than 3 months;\n* Provision of signed informed consent.\n\nExclusion Criteria:\n\n* Previous interventional therapies such as iodine seed implantation (within the past six months), ablation, BACE, or immunotherapy;\n* Concurrent presence of other incurable malignant tumors;\n* White blood cell count less than 3×10\\^9/L, neutrophil absolute count less than 1.5×10\\^9/L, neutrophil/lymphocyte ratio equal to or greater than 3, platelet count less than 50×10\\^9/L, hemoglobin concentration less than 90 g/L;\n* Hepatic and renal insufficiency (creatinine level exceeding 176.8μmol/L); Aspartate aminotransferase (AST) and/or alanine aminotransferase (ALT) levels more than twice the upper limit of normal;\n* Uncorrectable coagulopathy or concurrent active hemoptysis;\n* Complicated with active infection requiring antibiotic treatment;\n* Uncontrolled hypertension, diabetes, or cardiovascular disease;\n* Allergy to contrast agents;\n* Women who are pregnant or lactating.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Efficacy and Safety of DEB-BACE Combined With Serplulimab in First-line Treatment of SCLC",
+      "nctId": "NCT06364046",
+      "officialTitle": "Efficacy and Safety of DEB-BACE Combined With Serplulimab in First-line Treatment of SCLC:A Prospective, Single-center, Randomized, Open, Double-arm Clinical Trial",
+      "orgStudyIdInfo": {
+        "id": "ZJLS-KLDMIR-22006"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "The Central Hospital of Lishui City"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "accessCriteria": "Shared data is not available for downloading, but can only be browsed. To download the data, you must contact the researchers.\n\nShared data does not provide any private information of the participants.",
+      "description": "Statistical analysis plan, informed consent form, and clinical study report can be shared with other researchers.",
+      "infoTypes": [
+        "SAP",
+        "ICF",
+        "CSR"
+      ],
+      "ipdSharing": "YES",
+      "timeFrame": "Within six months after the trial is completed."
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Evaluation index of clinical efficacy of anticancer drugs.",
+          "measure": "Objective response rate",
+          "timeFrame": "Proportion of patients who achieved complete remission (CR) or partial remission (PR) according to mRECIST criteria at 1 month, 3 months, and 6 months , assessed up to 12 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The most common primary endpoint in cancer trials.",
+          "measure": "Progression Free Survival",
+          "timeFrame": "The time from enrollment to tumor progression or death from any cause, whichever came first, measured in \"months\", assessed up to 2 years"
+        },
+        {
+          "description": "The best efficacy endpoint in cancer clinical trials.",
+          "measure": "Overall Survival",
+          "timeFrame": "Time from randomization to death from any cause, in \"months\", assessed up to 2 years. For patients who are still alive at the time of data analysis, OS is calculated based on the date when the patient is last known to be alive."
+        },
+        {
+          "description": "End point of antitumor drug trial.",
+          "measure": "Time to tumor untreatable progression",
+          "timeFrame": "The time interval between randomization to tumor progression that patients are unable to further receive treatment, assessed up to 12 months."
+        },
+        {
+          "description": "Evaluation index of clinical efficacy of anticancer drugs",
+          "measure": "Disease Control Rate",
+          "timeFrame": "Proportion of patients with complete remission (CR), partial remission (PR), and stable disease (SD) according to mRECIST criteria, assessed up to 12 months."
+        },
+        {
+          "description": "Evaluation index of clinical efficacy of anticancer drugs.",
+          "measure": "Duration of Overall Response",
+          "timeFrame": "The time from the first assessment of the tumor as complete remission or partial remission to the first assessment as disease progression or death from any cause, assessed up to 12 months"
+        },
+        {
+          "description": "carcinoembryonic antigen, carbohydrate antigen 125, squamous cell carcinoma, etc",
+          "measure": "Tumor biomarkers",
+          "timeFrame": "From pre-procedure to every follow-up time, assessed up to 2 years."
+        },
+        {
+          "description": "squamous cell carcinoma",
+          "measure": "Tumor biomarkers",
+          "timeFrame": "From pre-procedure to every follow-up time, assessed up to 2 years."
+        },
+        {
+          "description": "carbohydrate antigen 125",
+          "measure": "Tumor biomarkers",
+          "timeFrame": "From pre-procedure to every follow-up time, assessed up to 2 years."
+        },
+        {
+          "description": "carcinoembryonic antigen",
+          "measure": "Tumor biomarkers",
+          "timeFrame": "From pre-procedure to every follow-up time, assessed up to 2 years."
+        },
+        {
+          "description": "Time Frame: From pre-procedure to every follow-up time, assessed up to 2 years.",
+          "measure": "Eastern Cooperative Oncology Group Score",
+          "timeFrame": "The patient's performance status score is divided into 6 grades. The lowest grade is 0, and the highest grade is 5. The patient's physical state deteriorates as the grade rises,assessed up to 2 years.."
+        },
+        {
+          "description": "Hemoptysis occurs again",
+          "measure": "Recurrence rate of hemoptysis",
+          "timeFrame": "From date of randomization to every follow-up time, assessed up to 2 years."
+        },
+        {
+          "description": "The European Organization for Reasearch and Treatment of Cancer Quality of life Questionare-Core score. All items and subscales were converted from 0 to 100, with higher scores indicating better overall quality of life.",
+          "measure": "Quality of life Questionare-Core score",
+          "timeFrame": "From date of randomization to every follow-up time, assessed up to 2 years."
+        },
+        {
+          "description": "Common Terminology Criteria for Adverse Events (CTCAE) Version 5.0",
+          "measure": "The incidence of adverse events and serious adverse events",
+          "timeFrame": "Time Frame: From date of randomization to every follow-up time, assessed up to 2 years."
+        },
+        {
+          "description": "Visual Analogue Scale/Score.The tool is a 10 cm long roving ruler with 11 scales ranging from 0 to 10. A score of 0 means no pain, and a score of 10 means unbearable pain. The higher the score, the more severe the pain",
+          "measure": "Pain assessment",
+          "timeFrame": "From date of randomization to every follow-up time, assessed up to 2 years."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "The Central Hospital of Lishui City"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2025-12-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "NOT_YET_RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-04-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-04-08",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2024-12-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2024-04-01",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2024-04",
+      "studyFirstPostDateStruct": {
+        "date": "2024-04-15",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-03-14",
+      "studyFirstSubmitQcDate": "2024-04-08"
+    }
+  }
+}

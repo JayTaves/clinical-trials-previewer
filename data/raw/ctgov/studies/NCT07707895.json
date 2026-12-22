@@ -1,0 +1,617 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Drug: Obrixtamig",
+            "Drug: ZL-1310"
+          ],
+          "label": "Part 1: obrixtamig + ZL-1310 (dosing regimen 1)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: Obrixtamig",
+            "Drug: ZL-1310"
+          ],
+          "label": "Part 1: obrixtamig + ZL-1310 (dosing regimen 2)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: Obrixtamig",
+            "Drug: ZL-1310",
+            "Drug: Atezolizumab"
+          ],
+          "label": "Part 2: obrixtamig + ZL-1310 + atezolizumab",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Part 1: obrixtamig + ZL-1310 (dosing regimen 1)",
+            "Part 1: obrixtamig + ZL-1310 (dosing regimen 2)",
+            "Part 2: obrixtamig + ZL-1310 + atezolizumab"
+          ],
+          "description": "Obrixtamig",
+          "name": "Obrixtamig",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Part 1: obrixtamig + ZL-1310 (dosing regimen 1)",
+            "Part 1: obrixtamig + ZL-1310 (dosing regimen 2)",
+            "Part 2: obrixtamig + ZL-1310 + atezolizumab"
+          ],
+          "description": "ZL-1310",
+          "name": "ZL-1310",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Part 2: obrixtamig + ZL-1310 + atezolizumab"
+          ],
+          "description": "Atezolizumab",
+          "name": "Atezolizumab",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer",
+        "Large Cell Neuroendocrine Lung Carcinoma",
+        "Extrapulmonary Neuroendocrine Carcinoma of Small Cell Histology",
+        "Extrapulmonary Neuroendocrine Carcinoma of Large Cell Histology"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Washington D.C.",
+          "country": "United States",
+          "facility": "MedStar Georgetown University Hospital",
+          "geoPoint": {
+            "lat": 38.89511,
+            "lon": -77.03637
+          },
+          "state": "District of Columbia",
+          "status": "NOT_YET_RECRUITING",
+          "zip": "20007"
+        },
+        {
+          "city": "Tampa",
+          "country": "United States",
+          "facility": "H. Lee Moffitt Cancer Center and Research Institute",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          },
+          "state": "Florida",
+          "status": "NOT_YET_RECRUITING",
+          "zip": "33612"
+        },
+        {
+          "city": "Lexington",
+          "country": "United States",
+          "facility": "University of Kentucky Medical Center",
+          "geoPoint": {
+            "lat": 37.98869,
+            "lon": -84.47772
+          },
+          "state": "Kentucky",
+          "status": "RECRUITING",
+          "zip": "40536"
+        },
+        {
+          "city": "Camperdown",
+          "country": "Australia",
+          "facility": "Chris Obrien Lifehouse",
+          "geoPoint": {
+            "lat": -33.88965,
+            "lon": 151.17642
+          },
+          "state": "New South Wales",
+          "status": "NOT_YET_RECRUITING",
+          "zip": "2050"
+        },
+        {
+          "city": "Sydney",
+          "country": "Australia",
+          "facility": "Royal North Shore Hospital",
+          "geoPoint": {
+            "lat": -33.86785,
+            "lon": 151.20732
+          },
+          "status": "RECRUITING",
+          "zip": "2065"
+        },
+        {
+          "city": "Edegem",
+          "country": "Belgium",
+          "facility": "Universitair Ziekenhuis Antwerpen",
+          "geoPoint": {
+            "lat": 51.15662,
+            "lon": 4.44504
+          },
+          "status": "RECRUITING",
+          "zip": "2650"
+        },
+        {
+          "city": "Ghent",
+          "country": "Belgium",
+          "facility": "Universitair Ziekenhuis Gent",
+          "geoPoint": {
+            "lat": 51.05,
+            "lon": 3.71667
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "9000"
+        },
+        {
+          "city": "Nanning",
+          "country": "China",
+          "facility": "The Affiliated Cancer Hospital, Guangxi Medical University",
+          "geoPoint": {
+            "lat": 22.81667,
+            "lon": 108.31667
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "530021"
+        },
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai Chest Hospital",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "200030"
+        },
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai Pulmonary Hospital",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "200433"
+        },
+        {
+          "city": "Lyon",
+          "country": "France",
+          "facility": "CTR Leon Berard",
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "69373"
+        },
+        {
+          "city": "Marseille",
+          "country": "France",
+          "facility": "HOP Timone",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "13385"
+        },
+        {
+          "city": "Villejuif",
+          "country": "France",
+          "facility": "Institut Gustave Roussy",
+          "geoPoint": {
+            "lat": 48.7939,
+            "lon": 2.35992
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "94800"
+        },
+        {
+          "city": "Mainz",
+          "country": "Germany",
+          "facility": "Universitätsmedizin der Johannes Gutenberg-Universität Mainz",
+          "geoPoint": {
+            "lat": 49.98185,
+            "lon": 8.28008
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "55131"
+        },
+        {
+          "city": "Stuttgart",
+          "country": "Germany",
+          "facility": "Robert Bosch Gesellschaft für medizinische Forschung mbH",
+          "geoPoint": {
+            "lat": 48.78232,
+            "lon": 9.17702
+          },
+          "status": "RECRUITING",
+          "zip": "70376"
+        },
+        {
+          "city": "Hokkaido, Sapporo",
+          "country": "Japan",
+          "facility": "Hokkaido Cancer Center",
+          "geoPoint": {
+            "lat": 43.06667,
+            "lon": 141.35
+          },
+          "status": "RECRUITING",
+          "zip": "003-0804"
+        },
+        {
+          "city": "Kanagawa, Kawasaki",
+          "country": "Japan",
+          "facility": "St. Marianna University Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "zip": "216-8511"
+        },
+        {
+          "city": "Osaka, Hirakata",
+          "country": "Japan",
+          "facility": "Kansai Medical University Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "zip": "573-1191"
+        },
+        {
+          "city": "Shizuoka, Sunto-gun",
+          "country": "Japan",
+          "facility": "Shizuoka Cancer Center",
+          "geoPoint": {
+            "lat": 34.98333,
+            "lon": 138.38333
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "411-8777"
+        },
+        {
+          "city": "Amsterdam",
+          "country": "Netherlands",
+          "facility": "Amsterdam UMC Locatie VUMC",
+          "geoPoint": {
+            "lat": 52.37403,
+            "lon": 4.88969
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "1081HV"
+        },
+        {
+          "city": "Brzozów",
+          "country": "Poland",
+          "facility": "Szpital Specjalistyczny W Brzozowie Podkarpacki Osrodek Onkologiczny Im.Ks.B.Markiewicza",
+          "geoPoint": {
+            "lat": 49.69501,
+            "lon": 22.01926
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "36-200"
+        },
+        {
+          "city": "Warsaw",
+          "country": "Poland",
+          "facility": "Narodowy Instytut Onkologii Im. Marii Sklodowskiej-Curie Panstwowy Instytut Badawczy",
+          "geoPoint": {
+            "lat": 52.22977,
+            "lon": 21.01178
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "02-781"
+        },
+        {
+          "city": "Wroclaw",
+          "country": "Poland",
+          "facility": "Lower Silesian Oncology Centre",
+          "geoPoint": {
+            "lat": 51.10286,
+            "lon": 17.03006
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "53439"
+        },
+        {
+          "city": "L'Hospitalet Del Llobregat",
+          "country": "Spain",
+          "facility": "Hospital Duran i Reynals",
+          "status": "RECRUITING",
+          "zip": "08908"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario 12 de Octubre",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "status": "RECRUITING",
+          "zip": "28041"
+        },
+        {
+          "city": "Valencia",
+          "country": "Spain",
+          "facility": "Hospital Clinico De Valencia (INCLIVA)",
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          },
+          "status": "RECRUITING",
+          "zip": "46010"
+        },
+        {
+          "city": "Leicester",
+          "country": "United Kingdom",
+          "facility": "Leicester Royal Infirmary",
+          "geoPoint": {
+            "lat": 52.6386,
+            "lon": -1.13169
+          },
+          "status": "RECRUITING",
+          "zip": "LE1 5WW"
+        },
+        {
+          "city": "Newcastle upon Tyne",
+          "country": "United Kingdom",
+          "facility": "Freeman Hospital",
+          "geoPoint": {
+            "lat": 54.97328,
+            "lon": -1.61396
+          },
+          "status": "RECRUITING",
+          "zip": "NE7 7DN"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is open to adults with advanced small cell lung cancer and other neuroendocrine cancers. The study has 2 parts. The purpose of Part 1 is to find a suitable dose of a combination study treatment, obrixtamig and ZL-1310. The purpose of Part 2 is to see how obrixtamig and ZL-1310 is tolerated when given with another medicine called a checkpoint inhibitor. Another purpose is to check whether the study treatment can stop the cancer from growing and keep it stable. Obrixtamig and ZL-1310 are being developed to help the immune system fight cancer.\n\nIn Part 1, participants get obrixtamig and ZL-1310. In Part 2, participants get obrixtamig and ZL-1310 with a checkpoint inhibitor. Part 2 is only open to people with advanced small cell lung cancer. All study treatments are given as infusions into a vein.\n\nThe study does not have a fixed duration. Participants can receive study treatment for up to 2 years if they benefit from treatment and can tolerate it. Participants visit the study site regularly, with some overnight stays required. During this time, doctors regularly check for health problems that could be caused by the study treatment. They also monitor the size of the tumour(s) and take laboratory tests."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 60,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion criteria:\n\nFor Part 1\n\n1. Diagnosed with locally advanced, metastatic or relapsed cancer of the following histologies:\n\n   * Small cell lung carcinoma (SCLC)\n   * Large cell neuroendocrine lung carcinoma (LCNEC-L)\n   * Extrapulmonary neuroendocrine carcinoma (epNEC) of small or large cell histology\n2. Patients with tumours with mixed histologies for any above type are eligible only if the neuroendocrine carcinoma/small cell component is predominant and represents at least 50% of the overall tumour tissue\n3. Patients for whom no therapy of proven efficacy exists or who are not eligible for established treatment options. Patients must have exhausted available treatment options known to prolong survival for their disease. Previous therapies should include at least one line of platinum-based chemotherapy, unless there is a documented medical reason not to use platinum\n\n   For Part 2\n4. Histologically or cytologically confirmed extended stage small cell lung cancer (ES-SCLC) (excluding combined histologies) using the American Joint Committee on Cancer (AJCC) tumour node metastasis staging system combined with Veterans Administration Lung Study Group (VALG)'s two stage classification scheme.\n5. Patients must have received no prior systemic therapy for ES-SCLC. Participants with prior chemoradiotherapy for Limited stage small cell lung cancer (LS-SCLC) must have been treated with curative intent and had a treatment-free interval of at least 6 months after the last chemotherapy, radiotherapy, or chemoradiotherapy before diagnosis of ES-SCLC to be eligible\n\n   For both Part 1 and Part 2\n6. Signed and dated written informed consent in accordance with International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use - Good Clinical Practice (ICH-GCP) and local legislation prior to any trial-specific procedures, sampling, or analyses\n7. Male or female participants ≥18 years old and at least at the legal age of consent in countries where it is greater than 18 years at the time of signature of the informed consent form (ICF)\n8. Willing and able to comply with scheduled visits, treatment schedule, the planned trial assessments, laboratory tests, restrictions regarding prohibited medications, lifestyle restrictions, and other requirements related to the trial. This includes that they are able to understand and follow trial-related instructions\n9. Further inclusion criteria apply.\n\nExclusion criteria:\n\n1. Serious concomitant disease or medical condition such as neurologic, psychiatric (including substance use disorder), active ulcers (gastrointestinal tract or skin) or laboratory abnormalities that may negatively impact patient safety during trial participation, affect compliance with trial requirements or invalidate assessments relevant for the investigation of the safety and preliminary efficacy of the investigational drugs\n2. Patients with a diagnosis of Merkel cell carcinoma or medullary thyroid cancer\n3. Presence of leptomeningeal disease and/or carcinomatous meningitis\n4. Known hypersensitivity to the trial drugs or their excipients, prior severe, life-threatening hypersensitivity reaction(s) to monoclonal antibodies, or significant risk of allergic or anaphylactic reaction(s) to any of the investigated drug products according to the investigator's judgement\n5. Participants who experienced severe, life-threatening immune-mediated adverse events, e.g. serious Grade 3 or higher immune-related adverse event (imAE) or infusion-related reactions, that led to permanent discontinuation while on treatment with immuno-oncology agents\n6. Persistent toxicity from previous treatments that has not resolved to ≤ Common Terminology Criteria for Adverse Events (CTCAE) Grade 1 (except for alopecia, asthenia/fatigue, amenorrhea/menstrual disorders, CTCAE Grade 2 peripheral neuropathy, and CTCAE Grade 2 endocrinopathies controlled by replacement therapy, and toxicities, which are considered irreversible but stable for at least 4 weeks, per investigator judgment)\n7. Therapy with any of the following types of treatments or drugs within the noted time intervals prior to IMP administration: At any time: treatment with delta-like ligand 3 (DLL3)-targeting therapies or received more than 30 Gy of thoracic radiotherapy.\n8. Prior organ or tissue allograft\n9. Further exclusion criteria apply.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "DAREON®-36: A Study to Test Obrixtamig in Combination With ZL-1310 in People With Advanced Small Cell Lung Cancer or Other Neuroendocrine Cancers",
+      "nctId": "NCT07707895",
+      "officialTitle": "A Phase Ib/II, Open-label, Safety and Tolerability Trial of Obrixtamig in Combination With ZL-1310 in Patients With Poorly Differentiated NEC",
+      "orgStudyIdInfo": {
+        "id": "1438-0036"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "[name removed]"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "WHO International Clinical Trials Registry Platform (ICTRP)",
+          "id": "U1111-1334-0148",
+          "type": "REGISTRY"
+        },
+        {
+          "domain": "CTIS",
+          "id": "2026-525634-27",
+          "type": "REGISTRY"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "accessCriteria": "For study documents -upon signing of a 'Document Sharing Agreement'. For study data -1. after the submission and approval of the research proposal (checks will be performed by the sponsor and/or the independent review panel, including checking that the planned analysis does not compete with sponsor's publication plan); 2. and upon signing of a legal agreement.",
+      "description": "Clinical studies sponsored by [name removed], phases I to IV, interventional and non-interventional, are in scope for sharing of the raw clinical study data and clinical study documents. Exceptions might apply, e.g. studies in products where [name removed] is not the license holder; studies regarding pharmaceutical formulations and associated analytical methods, and studies pertinent to pharmacokinetics using human biomaterials; studies conducted in a single center or targeting rare diseases (in case of low number of patients and therefore limitations with anonymization). For more details refer to: https://www.clinicalstudies.boehringer-ingelheim.com/msw/datasharing",
+      "infoTypes": [
+        "SAP",
+        "ICF",
+        "CSR"
+      ],
+      "ipdSharing": "YES",
+      "timeFrame": "One year after the approval has been granted by major Regulatory Authorities and after the primary manuscript has been accepted for publication, or after termination of the development program.",
+      "url": "https://www.clinicalstudies.boehringer-ingelheim.com/msw/datasharing"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Part 1: The occurrence of dose limiting toxicities (DLTs) during the DLT evaluation period",
+          "timeFrame": "6 weeks from the first administration of study medication."
+        },
+        {
+          "measure": "Part 2: The occurrence of treatment-emergent adverse events (AEs) leading to trial medication discontinuation or dose modification",
+          "timeFrame": "Up to 24 months."
+        },
+        {
+          "description": "Progression-free survival (PFS) is defined as the time from first investigational medicinal product (IMP) administration until the earliest date of disease progression according to Response Evaluation Criteria In Solid Tumours (RECIST 1.1) based on investigator assessments or death from any cause, whichever occurs first.",
+          "measure": "Part 2: PFS rate at 6 months",
+          "timeFrame": "At 6 months."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Part 1 and Part 2: Occurrence of treatment-emergent DLTs",
+          "timeFrame": "Up to 24 months."
+        },
+        {
+          "measure": "Part 1 and Part 2: Occurrence of treatment-emergent adverse event of special interest (AESIs)",
+          "timeFrame": "Up to 24 months."
+        },
+        {
+          "description": "AEs CTCAE = Adverse events Common Terminology Criteria for Adverse Events",
+          "measure": "Part 1 and Part 2: Occurrence of treatment-emergent AEs CTCAE Grade ≥3",
+          "timeFrame": "Up to 24 months."
+        },
+        {
+          "description": "OR is defined as a best overall response of confirmed complete response (CR) or confirmed partial response (PR) according to RECIST 1.1 (based on investigator assessments) from the first IMP administration until the earliest date of disease progression, death, last evaluable tumour assessment before the start of the next line of anti-cancer treatment, loss to follow-up, or withdrawal of consent.",
+          "measure": "Part 1 and Part 2: Objective response (OR)",
+          "timeFrame": "Up to 24 months."
+        },
+        {
+          "description": "DoR is defined as the time from the first documented objective response (OR) according to RECIST 1.1 until the earliest date of disease progression or death among patients with confirmed objective response based on investigator assessments.",
+          "measure": "Part 1 and Part 2: Duration of response (DoR)",
+          "timeFrame": "Up to 24 months."
+        },
+        {
+          "description": "DC is defined as best overall response of complete response (CR) or partial response (PR) or stable disease (SD) where best overall response is defined according to RECIST version 1.1 based on investigator assessments from the first IMP administration until the earliest date of disease progression, death or last evaluable tumour assessment before start of the next line of anti-cancer treatment, loss to follow-up or withdrawal of consent.",
+          "measure": "Part 1 and Part 2: Disease control (DC)",
+          "timeFrame": "Up to 24 months."
+        },
+        {
+          "description": "PFS is defined as the time from first IMP administration until the earliest date of disease progression according to RECIST 1.1 based on investigator assessments or death from any cause, whichever occurs first.",
+          "measure": "Part 1: Progression-free survival (PFS)",
+          "timeFrame": "Up to 24 months."
+        },
+        {
+          "measure": "Part 2: Occurrence of DLTs during the DLT evaluation period",
+          "timeFrame": "6 weeks from the first administration of study medication."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Related Info",
+          "url": "https://www.clinicalstudies.boehringer-ingelheim.com/msw/datatransparency"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "UNKNOWN",
+          "name": "Zai Lab"
+        }
+      ],
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "[name removed]"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2030-04-26",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-12-08",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-12-07",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2030-04-26",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-11-03",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-12",
+      "studyFirstPostDateStruct": {
+        "date": "2026-07-16",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-07-13",
+      "studyFirstSubmitQcDate": "2026-07-13"
+    }
+  }
+}

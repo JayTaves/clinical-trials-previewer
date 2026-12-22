@@ -1,0 +1,235 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients assigned to chemoimmunotherapy group would receive 4 to 6 cycles of standard chemoimmunotherapy followed by immunotherapy maintenance to 2 years.",
+          "interventionNames": [
+            "Drug: Chemoimmunotherapy"
+          ],
+          "label": "Chemoimmunotherapy group",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Patients assigned to chemoimmunotherapy group would receive 4 to 6 cycles of standard chemoimmunotherapy followed by radiotherapy to all residual lesions and immunotherapy maintenance to 2 years.",
+          "interventionNames": [
+            "Radiation: Radiotherapy to all residual lesions",
+            "Drug: Chemoimmunotherapy"
+          ],
+          "label": "Chemoimmunotherapy with radiotherapy group",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Chemoimmunotherapy with radiotherapy group"
+          ],
+          "description": "Patients assigned to chemoimmunotherapy with radiotherapy group would first receive PET-CT and cranial contrasted MRI to ascertain residual lesions. All residual lesions would be irradiated in a hypofractionated manner.",
+          "name": "Radiotherapy to all residual lesions",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "Chemoimmunotherapy group",
+            "Chemoimmunotherapy with radiotherapy group"
+          ],
+          "description": "atients assigned to chemoimmunotherapy group would receive 4 to 6 cycles of chemoimmunotherapy followed by consolidative immunotherapy",
+          "name": "Chemoimmunotherapy",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "small-cell lung cancer",
+        "extensive-stage",
+        "radiotherapy",
+        "residual lesion"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Hefei",
+          "country": "China",
+          "facility": "Anhui Provincial Hospital",
+          "geoPoint": {
+            "lat": 31.86389,
+            "lon": 117.28083
+          },
+          "state": "Anhui",
+          "status": "RECRUITING",
+          "zip": "230011"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Extensive-stage small-cell lung cancer is a lethal malignancy with an extremely poor prognosis. First-line chemotherapy could only achieve an overall survival of approximately 10 months. CREST study demonstrated that the addition of thoracic radiotherapy to the patients who responded to chemotherapy could increase the 2-year survival rate from 3% to 13%. CASPIAN and IMpower 133 trials have established the standard modality of first-line chemoimmunotherapy for extensive-stage small-cell lung cancer and prolonged the overall survival to 13 months. Both the addition of thoracic radiotherapy and immunotherapy to chemotherapy were able to improve the survival. Recently, several retrospective studies have demonstrated the effectiveness and safety of the combination of thoracic radiotherapy and chemoimmunotherapy. In a prospective study, 4-6 cycles of first-line chemotherapy with Adebrelimab followed by thoracic radiotherapy achieved the progression-free survival of 10.1 months and overall survival of 21.4 months, which was longer than chemoimmunotherapy. Another study demonstrated not only thoracic radiotherapy, but also radiotherapy to metastatic lesions could ameliorate survival. Therefore, we supposed that whether radiotherapy to all residual lesions after first-line chemoimmunotherapy could further improve survival for patients with extensive-stage small-cell lung cancer.",
+      "detailedDescription": "Trial design: To enroll 150 patients diagnosed with extensive-stage small-cell lung cancer to receive first-line chemoimmunotherapy with or without radiotherapy to all residual lesions.\n\nPrimary endpoint: Progression-free Survival Secondary endpoint: Overall Survival, Objective Response Rate, Duration of Response, Disease Control Rate.\n\nRandomization: All the enrolled patients would be randomly assigned to chemoimmunotherapy group and chemoimmunotherapy with radiotherapy group using random table method.\n\nAll enrolled patients with accordance to the inclusion criteria would first receive 4 to 6 cycles of chemoimmunotherapy (etoposide and cisplatin \\&amp; carboplatin with Adebrelimab). Then patients who were evaluated as partial response or stable disease would be assigned randomly to receive radiotherapy to all residual lesions followed by Adebrelimab maintenance or only Adebrelimab maintenance up to 2 years.\n\nChemoimmunotherapy: Etoposide 80-100mg/m2 day 1, 2, 3 and cisplatin 75-80mg/m2 day 1 \\&amp; carboplatin AUC 5 day 1 and Adebrelimab 1200mg day 1 q3w totally 4 to 6 cycles.\n\nImmunotherapy maintenance: Adebrelimab 1200mg q3w to 2 year or disease progression \\&amp; untolerated toxicity.\n\nResponse evaluation: After 4 to 6 cycles of chemoimmunotherapy, patients would undertake response evaluation according to RECIST criteria. These patients who were evaluated as partial response and stable disease could be included into the study and receive randomization.\n\nRadiotherapy to residual lesions: Patients assigned to chemoimmunotherapy with radiotherapy group would first receive PET-CT and cranial contrasted MRI to ascertain residual lesions. All residual lesions would be irradiated in a hypofractionated manner. Radiotherapy should be completed in two weeks. The suggested dose fraction for different lesion was as follows:\n\nThoracic lesion: 40Gy/10f Cranial lesion: Hippocamps-sparing whole brain irradiation of 30Gy/10f with or without simultaneous integrated lesion boost of 40Gy/10f Hepatic or adrenal lesion: 40Gy/10f Osseous lesion: 30Gy/10f or 40Gy/10f Dose constraint to organs at risk could be referred to QUANTEC criteria (30Gy/10f) and Timmerman's sheet (40Gy/10f) Follow-up: Patients should be follow-up every three months right after the completion of the final cycle of immunotherapy to 3 years after that. Then follow-up every half year is allowed to 5 years. After 5 years, follow-up every year is appropriate. In follow-up, chest CT and abdominal ultrasonography should be implemented. Cranial MRI should be performed every half year. Bone scan should be undertaken every year for all patients."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "All enrolled patients with accordance to the inclusion criteria would first receive 4 to 6 cycles of chemoimmunotherapy (etoposide and cisplatin \\& carboplatin with Adebrelimab). Then patients who were evaluated as partial response or stable disease would be assigned randomly to receive radiotherapy to all residual lesions followed by Adebrelimab maintenance or only Adebrelimab maintenance up to 2 years.",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 150,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 18-70 years old;\n* ECOG 0-1;\n* Adequate organ function to tolerate chemotherapy, immunotherapy and radiotherapy;\n* Small-cell lung cancer;\n* Extensive stage confirmed by cranial MRI, chest CT, abdominal ultrasonograph, bone scan or cranial MRI and PET-CT;\n* Signature of inform consent.\n\nExclusion Criteria:\n\nYounger than 18 years old or older than 70 years old;\n\n* ECOG\\&gt;1;\n* Inadequate organ function to tolerate chemotherapy, immunotherapy and radiotherapy;\n* Non-small cell lung cancer and other neuroendocrine carcinoma including typical or atypical carcinoid, large-cell neuroendocrine carcinoma;\n* Limited stage confirmed by cranial MRI, chest CT, abdominal ultrasonograph, bone scan or cranial MRI and PET-CT;\n* No signature of inform consent.",
+      "healthyVolunteers": false,
+      "maximumAge": "70 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Radiotherapy to All Residual Lesions After Chemoimmunotherapy",
+      "nctId": "NCT06479473",
+      "officialTitle": "Chemoimmunotherapy Followed by All-residual-lesions Radiotherapy for Extensive-stage Small-cell Lung Cancer: A Phase I/II Trial",
+      "orgStudyIdInfo": {
+        "id": "2024-ky236"
+      },
+      "organization": {
+        "class": "OTHER_GOV",
+        "fullName": "Anhui Provincial Hospital"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "The survival time from diagnose of the disease to progression of the disease",
+          "measure": "Progression-free Survival",
+          "timeFrame": "3 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The survival time from diagnose of the disease to death",
+          "measure": "Overall Survival",
+          "timeFrame": "3 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER_GOV",
+        "name": "Anhui Provincial Hospital"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Anhui Provincial Hospital",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2026-03-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-08-09",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-08-07",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2025-03-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2024-06-01",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-08",
+      "studyFirstPostDateStruct": {
+        "date": "2024-06-28",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-06-24",
+      "studyFirstSubmitQcDate": "2024-06-24"
+    }
+  }
+}

@@ -1,0 +1,396 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D004317",
+          "term": "Doxorubicin"
+        },
+        {
+          "id": "D003630",
+          "term": "Daunorubicin"
+        },
+        {
+          "id": "D018943",
+          "term": "Anthracyclines"
+        },
+        {
+          "id": "D009279",
+          "term": "Naphthacenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D000617",
+          "term": "Aminoglycosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D003520",
+          "term": "Cyclophosphamide"
+        },
+        {
+          "id": "D010752",
+          "term": "Phosphoramide Mustards"
+        },
+        {
+          "id": "D009588",
+          "term": "Nitrogen Mustard Compounds"
+        },
+        {
+          "id": "D009150",
+          "term": "Mustard Compounds"
+        },
+        {
+          "id": "D006846",
+          "term": "Hydrocarbons, Halogenated"
+        },
+        {
+          "id": "D063088",
+          "term": "Phosphoramides"
+        },
+        {
+          "id": "D009943",
+          "term": "Organophosphorus Compounds"
+        },
+        {
+          "id": "D010078",
+          "term": "Oxazines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C075609",
+          "term": "PE regimen"
+        },
+        {
+          "id": "D015251",
+          "term": "Epirubicin"
+        },
+        {
+          "id": "D007069",
+          "term": "Ifosfamide"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Every 3 weeks intravenous cisplatin plus etoposide",
+          "interventionNames": [
+            "Drug: Cisplatin + etoposide"
+          ],
+          "label": "A",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Every 3 weeks intravenous epirubicin plus ifosfamide plus etoposide",
+          "interventionNames": [
+            "Drug: Epirubicin + ifosfamide + etoposide"
+          ],
+          "label": "B",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "A"
+          ],
+          "description": "Cisplatin 90 mg/m² day 1, every 3 weeks\n\nEtoposide 100 mg/m² days 1-3, every 3 weeks",
+          "name": "Cisplatin + etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "B"
+          ],
+          "description": "Epirubicin 60 mg/m² day 1, every 3 weeks\n\nIfosfamide (+ uromitexan) 1.5 g/m² days 1-3, every 3 weeks\n\nEtoposide 100 mg/m² days 1-3, every 3 weeks",
+          "name": "Epirubicin + ifosfamide + etoposide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Carcinoma, Extensive Disease"
+      ],
+      "keywords": [
+        "Small cell lung carcinoma",
+        "Chemotherapy",
+        "Phase III randomised study"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Brussels",
+          "country": "Belgium",
+          "facility": "Department of Intensive Care Unit and Thoracic Oncology Institut Jules Bordet",
+          "geoPoint": {
+            "lat": 50.85045,
+            "lon": 4.34878
+          },
+          "zip": "1000"
+        },
+        {
+          "city": "Lille",
+          "country": "France",
+          "facility": "Department of Pneumology CHRU Lille",
+          "geoPoint": {
+            "lat": 50.63391,
+            "lon": 3.05512
+          }
+        },
+        {
+          "city": "Athens",
+          "country": "Greece",
+          "facility": "Hellenic Cancer Institute - St Savas Oncology Hospital",
+          "geoPoint": {
+            "lat": 37.98376,
+            "lon": 23.72784
+          }
+        },
+        {
+          "city": "Valencia",
+          "country": "Spain",
+          "facility": "Medical Oncology Hospital de Sagunto",
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to determine if a cisplatin-etoposide regimen improves survival in comparison to a regimen containing etoposide and without platinum derivative."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 361,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histological or cytological diagnosis of small-cell lung cancer\n* Extensive disease (i.e. a disease with distant metastases or that cannot be included in a single irradiation field incorporating primary tumour, mediastinum and supraclavicular lymph node(s))\n* Availability for participating in the detailed follow-up of the protocol\n* Presence of an evaluable or measurable lesion\n* Informed consent\n\nExclusion Criteria:\n\n* Prior treatment with chemotherapy, radiotherapy or surgery\n* Performance status \\< 60 on the Karnofsky scale\n* A history of prior malignant tumor, except non-melanoma skin cancer or in situ carcinoma of the cervix or a cured cancer (defined as a disease-free interval \\> 5 years)\n* White blood cells \\< 4000/mm3\n* Platelets \\< 100000/mm3\n* Serum bilirubin \\> 1.5 mg/100 ml\n* Serum creatinine \\> 1.3 mg/100 ml and creatinine clearance \\<60 ml/min\n* Recent myocardial infarction (less than 3 months prior to date of diagnosis)\n* Congestive cardiac failure or cardiac arrhythmia uncontrolled by medical treatment\n* Uncontrolled infectious disease\n* Serious medical or psychological factors which may prevent adherence to the treatment schedule",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Randomized Study of Cisplatin-Etoposide Versus an Etoposide Regimen Without Cisplatin in Extensive Small-Cell Lung Cancer",
+      "nctId": "NCT00658580",
+      "officialTitle": "A Phase III Randomized Study Comparing A Chemotherapy With Cisplatin And Etoposide To A Etoposide Regimen Without Cisplatin For Patients With Extensive Small-Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "ELCWP 01994"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "European Lung Cancer Working Party"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Survival",
+          "timeFrame": "Survival will be dated from the day of randomisation until death or last follow up"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Response rate",
+          "timeFrame": "Every 3 cycles of chemotherapy"
+        },
+        {
+          "measure": "Toxicity",
+          "timeFrame": "After every cycle of chemotherapy"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Berghmans T, Scherpereel A, Meert AP, Giner V, Lecomte J, Lafitte JJ, Leclercq N, Paesmans M, Sculier JP; European Lung Cancer Working Party (ELCWP). A Phase III Randomized Study Comparing a Chemotherapy with Cisplatin and Etoposide to a Etoposide Regimen without Cisplatin for Patients with Extensive Small-Cell Lung Cancer. Front Oncol. 2017 Sep 19;7:217. doi: 10.3389/fonc.2017.00217. eCollection 2017.",
+          "pmid": "28975084",
+          "type": "DERIVED"
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "Click here for more information on the protocol",
+          "url": "http://www.elcwp.org"
+        },
+        {
+          "label": "Trials registry of the French National Cancer Institute",
+          "url": "http://www.e-cancer.fr"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "European Lung Cancer Working Party"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2015-02",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2015-02-12",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2015-02-11",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2013-12",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2000-04"
+      },
+      "statusVerifiedDate": "2015-02",
+      "studyFirstPostDateStruct": {
+        "date": "2008-04-15",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2008-04-11",
+      "studyFirstSubmitQcDate": "2008-04-14"
+    }
+  }
+}

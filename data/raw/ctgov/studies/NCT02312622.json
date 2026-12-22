@@ -1,0 +1,363 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D016543",
+          "term": "Central Nervous System Neoplasms"
+        },
+        {
+          "id": "D009423",
+          "term": "Nervous System Neoplasms"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D001941",
+          "term": "Breast Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D001932",
+          "term": "Brain Neoplasms"
+        },
+        {
+          "id": "D001943",
+          "term": "Breast Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C581703",
+          "term": "etirinotecan pegol"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients with non-small cell lung carinoma (NSCLC) will receive pegylated irinotecan intravenously (IV) over 90 minutes every 21 days in the absence of disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: Pegylated Irinotecan"
+          ],
+          "label": "Cohort A - Pegylated Irinotecan to treat NSCLC",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients with small cell lung carinoma (SCLC) will receive pegylated irinotecan intravenously (IV) over 90 minutes every 21 days in the absence of disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: Pegylated Irinotecan"
+          ],
+          "label": "Cohort B - Pegylated Irinotecan to treat SCLC",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients with metastatic breast cancer (MBC) to brain will receive pegylated irinotecan intravenously (IV) over 90 minutes every 21 days in the absence of disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: Pegylated Irinotecan"
+          ],
+          "label": "Cohort C - Pegylated Irinotecan to treat mBC",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Cohort A - Pegylated Irinotecan to treat NSCLC",
+            "Cohort B - Pegylated Irinotecan to treat SCLC",
+            "Cohort C - Pegylated Irinotecan to treat mBC"
+          ],
+          "description": "Administered intravenously (IV) at 145 mg/m² as monotherapy once every 21 days (1 cycle)",
+          "name": "Pegylated Irinotecan",
+          "otherNames": [
+            "NKTR-102",
+            "PEG-irinotecan",
+            "etirinotecan pegol"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Stage IV Non-small Cell Lung Cancer (NSCLC)",
+        "Recurrent Non-small Cell Lung Cancer (NSCLC)",
+        "Extensive-stage Small Cell Lung Cancer (SCLC)",
+        "Recurrent Small Cell Lung Cancer (SCLC)",
+        "Tumors Metastatic to Brain",
+        "Metastatic Breast Cancer (mBC)"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Stanford",
+          "country": "United States",
+          "facility": "Stanford University, School of Medicine",
+          "geoPoint": {
+            "lat": 37.42411,
+            "lon": -122.16608
+          },
+          "state": "California",
+          "zip": "94305"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This phase 2 trial evaluates how well pegylated irinotecan (NKTR-102) works in treating patients with non-small cell lung cancer (NSCLC), small cell lung cancer (SCLC), or breast cancer (mBC) that has spread to the brain and does not respond to treatment. Pegylated irinotecan may stop the growth of tumor cells by blocking some of the enzymes needed for cell growth.",
+      "detailedDescription": "Primary Objective:\n\nFor cohort A and Cohort C, to determine the central nervous system (CNS) disease control rate (number of patients with stable disease or partial response or complete response / total number of treated patients) at 12 weeks following treatment with etirinotecan pegol in patients with advanced non-small cell lung cancer (NSCLC) or with metastatic brain cancer (mBC) with refractory brain metastases\n\nSecondary Objectives:\n\nCohorts A and C:\n\n* To measure the overall disease control rate and response rate for patients receiving study therapy\n* To measure the systemic (non-CNS) disease control rate and response rate for patients receiving study therapy\n* To observe the progression free survival of the study population\n* To observe the overall survival of the study population\n\nCohort B:\n\n• To observe CNS and systemic disease control in small cell lung cancer (SCLC)\n\nCohorts A, B and C:\n\n• To determine the safety profile of etirinotecan pegol"
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 27,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* At least 18 years of age.\n* Life expectancy of 3 months or longer.\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0, 1, or 2.\n\nAdvanced or refractory cancer, consisting of\n\n* Metastatic breast cancer (mBC) for which single-agent cytotoxic chemotherapy is indicated. OR\n* Histologically-proven metastatic lung cancer:\n\n  * Non-small cell lung cancer (NSCLC) as Stage IV disease or recurrent metastatic disease \\[per lung cancer tumor, node and metastasis (TNM) classification system, 7th ed\\] (Cohort A) OR\n  * Small cell lung cancer (SCLC) as extensive stage or recurrent metastatic disease (cohort B), including tumors with mixed small cell and non-small cell elements.\n\nPrior chemotherapy (at least one of the following):\n\n* At least one line of prior systemic chemotherapy\n* At least one line of prior targeted treatment for metastatic disease Adjuvant systemic chemotherapy within prior 6 months Prior treatment for metastatic breast cancer (mBC) must have included taxane-based regimen\n\nPrior chemotherapy, including other investigational therapy, has been completed prior to initiation of study treatment, according to the following:\n\n* ≥ 2 weeks if immediately preceding treatment was chemotherapy/targeted therapy administered on a daily or weekly schedule\n* ≥ 3 weeks if immediately preceding treatment was chemotherapy/targeted therapy administered every 2 weeks\n* ≥ 4 weeks if immediately preceding treatment was chemotherapy/targeted therapy administered every 3 weeks Previously received at least one CNS directed treatment (such as surgery or radiation) OR not be eligible for CNS stereotactic radiosurgery Measurable CNS disease, either previously untreated (not counting systemic therapy), or progressed following previous radiation treatment. Lesions that have progressed after prior radiosurgery should not be selected as measurable disease if they are suspected of being radionecrosis.\n\nThe following measurement criteria are required, as visualized by contrast-enhanced MRI with slice thickness of ≤ 1.5 mm, unless absence of contrast or thicker slices is specifically authorized by Protocol Director. Measurements do not include tumor edema.\n\n* At least one CNS tumor measuring ≥ 10 mm in longest diameter, OR\n* At least one CNS tumor measuring 5-9 mm in longest diameter, plus one or two additional CNS tumors measuring ≥ 3 mm in longest diameter, for which the sum of the longest diameters is ≥ 10 mm. Additional tumors are not exclusionary.\n\nAdequate organ function as evidenced by:\n\n* Absolute neutrophil count (ANC) ≥ 1.5 x 10e9/L without G-CSF (filgrastim, pegfilgrastim, or equivalent) support within 7 days\n* Hemoglobin (Hgb) ≥ 9.0 g/dL (90 g/L) without blood transfusion within 7 days\n* Platelet count ≥ 100 x 10e9/L without platelet transfusion within 7 days\n* Bilirubin ≤ 1.5 X upper limit of normal (ULN), except for patients with documented history of Gilbert's disease who may have DIRECT bilirubin ≤ 1.5 X ULN\n* Alanine aminotransferase (ALT) ≤ 2.5 X ULN, except ≤ 5 X ULN for patients with liver metastases\n* Aspartate aminotransferase (AST) ≤ 2.5 X ULN, except ≤ 5 X ULN for patients with liver metastases\n* Serum creatinine ≤ 1.5 X ULN; or calculated creatinine clearance ≥ 50 mL/min (using Cockcroft-Gault formula), or measured creatinine clearance ≥ 50 mL/min.\n\nExclusion Criteria:\n\n* Previous treatment with a camptothecin derivative (eg, irinotecan, topotecan, and investigational agents including but not limited to exatecan, rubitecan, gimatecan, karenitecin, SN38 investigational agents, EZN 2208, SN 2310, and AR 67) is not allowed\n* Patients may not have a known history of leptomeningeal disease, as diagnosed by positive CSF cytology, unless prospective permission for enrollment is granted from the sponsor and the PI\n* Patients may not have had major surgery or radiotherapy (therapeutic and/or palliative) within 14 days prior to initiation of study treatment, including CNS-directed radiation therapy. Minor procedures, such as tumor biopsy, thoracentesis, or intravenous catheter placement are allowed with no waiting period\n* Patients may not have the following co morbid disease or concurrent illness:\n\n  * Chronic or acute gastrointestinal (GI) disorders resulting in diarrhea of any severity grade; patients may not use chronic anti-diarrheal supportive care (more than 3 days/week) to control diarrhea in the 28 days prior to first dose of investigational drug. (exception: anti-diarrheal medications used to control symptoms from a medication that will be discontinued prior to study are allowed with a 7 day washout before study therapy, for example loperamide for erlotinib-associated diarrhea)\n  * Known cirrhosis, defined as Child Pugh class A or higher liver disease\n  * Other active malignancy, except for non melanoma skin cancer and carcinoma in situ (of the cervix or bladder)\n  * Any other severe/uncontrolled inter current illness or significant co morbid conditions that in the opinion of the investigator would impair study participation or cooperation\n* Patients may not have a known allergy or hypersensitivity to any of the components of the investigational therapy, including polyethylene glycol (PEG) or topoisomerase inhibitors\n* Patients may not be receiving the following medications at the time of first dose of investigational drug:\n\n  * Pharmacotherapy for known hepatitis B or C, tuberculosis, or human immunodeficiency virus (HIV)\n  * Any of the following enzyme inducing anti epileptic medications (EIAEDs): phenytoin, carbamazepine, oxcarbazepine, phenobarbital\n  * Other chemotherapy, hormonal therapy, immunotherapy, other investigational agents, or biologic agents for the treatment of cancer except for bisphosphonates or denosumab\n* Pregnant or nursing patients will be excluded from the study",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Phase 2 Etirinotecan Pegol in Refractory Brain Metastases & Advanced Lung Cancer / Metastatic Breast Cancer",
+      "nctId": "NCT02312622",
+      "officialTitle": "A Phase 2 Study of Etirinotecan Pegol (NKTR-102) in Patients With Refractory Brain Metastases and Advanced Lung Cancer or Metastatic Breast Cancer (MBC)",
+      "orgStudyIdInfo": {
+        "id": "IRB-30982"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Stanford University"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "CTRP (Clinical Trial Reporting Program)",
+          "id": "NCI-2014-02101",
+          "type": "REGISTRY"
+        },
+        {
+          "domain": "OnCore",
+          "id": "LUN0067",
+          "type": "OTHER"
+        },
+        {
+          "domain": "Stanford University IRB",
+          "id": "IRB-30982",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Central nervous system (CNS) disease control (DC) is defined as a complete response (CR); partial response (PR); or stable disease (SD). The outcome is reported as the number and percentage of participants who achieve DC, a number without dispersion.\n\nResponse criteria are as follows. Note that any lesion less than 10 mm in longest diameter (LD) is considered unchanged unless there is a ≥ 3 mm change in the sum of the LDs.\n\n* CR = Disappearance of all target lesions, sustained for ≥ 4 weeks with no new lesions; clinical condition stable or improved\n* PR = ≥ 30% decrease in target lesion LD and no new lesions, sustained for ≥ 4 weeks; clinical condition stable or improved\n* PD (progressive disease) = Any of 20% increase in target lesion LD; increase in T2/FLAIR non-enhancing lesions; any new lesions; non-target progression; or clinical deterioration\n* SD = Neither PR or PD",
+          "measure": "Central Nervous System (CNS) Disease Control Rate (Cohort A and C)",
+          "timeFrame": "At 12 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Overall disease control (DC) rate is defined as the sum in a cohort of the numbers of participants achieving complete response (CR); partial response (PR); or stable disease (SD), divided by the number of patients in that cohort. For this outcome, \"overall\" means all body systems, not just the central nervous system (CNS). The outcome is reported as DC rate, a number without dispersion.\n\nResponse criteria are as follows. Note that any lesion \\<10 mm in longest diameter (LD) is considered unchanged unless there is a ≥3 mm change in the sum of the LDs.\n\n* CR = Disappearance of all target lesions, sustained for ≥4 weeks with no new lesions; clinical condition stable or improved\n* PR = ≥30% decrease in target lesion LD \\& no new lesions, sustained for ≥ 4 weeks; clinical condition stable or improved\n* PD = Any of: 20% increase in target lesion LD; increase in T2/FLAIR non-enhancing lesions; any new lesions; non-target progression; or clinical deterioration\n* SD = Neither PR or PD",
+          "measure": "Overall Disease Control Rate (Cohort A and C)",
+          "timeFrame": "At 12 weeks"
+        },
+        {
+          "description": "Overall response by subject (OR) is defined as the lower assessment between the central nervous system response and the systemic response. Response is defined as either complete response (CR) or partial response (PR). The outcome is reported as the number and percentage of participants who achieve OR, a number without dispersion.\n\nResponse criteria are as follows. Note that any lesion \\< 10 mm in longest diameter (LD) is considered unchanged unless there is a ≥ 3 mm change in the sum of the LDs.\n\n* CR = Disappearance of all lesions, sustained for ≥ 4 weeks with no new lesions; clinical condition stable or improved\n* PR = ≥ 30% decrease in target lesion LD \\& no new lesions, sustained for ≥ 4 weeks; clinical condition stable or improved\n* PD = Any of: 20% increase in target lesion LD; increase in T2/FLAIR non-enhancing lesions; any new lesions; non-target progression; or clinical deterioration\n* SD = Neither PR or PD",
+          "measure": "Overall Response Rate (Cohort A and C)",
+          "timeFrame": "At 12 weeks"
+        },
+        {
+          "description": "Systemic (ie, non-central nervous system) disease control (DC) rate by cohort is defined as the number of patients with complete response (CR) + partial response (PR) + stable disease (SD), divided by the total number of patients. The outcome will be reported as DC rate, a number without dispersion.\n\nResponse criteria are as follows. Note that any lesion \\< 10 mm in longest diameter (LD) is considered unchanged unless there is a ≥ 3 mm change in the sum of the LDs.\n\n* CR = Disappearance of all lesions, no new lesions; pathological lymph nodes reduced in short axis to \\< 10 mm\n* PR = ≥ 30% decrease in sum of lesion diameters; no new lesions; no progression of non-target lesions\n* PD = Any of 20% increase in sum of lesion diameters; progression of non-target lesions; new lesions\n* SD = Neither CR, PR, nor PD",
+          "measure": "Systemic (Non-CNS) Disease Control Rate (Cohort A and C)",
+          "timeFrame": "At 12 weeks"
+        },
+        {
+          "description": "Systemic (ie, non-central nervous system) response rate by cohort is defined as the number of participants achieving a complete response (CR) or partial response (PR), divided by the number of participants. The outcome will be reported as a number without dispersion.\n\nResponse criteria are as follows. Note that any lesion \\< 10 mm in longest diameter (LD) is considered unchanged unless there is a ≥ 3 mm change in the sum of the LDs.\n\n* CR = Disappearance of all target lesions, no new lesions; pathological lymph nodes reduced in short axis to \\< 10 mm\n* PR = ≥ 30% decrease in sum of lesion diameters; no new lesions; no progression of non-target lesions\n* PD = Any of 20% increase in sum of lesion diameters; progression of non-target lesions; new lesions\n* SD = Neither CR, PR, nor PD",
+          "measure": "Systemic (Non-CNS) Response Rate (Cohort A and C)",
+          "timeFrame": "At 12 weeks"
+        },
+        {
+          "description": "Progression-free survival (PFS) is defined as the time from the date of start of treatment until disease progression or death. The outcome is reported by cohort as PFS in months, with full range.",
+          "measure": "Progression-free Survival (PFS) (Cohort A and C)",
+          "timeFrame": "Date of first dose of pegylated irinotecan NKTR 102 to date of disease progression, assessed up to 2 years"
+        },
+        {
+          "description": "Overall survival (OS) is defined as the period remaining alive after the start of treatment. The outcome is reported as the median with full range.",
+          "measure": "Overall Survival (Cohort A and C)",
+          "timeFrame": "4 years"
+        },
+        {
+          "description": "Central nervous system (CNS) disease control (DC) is defined as a complete response (CR); partial response (PR); or stable disease (SD). The outcome is reported as the number and percentage of participants who achieve DC, a number without dispersion.\n\nResponse criteria are as follows. Note that any lesion less than 10 mm in longest diameter (LD) is considered unchanged unless there is a ≥ 3 mm change in the sum of the LDs.\n\n* CR = Disappearance of all target lesions, sustained for ≥ 4 weeks with no new lesions; clinical condition stable or improved\n* PR = ≥ 30% decrease in target lesion LD and no new lesions, sustained for ≥ 4 weeks; clinical condition stable or improved\n* PD = Any of 20% increase in target lesion LD; increase in T2/FLAIR non-enhancing lesions; any new lesions; non-target progression; or clinical deterioration\n* SD = Neither PR or PD",
+          "measure": "Central Nervous System (CNS) Disease Control (Cohort B)",
+          "timeFrame": "At 12 weeks"
+        },
+        {
+          "description": "Systemic (ie, non-central nervous system) disease control (DC) rate by cohort is defined as the number of patients with complete response (CR) + partial response (PR) + stable disease (SD), divided by the total number of patients. The outcome will be reported as DC rate, a number without dispersion.\n\nResponse criteria are as follows. Note that any lesion \\< 10 mm in longest diameter (LD) is considered unchanged unless there is a ≥ 3 mm change in the sum of the LDs.\n\n* CR = Disappearance of all lesions, no new lesions; pathological lymph nodes reduced in short axis to \\< 10 mm\n* PR = ≥ 30% decrease in sum of lesion diameters; no new lesions; no progression of non-target lesions\n* PD = Any of 20% increase in sum of lesion diameters; progression of non-target lesions; new lesions\n* SD = Neither CR, PR, nor PD",
+          "measure": "Systemic Disease Control (Cohort B)",
+          "timeFrame": "At 12 weeks"
+        },
+        {
+          "description": "Toxicity, defined as related adverse events, is reported as the total number of events experienced by the participants in each cohort, a number without dispersion. Related is defined as meaning possibly, probably, or definitely related to the study drug.",
+          "measure": "Related Adverse Events (Toxicity)",
+          "timeFrame": "Up to 2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Nagpal S, Nguyen KS, Bertrand S, Cunanan KM, Padda SK, Pagtama JY, Tisch AH, Coffey G, Thomas RP, Sledge GW Jr, Gruber J, Telli ML, Pegram M, Recht LD, Wakelee HA, Soltys SG, Massarweh SA, Neal JW. Etirinotecan Pegol (NKTR-102) in Patients With Active Brain Metastases From Lung or Breast Cancer. Cancer Rep (Hoboken). 2025 Sep;8(9):e70330. doi: 10.1002/cnr2.70330.",
+          "pmid": "40877204",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Nektar Therapeutics"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Stanford University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Stanford University",
+        "type": "SPONSOR_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2019-07",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2023-12-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-11-20",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2018-09-08",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2019-09-10",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2019-08-01",
+      "resultsFirstSubmitQcDate": "2019-08-22",
+      "startDateStruct": {
+        "date": "2015-08"
+      },
+      "statusVerifiedDate": "2023-11",
+      "studyFirstPostDateStruct": {
+        "date": "2014-12-09",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2014-12-04",
+      "studyFirstSubmitQcDate": "2014-12-04"
+    }
+  }
+}

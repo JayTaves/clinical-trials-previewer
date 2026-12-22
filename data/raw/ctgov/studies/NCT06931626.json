@@ -1,0 +1,334 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D003606",
+          "term": "Dacarbazine"
+        },
+        {
+          "id": "D014226",
+          "term": "Triazenes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D007093",
+          "term": "Imidazoles"
+        },
+        {
+          "id": "D001393",
+          "term": "Azoles"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000077204",
+          "term": "Temozolomide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "NMS-03305293 will be dosed orally on days 1-28 of each 28-day cycle, at 100 mg twice daily. Temozolomide will be dosed orally on days 1-5 of each 28-day cycle, at 150 mg/m\\^2, based on patients' body surface area.",
+          "interventionNames": [
+            "Drug: NMS-03305293",
+            "Drug: Temozolomide"
+          ],
+          "label": "NMS-03305293 and Temozolomide",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "NMS-03305293 and Temozolomide"
+          ],
+          "description": "Route of administration: Oral",
+          "name": "NMS-03305293",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "NMS-03305293 and Temozolomide"
+          ],
+          "description": "Route of administration: Oral Commercially available Temozolomide",
+          "name": "Temozolomide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Peoria",
+          "country": "United States",
+          "facility": "OSF Saint Francis Medical Center",
+          "geoPoint": {
+            "lat": 40.69365,
+            "lon": -89.58899
+          },
+          "state": "Illinois",
+          "zip": "61637"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Massachusetts General Hospital",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02114"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Tennessee Oncology, PLLC",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37203"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is an open-label study of NMS-03305293 with Temozolomide (TMZ) in patients with Small Cell Lung Cancer (SCLC). The aim of this study is to determine the safety and tolerability, as well as to evaluate the anti-tumor efficacy and pharmacokinetics of NMS-03305293 in combination with TMZ."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 5,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria -\n\n* Histologically confirmed extensive-stage Small Cell Lung Cancer (SCLC); must have failed prior front-line platinum-based therapy including immune therapy with relapse within 6 months followed by failed tarlatamab therapy, if available and appropriate, and no more than 3 total prior lines of systemic therapy (therapy terminated due to toxicity or drug shortage, in the absence of Response Evaluation Criteria In Solid Tumors (RECIST) v1.1 progression, will be considered part of the same line). Sponsor may opt to allow history of treatment free interval from front-line longer than 6 months .\n* Eastern Cooperative Oncology Group (ECOG) performance status ≤ 2.\n* Patient must have progressed radiographically on or after their most recent line of anticancer therapy and have measurable disease as defined by RECIST v1.1 (radiologically measured by the Investigator).\n* The interval from prior antitumor treatment should be at least 2 weeks or 5 half-lives, whichever longer for small-molecule agents and chemotherapies. For prior biologic therapy, including monoclonal antibodies, antibody-drug conjugates, immune checkpoint inhibitors, and bispecific antibodies, the interval should be at least 4 weeks or 5 half-lives, whichever is longer, unless otherwise justified based on the agent's known pharmacokinetics, pharmacodynamics, and residual toxicities.\n* All acute toxic effects (excluding alopecia) of any prior therapy must have resolved to National Cancer Institute Common Terminology Criteria for Adverse Events (NCI CTCAE) version 5.0 Grade ≤ 1 or to the baseline laboratory values as defined in the protocol.\n* Patients must use highly effective contraception or true abstinence.\n* Ability to swallow capsules intact (without chewing, crushing, or opening).\n\nExclusion Criteria -\n\n* Current enrollment in another interventional clinical trial.\n* Current treatment with other anticancer agents or devices.\n* Major surgery, other than surgery for recurrent SCLC, within 4 weeks prior to treatment start.\n* Patients with prior wide-field radiotherapy (RT) affecting at least 20 percent of the bone marrow.\n* Histologically transformed SCLC, i.e. tumors initially diagnosed as Non-Small Cell Lung Cancer (NSCLC) or mixed lung adenocarcinoma\n* Known paraneoplastic syndrome uncontrolled or that required therapeutic changes (either new/acute or chronic) in the 14 days prior to study entry\n* Use of full-dose anticoagulants unless the International Normalized Ratio (INR) or a Partial Thromboplastin Time (PTT) is within therapeutic limits (according to the medical standard in the institution) and the patient has been on a stable dose of anticoagulants for at least 2 weeks before enrollment.\n* Treatment with concomitant medications known to be sensitive substrates of CYP2D6 and CYP2C19 that cannot be replaced with another treatment.\n* Treatment with systemic immune modulators such as corticosteroids at prednisone equivalent dose of \\> 10 mg/day, cyclosporine and tacrolimus or radiotherapy within 28 days before treatment start.\n* Breast-feeding women or women planning to breast feed during the study or within 3 months after study treatment.\n* Known hypersensitivity to any component of NMS-03305293 or Temozolomide (TMZ) drug formulations.\n* Known active, life-threatening or clinically significant uncontrolled systemic infection (bacterial, fungal, viral including Human Immunodeficiency Virus \\[HIV\\] positivity or Hepatitis B Virus \\[HBV\\] or Hepatitis B Virus \\[HCV\\] infections) requiring systemic treatment; HIV or Acquired Immune Deficiency Syndrome (AIDS)-related illness are allowed as long as controlled more than 6 months to undetectable on anti-HIV medications.\n* Patients with QT interval using Fridericia standard (QTcF) interval \\>450 milliseconds or with risk factors for torsade de pointes (e.g., uncontrolled heart failure, uncontrolled hypokalemia, history of prolonged QTc interval or family history of long QT syndrome). For patients receiving treatment with concomitant medications known to prolong the QTc interval, replacement with another treatment prior to enrollment is mandatory. If concomitant use of anti-emetics is considered essential for the care of the patients, follow instruction in this protocol\n* Known active gastrointestinal disease (e.g., documented gastrointestinal ulcer, Crohn's disease, ulcerative colitis, or short gut syndrome) or other malabsorption syndromes or structural issues or ulcer that would impact on drug absorption.\n* Any of the following in the previous 6 months: myocardial infarction, unstable angina, coronary/peripheral artery bypass graft, symptomatic congestive heart failure, cerebrovascular accident or transient ischemic attack, pulmonary embolism, deep vein thrombosis, active bleeding disorder and interstitial lung disease.\n* History of long QT disorder or familial sudden death syndromes or related syndromes in the opinion of the Investigator.\n* Currently active second malignancy, except for adequately treated basal or squamous cell skin cancer and/or cone biopsied or post curative intention in situ carcinoma of the cervix uteri and/or superficial bladder cancer.\n* Symptomatic, or untreated central nervous system (CNS) lesions except stable and well controlled with no neurological symptoms; patients receiving corticosteroids to control neurological symptoms should be on stable doses for at least 14 days before study entry.\n* Other severe acute or chronic medical or psychiatric condition or laboratory abnormality that may increase the risk associated with study participation or study drug administration or may interfere with the interpretation of study results and, in the judgment of the Investigator, would make the patient inappropriate for entry into this study or could compromise protocol objectives in the opinion of the Investigator and/or the Sponsor.\n\nNOTE: Other protocol defined inclusion and exclusion criteria may apply.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Study of NMS-03305293 in Adult Patient With Relapsed Small Cell Lung Cancer",
+      "nctId": "NCT06931626",
+      "officialTitle": "Study of NMS-03305293, a Non-Trapping PARP1-Specific PARP Inhibitor in Relapsed Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "PARPA-293-004"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Nerviano Medical Sciences"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Evaluation of type, frequency, severity (graded using the National Cancer Institute Common Terminology Criteria for Adverse Events \\[NCI CTCAE\\] Version 5.0), duration of AEs, electrocardiogram (ECG) and laboratory abnormalities",
+          "measure": "Number of Participants with Adverse Events (AEs)",
+          "timeFrame": "Screening (Day ≤28) up to 28-day follow-up after end of treatment (Approximately 12 months)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Calculated as the proportion of evaluable patients who have achieved, as best overall response (BOR), complete response (CR) or partial response (PR) through Response Evaluation Criteria In Solid Tumors (RECIST) 1.1",
+          "measure": "Overall Response Rate (ORR)",
+          "timeFrame": "From the date of first response up to data cut-off (approximately 12 months)"
+        },
+        {
+          "description": "Duration of response will be calculated from the date of either first CR or PR until the date of documented progression for patients who achieved CR or PR. Patients who died without report of progression will be considered non-events and censored at their last disease-free assessment date",
+          "measure": "Duration of response (DoR)",
+          "timeFrame": "From the date of first response up to data cut-off (approximately 12 months)"
+        },
+        {
+          "description": "Progression Free Survival will be calculated from the date of treatment initiation to the date of first documentation of disease progression, or death due to any cause, whichever occurs first",
+          "measure": "Progression-free survival (PFS)",
+          "timeFrame": "From the date of treatment initiation up to data cut-off (approximately 12 months)"
+        },
+        {
+          "description": "Overall Survival will be calculated from the date of treatment initiation to the date of death due to any cause",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "From the date of treatment initiation up to data cut-off (approximately 12 months)"
+        },
+        {
+          "measure": "Maximum plasma concentration (Cmax) of NMS-03305293",
+          "timeFrame": "Cycle 1 - Day 1 and Day 5. Each cycle is 28 days"
+        },
+        {
+          "measure": "Time to maximum plasma concentration (Tmax) of NMS-03305293",
+          "timeFrame": "Cycle 1 - Day 1 and Day 5. Each cycle is 28 days"
+        },
+        {
+          "measure": "Area under the plasma concentration versus time curve up to the last detectable concentration (AUC) for NMS-03305293",
+          "timeFrame": "Cycle 1 - Days 1-2 and Days 5-6. Each cycle is 28 days"
+        },
+        {
+          "measure": "Minimum plasma concentration (Cmin) of NMS-03305293",
+          "timeFrame": "Cycle 1 - Day 1 and Day 5. Each cycle is 28 days"
+        },
+        {
+          "measure": "Average plasma concentration (Cave) of NMS-03305293",
+          "timeFrame": "Cycle 1 - Day 1 and Day 5. Each cycle is 28 days"
+        },
+        {
+          "measure": "Area under the plasma concentration versus time curve to infinity (AUCinf) for NMS-03305293",
+          "timeFrame": "Cycle 1 - Days 1-2 and Days 5-6. Each cycle is 28 days"
+        },
+        {
+          "measure": "Terminal elimination half-life (t1/2) of NMS-03305293",
+          "timeFrame": "Cycle 1 - Day 1 and Day 5. Each cycle is 28 days"
+        },
+        {
+          "measure": "Oral plasma clearance (CL/F) of NMS-03305293",
+          "timeFrame": "Cycle 1 - Day 1 and Day 5. Each cycle is 28 days"
+        },
+        {
+          "measure": "Apparent volume of distribution (Vd/F) of NMS-03305293",
+          "timeFrame": "Cycle 1 - Day 1 and Day 5. Each cycle is 28 days"
+        },
+        {
+          "measure": "Accumulation ratio (Rac) of Cmax for NMS-03305293",
+          "timeFrame": "Cycle 1 - Day 1 and Day 5. Each cycle is 28 days"
+        },
+        {
+          "measure": "Rac of Area under the plasma concentration vs time curve within dosing interval (AUCdaily) for NMS-03305293",
+          "timeFrame": "Cycle 1 - Days 1-2 and Days 5-6. Each cycle is 28 days"
+        },
+        {
+          "measure": "Rac of Area under the plasma concentration up to the last detectable plasma concentration (AUClast) for NMS-03305293",
+          "timeFrame": "Cycle 1 - Days 1-2 and Days 5-6. Each cycle is 28 days"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Nerviano Medical Sciences"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2026-09-21",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-11",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2026-08-20",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2025-08-15",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-11",
+      "studyFirstPostDateStruct": {
+        "date": "2025-04-17",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-04-04",
+      "studyFirstSubmitQcDate": "2025-04-16",
+      "whyStopped": "The decision about study closure has not been based on safety profile or clinical data of NMS-03305293 but due to a strategic decision driven by upcoming changes in the treatment landscape."
+    }
+  }
+}

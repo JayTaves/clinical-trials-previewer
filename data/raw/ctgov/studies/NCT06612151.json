@@ -1,0 +1,326 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D004333",
+          "term": "Drug Administration Routes"
+        },
+        {
+          "id": "D004358",
+          "term": "Drug Therapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        },
+        {
+          "id": "D007267",
+          "term": "Injections"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants are randomized to receive YL201 monotherapy intravenously on Day 1 of each 3-week cycle at RP3D dose level, until progressive disease (PD), unacceptable toxicity, or withdrawal of consent as specified in the protocol.",
+          "interventionNames": [
+            "Drug: YL201"
+          ],
+          "label": "YL201",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants are randomized to receive topotecan hydrochloride intravenously, on Days 1 to 5 of each 3-week cycle per prescribing information, until PD, unacceptable toxicity, or withdrawal of consent as specified in the protocol.",
+          "interventionNames": [
+            "Drug: topotecan hydrochloride for injection"
+          ],
+          "label": "topotecan hydrochloride for injection",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "YL201"
+          ],
+          "description": "Patients will be treated with YL201 intravenous (IV) infusion once every 3 weeks (Q3W) as a cycle at RP3D dose level.",
+          "name": "YL201",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "topotecan hydrochloride for injection"
+          ],
+          "description": "Topotecan hydrochloride will be administered intravenously per prescribing information.",
+          "name": "topotecan hydrochloride for injection",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Guangzhou",
+          "country": "China",
+          "facility": "Sun Yat-sen University Cancer Center",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          },
+          "state": "Guangdong",
+          "zip": "510000"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study was designed to compare the efficacy and safety of YL201 with Topotecan Hydrochloride in subjects with relapsed small cell lung cancer (SCLC).",
+      "detailedDescription": "The primary objective of this study is to assess whether treatment with YL201 prolongs overall survival (OS) compared with treatment of topotecan hydrochloride among subjects with relapsed SCLC.\n\nThe secondary objectives of the study are to further evaluate the efficacy, safety, pharmacokinetics, and immunogenicity of YL201, and the correlation between B7-H3 expression level and the efficacy of YL201."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 438,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Sign and date the informed consent form prior to the start of any study-specific qualification procedures.\n2. Aged ≥18 and ≤75 years, male or female.\n3. ECOG PS 0 or 1.\n4. Life expectancy ≥ 3 months.\n5. Histologically or cytologically confirmed SCLC. Subjects with combined SCLC or any transformed SCLC are not eligible.\n6. Has limited-stage or extensive-stage disease at study entry, with progression on or after first-line platinum-based therapy (at least 2 cycles).\n7. At least one measurable lesion according to RECIST version 1.1.\n8. Subjects are willing to provide tumor tissue (freshly obtained or archived) for detection of B7-H3 expression.\n9. Adequate organ function.\n\nExclusion Criteria:\n\n1. History of other malignant tumors within 5 years prior to the first dose of study drug. Subjects cured by radical treatment are not included, such as basal cell carcinoma, squamous cell carcinoma of skin, superficial bladder cancer, carcinoma in situ of the cervix, or breast cancer in situ.\n2. Previously received B7-H3-targeted therapy, including antibody, antibody-drug conjugate (ADC), and chimeric antigen receptor T cell (CAR-T).\n3. Previously received treatment with a topoisomerase I inhibitor or an ADC consisting of a topoisomerase I inhibitor.\n4. Inadequate washout period for prior anti-tumor treatment before the first dose of study drug.\n5. Received systemic steroids or other immunosuppressive therapy within 2 weeks before the first dose of study drug.\n6. Received any live vaccine within 4 weeks before the first dose of study drug or intend to receive a live vaccine during the study.\n7. Presence of brain stem or meningeal metastases, spinal cord metastases or compression.\n8. Presence of central nervous system (CNS) metastasis. Participants with treated brain metastases are eligible if the metastases are asymptomatic and stable, and no immediate local or systemic treatment is needed within 2 weeks before the first dose.\n9. Presence of pleural effusion, pericardial effusion, or ascites with clinical symptoms or requiring repeated drainage.\n10. Has an uncontrolled concurrent disease.\n11. Presence of severe uncontrolled cardiovascular disorder.\n12. History of interstitial lung disease (ILD) or pneumonitis that required corticosteroids, or current ILD/pneumonitis\n13. Concomitant pulmonary disorder leading to clinically severe respiratory impairment.\n14. Chronic autoimmune or inflammatory diseases requiring or receiving systemic therapy within 2 years prior to the first dose.\n15. Serious infections within 4 weeks prior to the first dose.\n16. Active hepatitis B virus (HBV) or hepatitis C virus (HCV) infection.\n17. Unresolved toxicities from previous antitumor therapy.\n18. Known hypersensitivity to any component of any study drug; history of severe allergy or known history of serious hypersensitivity to other monoclonal antibodies or recombinant protein products, or history of severe infusion reactions.\n19. Pregnancy, breastfeeding, or women planning to become pregnant or breastfeed during the study.\n20. Any illness, medical condition, organ system dysfunction, or social situation deemed by the investigator to be likely to interfere with a subject's ability to sign informed consent, adversely affect the subject's ability to cooperate and participate in the study, or compromise the interpretation of study results.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Phase III Study of YL201 in Relapsed Small Cell Lung Cancer (TAISHAN-302)",
+      "nctId": "NCT06612151",
+      "officialTitle": "A Multicenter, Randomized, Controlled, Open-label, Phase III Study to Compare the Efficacy and Safety of YL201 Versus Topotecan Hydrochloride in Subjects With Relapsed Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "YL201-CN-302-01"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "MediLink Therapeutics (Suzhou) Co., Ltd."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "(OS) defined as the time interval from the first randomization to death due to any cause.",
+          "measure": "To compare the OS of YL201 versus topotecan hydrochloride in subjects with relapsed SCLC.",
+          "timeFrame": "Approximately within 36 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "PFS defined as the time interval from randomization to the first documented PD or death due to any cause, whichever occurs first.",
+          "measure": "To compare Investigator-assessed progression-free survival (PFS) of YL201 versus topotecan hydrochloride in subjects with relapsed SCLC.",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "description": "ORR defined as the proportion of subjects who achieve a best overall response (BOR) of complete response (CR) or partial response (PR).",
+          "measure": "To compare Investigator-assessed objective response rate (ORR) of YL201 versus topotecan hydrochloride in subjects with relapsed SCLC.",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "description": "DoR defined as the time interval from the first documentation of response (CR or PR) to the first documentation of PD or death, whichever occurred first.",
+          "measure": "To compare duration of response (DoR) as assessed by the investigator of YL201 versus topotecan hydrochloride in subjects with relapsed SCLC.",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "description": "TTR defined as the time interval from randomization to the first documentation of response (CR or PR).",
+          "measure": "To compare time to response (TTR) as assessed by the investigator of YL201 versus topotecan hydrochloride in subjects with relapsed SCLC.",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "description": "DCR defined as the proportion of subjects with a BOR of CR, PR, or stable disease (SD).",
+          "measure": "To compare disease control rate (DCR) assessed by the investigator of YL201 versus topotecan hydrochloride in subjects with relapsed SCLC.",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "description": "AEs are assessed based on NCI CTCAE v5.0.",
+          "measure": "To evaluate the incidence and severity of adverse events (AEs) of YL201.",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "measure": "To evaluate the concentration-time data for YL201, total antibody, and payload",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "measure": "To characterize the PK parameter AUC",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "measure": "Characterize the PK parameter Cmax",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "measure": "To characterize the PK parameter Ctrough",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "measure": "To characterize the PK parameter CL",
+          "timeFrame": "approximately within 36 months"
+        },
+        {
+          "measure": "Characterize the PK parameter Vd",
+          "timeFrame": "approximately within 36 months"
+        },
+        {
+          "measure": "Characterize the PK parameter t1/2",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "measure": "Assessment of B7H3 expression level in tumor tissue and the correlation between the expression level and the efficacy of YL201.",
+          "timeFrame": "Approximately within 36 months"
+        },
+        {
+          "measure": "Assessment of the number of subjects who are Anti-Drug Antibody (ADA)-positive at any time and who have a treatment-emergent ADA",
+          "timeFrame": "Approximately within 36 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Zhao Y, Liu H, Meng X, Liu Z, Yu Y, Zheng Y, Sun L, Yang R, Liu J, Zhao Y, Wu L, Yang L, Zhang Z, Li M, Zhang P, Zhang Y, Zhong H, Cui J, Huang Z, Yin Y, Li M, Tong F, Xue D, Lv D, Li X, Zhang X, Chin S, Cai J, Xue T, Huang Y, Zhao H, Zhang L; TAISHAN-302 Investigators. Tambotatug Pelitecan in Small-Cell Lung Cancer after Platinum-Based Therapy. N Engl J Med. 2026 Sep 12. doi: 10.1056/NEJMoa2610229. Online ahead of print.",
+          "pmid": "42734213",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "MediLink Therapeutics (Suzhou) Co., Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2030-12-01",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-10",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-12-01",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2024-12-17",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-05",
+      "studyFirstPostDateStruct": {
+        "date": "2024-09-25",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-09-23",
+      "studyFirstSubmitQcDate": "2024-09-23"
+    }
+  }
+}

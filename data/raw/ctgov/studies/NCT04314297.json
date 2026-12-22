@@ -1,0 +1,202 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000625192",
+          "term": "anlotinib"
+        },
+        {
+          "id": "C000613593",
+          "term": "durvalumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Drug: Anlotinib In Combination With Durvalumab"
+          ],
+          "label": "Anlotinib In Combination With Durvalumab",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Anlotinib In Combination With Durvalumab"
+          ],
+          "description": "At the end of chest radiotherapy (c2d1), the simultaneous administration of androtinib hydrochloride capsule and PD-1 / L1 inhibitor was started. L\n\nArotinib hydrochloride capsule, 12 mg, Po, QD, was taken orally for two weeks, one week, three weeks as a cycle, completed in the first 14 days until the disease progress;\n\nDurvalumab injection, 1500mg, IV, once every three weeks, completed on the first day until the disease progresses.\n\nTetraprizumab injection, 240mg, IV, once every three weeks, completed on the first day until the disease progresses.\n\nThe choice of durvalumab / trepril mAb was at the discretion of the researchers.",
+          "name": "Anlotinib In Combination With Durvalumab",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Anlotinib",
+        "Durvalumab",
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Anlotinib In Combination With Durvalumab As Sequential Therapy of Thoracic Radiotherapy After Induction Chemotherapy For Extensive-Stage Small Cell Lung Cancer:A Single Arm Study"
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 33,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n\\- The subjects volunteered to join the study and signed the informed consent form. They had good compliance and cooperated with the follow-up; Patients between 18-75 years old; Extensive small cell lung cancer confirmed by histopathology (according to Veterans Administration lung study group, Valg stage) and did not progress after 4-6 cycles (21 days as a cycle) of first-line standard chemotherapy platinum combined with etoposide \\[complete remission (CR), partial remission (PR) or stable (SD) according to recist1.1 standard\\]; The time interval between the first TRT and the end of the last chemotherapy should be less than or equal to 6 weeks; The life expectancy shall be at least 3 months; ECoG score: 0-1\n\nExclusion Criteria:\n\n\\- Small cell lung cancer patients with other pathological types of tumor species; Patients with pathological fracture in bone metastasis of small cell lung cancer; Patients with central nervous system metastasis; Patients who have received chest radiotherapy before; Patients who have used vasotargeted drugs (such as bevacizumab, sunitinib, etc.) including enrotinib and immunosuppressive agents before; Imaging (CT or MRI) showed that the distance between the tumor focus and the large blood vessel was less than or equal to 5 mm, or there was a central tumor invading the local large blood vessel, or there was an obvious cavitary or necrotic tumor in the lung;",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Anlotinib In Combination With Durvalumab As Sequential Therapy of Thoracic Radiotherapy After Induction Chemotherapy For Extensive-Stage Small Cell Lung Cancer:A Single Arm Study",
+      "nctId": "NCT04314297",
+      "officialTitle": "Anlotinib In Combination With Durvalumab As Sequential Therapy of Thoracic Radiotherapy After Induction Chemotherapy For Extensive-Stage Small Cell Lung Cancer:A Single Arm Study",
+      "orgStudyIdInfo": {
+        "id": "AVATAR 2"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Union Hospital, Tongji Medical College, Huazhong University of Science and Technology"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "the period from the beginning of treatment to the observation of disease progress or death for any reason",
+          "measure": "progress free survival(PFS)",
+          "timeFrame": "1 year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Time from randomization to death for any reason. The last follow-up time is usually calculated as the time of death for the subjects who have lost the visit before death",
+          "measure": "Overall survival(OS)",
+          "timeFrame": "1 year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Union Hospital, Tongji Medical College, Huazhong University of Science and Technology"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Union Hospital, Tongji Medical College, Huazhong University of Science and Technology",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2022-02",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "NOT_YET_RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-03-19",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-03-17",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2021-02",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2020-04",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2020-03",
+      "studyFirstPostDateStruct": {
+        "date": "2020-03-19",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-03-17",
+      "studyFirstSubmitQcDate": "2020-03-17"
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "SCLC patients with brain metastasis"
+        },
+        {
+          "label": "SCLC patients without brain metastasis"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Jinan",
+          "country": "China",
+          "facility": "Shandong Cancer Hospital and Institute",
+          "geoPoint": {
+            "lat": 36.66833,
+            "lon": 116.99722
+          },
+          "state": "Shandong",
+          "zip": "250000"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study aims to evaluate the predictive value of proteome profiling for brain metastasis in limited-stage small-cell lung cancer",
+      "detailedDescription": "Small-cell lung cancer (SCLC) constitutes approximately 15% of all lung cancer cases and is characterized by a highly aggressive disease course and poor prognosis. The brain is the most common metastatic site of SCLC, and it is also an important cause of high mortality. More than 20% of SCLC patients have developed brain metastasis (BM) at the first diagnosis. Prophylactic cranial irradiation (PCI), as an essential part of the treatment of limited-stage small-cell lung cancer (LS-SCLC), inevitably leads to neurotoxicity. Therefore, there is an urgent need for a convenient and effective prediction model to realize the early prediction of SCLC brain metastasis. Patients at high risk of brain metastases were treated with individualized PCI.\n\nIn the current study, the investigators have analyzed the proteome profiling using Data-independent Acquisition mass spectrometry (DIA-MS) method in formalin-fixed paraffin-embedded (FFPE) tissues from patients with limited-stage small-cell lung cancer. The prognostic biomarkers were developed based on machine learning in the non-PCI group. Patients in the non-PCI group were classified into modeling cohort and external validation cohort . Furthermore, the prognostic value of the candidate biomarkers be evaluated in a prospective cohort . Based on the brain metastasis model, patients were divided into high- and low-risk groups. The benefit value of PCI was analyzed in high-risk and low-risk groups."
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "CASE_CONTROL",
+        "timePerspective": "RETROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 228,
+        "type": "ESTIMATED"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age \\> 18 years old\n2. Histological / pathologic proved limited-stage small-cell lung cancer\n3. Achieved a complete response (CR) or partial response (PR) after first-line CRT\n\nExclusion Criteria:\n\n1. Simultaneous participation in another clinical trial\n2. Brain MRI was not performed during treatment and follow-up\n3. The follow-up time was less than 2 years\n4. Patients presenting with other known malignancies for which they are receiving treatment",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Limited-stage small-cell lung cancer"
+    },
+    "identificationModule": {
+      "briefTitle": "The Predictive Value of Proteome Profiling for Brain Metastasis in Limited-Stage Small-Cell Lung Cancer",
+      "nctId": "NCT06483919",
+      "officialTitle": "The Predictive Value of Proteome Profiling for Brain Metastasis in Limited-Stage Small-Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "LS-SCLC-BM"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Shandong Cancer Hospital and Institute"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "The length of time after the ending of primary treatment that the patient survives without any brain metastases signs or symptoms",
+          "measure": "Brain metastases free survival",
+          "timeFrame": "2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The length of time after the ending of primary treatment that the patient survives.",
+          "measure": "Overall survival",
+          "timeFrame": "2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Shandong Cancer Hospital and Institute"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Shandong Cancer Hospital and Institute",
+        "type": "SPONSOR_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2025-01-30",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "ACTIVE_NOT_RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-07-03",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-06-26",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2025-01-30",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2023-10-01",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-06",
+      "studyFirstPostDateStruct": {
+        "date": "2024-07-03",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-06-26",
+      "studyFirstSubmitQcDate": "2024-06-26"
+    }
+  }
+}

@@ -1,0 +1,1108 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000656314",
+          "term": "toripalimab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "removedCountries": [
+        "Belgium",
+        "France",
+        "Germany",
+        "Italy",
+        "Poland",
+        "Romania",
+        "South Korea",
+        "United States"
+      ],
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Tifcemalimab (200 mg intravenous infusion \\[IV\\]) and toripalimab (240 mg IV)",
+          "interventionNames": [
+            "Drug: Tifcemalimab injection",
+            "Drug: toripalimab injection"
+          ],
+          "label": "Experimental group A",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Placebo for tifcemalimab (IV) and toripalimab (240 mg IV)",
+          "interventionNames": [
+            "Drug: toripalimab injection",
+            "Drug: Placebo for Tifcemalimab"
+          ],
+          "label": "Experimental group B",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Placebos for both tifcemalimab and toripalimab (IV)",
+          "interventionNames": [
+            "Drug: Placebo for Tifcemalimab",
+            "Drug: Placebo for toripalimab"
+          ],
+          "label": "Placebo group C",
+          "type": "PLACEBO_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Experimental group A"
+          ],
+          "description": "200mg once every 3weeks",
+          "name": "Tifcemalimab injection",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Experimental group A",
+            "Experimental group B"
+          ],
+          "description": "240mg once every 3 weeks",
+          "name": "toripalimab injection",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Experimental group B",
+            "Placebo group C"
+          ],
+          "description": "every 3weeks",
+          "name": "Placebo for Tifcemalimab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo group C"
+          ],
+          "description": "every 3weeks",
+          "name": "Placebo for toripalimab",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Limited-stage Small Cell Lung Cancer (LS-SCLC)"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Harbin",
+          "country": "China",
+          "facility": "Harbin Medical University Cancer Hospital",
+          "geoPoint": {
+            "lat": 45.75,
+            "lon": 126.65
+          },
+          "state": "Heilongjiang",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Changsha",
+          "country": "China",
+          "facility": "Xiangya Hospital Central South University",
+          "geoPoint": {
+            "lat": 28.19874,
+            "lon": 112.97087
+          },
+          "state": "Hunan",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Nanchang",
+          "country": "China",
+          "facility": "The Second Affiliated Hospital of Nanchang University",
+          "geoPoint": {
+            "lat": 28.68396,
+            "lon": 115.85306
+          },
+          "state": "Jiangxi",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Shenyang",
+          "country": "China",
+          "facility": "The First Hospital of China Medical University",
+          "geoPoint": {
+            "lat": 41.79222,
+            "lon": 123.43278
+          },
+          "state": "Liaoning",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Jinan",
+          "country": "China",
+          "facility": "Shandong Cancer Hospital & Institute",
+          "geoPoint": {
+            "lat": 36.66833,
+            "lon": 116.99722
+          },
+          "state": "Shandong",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Anyang",
+          "country": "China",
+          "facility": "Anyang Tumor Hospital",
+          "geoPoint": {
+            "lat": 36.096,
+            "lon": 114.38278
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "Beijing Cancer Hospital",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "Cancer Hospital Chinese Academy of Medical Sciences",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Changchun",
+          "country": "China",
+          "facility": "Jilin Cancer Hospital",
+          "geoPoint": {
+            "lat": 43.88,
+            "lon": 125.32278
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Changsha",
+          "country": "China",
+          "facility": "Hunan Cancer Hospital",
+          "geoPoint": {
+            "lat": 28.19874,
+            "lon": 112.97087
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Chengdu",
+          "country": "China",
+          "facility": "Sichuan cancer hospital",
+          "geoPoint": {
+            "lat": 30.66667,
+            "lon": 104.06667
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Chongqing",
+          "country": "China",
+          "facility": "Chongqing University Cancer Hospital",
+          "geoPoint": {
+            "lat": 29.56026,
+            "lon": 106.55771
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Guangdong",
+          "country": "China",
+          "facility": "Peking University Shenzhen Hospital",
+          "geoPoint": {
+            "lat": 42.76832,
+            "lon": 129.33635
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Guangzhou",
+          "country": "China",
+          "facility": "Sun Yat-sen University Cancer Center",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Hangzhou",
+          "country": "China",
+          "facility": "No. 1 Bandong Road, Gongshu District, Hangzhou",
+          "geoPoint": {
+            "lat": 30.29365,
+            "lon": 120.16142
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Hangzhou",
+          "country": "China",
+          "facility": "The Second Affiliated Hospital Zhejiang University School of Medicine",
+          "geoPoint": {
+            "lat": 30.29365,
+            "lon": 120.16142
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Hefei",
+          "country": "China",
+          "facility": "The First Affiliated Hospital of Ustc",
+          "geoPoint": {
+            "lat": 31.86389,
+            "lon": 117.28083
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Henan",
+          "country": "China",
+          "facility": "Henan Cancer Hospital",
+          "geoPoint": {
+            "lat": 37.92189,
+            "lon": 112.22494
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Jining",
+          "country": "China",
+          "facility": "Affiliated Hospital of Jining Medical University",
+          "geoPoint": {
+            "lat": 35.405,
+            "lon": 116.58139
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Nanchang",
+          "country": "China",
+          "facility": "The First Affiliated Hospital of Nanchang University",
+          "geoPoint": {
+            "lat": 28.68396,
+            "lon": 115.85306
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Nanchang",
+          "country": "China",
+          "facility": "The Second Affiliated Hospital of Nanchang University",
+          "geoPoint": {
+            "lat": 28.68396,
+            "lon": 115.85306
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Qingdao",
+          "country": "China",
+          "facility": "The Affiliated Hospital of Qingdao University",
+          "geoPoint": {
+            "lat": 36.06488,
+            "lon": 120.38042
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Fudan University Shanghai Cancer Center",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Shenyang",
+          "country": "China",
+          "facility": "Liaoning cancer hospital",
+          "geoPoint": {
+            "lat": 41.79222,
+            "lon": 123.43278
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Taiyuan",
+          "country": "China",
+          "facility": "Shanxi Cancer hospital",
+          "geoPoint": {
+            "lat": 37.86944,
+            "lon": 112.56028
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Taizhou",
+          "country": "China",
+          "facility": "Taizhou Hospital of Zhejiang Province",
+          "geoPoint": {
+            "lat": 32.49069,
+            "lon": 119.90812
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Tianjin",
+          "country": "China",
+          "facility": "Tianjin Medical University Cancer Institute & Hospital",
+          "geoPoint": {
+            "lat": 39.14222,
+            "lon": 117.17667
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Wuhan",
+          "country": "China",
+          "facility": "Hubei Cancer Hospital (Hubei Cancer Research Institute)",
+          "geoPoint": {
+            "lat": 30.58333,
+            "lon": 114.26667
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Wuhan",
+          "country": "China",
+          "facility": "Zhongnan Hospital of Wuhan University",
+          "geoPoint": {
+            "lat": 30.58333,
+            "lon": 114.26667
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Xiamen",
+          "country": "China",
+          "facility": "The First Affiliated Hospital of Xiamen University",
+          "geoPoint": {
+            "lat": 24.47979,
+            "lon": 118.08187
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Yinchuan",
+          "country": "China",
+          "facility": "General Hospital of Ningxia Medical University",
+          "geoPoint": {
+            "lat": 38.46806,
+            "lon": 106.27306
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "ISR-GEO Med Res Clin Healthycore",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "state": "K'alak'i T'bilisi",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "Ltd New Hospitals",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "state": "K'alak'i T'bilisi",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "Multprofil Clinic Consilium Medulla",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "state": "K'alak'i T'bilisi",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "Tbilisi State Medical University and Ingorokva High Medical Technology University Clinic",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "state": "K'alak'i T'bilisi",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "\"TIM - Tbilisi Institute of Medicine\" LTD",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "ICO-Institute of Clinical Oncology - Hospital",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "LTD \"Israel-Georgian Medical Research Clinic Healthycore\"",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "LTD \"New Hospitals\"",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "'s-Hertogenbosch",
+          "country": "Netherlands",
+          "facility": "Jeroen Bosch Ziekenhuis",
+          "geoPoint": {
+            "lat": 51.69917,
+            "lon": 5.30417
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Arnhem",
+          "country": "Netherlands",
+          "facility": "Rijnstate Ziekenhuis",
+          "geoPoint": {
+            "lat": 51.98,
+            "lon": 5.91111
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Rotterdam",
+          "country": "Netherlands",
+          "facility": "Erasmus Medisch Centrum",
+          "geoPoint": {
+            "lat": 51.9225,
+            "lon": 4.47917
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Zwolle",
+          "country": "Netherlands",
+          "facility": "Isala Klinieken Zwolle",
+          "geoPoint": {
+            "lat": 52.5125,
+            "lon": 6.09444
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "A Coruña",
+          "country": "Spain",
+          "facility": "Complexo Hospitalario Universitario A Coruña",
+          "geoPoint": {
+            "lat": 43.37135,
+            "lon": -8.396
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital Universitari Dexeus Grupo Quironsalud",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Jaén",
+          "country": "Spain",
+          "facility": "Complejo Hospitalario de Jaén",
+          "geoPoint": {
+            "lat": 37.76922,
+            "lon": -3.79028
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Fundacion Jimenez Diaz",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Clínico San Carlos",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario La Paz",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "San Sebastián",
+          "country": "Spain",
+          "facility": "Hospital Universitario Donostia",
+          "geoPoint": {
+            "lat": 43.56667,
+            "lon": -5.9
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Zaragoza",
+          "country": "Spain",
+          "facility": "H.C.U.Lozano Blesa",
+          "geoPoint": {
+            "lat": 41.65606,
+            "lon": -0.87734
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Zaragoza",
+          "country": "Spain",
+          "facility": "Hospital Unviersitario Miguel Servet",
+          "geoPoint": {
+            "lat": 41.65606,
+            "lon": -0.87734
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Taipei City",
+          "country": "Taiwan",
+          "facility": "Taipei Veterans General Hospital",
+          "state": "Taipei",
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Kaohsiung City",
+          "country": "Taiwan",
+          "facility": "No.123,DAPI Rd. Niaosong Dist, Kaohsiung City 83301 Taiwan, R.O.C.",
+          "geoPoint": {
+            "lat": 22.61626,
+            "lon": 120.31333
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Taichung",
+          "country": "Taiwan",
+          "facility": "China Medical University Hospital - Internal Medicine - Taichung",
+          "geoPoint": {
+            "lat": 24.1469,
+            "lon": 120.6839
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Taichung",
+          "country": "Taiwan",
+          "facility": "Taichung Veterans General Hospital",
+          "geoPoint": {
+            "lat": 24.1469,
+            "lon": 120.6839
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Tainan",
+          "country": "Taiwan",
+          "facility": "Chi Mei Hospital, Liouying - Department of Oncology",
+          "geoPoint": {
+            "lat": 22.99259,
+            "lon": 120.20507
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Tainan",
+          "country": "Taiwan",
+          "facility": "National Cheng Kung University Hospital",
+          "geoPoint": {
+            "lat": 22.99259,
+            "lon": 120.20507
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Taipei",
+          "country": "Taiwan",
+          "facility": "National Taiwan University Hospital - Internal Medicine",
+          "geoPoint": {
+            "lat": 25.05306,
+            "lon": 121.52639
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Taipei",
+          "country": "Taiwan",
+          "facility": "Taipei Medical University - Shuang Ho Hospital",
+          "geoPoint": {
+            "lat": 25.05306,
+            "lon": 121.52639
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Taipei",
+          "country": "Taiwan",
+          "facility": "Taipei Medical University - Taipei Medical University Hospital",
+          "geoPoint": {
+            "lat": 25.05306,
+            "lon": 121.52639
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Taipei",
+          "country": "Taiwan",
+          "facility": "Taipei Medical University - WanFang Hospital - Hematology and Oncology",
+          "geoPoint": {
+            "lat": 25.05306,
+            "lon": 121.52639
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Taoyuan",
+          "country": "Taiwan",
+          "facility": "Chang Gung Medical Foundation - LinKou Chang Gung Memorial Hospital",
+          "geoPoint": {
+            "lat": 24.99368,
+            "lon": 121.29696
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Ankara",
+          "country": "Turkey (Türkiye)",
+          "facility": "Ankara City Hospital",
+          "geoPoint": {
+            "lat": 39.91987,
+            "lon": 32.85427
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Ankara",
+          "country": "Turkey (Türkiye)",
+          "facility": "Ankara Liv Hospital",
+          "geoPoint": {
+            "lat": 39.91987,
+            "lon": 32.85427
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Ankara",
+          "country": "Turkey (Türkiye)",
+          "facility": "Gulhane Training and Research Hospital - Medical Oncology",
+          "geoPoint": {
+            "lat": 39.91987,
+            "lon": 32.85427
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Ankara",
+          "country": "Turkey (Türkiye)",
+          "facility": "Memorial Ankara Hospital",
+          "geoPoint": {
+            "lat": 39.91987,
+            "lon": 32.85427
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Edirne",
+          "country": "Turkey (Türkiye)",
+          "facility": "Trakya University Medical Faculty",
+          "geoPoint": {
+            "lat": 41.67719,
+            "lon": 26.55597
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Istanbul",
+          "country": "Turkey (Türkiye)",
+          "facility": "Bakirköy Dr. Sadi Konuk Eğitim ve Araştirma Hastanesi - Oncology",
+          "geoPoint": {
+            "lat": 41.01384,
+            "lon": 28.94966
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Istanbul",
+          "country": "Turkey (Türkiye)",
+          "facility": "Istanbul Goztepe Prof. Dr. Suleyman Yalcin City Hospital - Medical Oncology",
+          "geoPoint": {
+            "lat": 41.01384,
+            "lon": 28.94966
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Izmir",
+          "country": "Turkey (Türkiye)",
+          "facility": "Ege University Medical Faculty - Pulmonary",
+          "geoPoint": {
+            "lat": 38.41273,
+            "lon": 27.13838
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Izmir",
+          "country": "Turkey (Türkiye)",
+          "facility": "İzmir Ekonomi Üniversitesi Medical Point İzmir Hastanesi",
+          "geoPoint": {
+            "lat": 38.41273,
+            "lon": 27.13838
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Izmir",
+          "country": "Turkey (Türkiye)",
+          "facility": "Katip Celebi University Ataturk Research and Training Hospit",
+          "geoPoint": {
+            "lat": 38.41273,
+            "lon": 27.13838
+          },
+          "status": "NOT_YET_RECRUITING"
+        },
+        {
+          "city": "Kocaeli",
+          "country": "Turkey (Türkiye)",
+          "facility": "Kocaeli University Research and Practice Hospital",
+          "geoPoint": {
+            "lat": 39.62497,
+            "lon": 27.51145
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Konya",
+          "country": "Turkey (Türkiye)",
+          "facility": "Necmettin Erbakan University Meram",
+          "geoPoint": {
+            "lat": 37.87135,
+            "lon": 32.48464
+          },
+          "status": "RECRUITING"
+        },
+        {
+          "city": "Malatya",
+          "country": "Turkey (Türkiye)",
+          "facility": "Inonu University Turgut Ozal Medical Center",
+          "geoPoint": {
+            "lat": 38.35018,
+            "lon": 38.31667
+          },
+          "status": "NOT_YET_RECRUITING"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The Study is a Phase 3, randomized, three-arm, double-blind, placebo-controlled, multi-regional clinical research study to evaluate the safety and efficacy use of toripalimab alone or in combination with tifcemalimab as consolidation therapy in patients with limited-stage small cell lung cancer without disease progression following chemoradiotherapy.\n\nTifcemalimab is a monoclonal antibody against B and T lymphocyte attenuator (BTLA). Toripalimab is a monoclonal antibody against programmed death protein-1 (PD-1). Neither drug is approved for treatment of This combination regimen is investigational in limited stage-small cell lung cancer in any country."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 756,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nPatients must meet all of the following inclusion criteria to be enrolled:\n\n1. Male or female with age ≥ 18 years old at the time of informed consent.\n2. Histologically or cytologically confirmed LS-SCLC using the Veteran's Administration Lung Study Arm (VALSG) staging criteria (Appendix 3). Patients with TNM Stage I or II disease per AJCC 8th edition must be medically inoperable (as determined by the Investigator) or the patient must refuse surgery.\n3. Received CRT defined as: (1) 4 cycles of chemotherapy consisting of carboplatin or cisplatin and intravenously administered etoposide; (2) a total radiation dose of 60-66 Gy for the standard once daily (QD) radiotherapy regimen or 45 Gy for the hyperfractionated twice daily (BID) radiotherapy regimen; (3) Patients must begin investigational interventions within 42 days of the last dose of chemotherapy.\n4. Patients must have achieved a complete response (CR), partial response (PR), or stable disease (SD) after receiving curative platinum-based CRT and must not have developed progressive disease (PD) prior to study entry.\n5. Eastern Cooperative Oncology Group (ECOG) performance status (PS) score of 0-1 .\n6. Adequate organ function\n7. Female patients of childbearing potential and male patients whose partners are women of childbearing age.\n8. Voluntarily agree to participate in the study, sign the informed consent form, and agree to comply with all study and follow-up procedures.\n\nExclusion Criteria:\n\nPatients will be excluded from the study if they meet any of the following criteria.\n\n1. Mixed SCLC and non-small cell lung cancer (NSCLC).\n2. Received sequential chemoradiotherapy for LS-SCLC.\n3. Failure to recover from toxicity of prior anticancer therapy to Common Terminology Criteria for Adverse Events (CTCAE) Grade ≤ 1 (except alopecia) or levels specified in the inclusion/exclusion criteria, whichever is more severe.\n4. Patients with active autoimmune disease, history of autoimmune disease.\n5. History of immunodeficiency, including HIV seropositivity, other acquired congenital immunodeficiency diseases, or a history of organ transplantation or allogeneic bone marrow transplantation.\n6. History of confirmed or suspected interstitial lung disease or pneumonitis (except for Grade 1 radiation pneumonitis not treated with corticosteroids).\n7. The presence of active hepatitis B (HBV DNA ≥ 500 IU/mL), hepatitis C (hepatitis C antibodies positive and HCV-RNA higher than the lower limit of detection of the analytical method).\n8. Any other malignancy diagnosed prior to the first dose of investigational intervention, except those with a low risk for the development of metastases (5-year survival rate \\> 90%), such as adequately treated basal cell or squamous cell skin cancer, carcinoma in situ of the cervix or breast, or adequately treated localized prostate cancer.\n9. Women who are pregnant or breastfeeding.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Phase 3 Study of Toripalimab Alone or in Combination With Tifcemalimab as Consolidation Therapy in Patients With Limited-stage Small Cell Lung Cancer (LS-SCLC)",
+      "nctId": "NCT06095583",
+      "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled, Multi-Regional Phase III Clinical Study of Toripalimab Alone or in Combination With Tifcemalimab (JS004/TAB004) as Consolidation Therapy in Patients With Limited-Stage Small Cell Lung Cancer Without Disease Progression Following Chemoradiotherapy",
+      "orgStudyIdInfo": {
+        "id": "JS004-008-III-SCLC"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Shanghai Junshi Bioscience Co., Ltd."
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "To compare and evaluate the efficacy of tifcemalimab and toripalimab (Arm A) versus placebo (Arm C) as consolidation therapy after chemoradiotherapy (CRT) for patients with LS-SCLC as measured by OS",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "up to 3years"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of toripalimab (Arm B) versus placebo (Arm C) as consolidation therapy after CRT for patients with LS-SCLC as measured by OS\"",
+          "measure": "OS",
+          "timeFrame": "up to 3years"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of tifcemalimab and toripalimab (Arm A) versus placebo (Arm C) as consolidation therapy after CRT for patients with LS-SCLC as measured by Blinded Independent Review Committee (BIRC)-assessed PFS.",
+          "measure": "Progression-free survival (PFS)",
+          "timeFrame": "up to 2years"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of toripalimab (Arm B) versus placebo (Arm C) as consolidation therapy after CRT for patients with LS-SCLC as measured by OS and BIRC-assessed PFS.",
+          "measure": "Progression-free survival (PFS)",
+          "timeFrame": "up to 2years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "To compare and evaluate the efficacy of tifcemalimab and toripalimab (Arm A) versus placebo (Arm C) as consolidation therapy after CRT for patients with LS-SCLC as measured by Investigator-assessed PFS",
+          "measure": "PFS",
+          "timeFrame": "up to 2years"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of tifcemalimab and toripalimab (Arm A) versus placebo (Arm C) as consolidation therapy after CRT for patients with LS-SCLC as measured by 1-year OS rate",
+          "measure": "1-year OS rate",
+          "timeFrame": "up to 1year"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of tifcemalimab and toripalimab (Arm A) versus placebo (Arm C) as consolidation therapy after CRT for patients with LS-SCLC as measured by 2-year OS rate",
+          "measure": "2-year OS rate",
+          "timeFrame": "up to 2 years"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of tifcemalimab and toripalimab (Arm A) versus placebo (Arm C) as consolidation therapy after CRT for patients with LS-SCLC as measured by ORR",
+          "measure": "objective response rate (ORR)",
+          "timeFrame": "up to 2 years"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of tifcemalimab and toripalimab (Arm A) versus placebo (Arm C) as consolidation therapy after CRT for patients with LS-SCLC as measured by DCR",
+          "measure": "disease control rate (DCR)",
+          "timeFrame": "up to 2 years"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of tifcemalimab and toripalimab (Arm A) versus placebo (Arm C) as consolidation therapy after CRT for patients with LS-SCLC as measured by DoR",
+          "measure": "duration of response (DoR)",
+          "timeFrame": "up to 2years"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of toripalimab (Arm B) versus placebo (Arm C) as consolidation therapy after CRT for patients with LS-SCLS as measured by Investigator-assessed PFS",
+          "measure": "PFS",
+          "timeFrame": "up to 2 years"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of toripalimab (Arm B) versus placebo (Arm C) as consolidation therapy after CRT for patients with LS-SCLS as measured by 1-year OS rate",
+          "measure": "1 year OS rate",
+          "timeFrame": "up to 1 years"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of toripalimab (Arm B) versus placebo (Arm C) as consolidation therapy after CRT for patients with LS-SCLS as measured by 2-year OS rate",
+          "measure": "2 year OS rate",
+          "timeFrame": "up to 2 years"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of toripalimab (Arm B) versus placebo (Arm C) as consolidation therapy after CRT for patients with LS-SCLS as measured by ORR",
+          "measure": "ORR",
+          "timeFrame": "up to 2 years"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of toripalimab (Arm B) versus placebo (Arm C) as consolidation therapy after CRT for patients with LS-SCLS as measured by DCR",
+          "measure": "DCR",
+          "timeFrame": "up to 2 years"
+        },
+        {
+          "description": "To compare and evaluate the efficacy of toripalimab (Arm B) versus placebo (Arm C) as consolidation therapy after CRT for patients with LS-SCLS as measured by DoR",
+          "measure": "DoR",
+          "timeFrame": "up to 2 years"
+        },
+        {
+          "description": "To compare and evaluate the safety of tifcemalimab and toripalimab (Arm A) versus placebo (Arm C) as consolidation therapy after CRT for patients with LS-SCLC as measured by the incidence of adverse events (Percentage of participants with treatment-related adverse events as assessed by CTCAEv5.0.) and abnormal laboratory parameters.",
+          "measure": "Safety（adverse events and abnormal laboratory parameters）",
+          "timeFrame": "up to 2 years"
+        },
+        {
+          "description": "To compare and evaluate the safety of toripalimab (Arm B) versus placebo (Arm C) as consolidation therapy after CRT for patients with LS-SCLC as measured by the incidence of adverse events (Percentage of participants with treatment-related adverse events as assessed by CTCAEv5.0.) and abnormal laboratory parameters.",
+          "measure": "Safety（adverse events and abnormal laboratory parameters）",
+          "timeFrame": "up to 2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Shanghai Junshi Bioscience Co., Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2029-07-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-07-27",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-07-23",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-07-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2023-11-15",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-07",
+      "studyFirstPostDateStruct": {
+        "date": "2023-10-23",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2023-10-09",
+      "studyFirstSubmitQcDate": "2023-10-18"
+    }
+  }
+}

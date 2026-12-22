@@ -1,0 +1,356 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "C098534",
+          "term": "EC regimen"
+        },
+        {
+          "id": "C000718749",
+          "term": "envafolimab"
+        },
+        {
+          "id": "C000708352",
+          "term": "trilaciclib"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "TEC Group received received treatment with Envafolimab in combination with Etoposide and Carboplatin for 6 cycles. Prior to each chemotherapy cycle, they were given Trilaciclib before each chemotherapy session. After 6 cycles, they were treated with Trilaciclib in combination with Envafolimab as maintenance therapy until disease progression, intolerable adverse reactions, or withdrawal of informed consent by the patient occurred, with a maximum duration not exceeding 2 years.",
+          "interventionNames": [
+            "Drug: Chemotherapy （Etoposide and Carboplatin）",
+            "Drug: Immunotherapy （Envafolimab）",
+            "Drug: Trilaciclib"
+          ],
+          "label": "Trilaciclib+Envafolimab+Chemotherapy Group（TEC Group）",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "EC Group received received treatment with Envafolimab in combination with Etoposide and Carboplatin for 6 cycles. After 6 cycles, they were treated with Envafolimab as maintenance therapy until disease progression, intolerable adverse reactions, or withdrawal of informed consent by the patient occurred, with a maximum duration not exceeding 2 years.",
+          "interventionNames": [
+            "Drug: Chemotherapy （Etoposide and Carboplatin）",
+            "Drug: Immunotherapy （Envafolimab）"
+          ],
+          "label": "Envafolimab+Chemotherapy Group（EC Group）",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Envafolimab+Chemotherapy Group（EC Group）",
+            "Trilaciclib+Envafolimab+Chemotherapy Group（TEC Group）"
+          ],
+          "description": "Etoposide: 80-100mg/m2, Q3W, intravenous infusion is administered on day 1, 2 and 3 of each cycle.\n\nCarboplatin: AUC=5, Q3W, intravenous infusion is administered on day 1 of each cycle.",
+          "name": "Chemotherapy （Etoposide and Carboplatin）",
+          "otherNames": [
+            "Etoposide+Carboplatin"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Envafolimab+Chemotherapy Group（EC Group）",
+            "Trilaciclib+Envafolimab+Chemotherapy Group（TEC Group）"
+          ],
+          "description": "Envafolimab: 300mg, Q3W, subcutaneous injection is administered on day 1 of each cycle.",
+          "name": "Immunotherapy （Envafolimab）",
+          "otherNames": [
+            "Envafolimab"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Trilaciclib+Envafolimab+Chemotherapy Group（TEC Group）"
+          ],
+          "description": "Trilaciclib: 240mg/m2, Q3W, intravenous infusion should be completed within 4 hours before daily chemotherapy",
+          "name": "Trilaciclib",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer, Small Cell"
+      ],
+      "keywords": [
+        "SCLC",
+        "first-line treatment",
+        "immunotherapy",
+        "myelosuppression"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai Chest Hospital",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "state": "Shanghai Municipality",
+          "status": "RECRUITING",
+          "zip": "200030"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This prospective, randomized, controlled phase II study aims to evaluate the efficacy of combination therapy with Envafolimab and chemotherapy in first-line extensive stage SCLC, as well as the impact of Trilaciclib on the incidence of myelosuppression and anti-tumor effects in patients."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 52,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years, regardless of gender;\n* Small cell lung cancer (SCLC) confirmed by histology or cytology;\n* Extensive-stage small cell lung cancer, classified as stage IV (any T, any N, M1a/b/c) according to the 8th edition of the AJCC, or T3-4 due to multiple pulmonary nodules or tumor/nodule volume too large to be included in a tolerable radiotherapy plan;\n* At least one measurable lesion on imaging（RECIST 1.1）;\n* Have not received any systemic anti-tumor treatment for extensive-stage diseases in the past. For patients who have received adjuvant/neoadjuvant chemotherapy in the past, or have received curative radiotherapy and chemotherapy for advanced diseases, if there is a gap of at least 6 months between disease progression or recurrence and the end of the last chemotherapy drug treatment, they are eligible to be included in this study;\n* Patients with asymptomatic brain metastases or brain metastases whose symptoms have stabilized after treatment;\n* Subjects are allowed to receive palliative radiation therapy (including cranial radiation therapy for symptomatic brain metastases), but the radiation therapy must be completed at least one week before enrollment;\n* The laboratory test results meet the following criteria: Hemoglobin ≥ 90 g/L, neutrophil count ≥ 1.5 × 10\\^9/L, platelet count ≥ 100 × 10\\^9/L; Creatinine clearance rate (CrCl) ≥ 60 mL/min (as calculated using the Cockcroft-Gault formula); Total bilirubin ≤ 1.5 times the upper limit of normal (ULN); Alanine aminotransferase (ALT) and aspartate aminotransferase (AST) ≤ 3 × ULN or ≤ 5 × ULN (for patients with liver metastases); albumin ≥ 30 g/L; International normalized ratio (INR) or prothrombin time (PT) ≤ 1.5 times ULN; Thyroid stimulating hormone (TSH) is within the normal range. If the baseline TSH exceeds the normal range, subjects with total T3 (or FT3) and FT4 within the normal range can also be enrolled; The myocardial enzyme profile is within the normal range (simple laboratory abnormalities that are deemed clinically insignificant by the researchers are also allowed to be included).;\n* ECOG PS score 0 or 1;\n* Expected survival time ≥ 3 months;\n* For Female Participants: All Female Participants with potential fertility must have a negative serum pregnancy test result during the screening period, and must take reliable contraceptive measures from signing the informed consent form until 3 months after the last dose;\n* Understand and sign the informed consent form.\n\nExclusion Criteria:\n\n* Diagnosed with malignant diseases other than SCLC within 5 years prior to the first administration (excluding curative basal cell carcinoma, squamous cell carcinoma, and/or excised carcinoma in situ);\n* Mixed SCLC and NSCLC confirmed by histology or cytology;\n* Currently participating in interventional clinical research treatment, or having received other investigational drugs or used investigational devices within 4 weeks prior to the first administration;\n* Previously received the following therapies: anti-PD-1, anti-PD-L1, or anti-PD-L2 drugs, or drugs that stimulate or synergistically inhibit T cell receptors (such as CTLA-4, OX-40, CD137);\n* Within 2 weeks before the first administration, the individual has received systematic systemic treatment with traditional Chinese patent medicines and simple preparations with anti lung cancer indications or drugs with immunomodulatory effects (including thymosin, interferon, interleukin, except for local use to control pleural effusion and pleural effusion);\n* Within 2 years prior to the first administration, the individual has been an active autoimmune disease requiring systemic treatment (such as the use of disease relieving drugs, corticosteroids, or immunosuppressants). Alternative therapies (such as thyroid hormone, insulin, or physiological glucocorticoids used for adrenal or pituitary insufficiency) are not considered systemic treatments;\n* Within 7 days prior to the first administration of the study, the individual was receiving systemic corticosteroid therapy (excluding topical corticosteroids via nasal spray, inhalation, or other routes) or any other form of immunosuppressive therapy; Note: Physiological doses of glucocorticoids (≤ 10 mg/day of prednisone or equivalent) are allowed to be used;\n* Individuals who are known to be allergic to the active ingredients or excipients of the investigational drugs, such as trilaciclib, envafolimab, etoposide, carboplatin, etc;\n* Patients with clinically uncontrollable pleural/peritoneal effusion (those who do not require drainage or have no significant increase in effusion after stopping drainage for 3 days can be enrolled);\n* Known history of human immunodeficiency virus (HIV) infection (i.e. HIV 1/2 antibody positive) or untreated active HBV, HCV;\n* Pregnant or lactating female participants;\n* Uncontrolled ischemic heart disease or clinically significant congestive heart failure (NYHA class III or IV)",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Efficacy and Safety of First-line Treatment for Extensive-stage Small Cell Lung Cancer Using a Combination Therapy of Trilaciclib, Envafolimab, Etoposide, and Carboplatin",
+      "nctId": "NCT06698965",
+      "officialTitle": "A Randomized, Controlled Phase II Clinical Study on the Efficacy and Safety of First-line Treatment for Extensive-stage Small Cell Lung Cancer Using a Combination Therapy of Trilaciclib, Envafolimab, Etoposide, and Carboplatin",
+      "orgStudyIdInfo": {
+        "id": "IS24047"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Shanghai Chest Hospital"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "description": "Including but not limited to the ratio of CD8+T/Treg and the number of T cell clones",
+          "measure": "Dynamic changes of immune cell subsets and cytokines in peripheral blood before and after treatment",
+          "timeFrame": "From enrollment to the end of Cycle 6 (each cycle is 21 days)"
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "According to CTCAE5.0",
+          "measure": "The incidence of grade ≥ 3 neutropenia during chemotherapy treatment",
+          "timeFrame": "From enrollment to the end of Cycle 6 (each cycle is 21 days)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "The incidence of ≥ grade 3 thrombocytopenia or anemia during chemotherapy",
+          "timeFrame": "From enrollment to the end of Cycle 6 (each cycle is 21 days)"
+        },
+        {
+          "measure": "The duration of severe neutropenia in the first treatment cycle",
+          "timeFrame": "From enrollment to the end of Cycle 1 (each cycle is 21 days)"
+        },
+        {
+          "measure": "The incidence of febrile neutropenia during chemotherapy",
+          "timeFrame": "From enrollment to the end of Cycle 6 (each cycle is 21 days)"
+        },
+        {
+          "measure": "The usage rate of granulocyte colony-stimulating factor (PEG-G-CSF/G-CSF) during chemotherapy",
+          "timeFrame": "From enrollment to the end of Cycle 6 (each cycle is 21 days)"
+        },
+        {
+          "description": "Based on EQ-5D-5L scales scores（The score range is from 5 to 25 points, with higher scores indicating better outcomes）",
+          "measure": "Disease burden of patients during chemotherapy",
+          "timeFrame": "From enrollment to the end of Cycle 6 (each cycle is 21 days)"
+        },
+        {
+          "measure": "The usage rate of erythropoietin (ESA) during chemotherapy",
+          "timeFrame": "From enrollment to the end of Cycle 6 (each cycle is 21 days)"
+        },
+        {
+          "measure": "The usage rate of recombinant human interleukin-11 during chemotherapy",
+          "timeFrame": "From enrollment to the end of Cycle 6 (each cycle is 21 days)"
+        },
+        {
+          "measure": "The usage rate of thrombopoietin (TPO) during chemotherapy",
+          "timeFrame": "From enrollment to the end of Cycle 6 (each cycle is 21 days)"
+        },
+        {
+          "measure": "The usage rate of iron supplement during chemotherapy",
+          "timeFrame": "From enrollment to the end of Cycle 6 (each cycle is 21 days)"
+        },
+        {
+          "measure": "The incidence of platelet transfusion during chemotherapy",
+          "timeFrame": "From enrollment to the end of Cycle 6 (each cycle is 21 days)"
+        },
+        {
+          "measure": "The incidence of red blood cell transfusion during chemotherapy",
+          "timeFrame": "From enrollment to the end of Cycle 6 (each cycle is 21 days)"
+        },
+        {
+          "description": "Objective response rate",
+          "measure": "ORR",
+          "timeFrame": "From enrollment to the end of Cycle 6 (each cycle is 21 days)"
+        },
+        {
+          "description": "disease control rate",
+          "measure": "DCR",
+          "timeFrame": "From enrollment to the end of Cycle 6 (each cycle is 21 days)"
+        },
+        {
+          "description": "Duration of response",
+          "measure": "DOR",
+          "timeFrame": "From date of randomization until the date of first documented progression or date of death from any cause, whichever came first, assessed up to 60 months"
+        },
+        {
+          "description": "Progression-Free-Survival",
+          "measure": "PFS",
+          "timeFrame": "From date of randomization until the date of first documented progression or date of death from any cause, whichever came first, assessed up to 60 months"
+        },
+        {
+          "description": "Overall survival",
+          "measure": "OS",
+          "timeFrame": "From date of randomization until the date of death from any cause, assessed up to 60 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "isUsExport": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Jiangsu Simcere Pharmaceutical Co., Ltd."
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Shanghai Chest Hospital"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Shanghai Chest Hospital",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2029-10-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-11-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-11-19",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2029-10-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2024-10-13",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-11",
+      "studyFirstPostDateStruct": {
+        "date": "2024-11-21",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-10-18",
+      "studyFirstSubmitQcDate": "2024-11-19"
+    }
+  }
+}

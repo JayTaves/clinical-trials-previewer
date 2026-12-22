@@ -1,0 +1,274 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "DSP-0390 will be administered as 180 mg orally each day of a 21-day cycle. Atezolizumab will be administered per standard of care and dosing is not dictated by this study.\n\nTreatment will continue until disease progression or unacceptable toxicity, for a maximum of 2 years.",
+          "interventionNames": [
+            "Drug: DSP-0390",
+            "Drug: Atezolizumab"
+          ],
+          "label": "Safety Lead-In: Dose Level 1 DSP-390 + Atezolizumab",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "DSP-0390 will be administered at 120 mg orally each day of a 21-day cycle. Atezolizumab will be administered per standard of care and dosing is not dictated by this study.\n\nTreatment will continue until disease progression or unacceptable toxicity, for a maximum of 2 years.",
+          "interventionNames": [
+            "Drug: DSP-0390",
+            "Drug: Atezolizumab"
+          ],
+          "label": "Safety Lead-In: Dose level -1 DSP-390 + Atezolizumab",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "DSP-0390 will be administered at the determined safe dose orally each day of a 21-day cycle. Atezolizumab will be administered per standard of care and dosing is not dictated by this study.\n\nTreatment will continue until disease progression or unacceptable toxicity, for a maximum of 2 years.",
+          "interventionNames": [
+            "Drug: DSP-0390",
+            "Drug: Atezolizumab"
+          ],
+          "label": "Determined safe dose: DSP-0390 + Atezolizumab",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Determined safe dose: DSP-0390 + Atezolizumab",
+            "Safety Lead-In: Dose Level 1 DSP-390 + Atezolizumab",
+            "Safety Lead-In: Dose level -1 DSP-390 + Atezolizumab"
+          ],
+          "description": "Patients should take DSP-0390 once a day at approximately the same time every day. DSP-0390 may be taken before or after atezolizumab on days when both drugs are given.",
+          "name": "DSP-0390",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Determined safe dose: DSP-0390 + Atezolizumab",
+            "Safety Lead-In: Dose Level 1 DSP-390 + Atezolizumab",
+            "Safety Lead-In: Dose level -1 DSP-390 + Atezolizumab"
+          ],
+          "description": "Atezolizumab will be given per standard of care. FDA-approved dosing is 1200 mg intravenously (IV) every three weeks.",
+          "name": "Atezolizumab",
+          "otherNames": [
+            "Tecentriq"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer",
+        "Small Cell Lung Cancer Extensive Stage"
+      ],
+      "keywords": [
+        "Small cell",
+        "Lipid metabolism",
+        "Immunotherapy",
+        "Maintenance"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "St Louis",
+          "country": "United States",
+          "facility": "Washington University School of Medicine",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          },
+          "state": "Missouri",
+          "status": "RECRUITING",
+          "zip": "63110"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a single center pilot, phase Ib study with a safety lead-in evaluating the safety and preliminary efficacy of the EBP inhibitor DSP-0390 in combination with atezolizumab in patients with extensive stage small cell lung cancer (ES-SCLC) whose disease has not progressed after initial induction therapy with platinum-based chemotherapy and anti-PD-L1 immunotherapy (atezolizumab or durvalumab per treating physician's discretion). This trial is testing the hypothesis that inhibition of de novo cholesterol synthesis by DSP-0390 when used in combination with atezolizumab in the maintenance therapy of patients with ES-SCLC will be tolerable."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 20,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically confirmed small cell lung cancer.\n* Completed 3-4 cycles of induction chemoimmunotherapy as first line treatment of ES-SCLC without disease progression.\n* Measurable disease per RECIST 1.1.\n* At least 18 years of age.\n* ECOG performance status ≤ 2\n* Adequate bone marrow and organ function as defined below:\n\n  * Absolute neutrophil count ≥ 1.0 K/cumm\n  * Platelets ≥ 100 K/cumm\n  * Hemoglobin ≥ 8.0 g/dL\n  * Total bilirubin ≤ 1.5 x IULN\n  * AST(SGOT)/ALT(SGPT) ≤ 3.0 x IULN (≤ 5.0 x IULN for patients with liver metastases)\n  * Calculated creatinine clearance \\> 40 mL/min by Cockcroft-Gault\n* The effects of DSP-0390 on the developing human fetus are unknown. For this reason, people of childbearing potential and people able to father a child must agree to use adequate contraception prior to study entry, for the duration of study treatment, and for 6 months after the last dose of DSP-0390.\n* Ability to understand and willingness to sign an IRB approved written informed consent document. Legally authorized representatives may sign and give informed consent on behalf of study participants.\n\nExclusion Criteria:\n\n* Prior or concurrent malignancy whose natural history has the potential to interfere with the safety or efficacy assessment of the investigational regimen. Patients with prior or concurrent malignancy that does NOT meet that definition (following discussion with the PI) are eligible for this trial\n* Currently receiving any other investigational agents, or received within 4 weeks prior to Day 1 (unless investigational immunotherapy, which may not have been received within 6 weeks prior to Day 1).\n* Patients with untreated symptomatic brain metastases or with clinically evident CNS hemorrhage. Patients with treated brain metastases are allowed if post-treatment brain-imaging after CNS-directed therapy shows no evidence of progression. Patients with asymptomatic, punctate brain metastases \\< 5 mm are allowed.\n* Known contraindications to use of PD-L1 inhibitor as assessed by the treating physician.\n* A history of allergic reactions attributed to compounds of similar chemical or biologic composition to DSP-0390 or atezolizumab.\n* Undergone major surgery within 28 days prior to Cycle 1 Day 1.\n* Uncontrolled intercurrent illness including, but not limited to: ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, or cardiac arrhythmia. Patients with a known history or current symptoms of cardiac disease, or history of treatment with cardiotoxic agents, should have a clinical risk assessment of cardiac function using the New York Heart Association Function Classification; to be eligible for this trial, patients should be a class 2B or better.\n* Pregnant and/or breastfeeding. Women of childbearing potential must have a negative serum pregnancy test within 7 days prior to Cycle 1 Day 1.\n* Patient is known to have short-gut syndrome, or other condition that may significantly limit the ingestion or gastrointestinal absorption of drugs administered orally.\n* HIV-infected if not on effective anti-retroviral therapy with undetectable viral load for 6 months. Patients with HIV who are receiving effective anti-retroviral therapy and have had an undetectable viral load for at least 6 months are eligible. HIV testing not required in the absence of known history of infection.\n* Evidence of chronic hepatitis B virus (HBV) that is detectable on suppressive therapy. Patients with evidence of chronic HBV infection with undetectable HBV viral load on suppressive therapy are eligible. HBV testing not required in the absence of known history of infection.\n* History of hepatitis C virus (HCV) infection that has not been cured or that has a detectable viral load. Patients with a history of HCV that has been treated and cured are eligible. Patients with HCV infection who are currently on treatment and have an undetectable HCV viral load are eligible. HCV testing not required in the absence of known history of infection.\n* Concurrent use of prohibited medications: carbamazepine, phenytoin, phenobarbital, other strong or moderate CYP3A4 inhibitor or inducer, or strong CYP2D6 inhibitors. These should be discontinued 1 week or 5 half-lives (whichever is greater) prior to study day 1. Note that both oral and IV ondansetron at doses ≤ 8 mg Q6h are permitted.\n* Patient has a clinically significant abnormal ECG, including those where QT prolongation is determined by the Fridericia formula (QTcF \\>450 msec for males and \\>470 msec for females); and/or the patient has a history of Torsade de Pointes.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "DSP-0390 in Combination With Atezolizumab for Small Cell Lung Cancer",
+      "nctId": "NCT07545954",
+      "officialTitle": "A Pilot Study of DSP-0390 in Combination With Atezolizumab as Maintenance Therapy for Extensive Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "202605187"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Washington University School of Medicine"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Treatment-emergent adverse events will be assessed according to CTCAE v 6.0",
+          "measure": "Incidence of treatment-emergent adverse events",
+          "timeFrame": "Until 30 days after completion of treatment (estimated time to be 2 years and 30 days)"
+        },
+        {
+          "description": "Treatment-related adverse events will be assessed according to CTCAE v 6.0",
+          "measure": "Incidence of treatment-related adverse events",
+          "timeFrame": "Until 30 days after completion of treatment (estimated time to be 2 years and 30 days)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "ORR is defined as incidence of Partial Response (PR) or Complete Response (CR) assessed by RECIST 1.1 criteria. RECIST 1.1 criteria are outlined below.\n\nComplete Response (CR): Disappearance of all target lesions. Disappearance of all non-target lesions and normalization of tumor marker level. Any pathological lymph nodes (whether target or non-target) must have reduction in short axis to \\<10 mm.\n\nPartial Response (PR): At least a 30% decrease in the sum of the diameters of target lesions, taking as reference the baseline sum diameters.",
+          "measure": "Objective Response Rate (ORR)",
+          "timeFrame": "To completion of follow-up or first sign of progression, whichever comes first (total estimated time to be 2.5 years)"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "isUsExport": true,
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Alvin J. Siteman Cancer Center at Barnes-Jewish Hospital and Washington University School of Medicine",
+          "url": "http://siteman.wustl.edu"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Sumitomo Pharma America, Inc."
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Washington University School of Medicine"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2030-02-28",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-04",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-03",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2029-09-30",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-08-03",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-08",
+      "studyFirstPostDateStruct": {
+        "date": "2026-04-22",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-04-15",
+      "studyFirstSubmitQcDate": "2026-04-15"
+    }
+  }
+}

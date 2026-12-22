@@ -1,0 +1,308 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D043823",
+          "term": "Taxoids"
+        },
+        {
+          "id": "D043822",
+          "term": "Cyclodecanes"
+        },
+        {
+          "id": "D003516",
+          "term": "Cycloparaffins"
+        },
+        {
+          "id": "D006840",
+          "term": "Hydrocarbons, Alicyclic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D004224",
+          "term": "Diterpenes"
+        },
+        {
+          "id": "D013729",
+          "term": "Terpenes"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C568606",
+          "term": "PM 01183"
+        },
+        {
+          "id": "D017239",
+          "term": "Paclitaxel"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "The study drugs are administered every 3 weeks until disease progression or unacceptable drug-related toxicity.\n\nLurbinectedin is given IV at 2.2 mg/m² on Day 1, Paclitaxel IV at 80 mg/m² on Days 1 and 8, and Pegylated G-CSF on Day 2, about 24 hours after chemotherapy.",
+          "interventionNames": [
+            "Drug: Lurbinectedin",
+            "Drug: Paclitaxel"
+          ],
+          "label": "Combination therapy of Lurbinectedin and Paclitaxel",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "The study drugs are given every 3 weeks until disease progression or unacceptable drug-related toxicity. Paclitaxel is administered IV at 80 mg/m² on Days 1 and 8, and Pegylated G-CSF is given at the investigator's discretion.",
+          "interventionNames": [
+            "Drug: Paclitaxel"
+          ],
+          "label": "Paclitaxel monotherapy",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Combination therapy of Lurbinectedin and Paclitaxel"
+          ],
+          "description": "Administered IV at 2.2 mg/m² on Day 1 every 21-day cycle until disease progression or unacceptable toxicity.",
+          "name": "Lurbinectedin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Combination therapy of Lurbinectedin and Paclitaxel",
+            "Paclitaxel monotherapy"
+          ],
+          "description": "Administered IV at 80 mg/m² on Days 1 and 8 every 21-day cycle until disease progression or unacceptable toxicity.",
+          "name": "Paclitaxel",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Carcinoma, Small Cell Lung"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Yonsei University Health System, Severance Hospital",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "status": "RECRUITING"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This clinical trial is designed to compare and evaluate the efficacy and safety of the combination therapy of Lurbinectedin plus Paclitaxel (Combination Arm) versus Paclitaxel monotherapy (Monotherapy Arm) in patients with extensive-stage small-cell lung cancer whose disease has progressed after first-line chemotherapy."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 69,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age ≥ 19 years.\n2. Histologically or cytologically confirmed extensive-stage small cell lung cancer (ES-SCLC).\n3. Patients who have experienced disease progression following at least one prior platinum-based systemic therapy for extensive-stage small cell lung cancer, including all of the following conditions:\n\n   * Patients who failed treatment within 6 months after curative-intent chemotherapy are considered as having failed first-line therapy.\n   * For platinum-sensitive patients, participation in the third-line cohort is allowed after re-treatment with a platinum-based regimen as second-line therapy (limited-stage).\n   * For platinum-resistant patients, participation in the second-line cohort is allowed (limited-stage).\n4. Eastern Cooperative Oncology Group (ECOG) performance status of 0-2.\n5. At least one measurable target lesion according to RECIST v1.1 criteria.\n6. Predicted life expectancy of at least 12 weeks (3 months).\n7. Adequate hematologic, renal, metabolic, and hepatic function within 14 days prior to enrollment, defined as:\n\n   Absolute neutrophil count (ANC) ≥ 1,500/μL Platelet count ≥ 100,000/μL Hemoglobin (Hb) ≥ 9.0 g/dL Serum creatinine ≤ 1.5 × upper limit of normal (ULN) or calculated creatinine clearance (cCr) ≥ 60 mL/min Total bilirubin ≤ 1.0 × ULN AST and ALT ≤ 3.0 × ULN (regardless of liver metastasis) PT and aPTT ≤ 1.5 × ULN\n8. Willingness to provide unstained slides (minimum 5, ideally 15) from archived or freshly biopsied tissue for exploratory analyses.\n9. Female participants of childbearing potential must have a negative pregnancy test (urine) at screening. If the urine test is positive or inconclusive, a negative serum pregnancy test is required.\n\n   Female participants of childbearing potential must agree to use effective contraception during the study.\n10. Male participants of reproductive potential must agree to use effective contraception during the study (see appendix for acceptable methods).\n11. Voluntary written informed consent to participate in this clinical trial.\n\nExclusion Criteria:\n\n1. Patients who have not received prior systemic therapy for small cell lung cancer (SCLC).\n2. Patients previously treated with Lurbinectedin or Paclitaxel.\n3. Patients with limited-stage small cell lung cancer (LS-SCLC).\n4. Patients with symptomatic or clinically significant brain metastases (patients with asymptomatic or stable brain metastases may be eligible; any treatment for brain metastases must have been completed at least 1 week prior to the first dose of study drug).\n5. Concomitant use of medications that may prolong the QTc interval, potent immunosuppressive agents, or drugs that may cause interstitial lung disease (ILD) is prohibited during the treatment period. If co-administration is unavoidable, prior discussion with the coordinating center is required.\n6. Patients with active primary immunodeficiency (e.g., HIV infection), active hepatitis B, or active hepatitis C:\n\n   * HBsAg-positive patients may be eligible if HBV DNA is negative or appropriate antiviral therapy is being administered.\n   * HCV antibody-positive patients may be eligible if HCV RNA is negative or the patient has been cured after treatment.\n7. Patients with active interstitial lung disease (ILD) or a history of non-infectious pneumonitis requiring steroid therapy, including immune-therapy- or chemotherapy-related ILD or Grade ≥3 pulmonary complications. (Patients with previously resolved infectious pneumonia without current clinical significance may be eligible.)\n8. Pregnant or breastfeeding women.\n9. Patients with clinically significant cardiovascular disease within the past 12 months (e.g., congestive heart failure, symptomatic coronary artery disease, arrhythmias, myocardial infarction).\n10. Patients whose toxicities from prior anticancer therapy have not recovered to baseline or ≤ Grade 2.\n11. Patients who received any prior anticancer therapy within 14 days or localized radiotherapy within 7 days before the first dose of the study drug.\n12. Patients with a known hypersensitivity to the study drugs.\n13. Any condition that, in the opinion of the investigator, makes the patient unsuitable for participation in the study.",
+      "healthyVolunteers": false,
+      "minimumAge": "20 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "LUPINE",
+      "briefTitle": "Lurbinectedin Plus Paclitaxel Versus Paclitaxel in Patients With Previously Treated Small Cell Lung Cancer",
+      "nctId": "NCT07640932",
+      "officialTitle": "Lurbinectedin in Combination With Paclitaxel Versus Paclitaxel for Patients With Previously Treated Small Cell Lung Cancer: Randomized, Phase II, Open-label, Multi-center, Prospective Trial(LUPINE)",
+      "orgStudyIdInfo": {
+        "id": "4-2025-1042"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Yonsei University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "ORR is defined as the percentage of test subjects whose confirmed response was (RECIST 1.1) at least one full response (Complete Response, CR) or partial response (Partial Response, PR) before evidence of disease progression appears.\n\nThe objective response rate is summarized for groups that can be evaluated for validity. The objective response rate is presented with a 95% confidence interval on both sides (assuming a normal distribution).",
+          "measure": "Objective Response Rate (ORR)",
+          "timeFrame": "End of trial(approximately 3years)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "PFS is defined as the period from the date of administration of the first clinical trial drug to the progression of the disease or death for any reason.\n\nThe progression-free survival period is analyzed for groups that can be evaluated for validity.",
+          "measure": "Progression-Free Survival (PFS) according to RECIST v1.1",
+          "timeFrame": "End of trial (approximately 3 years)"
+        },
+        {
+          "description": "Progression-Free Survival (PFS) is defined as the time from the first administration date of the investigational drug in the clinical trial to the date of the second disease progression (PD) during subsequent chemotherapy, death, or death from any cause, whichever occurs first. PFS will be analyzed using the Kaplan-Meier method. The secondary progression-free survival will be analyzed in the efficacy evaluable population.\n\nIf progression status cannot be assessed due to death during follow-up, end of survival confirmation, withdrawal of consent, or other reasons, the last disease assessment date will be censored.",
+          "measure": "PFS2 for the Two Regimens (Progression-Free Survival 2)",
+          "timeFrame": "End of trial (approximately 3 years)"
+        },
+        {
+          "description": "Overall Survival (OS) is assessed based on the date of first administration of the investigational drug and the survival status at the time of analysis. OS is defined as the time from the first administration of the investigational drug to death from any cause.\n\nOS will be analyzed in the safety analysis set and presented using Kaplan-Meier plots. The number of events, median survival time (calculated from Kaplan-Meier curves), and the proportion of subjects without events will be summarized at 6, 12, and 18 months. The numbers and proportions of subjects who have died, are alive, lost to follow-up, or withdrawn consent will also be appropriately summarized.",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "End of trial (approximately 3 years)"
+        },
+        {
+          "description": "Disease Control Rate (DCR) is defined as the percentage of subjects whose best overall response (BOR), including both intracranial and extracranial responses, is complete response (CR), partial response (PR), responding, or stable disease (SD). DCR will be summarized in the efficacy evaluable population.\n\nDCR will be presented along with two-sided 95% confidence intervals, assuming a normal distribution",
+          "measure": "Disease control rate (DCR)",
+          "timeFrame": "End of trial (approximately 3 years)"
+        },
+        {
+          "description": "Duration of Response (DoR) is defined as the time from the date of first recorded confirmed response to the date of disease progression or death, whichever occurs first (the same as a PFS event). The start of response is defined as the most recent visit date at which a confirmed PR or CR was observed. For subjects who achieve a response but do not experience disease progression, DoR is calculated using the censoring time of PFS.\n\nDoR will be analyzed in the subset of the efficacy evaluable population whose best overall response is a confirmed CR or PR. For subjects who respond to treatment, DoR will be summarized, and the number of subjects with DoR exceeding 3, 6, 9, and 12 months will be presented. Kaplan-Meier plots and median DoR (calculated from Kaplan-Meier curves) will also be presented.",
+          "measure": "Duration of response (DoR)",
+          "timeFrame": "End of trial (approximately 3 years)"
+        },
+        {
+          "description": "Progression-free survival (PFS) will be evaluated in subjects who were randomized to the control arm (paclitaxel) and subsequently crossed over to receive at least one dose of lurbinectedin monotherapy after confirmed disease progression during paclitaxel treatment. PFS will be analyzed using the Kaplan-Meier method and presented with two-sided 95% confidence intervals. Prespecified subgroup analyses will be performed according to prior paclitaxel response status (CR/PR versus SD/PD) and prior PFS duration (≥3 months versus \\<3 months).",
+          "measure": "Post-crossover progression-free survival (PFS)",
+          "timeFrame": "End of trial (approximately 3 years)"
+        },
+        {
+          "description": "Overall survival (OS) will be evaluated in subjects who were randomized to the control arm (paclitaxel) and subsequently crossed over to receive at least one dose of lurbinectedin monotherapy after confirmed disease progression during paclitaxel treatment. OS will be analyzed using the Kaplan-Meier method and presented with two-sided 95% confidence intervals. Prespecified subgroup analyses will be performed according to prior paclitaxel response status (CR/PR versus SD/PD) and prior PFS duration (≥3 months versus \\<3 months).",
+          "measure": "Post-crossover overall survival (OS)",
+          "timeFrame": "End of trial (approximately 3 years)"
+        },
+        {
+          "description": "Treatment-related adverse events will be assessed in all subjects receiving at least one dose of study treatment and graded according to NCI CTCAE. The number and percentage of participants experiencing at least one treatment-related adverse event will be reported.",
+          "measure": "Number of participants with treatment-related adverse events",
+          "timeFrame": "End of trial (approximately 3 years)"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Yonsei University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Yonsei University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2029-02",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-23",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-19",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-04",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-11",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2026-11",
+      "studyFirstPostDateStruct": {
+        "date": "2026-06-11",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-05-21",
+      "studyFirstSubmitQcDate": "2026-06-05"
+    }
+  }
+}

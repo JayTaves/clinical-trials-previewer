@@ -1,0 +1,294 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D055011",
+          "term": "Ablation Techniques"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D003584",
+          "term": "Cytological Techniques"
+        },
+        {
+          "id": "D019411",
+          "term": "Clinical Laboratory Techniques"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        },
+        {
+          "id": "D055664",
+          "term": "Electrochemical Techniques"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D003452",
+          "term": "Cryosurgery"
+        },
+        {
+          "id": "D018274",
+          "term": "Electroporation"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "In this group, the patients will receive ablation therapy (e.g. cryosurgery or irreversible electroporation) first for big tumors (\\> 2 cm). The check indexes are CT scan and blood tests (including tumor markers, lymphocyte subsets and circulating tumor cell).",
+          "interventionNames": [
+            "Device: Cancer ablation"
+          ],
+          "label": "Cancer ablation",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "In this group, the patients will drink \"Qilisheng\" Immunoregulatory Oral Solution for consecutive 3 months. The check indexes are CT scan and blood tests (including tumor markers, lymphocyte subsets and circulating tumor cell).",
+          "interventionNames": [
+            "Drug: Life information rehabilitation therapy"
+          ],
+          "label": "Life information rehabilitation therapy",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "In this group, the patients will receive the combination therapy including ablation and life information rehabilitation therapy. The ablation therapy (e.g. cryosurgery or irreversible electroporation) will be performed first for big tumors (\\> 2 cm), then \"Qilisheng\" Immunoregulatory Oral Solution will be provided for consecutive 3 months. The check indexes are CT scan and blood tests (including tumor markers, lymphocyte subsets and circulating tumor cell).",
+          "interventionNames": [
+            "Device: Cancer ablation",
+            "Drug: Life information rehabilitation therapy"
+          ],
+          "label": "Combination therapy",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "In this group, the patients will receive no special treatment and as a control group. The check indexes are CT scan and blood tests (including tumor markers, lymphocyte subsets and circulating tumor cell).",
+          "label": "Control",
+          "type": "NO_INTERVENTION"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Cancer ablation",
+            "Combination therapy"
+          ],
+          "description": "Tumors bigger than 2 cm are fit for ablation therapy, percutaneously under CT scan or ultrasound.",
+          "name": "Cancer ablation",
+          "otherNames": [
+            "Cryoablation or irreversible electroporation"
+          ],
+          "type": "DEVICE"
+        },
+        {
+          "armGroupLabels": [
+            "Combination therapy",
+            "Life information rehabilitation therapy"
+          ],
+          "description": "Each treatment: one bottle solution each day, consecutive 3 months, oral administration",
+          "name": "Life information rehabilitation therapy",
+          "otherNames": [
+            "\"Qilisheng\" Immunoregulatory Oral Solution"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer"
+      ],
+      "keywords": [
+        "Cancer ablation",
+        "Life information rehabilitation therapy"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Guangzhou",
+          "country": "China",
+          "facility": "Fuda cancer institute of Fuda cancer hospital",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          },
+          "state": "Guangdong",
+          "zip": "510665"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The aim of this study is the synergistic effect of cancer ablation and life information rehabilitation therapy on unresectable lung cancer.",
+      "detailedDescription": "By enrolling patients with unresectable lung cancer adapted to enrolled criteria, this study will document for the first time the synergistic effect of cancer ablation and life information rehabilitation therapy. The efficacy will be evaluated according to local relief degree, progress free survival (PFS) and overall survival (OS)."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 120,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* All standard therapies have failed according to NCCN guidelines or the patient refuses standard therapies\n* Body tumor 1-6, with at least one tumor length \\> 2 cm\n* KPS ≥ 70, lifespan \\> 6 months\n* Platelet count ≥ 80×109/L，white blood cell count ≥ 3×109/L, neutrophil count ≥ 2×109/L, hemoglobin ≥ 80 g/L\n\nExclusion Criteria:\n\n* Patients with cardiac pacemaker\n* Patients with brain metastasis\n* Patients with grade 3 hypertension or diabetic complication, severe cardiac and pulmonary dysfunction",
+      "healthyVolunteers": false,
+      "maximumAge": "80 Years",
+      "minimumAge": "20 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Bioinformation Therapy for Lung Cancer",
+      "nctId": "NCT03239171",
+      "officialTitle": "Combination of Cancer Ablation and Life Information Rehabilitation Therapy for Unresectable Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "Bioinformation-lung"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Fuda Cancer Hospital, Guangzhou"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "It will be evaluated by the Response Evaluation Criteria in Solid Tumors（RECIST）",
+          "measure": "Relief degree of tumors",
+          "timeFrame": "3 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The duration between treatment and cancer recurrence",
+          "measure": "Progress free survival（PFS）",
+          "timeFrame": "1 year"
+        },
+        {
+          "description": "The duration between treatment and patient pass away",
+          "measure": "Overall survival（OS）",
+          "timeFrame": "3 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "Shengxin Biotechnology Institute, Beijing"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Fuda Cancer Hospital, Guangzhou"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2018-09-02",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2019-01-25",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2019-01-23",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2018-09-02",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2017-09-02",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2017-08",
+      "studyFirstPostDateStruct": {
+        "date": "2017-08-03",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2017-08-01",
+      "studyFirstSubmitQcDate": "2017-08-01"
+    }
+  }
+}

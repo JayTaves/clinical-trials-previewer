@@ -1,0 +1,407 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000656314",
+          "term": "toripalimab"
+        },
+        {
+          "id": "C000717729",
+          "term": "surufatinib"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients receive 4 cycles of etoposide plus platinum in combination with toripalimab and surufatinib. Definitive thoracic radiotherapy is initiated no later than the third cycle of chemotherapy. Following chemoradiotherapy, eligible patients receive toripalimab plus surufatinib as consolidation therapy for up to 24 months. Prophylactic cranial radiotherapy is recommended for eligible subjects to be administered 1 month after completion of thoracic radiotherapy.",
+          "interventionNames": [
+            "Drug: Toripalimab",
+            "Drug: surufatinib",
+            "Drug: Etoposide",
+            "Drug: Cisplatin",
+            "Drug: Carboplatin (AUC 5)",
+            "Radiation: Thoracic Radiotherapy",
+            "Radiation: Prophylactic Cranial Radiotherapy"
+          ],
+          "label": "Experimental Arm",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients receive 4 cycles of etoposide plus platinum. Definitive thoracic radiotherapy is initiated no later than the third cycle of chemotherapy. Following chemoradiotherapy, eligible patients receive toripalimab as consolidation therapy for up to 24 months. Prophylactic cranial radiotherapy is recommended for eligible subjects to be administered 1 month after completion of thoracic radiotherapy.",
+          "interventionNames": [
+            "Drug: Toripalimab",
+            "Drug: Etoposide",
+            "Drug: Cisplatin",
+            "Drug: Carboplatin (AUC 5)",
+            "Radiation: Thoracic Radiotherapy",
+            "Radiation: Prophylactic Cranial Radiotherapy"
+          ],
+          "label": "Active Comparator Arm",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Active Comparator Arm",
+            "Experimental Arm"
+          ],
+          "description": "The experimental arm: Toripalimab (anti-PD-1 monoclonal antibody) is administered at a dose of 240 mg intravenously every 3 weeks. It is given concomitantly with chemotherapy cycles and continued as consolidation therapy for up to 24 months in eligible patients following concurrent chemoradiotherapy.\n\nThe control arm: Toripalimab (anti-PD-1 monoclonal antibody) is administered at a dose of 240 mg intravenously every 3 weeks. It is administered as consolidation therapy for up to 24 months in eligible patients following concurrent chemoradiotherapy.",
+          "name": "Toripalimab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Experimental Arm"
+          ],
+          "description": "Surufatinib 200 mg orally once daily on days 1-14 of each 3-week cycle. Given during chemotherapy cycles and as consolidation therapy for up to 24 months in the experimental arm only.",
+          "name": "surufatinib",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Active Comparator Arm",
+            "Experimental Arm"
+          ],
+          "description": "Etoposide 100 mg/m² intravenously on days 1-3 of each 3-week cycle, for total 4 cycles, combined with cisplatin or carboplatin.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Active Comparator Arm",
+            "Experimental Arm"
+          ],
+          "description": "Cisplatin 25 mg/m² intravenously on days 1-3 of each 3-week cycle for total 4 cycles; alternative to carboplatin.",
+          "name": "Cisplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Active Comparator Arm",
+            "Experimental Arm"
+          ],
+          "description": "Carboplatin at AUC=5 intravenously on day 1 of each 3-week cycle for total 4 cycles; alternative to cisplatin.",
+          "name": "Carboplatin (AUC 5)",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Active Comparator Arm",
+            "Experimental Arm"
+          ],
+          "description": "Definitive thoracic radiotherapy with a dose of 45 Gy in 9 fractions, initiated no later than the third chemotherapy cycle, delivered via IMRT/VMAT technique.",
+          "name": "Thoracic Radiotherapy",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "Active Comparator Arm",
+            "Experimental Arm"
+          ],
+          "description": "Prophylactic cranial radiotherapy is recommended to be administered 1 month after completion of thoracic radiotherapy for eligible subjects.",
+          "name": "Prophylactic Cranial Radiotherapy",
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Limited-Stage Small-Cell Lung Cancer (LS-SCLC, Unresectable Stage II-III Small-Cell Lung Cancer)"
+      ]
+    },
+    "contactsLocationsModule": {},
+    "descriptionModule": {
+      "briefSummary": "This is a prospective, randomized, phase II clinical trial enrolling patients with unresectable stage II-III limited-stage small-cell lung cancer. Participants will be randomly assigned to one of two arms. Patients in the experimental arm will receive induction chemotherapy combined with toripalimab before concurrent chemoradiotherapy, followed by consolidation therapy with toripalimab and surufatinib. Patients in the active comparator arm will receive induction chemotherapy before concurrent chemoradiotherapy, followed by consolidation therapy with toripalimab consolidation therapy. The primary endpoint is progression-free survival. Secondary endpoints include overall survival, safety, and patient-reported outcomes. Dynamic ctDNA changes will be evaluated as an exploratory endpoint. A total of 154 eligible subjects will be enrolled, with a 2-year enrollment period and 2-year follow-up period. This study aims to explore the safety and efficacy of concurrent chemoradiotherapy combined with toripalimab and surufatinib and determine whether the addition of surufatinib can further improve clinical benefits for this patient population."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 154,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age 18-75 years, male or female.\n* Histologically or cytologically confirmed small-cell lung cancer (SCLC).\n* Stage II-III unresectable limited-stage SCLC (AJCC/UICC 8th edition TNM staging); all lesions can be covered by curative radiotherapy planning.\n* Expected survival ≥ 12 weeks.\n* Eastern Cooperative Oncology Group (ECOG) performance status 0 or 1.\n* For women of child-bearing potential: negative serum or urine pregnancy test within 7 days prior to first study drug; non-lactating; agree to effective contraception during study treatment and for 3 months after last study drug administration.\n* Male subjects with female partners of child-bearing potential must agree to effective contraception during study treatment and for 5 months after last study drug administration.\n* Adequate organ and bone marrow function: FEV1 ≥ 800 mL; absolute neutrophil count ≥1.5×10⁹/L; platelet ≥100×10⁹/L; hemoglobin ≥9.0 g/dL; creatinine clearance ≥50 mL/min (Cockcroft-Gault formula); total bilirubin ≤1.5 × ULN; AST and ALT ≤2.5 × ULN.\n* Written informed consent obtained prior to any study-related procedures.\n\nExclusion Criteria:\n\n* Concurrent participation in another interventional clinical study.\n* Mixed small-cell and non-small-cell lung cancer histology.\n* Extensive-stage SCLC.\n* Pathologically confirmed malignant pleural or pericardial effusion.\n* Central cavitary SCLC with hemoptysis \\>50 mL per day.\n* Received immunosuppressive medications within 28 days before the first dose of toripalimab (inhaled corticosteroids and low-dose systemic prednisone ≤10 mg daily are permitted).\n* Prior treatment with any anti-PD-1 or anti-PD-L1 antibody.\n* Major surgery within 4 weeks before study entry.\n* History of active autoimmune disease within the past 2 years.\n* History of primary immunodeficiency or organ transplantation requiring immunosuppression.\n* Corrected QT interval (QTc) ≥470 ms on ECG.\n* Uncontrolled serious comorbidities including active infection, symptomatic heart failure, uncontrolled hypertension, unstable angina, arrhythmia, active peptic ulcer, active bleeding disease, HIV infection, HBsAg positive with HBV-DNA \\>500 IU/mL, or psychiatric/social conditions that would impair compliance or informed consent.\n* Known history of tuberculosis.\n* Received live attenuated vaccine within 30 days prior to study start.\n* Diagnosis of another primary malignancy within 5 years before enrollment, except adequately treated basal-cell or squamous-cell skin carcinoma, cervical carcinoma in-situ, ductal carcinoma in-situ of breast, or localized prostate cancer.\n* Pregnant or breastfeeding female patients.\n* Any condition that may interfere with evaluation of efficacy or safety of toripalimab and surufatinib.\n* Investigator's judgment that the subject is unsuitable for this trial.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Concurrent Chemoradiotherapy Combined With Toripalimab and Surufatinib for Limited-Stage Small Cell Lung Cancer",
+      "nctId": "NCT07985133",
+      "officialTitle": "Evaluation of Efficacy and Safety of Concurrent Chemoradiotherapy Combined With Toripalimab and Surufatinib for Limited-Stage Small-Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "GASTO-10147"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Sun Yat-sen University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Progression-free survival is defined as the time from study randomization to the first documentation of disease progression or death from any cause.",
+          "measure": "Progression-Free Survival (PFS)",
+          "timeFrame": "2 year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Overall survival is defined as the time from study randomization to death due to any cause.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "2 year"
+        },
+        {
+          "description": "Evaluate the incidence rate of treatment-emergent adverse events, graded by NCI-CTCAE Version 5.0.",
+          "measure": "Treatment-Related Adverse Events",
+          "timeFrame": "through study completion, an average of 18 months"
+        },
+        {
+          "description": "Tumor response to treatment, including CR, PR, SD and PD",
+          "measure": "Objective response rate (ORR)",
+          "timeFrame": "through study completion, an average of 6 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Zhang Y, Huang Y, Yang Y, Zhao Y, Zhou T, Chen G, Zhao S, Zhou H, Ma Y, Hong S, Zhao H, Zhang L, Fang W. Surufatinib plus toripalimab combined with etoposide and cisplatin as first-line treatment in advanced small-cell lung cancer patients: a phase Ib/II trial. Signal Transduct Target Ther. 2024 Sep 27;9(1):255. doi: 10.1038/s41392-024-01974-2.",
+          "pmid": "39327433",
+          "type": "RESULT"
+        },
+        {
+          "citation": "Cheng Y, Zhang P, Lu M, Chen Z, Song L, Shi S, Ye F, Zhang X, Liu B, Ji D, Zhang Y, Su W, Shi M, Fan S, Tan P, Zhong C. Efficacy and safety of surufatinib plus toripalimab in treatment-naive, PD-L1-positive, advanced or metastatic non-small-cell lung cancer and previously treated small-cell lung cancer: an open-label, single-arm, multicenter, multi-cohort phase II trial. Cancer Immunol Immunother. 2025 Feb 1;74(3):83. doi: 10.1007/s00262-024-03932-x.",
+          "pmid": "39891720",
+          "type": "RESULT"
+        },
+        {
+          "citation": "Syed YY. Surufatinib: First Approval. Drugs. 2021 Apr;81(6):727-732. doi: 10.1007/s40265-021-01489-y.",
+          "pmid": "33788183",
+          "type": "RESULT"
+        },
+        {
+          "citation": "Senan S, Cho BC, Laktionov KK, Zenke Y, Lee KH, Wang Q, Navarro A, Buchmeier EL, Goksu SS, Badzio A, Shi A, Daniel DB, Zemanova M, Iyengar P, Paz-Ares L, Szadkowski L, Chugh P, Lai WV, Spigel DR. Durvalumab Consolidation in Limited-Stage SCLC: Outcomes by Prior Concurrent Chemoradiotherapy and Prophylactic Cranial Irradiation in the Phase 3 ADRIATIC Trial. J Thorac Oncol. 2026 Aug;21(8):103703. doi: 10.1016/j.jtho.2026.103703. Epub 2026 Mar 30.",
+          "pmid": "41921748",
+          "type": "RESULT"
+        },
+        {
+          "citation": "Senan S, Okamoto I, Lee GW, Chen Y, Niho S, Mak G, Yao W, Shire N, Jiang H, Cho BC. Design and Rationale for a Phase III, Randomized, Placebo-controlled Trial of Durvalumab With or Without Tremelimumab After Concurrent Chemoradiotherapy for Patients With Limited-stage Small-cell Lung Cancer: The ADRIATIC Study. Clin Lung Cancer. 2020 Mar;21(2):e84-e88. doi: 10.1016/j.cllc.2019.12.006. Epub 2019 Dec 28.",
+          "pmid": "31948903",
+          "type": "RESULT"
+        },
+        {
+          "citation": "Takada M, Fukuoka M, Kawahara M, Sugiura T, Yokoyama A, Yokota S, Nishiwaki Y, Watanabe K, Noda K, Tamura T, Fukuda H, Saijo N. Phase III study of concurrent versus sequential thoracic radiotherapy in combination with cisplatin and etoposide for limited-stage small-cell lung cancer: results of the Japan Clinical Oncology Group Study 9104. J Clin Oncol. 2002 Jul 15;20(14):3054-60. doi: 10.1200/JCO.2002.12.071.",
+          "pmid": "12118018",
+          "type": "RESULT"
+        },
+        {
+          "citation": "Bray F, Ferlay J, Soerjomataram I, Siegel RL, Torre LA, Jemal A. Global cancer statistics 2018: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. CA Cancer J Clin. 2018 Nov;68(6):394-424. doi: 10.3322/caac.21492. Epub 2018 Sep 12.",
+          "pmid": "30207593",
+          "type": "RESULT"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Sun Yat-sen University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Sun Yat-sen University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2030-11-30",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-12-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-12-09",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2030-11-30",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-12-01",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2026-11",
+      "studyFirstPostDateStruct": {
+        "date": "2026-12-10",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-12-01",
+      "studyFirstSubmitQcDate": "2026-12-09"
+    }
+  }
+}

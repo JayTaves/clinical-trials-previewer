@@ -1,0 +1,232 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Neoantigen loaded-DC vaccination will be performed with 6 doses in total, once per week, adjacent lymph-node injection.",
+          "interventionNames": [
+            "Biological: Neoantigen loaded DC vaccine"
+          ],
+          "label": "Vaccinated group",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Vaccinated group"
+          ],
+          "description": "Patients will be vaccinated with autologous mature dendritic cells loaded with neoantigen, DC vaccine will be injected subcutaneously 6 times, once a week.",
+          "name": "Neoantigen loaded DC vaccine",
+          "type": "BIOLOGICAL"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Carcinoma, Non-Small Cell Lung",
+        "Carcinoma, Small Cell Lung"
+      ],
+      "keywords": [
+        "Neoantigen",
+        "Dentritic cell vaccine",
+        "Immunotherapy",
+        "Refractory lung cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Shenzhen",
+          "country": "China",
+          "facility": "Shenzhen People's Hospital",
+          "geoPoint": {
+            "lat": 22.54554,
+            "lon": 114.0683
+          },
+          "state": "Guangdong",
+          "zip": "518020"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Various of immunotherapies are now widely applied in the treatment of lung cancer. Neoantigens arising from the mutations of the tumor genome expressed specifically on the tumor cell instead of normal cells, suggesting that vaccines targeting neoantigens should generate a highly tumor-specific response with minimal off-target effects. Neoantigens are highly suitable for the development of cancer vaccines. The study aims to evaluate the safety and efficacy of neoantigen-loaded dendritic cell (DC) vaccines for refractory lung cancer.",
+      "detailedDescription": "Cancer genome research has exploded benefits from the application of modern high-throughput genome sequencing in the past few years. Since usually there are no common antigens expressed on the surfaces of different kinds of tumors, neoantigens which expressed specifically in the individual tumor are chosen to establish tumor-specific vaccines.\n\n30 patients with refractory lung cancer would be enrolled and undergo tumor resection if all requirements are met. The whole-exome sequencing and the bioinformatic analysis of the resected specimens would be performed to identify the neoantigens. Then, candidate neoantigens would be synthesized to pulse the matured DC cells. Neoantigen-primed DC vaccines are provided to the corresponding patients. Each patient would be vaccinated 6 times in total, one shot per week.\n\nPatients enrolled would undergo the schemed follow-up, one time per three months. The side effects, overall survival, and progress-free survival would be recorded. At the end of the research, the safety and efficacy of neoantigen DC vaccines for refractory lung cancer would be evaluated."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 30,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥18 years ≤ 70 years at the time of informed consent\n* Signed informed consent to be provided\n* pathologically confirmed lung cancer\n* failed in previous standard chemotherapy and targeted therapy\n* Life expectancy not less than 90 days\n* Karnofsky performance status 0-1\n* adequate organ functions\n\nExclusion Criteria:\n\n* Actively infectious condition including hepatitis\n* Women of child-bearing potential who are pregnant or breastfeeding because of the potentially dangerous effects of the treatment on the fetus or infant.\n* Any form of primary immunodeficiency (such as Severe Combined Immunodeficiency Disease).\n* Concurrent opportunistic infections (The experimental treatment being evaluated in this protocol depends on an intact immune system. Patients who have decreased immune competence may be less responsive to the experimental treatment and more susceptible to its toxicities).\n* Active systemic infections, coagulation disorders or any other active major medical illnesses.\n* Patients who are receiving any other investigational agents.",
+      "healthyVolunteers": false,
+      "maximumAge": "70 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Neoantigen-primed DC Vaccines Therapy for Refractory Lung Cancer",
+      "nctId": "NCT03871205",
+      "officialTitle": "A Phase I Study on the Safety and the Efficacy of Personalized Neoantigen-primed Dendritic Cell Vaccines for Refractory Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "ShenzhenPH BTR-001"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Shenzhen People's Hospital"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Safety of personalized neoantigen vaccine will be measured by the number of subjects experiencing each type of adverse event. Adverse events will be graded according to the National Cancer Institute Common Terminology Criteria for Adverse Events v4.0.",
+          "measure": "Incidence of Treatment-Emergent Adverse Events [Safety]",
+          "timeFrame": "3 months after the last vaccination injection"
+        },
+        {
+          "description": "Immunogenicity of the DC vaccine will be measured to detect changes of neoantigen-specific T cells by flow cytometry.",
+          "measure": "Immunogenicity of neoantigen-primed DC Vaccines",
+          "timeFrame": "once per three month"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The objective response rate is equal to the proportion of participants achieving a best overall response of partial response or complete response (PR + CR). Percentage of Participants Achieving a Stable Disease (SD) or a confirmed CR or PR (Disease Control Rate) Participants achieved disease control if they had a best overall response of CR, PR or SD.",
+          "measure": "Objective Response Rate",
+          "timeFrame": "once per three months"
+        },
+        {
+          "description": "OS was defined as the time in months from the date of randomization to the date of death from any cause. For participants not known to have died as of the cut-off date, OS was censored at the last known date alive.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "through study completion, an average of 1 year"
+        },
+        {
+          "description": "PFS:duration of time from start of treatment to time of progression or death, whichever occurs first.",
+          "measure": "Progression-free Survival (PFS)",
+          "timeFrame": "up to 24 months after last dose of vaccine"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Shenzhen People's Hospital"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2020-12-30",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "NOT_YET_RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2019-03-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2019-03-10",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2020-06-30",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2019-04-01",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2019-02",
+      "studyFirstPostDateStruct": {
+        "date": "2019-03-12",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-03-07",
+      "studyFirstSubmitQcDate": "2019-03-10"
+    }
+  }
+}

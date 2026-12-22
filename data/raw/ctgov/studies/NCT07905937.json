@@ -1,0 +1,276 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D006259",
+          "term": "Craniocerebral Trauma"
+        },
+        {
+          "id": "D020196",
+          "term": "Trauma, Nervous System"
+        },
+        {
+          "id": "D014947",
+          "term": "Wounds and Injuries"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D001930",
+          "term": "Brain Injuries"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D045504",
+          "term": "Molecular Mechanisms of Pharmacological Action"
+        },
+        {
+          "id": "D020228",
+          "term": "Pharmacologic Actions"
+        },
+        {
+          "id": "D020164",
+          "term": "Chemical Actions and Uses"
+        },
+        {
+          "id": "D000074322",
+          "term": "Antineoplastic Agents, Immunological"
+        },
+        {
+          "id": "D000970",
+          "term": "Antineoplastic Agents"
+        },
+        {
+          "id": "D045506",
+          "term": "Therapeutic Uses"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000082082",
+          "term": "Immune Checkpoint Inhibitors"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Extensive-stage small cell lung cancer",
+          "interventionNames": [
+            "Drug: PD-1 Inhibitor + Chemotherapy+PCI"
+          ],
+          "label": "Observation Group"
+        },
+        {
+          "description": "Limited-stage small cell lung cancer",
+          "interventionNames": [
+            "Drug: chemotherapy+PCI"
+          ],
+          "label": "Control Group"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Observation Group"
+          ],
+          "description": "The study was retrospective and did not use interventional protocols. The recommended first-line treatment for patients with extensive-stage small cell lung cancer is PD-1 inhibitor combined with chemotherapy. Under the condition that brain metastases have been excluded after effective drug therapy, prophylactic cranial irradiation (PCI) may be performed.",
+          "name": "PD-1 Inhibitor + Chemotherapy+PCI",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Control Group"
+          ],
+          "description": "The study was retrospective and did not use interventional protocols. For patients with limited-stage small cell lung cancer, the recommended first-line treatment is platinum-based cytotoxic chemotherapy, and prophylactic cranial irradiation (PCI) may be administered after achieving a response to drug therapy.",
+          "name": "chemotherapy+PCI",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer ( SCLC )",
+        "Brain Injury"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Guiyang",
+          "country": "China",
+          "facility": "the Affiliated Hospital of GuiZhou Medical University",
+          "geoPoint": {
+            "lat": 26.58333,
+            "lon": 106.71667
+          },
+          "state": "Guizhou",
+          "status": "RECRUITING",
+          "zip": "550004"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The study aims to enroll the small cell lung cancer(SCLC) who meet the indications for prophylactic cranial irradiation (PCI): patients with limited-stage SCLC who have achieved complete or partial remission after first-line treatment, or patients with extensive-stage SCLC whose tumors are effectively controlled after systemic therapy with no definitive evidence of brain metastases. Additional inclusion criteria are expected survival≥6 months, completion of at least 12 months of follow-up, and signed informed consent obtained before enrollment after explaining the study objectives and methods.The observation group consists of patients with extensive-stage SCLC receiving first-line chemotherapy combined with concurrent immunotherapy. After two cycles, patients with a confirmed response (CR, PR, or SD) undergo PCI. The control group consists of patients with limited-stage SCLC receiving standard concurrent chemoradiotherapy (systemic therapy plus thoracic radiotherapy). After two cycles of systemic therapy, those with a confirmed response undergo PCI.Starting from the completion of PCI, contrast-enhanced MRI of the brain (plain scan, contrast-enhanced scan, and DWI) and contrast-enhanced CT of the chest and whole abdomen are performed every three months. Treatment-related toxicity is evaluated using CTCAE v5.0. Cognitive function is assessed every three months using the Mini-Mental State Examination (MMSE) and Montreal Cognitive Assessment (MoCA). Venous blood samples are collected one day before radiotherapy and every three months thereafter to measure white blood cells, neutrophils, lymphocytes, platelets, hemoglobin, liver function, renal function, electrolytes, and coagulation function; stool and urine tests are also performed. The data are analyzed to determine whether whole-brain radiotherapy combined with immunotherapy exacerbates neurological impairment."
+    },
+    "designModule": {
+      "bioSpec": {
+        "description": "Venous serum,faeces",
+        "retention": "SAMPLES_WITH_DNA"
+      },
+      "designInfo": {
+        "observationalModel": "CASE_CONTROL",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 42,
+        "type": "ESTIMATED"
+      },
+      "patientRegistry": true,
+      "studyType": "OBSERVATIONAL",
+      "targetDuration": "1 Year"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Histologically or cytologically confirmed limited-stage or extensive-stage small cell lung cancer, and meeting the indications for prophylactic cranial irradiation (PCI): patients with limited-stage disease achieving complete response (CR) or partial response (PR) after first-line treatment; patients with extensive-stage disease achieving effective tumor control after systemic therapy, with no clear evidence of brain metastasis.\n2. Age 18-75 years, Karnofsky Performance Status (KPS) score ≥ 70.\n3. Estimated survival ≥ 6 months, with completion of at least 12 months of follow-up.\n4. No contraindications to radiotherapy, chemotherapy, or immunotherapy.\n5. Good compliance with the treatment protocol and follow-up, and provision of informed consent.\n\nExclusion Criteria:\n\n1. Patients with brain metastases, cerebral infarction, cerebral hemorrhage, sequelae of traumatic brain injury, or other primary brain diseases (e.g., Alzheimer's disease, multiple sclerosis) confirmed by MRI before enrollment.\n2. Patients who have previously received brain radiotherapy, brain surgery, or immunotherapy.\n3. Patients with psychiatric disorders or cognitive impairment (MMSE score \\< 26) unable to cooperate with follow-up assessments.\n4. Patients with a history of other malignancies prior to or concurrent with the current treatment.\n5. Severe cardiac, pulmonary, or renal disease, active autoimmune disease, or uncontrolled active infectious disease.\n6. Pregnant or lactating women.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Histologically or cytologically confirmed limited-stage or extensive-stage small cell lung cancer, and meeting the indications for prophylactic cranial irradiation (PCI)."
+    },
+    "identificationModule": {
+      "briefTitle": "Exploration of Whole-Brain Radiotherapy Combined With PD-1 Inhibitors on Brain Injury",
+      "nctId": "NCT07905937",
+      "officialTitle": "A Prospective Cohort Observational Study of Brain Injury Induced by Whole-Brain Radiotherapy Combined With Immunotherapy",
+      "orgStudyIdInfo": {
+        "id": "RIBI"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Guizhou Medical University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Progression-free survival (PFS)",
+          "timeFrame": "From enrollment to the end of treatment at 12 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Guizhou Medical University"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2029-06-30",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-27",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2028-12-30",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-06-30",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-10",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-30",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-10-20",
+      "studyFirstSubmitQcDate": "2026-10-27"
+    }
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D009385",
+          "term": "Neoplastic Processes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D009362",
+          "term": "Neoplasm Metastasis"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D055011",
+          "term": "Ablation Techniques"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D013057",
+          "term": "Spectrum Analysis"
+        },
+        {
+          "id": "D002623",
+          "term": "Chemistry Techniques, Analytical"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D003452",
+          "term": "Cryosurgery"
+        },
+        {
+          "id": "D009682",
+          "term": "Magnetic Resonance Spectroscopy"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "cryoprobe is placed in the proper position using CT imaging guidance, and as internal tissue is being frozen, the physician avoids damaging healthy tissue by viewing the movement of the probe on CT images transmitted to a monitor similar to a television screen. Living tissue, healthy or diseased, cannot withstand extremely cold conditions.",
+          "interventionNames": [
+            "Procedure: cryosurgery",
+            "Procedure: positron emission tomography"
+          ],
+          "label": "cryosurgery",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "cryosurgery"
+          ],
+          "name": "cryosurgery",
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "cryosurgery"
+          ],
+          "name": "positron emission tomography",
+          "type": "PROCEDURE"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer",
+        "Metastatic Cancer"
+      ],
+      "keywords": [
+        "lung metastases",
+        "recurrent non-small cell lung cancer",
+        "recurrent small cell lung cancer",
+        "stage I non-small cell lung cancer",
+        "stage II non-small cell lung cancer",
+        "stage IIIA non-small cell lung cancer",
+        "stage IIIB non-small cell lung cancer",
+        "stage IV non-small cell lung cancer",
+        "extensive stage small cell lung cancer",
+        "limited stage small cell lung cancer",
+        "pulmonary carcinoid tumor"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Detroit",
+          "country": "United States",
+          "facility": "Barbara Ann Karmanos Cancer Institute",
+          "geoPoint": {
+            "lat": 42.33143,
+            "lon": -83.04575
+          },
+          "state": "Michigan",
+          "zip": "48201-1379"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "RATIONALE: Cryotherapy kills tumor cells by freezing them. This may be an effective treatment for primary lung cancer or lung metastases that cannot be removed by surgery.\n\nPURPOSE: This clinical trial is studying how well cryotherapy works in treating patients with primary lung cancer or lung metastases that cannot be removed by surgery.",
+      "detailedDescription": "OBJECTIVES:\n\n* Estimate the local and distant failure rates after percutaneous thoracic cryotherapy (PTC) in patients with unresectable primary lung cancer or lung metastases.\n* Estimate rates of PTC complications and adverse reactions.\n* Determine the correlations between procedural parameters and follow-up imaging parameters, with the latter being used as surrogates of local and/or distant treatment failure.\n\nOUTLINE: Patients undergo CT-guided percutaneous thoracic cryotherapy over 2 hours under local or general anesthesia. Grouped cryoprobes are inserted into the tumor, utilizing a freeze-thaw-freeze cycle, creating cytotoxic temperatures (less than -20°C to -40°C) that encompass the entire anticipated tumor volume.\n\nPatients undergo positron emission tomography at baseline and after cryotherapy to assess tumor standard uptake variable.\n\nAfter completion of study treatment, patients are followed at 1, 3, 6 and 12 months.\n\nPROJECTED ACCRUAL: A total of 40 patients will be accrued for this study."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 40,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "DISEASE CHARACTERISTICS:\n\n* Histologically or cytologically confirmed malignant pulmonary neoplasm\n* New lung lesion(s) with definitive clinical and imaging features of primary or metastatic disease allowed\n\n  * Imaging findings compatible with localized treatment failure after prior cryotherapy allowed\n* Malignant pleural effusion allowed provided it is associated with a distinct measurable pulmonary mass amenable to cryotherapy\n* Metastatic disease must meet all of the following criteria:\n\n  * Primary tumors have been resected or have been deemed controlled by other therapies\n  * No other widespread metastases evident (e.g., multiple hepatic or brain metastases)\n* Each pulmonary mass must be amenable to CT-guided percutaneous cryotherapy approach\n* No more than 5 targeted masses for study therapy\n\n  * Target mass defined as pulmonary, hilar, mediastinal, and/or chest wall mass \\> 1 cm, but \\< 10 cm in average diameter\n* Unresectable disease by surgical consultation OR patient refused surgical options\n* Nonenhanced and enhanced CT scan required within the past 6 weeks done at 4-5 mm increments with available soft tissue and mediastinal windows to assess size and extent of all thoracic tumors\n\n  * PET scan required within the past 6 months noting the correlation with the above CT locations, if not already obtained by a combined PET/CT scanner\n\nPATIENT CHARACTERISTICS:\n\n* Karnofsky performance status (PS) \\> 60-100% OR WHO/ECOG/Zubrod PS 0-2\n* FEV\\_1 \\> 30% of predicted\n* DLCO \\> 40% of predicted\n* Platelet count ≥ 70,000/mm\\^3\n* INR \\< 1.5\n* No uncontrolled coagulopathy or bleeding diathesis\n* Not pregnant or nursing\n* Negative pregnancy test\n* No serious medical illness, including any of the following:\n\n  * Uncontrolled congestive heart failure\n  * Uncontrolled angina\n  * Myocardial infarction\n  * Cerebrovascular event within 6 months prior to study entry\n* No medical contraindication or potential problem that would preclude study compliance\n\nPRIOR CONCURRENT THERAPY:\n\n* At least 7 days since prior aspirin and aspirin-like medications\n* At least 3 days since prior warfarin, clopidogrel bisulfate, or similar compounds\n* No concurrent drugs causing bleeding tendencies (e.g., aspirin, warfarin, or clopidogrel bisulfate)\n* No concurrent participation in other experimental studies",
+      "healthyVolunteers": false,
+      "maximumAge": "120 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Cryotherapy in Treating Patients With Primary Lung Cancer or Lung Metastases That Cannot Be Removed By Surgery",
+      "nctId": "NCT00303901",
+      "officialTitle": "Percutaneous Thoracic Cryotherapy (PTC) for Inoperable Primary Lung Cancer and Metastatic Management",
+      "orgStudyIdInfo": {
+        "id": "CDR0000462091"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Barbara Ann Karmanos Cancer Institute"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "P30CA022453",
+          "link": "https://reporter.nih.gov/quickSearch/P30CA022453",
+          "type": "NIH"
+        },
+        {
+          "id": "WSU-C-2975"
+        },
+        {
+          "id": "WSU-0509002942"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Local Failure Rates by CT Scan Assessed as Percentage of Participants with Local Recurrence",
+          "measure": "Local Failure Rates by CT Scan",
+          "timeFrame": "at 3, 6, and 12 months"
+        },
+        {
+          "description": "Distant Failure Rates by CT Scan Assessed as Percentage of Participants with Local Recurrence",
+          "measure": "Distant Failure Rate",
+          "timeFrame": "at 3, 6, and 12 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Rate of complications and adverse reactions by occurrences of toxicities as measured by the number of participants with a given category of toxicity.",
+          "measure": "Rate of Complications and Adverse Reactions by Occurrences of Toxicities",
+          "timeFrame": "at 3, 6, and 12 months"
+        },
+        {
+          "measure": "Correlate Procedural Parameters and Follow-up Imaging Parameters",
+          "timeFrame": "at 3, 6, and 12 months"
+        },
+        {
+          "measure": "Point and Exact Confidence Interval Estimates of Patients Who Undergo Multiple Cryotherapy Procedures",
+          "timeFrame": "12 months after the last patient was enrolled"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "NIH",
+          "name": "National Cancer Institute (NCI)"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Barbara Ann Karmanos Cancer Institute"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Barbara Ann Karmanos Cancer Institute",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2011-07",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2020-07-22",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-07-07",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2011-07",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2015-02-23",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2015-02-09",
+      "resultsFirstSubmitQcDate": "2015-02-09",
+      "startDateStruct": {
+        "date": "2005-11"
+      },
+      "statusVerifiedDate": "2020-07",
+      "studyFirstPostDateStruct": {
+        "date": "2006-03-17",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2006-03-15",
+      "studyFirstSubmitQcDate": "2006-03-15"
+    }
+  }
+}

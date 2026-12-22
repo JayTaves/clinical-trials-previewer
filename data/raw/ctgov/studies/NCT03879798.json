@@ -1,0 +1,330 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000077146",
+          "term": "Irinotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "submissionTracking": {
+        "firstMcpInfo": {
+          "postDateStruct": {
+            "date": "2024-05-23",
+            "type": "ACTUAL"
+          }
+        }
+      },
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "The first part of this study is a phase I trial to assess the safety and tolerability of DS-3201b in combination with fixed-dose irinotecan. The second part of this study will be an open label, single-arm phase II study of DS-3201b at the established recommended phase II dose (RP2D) in combination with fixed-dose irinotecan.",
+          "interventionNames": [
+            "Drug: DS-3201b",
+            "Drug: irinotecan"
+          ],
+          "label": "DS-3201b and Irinotecan",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "DS-3201b and Irinotecan"
+          ],
+          "description": "100 mg daily",
+          "name": "DS-3201b",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "DS-3201b and Irinotecan"
+          ],
+          "description": "Irinotecan 125 mg/m\\^2 intravenously on days 1 and 8 every 3 weeks in a 21-day cycle.",
+          "name": "irinotecan",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "DS-3201b",
+        "Irinotecan",
+        "18-553"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Basking Ridge",
+          "country": "United States",
+          "facility": "Memorial Sloan Kettering Basking Ridge",
+          "geoPoint": {
+            "lat": 40.70621,
+            "lon": -74.54932
+          },
+          "state": "New Jersey",
+          "zip": "07920"
+        },
+        {
+          "city": "Middletown",
+          "country": "United States",
+          "facility": "Memorial Sloan Kettering Monmouth",
+          "geoPoint": {
+            "lat": 40.39428,
+            "lon": -74.11709
+          },
+          "state": "New Jersey",
+          "zip": "07748"
+        },
+        {
+          "city": "Montvale",
+          "country": "United States",
+          "facility": "Memorial Sloan Kettering Bergen",
+          "geoPoint": {
+            "lat": 41.04676,
+            "lon": -74.02292
+          },
+          "state": "New Jersey",
+          "zip": "07645"
+        },
+        {
+          "city": "Commack",
+          "country": "United States",
+          "facility": "Memorial Sloan Kettering Cancer Commack",
+          "geoPoint": {
+            "lat": 40.84288,
+            "lon": -73.29289
+          },
+          "state": "New York",
+          "zip": "11725"
+        },
+        {
+          "city": "Harrison",
+          "country": "United States",
+          "facility": "Memorial Sloan Kettering Westchester",
+          "geoPoint": {
+            "lat": 40.96899,
+            "lon": -73.71263
+          },
+          "state": "New York",
+          "zip": "10604"
+        },
+        {
+          "city": "New York",
+          "country": "United States",
+          "facility": "Memorial Sloan Kettering Cancer Center",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          },
+          "state": "New York",
+          "zip": "10065"
+        },
+        {
+          "city": "Uniondale",
+          "country": "United States",
+          "facility": "Memorial Sloan Kettering Nassau",
+          "geoPoint": {
+            "lat": 40.70038,
+            "lon": -73.59291
+          },
+          "state": "New York",
+          "zip": "11553"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study will test the safety of the study drug, DS-3201b, given in combination with irinotecan to people who have recurrent small cell lung cancer (SCLC)."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SEQUENTIAL",
+        "interventionModelDescription": "This study is a non-randomized phase I/II trial assessing the safety and tolerability of DS-3201b in combination with irinotecan in patients with recurrent small cell lung cancer.",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 22,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Signed informed consent form (ICF)\n* Ability to comply with the study protocol as per the investigator's judgment\n* Age ≥ 18 years at the time of signing the ICF\n* Life expectancy ≥ 12 weeks\n* Karnofsky performance status ≥ 70% or ECOG 0, -1 or 2\n* Pathologically confirmed diagnosis of small cell lung cancer. Patients with a diagnosis of combined small cell lung cancer with other histologies may be considered for inclusion if the predominant histology is SCLC and only after discussion with the study PI. Patients with transformed SCLC from NSCLC are allowed on study after discussing with the MSKCC or JHU Study PI\n* Radiographically documented progression of disease after prior treatment with a platinum doublet regimen. Patients who received a platinum doublet regimen in combination with immunotherapy are still eligible for the study.\n* Measurable disease according to RECIST v1.1\n* Adequate tissue sample available for both IHC testing of IHC testing of SLFN11 and H3K27me3 and molecular profiling (archived tissue block or 20 unstained slides). Tissue sample can be either from an initial pre-platinum-based chemotherapy sample OR from a repeat biopsy sample after progression on platinum-based chemotherapy.\n* Concurrent consent to the appropriate biospecimen research protocols at MSKCC (#06-107 Storage and Research Use of Human Biospecimens) and at JHU.\n* Adequate hematologic and end-organ function, as defined by the following laboratory test results obtained within 14 days prior to initiation of study treatment:\n\n  °Adequate bone marrow function as defined by:\n  * Absolute neutrophil count (ANC) ≥ 1.5 x 10\\^9/L (1500/µL) without granulocyte colony-stimulating factor support within 2 weeks prior to starting study therapy\n  * Hemoglobin ≥ 9 g/dL (transfusions to meet this criterion are allowed)\n  * Platelets ≥ 150 x 10\\^9/L without transfusion\n* Adequate renal function as defined by:\n\n  °Creatinine clearance ≥ 50 mL/min as calculated using the modified Cockcroft-Gault equation or Modification of Diet in Renal Disease (MDRD) formula OR serum creatinine ≤1.5 x ULN\n* Adequate hepatic function as defined by:\n\n  * AST, ALT, and alkaline phosphatase (ALP) ≤ 3 x ULN with the following exceptions\n  * Patients with documented liver metastases: AST, ALT and ALP ≤ 5 x ULN\n  * Total bilirubin ≤ 2.0 mg/dL\n  * For patients not receiving therapeutic anticoagulation:\n  * stable anticoagulant regimen\n  * INR ≤ 1.5 x ULN\n  * aPTT ≤ 1.5 x ULN\n* Patients with baseline clinical symptoms or laboratory abnormalities that do not meet the definition of dose-limiting toxicity (DLT).\n* Nonsterilized female patients of reproductive age group and male patients should use highly effective methods of contraception through defined periods during and after study treatment as specified below:\n\n  * Female patients must meet 1 of the following:\n  * Postmenopausal for at least 1 year before the screening visit, or\n  * Surgically sterile, or\n  * If she is of childbearing potential, agree to practice 1 highly effective method and 1 additional effective (barrier) method of contraception, at the same time, from the time of signing the informed consent through 6 months after the last dose of study drug, or\n  * Agree to practice true abstinence, when this is in line with the preferred and usual lifestyle of the subject. (Periodic abstinence \\[e.g., calendar, ovulation, symptothermal, postovulation methods\\] withdrawal, spermicides only, and lactational amenorrhea are not acceptable methods of contraception. Female and male condoms should not be used together.)\n  * Female patients must agree to not donate eggs (ova) during the course of this study or 4 months after receiving their last dose of study drug(s).\n  * A woman is considered to be of childbearing potential if she is postmenarcheal, has not reached a postmenopausal state (≥ 12 continuous months of amenorrhea with no identified cause other than menopause), and has not undergone surgical sterilization (removal of ovaries and/or uterus).\n  * Examples of highly effective contraceptive methods with a failure rate of \\< 1% per year include bilateral tubal ligation, male sterilization, and established proper use of hormonal contraceptives that inhibit ovulation, hormone-releasing intrauterine devices, and copper intrauterine devices.\n  * Male patients, even if surgically sterilized (i.e., status post vasectomy), must agree to\n\n    1. of the following:\n  * Practice highly effective barrier contraception during the entire study treatment period and through 6 months after the last dose of study drug, or\n  * Practice true abstinence, when this is in line with the preferred and usual lifestyle of the subject. (Periodic abstinence \\[e.g., calendar, ovulation, symptothermal, postovulation methods for the female partner\\] withdrawal, spermicides only, and lactational amenorrhea are not acceptable methods of contraception. Female and male condoms should not be used together.)\n  * Male patients must agree to not donate sperm during the course of this study or 6 months after receiving their last dose of study drug(s).\n  * Patient is willing and able to comply with scheduled visits, drug administration plan, laboratory tests, other study procedures, and study restrictions.\n\nExclusion Criteria:\n\n* Any serious medical or psychiatric illness that could, in the investigator's opinion, potentially interfere with the completion of study procedures.\n* Untreated CNS metastases\n* Patients with treated CNS metastases are allowed on the study as long as their clinical symptoms are adequately controlled and the daily dose of steroid use is equivalent to or less than 10 mg of prednisone.\n* Is receiving concomitant treatment with a strong inhibitor or inducer of CYP3A4/5 within 7 days of first receipt of DS-3201b.\n\n  °Consumption of herbs/fruits that may have an influence on PK of DS-3201b (strong CYP3A inhibitors or inducers) such as St. John's wort, star fruit, Seville orange or Seville orange-containing foods and beverages, grapefruit or grapefruit-containing food or beverages should be avoided from 14 days prior to the start of the study and throughout the entire study.\n* Prior exposure to DS-3201b or other inhibitors of enhancer of zeste homologue-2 (EZH2)\n* Prior exposure to topoisomerase inhibitors, including topotecan and irinotecan\n\n  * Refractory nausea and vomiting, malabsorption, biliary shunt, significant bowel resection, or any other condition that significantly affects gut motility or absorption and would preclude adequate absorption of DS-3201b in the opinion of the treating physician and/or PI.\n  * Currently receiving anticancer therapies or who have received anticancer therapies within 2 weeks prior to the initiation of study treatment. Anticancer therapies include chemotherapy, biologics, targeted therapies, immunologics, or other investigational therapy.\n* Currently receiving radiation therapy, or who have received radiation within 2 weeks prior to the initiation of study treatment.\n* Patients who have not recovered to Grade ≤1 or baseline from adverse events due to prior anticancer therapy.\n* Patients who have had a major surgery or significant traumatic injury within 4 weeks of start of study drug, patients who have not recovered from the side effects of any major surgery (defined as requiring general anesthesia).\n\n  * NOTE: Procedures such as a percutaneous biopsy, pleural catheter insertion, placement of a central venous catheter or other minor procedures are permitted.\n  * Uncontrolled or significant cardiovascular disease, including the following:\n  * Evidence of prolongation of QT/QTc interval (e.g., repeated episodes of QT corrected for heart rate using Fridericia's method \\[QTcF\\] \\>450 ms for men and \\>470 ms for females) ECG from 12-lead electrocardiogram for measurement of corrected QT interval according to the Fridericia formula: electrocardiogram must be registered at rest. For any EKG assessment, if the initial EKG shows a prolonged QTc, then two additional EKGs will be obtained, resulting in three specimens taken after a space of\n\n    1 minute, and the mean of the 3 EKGs will be used to determine eligibility and for grading of TRAEs.\n  * Diagnosed or suspected long QT syndrome, or known family history of long QT syndrome\n  * History of clinically relevant ventricular arrhythmias, such as ventricular tachycardia, ventricular fibrillation, or Torsade de Pointes\n  * Uncontrolled arrhythmia (subjects with asymptomatic, controllable atrial fibrillation may be enrolled), or asymptomatic persistent ventricular tachycardia\n  * Subject has clinically relevant bradycardia of \\<50 bpm unless the subject has a pacemaker\n  * History of second- or third-degree heart block. Candidates with a history of heart block may be eligible if they currently have pacemakers, and have no history of fainting or clinically relevant arrhythmia with pacemakers, within 6 months prior to Screening\n  * Myocardial infarction within 6 months prior to Screening\n  * Angioplasty or stent graft implantation within 6 months prior to Screening\n  * Uncontrolled angina pectoris within 6 months prior to Screening\n  * New York Heart Association (NYHA) Class 3 or 4 congestive heart failure\n  * Coronary/peripheral artery bypass graft within 6 months prior to Screening\n  * Uncontrolled hypertension (resting systolic blood pressure \\>180 mmHg or diastolic blood pressure \\>110 mmHg) Complete left or right bundle branch block\n* Patients who are currently taking medications that are known to prolong the QT interval and are clearly associated with a known risk of Torsades de Pointes (TdP) even when taken as recommended. Please see Section 11.6 for a full list of excluded medications. Patients who are able to discontinue any prohibited medication prior to the start of study drug at Day -7 will still be considered eligible for the study.\n* Have a known hypersensitivity to any of the components of or known hypersensitivity to either the study drug itself or any of the inactive ingredients in the study drug product.\n* Known liver cirrhosis.\n* Uncontrolled active infection requiring IV antibiotic, antiviral, or anti-fungal medications within 14 days prior to initiation of study treatment.\n\n  °Infections controlled on concurrent anti-microbial agents and anti-microbial prophylaxis per institutional guidelines are acceptable.\n* Congenital or acquired immunodeficiency, including patients with known history or infection with human immunodeficiency virus (HIV).\n\n  °NOTE: HIV-positive patients who are taking anti-retroviral therapy are still ineligible due to potential PK interactions with DS-3201b.\n* Active tuberculosis\n* Active hepatitis B virus (HBV) infection (chronic or acute), defined as having a positive hepatitis B surface antigen (HBsAg) test Hepatitis B testing (HBV surface antigen and core antibody) is required only if not done previously\n\n  °Patients with a past or resolved HBV infection, defined as having a negative HBsAg test and a positive total hepatitis B core antibody (HBcAb) test, are eligible for the study. Hepatitis B testing is required only if not done previously\n* Active hepatitis C virus (HCV) infection, defined as having a positive HCV antibody test followed by a positive HCV RNA test. Hepatitis C testing (HCV antibody) is required only if not done previously\n\n  °The HCV RNA test will be performed only for patients who have a positive HCV antibody test.\n* Female patients who have a positive serum pregnancy test during screening or a positive urine pregnancy test on Day 1 before first dose of study drug.\n* Female patients who are lactating and/or plan to breastfeed during the study treatment.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "DS-3201b and Irinotecan for Patients With Recurrent Small Cell Lung Cancer",
+      "nctId": "NCT03879798",
+      "officialTitle": "A Phase I/II Study of DS-3201b, an EZH1/2 Inhibitor, in Combination With Irinotecan in Patients With Recurrent Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "18-553"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Memorial Sloan Kettering Cancer Center"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "description": "Memorial Sloan Kettering Cancer Center supports the international committee of medical journal editors (ICMJE) and the ethical obligation of responsible sharing of data from clinical trials. The protocol summary, a statistical summary, and informed consent form will be made available on clinicaltrials.gov when required as a condition of Federal awards, other agreements supporting the research and/or as otherwise required. Requests for deidentified individual participant data can be made beginning 12 months after publication and for up to 36 months post publication. Deidentified individual participant data reported in the manuscript will be shared under the terms of a Data Use Agreement and may only be used for approved proposals. Requests may be made to: [email removed].",
+      "infoTypes": [
+        "SAP",
+        "ICF"
+      ],
+      "ipdSharing": "YES"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Will employ a standard 3-by-3 dose-escalation phase I study design to investigate the maximum tolerated dose (MTD) of DS-3201b/valemetostat in combination with fixed dose irinotecan. The study population for Phase I dose-escalation will include only patients who complete at least 1 full cycle of treatment (including the initial 7-day safety run-in and the complete 21-days of Cycle 1); only these patients will be considered evaluable for DLT and determination of the MTD.",
+          "measure": "Maximum Tolerated Dose (MTD) (Phase l) of DS-3201/Valemetostat",
+          "timeFrame": "1 year"
+        },
+        {
+          "description": "The Response Evaluation Criteria in Solid Tumors Group (RECIST v1.1) criteria will be used to evaluate the response to treatment",
+          "measure": "Objective Response Rate (ORR) (Phase II)",
+          "timeFrame": "1 year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Memorial Sloan Kettering Cancer Center",
+          "url": "http://www.mskcc.org/mskcc/html/44.cfm"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Memorial Sloan Kettering Cancer Center"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2023-05-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-10-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-10-08",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2023-05-02",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2024-10-10",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2024-04-26",
+      "resultsFirstSubmitQcDate": "2024-10-08",
+      "startDateStruct": {
+        "date": "2019-03-15",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-10",
+      "studyFirstPostDateStruct": {
+        "date": "2019-03-19",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-03-15",
+      "studyFirstSubmitQcDate": "2019-03-18",
+      "whyStopped": "Due to DLTs"
+    }
+  }
+}

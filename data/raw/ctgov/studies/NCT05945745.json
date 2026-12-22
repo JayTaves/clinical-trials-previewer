@@ -1,0 +1,229 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        },
+        {
+          "id": "D056747",
+          "term": "Immunomodulation"
+        },
+        {
+          "id": "D001691",
+          "term": "Biological Therapy"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D004358",
+          "term": "Drug Therapy"
+        },
+        {
+          "id": "D007167",
+          "term": "Immunotherapy"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "interventions": [
+        {
+          "description": "different treatments based on the molecular analysis",
+          "name": "Chemotherapy",
+          "otherNames": [
+            "immunotherapy",
+            "targeted therapy"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer",
+        "Small Cell Lung Cancer, Combined Type",
+        "Small Cell Lung Carcinoma",
+        "Small Cell Lung Cancer Extensive Stage",
+        "Small Cell Lung Cancer Limited Stage"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai Chest Hospital",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "status": "RECRUITING"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Small cell lung cancer (SCLC) is an aggressive disease that is characterized by rapid growth and the early development of metastases. Patients typically respond to initial chemotherapy but quickly experience relapse, resulting in a poor long-term outcome. Therapeutic innovations that substantially improve survival have historically been limited, and reliable, predictive biomarkers are lacking.\n\nOngoing research has advanced the understanding of molecular categories and the immunologic microenvironment of SCLC, which in turn has helped improve disease classification and staging. Considering the role of molecular alterations has not yet fully to be defined in the treatment of SCLC, there is an urgent recognition that molecular alterations in the SCLC are important to predict response and survival for novel therapies and ongoing clinical trials. Advances in research have revealed critical information regarding biologic characteristics of the disease, which may lead to the identification of vulnerabilities and the development of new therapies. Further research focused on identifying biomarkers and evaluating innovative therapies will be paramount to improving treatment outcomes for patients with SCLC.\n\nIn summary, identification of (genetic) biomarkers in SCLC is increasingly essential to perform molecular diagnostics and individualized treatments. This project aims to create a registry of patients with SCCL to further the characterization of molecular alterations and develop (novel) treatments based on the detection."
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "CASE_ONLY",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 500,
+        "type": "ESTIMATED"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically proven diagnosis of SCLC\n* 18 years of age or older\n* Ability to understand and the willingness to sign a written informed consent document\n\nExclusion Criteria:\n\n* Histologically proven diagnosis of non-SCLC",
+      "minimumAge": "18 Years",
+      "samplingMethod": "PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Participants with SCLC are with the standard treatment and/or are enrolled in the clinical trials."
+    },
+    "identificationModule": {
+      "briefTitle": "Molecular Analysis and Treatment Options of SCLC",
+      "nctId": "NCT05945745",
+      "officialTitle": "Molecular Landscape Analysis and Clinical Implications for SCLC",
+      "orgStudyIdInfo": {
+        "id": "THORACIC004"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Shanghai Chest Hospital"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Collect detailed clinical information on patients with SCLC via the electronic medical records",
+          "measure": "Objective response rate (ORR)",
+          "timeFrame": "20 years"
+        },
+        {
+          "description": "Collect detailed clinical information on patients with SCLC via the electronic medical records",
+          "measure": "Disease control rate (DCR)",
+          "timeFrame": "20 years"
+        },
+        {
+          "description": "Collect detailed clinical information on patients with SCLC via the electronic medical records",
+          "measure": "Progression-free survival (PFS)",
+          "timeFrame": "20 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Collect detailed clinical information on patients with SCLC via the electronic medical records",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "20 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Shanghai Chest Hospital"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Shanghai Chest Hospital",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2028-12-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-11-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-11-26",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-12-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2016-01-01",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-11",
+      "studyFirstPostDateStruct": {
+        "date": "2023-07-14",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2023-07-06",
+      "studyFirstSubmitQcDate": "2023-07-06"
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "The investigators used the training cohort to develop the predictive nomogram with potential risk factors( initial response to chemotherapy)",
+          "interventionNames": [
+            "Other: initial chemotherapy response"
+          ],
+          "label": "training cohort"
+        },
+        {
+          "description": "The investigators used the validation cohort to verify the clinical utility and predictive ability",
+          "interventionNames": [
+            "Other: initial chemotherapy response"
+          ],
+          "label": "validation cohort"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "training cohort",
+            "validation cohort"
+          ],
+          "description": "Initial chemotherapy response is the first imaging examination of SCLC patient after starting chemotherapy",
+          "name": "initial chemotherapy response",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "In this retrospective study, patients diagnosed with SCLC between January 2011 to September 2022 were identified from database of the Second Hospital of Shandong University. Following inclusion criteria should be met: (1) Had histologically or cytologically confirmed newly diagnosed SCLC; (2) No cancer treatment has been done before; (3) Complete clinical, laboratory, imaging, treatment data and follow-up information. The exclusion criteria included: Patients without complete records for pathological information, complete epidemiology and other key clinical information.",
+      "detailedDescription": "The investigators classified qualitative variables according to clinical practice. Age included less than 60 years, 61-66 years, and more than 67 years. The primary tumor location included left-sided and right-sided. The anatomic sites included lower and others. The smoking status included never smoker and ever smoker. The forms of performance status according to the Eastern Cooperative Oncology Group scale (ECOG PS) were ECOG ≤ 2, and ECOG ≥ 3. Five groups were formed according to clinical T stage (T0-1, T2, T3, T4, and T stage that could not be evaluated). Three groups were formed according to clinical N stage (N0-1, N2-3, and N stage that could not be evaluated). Some stages were unevaluated, on account of a portion of non-measurable tumor size and lymph node. Three groups were formed according to clinical M stage (M0, Ma-b, Mc). Four groups were formed according to clinical TNM stage (Ⅰ-Ⅱ, Ⅲ, Ⅳ and TNM stage that could not be evaluated). The common metastatic sites(brain, liver, and bone) of tumor was divided into none and yes. The hematologic markers (serum natrium , lactate dehydrogenase, carcinoembryonic antigen, neuron-specific enolase, cytokeratin 19 fragment, and pro-gastrin-releasing peptide) were divided into normal and abnormal. The above information was collected before treatment. The RECIST version 1.0 was used to assess tumor responses after initial imaging studies of commencing chemotherapy. Initial chemotherapy response is the first imaging examination of SCLC patient after starting chemotherapy. Six groups were formed according to initial response to chemotherapy (CR, PR, SD, PD, response that could not be evaluated, and no chemotherapy). Other treatments (radiotherapy, surgery, targeted therapy, immunotherapy, Interventional therapy, and whole-brain prophylactic cranial irradiation) was classified none and yes."
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "RETROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 569,
+        "type": "ACTUAL"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Newly diagnosis of small cell lung cancer\n2. No cancer treatment has been done before\n3. Complete clinical, laboratory, imaging, treatment data and follow-up information\n\nExclusion Criteria:\n\n1\\. Without complete records for pathological information, complete epidemiology and other key clinical information",
+      "samplingMethod": "PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "In this retrospective study, patients diagnosed with SCLC between January 2011 to September 2022 were identified from database of the Second Hospital of Shandong University."
+    },
+    "identificationModule": {
+      "briefTitle": "Development and Validation of Nomogram Predicting Survival in Chinese SCLC Patients",
+      "nctId": "NCT05673798",
+      "officialTitle": "Development and Validation of Nomogram Predicting Survival in Chinese SCLC Patients",
+      "orgStudyIdInfo": {
+        "id": "ChineseSCLC2022"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "The Second Hospital of Shandong University"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "the Time Between the Discovery of the Tumor and the Patient's Death",
+          "measure": "Overall Survival",
+          "timeFrame": "January 2011 to September 2022"
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Lara PN Jr, Redman MW, Kelly K, Edelman MJ, Williamson SK, Crowley JJ, Gandara DR; Southwest Oncology Group. Disease control rate at 8 weeks predicts clinical benefit in advanced non-small-cell lung cancer: results from Southwest Oncology Group randomized trials. J Clin Oncol. 2008 Jan 20;26(3):463-7. doi: 10.1200/JCO.2007.13.0344.",
+          "pmid": "18202421",
+          "type": "BACKGROUND"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "The Second Hospital of Shandong University"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2022-11-30",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2023-01-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-01-08",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2022-11-30",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2016-09-01",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2023-01",
+      "studyFirstPostDateStruct": {
+        "date": "2023-01-06",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-11-30",
+      "studyFirstSubmitQcDate": "2022-12-21"
+    }
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Single intravenous infusion of Pentixather radiolabeled with Lead-212. Administered activity to participant is calculated from bone marrow and renal radiation constraints.\n\nTreatment is administered in 2 cycles with 6 weeks between the cycles.",
+          "interventionNames": [
+            "Drug: 212-Lead Pentixather",
+            "Diagnostic Test: 203-Lead Pentixather SPECT/CT"
+          ],
+          "label": "212-Lead Pentixather",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "212-Lead Pentixather"
+          ],
+          "description": "Pentixather radiolabeled with 212-lead to target malignant cells with the CXCR4 ligand.",
+          "name": "212-Lead Pentixather",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "212-Lead Pentixather"
+          ],
+          "description": "Pentixather radiolabeled with 203-Lead to identify the CXCR4 ligand on the malignant lesions for dosimetric analysis and treatment planning.",
+          "name": "203-Lead Pentixather SPECT/CT",
+          "type": "DIAGNOSTIC_TEST"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Carcinoid Tumor Lung",
+        "Neuroendocrine Tumor of the Lung",
+        "Carcinoma, Small-Cell Lung"
+      ],
+      "keywords": [
+        "radioligand therapy",
+        "pentixather",
+        "Lead 203",
+        "Lead 212",
+        "alpha therapy",
+        "dosimetry"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Iowa City",
+          "country": "United States",
+          "facility": "University of Iowa Health Care",
+          "geoPoint": {
+            "lat": 41.66113,
+            "lon": -91.53017
+          },
+          "state": "Iowa",
+          "zip": "52242"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a first-in-human clinical trial evaluating the safety of an alpha-radiation treatment (Lead-212 labelled Pentixather) in patients who have been diagnosed with, and previously treated, for atypical carcinoid lesions of the lung.",
+      "detailedDescription": "This is a study to determine what dose is acceptably safe for further testing.\n\nIn this study, participants are asked to:\n\n* undergo SPECT/CT imaging with Lead-203 Pentixather (a radiotracer) to ensure the tumor lesions have the needed receptors\n* undergo serial blood sampling for during and after the SPECT/CT scan for radiation and dosimetry calculations (to determine how much of the Lead-212 Pentixather to administer)\n* receive up to 2 infusions of arginine \\& lysine as a kidney protectant\n* receive up to 2 infusions of Lead-212 Pentixather, 6 weeks between each infusion\n* undergo imaging at 3 months post treatment to determine disease response"
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SEQUENTIAL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 20,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "EARLY_PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* ability to provide independent consent\n* adequate bone marrow function (platelet count ≥ 100,000; hemoglobin of ≥ 10 g/dL; neutrophil count ≥ 1,500 cells/mm3)\n* adequate kidney function (creatinine clearance of ≥ 50 mL/min using the Cockcroft-Gault equation\n* adequate liver function (serum bilirubin ≤ 3x the upper limit of normal, AST ≤ 5x the upper limit of normal, and ALT ≤ 5x the upper limit of normal)\n* failed initial therapy or declined further therapy known to confer benefit\n* have at least one lesion ≥ 2 cm that is positive for CXCR4 as demonstrated by Lead-203 Pentixather SPECT/CT\n\nExclusion Criteria:\n\n* major surgery within 4 weeks of consent\n* antoher investigational agent within 4 weeks of consent\n* uncontrolled illness including, but not limited to, ongoing or active infection that would necessitate a delay in therapy or cause a hospital admission, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, hepatic cirrhosis or severe impairment, or psychiatric illness/social situations that would limit compliance with study requirements.\n* prior solid organ transplant\n* cytotoxic or antineoplastic therapy within 21 days of consent (42 days for nitrosoureas)\n* antibody therapy within the 21 days of consent\n* allogenic bone marrow or stem cell transplant, or any stem cell infusion, within 84 days of consent\n* pregnancy\n* breastfeeding\n* refusal to comply with birth control requirements during study",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Safety Study of 212Pb-Pentixather Radioligand Therapy",
+      "nctId": "NCT05557708",
+      "officialTitle": "Biodistribution of 68Ga Pentixafor in Patients With Small Cell Lung Carcinoma (SCLC)",
+      "orgStudyIdInfo": {
+        "id": "SPORE Project 2"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "University of Iowa"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "1P50CA302572-01",
+          "link": "https://reporter.nih.gov/quickSearch/1P50CA302572-01",
+          "type": "NIH"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "accessCriteria": "A materials transfer agreement or data usage agreement (depending upon the legal department's preference) will need to be fully executed prior to sharing.",
+      "description": "Data are obtained from protected health information. Only data from study participants who consented to data sharing will be shared.\n\nData type:\n\n* patient demographics (age at consent, self-identified race ethnicity and gender, insurance status)\n* tumor response (RECIST measures, imaging DICOM)\n* adverse event logs indicating CTCAEv5 term and severity on a per-subject basis\n* dosimetric analysis of 203-Lead Pentixather scans\n* dose limiting toxicities: type and incidence\n* diagnostic analysis of 203-Lead Pentixather and FDG PET/CT (or CT) scans",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP",
+        "ICF",
+        "CSR",
+        "ANALYTIC_CODE"
+      ],
+      "ipdSharing": "YES",
+      "timeFrame": "Protocol and ICF are made available upon request by email. All documents (Protocol, ICF, SAP, CSR, and analytic code) will be made available after primary objective is completed."
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "The recommended phase 2 dose is based on the number of dose limiting toxicities observed post-treatment.",
+          "measure": "Determine the recommended phase 2 dose of 212-Lead Pentixather",
+          "timeFrame": "3 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The number of lesions identified with 203-Lead Pentixather SPECT/CT will compared to FDG PET/CT and diagnostic CT scans at baseline.",
+          "measure": "Determine the targeting of atypical pulmonary neuroendocrine tumor and/or neuroendocrine carcinoma lesions with 203-Lead Pentixather SPECT/CT",
+          "timeFrame": "baseline"
+        },
+        {
+          "description": "Tumor response will be assessed using the Response Evaluation Criteria in Solid Tumours (RECIST, v 1.1).",
+          "measure": "Determine tumor response",
+          "timeFrame": "3 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Schottelius M, Osl T, Poschenrieder A, Hoffmann F, Beykan S, Hanscheid H, Schirbel A, Buck AK, Kropf S, Schwaiger M, Keller U, Lassmann M, Wester HJ. [177Lu]pentixather: Comprehensive Preclinical Characterization of a First CXCR4-directed Endoradiotherapeutic Agent. Theranostics. 2017 Jun 11;7(9):2350-2362. doi: 10.7150/thno.19119. eCollection 2017.",
+          "pmid": "28744319",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Buck AK, Serfling SE, Lindner T, Hanscheid H, Schirbel A, Hahner S, Fassnacht M, Einsele H, Werner RA. CXCR4-targeted theranostics in oncology. Eur J Nucl Med Mol Imaging. 2022 Oct;49(12):4133-4144. doi: 10.1007/s00259-022-05849-y. Epub 2022 Jun 8.",
+          "pmid": "35674738",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Serfling SE, Lapa C, Dreher N, Hartrampf PE, Rowe SP, Higuchi T, Schirbel A, Weich A, Hahner S, Fassnacht M, Buck AK, Werner RA. Impact of Tumor Burden on Normal Organ Distribution in Patients Imaged with CXCR4-Targeted [68Ga]Ga-PentixaFor PET/CT. Mol Imaging Biol. 2022 Aug;24(4):659-665. doi: 10.1007/s11307-022-01717-1. Epub 2022 Mar 21.",
+          "pmid": "35312939",
+          "type": "BACKGROUND"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "NIH",
+          "name": "National Institutes of Health (NIH)"
+        },
+        {
+          "class": "NIH",
+          "name": "National Cancer Institute (NCI)"
+        },
+        {
+          "class": "OTHER",
+          "name": "Holden Comprehensive Cancer Center"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "University of Iowa"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "University of Iowa",
+        "type": "SPONSOR_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2030-06-30",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-07-08",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-07-02",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2028-06-30",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-07-01",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2025-07",
+      "studyFirstPostDateStruct": {
+        "date": "2022-09-28",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-09-20",
+      "studyFirstSubmitQcDate": "2022-09-23"
+    }
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "C098534",
+          "term": "EC regimen"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Topotecan + cisplatin",
+          "interventionNames": [
+            "Drug: topotecan + cisplatin"
+          ],
+          "label": "A",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Etoposide + carboplatin",
+          "interventionNames": [
+            "Drug: Etoposide + carboplatin"
+          ],
+          "label": "B",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "A"
+          ],
+          "description": "topotecan IV 2 mg/sqm d1-3 + cisplatin IV 50 mg/sqm d3 q3W",
+          "name": "topotecan + cisplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "B"
+          ],
+          "description": "Etoposide 120 mg/sqm IV d 1-3 + carboplatin AUC 5 d1 q3W",
+          "name": "Etoposide + carboplatin",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive Disease",
+        "First-Line",
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "SCLC",
+        "Extensive disease",
+        "topotecan"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Copenhagen",
+          "country": "Denmark",
+          "facility": "Dept. Oncology, Rigshospitalet",
+          "geoPoint": {
+            "lat": 55.67594,
+            "lon": 12.56553
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Randomised trial comparing standard chemotherapy with carboplatin and etoposide with a combination of topotecan and cisplatin in patients with inoperable lung cancer of small cell type.",
+      "detailedDescription": "Fase III, multicenter randomised trial comparing up to six cycles of carboplatin and etoposide with up to six cycles of topotecan and cisplatin in patients with extensive stage small cell lung cancer and PS 0-3"
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 281,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically confirmed SCLC\n* Extensive stage\n* No prior chemotherapy\n* WHO PS 0-3\n* Adequate organ function (liver, kidney)\n* Adequate hematology (bone marrow)\n* Informed consent\n\nExclusion Criteria:\n\n* PS 4\n* Inadequate organ function\n* Uncontrolled infection\n* Concomitant major medical contraindications",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Topotecan and Cisplatin Versus Etoposide and Carboplatin in 1st Line Treatment of Patients With Small Cell Lung Cancer and Extensive Disease (SCLC-ED)",
+      "nctId": "NCT00812266",
+      "officialTitle": "Randomized Phase III Trial of Topotecan and Cisplatin Versus Etoposide and Carboplatin in the Treatment of Patients With Previously Untreated Small Cell Lung Cancer and Extensive Disease",
+      "orgStudyIdInfo": {
+        "id": "DOLG7"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Danish Oncological Lung Cancer Group"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "Danish Oncological Lung Cancer Group Number",
+          "id": "DOLG7",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "2 years survival",
+          "timeFrame": "2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Response rates",
+          "timeFrame": "2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Danish Oncological Lung Cancer Group"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Danish Oncological Lung Cancer Group",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2015-01",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2016-01-26",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-01-23",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2013-12",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2006-01"
+      },
+      "statusVerifiedDate": "2016-01",
+      "studyFirstPostDateStruct": {
+        "date": "2008-12-22",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2008-12-19",
+      "studyFirstSubmitQcDate": "2008-12-19",
+      "whyStopped": "Slow accrual"
+    }
+  }
+}

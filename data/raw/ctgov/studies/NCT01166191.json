@@ -1,0 +1,228 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D011878",
+          "term": "Radiotherapy"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Radiation: Radiotherapy"
+          ],
+          "label": "SCLC",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "SCLC"
+          ],
+          "description": "Radiotherapy",
+          "name": "Radiotherapy",
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Stage I-III Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Radiotherapy",
+        "SCLC"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Maastricht",
+          "country": "Netherlands",
+          "facility": "MAASTRO clinic",
+          "geoPoint": {
+            "lat": 50.84833,
+            "lon": 5.68889
+          },
+          "state": "Limburg",
+          "zip": "6229 ET"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The investigators' group was the first to perform a phase II trial in patients with limited disease (stage I-III) small-cell lung carcinoma (SCLC) in which only the fluorodeoxyglucose-positron emission tomography (FDG-PET) positive lymph nodes were irradiated. In this trial, only 3% of isolated nodal failures were observed. However, all patients in that study were treated with 3D conformal radiotherapy (3DCRT). At present, IMRT techniques have become more standard in lung cancer. Because of the lower radiation dose to the lymph nodes outside of the planning target volume (PTV) with IMRT, higher incidences of isolated nodal failures may occur. In this trial, the investigators will investigate the patterns of local relapse after IMRT with concurrent chemotherapy in patients with stage I-III SCLC.",
+      "detailedDescription": "Eligible patients (see below) will receive radiotherapy to the primary tumor and the initially involved mediastinal lymph nodes on FDG-PET scan to a dose of 45Gy in 30 fractions in 3 weeks (1.5Gy BID). Radiotherapy will be delivered concurrently with cisplatin (or in case of a creatinin clearance of \\<60ml/min, carboplatin) and etoposide chemotherapy. When after 4 cycles of chemotherapy and concurrent chest radiotherapy, no disease progression is observed and the WHO performance status is 0-2, PCI (prophylactic cranial irradiation) will bee offered to a dose of 25 Gy in 10 daily fractions.\n\nThe radiation doses will be specified according to ICRU 50. Lung density corrections will be applied, as well as all standard QA procedures. Technical requirements are the same as in standard practice at MAASTRO clinic."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 60,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histological of cytological proven SCLC\n* UICC stage I-III, which are amendable for radical local treatment\n* Performance status 0-2\n* IMRT technique\n\nExclusion Criteria:\n\n* Not SCLC or mixed SCLC and other histologies (e.g. non-small cell carcinoma)\n* Stage IV\n* Performance status 3 or more\n* No IMRT technique",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Concurrent Chemo-radiotherapy With Intensity-Modulated Radiation Therapy (IMRT) for Limited Disease Small Cell Lung Cancer (LD-SCLC)",
+      "nctId": "NCT01166191",
+      "officialTitle": "Concurrent Chemo-radiotherapy With IMRT for Stage I-III Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "BRONC 45.1,5"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Maastricht Radiation Oncology"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Proportion of isolated nodal failures 18 months post-radiotherapy",
+          "measure": "Isolated nodal failures",
+          "timeFrame": "18 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Progression-free survival",
+          "timeFrame": "18 months"
+        },
+        {
+          "measure": "Dyspnea (CTCAE 4.0)",
+          "timeFrame": "18 months"
+        },
+        {
+          "measure": "Dysphagia (CTCAE 4.0)",
+          "timeFrame": "18 months"
+        },
+        {
+          "measure": "Overall survival",
+          "timeFrame": "18 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Maastricht Radiation Oncology"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2017-05",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2017-05-23",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2017-05-22",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2017-05",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2009-05",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2017-05",
+      "studyFirstPostDateStruct": {
+        "date": "2010-07-20",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2010-07-19",
+      "studyFirstSubmitQcDate": "2010-07-19"
+    }
+  }
+}

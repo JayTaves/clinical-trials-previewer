@@ -1,0 +1,179 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "interventions": [
+        {
+          "description": "This is an observational cohort study. There is no intervention assigned by the study protocol. Treatment strategies (including but not limited to chemotherapy, immunotherapy, radiotherapy, and local interventional therapy) are determined solely by the treating physician based on clinical practice guidelines and individual patient circumstances.Patients will receive real-world anti-tumor treatments as prescribed by their physicians. Common treatments for extensive-stage small cell lung cancer (ES-SCLC) may include platinum-etoposide chemotherapy, immune checkpoint inhibitors (such as anti-PD-L1/PD-1 antibodies), radiotherapy, and other therapies per standard clinical practice. The study will observe and record these treatments and their outcomes.",
+          "name": "Standard of Care Anti-tumor Therapy",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small-cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Study Title: A Real-World Study on Extensive-Stage Small Cell Lung Cancer (ES-SCLC) What is this study about? This research aims to learn more about how patients with extensive-stage small cell lung cancer (ES-SCLC) are treated in real-world hospital settings and how they respond to those treatments. While new drugs like immunotherapies have shown promise in clinical trials, this study will observe their effectiveness and safety in everyday practice. The goal is to improve future treatment strategies for everyone with this disease.\n\nWhat will I need to do if I join? This is an observational study. This means your doctors will decide your treatment plan as they normally would. The research team will not assign you any new or experimental treatments.\n\nYou will be asked to allow the researchers to collect information from your medical records about your diagnosis, treatment, and health status.\n\nYou will need to agree to regular follow-up visits (about every 3 months) by phone or clinic visit so we can track your health over time.\n\nOptional Part: You may choose to provide extra blood and tissue samples (often taken during your routine care) for deeper laboratory research. Scientists will use these samples to try to grow \"mini-tumors\" (organoids) in the lab to study the disease and test drug responses. You can still participate in the main study even if you decline this part.\n\nWhat are the benefits? You will receive more structured and consistent follow-up care. If you participate in the optional sample collection, you will receive a 100 RMB subsidy and a personal report on how your mini-tumor reacted to different drugs (this is for informational purposes only and not to guide your treatment).\n\nYour participation will help doctors better understand ES-SCLC and improve care for future patients.\n\nWhat are the risks or inconveniences? The main inconvenience is the time needed for follow-up visits. If you choose to provide tissue samples, the biopsy procedure itself carries standard risks (like pain, bleeding, or infection), which your doctor will manage carefully.\n\nYour participation is completely voluntary. You can leave the study at any time without giving a reason, and it will not affect your relationship with your doctors or the quality of your medical care."
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 96,
+        "type": "ESTIMATED"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Aged 18 years or above\n2. Histologically or cytologically confirmed diagnosis of small cell lung cancer, classified as extensive stage (AJCC 9th Edition Stage IV).\n3. Signed informed consent, good compliance, and willingness to undergo treatment and follow-up.\n4. Intended to receive any anticancer treatment, including chemotherapy or immunotherapy.\n\nExclusion Criteria:\n\n1. Lack of definitive histological diagnosis\n2. Patients with limited-stage small cell lung cancer\n3. Expected survival \\< 3 months\n4. Inability to undergo regular follow-up.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Adult patients (age ≥18 years) with histologically or cytologically confirmed extensive-stage small cell lung cancer (ES-SCLC), defined as stage IV according to the AJCC 9th edition cancer staging system, who are scheduled to receive any antitumor therapy (including chemotherapy, immunotherapy, etc.). Participants must provide informed consent and be willing to comply with treatment and follow-up procedures."
+    },
+    "identificationModule": {
+      "briefTitle": "Prospective Observational Study on ES-SCLC",
+      "nctId": "NCT07173946",
+      "officialTitle": "Extensive-Stage Small Cell Lung Cancer (ES-SCLC) Prospective, Multicenter, Observational Cohort Study",
+      "orgStudyIdInfo": {
+        "id": "K8454"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Peking Union Medical College Hospital"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "From date of randomization until the date of death from any cause",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "From date of randomization until the date of death from any cause, assessed up to 100 months."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "From the date of randomization to the date of first recording of disease progression ( RECIST v1.1 ) or all-cause death, whichever occurred first.",
+          "measure": "Progression-Free Survival (PFS)",
+          "timeFrame": "From date of randomization until the date of first documented progression (RECIST v1.1) or death from any cause, whichever occurs first, assessed up to 100 months."
+        },
+        {
+          "description": "From date of randomization until the date of first documented progression, assessed by RECIST v1.1 criteria at 6- to 8-week",
+          "measure": "Objective Response Rate (ORR)",
+          "timeFrame": "From date of randomization until the date of first documented progression, assessed by RECIST v1.1 criteria at 6- to 8-week intervals up to 100 months."
+        },
+        {
+          "description": "The incidence of treatment-related adverse events ≥ grade 3 ( CTCAE v5.0 ).",
+          "measure": "Grade ≥3 Adverse Events",
+          "timeFrame": "From date of first treatment administration until 3 months after last dose, assessed by CTCAE v5.0 criteria."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Peking Union Medical College Hospital"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2028-12",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-09-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-09-08",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-12",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2025-09",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2025-08",
+      "studyFirstPostDateStruct": {
+        "date": "2025-09-15",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-09-08",
+      "studyFirstSubmitQcDate": "2025-09-08"
+    }
+  }
+}

@@ -1,0 +1,521 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C575867",
+          "term": "DOXO-EMCH"
+        },
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Drug: Aldoxorubicin"
+          ],
+          "label": "Aldoxorubicin",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: Topotecan"
+          ],
+          "label": "Topotecan",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Aldoxorubicin"
+          ],
+          "description": "230 mg/m2 (170 mg/m2 doxorubicin equivalent) intravenously on Day 1 of each 21-day cycle. Number of cycles: until tumor progression or unacceptable toxicity occurs.",
+          "name": "Aldoxorubicin",
+          "otherNames": [
+            "INNO-206"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Topotecan"
+          ],
+          "description": "1.5 mg/m2/day intravenously for 5 consecutive days on Day 1 of each 21-day cycle OR 4 mg/m2 intravenously on Days 1, 8 and 15 of each 28-day cycle. Number of cycles: until tumor progression or unacceptable toxicity occurs",
+          "name": "Topotecan",
+          "otherNames": [
+            "Hycamtin"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Metastatic Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "Cedars-Sinai Medical Center",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90048"
+        },
+        {
+          "city": "Pasadena",
+          "country": "United States",
+          "facility": "City of Hope Medical Group",
+          "geoPoint": {
+            "lat": 34.14778,
+            "lon": -118.14452
+          },
+          "state": "California",
+          "zip": "91030"
+        },
+        {
+          "city": "Fleming Island",
+          "country": "United States",
+          "facility": "Cancer Specialists of North Florida-Fleming Island",
+          "geoPoint": {
+            "lat": 30.0933,
+            "lon": -81.71898
+          },
+          "state": "Florida"
+        },
+        {
+          "city": "Marietta",
+          "country": "United States",
+          "facility": "Northwest Georgia Oncology Centers, P.C.",
+          "geoPoint": {
+            "lat": 33.9526,
+            "lon": -84.54993
+          },
+          "state": "Georgia",
+          "zip": "30060"
+        },
+        {
+          "city": "Louisville",
+          "country": "United States",
+          "facility": "James Graham Brown Cancer Center",
+          "geoPoint": {
+            "lat": 38.25424,
+            "lon": -85.75941
+          },
+          "state": "Kentucky",
+          "zip": "40202"
+        },
+        {
+          "city": "Cincinnati",
+          "country": "United States",
+          "facility": "Oncology Hermatology Care, Inc.",
+          "geoPoint": {
+            "lat": 39.12711,
+            "lon": -84.51439
+          },
+          "state": "Ohio",
+          "zip": "45242"
+        },
+        {
+          "city": "Portland",
+          "country": "United States",
+          "facility": "Northwest CCOP Kaiser Permanente",
+          "geoPoint": {
+            "lat": 45.52345,
+            "lon": -122.67621
+          },
+          "state": "Oregon",
+          "zip": "97227"
+        },
+        {
+          "city": "Hershey",
+          "country": "United States",
+          "facility": "Penn State Hershey Cancer Institute",
+          "geoPoint": {
+            "lat": 40.28592,
+            "lon": -76.65025
+          },
+          "state": "Pennsylvania",
+          "zip": "17033"
+        },
+        {
+          "city": "Chattanooga",
+          "country": "United States",
+          "facility": "Tennessee Oncology",
+          "geoPoint": {
+            "lat": 35.04563,
+            "lon": -85.30968
+          },
+          "state": "Tennessee",
+          "zip": "37404"
+        },
+        {
+          "city": "Knoxville",
+          "country": "United States",
+          "facility": "Tennessee Cancer Specialists",
+          "geoPoint": {
+            "lat": 35.96064,
+            "lon": -83.92074
+          },
+          "state": "Tennessee",
+          "zip": "37909"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Sarah Cannon Research Institute",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37203"
+        },
+        {
+          "city": "Budapest",
+          "country": "Hungary",
+          "facility": "Koranyi National Institute of TBC and Pulmonologyhhy",
+          "geoPoint": {
+            "lat": 47.49835,
+            "lon": 19.04045
+          }
+        },
+        {
+          "city": "Budapest",
+          "country": "Hungary",
+          "facility": "Koranyi National Institute of TBC and Pulmonology",
+          "geoPoint": {
+            "lat": 47.49835,
+            "lon": 19.04045
+          }
+        },
+        {
+          "city": "Debrecen",
+          "country": "Hungary",
+          "facility": "University of Debrecen, Medical and Health Science Center, Department of Pulmonology",
+          "geoPoint": {
+            "lat": 47.53167,
+            "lon": 21.62444
+          }
+        },
+        {
+          "city": "Nyíregyháza",
+          "country": "Hungary",
+          "facility": "Szabolcs-Szatmar-Bereg County Hospitals and University Teaching Hospital, Department of Pulmonology",
+          "geoPoint": {
+            "lat": 47.95539,
+            "lon": 21.71671
+          }
+        },
+        {
+          "city": "Pécs",
+          "country": "Hungary",
+          "facility": "Medical Center of the University of Pecs, 1st Department of Internal Medicine",
+          "geoPoint": {
+            "lat": 46.07617,
+            "lon": 18.22814
+          }
+        },
+        {
+          "city": "Szolnok",
+          "country": "Hungary",
+          "facility": "Hetenyi Geza Hospital",
+          "geoPoint": {
+            "lat": 47.18066,
+            "lon": 20.19835
+          }
+        },
+        {
+          "city": "Alicante",
+          "country": "Spain",
+          "facility": "Hospital General Universitario de Alicante",
+          "geoPoint": {
+            "lat": 38.34517,
+            "lon": -0.48149
+          }
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital Clinic i Provincial de Barcelona",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital Universitario Quiron-Dexeus (IOR)",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "University Hospital Vall d'Hebron",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        },
+        {
+          "city": "Lugo",
+          "country": "Spain",
+          "facility": "Hospital Universitario Lucus Augusti",
+          "geoPoint": {
+            "lat": 43.00992,
+            "lon": -7.55602
+          }
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "General University Hospital Gregorio Maranon",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Puerta de Hierro",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "University Hospital Foundation Jimenez Diaz",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "University Hospital La Paz",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "city": "Málaga",
+          "country": "Spain",
+          "facility": "Hospital Regional Universitario",
+          "geoPoint": {
+            "lat": 36.72016,
+            "lon": -4.42034
+          }
+        },
+        {
+          "city": "Seville",
+          "country": "Spain",
+          "facility": "University Hospital Virgen de Valme",
+          "geoPoint": {
+            "lat": 37.38283,
+            "lon": -5.97317
+          }
+        },
+        {
+          "city": "Vigo",
+          "country": "Spain",
+          "facility": "CHU Xeral",
+          "geoPoint": {
+            "lat": 42.23282,
+            "lon": -8.72264
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to evaluate the efficacy and safety of aldoxorubicin compared to topotecan in subjects with metastatic small cell lung cancer."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 135,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age ≥18 years male or female.\n2. Histological confirmation of SCLC.\n3. Relapsed or refractory to no more than 1 course of a systemic therapy regimen and is incurable by either surgery or radiation.\n4. Capable of providing informed consent and complying with trial procedures.\n5. ECOG PS 0-2.\n6. Life expectancy \\>8 weeks.\n7. Measurable tumor lesions according to RECIST 1.1 criteria.\\[22\\]\n8. Women must not be able to become pregnant (e.g. post-menopausal for at least 1 year, surgically sterile, or practicing adequate birth control methods) for the duration of the study. (Adequate contraception includes: oral contraception, implanted contraception, intrauterine device implanted for at least 3 months, or barrier method in conjunction with spermicide.)\n9. Males and their female partner(s) of child-bearing potential must use 2 forms of effective contraception (see Inclusion 8 plus condom or vasectomy for males) from the last menstrual period of the female partner during the study treatment and for 6 months after the final dose of study treatment.\n10. Women of child bearing potential must have a negative serum or urine pregnancy test at the Screening Visit and be non-lactating.\n11. Accessibility to the site that ensures the subject will be able to keep all study-related appointments.\n\nExclusion Criteria:\n\n1. Prior exposure to \\>375 mg/m2 of doxorubicin or liposomal doxorubicin.\n2. Prior treatment with topotecan.\n3. Palliative surgery and/or radiation treatment \\< 21 days prior to date of randomization.\n4. Exposure to any investigational agent within 30 days of date of randomization.\n5. Exposure to any systemic chemotherapy within 21 days of date of randomization.\n6. Active (symptomatic) central nervous system (CNS) metastasis.\n7. History of other malignancies except cured basal cell carcinoma, cutaneous squamous cell carcinoma, melanoma in situ, superficial bladder cancer or carcinoma in situ of the cervix unless documented free of cancer for ≥3 years.\n8. Laboratory values: Screening serum creatinine \\>1.5×upper limit of normal (ULN), alanine aminotransferase (ALT) \\>3×ULN or \\>5×ULN if liver metastases are present, total bilirubin \\>2×ULN, absolute neutrophil count (ANC) \\<1,500/mm3, platelet concentration \\<100,000/mm3, hemoglobin \\<9 g/dL, albumin \\<2 gm/dL.\n9. Anion gap \\> 16 meq/L or arterial blood pH \\< 7.30.\n10. Clinically evident congestive heart failure (CHF) \\> class II of the New York Heart Association (NYHA) guidelines (Appendix D).\n11. Current, serious, clinically significant cardiac arrhythmias, defined as the existence of an absolute arrhythmia or ventricular arrhythmias classified as Lown III, IV or V (Appendix F).\n12. Baseline QTc \\>470 msec measured by Fridericia's formula (QTcF) and/or previous history of QT prolongation while taking other medications. Concomitant use of medications associated with a high incidence of QT prolongation is not allowed.\n13. History or signs of active coronary artery disease with angina pectoris within the last 6 months.\n14. Serious myocardial dysfunction defined by ECHO as absolute left ventricular ejection fraction (LVEF) below the institution's lower limit of predicted normal.\n15. Known history of HIV infection.\n16. Active, clinically significant serious infection requiring treatment with antibiotics, anti-virals or anti-fungals.\n17. Treatment with p-glycoprotein inhibitors such as cyclosporine A, elacridar, ketoconazole, ritonavir, saquinavir.\n18. Major surgery within 30 days prior to date of randomization.\n19. Substance abuse or any condition that might interfere with the subject's participation in the study or in the evaluation of the study results.\n20. Any condition that is unstable and could jeopardize the subject's participation in the study.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Efficacy and Safety of Aldoxorubicin Compared to Topotecan in Subjects With Metastatic Small Cell Lung Cancer",
+      "nctId": "NCT02200757",
+      "officialTitle": "A Multicenter, Randomized, Open-Label Phase 2b Study to Investigate the Efficacy and Safety of Aldoxorubicin Compared to Topotecan in Subjects With Metastatic Small Cell Lung Cancer Who Either Relapsed or Were Refractory to Prior Chemotherapy",
+      "orgStudyIdInfo": {
+        "id": "ALDOXORUBICIN-P2-SCLC-01"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "ImmunityBio, Inc."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "PFS is defined as the time from the date of randomization to first documentation of objective tumor progression or to death due to any cause in the absence of previous documentation of objective tumor progression.\n\nProgressive Disease is defined as: ≥20% increase in the sum of the longest diameter of target lesions from the smallest sum of the longest diameter recorded since the treatment started; the sum must also demonstrate an absolute increase of at least 5 mm. The appearance of ≥1 new lesion is also considered progression.",
+          "measure": "Progression-Free Survival (PFS)",
+          "timeFrame": "24 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Number of Participants With Treatment-related Toxicities (Adverse Events)",
+          "timeFrame": "Treatment was planned to continue until tumor progression is observed, subject asks to withdraw, or unacceptable toxicity occurs, up to 451 days."
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "ImmunityBio, Inc."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2017-05-15",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-06-25",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-06-03",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2017-05-15",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2024-06-25",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2024-04-05",
+      "resultsFirstSubmitQcDate": "2024-06-03",
+      "startDateStruct": {
+        "date": "2015-04-20",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2016-01",
+      "studyFirstPostDateStruct": {
+        "date": "2014-07-25",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2014-07-23",
+      "studyFirstSubmitQcDate": "2014-07-24"
+    }
+  }
+}

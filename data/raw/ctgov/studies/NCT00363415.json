@@ -1,0 +1,2312 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D006147",
+          "term": "Guanine"
+        },
+        {
+          "id": "D007042",
+          "term": "Hypoxanthines"
+        },
+        {
+          "id": "D011688",
+          "term": "Purinones"
+        },
+        {
+          "id": "D011687",
+          "term": "Purines"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D005971",
+          "term": "Glutamates"
+        },
+        {
+          "id": "D024342",
+          "term": "Amino Acids, Acidic"
+        },
+        {
+          "id": "D000596",
+          "term": "Amino Acids"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D000600",
+          "term": "Amino Acids, Dicarboxylic"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000068437",
+          "term": "Pemetrexed"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Drug: pemetrexed",
+            "Drug: carboplatin"
+          ],
+          "label": "A",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: etoposide",
+            "Drug: carboplatin"
+          ],
+          "label": "B",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "A"
+          ],
+          "description": "500 mg/m2, intravenous (IV), every 21 days x 6 cycles",
+          "name": "pemetrexed",
+          "otherNames": [
+            "LY231514",
+            "Alimta"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "B"
+          ],
+          "description": "100 mg/m2, intravenous (IV), days 1-3 x 6 cycles",
+          "name": "etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "A",
+            "B"
+          ],
+          "description": "Area under the curve (AUC) 5, intravenous (IV), every 21 days x 6 cycles",
+          "name": "carboplatin",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Huntsville",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 34.7304,
+            "lon": -86.58594
+          },
+          "state": "Alabama",
+          "zip": "35805"
+        },
+        {
+          "city": "Anchorage",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 61.21806,
+            "lon": -149.90028
+          },
+          "state": "Alaska",
+          "zip": "99508"
+        },
+        {
+          "city": "Fayetteville",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 36.06258,
+            "lon": -94.15743
+          },
+          "state": "Arkansas",
+          "zip": "72703"
+        },
+        {
+          "city": "Burbank",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 34.18084,
+            "lon": -118.30897
+          },
+          "state": "California",
+          "zip": "91505"
+        },
+        {
+          "city": "La Jolla",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 32.84727,
+            "lon": -117.2742
+          },
+          "state": "California",
+          "zip": "92093"
+        },
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90095"
+        },
+        {
+          "city": "Mission Hills",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 34.68609,
+            "lon": -120.43683
+          },
+          "state": "California",
+          "zip": "91345"
+        },
+        {
+          "city": "Orange",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 33.78779,
+            "lon": -117.85311
+          },
+          "state": "California",
+          "zip": "92868"
+        },
+        {
+          "city": "Poway",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 32.96282,
+            "lon": -117.03586
+          },
+          "state": "California",
+          "zip": "92064"
+        },
+        {
+          "city": "Fort Myers",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 26.62168,
+            "lon": -81.84059
+          },
+          "state": "Florida",
+          "zip": "33916"
+        },
+        {
+          "city": "Jacksonville",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 30.33218,
+            "lon": -81.65565
+          },
+          "state": "Florida",
+          "zip": "32256"
+        },
+        {
+          "city": "Miami",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 25.77427,
+            "lon": -80.19366
+          },
+          "state": "Florida",
+          "zip": "33136"
+        },
+        {
+          "city": "Orlando",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 28.53834,
+            "lon": -81.37924
+          },
+          "state": "Florida",
+          "zip": "32806"
+        },
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "zip": "60637"
+        },
+        {
+          "city": "Springfield",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 39.80172,
+            "lon": -89.64371
+          },
+          "state": "Illinois",
+          "zip": "62701"
+        },
+        {
+          "city": "Wichita",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 37.69224,
+            "lon": -97.33754
+          },
+          "state": "Kansas",
+          "zip": "67214"
+        },
+        {
+          "city": "Lexington",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 37.98869,
+            "lon": -84.47772
+          },
+          "state": "Kentucky",
+          "zip": "40536"
+        },
+        {
+          "city": "Louisville",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 38.25424,
+            "lon": -85.75941
+          },
+          "state": "Kentucky",
+          "zip": "40402"
+        },
+        {
+          "city": "Scarborough",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 43.57814,
+            "lon": -70.32172
+          },
+          "state": "Maine",
+          "zip": "04074"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02118"
+        },
+        {
+          "city": "Detroit",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 42.33143,
+            "lon": -83.04575
+          },
+          "state": "Michigan",
+          "zip": "48201"
+        },
+        {
+          "city": "Minneapolis",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          },
+          "state": "Minnesota",
+          "zip": "55455"
+        },
+        {
+          "city": "Kansas City",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 39.09973,
+            "lon": -94.57857
+          },
+          "state": "Missouri",
+          "zip": "64111"
+        },
+        {
+          "city": "St Louis",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          },
+          "state": "Missouri",
+          "zip": "63110"
+        },
+        {
+          "city": "Lincoln",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 40.8,
+            "lon": -96.66696
+          },
+          "state": "Nebraska",
+          "zip": "68510"
+        },
+        {
+          "city": "Sparta",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 41.03343,
+            "lon": -74.63849
+          },
+          "state": "New Jersey",
+          "zip": "07871"
+        },
+        {
+          "city": "Albuquerque",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 35.08449,
+            "lon": -106.65114
+          },
+          "state": "New Mexico",
+          "zip": "87106"
+        },
+        {
+          "city": "Santa Fe",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 35.68698,
+            "lon": -105.9378
+          },
+          "state": "New Mexico",
+          "zip": "87505"
+        },
+        {
+          "city": "Chapel Hill",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 35.9132,
+            "lon": -79.05584
+          },
+          "state": "North Carolina",
+          "zip": "27599"
+        },
+        {
+          "city": "Concord",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 35.40888,
+            "lon": -80.58158
+          },
+          "state": "North Carolina",
+          "zip": "28025"
+        },
+        {
+          "city": "Cincinnati",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 39.12711,
+            "lon": -84.51439
+          },
+          "state": "Ohio",
+          "zip": "45267"
+        },
+        {
+          "city": "Columbus",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          },
+          "state": "Ohio",
+          "zip": "43221"
+        },
+        {
+          "city": "Zanesville",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 39.94035,
+            "lon": -82.01319
+          },
+          "state": "Ohio",
+          "zip": "43701"
+        },
+        {
+          "city": "Portland",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 45.52345,
+            "lon": -122.67621
+          },
+          "state": "Oregon",
+          "zip": "97213"
+        },
+        {
+          "city": "Dunmore",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 41.4198,
+            "lon": -75.63241
+          },
+          "state": "Pennsylvania",
+          "zip": "18512"
+        },
+        {
+          "city": "East Stroudsburg",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 40.99954,
+            "lon": -75.18129
+          },
+          "state": "Pennsylvania",
+          "zip": "18301"
+        },
+        {
+          "city": "Ephrata",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 40.17982,
+            "lon": -76.17884
+          },
+          "state": "Pennsylvania",
+          "zip": "17522"
+        },
+        {
+          "city": "Media",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 39.91678,
+            "lon": -75.38769
+          },
+          "state": "Pennsylvania",
+          "zip": "19063"
+        },
+        {
+          "city": "Philadelphia",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          },
+          "state": "Pennsylvania",
+          "zip": "19141"
+        },
+        {
+          "city": "Wilkes-Barre",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 41.24591,
+            "lon": -75.88131
+          },
+          "state": "Pennsylvania",
+          "zip": "18711"
+        },
+        {
+          "city": "Charleston",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 32.77632,
+            "lon": -79.93275
+          },
+          "state": "South Carolina",
+          "zip": "29406"
+        },
+        {
+          "city": "Columbia",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 34.00071,
+            "lon": -81.03481
+          },
+          "state": "South Carolina",
+          "zip": "29210"
+        },
+        {
+          "city": "Chattanooga",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 35.04563,
+            "lon": -85.30968
+          },
+          "state": "Tennessee",
+          "zip": "37404"
+        },
+        {
+          "city": "Knoxville",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 35.96064,
+            "lon": -83.92074
+          },
+          "state": "Tennessee",
+          "zip": "37920"
+        },
+        {
+          "city": "Memphis",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 35.14953,
+            "lon": -90.04898
+          },
+          "state": "Tennessee",
+          "zip": "38120"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37203"
+        },
+        {
+          "city": "Austin",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 30.26715,
+            "lon": -97.74306
+          },
+          "state": "Texas",
+          "zip": "78705"
+        },
+        {
+          "city": "Dallas",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          },
+          "state": "Texas",
+          "zip": "75237"
+        },
+        {
+          "city": "Fort Worth",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 32.72541,
+            "lon": -97.32085
+          },
+          "state": "Texas",
+          "zip": "76104"
+        },
+        {
+          "city": "Houston",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 29.76328,
+            "lon": -95.36327
+          },
+          "state": "Texas",
+          "zip": "77060"
+        },
+        {
+          "city": "San Antonio",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          },
+          "state": "Texas",
+          "zip": "78258"
+        },
+        {
+          "city": "Richmond",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 37.55376,
+            "lon": -77.46026
+          },
+          "state": "Virginia",
+          "zip": "23298"
+        },
+        {
+          "city": "Everett",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 47.97898,
+            "lon": -122.20208
+          },
+          "state": "Washington",
+          "zip": "98201"
+        },
+        {
+          "city": "Madison",
+          "country": "United States",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 43.07305,
+            "lon": -89.40123
+          },
+          "state": "Wisconsin",
+          "zip": "53792"
+        },
+        {
+          "city": "Bahía Blanca",
+          "country": "Argentina",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -38.7176,
+            "lon": -62.26545
+          }
+        },
+        {
+          "city": "Buenos Aires",
+          "country": "Argentina",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -34.61315,
+            "lon": -58.37723
+          },
+          "zip": "1427"
+        },
+        {
+          "city": "Mar del Plata",
+          "country": "Argentina",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -38.00042,
+            "lon": -57.5562
+          },
+          "zip": "7600"
+        },
+        {
+          "city": "Rosario",
+          "country": "Argentina",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -32.94682,
+            "lon": -60.63932
+          },
+          "zip": "2000"
+        },
+        {
+          "city": "Tucumain",
+          "country": "Argentina",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "zip": "4000"
+        },
+        {
+          "city": "Camperdown",
+          "country": "Australia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -33.88965,
+            "lon": 151.17642
+          },
+          "state": "New South Wales",
+          "zip": "2050"
+        },
+        {
+          "city": "Coffs Harbour",
+          "country": "Australia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -30.29626,
+            "lon": 153.11351
+          },
+          "state": "New South Wales",
+          "zip": "2450"
+        },
+        {
+          "city": "Port Macquarie",
+          "country": "Australia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -31.43084,
+            "lon": 152.90894
+          },
+          "state": "New South Wales",
+          "zip": "2444"
+        },
+        {
+          "city": "Wollongong",
+          "country": "Australia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -34.424,
+            "lon": 150.89345
+          },
+          "state": "New South Wales",
+          "zip": "2500"
+        },
+        {
+          "city": "Brisbane",
+          "country": "Australia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -27.46794,
+            "lon": 153.02809
+          },
+          "state": "Queensland",
+          "zip": "4029"
+        },
+        {
+          "city": "Chermisdie",
+          "country": "Australia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "state": "Queensland",
+          "zip": "4032"
+        },
+        {
+          "city": "Redcliffe",
+          "country": "Australia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -27.22649,
+            "lon": 153.10648
+          },
+          "state": "Queensland",
+          "zip": "4020"
+        },
+        {
+          "city": "South Brisbane",
+          "country": "Australia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -27.48034,
+            "lon": 153.02049
+          },
+          "state": "Queensland",
+          "zip": "4101"
+        },
+        {
+          "city": "Townsville",
+          "country": "Australia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -19.26639,
+            "lon": 146.80569
+          },
+          "state": "Queensland",
+          "zip": "4810"
+        },
+        {
+          "city": "Adelaide",
+          "country": "Australia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -34.92866,
+            "lon": 138.59863
+          },
+          "state": "South Australia",
+          "zip": "5000"
+        },
+        {
+          "city": "Woodville",
+          "country": "Australia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -34.877,
+            "lon": 138.54291
+          },
+          "state": "South Australia",
+          "zip": "5011"
+        },
+        {
+          "city": "Hobart",
+          "country": "Australia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -42.87936,
+            "lon": 147.32941
+          },
+          "state": "Tasmania",
+          "zip": "7001"
+        },
+        {
+          "city": "Frankston",
+          "country": "Australia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -38.14458,
+            "lon": 145.12291
+          },
+          "state": "Victoria",
+          "zip": "3199"
+        },
+        {
+          "city": "Geelong",
+          "country": "Australia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -38.14711,
+            "lon": 144.36069
+          },
+          "state": "Victoria",
+          "zip": "3220"
+        },
+        {
+          "city": "Wodonga",
+          "country": "Australia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -36.12179,
+            "lon": 146.88809
+          },
+          "state": "Victoria",
+          "zip": "3690"
+        },
+        {
+          "city": "Graz",
+          "country": "Austria",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 47.06733,
+            "lon": 15.44197
+          },
+          "zip": "8036"
+        },
+        {
+          "city": "Linz",
+          "country": "Austria",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 48.30639,
+            "lon": 14.28611
+          },
+          "zip": "A-4010"
+        },
+        {
+          "city": "Vienna",
+          "country": "Austria",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 48.20849,
+            "lon": 16.37208
+          },
+          "zip": "A-1140"
+        },
+        {
+          "city": "Brussels",
+          "country": "Belgium",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 50.85045,
+            "lon": 4.34878
+          },
+          "zip": "1090"
+        },
+        {
+          "city": "Edegem",
+          "country": "Belgium",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 51.15662,
+            "lon": 4.44504
+          },
+          "zip": "2650"
+        },
+        {
+          "city": "Leuven",
+          "country": "Belgium",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 50.87959,
+            "lon": 4.70093
+          },
+          "zip": "3000"
+        },
+        {
+          "city": "Liège",
+          "country": "Belgium",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 50.63373,
+            "lon": 5.56749
+          },
+          "zip": "4000"
+        },
+        {
+          "city": "Florianópolis",
+          "country": "Brazil",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -27.59667,
+            "lon": -48.54917
+          },
+          "zip": "88034000"
+        },
+        {
+          "city": "Fortaleza",
+          "country": "Brazil",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -3.71722,
+            "lon": -38.54306
+          },
+          "zip": "60430-230"
+        },
+        {
+          "city": "Jaú",
+          "country": "Brazil",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -22.29639,
+            "lon": -48.55778
+          },
+          "zip": "17210-120"
+        },
+        {
+          "city": "São Paulo",
+          "country": "Brazil",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -23.5475,
+            "lon": -46.63611
+          },
+          "zip": "01277-900"
+        },
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          },
+          "zip": "100021"
+        },
+        {
+          "city": "Guangzhou",
+          "country": "China",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 23.11667,
+            "lon": 113.25
+          },
+          "zip": "510080"
+        },
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "zip": "200433"
+        },
+        {
+          "city": "Brest",
+          "country": "France",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 48.39029,
+            "lon": -4.48628
+          },
+          "zip": "29609"
+        },
+        {
+          "city": "Caen",
+          "country": "France",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 49.18585,
+            "lon": -0.35912
+          },
+          "zip": "14033"
+        },
+        {
+          "city": "Clichy",
+          "country": "France",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 48.90018,
+            "lon": 2.30952
+          },
+          "zip": "92118"
+        },
+        {
+          "city": "Grenoble",
+          "country": "France",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 45.17869,
+            "lon": 5.71479
+          },
+          "zip": "38043"
+        },
+        {
+          "city": "Lille",
+          "country": "France",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 50.63391,
+            "lon": 3.05512
+          },
+          "zip": "59020"
+        },
+        {
+          "city": "Lyon",
+          "country": "France",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          },
+          "zip": "69317"
+        },
+        {
+          "city": "Marseille",
+          "country": "France",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          },
+          "zip": "13009"
+        },
+        {
+          "city": "Montpellier",
+          "country": "France",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 43.61093,
+            "lon": 3.87635
+          },
+          "zip": "34295"
+        },
+        {
+          "city": "Borstel",
+          "country": "Germany",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 52.67034,
+            "lon": 8.96896
+          },
+          "zip": "23845"
+        },
+        {
+          "city": "Cologne",
+          "country": "Germany",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 50.93333,
+            "lon": 6.95
+          },
+          "zip": "D-51109"
+        },
+        {
+          "city": "Freiburg im Breisgau",
+          "country": "Germany",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 47.9959,
+            "lon": 7.85222
+          },
+          "zip": "79106"
+        },
+        {
+          "city": "Gauting",
+          "country": "Germany",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 48.06919,
+            "lon": 11.37703
+          },
+          "zip": "D-82131"
+        },
+        {
+          "city": "Großhansdorf",
+          "country": "Germany",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 53.66528,
+            "lon": 10.28552
+          },
+          "zip": "D-22927"
+        },
+        {
+          "city": "Hamburg",
+          "country": "Germany",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 53.55073,
+            "lon": 9.99302
+          },
+          "zip": "D-21075"
+        },
+        {
+          "city": "Heidelberg",
+          "country": "Germany",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 49.40768,
+            "lon": 8.69079
+          },
+          "zip": "69126"
+        },
+        {
+          "city": "Hemer",
+          "country": "Germany",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 51.38707,
+            "lon": 7.77019
+          },
+          "zip": "D-58675"
+        },
+        {
+          "city": "Kassel",
+          "country": "Germany",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 51.31667,
+            "lon": 9.5
+          },
+          "zip": "34125"
+        },
+        {
+          "city": "Nuremberg",
+          "country": "Germany",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 49.45421,
+            "lon": 11.07752
+          },
+          "zip": "90419"
+        },
+        {
+          "city": "Regensburg",
+          "country": "Germany",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 49.01513,
+            "lon": 12.10161
+          },
+          "zip": "D-93049"
+        },
+        {
+          "city": "Rostock",
+          "country": "Germany",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 54.0887,
+            "lon": 12.14049
+          },
+          "zip": "18057"
+        },
+        {
+          "city": "Stralsund",
+          "country": "Germany",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 54.30911,
+            "lon": 13.0818
+          },
+          "zip": "18435"
+        },
+        {
+          "city": "Athens",
+          "country": "Greece",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 37.98376,
+            "lon": 23.72784
+          },
+          "zip": "11527"
+        },
+        {
+          "city": "Heraklion",
+          "country": "Greece",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 35.32787,
+            "lon": 25.14341
+          },
+          "zip": "71110"
+        },
+        {
+          "city": "Marousi Attikis",
+          "country": "Greece",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "zip": "15126"
+        },
+        {
+          "city": "Pylaia/Thessaloniki",
+          "country": "Greece",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "zip": "57001"
+        },
+        {
+          "city": "Deszk",
+          "country": "Hungary",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 46.21802,
+            "lon": 20.24322
+          },
+          "zip": "6772"
+        },
+        {
+          "city": "Pécs",
+          "country": "Hungary",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 46.07617,
+            "lon": 18.22814
+          },
+          "zip": "7623"
+        },
+        {
+          "city": "Székesfehérvár",
+          "country": "Hungary",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 47.18995,
+            "lon": 18.41034
+          },
+          "zip": "8000"
+        },
+        {
+          "city": "Szombathely",
+          "country": "Hungary",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 47.23088,
+            "lon": 16.62155
+          },
+          "zip": "9700"
+        },
+        {
+          "city": "Törökbálint",
+          "country": "Hungary",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 47.42931,
+            "lon": 18.91356
+          },
+          "zip": "2045"
+        },
+        {
+          "city": "Zalaegerszeg",
+          "country": "Hungary",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 46.83695,
+            "lon": 16.84401
+          },
+          "zip": "8900"
+        },
+        {
+          "city": "Ahmedabad",
+          "country": "India",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 23.02579,
+            "lon": 72.58727
+          },
+          "zip": "380016"
+        },
+        {
+          "city": "Bangalore",
+          "country": "India",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 12.97194,
+            "lon": 77.59369
+          },
+          "zip": "560027"
+        },
+        {
+          "city": "Kolkata",
+          "country": "India",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 22.56263,
+            "lon": 88.36304
+          },
+          "zip": "700053"
+        },
+        {
+          "city": "Ludhiana",
+          "country": "India",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 30.91204,
+            "lon": 75.85379
+          },
+          "zip": "141001"
+        },
+        {
+          "city": "Mumbai",
+          "country": "India",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 19.07283,
+            "lon": 72.88261
+          },
+          "zip": "400 012"
+        },
+        {
+          "city": "New Delhi",
+          "country": "India",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 28.62137,
+            "lon": 77.2148
+          },
+          "zip": "110029"
+        },
+        {
+          "city": "Pune",
+          "country": "India",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 18.51957,
+            "lon": 73.85535
+          },
+          "zip": "411001"
+        },
+        {
+          "city": "Trivandrum",
+          "country": "India",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 8.4855,
+            "lon": 76.94924
+          },
+          "zip": "695 011"
+        },
+        {
+          "city": "Bergamo",
+          "country": "Italy",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 45.69601,
+            "lon": 9.66721
+          },
+          "zip": "24128"
+        },
+        {
+          "city": "Livorno",
+          "country": "Italy",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 43.54427,
+            "lon": 10.32615
+          },
+          "zip": "57128"
+        },
+        {
+          "city": "Monteforte Irpino",
+          "country": "Italy",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 40.90246,
+            "lon": 14.744
+          },
+          "zip": "83024"
+        },
+        {
+          "city": "Orbassano",
+          "country": "Italy",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 45.00547,
+            "lon": 7.53813
+          },
+          "zip": "10043"
+        },
+        {
+          "city": "Parma",
+          "country": "Italy",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 44.79935,
+            "lon": 10.32618
+          },
+          "zip": "43100"
+        },
+        {
+          "city": "Ravenna",
+          "country": "Italy",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 44.41344,
+            "lon": 12.20121
+          },
+          "zip": "48020"
+        },
+        {
+          "city": "Rome",
+          "country": "Italy",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 41.89193,
+            "lon": 12.51133
+          },
+          "zip": "00149"
+        },
+        {
+          "city": "San Sisto",
+          "country": "Italy",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 45.0476,
+            "lon": 11.80346
+          },
+          "zip": "06156"
+        },
+        {
+          "city": "'s-Hertogenbosch",
+          "country": "Netherlands",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 51.69917,
+            "lon": 5.30417
+          },
+          "zip": "5211 NL"
+        },
+        {
+          "city": "Amsterdam",
+          "country": "Netherlands",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 52.37403,
+            "lon": 4.88969
+          },
+          "zip": "1081 HV"
+        },
+        {
+          "city": "Arnhem",
+          "country": "Netherlands",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 51.98,
+            "lon": 5.91111
+          },
+          "zip": "6815 AD"
+        },
+        {
+          "city": "Groningen",
+          "country": "Netherlands",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 53.21917,
+            "lon": 6.56667
+          },
+          "zip": "9713 GZ"
+        },
+        {
+          "city": "Harderwijk",
+          "country": "Netherlands",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 52.34167,
+            "lon": 5.62083
+          },
+          "zip": "3844 DG"
+        },
+        {
+          "city": "Heerlen",
+          "country": "Netherlands",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 50.88365,
+            "lon": 5.98154
+          },
+          "zip": "4619 PC"
+        },
+        {
+          "city": "Auckland",
+          "country": "New Zealand",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -36.84853,
+            "lon": 174.76349
+          },
+          "zip": "1030"
+        },
+        {
+          "city": "Christchurch",
+          "country": "New Zealand",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -43.53333,
+            "lon": 172.63333
+          },
+          "zip": "8020"
+        },
+        {
+          "city": "Wellington",
+          "country": "New Zealand",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -41.28664,
+            "lon": 174.77557
+          },
+          "zip": "6002"
+        },
+        {
+          "city": "Gdansk",
+          "country": "Poland",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 54.35227,
+            "lon": 18.64912
+          },
+          "zip": "80-211"
+        },
+        {
+          "city": "Krakow-Nowa Huta",
+          "country": "Poland",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "zip": "PL-31-826"
+        },
+        {
+          "city": "Otwock",
+          "country": "Poland",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 52.10577,
+            "lon": 21.26129
+          },
+          "zip": "05-400"
+        },
+        {
+          "city": "Szczecin-Zdunowo",
+          "country": "Poland",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician."
+        },
+        {
+          "city": "Zabrze-Biskupice",
+          "country": "Poland",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "zip": "41-803"
+        },
+        {
+          "city": "Coimbra",
+          "country": "Portugal",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 40.20686,
+            "lon": -8.41996
+          },
+          "zip": "3040-853"
+        },
+        {
+          "city": "Lisbon",
+          "country": "Portugal",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 38.72509,
+            "lon": -9.1498
+          },
+          "zip": "1649-035"
+        },
+        {
+          "city": "Porto",
+          "country": "Portugal",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 41.1485,
+            "lon": -8.61097
+          },
+          "zip": "4200-072"
+        },
+        {
+          "city": "Santa Maria da Feira",
+          "country": "Portugal",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 40.92726,
+            "lon": -8.54839
+          },
+          "zip": "4520-211"
+        },
+        {
+          "city": "Vila Nova de Gaia",
+          "country": "Portugal",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 41.12401,
+            "lon": -8.61241
+          },
+          "zip": "4434-502"
+        },
+        {
+          "city": "San Juan",
+          "country": "Puerto Rico",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 18.46633,
+            "lon": -66.10572
+          },
+          "zip": "00921"
+        },
+        {
+          "city": "Bucharest",
+          "country": "Romania",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 44.43225,
+            "lon": 26.10626
+          },
+          "zip": "022328"
+        },
+        {
+          "city": "Cluj-Napoca",
+          "country": "Romania",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 46.76667,
+            "lon": 23.6
+          },
+          "zip": "3400"
+        },
+        {
+          "city": "Chelyabinsk",
+          "country": "Russia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 55.1611,
+            "lon": 61.42877
+          },
+          "zip": "454087"
+        },
+        {
+          "city": "Engel's",
+          "country": "Russia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 51.48389,
+            "lon": 46.10528
+          },
+          "zip": "413115"
+        },
+        {
+          "city": "Kazan'",
+          "country": "Russia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 55.78874,
+            "lon": 49.12214
+          },
+          "zip": "420029"
+        },
+        {
+          "city": "Murmansk",
+          "country": "Russia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 68.96778,
+            "lon": 33.09922
+          },
+          "zip": "183047"
+        },
+        {
+          "city": "Saint Petersburg",
+          "country": "Russia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          },
+          "zip": "198255"
+        },
+        {
+          "city": "Stavropol",
+          "country": "Russia",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 45.03442,
+            "lon": 41.9642
+          },
+          "zip": "355047"
+        },
+        {
+          "city": "Cape Town",
+          "country": "South Africa",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -33.92584,
+            "lon": 18.42322
+          },
+          "zip": "7925"
+        },
+        {
+          "city": "Durban",
+          "country": "South Africa",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -29.8579,
+            "lon": 31.0292
+          },
+          "zip": "4091"
+        },
+        {
+          "city": "Parktown",
+          "country": "South Africa",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": -26.18205,
+            "lon": 28.02671
+          },
+          "zip": "2193"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "138-736"
+        },
+        {
+          "city": "Alicante",
+          "country": "Spain",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 38.34517,
+            "lon": -0.48149
+          },
+          "zip": "03010"
+        },
+        {
+          "city": "Badalona",
+          "country": "Spain",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 41.45004,
+            "lon": 2.24741
+          },
+          "zip": "08915"
+        },
+        {
+          "city": "Barakaldo",
+          "country": "Spain",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 43.29639,
+            "lon": -2.98813
+          },
+          "zip": "48903"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "zip": "08907"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28041"
+        },
+        {
+          "city": "Zaragoza",
+          "country": "Spain",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 41.65606,
+            "lon": -0.87734
+          },
+          "zip": "50009"
+        },
+        {
+          "city": "Niao Sung Hsiang",
+          "country": "Taiwan",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "zip": "833"
+        },
+        {
+          "city": "Taichung",
+          "country": "Taiwan",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 24.1469,
+            "lon": 120.6839
+          },
+          "zip": "407"
+        },
+        {
+          "city": "Taipei",
+          "country": "Taiwan",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 25.05306,
+            "lon": 121.52639
+          },
+          "zip": "100"
+        },
+        {
+          "city": "Besevler/Ankara",
+          "country": "Turkey (Türkiye)",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "zip": "06500"
+        },
+        {
+          "city": "Gaziantep",
+          "country": "Turkey (Türkiye)",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 37.05944,
+            "lon": 37.3825
+          }
+        },
+        {
+          "city": "Istanbul",
+          "country": "Turkey (Türkiye)",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 41.01384,
+            "lon": 28.94966
+          },
+          "zip": "34760"
+        },
+        {
+          "city": "Izmir",
+          "country": "Turkey (Türkiye)",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 38.41273,
+            "lon": 27.13838
+          },
+          "zip": "35100"
+        },
+        {
+          "city": "Samsun",
+          "country": "Turkey (Türkiye)",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 41.27976,
+            "lon": 36.3361
+          },
+          "zip": "55139"
+        },
+        {
+          "city": "Bristol",
+          "country": "United Kingdom",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 51.45523,
+            "lon": -2.59665
+          },
+          "state": "Avon",
+          "zip": "BS2 8ED"
+        },
+        {
+          "city": "Truro",
+          "country": "United Kingdom",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 50.26526,
+            "lon": -5.05436
+          },
+          "state": "Cornwall",
+          "zip": "TR1 3LJ"
+        },
+        {
+          "city": "Chelmsford",
+          "country": "United Kingdom",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 51.73575,
+            "lon": 0.46958
+          },
+          "state": "Essex",
+          "zip": "CM1 7ET"
+        },
+        {
+          "city": "Aberdeen",
+          "country": "United Kingdom",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 57.14369,
+            "lon": -2.09814
+          },
+          "state": "Scotland",
+          "zip": "AB25 2ZN"
+        },
+        {
+          "city": "Glasgow",
+          "country": "United Kingdom",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 55.86515,
+            "lon": -4.25763
+          },
+          "state": "Scotland",
+          "zip": "G12 0YN"
+        },
+        {
+          "city": "Birmingham",
+          "country": "United Kingdom",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 52.48142,
+            "lon": -1.89983
+          },
+          "state": "West Midlands",
+          "zip": "B15 2TH"
+        },
+        {
+          "city": "Wolverhampton",
+          "country": "United Kingdom",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 52.58547,
+            "lon": -2.12296
+          },
+          "state": "West Midlands",
+          "zip": "WV10 0QP"
+        },
+        {
+          "city": "Manchester",
+          "country": "United Kingdom",
+          "facility": "For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician.",
+          "geoPoint": {
+            "lat": 53.48095,
+            "lon": -2.23743
+          },
+          "zip": "M20 4BX"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study is a Phase 3, global, multi-center, open-label study of patients with extensive-stage small cell lung cancer. Eligible patients will be randomly assigned to receive either pemetrexed plus carboplatin or etoposide plus carboplatin. It is anticipated that pemetrexed plus carboplatin will offer similar survival benefits as compared to etoposide plus carboplatin."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 908,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Clinical diagnosis of extensive stage small cell lung cancer (SCLC)\n* Capable of self-care but may be unable to carry out any work activities.\n* No prior anticancer therapy for SCLC\n\nExclusion Criteria:\n\n* have previously participated in a study involving pemetrexed\n* have received treatment within the last 30 days with a drug that has not received regulatory approval for any indication",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Study of Pemetrexed and Carboplatin Compared With Etoposide Carboplatin to Treat Extensive-Stage Small Cell Lung Cancer",
+      "nctId": "NCT00363415",
+      "officialTitle": "A Randomized Phase 3 Trial of Alimta (Pemetrexed) and Carboplatin Versus Etoposide and Carboplatin in Extensive-Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "9691"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Eli Lilly and Company"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "H3E-MC-JMHO"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Overall survival is the duration from enrollment to death. For patients who are alive, overall survival is censored at the last contact.",
+          "measure": "Overall Survival",
+          "timeFrame": "baseline to date of death from any cause (up to 19.6 months)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The effects of individual baseline factors (sex, race, Eastern Cooperative Oncology Group (ECOG) performance, region, lactate dehydrogenase (LDH), age, number of metastatic sites, and history of brain metastases) on overall survival are reported. For two subgroups - LDH\\<=upper limit of normal and brain metastases=yes, the upper limits of the 95% confidence interval were not calculable for the etoposide+carboplatin group - instead the number of participants in these two subgroups are presented as a post-hoc outcome measure.",
+          "measure": "Overall Survival (Subgroups)",
+          "timeFrame": "baseline to date of death from any cause (up to 19.6 months)"
+        },
+        {
+          "description": "The period from study entry until disease progression, death or date of last contact.",
+          "measure": "Progression Free Survival",
+          "timeFrame": "baseline to measured progressive disease (up to 14.7 months)"
+        },
+        {
+          "description": "FACT-L measures following domains of health-related quality of life (HR-QL): physical well-being, social/family well-being, emotional well-being, functional well-being, and additional concerns of lung cancer. Total scores range from 0 to 136, with higher scores representing better HR-QL. A clinically meaningful change is considered to be 5 points.",
+          "measure": "Change From Baseline to Each Cycle in Functional Assessment of Cancer Therapy - Lung (FACT-L)",
+          "timeFrame": "baseline and 6 cycles (21-day cycles)"
+        },
+        {
+          "description": "The effects of individual baseline factors (lactate dehydrogenase (LDH) and history of brain metastases) on overall survival are reported. The Upper Limits of the 95% Confidence Intervals were not calculable for these factors in the Etoposide+Carboplatin group. The number of participants in these subgroup are instead presented as a Post-Hoc Outcome Measure.",
+          "measure": "Overall Survival (Subgroups: LDH<=Upper Limit of Normal and History of Brain Metastases=Yes)",
+          "timeFrame": "baseline to date of death due to any cause (up to 19.6 months)"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Marzano L, Darwich AS, Dan A, Tendler S, Lewensohn R, De Petris L, Raghothama J, Meijer S. Exploring the discrepancies between clinical trials and real-world data: A small-cell lung cancer study. Clin Transl Sci. 2024 Aug;17(8):e13909. doi: 10.1111/cts.13909.",
+          "pmid": "39113428",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Ventz S, Khozin S, Louv B, Sands J, Wen PY, Rahman R, Comment L, Alexander BM, Trippa L. The design and evaluation of hybrid controlled trials that leverage external data and randomization. Nat Commun. 2022 Oct 2;13(1):5783. doi: 10.1038/s41467-022-33192-1.",
+          "pmid": "36184621",
+          "type": "DERIVED"
+        },
+        {
+          "citation": "Socinski MA, Smit EF, Lorigan P, Konduri K, Reck M, Szczesna A, Blakely J, Serwatowski P, Karaseva NA, Ciuleanu T, Jassem J, Dediu M, Hong S, Visseren-Grul C, Hanauske AR, Obasaju CK, Guba SC, Thatcher N. Phase III study of pemetrexed plus carboplatin compared with etoposide plus carboplatin in chemotherapy-naive patients with extensive-stage small-cell lung cancer. J Clin Oncol. 2009 Oct 1;27(28):4787-92. doi: 10.1200/JCO.2009.23.1548. Epub 2009 Aug 31.",
+          "pmid": "19720897",
+          "type": "DERIVED"
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "Lilly Clinical Trial Registry",
+          "url": "http://www.lillytrials.com"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Eli Lilly and Company"
+      },
+      "responsibleParty": {
+        "oldOrganization": "Eli Lilly"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2008-06",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2009-10-28",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2009-10-20",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2008-06",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2009-10-06",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2009-06-05",
+      "resultsFirstSubmitQcDate": "2009-09-02",
+      "startDateStruct": {
+        "date": "2006-08"
+      },
+      "statusVerifiedDate": "2009-10",
+      "studyFirstPostDateStruct": {
+        "date": "2006-08-15",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2006-08-10",
+      "studyFirstSubmitQcDate": "2006-08-10"
+    }
+  }
+}

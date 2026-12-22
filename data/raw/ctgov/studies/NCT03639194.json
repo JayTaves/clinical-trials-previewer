@@ -1,0 +1,704 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000719868",
+          "term": "budigalimab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "ABBV-011 via intravenous administration at various doses and dosing regimens until the maximum tolerated dose and/or the recommended Part B dose(s) is declared.",
+          "interventionNames": [
+            "Drug: ABBV-011"
+          ],
+          "label": "Part A: ABBV-011 Dose Escalation",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "ABBV-011 via intravenous administration at dose regimen(s) that will not exceed the maximum tolerated dose determined in Part A.",
+          "interventionNames": [
+            "Drug: ABBV-011"
+          ],
+          "label": "Part B: ABBV-011 Dose Expansion",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "ABBV-011 via intravenous administration at various doses and dosing regimens starting at least 1 dose level below the recommended single-agent dose of ABBV-011 for Part B plus Budigalimab via intravenous administration at fixed doses and various dosing regimens.",
+          "interventionNames": [
+            "Drug: ABBV-011",
+            "Drug: Budigalimab"
+          ],
+          "label": "Part C: ABBV-011 + Budigalimab Escalation and Expansion",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "ABBV-011 via intravenous administration will be administered every 3 weeks (Q3wk), on Day 1 of each 21-day cycle or alternate dosing regimens.",
+          "interventionNames": [
+            "Drug: ABBV-011"
+          ],
+          "label": "Part D: ABBV-011 Dose Evaluation for Japan",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Part A: ABBV-011 Dose Escalation",
+            "Part B: ABBV-011 Dose Expansion",
+            "Part C: ABBV-011 + Budigalimab Escalation and Expansion",
+            "Part D: ABBV-011 Dose Evaluation for Japan"
+          ],
+          "description": "Intravenous",
+          "name": "ABBV-011",
+          "otherNames": [
+            "SC-011"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Part C: ABBV-011 + Budigalimab Escalation and Expansion"
+          ],
+          "description": "Intravenous",
+          "name": "Budigalimab",
+          "otherNames": [
+            "ABBV-181"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Cancer",
+        "Small Cell Lung Cancer",
+        "Small Cell Lung Carcinoma"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Birmingham",
+          "country": "United States",
+          "facility": "University of Alabama at Birmingham - Main /ID# 207295",
+          "geoPoint": {
+            "lat": 33.52066,
+            "lon": -86.80249
+          },
+          "state": "Alabama",
+          "zip": "35233"
+        },
+        {
+          "city": "Springdale",
+          "country": "United States",
+          "facility": "Highlands Oncology Group, PA /ID# 207176",
+          "geoPoint": {
+            "lat": 36.18674,
+            "lon": -94.12881
+          },
+          "state": "Arkansas",
+          "zip": "72762"
+        },
+        {
+          "city": "Sacramento",
+          "country": "United States",
+          "facility": "University of California, Davis Comprehensive Cancer Center /ID# 207548",
+          "geoPoint": {
+            "lat": 38.58157,
+            "lon": -121.4944
+          },
+          "state": "California",
+          "zip": "95817"
+        },
+        {
+          "city": "New Haven",
+          "country": "United States",
+          "facility": "Yale School of Medicine /ID# 207559",
+          "geoPoint": {
+            "lat": 41.30815,
+            "lon": -72.92816
+          },
+          "state": "Connecticut",
+          "zip": "06519"
+        },
+        {
+          "city": "Iowa City",
+          "country": "United States",
+          "facility": "University of Iowa Hospitals and Clinics /ID# 207560",
+          "geoPoint": {
+            "lat": 41.66113,
+            "lon": -91.53017
+          },
+          "state": "Iowa",
+          "zip": "52242"
+        },
+        {
+          "city": "Lexington",
+          "country": "United States",
+          "facility": "University of Kentucky Chandler Medical Center /ID# 208217",
+          "geoPoint": {
+            "lat": 37.98869,
+            "lon": -84.47772
+          },
+          "state": "Kentucky",
+          "zip": "40536"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Massachusetts General Hospital /ID# 207549",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02114"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Dana-Farber Cancer Institute /ID# 213032",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02215"
+        },
+        {
+          "city": "Ann Arbor",
+          "country": "United States",
+          "facility": "University of Michigan Comprehensive Cancer Center /ID# 207177",
+          "geoPoint": {
+            "lat": 42.27756,
+            "lon": -83.74088
+          },
+          "state": "Michigan",
+          "zip": "48109-5000"
+        },
+        {
+          "city": "Detroit",
+          "country": "United States",
+          "facility": "Henry Ford Hospital /ID# 233539",
+          "geoPoint": {
+            "lat": 42.33143,
+            "lon": -83.04575
+          },
+          "state": "Michigan",
+          "zip": "48202"
+        },
+        {
+          "city": "St Louis",
+          "country": "United States",
+          "facility": "Washington University-School of Medicine /ID# 207168",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          },
+          "state": "Missouri",
+          "zip": "63110"
+        },
+        {
+          "city": "New York",
+          "country": "United States",
+          "facility": "Memorial Sloan Kettering Cancer Center-Koch Center /ID# 208216",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          },
+          "state": "New York",
+          "zip": "10065-6007"
+        },
+        {
+          "city": "Durham",
+          "country": "United States",
+          "facility": "Duke Cancer Center /ID# 207547",
+          "geoPoint": {
+            "lat": 35.99403,
+            "lon": -78.89862
+          },
+          "state": "North Carolina",
+          "zip": "27710"
+        },
+        {
+          "city": "Cleveland",
+          "country": "United States",
+          "facility": "UH Cleveland Medical Center /ID# 207561",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          },
+          "state": "Ohio",
+          "zip": "44106"
+        },
+        {
+          "city": "Columbus",
+          "country": "United States",
+          "facility": "The Ohio State University /ID# 207552",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          },
+          "state": "Ohio",
+          "zip": "43210"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Tennessee Oncology, PLLC /ID# 207175",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37203"
+        },
+        {
+          "city": "Nashville",
+          "country": "United States",
+          "facility": "Vanderbilt Ingram Cancer Center /ID# 207551",
+          "geoPoint": {
+            "lat": 36.16589,
+            "lon": -86.78444
+          },
+          "state": "Tennessee",
+          "zip": "37232-0021"
+        },
+        {
+          "city": "San Antonio",
+          "country": "United States",
+          "facility": "NEXT Oncology /ID# 207167",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          },
+          "state": "Texas",
+          "zip": "78229"
+        },
+        {
+          "city": "Salt Lake City",
+          "country": "United States",
+          "facility": "University of Utah /ID# 207553",
+          "geoPoint": {
+            "lat": 40.76078,
+            "lon": -111.89105
+          },
+          "state": "Utah",
+          "zip": "84112-5500"
+        },
+        {
+          "city": "Seattle",
+          "country": "United States",
+          "facility": "University of Washington /ID# 207557",
+          "geoPoint": {
+            "lat": 47.60621,
+            "lon": -122.33207
+          },
+          "state": "Washington",
+          "zip": "98109"
+        },
+        {
+          "city": "Madison",
+          "country": "United States",
+          "facility": "Univ of Wisconsin Hosp/Clinics /ID# 207556",
+          "geoPoint": {
+            "lat": 43.07305,
+            "lon": -89.40123
+          },
+          "state": "Wisconsin",
+          "zip": "53792-0001"
+        },
+        {
+          "city": "Kashiwa-shi",
+          "country": "Japan",
+          "facility": "National Cancer Center Hospital East /ID# 230943",
+          "state": "Chiba",
+          "zip": "277-8577"
+        },
+        {
+          "city": "Matsuyama",
+          "country": "Japan",
+          "facility": "National Hospital Organization Shikoku Cancer Center /ID# 229737",
+          "geoPoint": {
+            "lat": 33.83916,
+            "lon": 132.76574
+          },
+          "state": "Ehime",
+          "zip": "791-0280"
+        },
+        {
+          "city": "Sapporo",
+          "country": "Japan",
+          "facility": "Hokkaido Cancer Center /ID# 229101",
+          "geoPoint": {
+            "lat": 43.06667,
+            "lon": 141.35
+          },
+          "state": "Hokkaido",
+          "zip": "003-0804"
+        },
+        {
+          "city": "Sunto-gun",
+          "country": "Japan",
+          "facility": "Shizuoka Cancer Center /ID# 230911",
+          "state": "Shizuoka",
+          "zip": "411-8777"
+        },
+        {
+          "city": "Wakayama",
+          "country": "Japan",
+          "facility": "Wakayama Medical University Hospital /ID# 229111",
+          "geoPoint": {
+            "lat": 34.23333,
+            "lon": 135.16667
+          },
+          "state": "Wakayama",
+          "zip": "641-8510"
+        },
+        {
+          "city": "Goyang",
+          "country": "South Korea",
+          "facility": "National Cancer Center /ID# 240169",
+          "geoPoint": {
+            "lat": 36.21689,
+            "lon": 127.19731
+          },
+          "state": "Gyeonggido",
+          "zip": "10408"
+        },
+        {
+          "city": "Seongnam",
+          "country": "South Korea",
+          "facility": "Seoul National University Bundang Hospital /ID# 234274",
+          "geoPoint": {
+            "lat": 35.54127,
+            "lon": 127.39683
+          },
+          "state": "Gyeonggido",
+          "zip": "13620"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Yonsei University Health System Severance Hospital /ID# 239515",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "state": "Seoul Teugbyeolsi",
+          "zip": "03722"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Seoul National University Hospital /ID# 234272",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "03080"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Asan Medical Center /ID# 234273",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "05505"
+        },
+        {
+          "city": "Tainan",
+          "country": "Taiwan",
+          "facility": "National Cheng Kung University Hospital /ID# 234267",
+          "geoPoint": {
+            "lat": 22.99259,
+            "lon": 120.20507
+          },
+          "zip": "704"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a multicenter, open-label, Phase 1 study of ABBV-011 given as a single agent and in combination with budigalimab (ABBV-181) in participants with relapsed or refractory small cell lung cancer (SCLC). The study consists of 4 parts: Part A is a single-agent ABBV-011 dose regimen finding cohort; followed by Part B, a single-agent ABBV-011 dose expansion cohort; and then Part C, an ABBV-011 and budigalimab (ABBV-181) combination escalation and expansion cohort; Part D, single-agent ABBV-011 dose-evaluating cohort for Japan."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 132,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically confirmed small cell lung cancer (SCLC) that is relapsed or refractory following at least 1 prior platinum-containing chemotherapy, but no more than 3 total prior lines of therapy, and with no curative therapy available.\n* Measurable disease, defined as at least 1 tumor lesion greater than or equal to 10 mm in the longest diameter or a lymph node greater than or equal to 15 mm in short axis measurement assessed by computed tomography (CT) scan, according to Response Evaluation Criteria in Solid Tumors (RECIST) version 1.1.\n* Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.\n* Minimum life expectancy of at least 12 weeks.\n* Recovery to at least Grade 1 of any clinically significant toxicity (excluding alopecia) prior to initiation of study drug administration.\n* Adequate hematologic, hepatic, neurologic, and renal function.\n* All participants in Part B and Part C will be required to have tumor tissue that tests positive for target expression.\n* Sponsor may elect for confirmed SCLC tumor tissue to test positive for target expression for Parts A and D participants as well.\n* Last dose of any prior anticancer therapy \\>= 4 weeks before the first dose of study drug.\n\nAdditional Inclusion Criteria for Study Part B and Part C:\n\n* SCLC tumor tissue that tests positive for seizure-related homolog 6 (SEZ6) by immunohistochemistry (IHC).\n\nExclusion Criteria:\n\n* History of confirmed or suspected liver cirrhosis, hepatic veno-occlusive disease (VOD), sinusoidal obstruction syndrome (SOS), alcohol dependence, or ongoing excessive alcohol use.\n* Prior history of allogeneic or autologous stem cell transplantation.\n* Documented history of stroke or clinically significant cardiac disease as described in the protocol within 6 months prior to the first dose of study drug.\n* History of cardiac conduction abnormalities as described in the protocol.\n* Recent or ongoing serious infection, as described in the protocol.\n* Active SARS-CoV-2 infection.\n* Prior or concomitant malignancies with some exceptions, as described in the protocol.\n* Any significant medical or psychiatric condition, including any suggested by Screening laboratory findings, that in the opinion of the Investigator or Sponsor may place the participant at undue risk from the study treatment, interfere with interpretation of study results, or compromise ability to comply with protocol requirements.\n* Participants with a history of hypersensitivity to the active ingredients or any excipients of study drugs (ABBV-011 or budigalimab \\[ABBV-181\\]) will be excluded.\n\nAdditional Exclusion Criteria for Part C:\n\n* History of inflammatory bowel disease.\n* Peripheral neuropathy Grade 2 with pain, or Grade 3 or higher.\n* Body weight less than 35 kilograms.\n* Active pneumonitis or interstitial lung disease (ILD) or a history of pneumonitis/ILD requiring treatment with steroids.\n* Participants previously treated with an anti PD-1/PD-L1 targeting agent must meet additional criteria described in the protocol.\n* Participant is judged by the Investigator to have evidence of ongoing hemolysis.\n* Immunosuppressive use with exceptions as per protocol.\n* Participants who have received a live vaccine within 30 days of start of study treatment.\n* Active autoimmune disease with exceptions as indicated in the protocol.\n* History of primary immunodeficiency, solid organ transplantation, or previous clinical diagnosis of tuberculosis.\n* Participants with a history of Stevens-Johnson syndrome (SJS), toxic epidermal necrolysis (TEN), or drug reaction with eosinophilia and systemic symptoms (DRESS).\n\nAdditional exclusion criteria for Japanese and Korean participants:\n\n\\- Participants with a history of interstitial lung disease (pneumonitis) or current interstitial lung disease (pneumonitis).",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study of ABBV-011 Alone and in Combination With Budigalimab (ABBV-181) in Participants With Relapsed or Refractory Small Cell Lung Cancer",
+      "nctId": "NCT03639194",
+      "officialTitle": "A Phase I Study of ABBV-011 as a Single-Agent and in Combination With Budigalimab (ABBV-181) in Subjects With Relapsed or Refractory Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "M17-327"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "AbbVie"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "An adverse event (AE) is defined as any untoward medical occurrence in a patient or clinical investigation participant administered a pharmaceutical product which does not necessarily have a causal relationship with this treatment. The investigator assesses the relationship of each event to the use of study. A serious adverse event (SAE) is an event that results in death, is life-threatening, requires or prolongs hospitalization, results in a congenital anomaly, persistent or significant disability/incapacity or is an important medical event that, based on medical judgment, may jeopardize the participant and may require medical or surgical intervention to prevent any of the outcomes listed above.",
+          "measure": "Number of Participants With Adverse Events",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "The Maximum Tolerated Dose (MTD) and/or the Recommended Phase 2 Dose (RPTD) of ABBV-011 will be determined during the Part A dose escalation cohort.",
+          "measure": "Maximum Tolerated Dose (MTD) and/or the Recommended Phase 2 Dose (RPTD) of ABBV-011",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "The Maximum Tolerated Dose (MTD) and/or the Recommended Phase 2 Dose (RPTD) of ABBV-011 in combination with budigalimab will be determined during the Part C dose escalation cohort.",
+          "measure": "Maximum Tolerated Dose (MTD) and/or the Recommended Phase 2 Dose (RPTD) of ABBV-011 in Combination with Budigalimab",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "DLTs are adverse events as described in the protocol.",
+          "measure": "Number of Participants With Dose Limiting Toxicities (DLTs)",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "Mean change from Baseline in vital signs like blood pressure will be assessed.",
+          "measure": "Mean Change from Baseline in Vital Signs",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "Number of participants with lab abnormalities will be assessed.",
+          "measure": "Incidence of Laboratory Abnormaities",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "Mean change from Baseline in ECG parameters like QTc interval will be assessed.",
+          "measure": "Mean Change from Baseline in Electrocardiogram (ECG) Parameters",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Maximum Serum Concentration (Cmax) of ABBV-011.",
+          "measure": "Maximum Serum Concentration (Cmax) of ABBV-011",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "Area under the serum concentration-time curve within a dosing interval of ABBV-011.",
+          "measure": "Area Under the Serum Concentration-Time Curve (AUCinf) of ABBV-011",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "Area under the serum concentration-time curve within a dosing interval (AUC0-t) of ABBV-011.",
+          "measure": "Area Under the Serum Concentration-Time Curve within a Dosing Interval (AUC0-t) of ABBV-011",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "Time to maximum serum concentration (Tmax) of ABBV-011.",
+          "measure": "Time to Maximum Serum Concentration (Tmax) of ABBV-011",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "Observed serum concentration at trough (Ctrough) of ABBV-011.",
+          "measure": "Observed Serum Concentration at Trough (Ctrough) of ABBV-011",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "Apparent terminal half-life (T1/2) of ABBV-011.",
+          "measure": "Apparent Terminal Half-Life (T1/2) of ABBV-011",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "Accumulation ratio of ABBV-011.",
+          "measure": "Accumulation Ratio of ABBV-011",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "Serum clearance of ABBV011.",
+          "measure": "Serum Clearance (CL) of ABBV-011",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "Steady state volume of distribution (Vss) of ABBV-011.",
+          "measure": "Steady State Volume of Distribution (Vss) of ABBV-011",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "Number of participants with incidence of ADAs against ABBV-011 or budigalimab will be assessed.",
+          "measure": "Incidence of Antidrug Antibodies (ADA) Against ABBV-011 or Budigalimab (ABBV-181)",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "ORR is defined as the percentage of participants with confirmed Complete Response (CR) or Partial Response (PR).",
+          "measure": "Objective Response Rate (ORR) as Assessed by Response Evaluation Criteria in Solid Tumors version 1.1 (RECIST v1.1)",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "CBR is defined as the percentage of participants with best overall response (confirmed or unconfirmed) of CR, PR or stable disease (SD).",
+          "measure": "Clinical Benefit Rate (CBR)",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "DOR is defined as the time from the participant's initial objective response (CR or PR) to Progressive Disease (PD) or death due to any cause, whichever occurs first.",
+          "measure": "Duration of Response (DOR)",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "(DOCB) is defined as the time from the participant's initial observation of clinical benefit (CR or PR or SD) to PD or death due to any cause, whichever occurs first.",
+          "measure": "Duration of Clinical Benefit (DOCB)",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "PFS time is defined as the time from the subject's first dose of study drug (Day 1) to either the subject's disease progression (PD) or death due to any cause, whichever occurs first.",
+          "measure": "Progression-Free Survival (PFS)",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        },
+        {
+          "description": "OS is defined as the time from the subject's first dose date to death due to any cause.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "Up to approximately 5 years after the first participant receives first dose of study drug"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "isUsExport": false,
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Wiedemeyer WR, Gavrilyuk J, Schammel A, Zhao X, Sarvaiya H, Pysz M, Gu C, You M, Isse K, Sullivan T, French D, Lee C, Dang AT, Zhang Z, Aujay M, Bankovich AJ, Vitorino P. ABBV-011, A Novel, Calicheamicin-Based Antibody-Drug Conjugate, Targets SEZ6 to Eradicate Small Cell Lung Cancer Tumors. Mol Cancer Ther. 2022 Jun 1;21(6):986-998. doi: 10.1158/1535-7163.MCT-21-0851.",
+          "pmid": "35642431",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "AbbVie"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2024-01-25",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2024-02-09",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-02-08",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2024-01-25",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2018-10-24",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-02",
+      "studyFirstPostDateStruct": {
+        "date": "2018-08-21",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-08-17",
+      "studyFirstSubmitQcDate": "2018-08-17"
+    }
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "oral topotecan once daily on days 1-5 and cisplatin IV on day 5",
+          "interventionNames": [
+            "Drug: cisplatin",
+            "Drug: topotecan hydrochloride"
+          ],
+          "label": "oral topotecan plus cisplatin IV",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Cisplatin IV on day 1 and etoposide IV over at least 30 minutes",
+          "interventionNames": [
+            "Drug: cisplatin",
+            "Drug: etoposide"
+          ],
+          "label": "Cisplatin IV plus etoposide IV",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Cisplatin IV plus etoposide IV",
+            "oral topotecan plus cisplatin IV"
+          ],
+          "name": "cisplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Cisplatin IV plus etoposide IV"
+          ],
+          "name": "etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "oral topotecan plus cisplatin IV"
+          ],
+          "name": "topotecan hydrochloride",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer"
+      ],
+      "keywords": [
+        "extensive stage small cell lung cancer",
+        "recurrent small cell lung cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Cleveland",
+          "country": "United States",
+          "facility": "Ireland Cancer Center",
+          "geoPoint": {
+            "lat": 41.4995,
+            "lon": -81.69541
+          },
+          "state": "Ohio",
+          "zip": "44106-5065"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "RATIONALE: Drugs used in chemotherapy use different ways to stop tumor cells from dividing so they stop growing or die. Combining more than one drug may kill more tumor cells. It is not yet known which combination chemotherapy regimen is more effective in treating extensive-stage small cell lung cancer.\n\nPURPOSE: Randomized phase III trial to compare different chemotherapy regimens in treating patients who have extensive-stage small cell lung cancer.",
+      "detailedDescription": "OBJECTIVES:\n\n* Compare the overall survival of patients with chemotherapy-naive extensive stage small cell lung cancer treated with cisplatin and oral topotecan vs cisplatin and etoposide.\n* Compare the response rates, response duration, and time to progression in patients treated with these regimens.\n* Compare the tolerability of these regimens in these patients.\n* Compare the patient-perceived disease status and well being in patients treated with these regimens.\n\nOUTLINE: This is a randomized, open-label, multicenter study. Patients are stratified according to gender, ECOG performance status (0 vs 1 vs 2), lactate dehydrogenase (less than 1.5 times upper limit of normal (ULN) vs 1.5 times ULN or greater), and country. Patients are randomized to 1 of 2 treatment arms.\n\n* Arm I: Patients receive oral topotecan once daily on days 1-5 and cisplatin IV on day 5.\n* Arm II: Patients receive cisplatin IV on day 1 and etoposide IV over at least 30 minutes on days 1-3.\n\nTreatment in both arms repeats every 21 days for at least 4 courses in the absence of disease progression or unacceptable toxicity.\n\nQuality of life is assessed at baseline, prior to each course, at 4 weeks after study, and then every 4 weeks for 16 weeks.\n\nPatients are followed at 4 weeks, every 4 weeks for 16 weeks, and then every 3 months thereafter.\n\nPROJECTED ACCRUAL: Approximately 760 patients (380 per treatment arm) will be accrued for this study within 18 months."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 4,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "DISEASE CHARACTERISTICS:\n\n* Histologically or cytologically confirmed extensive stage small cell lung carcinoma (SCLC)\n* No prior chemotherapy for SCLC OR\n* No chemotherapy within 5 years of diagnosis of SCLC\n* Prior radiotherapy to measurable or nonmeasurable disease field allowed provided radiotherapy was completed at least 6 weeks ago and the disease is demonstrated to be progressing\n* No clinical signs or symptoms of brain and/or leptomeningeal metastases by CT scan or MRI\n\n  * Brain and/or leptomeningeal metastases that are asymptomatic on neurologic exam are allowed provided metastases do not require corticosteroid therapy to control symptoms\n\nPATIENT CHARACTERISTICS:\n\nAge:\n\n* 18 and over\n\nPerformance status:\n\n* ECOG 0-2\n\nLife expectancy:\n\n* At least 3 months\n\nHematopoietic:\n\n* Hemoglobin at least 9.0 g/dL\n* WBC at least 3,500/mm3\n* Platelet count at least 100,000/mm3\n* Neutrophil count at least 1,500/mm3\n\nHepatic:\n\n* Bilirubin no greater than 2.0 mg/dL\n* SGOT and SGPT no greater than 2 times the upper limit of normal (ULN) (5 times ULN if liver metastases present)\n* Alkaline phosphatase no greater than 2 times ULN (5 times ULN if liver metastases present)\n\nRenal:\n\n* Creatinine no greater than 1.5 mg/dL\n* Creatinine clearance at least 60 mL/min\n* No pre-existing renal impairment that would preclude cisplatin use\n\nGastrointestinal:\n\n* No clinical evidence of any gastrointestinal (GI) conditions including:\n\n  * Removal of a portion of the stomach\n  * History of recent obstruction of the GI tract\n  * GI autonomic neuropathy\n  * Ulcerative colitis\n  * Crohn's disease\n  * Malabsorption syndrome\n  * Treatment with cyclosporine that would alter absorption or GI motility\n* No other conditions that would preclude absorption of oral topotecan\n\nOther:\n\n* Not pregnant or nursing\n* Negative pregnancy test\n* Fertile patients must use effective contraception for 3 months prior to study, during, and for at least 1 month after study\n* No active infection\n* No other prior or concurrent malignancy within the past 5 years except adequately treated basal cell or squamous cell skin cancer, carcinoma in situ of the cervix, or localized low-grade prostate cancer\n* No other concurrent severe medical problems that would expose the patient to extreme risk or preclude study compliance\n* No prior allergic reactions to compounds chemically related to study drugs\n* No pre-existing hearing impairment that would preclude cisplatin use\n* No overall medical condition for which study drugs would be inappropriate\n\nPRIOR CONCURRENT THERAPY:\n\nBiologic therapy:\n\n* No concurrent immunotherapy for SCLC\n\nChemotherapy:\n\n* See Disease Characteristics\n* No other concurrent chemotherapy for SCLC\n\nEndocrine therapy:\n\n* See Disease Characteristics\n* No concurrent hormonal therapy for SCLC\n\nRadiotherapy:\n\n* See Disease Characteristics\n* At least 24 hours since prior radiotherapy with no expected bone marrow suppression\n* Recovered from prior palliative radiotherapy (e.g, nausea and vomiting from radiation of the epigastrium)\n* No concurrent radiotherapy for SCLC\n* No concurrent radiotherapy for palliation of bone metastases or CNS lesions unless approved by the investigator\n\nSurgery:\n\n* At least 3 weeks since prior major surgery (a shorter period is allowed if deemed in the best interest of the patient)\n\nOther:\n\n* More than 30 days or 5 half-lives (whichever is longer) since prior investigational drugs\n* No other concurrent investigational therapy for SCLC\n* No concurrent cyclosporine\n* No concurrent drugs that would preclude absorption of oral topotecan",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Combination Chemotherapy in Treating Patients With Extensive-Stage Small Cell Lung Cancer",
+      "nctId": "NCT00041015",
+      "officialTitle": "An Open-Label, Multicenter, Randomized, Phase III Study Comparing Oral Topotecan/Cisplatin Versus Etoposide/Cisplatin As Treatment For Chemotherapy-Naive Patients With Extensive Disease - Small Cell Lung",
+      "orgStudyIdInfo": {
+        "id": "SKF1501"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Case Comprehensive Cancer Center"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "CWRU-070144"
+        },
+        {
+          "id": "SB-389"
+        },
+        {
+          "id": "SB-SKF-104864A"
+        },
+        {
+          "id": "SB-SKF-1501"
+        },
+        {
+          "id": "NCI-G02-2092"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "NIH",
+          "name": "National Cancer Institute (NCI)"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Case Comprehensive Cancer Center"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2002-11",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2014-01-09",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2014-01-08",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2002-11",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2001-09"
+      },
+      "statusVerifiedDate": "2014-01",
+      "studyFirstPostDateStruct": {
+        "date": "2003-01-27",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2002-07-08",
+      "studyFirstSubmitQcDate": "2003-01-26"
+    }
+  }
+}

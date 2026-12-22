@@ -1,0 +1,316 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000613593",
+          "term": "durvalumab"
+        },
+        {
+          "id": "C520704",
+          "term": "tremelimumab"
+        },
+        {
+          "id": "C531550",
+          "term": "olaparib"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "This Arm is a standard of care Arm. Patients will receive thoracic radiotherapy (30 Gray units total, 3 Gray units X 10 fractions), then in 2-3 weeks begin 1500 mg intravenously of Durvalumab every 4 weeks for up to 13 doses",
+          "label": "Thoracic Radiotherapy plus Durvalumab",
+          "type": "NO_INTERVENTION"
+        },
+        {
+          "description": "Patients will receive thoracic radiotherapy (30 Gray units total, 3 Gray units X 10 fractions), then in 2-3 weeks begin 1500 mg intravenously of Durvalumab every 4 weeks for up to 4 doses and 75mg intravenously of Tremelimumab every 4 weeks for up to 4 doses",
+          "interventionNames": [
+            "Drug: Durvalumab",
+            "Drug: Tremelimumab",
+            "Radiation: Thoracic Radiotherapy"
+          ],
+          "label": "Thoracic Radiotherapy plus Durvalumab and 75mg Tremelimumab",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients will receive thoracic radiotherapy (30 Gray units total, 3 Gray units X 10 fractions), then in 2-3 weeks begin 1500 mg intravenously of Durvalumab every 4 weeks and 300 mg orally of Olaparib twice a day",
+          "interventionNames": [
+            "Drug: Durvalumab",
+            "Drug: Olaparib Pill",
+            "Radiation: Thoracic Radiotherapy"
+          ],
+          "label": "Thoracic Radiotherapy plus Durvalumab and Olaparib",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients will receive thoracic radiotherapy (30 Gray units total, 3 Gray units X 10 fractions), then in 2-3 weeks begin 1500 mg intravenously of Durvalumab every 4 weeks and 300 mg Tremelimumab IV x 1 (single dose)",
+          "interventionNames": [
+            "Drug: Durvalumab",
+            "Radiation: Thoracic Radiotherapy",
+            "Drug: Tremelimumab"
+          ],
+          "label": "Thoracic Radiotherapy plus Durvalumab and 300mg Tremelimumab",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Thoracic Radiotherapy plus Durvalumab and 300mg Tremelimumab",
+            "Thoracic Radiotherapy plus Durvalumab and 75mg Tremelimumab",
+            "Thoracic Radiotherapy plus Durvalumab and Olaparib"
+          ],
+          "description": "Participants in all arms will be administered 1500 mg of Durvalumab intravenously every 4 weeks.",
+          "name": "Durvalumab",
+          "otherNames": [
+            "Imfinzi",
+            "MEDI4736"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Thoracic Radiotherapy plus Durvalumab and 75mg Tremelimumab"
+          ],
+          "description": "Participants in arm B will be administered 75 mg of Tremelimumab intravenously every 4 weeks for up to 4 doses.",
+          "name": "Tremelimumab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Thoracic Radiotherapy plus Durvalumab and Olaparib"
+          ],
+          "description": "Participants in arm C will be self-administer 300 mg of Olaparib orally.",
+          "name": "Olaparib Pill",
+          "otherNames": [
+            "Lynparza",
+            "MK-7339"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Thoracic Radiotherapy plus Durvalumab and 300mg Tremelimumab",
+            "Thoracic Radiotherapy plus Durvalumab and 75mg Tremelimumab",
+            "Thoracic Radiotherapy plus Durvalumab and Olaparib"
+          ],
+          "description": "Thoracic Radiotherapy will be administered at 3 Gray units X 10 fractions",
+          "name": "Thoracic Radiotherapy",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "Thoracic Radiotherapy plus Durvalumab and 300mg Tremelimumab"
+          ],
+          "description": "Participants in arm D will be administered 300 mg of Tremelimumab intravenously in 1 single dose",
+          "name": "Tremelimumab",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer Extensive Stage",
+        "Small-cell Lung Cancer"
+      ],
+      "keywords": [
+        "lung cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Tampa",
+          "country": "United States",
+          "facility": "H. Lee Moffitt Cancer Center and Research Institute",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          },
+          "state": "Florida",
+          "zip": "33612"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a randomized multi-arm trial evaluating the safety and efficacy of thoracic radiation therapy followed by either durvalumab as monotherapy or in combination with tremelimumab or olaparib in participants with Extensive-Stage Disease Small Cell Lung Cancer (ES-SCLC) who have completed a first-line platinum-based chemotherapy regimen and achieved ongoing complete response (CR), partial response (PR) or stable disease (SD)."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 25,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Signed informed consent\n* Body weight greater than 30 kg\n* Participants must be willing and able to comply with scheduled visits, treatment schedule, laboratory tests and other requirements of the study.\n* Participants must have small cell lung cancer, documented by histology or cytology from brushing, washing, fine needle aspiration or core biopsy from a defined lesion, but not from sputum cytology alone. No mixed histologies allowed.\n* Participants must be presented at initial diagnosis with extensive-stage disease (ES-SCLC).\n* Eastern Cooperative Oncology Group (ECOG) Performance status 0 or 1.\n* Participants must have received 4-6 cycles of platinum-based first-line chemotherapy and must have an ongoing complete response (CR), partial response (PR), or stable disease (SD) after completion. Acceptable combinations (NCCN guidelines), include cisplatin or carboplatin with etoposide or irinotecan. As an exception to the above criterion, participants receiving only 3 cycles of chemotherapy due to toxicity are eligible, if they have an ongoing PR or CR after the 3rd cycle. Participants who have received \\> 6 cycles of platinum-based first-line chemotherapy are not eligible. Participants receiving checkpoint inhibitor (CPI) monotherapy (anti-PD-1, anti-PD-L1, others) as part of their first line chemotherapy treatment will be eligible as long as they discontinue the CPI prior to the start of thoracic radiotherapy.\n* Participants must initiate study treatment with thoracic XRT ≤ 60 days from the last dose of platinum- based first line chemotherapy;\n* Whenever possible, a formalin-fixed, paraffin-embedded (FFPE) tumor tissue block or 5-10 unstained slides of tumor sample (archival) should be made available (less material is acceptable);\n* Participants must have a life expectancy of 16 weeks or more.\n* Active infection including: tuberculosis, hepatitis B (known positive hepatitis B surface antigen (HBsAg) result) and/or, hepatitis C. Patients with a past or resolved hepatitis B infection (defined as the presence of hepatitis B core antibody \\[anti-HBc\\] and absence of HBsAg) are eligible. Patients positive for hepatitis C (HCV) antibody are eligible only if polymerase chain reaction is negative for HCV RNA (indicating no current infection).\n* Known positive test for human immunodeficiency virus (positive HIV 1/2 antibodies) or known medical history of acquired immunodeficiency syndrome (AIDS)\n* Adequate bone marrow function measured within 28 days prior to administration of study as defined per protocol.\n* Adequate rental function as defined per protocol.\n* Adequate hepatic function as defined per protocol\n* Women of childbearing potential (WOCBP) patients or male patients who are sexually active with WOCBP and female partners of male participants must agree to follow instructions of \"highly effective methods of contraception) per protocol for duration of treatment with study drug(s) plus the specified washout period.\n* Male participants must be willing to refrain from sperm donation during the study and for at least 180 days after the last dose of durvalumab combination therapy, 90 days after the last dose of durvalumab or olaparib monotherapy.\n\nExclusion Criteria:\n\n* Participants with previous brain metastases are eligible provided that they are treated, are asymptomatic, and have stable disease at the screening tumor assessment. A ≥ 2 week disease stable interval as confirmed by MRI or CT brain w/ contrast (Table 7.4-2) is required after treatment of brain metastases before initiation of thoracic XRT. In addition, subjects must have been either off corticosteroids, or on a stable or decreasing dose of ≤10 mg daily prednisone (or equivalent).\n* Participants who have received prior thoracic XRT are excluded.\n* Participants with Carcinomatous meningitis\n* Pregnant or breastfeeding women\n* Active or prior documented autoimmune or inflammatory disorders (including inflammatory bowel disease, systemic lupus erythematosus, rheumatoid arthritis, Wegener syndrome and hypophysitis or uveitis. Patients with an autoimmune paraneoplastic syndrome requiring concurrent immunosuppressive treatment are excluded. Patients with type I diabetes mellitus, hypothyroidism only requiring hormone replacement, skin disorders (such as vitiligo, psoriasis, or alopecia) not requiring systemic treatment, or conditions not expected to recur in the absence of an external trigger are permitted to enroll\n* Participants with a condition requiring systemic treatment with either corticosteroids (\\> 10 mg daily prednisone equivalent) or other immunosuppressive medications within 14 days of study treatment (excluding thoracic radiotherapy). Some exceptions apply.\n* Prior CPI therapy with anti-PD-1, anti-PD-L1, anti-PD-L2, anti-CD137, or anti-CTLA-4 antibody (including any other antibody or drug specifically targeting T cell co-stimulation or checkpoint pathways). Exception: CPI use with first line chemotherapy that is stopped prior to trial enrollment.\n* Participants who have received any previous treatment with a Poly ADP Ribose Polymerase (PARP) inhibitor, including olaparib\n* Interstitial lung disease (ILD): Any evidence of current ILD or pneumonitis or a prior history of ILD or pneumonitis requiring oral or IV glucocorticoids.\n* Previous malignancies unless a complete control (no evidence of disease) was achieved ≥ 2 years prior to study entry AND no additional therapy is required during the study period (EXCEPT: adequately treated non-melanoma skin cancer, curatively treated in situ cancer and stage 1, grade 1 endometrial cancer).\n* Participants with a known medical condition that, in the investigator's opinion, would increase the risk associated with study participation or study drug(s) administration or interfere with the interpretation of safety results.\n* Major surgery or significant traumatic injury that is not recovered at least 14 days before the initiation of thoracic radiation therapy\n* All toxicities attributed to prior anti-cancer therapy must have been resolved to Grade 1 (NCI CTCAE Version 5.0) or baseline before administration of study drug(s). Some exceptions apply.\n* Known allergy or hypersensitivity to any of the study drugs or any of the study drug excipients.\n* Patients with known contraindications to radiotherapy, including inherited syndromes associated with hypersensitivity to ionizing radiation (e.g., Ataxia-Telangiectasia, Nijmegen Breakage Syndrome).\n* History of allergy or hypersensitivity to any of the study drugs or study drug components",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Radiotherapy and Durvalumab/Durvalumab Combo (Tremelimumab/Olaparid) for Small Cell Lung Cancer",
+      "nctId": "NCT03923270",
+      "officialTitle": "Sequential Maintenance With Thoracic Radiotherapy and Durvalumab (MEDI4736) Monotherapy or Durvalumab (MEDI 4736) Combinations (Tremelimumab or Olaparib) in Patients With Extensive Stage-Small Cell Lung Cancer After First Line Platinum Based Chemotherapy",
+      "orgStudyIdInfo": {
+        "id": "MCC-19942"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "H. Lee Moffitt Cancer Center and Research Institute"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Unacceptable toxicity status at the end of 13-week safety observation period with unacceptable toxicity defined as:\n\n* Any grade 4 immune related adverse event (irAE),\n* Any ≥ grade 3 noninfectious pneumonitis,\n* Any ≥ grade 3 colitis,\n* Any grade 3 irAE, excluding colitis or pneumonitis, that does not downgrade to grade 2 within 7 days after onset of the event despite optimal medical management including systemic corticosteroids or does not downgrade to ≤ grade 1 or baseline within 14 days,\n* Liver transaminase elevation \\> 8 × Upper Limit of Normal (ULN) or total bilirubin \\> 5 × ULN\n* Any ≥ grade 3 non-irAE with exceptions per protocol",
+          "measure": "Phase 1: Unacceptable Serious Adverse Events (SAEs)",
+          "timeFrame": "13 weeks"
+        },
+        {
+          "description": "Progression Free Survival (PFS) defined as the duration from date of registration to date of first documentation of progression assessed by local investigator or symptomatic deterioration or death due to any cause. Patients last known to be alive are censored at date of last contact.",
+          "measure": "Phase IB: Progression Free Survival",
+          "timeFrame": "6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Progression Free Survival (PFS) is defined as the duration from date of registration to date of first documentation of progression assessed by local investigator or symptomatic deterioration (as defined above) or death due to any cause. Patients last known to be alive are censored at date of last contact.",
+          "measure": "Median Progression Free Survival",
+          "timeFrame": "Up to 12 months"
+        },
+        {
+          "description": "Overall Survival (OS) will is defined as the duration from date of registration to date of death due to any cause. Patients last known to be alive are censored at date of last contact.",
+          "measure": "Overall Survival",
+          "timeFrame": "Up to 12 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Moffitt Cancer Center Clinical Trials Website",
+          "url": "http://moffitt.org/clinical-trials-research/clinical-trials/"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "AstraZeneca"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "H. Lee Moffitt Cancer Center and Research Institute"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2026-12",
+        "type": "ESTIMATED"
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-04-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-03-31",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2023-06-01",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2019-06-06",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-03",
+      "studyFirstPostDateStruct": {
+        "date": "2019-04-22",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2019-03-11",
+      "studyFirstSubmitQcDate": "2019-04-18"
+    }
+  }
+}

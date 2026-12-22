@@ -1,0 +1,212 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "ES-SCLC receiving upfront chemo-immunotherapy",
+          "interventionNames": [
+            "Drug: Atezolizumab"
+          ],
+          "label": "ES-SCLC"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "ES-SCLC"
+          ],
+          "description": "Upfront chemo-immunotherapy",
+          "name": "Atezolizumab",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "sclc",
+        "immunotherapy"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Rome",
+          "country": "Italy",
+          "facility": "Fondazione Policlinico Gemelli IRCCS",
+          "geoPoint": {
+            "lat": 41.89193,
+            "lon": 12.51133
+          },
+          "status": "RECRUITING",
+          "zip": "00168"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The scope of the PICASSO project is to apply an innovative patient-based pan-omic approach to immune-assays, that will include multi-omics tumour characterization (genome, proteome, transcriptome), blood immune-cells and cytokine profiling, serological screening for paraneoplastic autoantibodies, clinical and metabolic measurements.\n\nThe PICASSO project is aimed to validate in real world population the predictive role of SCLC transcriptomic classification (particularly, I-SCLC subtype) and to explore correlations with dynamic changes in peripheral blood immunity. Additionally, investigators expected to validate the predictive/prognostic role of emerging new variables, including metabolic-induced meta-inflammation alterations and subclinical auto-immunity."
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 100,
+        "type": "ESTIMATED"
+      },
+      "patientRegistry": false,
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. histologically- or cytologically-documented extensive-stage SCLC\n2. to have received upfront treatment with Cisplatin/Carboplatin, etoposide and anti PD1/PD-L1 inhibitors\n3. No evidence of brain metastases at diagnosis\n4. ECOG PS 0-2\n5. adult patients (aged ≥ 18 years) at diagnosis;\n6. signing of informed consent approved by the local Ethic Committee\n\nExclusion Criteria:\n\n* none",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "ES SCLC patients treated with first line chemo-immunotherapy (EP-IO"
+    },
+    "identificationModule": {
+      "acronym": "PICASSO",
+      "briefTitle": "Panomic Approach to Immune-Connected Assays in Small Cell Lung Cancer",
+      "nctId": "NCT05797493",
+      "officialTitle": "Panomic Approach to Immune-Connected Assays in Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "5061"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Time from treatment start until the date of first documented progression or date of death from any cause, whichever came first, assessed up to 60 months",
+          "measure": "PFS",
+          "timeFrame": "Up to 60 months"
+        },
+        {
+          "description": "Time from treatment start to the date of death from any cause, assessed up to 60 months",
+          "measure": "OS",
+          "timeFrame": "Up to 60 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "isUsExport": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-06",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2023-04-04",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2023-04-02",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-06",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2022-10-04",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2023-04",
+      "studyFirstPostDateStruct": {
+        "date": "2023-04-04",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2023-03-16",
+      "studyFirstSubmitQcDate": "2023-04-02"
+    }
+  }
+}

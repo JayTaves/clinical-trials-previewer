@@ -1,0 +1,401 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "C568606",
+          "term": "PM 01183"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Biological: Ris-Rez",
+            "Biological: Atezolizumab"
+          ],
+          "label": "Ris-Rez + atezolizumab",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Participants will receive etoposide, carboplatin, atezolizumab with or without lurbinectedin.",
+          "interventionNames": [
+            "Biological: Atezolizumab",
+            "Drug: Etoposide",
+            "Drug: Carboplatin",
+            "Drug: Lurbinectedin"
+          ],
+          "label": "Etoposide, carboplatin, atezolizumab ± lurbinectedin",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Ris-Rez + atezolizumab"
+          ],
+          "description": "Ris-Rez will be administered.",
+          "name": "Ris-Rez",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "armGroupLabels": [
+            "Etoposide, carboplatin, atezolizumab ± lurbinectedin",
+            "Ris-Rez + atezolizumab"
+          ],
+          "description": "Atezolizumab will be administered.",
+          "name": "Atezolizumab",
+          "type": "BIOLOGICAL"
+        },
+        {
+          "armGroupLabels": [
+            "Etoposide, carboplatin, atezolizumab ± lurbinectedin"
+          ],
+          "description": "Etoposide will be administered.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Etoposide, carboplatin, atezolizumab ± lurbinectedin"
+          ],
+          "description": "Carboplatin will be administered.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Etoposide, carboplatin, atezolizumab ± lurbinectedin"
+          ],
+          "description": "Lurbinectedin will be administered.",
+          "name": "Lurbinectedin",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Neoplasm"
+      ],
+      "keywords": [
+        "Small Cell Lung Cancer",
+        "Risvutatug Rezetecan",
+        "Ris-Rez",
+        "Atezolizumab",
+        "EMBOLD-SCLC-303"
+      ]
+    },
+    "contactsLocationsModule": {},
+    "descriptionModule": {
+      "briefSummary": "Extensive-stage small cell lung cancer (ES-SCLC) is an aggressive type of lung cancer. Current treatment options are limited, and response to treatment may not last long. Outcomes are especially poor when the cancer has spread to the brain. This study tests whether a new treatment: risvutatug rezetecan (Ris-Rez) with atezolizumab works better than standard of care treatment. Ris-Rez is designed to deliver cancer-killing medicine directly to cancer cells. Atezolizumab helps the immune system attack cancer cells. Researchers will see if this combination helps people live longer and keeps the cancer from getting worse."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 700,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Is at least 18 years of age or the legal age of consent in the jurisdiction in which the study is taking place at the time of signing the informed consent form (ICF).\n* Has histologically or cytologically confirmed extensive-stage small cell lung cancer (ES-SCLC) at initial diagnosis and at trial entry and has received no prior systemic therapies for SCLC, with 1 exception where participants who have received one cycle of etoposide and carboplatin with or without atezolizumab are eligible\n* Is capable of giving signed informed consent including compliance with the requirements and restrictions listed in the ICF and protocol.\n* Has an Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1.\n* Has adequate organ function.\n\nExclusion Criteria:\n\n* Has symptomatic central nervous system (CNS) metastases, CNS metastases with hemorrhagic features, or leptomeningeal disease.\n* Has known allergy or hypersensitivity to study intervention components or excipients.\n* Has any evidence of current interstitial lung disease or non-infectious pneumonitis or a prior history of interstitial lung disease (ILD) or non-infectious pneumonitis requiring high dose steroids or suspected ILD/non-infectious pneumonitis that cannot be ruled out by imaging.\n* Has moderate to severe pulmonary disease or current clinically significant pulmonary compromise that, in the investigator's judgment, could jeopardize safety or study conduct.\n* Has clinically significant bleeding symptoms, bleeding tumors, or significant bleeding tendency within 1 month prior to first dose.\n* Known active infectious diseases requiring systemic treatment or known human immunodeficiency virus (HIV).\n* Has received any prior systemic anticancer treatment for the disease under study.\n* Has received any prior therapy with a Topoisomerase-1 (TOP1i), including antibody-drug conjugates that are effectively loaded as TOP1i, or treatment targeting B7-H3.\n* Has severe, uncontrolled, or active cardiovascular disorders.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study of Risvutatug Rezetecan in Combination With Atezolizumab in Participants With Extensive Stage Small Cell Lung Cancer (EMBOLD-SCLC-303)",
+      "nctId": "NCT07947121",
+      "officialTitle": "A Phase 3 Randomized Open-Label Study to Evaluate the Safety and Efficacy of Risvutatug Rezetecan in Combination With Atezolizumab in Participants With Newly Diagnosed Extensive Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "300599"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "GlaxoSmithKline"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "EU CT Number",
+          "id": "2026-527806-19",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "accessCriteria": "Anonymized IPD is shared with researchers whose proposals are approved by an Independent Review Panel and after a Data Sharing Agreement is in place. Access is provided for an initial period of 12 months, but an extension may be granted, when justified, for up to 6 months.",
+      "description": "Study Sponsor will assess requests from qualified researchers for anonymized individual patient-level data and related study documents. Data sharing is subject to certain criteria, conditions, and exceptions. For further information, refer to https://www.gsk-studyregister.com/gsk-patient-level-data-sharing-july2025.pdf",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP",
+        "ICF",
+        "CSR"
+      ],
+      "ipdSharing": "YES",
+      "timeFrame": "Anonymized IPD will be made available within 6 months of publication of primary, key secondary and safety results for studies in product with approved indication(s) or asset(s) with development terminated across all indications.",
+      "url": "https://www.gsk-studyregister.com/gsk-patient-level-data-sharing-july2025.pdf"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "OS is defined as the time from the date of randomization to the date of death due to any cause.",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "Up to 50 months"
+        },
+        {
+          "description": "PFS is defined as the time from the date of randomization to the date of first documented objective tumor progression per Response Evaluation Criteria in Solid Tumors (RECIST) 1.1 by BICR assessment or death from any cause, whichever occurs first.",
+          "measure": "Progression-free survival (PFS) by Blinded independent central review (BICR) assessment",
+          "timeFrame": "Up to 50 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Time from the date of randomization to the first confirmed clinically meaningful deterioration in disease related symptoms and physical functioning using validated questionnaires will be measured.",
+          "measure": "Time to confirmed deterioration of disease-related symptoms and physical functioning",
+          "timeFrame": "Up to 63 months"
+        },
+        {
+          "description": "Brain PFS is defined as the time from the date of randomization to the date of first documented brain disease progression (PD) per modified Response assessment in neuro-oncology brain metastases (RANO-BM) by BICR assessment or death from any cause, whichever occurs first in participants with a presence of brain metastases at baseline.",
+          "measure": "Brain PFS",
+          "timeFrame": "Up to 63 months"
+        },
+        {
+          "description": "PFS is defined as the time from the date of randomization to the date of first documented PD per RECIST 1.1 by investigator assessment or death from any cause, whichever occurs first.",
+          "measure": "PFS by Investigator Assessment",
+          "timeFrame": "Up to 63 months"
+        },
+        {
+          "description": "ORR is defined as the percentage of participants with best overall confirmed response of either complete response (CR) or partial response (PR) per RECIST 1.1 by RECIST-BICR assessment.",
+          "measure": "Objective response rate (ORR)",
+          "timeFrame": "Up to 63 months"
+        },
+        {
+          "description": "DOR is defined as the time from the date of first documented objective response (CR or PR) that is subsequently confirmed per RECIST 1.1 by RECIST-BICR assessment to the date of first documented PD per RECIST 1.1 by BICR assessment or death due to any cause, whichever occurs first.",
+          "measure": "Duration of response (DOR)",
+          "timeFrame": "Up to 63 months"
+        },
+        {
+          "description": "ORR is defined as the percentage of participants with best overall confirmed response of either CR or PR per RECIST 1.1 by RECIST-BICR assessment",
+          "measure": "ORR for participants not receiving bridging cycle",
+          "timeFrame": "Up to 63 months"
+        },
+        {
+          "description": "DOR is defined as the time from the date of first documented objective response (CR or PR) that is subsequently confirmed per RECIST 1.1 by RECIST-BICR assessment to the date of first documented PD per RECIST 1.1 by BICR assessment or death due to any cause, whichever occurs first.",
+          "measure": "DOR for participants not receiving bridging cycle",
+          "timeFrame": "Up to 63 months"
+        },
+        {
+          "description": "Number of participants who reported their experience with study treatment using validated questionnaires will be measured.",
+          "measure": "Participant reported experience on study treatment",
+          "timeFrame": "Up to 63 months"
+        },
+        {
+          "description": "Time from the date of randomization to the first confirmed clinically meaningful deterioration in overall quality of life using validated questionnaires will be measured.",
+          "measure": "Time to worsening of participants overall quality of life",
+          "timeFrame": "Up to 63 months"
+        },
+        {
+          "measure": "Number of participants with adverse events (AEs), serious adverse events (SAEs), adverse events of special interest (AESIs) by severity",
+          "timeFrame": "Up to 63 months"
+        },
+        {
+          "measure": "Number of participants with AEs leading to dose modifications or study intervention discontinuation",
+          "timeFrame": "Up to 63 months"
+        },
+        {
+          "measure": "Number of participants with changes in hematology parameters",
+          "timeFrame": "Up to 63 months"
+        },
+        {
+          "measure": "Observed pharmacokinetic concentration of Ris-Rez",
+          "timeFrame": "Up to 63 months"
+        },
+        {
+          "measure": "Number of participants with Antidrug antibody (ADA) and Neutralizing Antibody (NAb) against Ris-Rez",
+          "timeFrame": "Up to 63 months"
+        },
+        {
+          "measure": "Titres of ADA against Ris-Rez",
+          "timeFrame": "Up to 63 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "GlaxoSmithKline"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2032-03-24",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-12",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2031-02-24",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-12-25",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2026-11",
+      "studyFirstPostDateStruct": {
+        "date": "2026-11-18",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-11-12",
+      "studyFirstSubmitQcDate": "2026-11-12"
+    }
+  }
+}

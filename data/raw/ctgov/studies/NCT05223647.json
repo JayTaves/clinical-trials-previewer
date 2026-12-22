@@ -1,0 +1,570 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "removedCountries": [
+        "Denmark",
+        "Lithuania"
+      ],
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Four courses of carboplatin/etoposide/durvalumab every 3 weeks followed by durvalumab every 4 weeks until intolerable toxicity, progressive disease leading to a need for other treatment, or until the patient no longer wishes to continue treatment.\n\nThoracic radiotherapy of 30 Gy/10 fractions between 2nd and 3rd carboplatin/etoposide/durvalumab course.",
+          "interventionNames": [
+            "Procedure: Thoracic radiotherapy",
+            "Drug: Chemo-immunotherapy"
+          ],
+          "label": "Chemo-immunotherapy plus thoracic radiotherapy",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Four courses of carboplatin/etoposide/durvalumab every 3 weeks followed by durvalumab every 4 weeks until intolerable toxicity, progressive disease leading to a need for other treatment, or until the patient no longer wishes to continue treatment.",
+          "interventionNames": [
+            "Drug: Chemo-immunotherapy"
+          ],
+          "label": "Chemo-immunotherapy",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Chemo-immunotherapy plus thoracic radiotherapy"
+          ],
+          "description": "30Gy/10 fractions thoracic radiotherapy given between 2nd and 3rd course of chemo-immunotherapy.",
+          "name": "Thoracic radiotherapy",
+          "type": "PROCEDURE"
+        },
+        {
+          "armGroupLabels": [
+            "Chemo-immunotherapy",
+            "Chemo-immunotherapy plus thoracic radiotherapy"
+          ],
+          "description": "Four courses of carboplatin/etoposide/durvalumab every 3 weeks followed by durvalumab every 4 weeks until intolerable toxicity, progressive disease leading to a need for other treatment, or until the patient no longer wishes to continue treatment.",
+          "name": "Chemo-immunotherapy",
+          "otherNames": [
+            "carboplatin/etoposide/durvalumab"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer"
+      ],
+      "keywords": [
+        "cancer",
+        "chemotherapy",
+        "radiotherapy",
+        "immunotherapy"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Tallinn",
+          "country": "Estonia",
+          "facility": "North Estonia Medical Centre",
+          "geoPoint": {
+            "lat": 59.43696,
+            "lon": 24.75353
+          }
+        },
+        {
+          "city": "Reykjavik",
+          "country": "Iceland",
+          "facility": "Landspitali University Hospital",
+          "geoPoint": {
+            "lat": 64.13548,
+            "lon": -21.89541
+          }
+        },
+        {
+          "city": "Rotterdam",
+          "country": "Netherlands",
+          "facility": "Erasmus MC",
+          "geoPoint": {
+            "lat": 51.9225,
+            "lon": 4.47917
+          }
+        },
+        {
+          "city": "Ålesund",
+          "country": "Norway",
+          "facility": "Ålesund Hospital",
+          "geoPoint": {
+            "lat": 62.47225,
+            "lon": 6.15492
+          }
+        },
+        {
+          "city": "Bergen",
+          "country": "Norway",
+          "facility": "Haukeland Universitetssykehus",
+          "geoPoint": {
+            "lat": 60.39299,
+            "lon": 5.32415
+          }
+        },
+        {
+          "city": "Bodø",
+          "country": "Norway",
+          "facility": "Nordlandssykehuset HF",
+          "geoPoint": {
+            "lat": 67.28267,
+            "lon": 14.37513
+          }
+        },
+        {
+          "city": "Drammen",
+          "country": "Norway",
+          "facility": "Drammen sykehus - Vestre Viken",
+          "geoPoint": {
+            "lat": 59.74389,
+            "lon": 10.20449
+          }
+        },
+        {
+          "city": "Gjøvik",
+          "country": "Norway",
+          "facility": "Innlandet hospital Gjøvik",
+          "geoPoint": {
+            "lat": 60.79574,
+            "lon": 10.69155
+          }
+        },
+        {
+          "city": "Haugesund",
+          "country": "Norway",
+          "facility": "Haugesund hospital",
+          "geoPoint": {
+            "lat": 59.41378,
+            "lon": 5.268
+          }
+        },
+        {
+          "city": "Levanger",
+          "country": "Norway",
+          "facility": "Sykehuset Levanger",
+          "geoPoint": {
+            "lat": 63.74644,
+            "lon": 11.29963
+          }
+        },
+        {
+          "city": "Oslo",
+          "country": "Norway",
+          "facility": "Akershus Universitetssykehus AHUS",
+          "geoPoint": {
+            "lat": 59.91273,
+            "lon": 10.74609
+          }
+        },
+        {
+          "city": "Oslo",
+          "country": "Norway",
+          "facility": "Oslo University Hospital Ullevål",
+          "geoPoint": {
+            "lat": 59.91273,
+            "lon": 10.74609
+          }
+        },
+        {
+          "city": "Stavanger",
+          "country": "Norway",
+          "facility": "Stavanger University Hospital",
+          "geoPoint": {
+            "lat": 58.97005,
+            "lon": 5.73332
+          }
+        },
+        {
+          "city": "Tromsø",
+          "country": "Norway",
+          "facility": "University Hospital of North Norway, Pulmonology Department",
+          "geoPoint": {
+            "lat": 69.6489,
+            "lon": 18.95508
+          }
+        },
+        {
+          "city": "Trondheim",
+          "country": "Norway",
+          "facility": "Cancer Clinic at St. Olavs Hospital",
+          "geoPoint": {
+            "lat": 63.43049,
+            "lon": 10.39506
+          }
+        },
+        {
+          "city": "Gävle",
+          "country": "Sweden",
+          "facility": "Gävle hospital",
+          "geoPoint": {
+            "lat": 60.67452,
+            "lon": 17.14174
+          }
+        },
+        {
+          "city": "Gothenburg",
+          "country": "Sweden",
+          "facility": "Sahlgrenska Sjukehuset",
+          "geoPoint": {
+            "lat": 57.70716,
+            "lon": 11.96679
+          }
+        },
+        {
+          "city": "Linköping",
+          "country": "Sweden",
+          "facility": "Linköping University Hospital",
+          "geoPoint": {
+            "lat": 58.41086,
+            "lon": 15.62157
+          }
+        },
+        {
+          "city": "Skåne",
+          "country": "Sweden",
+          "facility": "Lund University Hospital",
+          "geoPoint": {
+            "lat": 59.48333,
+            "lon": 13.33333
+          }
+        },
+        {
+          "city": "Stockholm",
+          "country": "Sweden",
+          "facility": "Karolinska University Hospital",
+          "geoPoint": {
+            "lat": 59.32938,
+            "lon": 18.06871
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Studies have shown that combining chemotherapy and immune checkpoint inhibitors (ICI) prolongs survival compared with chemotherapy alone in extensive stage small-cell lung cancer (ES SCLC), but the survival benefit is modest. The main aim of this trial is to investigate whether there is a synergistic/additive effect of concurrent thoracic radiotherapy in ES SCLC patients receiving carboplatin/etoposide/durvalumab.",
+      "detailedDescription": "Studies show that adding ICI therapy to standard chemotherapy prolongs survival in ES SCLC. The survival benefit, however, is modest, and there is a need for more effective therapy. It has been hypothesized that there is a synergistic effect of combining ICI with radiotherapy. In this randomized phase III study, the main aim is to investigate whether concurrent thoracic radiotherapy of 30 Gy/10 fractions improves survival in ES SCLC patients receiving carboplatin/etoposide/durvalumab.\n\nIt is currently not possible to classify the patients who benefit from ICIs in SCLC. In this study, biological material (tissue, blood, feces) which will be analyzed for potential predictive and prognostic biomarkers.\n\nProphylactic cranial irradiation in ES SCLC is debated, mainly due to the potentially detrimental effect on cognition. Thus, frequency and timing of brain metastases and cognitive function will be assessed before, during and after study treatment."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 239,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Age \\> 18 years at time of study entry\n2. ECOG performance status of 0 or 1\n3. Body weight \\>30 kg\n4. Adequate bone marrow, liver and kidney function\n5. Life expectancy of at least 3 months\n6. At least one measurable (RECIST 1.1), thoracic lesion that can be irradiated with 30 Gy/10 fractions\n7. Histologically or cytologically confirmed SCLC\n8. Stage III-IV disease (TNM v8)\n9. FEV1 \\>1 L or \\>30 % of predicted value and DLCO \\>30 % of predicted value\n10. Patients with brain metastases are eligible provided they are asymptomatic or treated and stable on steroids and/or anticonvulsants prior to the start of treatment\n\nExclusion Criteria:\n\n1. Previous chemo-, immuno- or radiotherapy for SCLC\n2. Major surgical procedure last 28 days\n3. History of allogenic organ transplantation, autoimmune disease, immunodeficiency, hepatitis or HIV\n4. Uncontrolled intercurrent illness\n5. Other active malignancy\n6. Leptomeningeal carcinomatosis\n7. Immunosuppressive medication\n8. Pregnant or breastfeeding women",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "TRIPLEX",
+      "briefTitle": "Chemo-immunotherapy Plus Thoracic Radiotherapy in Extensive Stage Small-cell Lung Cancer",
+      "nctId": "NCT05223647",
+      "officialTitle": "Randomized Phase III Trial Investigating the Survival Benefit of Adding Thoracic Radiotherapy to Durvalumab (MEDI4736) Immunotherapy Plus Chemotherapy in Extensive Stage Small-cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "EC#230766"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Norwegian University of Science and Technology"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "Clinical therapy research in the specialist health services",
+          "id": "2020203",
+          "type": "OTHER_GRANT"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "accessCriteria": "The repository is based on Dataverse, and available for anyone.",
+      "description": "Results, including biomarker analyses, will be made available in Sponsor's data repository based on the data management plan and according to FAIR principles.",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP",
+        "ICF",
+        "CSR"
+      ],
+      "ipdSharing": "YES",
+      "timeFrame": "December 2029"
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "description": "Cognitive function will be compared between patients who receive PCI and those who do not, using the MoCA-test. Scores will be compared using the Mann-Whitney test.",
+          "measure": "Change in cognitive function from baseline to end of treatment",
+          "timeFrame": "Through study completion, an average of 2 years after last patient entry"
+        },
+        {
+          "description": "Changes in brain metastases are compared using Pearson's Chi-square test.",
+          "measure": "Frequency and timing of brain metastases",
+          "timeFrame": "Through study completion, an average of 2 years after last patient entry"
+        },
+        {
+          "description": "A detailed plan for analyses will be defined when sufficient material for translational research has been collected.",
+          "measure": "Associations between outcomes of study treatment and biomarkers in tissue, blood and stool",
+          "timeFrame": "Through study completion, an average of 2 years after last patient entry"
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "The Cox proportional hazards method will be used to compare survival between the treatment groups.",
+          "measure": "Change in 1-year overall survival",
+          "timeFrame": "14 months after last patient entry"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The Cox proportional hazards method will be used to compare survival between the treatment groups.",
+          "measure": "Change in 2-, 3-, 4- and 5-year survival rate",
+          "timeFrame": "2, 3, 4 and 5 years after last patient entry"
+        },
+        {
+          "description": "Adverse events will be compared between the treatment arms using the Pearson's Chi-square and Fisher's exact test.",
+          "measure": "Frequency and severity of adverse events",
+          "timeFrame": "Through study completion, an average of 1 year after last patient entry"
+        },
+        {
+          "description": "PFS will be estimated using the Kaplan-Meier method and compared using the log-rank test. A Cox-model adjusting for baseline characteristics will be used for multivariable analyses.",
+          "measure": "Change in progression free survival (PFS)",
+          "timeFrame": "Through study completion, an average of 1 year after last patient entry"
+        },
+        {
+          "description": "Response rates are compared using Pearson's Chi-square test.",
+          "measure": "Change in overall response rates",
+          "timeFrame": "Through study completion, an average of 1 year after last patient entry"
+        },
+        {
+          "description": "Response rates are compared using Pearson's Chi-square test.",
+          "measure": "Change in response rates in non-irradiated lesions",
+          "timeFrame": "Through study completion, an average of 1 year after last patient entry"
+        },
+        {
+          "description": "Local control rates are compared using Pearson's Chi-square test.",
+          "measure": "Local control rates in the thorax",
+          "timeFrame": "Through study completion, an average of 1 year after last patient entry"
+        },
+        {
+          "description": "All HRQoL scores will be transformed to a scale of 0-100 according to the EORTC QLQ scoring manual. Mean scores will be compared at each assessment timepoint, and a difference of 10 points is considered clinically relevant.",
+          "measure": "Health-related quality of life (HRQoL)",
+          "timeFrame": "Through study completion, an average of 1 year after last patient entry"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "St. Olavs Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "Haukeland University Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "University Hospital of North Norway"
+        },
+        {
+          "class": "OTHER",
+          "name": "Alesund Hospital"
+        },
+        {
+          "class": "OTHER_GOV",
+          "name": "Helse Stavanger HF"
+        },
+        {
+          "class": "OTHER",
+          "name": "Oslo University Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "Helse Nord-Trøndelag HF"
+        },
+        {
+          "class": "OTHER",
+          "name": "Helse Fonna"
+        },
+        {
+          "class": "OTHER",
+          "name": "Drammen sykehus"
+        },
+        {
+          "class": "OTHER",
+          "name": "University Hospital, Akershus"
+        },
+        {
+          "class": "OTHER",
+          "name": "Erasmus Medical Center"
+        },
+        {
+          "class": "OTHER",
+          "name": "Sahlgrenska University Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "Karolinska University Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "Gävle Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "Sykehuset Innlandet HF"
+        },
+        {
+          "class": "OTHER",
+          "name": "North Estonia Medical Centre"
+        },
+        {
+          "class": "OTHER",
+          "name": "Nordlandssykehuset HF"
+        },
+        {
+          "class": "OTHER",
+          "name": "Landspitali University Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "Lund University Hospital"
+        },
+        {
+          "class": "OTHER",
+          "name": "University Hospital, Linkoeping"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Norwegian University of Science and Technology"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2025-09-04",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-01-28",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-01-26",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2025-09-04",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2022-01-11",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-01",
+      "studyFirstPostDateStruct": {
+        "date": "2022-02-04",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-01-11",
+      "studyFirstSubmitQcDate": "2022-02-03",
+      "whyStopped": "Termination was adviced by Data Safety Committee due to excess toxicity of the experimental treatment."
+    }
+  }
+}

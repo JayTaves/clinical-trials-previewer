@@ -1,0 +1,234 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Drug: SHR-1316; Carboplatin; Etoposide；Radiotherapy"
+          ],
+          "label": "Treatment group A",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: Palcebo; Carboplatin; Etoposide；Radiotherapy"
+          ],
+          "label": "Treatment group B",
+          "type": "PLACEBO_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Treatment group A"
+          ],
+          "description": "SHR-1316; Carboplatin; Etoposide；Radiotherapy（Part 1 and Part 2）",
+          "name": "SHR-1316; Carboplatin; Etoposide；Radiotherapy",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment group B"
+          ],
+          "description": "Palcebo; Carboplatin; Etoposide；Radiotherapy（Part 2）",
+          "name": "Palcebo; Carboplatin; Etoposide；Radiotherapy",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small-cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Changchun",
+          "country": "China",
+          "facility": "Jilin Cancer Hospital",
+          "geoPoint": {
+            "lat": 43.88,
+            "lon": 125.32278
+          },
+          "state": "Jilin",
+          "zip": "130000"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The study is being conducted to evaluate the efficacy and safety of SHR-1316 in combination with chemo-radiotherapy in patients with LS-SCLC."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "SHR-1316 in combination with chemo-radiotherapy.",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 486,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Male or female, 18-75 years of age.\n2. Subjects with histologically confirmed Limited-Stage SCLC without previous systematic treatment.\n3. ECOG PS 0\\~1.\n4. At least 1 measurable lesion as defined by RECIST v1.1.\n5. Adequate organ function.\n6. Female subjects of childbearing potential or male subjects must be willing to use a recognized effective contraceptive measure during the study and within 3 months after the last dose of the study drug. And female subjects of childbearing potential must have a negative serum pregnancy test within 7 days prior to the first dose.\n7. Signed the informed consent form.\n\nExclusion Criteria:\n\n1. Mixed SCLC or NSCLC.\n2. Subjects who previously received systemic antitumor or Immune checkpoint inhibitor therapy.\n3. Extensive-stage SCLC.\n4. Subjects who is surgically resectable.\n5. Subjects with malignant pleural effusion.\n6. Subjects highly suspected of interstitial lung disease, or with conditions that may interfere with the testing or management of suspected treatment-related pulmonary toxicities, or other moderate to severe diseases that seriously affect pulmonary function.\n7. Active, known, or suspected autoimmune diseases.\n8. History of malignant tumors.\n9. Subjects with severe cardiovascular disease.\n10. Events of arterial/venous thrombosis within 6 months prior to the first dose.\n11. Subjects with serious infection.\n12. Subjects with active pulmonary tuberculosis (TB).\n13. Subjects with immunodeficiency diseases.\n14. Subjects with active hepatitis B virus or hepatitis C virus infection.\n15. Systemic immunosuppressants administation within 14 days prior to the first dose.\n16. Subjects who received major surgery within 28 days prior to the first dose.\n17. Subjects who plan to receive or have received live vaccines within 28 days prior to the first dose.\n18. Subjects who have previously received tissue/organ transplants.\n19. Subjects with history of severe allergic reactions to monoclonal antibodies/fusion protein drugs.\n20. Subjects with mental illness, alcohol abuse, inability to quit smoking, and drug or substance abuse.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "The Study is Being Conducted to Evaluate the Efficacy and Safety of SHR-1316 in Combination With Chemo-radiotherapy in Patients With LS-SCLC.",
+      "nctId": "NCT04691063",
+      "officialTitle": "A Multi-center, Randomized, Double-blinded, Phase III Trial of SHR-1316 or Placebo in Combination With Chemo-radiotherapy in Patients With Limited-stage Small-cell Lung Cancer.",
+      "orgStudyIdInfo": {
+        "id": "SHR-1316-III-302"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Jiangsu HengRui Medicine Co., Ltd."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Overall Survival",
+          "measure": "OS",
+          "timeFrame": "up to 36 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Jiangsu HengRui Medicine Co., Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2025-05-15",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "ENROLLING_BY_INVITATION",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-02-26",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-02-24",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2025-05-15",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2021-01-22",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2020-12",
+      "studyFirstPostDateStruct": {
+        "date": "2020-12-31",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-12-25",
+      "studyFirstSubmitQcDate": "2020-12-30"
+    }
+  }
+}

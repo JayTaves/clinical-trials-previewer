@@ -1,0 +1,211 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Partial Response (PR): Defined as a reduction in the sum of the diameters of target lesions by ≥30% from baseline, in the absence of new lesions. This indicates effective treatment with significant tumor shrinkage.\n\nStable Disease (SD): Defined as neither sufficient shrinkage to qualify for PR nor sufficient increase to qualify for Progressive Disease (i.e., the sum of the diameters of target lesions shows a change ranging from a decrease of \\<30% to an increase of \\<20%), in the absence of new lesions. This indicates that the disease has not worsened, but a significant reduction in tumor burden has not been achieved.\n\nProgressive Disease (PD): Defined as an increase in the sum of the diameters of target lesions by ≥20% (taking as reference the smallest sum on study), and/or the appearance of one or more new lesions. This signifies treatment failure, necessitating a modification of the therapeutic regimen.",
+          "interventionNames": [
+            "Combination Product: EC/EP + ICIs"
+          ],
+          "label": "Partial Response (PR), Stable Disease (SD) and Progressive Disease (PD)."
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Partial Response (PR), Stable Disease (SD) and Progressive Disease (PD)."
+          ],
+          "description": "Collect blood samples from patients with small cell lung cancer before receiving immunotherapy combined with chemotherapy.",
+          "name": "EC/EP + ICIs",
+          "type": "COMBINATION_PRODUCT"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small Cell Lung Cancer (ES-SCLC)"
+      ],
+      "keywords": [
+        "small cell lung cancer",
+        "immunochemotherapy",
+        "sEV miRNAs",
+        "predictive biomarkers"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Shanghai",
+          "country": "China",
+          "facility": "Shanghai Chest Hospital",
+          "geoPoint": {
+            "lat": 31.22222,
+            "lon": 121.45806
+          },
+          "status": "RECRUITING",
+          "zip": "200030"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study aims to investigate the clinical value of small extracellular vesicle (sEV) miRNAs as predictive biomarkers for immunochemotherapy efficacy in extensive-stage small cell lung cancer (ES-SCLC). ES-SCLC represents a highly aggressive neuroendocrine malignancy, where the current standard first-line treatment combining immune checkpoint inhibitors with chemotherapy lacks predictive biomarkers for individualized therapeutic strategies.\n\nA prospective observational cohort will be established at Shanghai Chest Hospital, enrolling treatment-naïve ES-SCLC patients. Distinct miRNA signatures differentiating responders from non-responders will be identified through pretreatment serum sEV miRNA sequencing and differential expression analysis. These findings may provide novel liquid biopsy biomarkers to guide personalized treatment strategies and optimize clinical decision-making in ES-SCLC management."
+    },
+    "designModule": {
+      "bioSpec": {
+        "description": "Blood samples from patients with small cell lung cancer before receiving immunotherapy combined with chemotherapy",
+        "retention": "SAMPLES_WITHOUT_DNA"
+      },
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 38,
+        "type": "ESTIMATED"
+      },
+      "patientRegistry": true,
+      "studyType": "OBSERVATIONAL",
+      "targetDuration": "38 Days"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nRequirements for patients enrolled in the project:\n\n1. The pathological diagnosis of the patient is ESSCLC;\n2. ECOG score 0 or 1；\n3. The patient is receiving immunotherapy combined with chemotherapy for the first time and has no history of chemotherapy treatment;\n4. Patients with complete clinical sample information who meet the inclusion requirements\n\nExclusion Criteria:\n\n1. Patients whose pathological diagnosis does not meet the requirements;\n2. Patients whose ECOG staging does not meet the requirements;\n3. Patients with a history of chemotherapy, immunotherapy, or immunotherapy combined with chemotherapy;\n4. Patients with incomplete clinical sample information and follow-up information;",
+      "healthyVolunteers": false,
+      "maximumAge": "80 Years",
+      "minimumAge": "45 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "ES-SCLC (extensive-stage small cell lung cancer) patients with an ECOG performance status of 0-1 and no prior exposure to immunotherapy or chemotherapy."
+    },
+    "identificationModule": {
+      "briefTitle": "Small Extracellular Vesicle miRNAs as Predictive Biomarkers for Immunochemotherapy Efficacy in Extensive-stage Small Cell Lung Cancer",
+      "nctId": "NCT07070011",
+      "officialTitle": "Small Extracellular Vesicle miRNAs as Predictive Biomarkers for Immunochemotherapy Efficacy in Extensive-stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "IS2109-(LGZ)"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Shanghai Chest Hospital of Shanghai Jiao Tong University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "* Assessment Tool: RECIST 1.1 criteria ;\n* Unit of Measure: Number of patients (n) and percentage (%) ;\n* Data Aggregation Method: Calculation of proportions of patients in each response category (PR/SD/PD);\n\nDefinitions:\n\n* Partial Response (PR): ≥30% reduction in the sum of diameters of target lesions from baseline (absence of new lesions) ;\n* Stable Disease (SD): Change in the sum of diameters ranging from \\<30% reduction to \\<20% increase (absence of new lesions) ;\n* Progressive Disease (PD): ≥20% increase in the sum of diameters (reference: smallest sum recorded) and/or appearance of new lesions ;",
+          "measure": "Tumor Response Status per RECIST 1.1",
+          "timeFrame": "6 to 8 weeks"
+        },
+        {
+          "description": "* Measurement Tool: Next-generation sequencing (NGS) ;\n* Unit of Measure: Standardized expression values (CPM, Counts Per Million) ;\n* Data Aggregation Method: Descriptive statistics (mean ± SD or median \\[IQR\\]) of expression levels by response groups ;\n* Procedure:\n\n  1. Pre-treatment serum collection ;\n  2. sEV isolation ;\n  3. miRNA extraction ;\n  4. NGS sequencing ;\n  5. Bioinformatic normalization (CPM) .",
+          "measure": "Baseline Serum sEV miRNA Expression Levels",
+          "timeFrame": "Baseline (pre-treatment)"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "isUsExport": true,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Shanghai Chest Hospital of Shanghai Jiao Tong University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Shanghai Chest Hospital of Shanghai Jiao Tong University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2026-12-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-07-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-07-16",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2026-12-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2023-01-03",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2025-07",
+      "studyFirstPostDateStruct": {
+        "date": "2025-07-17",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-06-02",
+      "studyFirstSubmitQcDate": "2025-07-16"
+    }
+  }
+}

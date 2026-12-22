@@ -1,0 +1,269 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012176",
+          "term": "Retinoids"
+        },
+        {
+          "id": "D002338",
+          "term": "Carotenoids"
+        },
+        {
+          "id": "D011090",
+          "term": "Polyenes"
+        },
+        {
+          "id": "D000475",
+          "term": "Alkenes"
+        },
+        {
+          "id": "D006839",
+          "term": "Hydrocarbons, Acyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D053138",
+          "term": "Cyclohexenes"
+        },
+        {
+          "id": "D003510",
+          "term": "Cyclohexanes"
+        },
+        {
+          "id": "D003516",
+          "term": "Cycloparaffins"
+        },
+        {
+          "id": "D006840",
+          "term": "Hydrocarbons, Alicyclic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D013729",
+          "term": "Terpenes"
+        },
+        {
+          "id": "D010860",
+          "term": "Pigments, Biological"
+        },
+        {
+          "id": "D001685",
+          "term": "Biological Factors"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D017313",
+          "term": "Fenretinide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients receive oral fenretinide twice daily on days 1-7. Treatment continues every 21 days for at least 2 courses in the absence of disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: fenretinide"
+          ],
+          "label": "Arm I",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm I"
+          ],
+          "name": "fenretinide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer"
+      ],
+      "keywords": [
+        "limited stage small cell lung cancer",
+        "extensive stage small cell lung cancer",
+        "recurrent small cell lung cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Ann Arbor",
+          "country": "United States",
+          "facility": "University of Michigan Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 42.27756,
+            "lon": -83.74088
+          },
+          "state": "Michigan",
+          "zip": "48109-0752"
+        },
+        {
+          "city": "Detroit",
+          "country": "United States",
+          "facility": "Barbara Ann Karmanos Cancer Institute",
+          "geoPoint": {
+            "lat": 42.33143,
+            "lon": -83.04575
+          },
+          "state": "Michigan",
+          "zip": "48201-1379"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Phase II trial to study the effectiveness of fenretinide in treating patients who have recurrent small cell lung cancer. Drugs used in chemotherapy use different ways to stop tumor cells from dividing so they stop growing or die.",
+      "detailedDescription": "OBJECTIVES:\n\nI. Determine the efficacy of fenretinide, in terms of complete and partial response rates, duration of response, and survival, in patients with recurrent small cell lung cancer.\n\nII. Determine the toxicity of this regimen in these patients. III. Correlate the induction of apoptosis or the expression of molecular mediators of apoptosis in tumor cells with response rates, response duration, and survival in patients treated with this regimen.\n\nOUTLINE: This is an open-label, multicenter study.\n\nPatients receive oral fenretinide twice daily on days 1-7. Treatment continues every 21 days for at least 2 courses in the absence of disease progression or unacceptable toxicity.\n\nPatients are followed at 1 month."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 32,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "DISEASE CHARACTERISTICS:\n\n* Histologically or cytologically confirmed recurrent small cell lung cancer (SCLC) after platinum-containing chemotherapy regimen with or without thoracic radiotherapy\n\n  * Limited stage or extensive stage SCLC\n* Measurable disease\n\n  * At least 20 mm by conventional techniques OR\n  * At least 10 mm with spiral CT scan\n* No pleural effusions, bone metastases, brain metastases, or abnormal radionucleotide scans as sole evidence of disease\n* No symptomatic or uncontrolled brain or leptomeningeal disease\n\n  * Previously treated brain metastases allowed if neurologically stable\n\nPATIENT CHARACTERISTICS:\n\nAge:\n\n* 18 and over\n\nPerformance status:\n\n* Zubrod 0-2\n\nHematopoietic:\n\n* WBC at least 2,500/mm\\^3\n* Platelet count at least 70,000/mm\\^3\n\nHepatic:\n\n* Bilirubin no greater than 1.5 mg/dL\n* SGOT no greater than 2 times upper limit of normal\n\nRenal:\n\n* Creatinine no greater than 1.5 mg/dL OR\n* Creatinine clearance at least 60 mL/min\n\nCardiovascular:\n\n* No symptomatic heart disease\n* No myocardial infarction within the past 6 months\n\nOther:\n\n* Not pregnant or nursing\n* Negative pregnancy test\n* Fertile patients must use effective contraception for 1 month before, during, and for 2 months after study\n* No pre-existing retinal degenerative disease (e.g., retinitis pigmentosa or associated disorders)\n* No other serious concurrent illness\n* No other malignancy within the past 5 years except localized nonmelanoma skin cancer or carcinoma in situ\n\nPRIOR CONCURRENT THERAPY:\n\nChemotherapy:\n\n* At least 3 weeks since prior chemotherapy\n* No more than 2 prior chemotherapy regimens\n\nEndocrine therapy:\n\n* Concurrent steroids allowed at stable dose\n\nRadiotherapy:\n\n* No prior radiotherapy to study lesions\n\nOther:\n\n* At least 3 weeks since prior systemic retinoid or carotenoid therapy\n* No concurrent anticonvulsants",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Fenretinide in Treating Patients With Recurrent Small Cell Lung Cancer",
+      "nctId": "NCT00009971",
+      "officialTitle": "Phase II Trial Of Fenretinide (NSC-374551; IND-40, 294) In Patients With Relapsed Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "CDR0000068428"
+      },
+      "organization": {
+        "class": "NIH",
+        "fullName": "National Cancer Institute (NCI)"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "CCUM-9940"
+        },
+        {
+          "id": "NCI-T99-0112"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "NIH",
+        "name": "National Cancer Institute (NCI)"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2013-02-11",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2013-02-08",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2005-09",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2000-11"
+      },
+      "statusVerifiedDate": "2003-10",
+      "studyFirstPostDateStruct": {
+        "date": "2003-01-27",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2001-02-02",
+      "studyFirstSubmitQcDate": "2003-01-26"
+    }
+  }
+}

@@ -1,0 +1,911 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "C563326",
+          "term": "Diabetes Mellitus, Insulin-Dependent, 12"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D061067",
+          "term": "Antibodies, Monoclonal, Humanized"
+        },
+        {
+          "id": "D000911",
+          "term": "Antibodies, Monoclonal"
+        },
+        {
+          "id": "D000906",
+          "term": "Antibodies"
+        },
+        {
+          "id": "D007136",
+          "term": "Immunoglobulins"
+        },
+        {
+          "id": "D007162",
+          "term": "Immunoproteins"
+        },
+        {
+          "id": "D001798",
+          "term": "Blood Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D012712",
+          "term": "Serum Globulins"
+        },
+        {
+          "id": "D005916",
+          "term": "Globulins"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000074324",
+          "term": "Ipilimumab"
+        },
+        {
+          "id": "D000077594",
+          "term": "Nivolumab"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "removedCountries": [
+        "Poland"
+      ],
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "\\- Induction: Nivolumab at a dose of 1 mg/kg i.v. followed (on the same day) by Ipilimumab at a dose of 3 mg/kg i.v. once every 3 weeks, 4 cycles\n\n\\- Maintenance: Nivolumab 240 mg i.v. once every 2 weeks, for a maximum of 12 months from start of maintenance",
+          "interventionNames": [
+            "Drug: Ipilimumab",
+            "Drug: Nivolumab"
+          ],
+          "label": "Nivolumab + Ipilimumab",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "no further treatment; tumour assessment, follow-up documentation and collection of biological material will be done according to the same schedule as Arm 1.",
+          "label": "Observation",
+          "type": "NO_INTERVENTION"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Nivolumab + Ipilimumab"
+          ],
+          "description": "Induction phase: i.v. 3 mg/kg, once every 3 weeks × 4 cycles, to start within 6-8 weeks (42-56 days) from start of chemotherapy cycle 4, and not more than 2 weeks (14 days) after the date of randomisation)",
+          "name": "Ipilimumab",
+          "otherNames": [
+            "Yervoy"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Nivolumab + Ipilimumab"
+          ],
+          "description": "Induction phase: Nivolumab i.v. 1 mg/kg, once every 3 weeks × 4 cycles, to start within 6-8 weeks (42-56 days) from start of chemotherapy cycle 4, and not more than 2 weeks (14 days) after the date of randomisation) Maintenance Phase: Nivolumab 240 mg i.v once every 2 weeks for a maximum of 12 months from start of maintenance (the first dose of maintenance nivolumab will be administered 3 weeks after the last IMP doses of induction Phase).",
+          "name": "Nivolumab",
+          "otherNames": [
+            "Opdivo"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Limited Stage Small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "SCLC",
+        "CTLA-4"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Bendigo",
+          "country": "Australia",
+          "facility": "Bendigo Hospital",
+          "geoPoint": {
+            "lat": -36.75818,
+            "lon": 144.28024
+          }
+        },
+        {
+          "city": "Coffs Harbour",
+          "country": "Australia",
+          "facility": "Coffs Harbour Health Campus",
+          "geoPoint": {
+            "lat": -30.29626,
+            "lon": 153.11351
+          }
+        },
+        {
+          "city": "Herston",
+          "country": "Australia",
+          "facility": "Royal Brisbane and Women's Hospital (QLD)",
+          "geoPoint": {
+            "lat": -27.44453,
+            "lon": 153.01852
+          }
+        },
+        {
+          "city": "Hobart",
+          "country": "Australia",
+          "facility": "Royal Hobart Hospital",
+          "geoPoint": {
+            "lat": -42.87936,
+            "lon": 147.32941
+          }
+        },
+        {
+          "city": "Lismore",
+          "country": "Australia",
+          "facility": "NNSWLHD - The Tweed Hospital",
+          "geoPoint": {
+            "lat": -28.81354,
+            "lon": 153.2773
+          }
+        },
+        {
+          "city": "Melbourne",
+          "country": "Australia",
+          "facility": "Austin Hospital",
+          "geoPoint": {
+            "lat": -37.814,
+            "lon": 144.96332
+          }
+        },
+        {
+          "city": "Mount Kuring-Gai",
+          "country": "Australia",
+          "facility": "Riverina Cancer Centre",
+          "geoPoint": {
+            "lat": -33.64197,
+            "lon": 151.12865
+          }
+        },
+        {
+          "city": "Port Macquarie",
+          "country": "Australia",
+          "facility": "Port Macquarie Base Hospital",
+          "geoPoint": {
+            "lat": -31.43084,
+            "lon": 152.90894
+          }
+        },
+        {
+          "city": "Richmond",
+          "country": "Australia",
+          "facility": "Epworth HealthCare - Richmond",
+          "geoPoint": {
+            "lat": -37.81819,
+            "lon": 145.00176
+          }
+        },
+        {
+          "city": "Woolloongabba",
+          "country": "Australia",
+          "facility": "Princess Alexandra Hospital",
+          "geoPoint": {
+            "lat": -27.48855,
+            "lon": 153.03655
+          }
+        },
+        {
+          "city": "Leuven",
+          "country": "Belgium",
+          "facility": "University Hospital Gasthuisberg, KU Leuven",
+          "geoPoint": {
+            "lat": 50.87959,
+            "lon": 4.70093
+          },
+          "zip": "3000"
+        },
+        {
+          "city": "Avignon",
+          "country": "France",
+          "facility": "Avignon - Institut Sainte-Catherine",
+          "geoPoint": {
+            "lat": 43.94834,
+            "lon": 4.80892
+          }
+        },
+        {
+          "city": "Caen",
+          "country": "France",
+          "facility": "Caen - Centre François Baclesse",
+          "geoPoint": {
+            "lat": 49.18585,
+            "lon": -0.35912
+          }
+        },
+        {
+          "city": "Caen",
+          "country": "France",
+          "facility": "CHU",
+          "geoPoint": {
+            "lat": 49.18585,
+            "lon": -0.35912
+          }
+        },
+        {
+          "city": "Clamart",
+          "country": "France",
+          "facility": "Percy/Armées",
+          "geoPoint": {
+            "lat": 48.80299,
+            "lon": 2.26692
+          }
+        },
+        {
+          "city": "Clermont-Ferrand",
+          "country": "France",
+          "facility": "Clermont-Ferrand",
+          "geoPoint": {
+            "lat": 45.77969,
+            "lon": 3.08682
+          }
+        },
+        {
+          "city": "Créteil",
+          "country": "France",
+          "facility": "Créteil - CHI",
+          "geoPoint": {
+            "lat": 48.79266,
+            "lon": 2.46569
+          }
+        },
+        {
+          "city": "Grenoble",
+          "country": "France",
+          "facility": "CHU",
+          "geoPoint": {
+            "lat": 45.17869,
+            "lon": 5.71479
+          }
+        },
+        {
+          "city": "Le Mans",
+          "country": "France",
+          "facility": "Centre Hospitalier Général",
+          "geoPoint": {
+            "lat": 48.0021,
+            "lon": 0.20251
+          },
+          "zip": "72037"
+        },
+        {
+          "city": "Lyon",
+          "country": "France",
+          "facility": "Hôpital Louis Pradel",
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          }
+        },
+        {
+          "city": "Lyon",
+          "country": "France",
+          "facility": "Lyon - Sud",
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          }
+        },
+        {
+          "city": "Marseille",
+          "country": "France",
+          "facility": "AP-HM",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          }
+        },
+        {
+          "city": "Montpellier",
+          "country": "France",
+          "facility": "Centre Hospitalier Universitaire de Montpellier",
+          "geoPoint": {
+            "lat": 43.61093,
+            "lon": 3.87635
+          }
+        },
+        {
+          "city": "Mulhouse",
+          "country": "France",
+          "facility": "CH",
+          "geoPoint": {
+            "lat": 47.75205,
+            "lon": 7.32866
+          }
+        },
+        {
+          "city": "Nantes",
+          "country": "France",
+          "facility": "CRLCC",
+          "geoPoint": {
+            "lat": 47.21725,
+            "lon": -1.55336
+          }
+        },
+        {
+          "city": "Nice",
+          "country": "France",
+          "facility": "Nice - CRLCC",
+          "geoPoint": {
+            "lat": 43.70313,
+            "lon": 7.26608
+          }
+        },
+        {
+          "city": "Orléans",
+          "country": "France",
+          "facility": "Orléans - CH",
+          "geoPoint": {
+            "lat": 47.90248,
+            "lon": 1.90407
+          }
+        },
+        {
+          "city": "Paris",
+          "country": "France",
+          "facility": "Paris - Bichat",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "city": "Paris",
+          "country": "France",
+          "facility": "Paris - Saint-Louis",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "city": "Paris",
+          "country": "France",
+          "facility": "Paris - Tenon",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "city": "Rennes",
+          "country": "France",
+          "facility": "CHU",
+          "geoPoint": {
+            "lat": 48.11109,
+            "lon": -1.67431
+          }
+        },
+        {
+          "city": "Strasbourg",
+          "country": "France",
+          "facility": "Nouvel Hôpital Civil",
+          "geoPoint": {
+            "lat": 48.58392,
+            "lon": 7.74553
+          }
+        },
+        {
+          "city": "Suresnes",
+          "country": "France",
+          "facility": "Suresnes",
+          "geoPoint": {
+            "lat": 48.87143,
+            "lon": 2.22929
+          }
+        },
+        {
+          "city": "Toulon",
+          "country": "France",
+          "facility": "CHI",
+          "geoPoint": {
+            "lat": 43.12442,
+            "lon": 5.92836
+          }
+        },
+        {
+          "city": "Toulouse",
+          "country": "France",
+          "facility": "CHU",
+          "geoPoint": {
+            "lat": 43.60426,
+            "lon": 1.44367
+          }
+        },
+        {
+          "city": "Tours",
+          "country": "France",
+          "facility": "CHU",
+          "geoPoint": {
+            "lat": 47.39484,
+            "lon": 0.70398
+          }
+        },
+        {
+          "city": "Villejuif",
+          "country": "France",
+          "facility": "Institut Gustave Roussy",
+          "geoPoint": {
+            "lat": 48.7939,
+            "lon": 2.35992
+          }
+        },
+        {
+          "city": "Esslingen am Neckar",
+          "country": "Germany",
+          "facility": "Klinikum Esslingen",
+          "geoPoint": {
+            "lat": 48.73961,
+            "lon": 9.30473
+          }
+        },
+        {
+          "city": "Großhansdorf",
+          "country": "Germany",
+          "facility": "LungenClinic Grosshansdorf GmbH",
+          "geoPoint": {
+            "lat": 53.66528,
+            "lon": 10.28552
+          },
+          "zip": "22927"
+        },
+        {
+          "city": "München",
+          "country": "Germany",
+          "facility": "Klinikum München-Bogenhausen",
+          "geoPoint": {
+            "lat": 51.60698,
+            "lon": 13.31243
+          }
+        },
+        {
+          "city": "München",
+          "country": "Germany",
+          "facility": "Thoracic Oncology Centre Munich",
+          "geoPoint": {
+            "lat": 51.60698,
+            "lon": 13.31243
+          }
+        },
+        {
+          "city": "Oldenburg",
+          "country": "Germany",
+          "facility": "Pius-Hospital Oldenburg",
+          "geoPoint": {
+            "lat": 53.14039,
+            "lon": 8.21479
+          }
+        },
+        {
+          "city": "Trier",
+          "country": "Germany",
+          "facility": "Krankenhaus der Barmherzigen Brüder",
+          "geoPoint": {
+            "lat": 49.75565,
+            "lon": 6.63935
+          }
+        },
+        {
+          "city": "Tübingen",
+          "country": "Germany",
+          "facility": "Universitätsklinikum Tübingen",
+          "geoPoint": {
+            "lat": 48.52266,
+            "lon": 9.05222
+          }
+        },
+        {
+          "city": "Amsterdam",
+          "country": "Netherlands",
+          "facility": "VUMC",
+          "geoPoint": {
+            "lat": 52.37403,
+            "lon": 4.88969
+          }
+        },
+        {
+          "city": "Maastricht",
+          "country": "Netherlands",
+          "facility": "Maastro Clinic",
+          "geoPoint": {
+            "lat": 50.84833,
+            "lon": 5.68889
+          }
+        },
+        {
+          "city": "Alicante",
+          "country": "Spain",
+          "facility": "Hospital General Universitario Alicante",
+          "geoPoint": {
+            "lat": 38.34517,
+            "lon": -0.48149
+          }
+        },
+        {
+          "city": "Barakaldo",
+          "country": "Spain",
+          "facility": "Hospital Universitario Cruces",
+          "geoPoint": {
+            "lat": 43.29639,
+            "lon": -2.98813
+          }
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital De La Santa Creu I Sant Pau",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Clinico San Carlos",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Puerta de Hierro",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario 12 Octubre",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario Fundacion Jimenez Díaz",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "city": "Oviedo",
+          "country": "Spain",
+          "facility": "Hospital Universitario Central De Asturias",
+          "geoPoint": {
+            "lat": 43.36029,
+            "lon": -5.84476
+          }
+        },
+        {
+          "city": "Toledo",
+          "country": "Spain",
+          "facility": "Hospital Virgen De La Salud",
+          "geoPoint": {
+            "lat": 39.8581,
+            "lon": -4.02263
+          }
+        },
+        {
+          "city": "Valencia",
+          "country": "Spain",
+          "facility": "Hospital Clínico Universitario De Valencia",
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          }
+        },
+        {
+          "city": "Lausanne",
+          "country": "Switzerland",
+          "facility": "Centre Hospitalier Universitaire Vaudois",
+          "geoPoint": {
+            "lat": 46.516,
+            "lon": 6.63282
+          }
+        },
+        {
+          "city": "Zurich",
+          "country": "Switzerland",
+          "facility": "University Hospital Zürich",
+          "geoPoint": {
+            "lat": 47.36667,
+            "lon": 8.55
+          }
+        },
+        {
+          "city": "Leeds",
+          "country": "United Kingdom",
+          "facility": "St James' University Hospital",
+          "geoPoint": {
+            "lat": 53.79648,
+            "lon": -1.54785
+          }
+        },
+        {
+          "city": "London",
+          "country": "United Kingdom",
+          "facility": "Royal Marsden",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          }
+        },
+        {
+          "city": "Manchester",
+          "country": "United Kingdom",
+          "facility": "The Christie NHS Foundation Trust",
+          "geoPoint": {
+            "lat": 53.48095,
+            "lon": -2.23743
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Despite the fact that the majority of the patients with limited disease SCLC will respond very well to the standard treatment, a great proportion will relapse within 12 - 24 months.\n\nSeveral studies in patients with lung cancer suggested a possible favourable association between the increased presence of immunologically active cells in the tumour and survival. Nivolumab and ipilimumab are proteins, which help your immune system to attack and destroy cancer cells by your immune cells. Early clinical trials with nivolumab and ipilimumab have shown activity in a broad range of cancers, including SCLC.\n\nThe aim of the current study is to investigate the efficacy (how well the treatment works) and tolerability (how severe the side effects are) of the standard treatment (chemotherapy and radiotherapy) alone, compared with the standard treatment followed by nivolumab and ipilimumab in patients with limited SCLC.",
+      "detailedDescription": "At the time of diagnosis, 30% of patients with small cell lung carcinoma (SCLC) will have limited stage disease, now called stage I-IIIB (IASLC). The outcome of limited disease SCLC is still poor, with a median survival of 16 to 24 months with current forms of treatment and only 15-25% long term survivors.\n\nCombining chemotherapy and thoracic radiotherapy is the standard treatment approach in limited-stage SCLC with a combination of platinum compounds (cis- or carboplatin) and etoposide and cisplatin (PE) as the backbone regimen. Concurrent chemo-radiotherapy is superior to sequential treatment and early thoracic irradiation starting with first or second cycle of chemotherapy appears beneficial. Hyperfractionated accelerated radiotherapy has been shown to be more efficacious than radiotherapy given in a long overall treatment time. However, availability and routine-use of hyperfractionated radiotherapy remains a matter of debate. Therefore, in this trial, both radiotherapy schedules of accelerated twice-daily administration or once-daily radiotherapy are accepted. The choice of schedule is a stratification factor for randomisation.\n\nThe adaptive immune response is triggered via effector T-cells, antigen-presenting cells (APCs) and co-stimulatory signals mediated by T cell receptors such as CD28. The interplay of these signals results in the activation and clonal proliferation of T cells.\n\nT-cell proliferation is tightly regulated in order to avoid autoimmunity. The balance between co-stimulatory signals mediated by CD28 and co-inhibitory signals via so called immune checkpoint receptors is crucial for the maintenance of self-tolerance and to protect tissues from damage during normal immune response. After activation, T-cells express the immune checkpoint receptors cytotoxic T-lymphocyte antigen-4 (CTLA-4) and programmed cell death protein 1 (PD-1).\n\nCTLA-4- and PD-1 expressing T-cells play a critical role in maintaining self-tolerance but are also responsible for non-responsiveness to tumour antigens. Cancer cells escape from im-mune surveillance by expressing immune checkpoint receptors. The goal of immune check-point inhibitor therapies is not to activate the immune system to attack particular targets on tumour cells, but rather to remove inhibitory pathways that block effective antitumour T cell responses.\n\nIpilimumab is a monoclonal antibody that binds to CTLA-4 and inhibits the interactions with the ligands B7.1 and B7.2, Nivolumab is a monoclonal antibody that targets PD-1. Engagement of PD-1 by its natural ligands, PD-L1 and PD-L2, results in an inhibition of T cell proliferation, survival and cyto-kine secretion. Nivolumab abrogates this interaction between PD-1 and its ligands.\n\nThe two antibodies, nivolumab and ipilimumab, do not only target different immune cell receptors, they also regulate distinct inhibitory pathways and have therefore non-overlapping mechanisms of action. Anti-CTLA-4 therapies seem to drive T-cells into tumours, resulting in an increased number of intratumour T-cells and a concomitant increase in IFN-y. This in turn can induce the expression of PD-L1 in the tumour microenvironment, with subsequent inhibition of antitumour T-cell responses, but may also increase the chance of benefit from anti-PD-1 and anti-PD-L1 therapies. A combination treatment with anti-CTLA-4 (e.g. ipili-mumab) plus anti PD-1 (e.g. nivolumab) or anti-PD-L1 antibodies should enable the creation of an immunogenic tumour microenvironment with subsequent clinical benefit for patients.\n\nNivolumab monotherapy has been approved for the treatment of advanced melanoma (FDA, EMA, and Japan) and previously treated squamous NSCLC (FDA, positive CHMP opin-ion). Nivolumab and ipilimumab improved PFS compared to nivolumab or ipilimumab alone in a study in melanoma (CA209067).\n\nIn a randomised open-label phase I/II trial (CheckMate 032), evaluating nivolumab with or without ipilimumab in pretreated SCLC patients with progressive disease and sensitive or refractory to platinum based chemotherapy, based on an interim analysis a response rate of 33% and disease stabilisation in 22% was observed for the combination of nivolumab and ipilimumab compared to 18% response rate and 20% stable disease with nivolumab mono-therapy.\n\nBoth, nivolumab monotherapy and nivolumab plus ipilimumab combination treatment were tolerable for the treatment of SCLC, and no new safety profile was identified compared to the profile of nivolumab with or without ipilimumab in other anti-cancer therapies.\n\nNivolumab plus ipilimumab will be administered as a consolidation treatment after comple-tion of a standard treatment including chemo-radiotherapy and prophylactic cranial irradia-tion (PCI)."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 222,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria for enrolment:\n\n* Histologically or cytologically confirmed small cell lung carcinoma.\n* Untreated limited-stage disease (with the exception of one cycle of chemotherapy given prior to enrolment) as defined by stage I-IIIB based on 7th TNM classification (IASLC classification for SCLC proposal). M0 proven by whole body FDG-PET CT including a contrast-enhanced CT of thorax and upper abdomen (incl. liver, kidney, adrenals); OR contrast-enhanced CT of thorax and upper abdomen (incl. liver, kidney, adrenals) and bone scan; AND brain MRI (or contrast enhanced CT of the brain) within 28 days before start of chemotherapy.\n* Age ≥ 18 years.\n* ECOG performance status 0-1.\n* Adequate haematological function: haemoglobin \\> 9 g/dL, neutrophils count \\>1.5×109/L, platelet count \\> 100 × 109/L.\n* Adequate liver function: total bilirubin \\< 2.5 × ULN, ALT and/or AST \\< 2.5 × ULN, alkaline phosphatase \\< 5 ULN.\n* Adequate renal function: Calculated creatinine clearance ≥ 30 mL/min (Cockroft-Gault).\n* Pulmonary function FEV1 of 1.0L or \\> 40% predicted value and DLCO \\> 40% predicted value.\n* Patient capable of proper therapeutic compliance, and accessible for correct follow-up.\n* Women of childbearing potential, including women who had their last menstrual period in the last 2 years, must have a negative serum or urine pregnancy test within 7 days before beginning of chemotherapy.\n* All sexually active men and women of childbearing potential must use an effective contraceptive method (two barrier methods or a barrier method plus a hormonal method) during the study treatment and for a period of at least 12 months following the last administration of trial drugs.\n* Measurable or evaluable disease (according to RECIST 1.1 criteria). Not eligible: patients with only one measurable or evaluable tumour lesion which was resected or irradiated prior to enrolment.\n* Written Informed Consent (IC) must be signed and dated by the patient and the investigator prior to any trial-related intervention for a) Chemo-radiotherapy treatment and PCI, and subsequent randomisation, including mandatory biological samples b) Optional biological material collection, long-term storage and future use of biological material for translational research.\n\nExclusion Criteria for enrolment:\n\n* Patient with mixed small-cell and non-small-cell histologic features.\n* Patient with pleural or pericardial effusions proven to be malignant.\n* Patients who have had in the past 5 years any previous or concomitant malignancy EXCEPT adequately treated basal or squamous cell carcinoma of the skin, in situ carcinoma of the cervix or bladder, in situ ductal carcinoma of the breast (if no RT was involved).\n* Patients with other serious diseases or clinical conditions, including but not limited to uncontrolled active infection and any other serious underlying medical processes that could affect the patient's capacity to participate in the study.\n* Ongoing clinically serious infections requiring systemic antibiotic or antiviral, antimicrobial, antifungal therapy.\n* Known or suspected hypersensitivity to nivolumab or ipilimumab or any of their excipients.\n* Substance abuse, medical, psychological or social conditions that may interfere with the patient's participation in the study or evaluation of the study results.\n* Documented history of severe autoimmune or immune mediated symptomatic disease that required prolonged (more than 2 months) systemic immunosuppressive (e.g. steroids) treatment, such as but not limited to ulcerative colitis and Crohn´s disease, rheumatoid arthritis, systemic progressive sclerosis (scleroderma), systemic lupus erythematosus, or autoimmune vasculitis (eg, Wegener's granulomatosis).\n* Subjects with an autoimmune paraneoplastic syndrome requiring concurrent immunosuppressive treatment.\n* Interstitial lung disease or pulmonary fibrosis.\n* Women who are pregnant or in the period of lactation.\n* Sexually active men and women of childbearing potential who are not willing to use an effective contraceptive method during the study.\n* Patients with any concurrent anticancer systemic therapy (except for chemotherapy cycle 1).\n* HIV, active Hepatitis B or Hepatitis C infection.\n* Previous radiotherapy to the thorax (prior to inclusion), including RT for breast cancer.\n* Planned radiotherapy to lung of mean dose \\> 20 Gy or V20 \\> 35 %.\n* Patients who received treatment with an investigational drug agent during the 3 weeks before enrolment in the study.\n* Prior chemotherapy or radiotherapy for SCLC. Exception: one cycle of chemotherapy (as specified to section 10.2 of the protocol) may be administered prior to enrolment.\n\nInclusion Criteria for randomisation:\n\n* Chemo-radiotherapy completed per protocol: 4 cycles of chemotherapy, ≥85% of PTV of thoracic radiotherapy, as well as completed, mandatory PCI.\n* Non-PD after chemo-radiotherapy and PCI.\n* ECOG performance status 0-2.\n* Recovery of all adverse events to a grade ≤1, except for fatigue, appetite, oesophagitis and renal impairment (where ≤2 is allowed) and alopecia (any grade).\n* Women of childbearing potential, including women who had their last menstrual period in the last 2 years, must have a negative serum or urine pregnancy test within 7 days before randomisation.\n\nExclusion criteria for randomisation:\n\n* Less than 4 cycles of chemotherapy administered, less than 85% PTV of thoracic radiotherapy delivered, or PCI not completed.\n* Progressive disease after chemo-radiotherapy and PCI.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "STIMULI",
+      "briefTitle": "Small Cell Lung Carcinoma Trial With Nivolumab and IpiliMUmab in LImited Disease",
+      "nctId": "NCT02046733",
+      "officialTitle": "A Randomised Open-label Phase II Trial of Consolidation With Nivolumab and Ipilimumab in Limited-stage SCLC After Chemo-radiotherapy",
+      "orgStudyIdInfo": {
+        "id": "ETOP/IFCT 4-12"
+      },
+      "organization": {
+        "class": "NETWORK",
+        "fullName": "ETOP IBCSG Partners Foundation"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2013-002609-78",
+          "type": "EUDRACT_NUMBER"
+        },
+        {
+          "domain": "Bristol-Myers Squibb",
+          "id": "CA184-310",
+          "type": "OTHER"
+        },
+        {
+          "domain": "Swiss National Clinical Trials Portal (SNCTP)",
+          "id": "SNCTP000000166",
+          "type": "REGISTRY"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Defined as the time from the date of randomization until documented progression or death, if progression is not documented. Censoring for PFS occurs at the last tumor assessment.\n\nAssessment of Progressive Disease (PD) based on Response Evaluation Criteria In Solid Tumors Criteria (RECIST v1.1):\n\nTarget lesions: At least a 20% increase in the sum of diameters of target lesions, taking as reference the smallest sum on the study (this includes the baseline sum if that is the smallest on the study). In addition to the relative increase of 20%, the sum must also demonstrate an absolute increase of at least 5 mm. Non-target lesions: Unequivocal progression of existing non-target lesions. To achieve 'unequivocal progression', there must be an overall level of substantial worsening in non-target disease such that, even in presence of SD or PR in target disease, the overall tumor burden has increased sufficiently.\n\nThe appearance of one or more new lesions is also considered as progression.",
+          "measure": "Progression-free Survival (PFS)",
+          "timeFrame": "From the date of randomization until documented progression (PD) according to RECIST v1.1 or death from any cause (whichever occurred first), up to 4.5 years."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Defined as the time from the date of randomisation until death from any cause. Censoring for OS occurs at the last follow-up date.",
+          "measure": "Overall Survival (OS)",
+          "timeFrame": "From the date of randomization until death from any cause, up to 5.5 years."
+        },
+        {
+          "description": "Objective response is defined as the best overall response (complete or partial response) according to RECIST 1.1 criteria across all assessment time-points during the period from randomisation to termination of trial treatment. Of note, the determination of OR is restricted to patients who have not attained a CR during the chemo-radiotherapy phase.\n\nComplete Response (CR): Disappearance of all target lesions, Partial Response (PR): At least a 30% decrease in the sum of diameters of target lesions taking as reference the baseline sum of diameters, Progression (PD): At least a 20% increase in the sum of diameters of target lesions, taking as reference the smallest sum recorded on the trial. In addition to the relative increase of 20%, the sum must also demonstrate an absolute increase of at least 5 mm., Stable Disease (SD): Neither sufficient shrinkage to qualify for PR nor sufficient increase to qualify for PD taking as reference the smallest sum of diameters recorded on the trial.",
+          "measure": "Objective Response (OR)",
+          "timeFrame": "From randomisation to termination of trial treatment, for a maximum of 12 months from start of maintenance phase."
+        },
+        {
+          "description": "Defined as the time from the date of randomisation to discontinuation of treatment for any reason (including progression of disease, treatment toxicity, refusal, lost to follow-up, and death). Censoring for TTF occurs at the last follow-up date.",
+          "measure": "Time-to-treatment Failure (TTF)",
+          "timeFrame": "From the date of randomization to treatment failure for any reason, up to 4.5 years."
+        },
+        {
+          "description": "Adverse events graded according to NCI CTCAE V4.0.",
+          "measure": "Adverse Events",
+          "timeFrame": "Adverse events were assessed from randomization to 100 days after the last dose of study treatment, up to 4.5 years."
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Lynch TJ, Bondarenko I, Luft A, Serwatowski P, Barlesi F, Chacko R, Sebastian M, Neal J, Lu H, Cuillerot JM, Reck M. Ipilimumab in combination with paclitaxel and carboplatin as first-line treatment in stage IIIB/IV non-small-cell lung cancer: results from a randomized, double-blind, multicenter phase II study. J Clin Oncol. 2012 Jun 10;30(17):2046-54. doi: 10.1200/JCO.2011.38.4032. Epub 2012 Apr 30.",
+          "pmid": "22547592",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Reck M, Bondarenko I, Luft A, Serwatowski P, Barlesi F, Chacko R, Sebastian M, Lu H, Cuillerot JM, Lynch TJ. Ipilimumab in combination with paclitaxel and carboplatin as first-line therapy in extensive-disease-small-cell lung cancer: results from a randomized, double-blind, multicenter phase 2 trial. Ann Oncol. 2013 Jan;24(1):75-83. doi: 10.1093/annonc/mds213. Epub 2012 Aug 2.",
+          "pmid": "22858559",
+          "type": "BACKGROUND"
+        },
+        {
+          "citation": "Margolin K, Ernstoff MS, Hamid O, Lawrence D, McDermott D, Puzanov I, Wolchok JD, Clark JI, Sznol M, Logan TF, Richards J, Michener T, Balogh A, Heller KN, Hodi FS. Ipilimumab in patients with melanoma and brain metastases: an open-label, phase 2 trial. Lancet Oncol. 2012 May;13(5):459-65. doi: 10.1016/S1470-2045(12)70090-6. Epub 2012 Mar 27.",
+          "pmid": "22456429",
+          "type": "BACKGROUND"
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "Sponsor",
+          "url": "http://www.etop-eu.org/"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "Intergroupe Francophone de Cancerologie Thoracique"
+        },
+        {
+          "class": "OTHER",
+          "name": "Ludwig Center for Cancer Research of Lausanne"
+        },
+        {
+          "class": "OTHER",
+          "name": "Frontier Science Foundation, Hellas"
+        },
+        {
+          "class": "INDUSTRY",
+          "name": "Bristol-Myers Squibb"
+        }
+      ],
+      "leadSponsor": {
+        "class": "NETWORK",
+        "name": "ETOP IBCSG Partners Foundation"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2022-02-01",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-05",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2020-05-25",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2024-11-08",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2021-11-23",
+      "resultsFirstSubmitQcDate": "2024-09-02",
+      "startDateStruct": {
+        "date": "2015-12-18",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-09",
+      "studyFirstPostDateStruct": {
+        "date": "2014-01-28",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2014-01-17",
+      "studyFirstSubmitQcDate": "2014-01-24"
+    }
+  }
+}

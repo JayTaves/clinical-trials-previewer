@@ -1,0 +1,617 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D018358",
+          "term": "Neuroendocrine Tumors"
+        },
+        {
+          "id": "D017599",
+          "term": "Neuroectodermal Tumors"
+        },
+        {
+          "id": "D009373",
+          "term": "Neoplasms, Germ Cell and Embryonal"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D000230",
+          "term": "Adenocarcinoma"
+        },
+        {
+          "id": "D002277",
+          "term": "Carcinoma"
+        },
+        {
+          "id": "D009375",
+          "term": "Neoplasms, Glandular and Epithelial"
+        },
+        {
+          "id": "D009380",
+          "term": "Neoplasms, Nerve Tissue"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D018278",
+          "term": "Carcinoma, Neuroendocrine"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D043823",
+          "term": "Taxoids"
+        },
+        {
+          "id": "D043822",
+          "term": "Cyclodecanes"
+        },
+        {
+          "id": "D003516",
+          "term": "Cycloparaffins"
+        },
+        {
+          "id": "D006840",
+          "term": "Hydrocarbons, Alicyclic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D004224",
+          "term": "Diterpenes"
+        },
+        {
+          "id": "D013729",
+          "term": "Terpenes"
+        },
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C098534",
+          "term": "EC regimen"
+        },
+        {
+          "id": "D017239",
+          "term": "Paclitaxel"
+        },
+        {
+          "id": "C000594389",
+          "term": "atezolizumab"
+        },
+        {
+          "id": "C568606",
+          "term": "PM 01183"
+        },
+        {
+          "id": "D000077146",
+          "term": "Irinotecan"
+        },
+        {
+          "id": "D004364",
+          "term": "Pharmaceutical Preparations"
+        },
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "A standard 3+3 dose escalation design will be employed.",
+          "interventionNames": [
+            "Drug: Peluntamig (PT217)"
+          ],
+          "label": "Part A: Dose Escalation",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Part B cohorts will open after the dose level considered for RDE has been cleared in Parts A, C and D.",
+          "interventionNames": [
+            "Drug: Peluntamig (PT217)"
+          ],
+          "label": "Part B: Dose Expansion",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Part C of the study will include substudies C1 to C5, combining Peluntamig (PT217) with chemotherapy.",
+          "interventionNames": [
+            "Drug: Peluntamig (PT217)",
+            "Drug: Carboplatin + Etoposide",
+            "Drug: Paclitaxel.",
+            "Drug: Lurbinectedin",
+            "Drug: Irinotecan (drug)",
+            "Drug: Topotecan"
+          ],
+          "label": "Part C: Chemotherapy Combination Therapy",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "In part D, Peluntamig (PT217) will be given in combination with atezolizumab, either alone or in combination with chemotherapy.",
+          "interventionNames": [
+            "Drug: Peluntamig (PT217)",
+            "Drug: Carboplatin + Etoposide",
+            "Drug: Atezolizumab"
+          ],
+          "label": "Part D: ICI Combination Therapy",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Part A: Dose Escalation",
+            "Part B: Dose Expansion",
+            "Part C: Chemotherapy Combination Therapy",
+            "Part D: ICI Combination Therapy"
+          ],
+          "description": "A bispecific antibody (bsAb) against DLL3 and CD47.",
+          "name": "Peluntamig (PT217)",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Part C: Chemotherapy Combination Therapy",
+            "Part D: ICI Combination Therapy"
+          ],
+          "description": "Administered per Standard of Care.",
+          "name": "Carboplatin + Etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Part C: Chemotherapy Combination Therapy"
+          ],
+          "description": "Administered per Standard of Care.",
+          "name": "Paclitaxel.",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Part D: ICI Combination Therapy"
+          ],
+          "description": "Administered per Standard of Care.",
+          "name": "Atezolizumab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Part C: Chemotherapy Combination Therapy"
+          ],
+          "description": "Administered per Standard of Care.",
+          "name": "Lurbinectedin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Part C: Chemotherapy Combination Therapy"
+          ],
+          "description": "Administered per Standard of Care.",
+          "name": "Irinotecan (drug)",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Part C: Chemotherapy Combination Therapy"
+          ],
+          "description": "Administered per Standard of Care.",
+          "name": "Topotecan",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer (SCLC)",
+        "Large Cell Neuroendocrine Cancer (LCNEC)",
+        "Neuroendocrine Prostate Cancer (NEPC)",
+        "Gastroenteropancreatic Neuroendocrine Carcinoma (GEP-NEC)",
+        "Neuroendocrine Carcinomas (NEC)",
+        "Extrapulmonary Neuroendocrine Carcinoma (EP-NEC)"
+      ],
+      "keywords": [
+        "DLL3",
+        "DLL3 expressing tumors",
+        "Lung cancer",
+        "SCLC",
+        "LCNEC",
+        "NEPC",
+        "GEP-NEC",
+        "Small Cell Lung Cancer",
+        "Large cell neuroendocrine cancer",
+        "Neuroendocrine prostate cancer",
+        "Gastroenteropancreatic neuroendocrine carcinoma",
+        "Neuroendocrine carcinoma",
+        "Extrapulmonary neuroendocrine carcinoma",
+        "EP-NEC",
+        "CD47"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Duarte",
+          "country": "United States",
+          "facility": "City of Hope (City of Hope National Medical Center, City of Hope Medical Center)",
+          "geoPoint": {
+            "lat": 34.13945,
+            "lon": -117.97729
+          },
+          "state": "California",
+          "status": "RECRUITING",
+          "zip": "91010"
+        },
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "USC Norris Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "status": "RECRUITING",
+          "zip": "90033"
+        },
+        {
+          "city": "Denver",
+          "country": "United States",
+          "facility": "Sarah Cannon Research Institute at HealthONE",
+          "geoPoint": {
+            "lat": 39.73915,
+            "lon": -104.9847
+          },
+          "state": "Colorado",
+          "status": "RECRUITING",
+          "zip": "80218"
+        },
+        {
+          "city": "New Haven",
+          "country": "United States",
+          "facility": "Yale University Cancer Center",
+          "geoPoint": {
+            "lat": 41.30815,
+            "lon": -72.92816
+          },
+          "state": "Connecticut",
+          "status": "RECRUITING",
+          "zip": "06520"
+        },
+        {
+          "city": "Baltimore",
+          "country": "United States",
+          "facility": "Sidney Kimmel Comprehensive Cancer Center at John Hopkins",
+          "geoPoint": {
+            "lat": 39.29038,
+            "lon": -76.61219
+          },
+          "state": "Maryland",
+          "status": "RECRUITING",
+          "zip": "21287"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Massachusetts General Hospital",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "status": "RECRUITING",
+          "zip": "02114"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Dana-Farber Cancer Institute",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "status": "RECRUITING",
+          "zip": "02215"
+        },
+        {
+          "city": "St Louis",
+          "country": "United States",
+          "facility": "Washington University School of Medicine (Siteman Cancer Center)",
+          "geoPoint": {
+            "lat": 38.62727,
+            "lon": -90.19789
+          },
+          "state": "Missouri",
+          "status": "RECRUITING",
+          "zip": "63108"
+        },
+        {
+          "city": "Chapel Hill",
+          "country": "United States",
+          "facility": "University of North Carolina at Chapel Hill",
+          "geoPoint": {
+            "lat": 35.9132,
+            "lon": -79.05584
+          },
+          "state": "North Carolina",
+          "status": "RECRUITING",
+          "zip": "27599"
+        },
+        {
+          "city": "Durham",
+          "country": "United States",
+          "facility": "Duke University Medical Center",
+          "geoPoint": {
+            "lat": 35.99403,
+            "lon": -78.89862
+          },
+          "state": "North Carolina",
+          "status": "RECRUITING",
+          "zip": "27710"
+        },
+        {
+          "city": "Oklahoma City",
+          "country": "United States",
+          "facility": "Sarah Cannon Research Institute University of Oklahoma",
+          "geoPoint": {
+            "lat": 35.46756,
+            "lon": -97.51643
+          },
+          "state": "Oklahoma",
+          "status": "RECRUITING",
+          "zip": "73104"
+        },
+        {
+          "city": "Portland",
+          "country": "United States",
+          "facility": "Providence Portland Medical Center",
+          "geoPoint": {
+            "lat": 45.52345,
+            "lon": -122.67621
+          },
+          "state": "Oregon",
+          "status": "RECRUITING",
+          "zip": "97213"
+        },
+        {
+          "city": "San Antonio",
+          "country": "United States",
+          "facility": "Mays Cancer Center / University of Texas, San Antonio",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          },
+          "state": "Texas",
+          "status": "RECRUITING",
+          "zip": "78229"
+        },
+        {
+          "city": "Fairfax",
+          "country": "United States",
+          "facility": "NEXT Virginia",
+          "geoPoint": {
+            "lat": 38.84622,
+            "lon": -77.30637
+          },
+          "state": "Virginia",
+          "status": "RECRUITING",
+          "zip": "22031"
+        },
+        {
+          "city": "Seattle",
+          "country": "United States",
+          "facility": "Fred Hutch Cancer Center",
+          "geoPoint": {
+            "lat": 47.60621,
+            "lon": -122.33207
+          },
+          "state": "Washington",
+          "status": "RECRUITING",
+          "zip": "98109"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is a first-in-human, Phase 1/2, open-label, dose escalation, dose expansion and combination study designed to evaluate the safety, tolerability, pharmacokinetics, pharmacodynamics, and preliminary efficacy of Peluntamig (PT217) as a monotherapy and in combination with chemotherapy."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "interventionModelDescription": "The study will consist of 4 parts: Dose Escalation (Part A), Dose Expansion (Part B), Chemo Combination Therapy (Part C) and ICI combination Therapy (Part D).",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 203,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key Inclusion Criteria\n\n1. 18 years or older and able to sign informed consent and comply with the protocol.\n2. Measurable disease as defined by RECIST v1.1 criteria for solid tumors.\n3. NECs that have transformed from NSCLC are not eligible.\n\n   Part A: Patients with histologically or cytologically confirmed unresectable advanced or metastatic small cell lung cancer (SCLC), large cell neuroendocrine carcinoma of the lung (LCNEC), or extrapulmonary neuroendocrine carcinoma (EP-NEC). Patients with tumors that are of mixed histology are eligible only if neuroendocrine carcinoma/small cell cancer component is predominant and represents at least 50% of the overall tumor tissue. Patients with well differentiated grade 3 neuroendocrine tumors (Ki-67 ≥ 55%) may be considered if their tumors are DLL3 positive.\n\n   Patients may have progressed after standard of care treatments (at least one line of platinum-based chemotherapy with or without immune checkpoint inhibitor for SCLC patients) or other treatment options, or for whom treatment is not available or not tolerated.\n\n   Part B: Patients must meet the same eligibility criteria as patients in Part A, C or D.\n\n   Part C:\n   * Substudy C1: patients with LCNEC or EP-NEC eligible for first-line (1L) CE treatment. SCLC patients who have relapsed on a 1L treatment (including platinum-based therapy with or without ICI) but remain platinum sensitive (defined as patients who experienced disease progression at least 90 days after their last platinum based chemotherapy) and are eligible for CE treatment rechallenge.\n   * Substudy C2: patients with SCLC, LCNEC and EP-NEC eligible for second line (2L) paclitaxel treatment.\n   * Substudies C3 and C5: patients with SCLC eligible for 2L or 3L treatment with lurbinectedin (C3) or topotecan (C5) are eligible. Patients with SCLC who progressed on or were intolerant of DLL3-targeting therapies (including but not limited to tarlatamab) can be enrolled into substudies C3 or C5 for 3L treatment.\n   * Substudy C4: patients with SCLC, LCNEC or EP-NEC eligible for 2L irinotecan, or patients with SCLC eligible for 3L irinotecan. Patients with SCLC who progressed on or were intolerant of DLL3-targeting therapies (including but not limited to tarlatamab) can be enrolled into substudy C4 for 3L treatment.\n\n   Part D:\n   * Substudy D1: will include 2L patients with SCLC, LCNEC, pr EP-NEC (excluding GEP-NEC) that have progressed/relapsed from their first-line treatment that may have included an ICI.\n   * Substudy D2: will include 1L ES-SCLC patients that have completed their induction therapy with carboplatin and etoposide plus atezolizumab and are eligible to continue with atezolizumab. These patients must have either stable disease or partial response prior to enrollment.\n   * Substudy D3: will include 1L ES-SCLC patients that are treatment naïve or have received C1D1/2/3 and are eligible for treatment with CE plus atezolizumab.\n4. Able to provide a formalin fixed, paraffin embedded (FFPE) tumor tissue sample (preferably a newly acquired biopsy, or if not possible, archival tissue) to be assessed for DLL3 expression and other biomarkers.\n5. ECOG performance status of 0 or 1.\n6. Adequate organ function confirmed at screening and within 72 hours of initiating C1D1 of Peluntamig (PT217) treatment.\n\nKey Exclusion Criteria\n\n1. Women who are pregnant or lactating.\n2. Women of child-bearing potential (WOCBP) who do not use adequate birth control.\n3. Autoimmune disease requiring systemic treatment within the past twelve months.\n\nAdditional inclusion and exclusions criteria will apply.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Study of Peluntamig (PT217) in Patients With Neuroendocrine Carcinomas Expressing DLL3 (the SKYBRIDGE Study)",
+      "nctId": "NCT05652686",
+      "officialTitle": "An Open-label, Multicenter, Dose Escalation, and Dose Expansion Phase 1/2 Study With Peluntamig (PT217) Followed by a Key ChemotherapY and/or Checkpoint Inhibitor ComBination in Patients With NeuRoendocrIne Carcinomas That Are Known to be DLL3 expressinG CancErs (SKYBRIDGE)",
+      "orgStudyIdInfo": {
+        "id": "PT217X1101"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "[name removed]"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "To determine recommended dose for expansion (RDE) of Peluntamig (PT217).",
+          "timeFrame": "Through study completion, up to approximately 3 years."
+        },
+        {
+          "measure": "To evaluate the safety and tolerability of Peluntamig (PT217).",
+          "timeFrame": "Through study completion, up to approximately 3 years."
+        },
+        {
+          "measure": "To evaluate the efficacy of Peluntamig (PT217) monotherapy or in combination treatments as assessed by ORR.",
+          "timeFrame": "Through study completion, up to approximately 3 years."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "To evaluate the pharmacokinetics of Peluntamig (PT217).",
+          "timeFrame": "Through study completion, up to approximately 3 years."
+        },
+        {
+          "measure": "To evaluate the immunogenicity (ADA) of Peluntamig (PT217).",
+          "timeFrame": "Through study completion, up to approximately 3 years."
+        },
+        {
+          "measure": "To further evaluate the efficacy of Peluntamig (PT217) monotherapy or in combination treatments",
+          "timeFrame": "Through study completion, up to approximately 3 years."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Hoffmann-La Roche"
+        }
+      ],
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "[name removed]"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2028-08",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-07-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-07-13",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-12",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2023-09-05",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-07",
+      "studyFirstPostDateStruct": {
+        "date": "2022-12-15",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-12-07",
+      "studyFirstSubmitQcDate": "2022-12-07"
+    }
+  }
+}

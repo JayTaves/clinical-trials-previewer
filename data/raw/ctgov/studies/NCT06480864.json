@@ -1,0 +1,380 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C553458",
+          "term": "apatinib"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Participants will receive adebrelimab plus carboplatin /cisplatin and etoposide during the induction phase (4-6 cycles of three weeks.). Thereafter, participants will receive maintenance (after induction phase) adebrelimab plus apatinib until persistent PD, intolerable toxicity or withdrawal of consent.",
+          "interventionNames": [
+            "Drug: Adebrelimab Injection",
+            "Drug: Apatinib Mesylate Tablets",
+            "Drug: Carboplatin",
+            "Drug: Cisplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Adebrelimab+Chemotherapy→Adebrelimab+ Apatinib",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Adebrelimab+Chemotherapy→Adebrelimab+ Apatinib"
+          ],
+          "description": "Adebrelimab injection (1200mg) will be administered by intravenous infusion during the induction phase and maintenance phase on day 1 in a 3-week treatment cycle.",
+          "name": "Adebrelimab Injection",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Adebrelimab+Chemotherapy→Adebrelimab+ Apatinib"
+          ],
+          "description": "Apatinib mesylate tablets (250 mg) will be administered orally in a 3-week treatment cycle, once a day.",
+          "name": "Apatinib Mesylate Tablets",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Adebrelimab+Chemotherapy→Adebrelimab+ Apatinib"
+          ],
+          "description": "Carboplatin (AUC 4-5mg/mL/min) intravenous infusion will be administered during the induction phase on day 1 in a 3-week treatment cycle.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Adebrelimab+Chemotherapy→Adebrelimab+ Apatinib"
+          ],
+          "description": "Cisplatin (75mg/m2) intravenous infusion will be administered during the induction phase on day 1 in a 3-week treatment cycle.",
+          "name": "Cisplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Adebrelimab+Chemotherapy→Adebrelimab+ Apatinib"
+          ],
+          "description": "Etoposide(100mg/m2) intravenous infusion will be administered during the induction phase from day 1 to 3 in a 3-week treatment cycle.",
+          "name": "Etoposide",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Shenyang",
+          "country": "China",
+          "facility": "The First Hospital of China Medical University",
+          "geoPoint": {
+            "lat": 41.79222,
+            "lon": 123.43278
+          },
+          "state": "Liaoning",
+          "status": "RECRUITING",
+          "zip": "110002"
+        },
+        {
+          "city": "Shenyang",
+          "country": "China",
+          "facility": "The First Hospital of China Medical University",
+          "geoPoint": {
+            "lat": 41.79222,
+            "lon": 123.43278
+          },
+          "status": "NOT_YET_RECRUITING",
+          "zip": "110000"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "To evaluate the efficacy and safety of maintenance therapy with Adebrelimab plus Apatinib for extensive stage small cell lung cancer after first-line induction of Adebrelimab plus chemotherapy.",
+      "detailedDescription": "This is a prospective, single-arm trial. To evaluate the efficacy and safety of maintenance therapy with Adebrelimab plus Apatinib for extensive stage small cell lung cancer after first-line induction of Adebrelimab plus chemotherapy.\n\nInduction Period: Participants received adebrelimab (1200 mg, iv., Day1) + carboplatin (AUC 4-5 mg/mL/min)/cisplatin (75 mg/m2) + etoposide (100 mg/m2, D1-3) for 4-6 cycles of three weeks.\n\nMaintenance phase: Participants received adebrelimab (1200mg, iv., Day1) + apatinib (250mg, po., daily) once every three weeks.\n\nFollow-up: After disease progression, at the discretion of the investigator, apatinib and adebrelimab can be used across lines:\n\nFor platinum-sensitive patients (≥3 months from last chemotherapy): apatinib and adebrelimab plus platinum-containing two-agent chemotherapy (irinotecan/purple shirts in combination with platinum); for patients with PFS1 \\>12 months: chemotherapy can be continued with the original EC/EP regimen; For platinum-resistant patients (\\<3 months from last chemotherapy): apatinib and adebrelimab plus concurrent single-agent chemotherapy (irinotecan or single-agent purple shirts). The dose of chemotherapy agents was adjusted empirically by the investigators.\n\nThe primary endpoint is progression-free survival (PFS). Secondary endpoints include objective remission rate (ORR), disease control rate (DCR), duration of remission (DoR), and overall survival (OS); PFS2 (defined as time from enrolment to second disease progression or death) Our study will also explore biomarkers including: haematopoietic factors (IL-6,IL-8, IL-10, etc.), PD-L1 expression, T-cell subsets, T-cell immunoprecision typing and regulatory T-cell counts. The data from our study will provide the basis for further prospective clinical trials (Phase III)."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 38,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "NA"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Participants voluntarily enrolled in this study and signed an informed consent form, were compliant and co-operated with follow-up visits;\n2. Age 18 years and above, male and female;\n3. Diagnosis of extensive stage small cell lung cancer (ES-SCLC) confirmed by histology or pathology (according to the American Veterans Lung Cancer Association, VALG stage);\n4. ECOG physical condition score is 0-2;\n5. Subjects have not received systematic treatment for ES-SCLC in the past (including chemotherapy, VEGFR inhibitors and immune checkpoint inhibitors, etc.)\n6. Patients with limited stage small cell lung cancer (LS-SCLC) who have received radiotherapy, chemotherapy or radiochemotherapy require a treatment-free period of more than 6 months. Patients with asymptomatic brain metastases are allowed to have cranial radiotherapy during induction chemotherapy;\n7. Life expectancy \\>= 3 months;\n8. There must be a measurable target lesion that meets the RECIST 1.1 criteria (CT scan length of the tumour lesion \\>10mm);\n9. The function of major organs is normal, that is, the following criteria are met.\n\n   * Blood routine (not transfused, not using haematopoietic factors and not corrected with drugs within 14 days): ANC ≥ 1.5 x 109/L; HB ≥ 90 g/L; PLT ≥ 100 × 109/L;\n   * Biochemical tests:\n\n   TBIL ≤ 1.5ULN; TBIL ≤ 1.5 ULN; ALT, AST ≤ 2.5 ULN;\n\n   \\- Renal function: Serum creatinine (Cr) ≤ 1.5 x ULN or creatinine clearance ≥ 40 mL/min. (apply the standard Cockcroft-Gault formula):\n\n   \\- Coagulation function must meet: INR ≤ 1.5 and APTT ≤ 1.5 ULN;\n10. Females of childbearing potential must have a negative serum or urine pregnancy test within 72 hours prior to the first dose. Female subjects of childbearing potential and male subjects whose partner is a female of childbearing potential must agree to use a highly effective method of contraception and breastfeeding for the duration of the study up to 90 days after the last administration of study drug. The Investigator or his/her designee, in consultation with the subject, will be required to confirm that the subject has knowledge of how to properly and consistently use the contraceptive method;\n11. For males, surgical sterilisation or agreement to use a highly effective method of contraception for the duration of the trial and for 90 days after the final administration of study drug;\n12. For female participants, agreement to refrain from breastfeeding for the duration of the study or for 180 days after the last dose of study treatment is required.\n\nExclusion Criteria:\n\n1. Patients with meningeal metastases;\n2. Prior treatment with any T-cell co-stimulation or immune checkpoint therapy, including, but not limited to, cytotoxic T-lymphocyte-associated antigen-4 (CTLA-4) inhibitors, PD-1 inhibitors, PD-L1/2 inhibitors, CD137 agonists, or other agents that target T cells;\n3. Prior treatment with apatinib;\n4. Factors affecting oral administration of medications such as inability to swallow, post gastrointestinal resection, chronic diarrhoea, intestinal obstruction;\n5. Any active autoimmune disease or history of autoimmune disease (e.g., uveitis, enteritis, hepatitis, pituitary gland inflammation, vasculitis, myocarditis, nephritis, hyperthyroidism, hypothyroidism (may be included after hormone replacement therapy), tuberculosis); and skin disorders (e.g., vitiligo, psoriasis, or alopecia) in which asthma has been in complete remission in childhood and has required no intervention in adulthood or in which systemic therapy is not required. or alopecia areata) may be included; patients requiring medical intervention with bronchodilators may not be included;\n6. Patients with congenital or acquired immune function defects such as human immunodeficiency virus (HIV) infection, active hepatitis B (HBV DNA ≥ 500 IU/ml), hepatitis C (hepatitis C antibody positive with HCV-RNA above the lower limit of detection of the analytical method), or co-infection with both hepatitis B and hepatitis C;\n7. Urine routine suggesting urinary protein ≥ (++), or 24h urine protein amount ≥ 1g or severe hepatic or renal insufficiency;\n8. Subjects requiring systemic therapy with corticosteroids (\\>10 mg/day of prednisone or equivalent) or other immunosuppressive agents within 14 days prior to first dose. Inhaled or topical corticosteroids and adrenal hormone replacement therapy at doses \\> 10 mg/day prednisone efficacy dose are permitted in the absence of active autoimmune disease;\n9. Subjects who have been treated with antitumour vaccines or other antitumour agents with immunostimulatory effects (interferon, interleukin, thymidine, immune cell therapy, etc.) within 1 month prior to the first dose;\n10. Concomitant other malignancies ≤5 years prior to enrolment, except adequately treatable carcinoma in situ of the cervix, basal cell or squamous epithelial cell skin cancer, localised prostate cancer after radical surgery, and ductal carcinoma in situ after radical surgery;\n11. Evidence of previous or current pulmonary fibrosis, interstitial pneumonitis, pneumoconiosis, radiographic pneumonia, drug-induced pneumonia, active pneumonia confirmed by imaging, and severely impaired lung function;\n12. Uncontrolled hypertension (systolic blood pressure ≥ 140 mmHg or diastolic blood pressure ≥ 90 mmHg despite optimal pharmacological treatment);\n13. Myocardial ischaemia or myocardial infarction of class II or greater, poorly controlled arrhythmias (including QTc intervals ≥450 ms in men and ≥470 ms in women). Myocardial infarction, New York Heart Association class II or higher heart failure, uncontrolled angina pectoris, uncontrolled severe ventricular arrhythmia, clinically significant pericardial disease, or electrocardiogram suggestive of acute ischaemia or active pericardial disease, within 6 months prior to enrolment, according to NYHA criteria, class III-IV cardiac insufficiency or cardiac ultrasound suggestive of a left ventricular ejection fraction (LVEF) of \\< 50% conduction system abnormalities;\n14. Complicated severe infection within 4 weeks prior to first dose or unexplained fever \\>38.5°C during screening/prior to first dose;\n15. Major surgery, open biopsy or significant trauma within 28 days prior to enrolment;\n16. An arterial/venous thrombotic event within 6 months;\n17. A significant risk of coughing up blood, bleeding events, or perforation as assessed by the investigator;\n18. Known history of allogeneic organ transplantation or allogeneic haematopoietic stem cell transplantation;\n19. Pregnant or lactating women; patients of childbearing potential who are unwilling or unable to use effective contraception;\n20. Known hypersensitivity, hypersensitivity or intolerance to adebelizumab, apatinib, chemotherapeutic agents or their excipients;\n21. Any condition which, in the opinion of the Investigator, may be detrimental to the subject or result in the subject's inability to meet or perform the requirements of the study.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Adebrelimab Plus Apatinib for Maintenance Therapy of Extensive Stage Small Cell Lung Cancer",
+      "nctId": "NCT06480864",
+      "officialTitle": "Adebrelimab Plus Apatinib for Maintenance Treatment of Extensive Stage Small Cell Lung Cancer After First-line Induction with Adebrelimab Plus Chemotherapy (CLOG2402-ADAPT): a Multi-center, Single-arm, Phase 2 Clinical Trial",
+      "orgStudyIdInfo": {
+        "id": "SHR-1316-SCLC-LN-001"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "China Medical University, China"
+      }
+    },
+    "outcomesModule": {
+      "otherOutcomes": [
+        {
+          "description": "Biomarkers Include: haematopoietic factors in pg/mL (IL-6,IL-8, IL-10, etc.), PD-L1 expression in TPS, T-cell subsets in percent, T-cell immunoprecision typing and regulatory T-cell counts in percent.",
+          "measure": "Correlation of biomarkers and tumour response",
+          "timeFrame": "baseline up to approximately 12 months"
+        }
+      ],
+      "primaryOutcomes": [
+        {
+          "description": "To evaluate the efficacy of anti-tumor by Resist1.1 (In months)",
+          "measure": "Progression-free survival (PFS)",
+          "timeFrame": "baseline up to approximately 6 month"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "To evaluate the efficacy of anti-tumor by Resist1.1 (In percent)",
+          "measure": "Objective response rate (ORR)",
+          "timeFrame": "baseline up to approximately 6 month"
+        },
+        {
+          "description": "To evaluate the efficacy of anti-tumor by Resist1.1(In percent)",
+          "measure": "Disease control rate (DCR)",
+          "timeFrame": "baseline up to approximately 6 month"
+        },
+        {
+          "description": "To evaluate the efficacy of anti-tumor by Resist1.1(In months)",
+          "measure": "Duration of Response (DOR)",
+          "timeFrame": "baseline up to approximately 12 months"
+        },
+        {
+          "description": "To evaluate the efficacy of anti-tumor by Resist1.1(In months)",
+          "measure": "Overall survival (OS)",
+          "timeFrame": "baseline up to approximately 12 month"
+        },
+        {
+          "description": "To evaluate the efficacy of anti-tumor by Resist1.1(In months)",
+          "measure": "Second progression-free survival (PFS2)",
+          "timeFrame": "baseline up to approximately 12 months"
+        },
+        {
+          "description": "To identify the incidence of AE and SAE in clinical trial",
+          "measure": "Incidence of Treatment-Emergent Adverse Events [Safety and Tolerability]",
+          "timeFrame": "From the initiation of the first dose to 28 days after the last dose"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "isUsExport": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Jiangsu HengRui Medicine Co., Ltd."
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "China Medical University, China"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "China Medical University, China",
+        "type": "SPONSOR_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2026-08",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-01-06",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-01-02",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2025-08",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2024-08-09",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2024-12",
+      "studyFirstPostDateStruct": {
+        "date": "2024-06-28",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2024-06-20",
+      "studyFirstSubmitQcDate": "2024-06-25"
+    }
+  }
+}

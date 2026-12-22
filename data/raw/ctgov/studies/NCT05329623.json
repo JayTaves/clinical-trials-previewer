@@ -1,0 +1,335 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000726658",
+          "term": "JDQ443"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Matched healthy participants with normal hepatic function",
+          "interventionNames": [
+            "Drug: JDQ443"
+          ],
+          "label": "Normal hepatic function",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Mild hepatic impaired participants with Child-Pugh A (score of 5 to 6)",
+          "interventionNames": [
+            "Drug: JDQ443"
+          ],
+          "label": "Mild hepatic impairment",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Moderate hepatic impairment with Child Pugh B (score from 7 to 9)",
+          "interventionNames": [
+            "Drug: JDQ443"
+          ],
+          "label": "Moderate hepatic impairment",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Severe hepatic impairment with Child Pugh C (score from 10 to 15)",
+          "interventionNames": [
+            "Drug: JDQ443"
+          ],
+          "label": "Severe hepatic impairment",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Mild hepatic impairment",
+            "Moderate hepatic impairment",
+            "Normal hepatic function",
+            "Severe hepatic impairment"
+          ],
+          "description": "All the participants will receive a single oral dose of JDQ443.",
+          "name": "JDQ443",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Carcinoma"
+      ],
+      "keywords": [
+        "JDQ443",
+        "pharmacokinetics",
+        "Child-Pugh classification",
+        "hepatic impairment"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Orlando",
+          "country": "United States",
+          "facility": "Orlando Clinical Research Center",
+          "geoPoint": {
+            "lat": 28.53834,
+            "lon": -81.37924
+          },
+          "state": "Florida",
+          "zip": "32809"
+        },
+        {
+          "city": "San Antonio",
+          "country": "United States",
+          "facility": "Texas Liver Institute",
+          "geoPoint": {
+            "lat": 29.42412,
+            "lon": -98.49363
+          },
+          "state": "Texas",
+          "zip": "78215"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to evaluate the effect of hepatic impairment on the systemic pharmacokinetics (PK), safety, and tolerability of JDQ443 in participants with varying degrees of hepatic impairment.",
+      "detailedDescription": "This is a Phase 1, open-label, single-dose, multi-center, parallel group study to evaluate the PK of oral JDQ443 in participants with mild, moderate, and/or severe hepatic impairment compared to matched healthy control participants.\n\nThe study comprises a 28-day Screening period (Days -28 to -2), a baseline evaluation period (Day -1), a single dose administration of 200 mg of JDQ443 (Day 1), and a follow-up period of 4 days (Days 2 to 4) for PK sample collection. All participants should have a post-study safety follow-up contact conducted approximately 30 days after last administration of study treatment. The study will be considered complete once all the participants have finished the required assessments or have dropped out or been lost to follow-up.\n\nA total of up to 48 participants will be enrolled in this study. Approximately 8 participants will be enrolled in each of mild (Child-Pugh A; Group 2), moderate (Child-Pugh B; Group 3), and severe (Child-Pugh C; Group 4) hepatic impairment groups (to have at least six evaluable participants in each group). Each participant in the healthy control group (Group 1) will be matched to one or more evaluable participants with hepatic impairment with respect to age, body weight and sex. All participants will receive a single JDQ443 dose. Upon completion of mild and moderate impairment groups, as well as matching control participants, an interim analysis will be conducted to compare the PK exposure of the two hepatic impaired groups (Groups 2 and 3) to that of the control participants. The interim analysis is to mitigate the potential safety risks in participants with severe hepatic impairment. If the interim analysis results do not show a clinically relevant increase in exposure of JDQ443 and is well tolerated from a safety perspective, then severe hepatic impairment participants may be enrolled. Participants with severe hepatic impairment will be enrolled only after the completion of the interim analysis."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 33,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Key inclusion Criteria:\n\n* Written informed consent must be obtained before any assessment is performed.\n* Participants must weigh at least 50.0 kg to participate in the study and must have a body mass index (BMI) within the range of 18 to 40 kg/m2.\n* Ability to communicate well with the investigator, to understand and comply with the requirements of the study.\n* Participant must be willing to remain in the clinical research unit as required by the protocol.\n\nKey exclusion Criteria:\n\n* Use of other investigational drugs within the last 30 days or 5 half-lives prior to dosing, whichever is longer.\n* Use of drugs (prescription, non-prescription and herbal remedies such as St John's wort) known to affect cytochrome p (CYP)3A, including both strong and moderate inhibitors and inducers, within 2 weeks prior to dosing until completion of the EOS Visit.\n* Contradiction or hypersensitivity to the investigational compound/compound class or its excipients being used in this study.\n* Pregnant or nursing (lactating) women. Pregnancy is defined as the state of a female after conception and until termination of gestation, confirmed by a positive human chorionic gonadotropin (hCG) laboratory test.\n* Known history of, or current clinically significant arrhythmias, history of prolonged QT correction formula (QTcF) interval or QTcF \\>480 msec\n\nOther inclusion/exclusion criteria may apply",
+      "healthyVolunteers": true,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Phase 1 Study to Evaluate the Pharmacokinetics of JDQ443 in Participants With Hepatic Impairment Compared to Matched Healthy Control Participants.",
+      "nctId": "NCT05329623",
+      "officialTitle": "A Phase 1, Open-label, Single-dose, Multi-center, Parallel Group Study to Evaluate the Pharmacokinetics of JDQ443 in Participants With Mild, Moderate or Severe Hepatic Impairment Compared to Matched Healthy Control Participants.",
+      "orgStudyIdInfo": {
+        "id": "CJDQ443B12103"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Novartis"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Blood samples will be collected for pharmacokinetics characterization. AUClast will be calculated from plasma concentration-time data using non-compartmental methods and summarized using descriptive statistics.",
+          "measure": "Area Under the Plasma Concentration-time Curve From Time Zero to the Last Quantifiable Concentration (AUClast) of JDQ443",
+          "timeFrame": "Day 1 (Pre-dose), 0.5, 1, 1.5, 2, 3 , 4 , 6 , 8 , 12 , 24 , 36 , 48 and 72 hours post-dose"
+        },
+        {
+          "description": "Blood samples will be collected for pharmacokinetics characterization. AUCinf will be calculated from plasma concentration-time data using non-compartmental methods and summarized using descriptive statistics.",
+          "measure": "Area Under the Plasma Concentration-time Curve From Time Zero to Infinity (AUCinf) of JDQ443",
+          "timeFrame": "Day 1 (Pre-dose), 0.5, 1, 1.5, 2, 3 , 4 , 6 , 8 , 12 , 24 , 36 , 48 and 72 hours post-dose"
+        },
+        {
+          "description": "Blood samples will be collected for pharmacokinetics characterization. Cmax will be calculated from plasma concentration-time data using non-compartmental methods and summarized using descriptive statistics.",
+          "measure": "Maximum Observed Plasma Concentration (Cmax) of JDQ443",
+          "timeFrame": "Day 1 (Pre-dose), 0.5, 1, 1.5, 2, 3 , 4 , 6 , 8 , 12 , 24 , 36 , 48 and 72 hours post-dose"
+        },
+        {
+          "description": "Blood samples will be collected for pharmacokinetics characterization. Tmax will be calculated from plasma concentration-time data using non-compartmental methods based on the actual time of sample collection and summarized using descriptive statistics",
+          "measure": "Time to Reach the Maximum Concentration of JDQ443 After Drug Administration (Tmax) of JDQ443",
+          "timeFrame": "Day 1 (Pre-dose), 0.5, 1, 1.5, 2, 3 , 4 , 6 , 8 , 12 , 24 , 36 , 48 and 72 hours post-dose"
+        },
+        {
+          "description": "Blood samples will be collected for pharmacokinetics characterization. Tlag will be calculated from plasma concentration-time data using non-compartmental methods and summarized using descriptive statistics.",
+          "measure": "Time of observation prior to the first observation with a measurable concentration (Tlag) of JDQ443",
+          "timeFrame": "Day 1 (Pre-dose), 0.5, 1, 1.5, 2, 3 , 4 , 6 , 8 , 12 , 24 , 36 , 48 and 72 hours post-dose"
+        },
+        {
+          "description": "Blood samples will be collected for pharmacokinetics characterization. T1/2 will be calculated from plasma concentration-time data using non-compartmental methods and summarized using descriptive statistics.",
+          "measure": "Terminal Elimination Half-life (T1/2) of JDQ443",
+          "timeFrame": "Day 1 (Pre-dose), 0.5, 1, 1.5, 2, 3 , 4 , 6 , 8 , 12 , 24 , 36 , 48 and 72 hours post-dose"
+        },
+        {
+          "description": "Blood samples will be collected for pharmacokinetics characterization. CL/F will be calculated from plasma concentration-time data using non-compartmental methods and summarized using descriptive statistics.",
+          "measure": "Apparent Total Body Clearance From Plasma (CL/F) of JDQ443 following Drug Administration",
+          "timeFrame": "Day 1 (Pre-dose), 0.5, 1, 1.5, 2, 3 , 4 , 6 , 8 , 12 , 24 , 36 , 48 and 72 hours post-dose"
+        },
+        {
+          "description": "Blood samples will be collected for pharmacokinetics characterization. Vz/F will be calculated from plasma concentration-time data using non-compartmental methods and summarized using descriptive statistics.",
+          "measure": "Apparent Volume of Distribution of JDQ443 during Terminal Phase (Vz/F)",
+          "timeFrame": "Day 1 (Pre-dose), 0.5, 1, 1.5, 2, 3 , 4 , 6 , 8 , 12 , 24 , 36 , 48 and 72 hours post-dose"
+        },
+        {
+          "description": "Blood samples will be collected for pharmacokinetics characterization. AUC0-t will be calculated from plasma concentration-time data using non-compartmental methods and summarized using descriptive statistics.",
+          "measure": "Area Under the Plasma Concentration-time Curve from Time Zero to time \"t\" (AUC0-t) of JDQ443",
+          "timeFrame": "Day 1 (Pre-dose), 0.5, 1, 1.5, 2, 3 , 4 , 6 , 8 , 12 , 24 , 36 , 48 and 72 hours post-dose"
+        },
+        {
+          "description": "Blood samples will be collected for pharmacokinetics characterization. Tlast will be calculated from plasma concentration-time data using non-compartmental methods and summarized using descriptive statistics.",
+          "measure": "Latest pharmacokinetic sampling time with a measurable concentration (Tlast) of JDQ443",
+          "timeFrame": "Day 1 (Pre-dose), 0.5, 1, 1.5, 2, 3 , 4 , 6 , 8 , 12 , 24 , 36 , 48 and 72 hours post-dose"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Blood samples will be collected for pharmacokinetics characterization. Cmax of unbound drug will be calculated from plasma concentration-time data using non-compartmental methods and summarized using descriptive statistics.",
+          "measure": "Maximum Observed Plasma Concentration (Cmax) of unbound JDQ443",
+          "timeFrame": "Day 1 (Pre-dose), 0.5, 1, 1.5, 2, 3 , 4 , 6 , 8 , 12 , 24 , 36 , 48 and 72 hours post-dose"
+        },
+        {
+          "description": "Blood samples will be collected for pharmacokinetics characterization. AUClast of unbound drug will be calculated from plasma concentration-time data using non-compartmental methods and summarized using descriptive statistics.",
+          "measure": "Area Under the Plasma Concentration-time Curve From Time Zero to the Last Quantifiable Concentration (AUClast) of unbound JDQ443",
+          "timeFrame": "Day 1 (Pre-dose), 0.5, 1, 1.5, 2, 3 , 4 , 6 , 8 , 12 , 24 , 36 , 48 and 72 hours post-dose"
+        },
+        {
+          "description": "Blood samples will be collected for pharmacokinetics characterization. AUCinf of unbound drug will be calculated from plasma concentration-time data using non-compartmental methods and summarized using descriptive statistics.",
+          "measure": "Area Under the Plasma Concentration-time Curve From Time Zero to Infinity (AUCinf) of unbound JDQ443",
+          "timeFrame": "Day 1 (Pre-dose), 0.5, 1, 1.5, 2, 3 , 4 , 6 , 8 , 12 , 24 , 36 , 48 and 72 hours post-dose"
+        },
+        {
+          "description": "Blood samples will be collected for pharmacokinetics characterization. AUC0-t of unbound drug will be calculated from plasma concentration-time data using non-compartmental methods and summarized using descriptive statistics.",
+          "measure": "Area Under the Plasma Concentration-time Curve From Time Zero to time \"t\" (AUC0-t) of unbound JDQ443",
+          "timeFrame": "Day 1 (Pre-dose), 0.5, 1, 1.5, 2, 3 , 4 , 6 , 8 , 12 , 24 , 36 , 48 and 72 hours post-dose"
+        },
+        {
+          "description": "Blood samples will be collected for pharmacokinetics characterization. CL/F of unbound drug will be calculated from plasma concentration-time data using non-compartmental methods and summarized using descriptive statistics.",
+          "measure": "Apparent Total Body Clearance From Plasma (CL/F) of unbound JDQ443",
+          "timeFrame": "Day 1 (Pre-dose), 0.5, 1, 1.5, 2, 3 , 4 , 6 , 8 , 12 , 24 , 36 , 48 and 72 hours post-dose"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "Link to study results",
+          "url": "https://www.novctrd.com/ctrdweb/trialresult/trialresults/pdf?trialResultId=18281"
+        },
+        {
+          "label": "A Plain Language Trial Summary is available on www.novctrd.com",
+          "url": "https://www.novctrd.com/ctrdweb/patientsummary/patientsummaries?patientSummaryId=2550"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "[name removed]"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2024-04-07",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-10-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-10-08",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2024-04-07",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2022-05-03",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2025-10",
+      "studyFirstPostDateStruct": {
+        "date": "2022-04-15",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-03-29",
+      "studyFirstSubmitQcDate": "2022-04-07"
+    }
+  }
+}

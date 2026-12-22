@@ -1,0 +1,289 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D004791",
+          "term": "Enzyme Inhibitors"
+        },
+        {
+          "id": "D045504",
+          "term": "Molecular Mechanisms of Pharmacological Action"
+        },
+        {
+          "id": "D020228",
+          "term": "Pharmacologic Actions"
+        },
+        {
+          "id": "D020164",
+          "term": "Chemical Actions and Uses"
+        },
+        {
+          "id": "D053799",
+          "term": "2-Pyridinylmethylsulfinylbenzimidazoles"
+        },
+        {
+          "id": "D013454",
+          "term": "Sulfoxides"
+        },
+        {
+          "id": "D013457",
+          "term": "Sulfur Compounds"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011725",
+          "term": "Pyridines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D001562",
+          "term": "Benzimidazoles"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D054328",
+          "term": "Proton Pump Inhibitors"
+        },
+        {
+          "id": "D064750",
+          "term": "Rabeprazole"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Radiation delivered as per standard institutional approaches",
+          "label": "Standard of Care",
+          "type": "NO_INTERVENTION"
+        },
+        {
+          "description": "Daily use of pantoprazole magnesium, rabeprazole or lansoprazole",
+          "interventionNames": [
+            "Drug: Experimental (Health Canada Approved Proton Pump Inhibitors)"
+          ],
+          "label": "Prophylactic Proton Pump Inhibitor",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Prophylactic Proton Pump Inhibitor"
+          ],
+          "description": "The intervention uses a proton pump inhibitor as a preventative measure",
+          "name": "Experimental (Health Canada Approved Proton Pump Inhibitors)",
+          "otherNames": [
+            "Proton Pump Inhibitor",
+            "Pantoprazole magnesium",
+            "rabeprazole"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Primary Lung Cancer",
+        "Non Small Cell Lung Cancer",
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "proton pump inhibitor",
+        "lung cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "London",
+          "country": "Canada",
+          "facility": "London Health Sciences Centre",
+          "geoPoint": {
+            "lat": 42.98339,
+            "lon": -81.23304
+          },
+          "state": "Ontario",
+          "zip": "N6A5W9"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "A randomized controlled trial to assess the impact of prophylactic proton pump inhibitor use to improve esophagitis in lung cancer patients undergoing radiation. Patients will be randomized into a standard of care arm or the prophylactic proton pump (daily) arm."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 58,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age 18 years or older\n\n  * Willing to provide informed consent\n  * Eastern Cooperative Oncology Group (ECOG) performance status 0-3\n  * Life expectancy of at least 3 months\n  * Primary lung malignancy of any stage (including NSCLC and small cell lung cancer). Histologic/pathologic diagnosis is preferred, but not required.\n  * Receiving a prescribed dose of at least 40 Gy in 15 fractions (or equivalent). Eligible fractionations include, but are not limited to, 60 Gy in 30 fractions, 55 Gy in 20 fractions, and 40-45 Gy in 15 fractions.\n  * On radiation planning, at least 5 cc of esophagus is receiving at least 95% of prescription dose\n\nExclusion Criteria:\n\n* • Serious medical comorbidities precluding radiotherapy\n\n  * Use of PPI within 3 months prior to enrollment\n  * Allergy to PPI\n  * Odynophagia (painful swallowing) prior to enrollment\n  * Pregnant or lactating women\n\nNote: previous radiation to the thorax is allowed, as long as the composite plan of current and prior radiation doses meet standard institutional dose constraints, in the opinion of the treating radiation oncologist.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "PPI-PROTECT",
+      "briefTitle": "Prophylactic Proton Pump Inhibition for Esophageal Protection in Lung Radiation Therapy",
+      "nctId": "NCT07076914",
+      "officialTitle": "Prophylactic Proton Pump Inhibition for Esophageal Protection in Lung Radiation Therapy: A Randomized Clinical Trial",
+      "orgStudyIdInfo": {
+        "id": "PPI-PROTECT"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Assessed with the 11-Numeric Rating Scale using weekly questionnaires",
+          "measure": "Worst patient-reported esophageal pain score during radiation",
+          "timeFrame": "baseline last week of radiation post-treatment"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2032-10-02",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-07-22",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-07-20",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2028-01-02",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2025-10-02",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2025-07",
+      "studyFirstPostDateStruct": {
+        "date": "2025-07-22",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-07-03",
+      "studyFirstSubmitQcDate": "2025-07-20"
+    }
+  }
+}

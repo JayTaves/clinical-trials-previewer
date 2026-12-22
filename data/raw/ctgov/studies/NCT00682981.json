@@ -1,0 +1,1002 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C520962",
+          "term": "obatoclax"
+        },
+        {
+          "id": "C098534",
+          "term": "EC regimen"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Obatoclax for 3 hours for 3 days with carboplatin/etoposide.",
+          "interventionNames": [
+            "Drug: Obatoclax",
+            "Drug: Carboplatin/etoposide"
+          ],
+          "label": "Phase I A",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Obatoclax for 24 hours for 3 days with carboplatin/etoposide.",
+          "interventionNames": [
+            "Drug: Obatoclax",
+            "Drug: Carboplatin/etoposide"
+          ],
+          "label": "Phase I B",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Obatoclax for 3 hours for 3 days with carboplatin/etoposide.",
+          "interventionNames": [
+            "Drug: Obatoclax",
+            "Drug: Carboplatin/etoposide"
+          ],
+          "label": "Phase II A",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Carboplatin/etoposide without continued study treatment",
+          "interventionNames": [
+            "Drug: Carboplatin/etoposide"
+          ],
+          "label": "Phase II B",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Phase I A",
+            "Phase I B",
+            "Phase II A"
+          ],
+          "description": "IV Infusions for 3 consecutive days of either 3-hours, 2 hours duration",
+          "name": "Obatoclax",
+          "otherNames": [
+            "GX15-070MS"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Phase I A",
+            "Phase I B",
+            "Phase II A",
+            "Phase II B"
+          ],
+          "description": "Carboplatin/etoposide combination",
+          "name": "Carboplatin/etoposide",
+          "otherNames": [
+            "Control"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-stage Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "ES-SCLC",
+        "Obatoclax"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Huntsville",
+          "country": "United States",
+          "facility": "Clearview Cancer Institute",
+          "geoPoint": {
+            "lat": 34.7304,
+            "lon": -86.58594
+          },
+          "state": "Alabama",
+          "zip": "35805"
+        },
+        {
+          "city": "Muscle Shoals",
+          "country": "United States",
+          "facility": "Northwest Alabama Cancer Center",
+          "geoPoint": {
+            "lat": 34.74481,
+            "lon": -87.66753
+          },
+          "state": "Alabama",
+          "zip": "35661"
+        },
+        {
+          "city": "Scottsdale",
+          "country": "United States",
+          "facility": "Mayo Clinic-Arizona",
+          "geoPoint": {
+            "lat": 33.50921,
+            "lon": -111.89903
+          },
+          "state": "Arizona",
+          "zip": "85259"
+        },
+        {
+          "city": "Tucson",
+          "country": "United States",
+          "facility": "Arizona Clinical Research Center",
+          "geoPoint": {
+            "lat": 32.22174,
+            "lon": -110.92648
+          },
+          "state": "Arizona",
+          "zip": "85715"
+        },
+        {
+          "city": "Duarte",
+          "country": "United States",
+          "facility": "City of Hope and Beckman Research Institute",
+          "geoPoint": {
+            "lat": 34.13945,
+            "lon": -117.97729
+          },
+          "state": "California",
+          "zip": "91010"
+        },
+        {
+          "city": "La Jolla",
+          "country": "United States",
+          "facility": "University of California-San Diego Moores Cancer Center",
+          "geoPoint": {
+            "lat": 32.84727,
+            "lon": -117.2742
+          },
+          "state": "California",
+          "zip": "92093-0987"
+        },
+        {
+          "city": "Washington D.C.",
+          "country": "United States",
+          "facility": "Georgetown University Hospital-Lombardi Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 38.89511,
+            "lon": -77.03637
+          },
+          "state": "District of Columbia",
+          "zip": "20007"
+        },
+        {
+          "city": "Jacksonville",
+          "country": "United States",
+          "facility": "Integrated Community Oncology Network",
+          "geoPoint": {
+            "lat": 30.33218,
+            "lon": -81.65565
+          },
+          "state": "Florida",
+          "zip": "32256"
+        },
+        {
+          "city": "Miami",
+          "country": "United States",
+          "facility": "University of Miami-Sylvester Cancer Center",
+          "geoPoint": {
+            "lat": 25.77427,
+            "lon": -80.19366
+          },
+          "state": "Florida",
+          "zip": "33136"
+        },
+        {
+          "city": "New Port Richey",
+          "country": "United States",
+          "facility": "Florida Cancer Institute",
+          "geoPoint": {
+            "lat": 28.24418,
+            "lon": -82.71927
+          },
+          "state": "Florida",
+          "zip": "34655-1112"
+        },
+        {
+          "city": "Tampa",
+          "country": "United States",
+          "facility": "H. Lee Moffitt Cancer Center",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          },
+          "state": "Florida",
+          "zip": "33612"
+        },
+        {
+          "city": "Marietta",
+          "country": "United States",
+          "facility": "Northwest Georgia Oncology Centers",
+          "geoPoint": {
+            "lat": 33.9526,
+            "lon": -84.54993
+          },
+          "state": "Georgia",
+          "zip": "30060"
+        },
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "University of Chicago",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "zip": "60637"
+        },
+        {
+          "city": "Cedar Rapids",
+          "country": "United States",
+          "facility": "Iowa Blood and Cancer Center, PLC",
+          "geoPoint": {
+            "lat": 42.00833,
+            "lon": -91.64407
+          },
+          "state": "Iowa",
+          "zip": "52402"
+        },
+        {
+          "city": "Wichita",
+          "country": "United States",
+          "facility": "Cancer Center of Kansas",
+          "geoPoint": {
+            "lat": 37.69224,
+            "lon": -97.33754
+          },
+          "state": "Kansas",
+          "zip": "67214"
+        },
+        {
+          "city": "Louisville",
+          "country": "United States",
+          "facility": "James Brown Cancer Center",
+          "geoPoint": {
+            "lat": 38.25424,
+            "lon": -85.75941
+          },
+          "state": "Kentucky",
+          "zip": "40202"
+        },
+        {
+          "city": "Bethesda",
+          "country": "United States",
+          "facility": "Center for Cancer and Blood Disorders",
+          "geoPoint": {
+            "lat": 38.98067,
+            "lon": -77.10026
+          },
+          "state": "Maryland",
+          "zip": "20817"
+        },
+        {
+          "city": "Kalamazoo",
+          "country": "United States",
+          "facility": "Kalamazoo Hematology and Oncology",
+          "geoPoint": {
+            "lat": 42.29171,
+            "lon": -85.58723
+          },
+          "state": "Michigan",
+          "zip": "49048"
+        },
+        {
+          "city": "Columbus",
+          "country": "United States",
+          "facility": "Mid Ohio Oncology/Hematology, Inc.",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          },
+          "state": "Ohio",
+          "zip": "43219"
+        },
+        {
+          "city": "Oklahoma City",
+          "country": "United States",
+          "facility": "Cancer Care Associates-Oklahoma City",
+          "geoPoint": {
+            "lat": 35.46756,
+            "lon": -97.51643
+          },
+          "state": "Oklahoma",
+          "zip": "73112"
+        },
+        {
+          "city": "Tulsa",
+          "country": "United States",
+          "facility": "Cancer Care Associates-Tulsa",
+          "geoPoint": {
+            "lat": 36.15398,
+            "lon": -95.99277
+          },
+          "state": "Oklahoma",
+          "zip": "74136"
+        },
+        {
+          "city": "Philadelphia",
+          "country": "United States",
+          "facility": "University of Pennsylvania Abramson Cancer Center",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          },
+          "state": "Pennsylvania",
+          "zip": "19104"
+        },
+        {
+          "city": "Philadelphia",
+          "country": "United States",
+          "facility": "Greater Philadelphia Cancer and Hematology Specialists",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          },
+          "state": "Pennsylvania",
+          "zip": "19114"
+        },
+        {
+          "city": "Greenville",
+          "country": "United States",
+          "facility": "Cancer Centers of the Carolinas",
+          "geoPoint": {
+            "lat": 34.85262,
+            "lon": -82.39401
+          },
+          "state": "South Carolina",
+          "zip": "29605"
+        },
+        {
+          "city": "Johnson City",
+          "country": "United States",
+          "facility": "McLeod Cancer & Blood Center",
+          "geoPoint": {
+            "lat": 36.31344,
+            "lon": -82.35347
+          },
+          "state": "Tennessee",
+          "zip": "37604"
+        },
+        {
+          "city": "Memphis",
+          "country": "United States",
+          "facility": "The West Clinic",
+          "geoPoint": {
+            "lat": 35.14953,
+            "lon": -90.04898
+          },
+          "state": "Tennessee",
+          "zip": "38120"
+        },
+        {
+          "city": "Dallas",
+          "country": "United States",
+          "facility": "Baylor",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          },
+          "state": "Texas",
+          "zip": "75246"
+        },
+        {
+          "city": "Dallas",
+          "country": "United States",
+          "facility": "UT Southwestern Medical Center at Dallas",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          },
+          "state": "Texas",
+          "zip": "75390-8852"
+        },
+        {
+          "city": "Tyler",
+          "country": "United States",
+          "facility": "Tyler Cancer Center",
+          "geoPoint": {
+            "lat": 32.35126,
+            "lon": -95.30106
+          },
+          "state": "Texas",
+          "zip": "75702"
+        },
+        {
+          "city": "Newport News",
+          "country": "United States",
+          "facility": "Peninsula Cancer Institute",
+          "geoPoint": {
+            "lat": 36.98038,
+            "lon": -76.42975
+          },
+          "state": "Virginia",
+          "zip": "23601"
+        },
+        {
+          "city": "Norfolk",
+          "country": "United States",
+          "facility": "Virginia Oncology Associates",
+          "geoPoint": {
+            "lat": 36.84681,
+            "lon": -76.28522
+          },
+          "state": "Virginia",
+          "zip": "23502"
+        },
+        {
+          "city": "Wheeling",
+          "country": "United States",
+          "facility": "Wheeling Hospital",
+          "geoPoint": {
+            "lat": 40.06396,
+            "lon": -80.72091
+          },
+          "state": "West Virginia",
+          "zip": "26003"
+        },
+        {
+          "city": "Gabrovo",
+          "country": "Bulgaria",
+          "facility": "MHAT \"Dr. Tota Venkova\"",
+          "geoPoint": {
+            "lat": 42.87419,
+            "lon": 25.31823
+          }
+        },
+        {
+          "city": "Plovdiv",
+          "country": "Bulgaria",
+          "facility": "District Dispensary for Cancer Diseases, Plovdiv",
+          "geoPoint": {
+            "lat": 42.15387,
+            "lon": 24.75001
+          }
+        },
+        {
+          "city": "Sofia",
+          "country": "Bulgaria",
+          "facility": "District Dispensary for Oncology Diseases, Sofia City",
+          "geoPoint": {
+            "lat": 42.69751,
+            "lon": 23.32415
+          }
+        },
+        {
+          "city": "Sofia",
+          "country": "Bulgaria",
+          "facility": "Specialized Hospital for Active Treatment in Oncology",
+          "geoPoint": {
+            "lat": 42.69751,
+            "lon": 23.32415
+          }
+        },
+        {
+          "city": "Calgary",
+          "country": "Canada",
+          "facility": "Tom Baker Cancer Centre",
+          "geoPoint": {
+            "lat": 51.05011,
+            "lon": -114.08529
+          },
+          "state": "Alberta",
+          "zip": "T2N 4N2"
+        },
+        {
+          "city": "Edmonton",
+          "country": "Canada",
+          "facility": "Cross Cancer Institute",
+          "geoPoint": {
+            "lat": 53.55014,
+            "lon": -113.46871
+          },
+          "state": "Alberta",
+          "zip": "T6G 1Z2"
+        },
+        {
+          "city": "Montreal",
+          "country": "Canada",
+          "facility": "McGill University",
+          "geoPoint": {
+            "lat": 45.50884,
+            "lon": -73.58781
+          },
+          "state": "Quebec",
+          "zip": "H2W 1S6"
+        },
+        {
+          "city": "Kladno",
+          "country": "Czechia",
+          "facility": "Regional Hospital Kladno",
+          "geoPoint": {
+            "lat": 50.14734,
+            "lon": 14.10285
+          }
+        },
+        {
+          "city": "Kutná Hora",
+          "country": "Czechia",
+          "facility": "Hospital Kutna Hora",
+          "geoPoint": {
+            "lat": 49.94839,
+            "lon": 15.26816
+          }
+        },
+        {
+          "city": "Olomouc",
+          "country": "Czechia",
+          "facility": "University Hospital Olomouc",
+          "geoPoint": {
+            "lat": 49.59552,
+            "lon": 17.25175
+          }
+        },
+        {
+          "city": "Ostrava-Poruba",
+          "country": "Czechia",
+          "facility": "Faculty Hospital Ostrava"
+        },
+        {
+          "city": "Prague",
+          "country": "Czechia",
+          "facility": "University Hospital Na Bulovce",
+          "geoPoint": {
+            "lat": 50.08804,
+            "lon": 14.42076
+          }
+        },
+        {
+          "city": "Budapest",
+          "country": "Hungary",
+          "facility": "National Institute of Tuberculosis & Pulmonology",
+          "geoPoint": {
+            "lat": 47.49835,
+            "lon": 19.04045
+          }
+        },
+        {
+          "city": "Budapest",
+          "country": "Hungary",
+          "facility": "Semmelweis University Medical School, Budapest",
+          "geoPoint": {
+            "lat": 47.49835,
+            "lon": 19.04045
+          }
+        },
+        {
+          "city": "Debrecen",
+          "country": "Hungary",
+          "facility": "University Of Debrecen Medical and Health Science Centre",
+          "geoPoint": {
+            "lat": 47.53167,
+            "lon": 21.62444
+          }
+        },
+        {
+          "city": "Deszk",
+          "country": "Hungary",
+          "facility": "Csongrad County Council's Hospital for Chest Diseases",
+          "geoPoint": {
+            "lat": 46.21802,
+            "lon": 20.24322
+          }
+        },
+        {
+          "city": "Kecskemét",
+          "country": "Hungary",
+          "facility": "Bacs-Kiskun County Hospital",
+          "geoPoint": {
+            "lat": 46.90618,
+            "lon": 19.69128
+          }
+        },
+        {
+          "city": "Mátraháza",
+          "country": "Hungary",
+          "facility": "State Hospital Matrahaza",
+          "geoPoint": {
+            "lat": 47.87124,
+            "lon": 19.97981
+          }
+        },
+        {
+          "city": "Szekszárd",
+          "country": "Hungary",
+          "facility": "Clinfan Ltd. SMO Tolna County Hospital",
+          "geoPoint": {
+            "lat": 46.34723,
+            "lon": 18.71189
+          }
+        },
+        {
+          "city": "Törökbálint",
+          "country": "Hungary",
+          "facility": "Pest County Hospital",
+          "geoPoint": {
+            "lat": 47.42931,
+            "lon": 18.91356
+          }
+        },
+        {
+          "city": "Ahmedabad",
+          "country": "India",
+          "facility": "Vedanta Institute of Medical Sciences",
+          "geoPoint": {
+            "lat": 23.02579,
+            "lon": 72.58727
+          },
+          "state": "Gujarat"
+        },
+        {
+          "city": "Goraj",
+          "country": "India",
+          "facility": "Kailash Cancer Hospital and Research Centre",
+          "geoPoint": {
+            "lat": 22.33436,
+            "lon": 73.48285
+          },
+          "state": "Gujarat"
+        },
+        {
+          "city": "Bhopal",
+          "country": "India",
+          "facility": "Jawaharlal Nehru Cancer Hospital and Research Centre",
+          "geoPoint": {
+            "lat": 23.25469,
+            "lon": 77.40289
+          },
+          "state": "Madhya Pradesh"
+        },
+        {
+          "city": "Nashik",
+          "country": "India",
+          "facility": "Curie Manavata Cancer Centre",
+          "geoPoint": {
+            "lat": 19.99727,
+            "lon": 73.79096
+          },
+          "state": "Maharashtra"
+        },
+        {
+          "city": "Pune",
+          "country": "India",
+          "facility": "Noble Hospital",
+          "geoPoint": {
+            "lat": 18.51957,
+            "lon": 73.85535
+          },
+          "state": "Maharashtra"
+        },
+        {
+          "city": "Chennai",
+          "country": "India",
+          "facility": "Dr. Kamakshi Memorial Hospital",
+          "geoPoint": {
+            "lat": 13.08784,
+            "lon": 80.27847
+          },
+          "state": "Tamal Nadu"
+        },
+        {
+          "city": "Ghaziabad",
+          "country": "India",
+          "facility": "Galaxy Cancer Institute, Pushpanjali Crosslay Hospital",
+          "geoPoint": {
+            "lat": 28.66535,
+            "lon": 77.43915
+          },
+          "state": "Uttar Pradesh"
+        },
+        {
+          "city": "Kolkata",
+          "country": "India",
+          "facility": "Orchid Nursing Home",
+          "geoPoint": {
+            "lat": 22.56263,
+            "lon": 88.36304
+          },
+          "state": "West Bengal"
+        },
+        {
+          "city": "Bialystok",
+          "country": "Poland",
+          "facility": "Wojewodzki Szpital Specjalistyczny im. K. Dluskiego",
+          "geoPoint": {
+            "lat": 53.13333,
+            "lon": 23.16433
+          }
+        },
+        {
+          "city": "Olsztyn",
+          "country": "Poland",
+          "facility": "SPZ Gruzlicy i Chorob Pluc",
+          "geoPoint": {
+            "lat": 53.78376,
+            "lon": 20.49272
+          }
+        },
+        {
+          "city": "Otwock",
+          "country": "Poland",
+          "facility": "Mazowieckie Centrum Leczenia Chorob Pluc i Gruzlicy",
+          "geoPoint": {
+            "lat": 52.10577,
+            "lon": 21.26129
+          }
+        },
+        {
+          "city": "Szczecin-Zdunowo",
+          "country": "Poland",
+          "facility": "Specjalistyczny Szpital im Prof Alfreda Sokolowskiego"
+        },
+        {
+          "city": "Wodzisław Śląski",
+          "country": "Poland",
+          "facility": "Wojewodzki Szpital Chorob Pluc",
+          "geoPoint": {
+            "lat": 50.00377,
+            "lon": 18.47205
+          }
+        },
+        {
+          "city": "Cluj-Napoca",
+          "country": "Romania",
+          "facility": "Prof. Dr. Ion Chiricuta Oncology Institute Cluj Napoca",
+          "geoPoint": {
+            "lat": 46.76667,
+            "lon": 23.6
+          }
+        },
+        {
+          "city": "Iași",
+          "country": "Romania",
+          "facility": "Oncology Medical Centre SCM",
+          "geoPoint": {
+            "lat": 47.16667,
+            "lon": 27.6
+          }
+        },
+        {
+          "city": "Oradea",
+          "country": "Romania",
+          "facility": "Emergency Clinical County Hospital Oradea",
+          "geoPoint": {
+            "lat": 47.0458,
+            "lon": 21.91833
+          }
+        },
+        {
+          "city": "Kamenitz",
+          "country": "Serbia",
+          "facility": "Institute for Pulmonary Diseases of Vojvodina",
+          "geoPoint": {
+            "lat": 45.22334,
+            "lon": 19.84263
+          }
+        },
+        {
+          "city": "Kragujevac",
+          "country": "Serbia",
+          "facility": "Center for Pulmonary Diseases, Clinic for Internal Medicine",
+          "geoPoint": {
+            "lat": 44.01667,
+            "lon": 20.91667
+          }
+        },
+        {
+          "city": "Belfast",
+          "country": "United Kingdom",
+          "facility": "Northern Ireland Cancer Centre Queens University Belfast",
+          "geoPoint": {
+            "lat": 54.59682,
+            "lon": -5.92541
+          },
+          "state": "Northern Ireland"
+        },
+        {
+          "city": "Dorset",
+          "country": "United Kingdom",
+          "facility": "Royal Bournemouth Hospital"
+        },
+        {
+          "city": "Nottingham",
+          "country": "United Kingdom",
+          "facility": "Nottingham University Hospital",
+          "geoPoint": {
+            "lat": 52.9536,
+            "lon": -1.15047
+          }
+        },
+        {
+          "city": "Sheffield",
+          "country": "United Kingdom",
+          "facility": "Weston Park Hospital",
+          "geoPoint": {
+            "lat": 53.38297,
+            "lon": -1.4659
+          }
+        },
+        {
+          "city": "Surrey",
+          "country": "United Kingdom",
+          "facility": "Royal Surrey County Hospital"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The Phase I portion of this protocol will determine the best phase II dose and schedule of obatoclax with carboplatin and etoposide in patients with extensive-stage small cell lung cancer. The Phase II portion will evaluate the response rate to this regimen.",
+      "detailedDescription": "In the Phase I portion, both 3 hour and 24 hour infusions of obatoclax with carboplatin and etoposide every 3 weeks will be evaluated at different doses. In the Phase II portion, 3 hour infusions of obatoclax with or without carboplatin and etoposide every three weeks will be evaluated for response rates."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 218,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nPhase I:\n\n* Pathological or cytological confirmation of SCLC\n* ES-SCLC\n* Measurable disease using Response Evaluation Criteria in Solid Tumors (RECIST) with at least one lesion ≥2.0 cm using conventional technique or ≥1.0 cm with spiral computed tomography (CT) scan in a single dimension\n* No previous chemotherapy\n* Age ≥18 years\n* Eastern Cooperative Oncology Group (ECOG) Performance Status ≤1\n* Normal organ function defined as: absolute neutrophil count (ANC)\n\n  * 1500/mm3, platelets ≥100,000/mm3, total bilirubin ≤ upper limit of normal (ULN) or total bilirubin ≤ 3.0 if liver metastases are present, alanine aminotransferase (serum glutamic pyruvic transaminase) (ALT \\[SGPT\\])\n\n    * 2.5 ´ ULN or ALT/SGPT ≤ 5 ´ ULN if liver metastases are present, and creatinine within normal institutional limits or calculated creatinine clearance ≥50 mL/min/1.73 m2 for patients with creatinine levels above institutional normal\n* Negative serum or urine pregnancy test result prior to study entry. In addition, women of child-bearing potential and men with partners of child-bearing potential must agree to use acceptable forms of birth control (those that result in less than 1% pregnancy/year when used correctly: implants, injectables, combined oral contraceptives, some IUDs, vasectomy of a male partner, sexual abstinence)\n* Ability to understand and willingness to sign a written informed consent form\n\nPhase II:\n\n* Pathological or cytological confirmation of SCLC\n* ES-SCLC\n* Measurable disease using RECIST criteria with at least one lesion\n\n  * 2.0 cm using conventional technique or ≥1.0 cm with spiral CT scan in a single dimension\n* No previous chemotherapy\n* Age ≥18 years\n* ECOG Performance Status ≤2;\n* Normal organ function defined as: ANC ≥1500/mm3, platelets ≥100,000/mm3, total bilirubin ≤ULN or total bilirubin ≤ 3.0 if liver metastases are present, ALT (SGPT) ≤2.5 ´ ULN or ALT/SGPT ≤ 5 ´ ULN if liver metastases are present, and creatinine within normal institutional limits or calculated creatinine clearance ≥50 mL/min/1.73 m2 for patients with creatinine levels above institutional normal\n* Negative serum or urine pregnancy test result prior to study entry. In addition, women of child-bearing potential and men with partners of child-bearing potential must agree to use acceptable forms of birth control (those that result in less than 1% pregnancy/year when used correctly: implants, injectables, combined oral contraceptives, some IUDs, vasectomy of a male partner, sexual abstinence)\n* Ability to understand and willingness to sign a written informed consent form\n\nExclusion Criteria:\n\nPhase I and II:\n\n* Other investigational or commercial agents or therapies administered with the intent to treat the patient's malignancy\n* History of allergic reactions attributed to components of the obatoclax formulation (Polysorbate 20 and PEG 300)\n* History of seizure disorders unrelated to SCLC brain metastases, or presence of symptomatic brain metastases\n* Uncontrolled,intercurrent illness including, but not limited to, symptomatic neurological illness; active, uncontrolled systemic infection considered opportunistic, lifethreatening,or clinically significant at the time of treatment; symptomatic congestive heart failure; unstable angina pectoris; clinically significant cardiac arrhythmia; significant pulmonary disease or hypoxia; or psychiatric illness/social situations that would limit compliance with study requirements\n* Pregnant women and women who are breast feeding;\n* human immunodeficiency virus (HIV)-positive patients receiving combination anti-retroviral therapy",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "A Phase I/II Study of Carboplatin and Etoposide With or Without Obatoclax in Extensive-stage Small Cell Lung Cancer (ES-SCLC)",
+      "nctId": "NCT00682981",
+      "officialTitle": "A Phase I Followed by a Randomized, Phase II Study of Carboplatin and Etoposide With or Without Obatoclax Administered Every 3 Weeks to Patients With Extensive- Stage Small Cell Lung Cancer (ES-SCLC)",
+      "orgStudyIdInfo": {
+        "id": "GEM017"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Teva Branded Pharmaceutical Products R&D, Inc."
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Determine the recommended Phase II dose of obatoclax administered as a 3-hour or 24-hour infusion for 3 consecutive days in Phase I, and response rate in Phase II.",
+          "timeFrame": "6 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Langer CJ, Albert I, Ross HJ, Kovacs P, Blakely LJ, Pajkos G, Somfay A, Zatloukal P, Kazarnowicz A, Moezi MM, Schreeder MT, Schnyder J, Ao-Baslock A, Pathak AK, Berger MS; GEM017 Investigators. Randomized phase II study of carboplatin and etoposide with or without obatoclax mesylate in extensive-stage small cell lung cancer. Lung Cancer. 2014 Sep;85(3):420-8. doi: 10.1016/j.lungcan.2014.05.003. Epub 2014 May 13.",
+          "pmid": "24997137",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Cephalon"
+        }
+      ],
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Gemin X"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2011-11",
+        "type": "ACTUAL"
+      },
+      "dispFirstPostDateStruct": {
+        "date": "2013-09-12",
+        "type": "ESTIMATED"
+      },
+      "dispFirstSubmitDate": "2013-08-27",
+      "dispFirstSubmitQcDate": "2013-08-27",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2016-07-21",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-07-19",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2011-11",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2008-05"
+      },
+      "statusVerifiedDate": "2016-07",
+      "studyFirstPostDateStruct": {
+        "date": "2008-05-23",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2008-05-20",
+      "studyFirstSubmitQcDate": "2008-05-22"
+    }
+  }
+}

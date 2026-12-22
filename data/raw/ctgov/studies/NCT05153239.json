@@ -1,0 +1,2525 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000077146",
+          "term": "Irinotecan"
+        },
+        {
+          "id": "C568606",
+          "term": "PM 01183"
+        },
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients will consecutively receive lurbinectedin on Day 1 q3wk (every three weeks = one treatment cycle)",
+          "interventionNames": [
+            "Drug: Lurbinectedin"
+          ],
+          "label": "Lurbinectedin",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Patients will consecutively receive the following q3wk (every three weeks = one treatment cycle):\n\n* Irinotecan (Day 1 and Day 8)\n* Lurbinectedin (Day 1)",
+          "interventionNames": [
+            "Drug: Irinotecan",
+            "Drug: Lurbinectedin"
+          ],
+          "label": "Lurbinectedin plus Irinotecan",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Best Investigator's choice prior to randomization between:\n\n* Irinotecan on Day 1 q3wk\n* Topotecan on Days 1-5 q3wk",
+          "interventionNames": [
+            "Drug: Irinotecan",
+            "Drug: Topotecan"
+          ],
+          "label": "Control arm",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Lurbinectedin plus Irinotecan"
+          ],
+          "description": "Irinotecan 75 mg/m² intravenously Days 1 \\& 8 q3wk",
+          "name": "Irinotecan",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Lurbinectedin"
+          ],
+          "description": "Lurbinectedin 3.2 mg/m² will be administered intravenously on Day 1 q3wk",
+          "name": "Lurbinectedin",
+          "otherNames": [
+            "PM01183"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Control arm"
+          ],
+          "description": "For patients aged \\<70 years: irinotecan 350 mg/m² intravenously Day 1 q3wk For patients aged ≥70 years: irinotecan 300 mg/m² intravenously Day 1 q3wk",
+          "name": "Irinotecan",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Control arm"
+          ],
+          "description": "Topotecan 2.3 mg/m² oral or 1.5 mg/m² intravenously Days 1-5 q3wk",
+          "name": "Topotecan",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Lurbinectedin plus Irinotecan"
+          ],
+          "description": "Lurbinectedin 2.0 mg/m² will be administered intravenously on Day 1 q3wk",
+          "name": "Lurbinectedin",
+          "otherNames": [
+            "PM01183"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Relapsed Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Relapsed Small Cell Lung Cancer",
+        "PharmaMar",
+        "Lurbinectedin",
+        "Irinotecan",
+        "Topotecan"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Chandler",
+          "country": "United States",
+          "facility": "Ironwood Cancer & Research Centers",
+          "geoPoint": {
+            "lat": 33.30616,
+            "lon": -111.84125
+          },
+          "state": "Arizona",
+          "zip": "85224"
+        },
+        {
+          "city": "Hot Springs",
+          "country": "United States",
+          "facility": "Genesis Cancer and Blood",
+          "geoPoint": {
+            "lat": 34.5037,
+            "lon": -93.05518
+          },
+          "state": "Arkansas",
+          "zip": "71913"
+        },
+        {
+          "city": "Fort Myers",
+          "country": "United States",
+          "facility": "Florida Cancer Specialists - South",
+          "geoPoint": {
+            "lat": 26.62168,
+            "lon": -81.84059
+          },
+          "state": "Florida",
+          "zip": "33901"
+        },
+        {
+          "city": "St. Petersburg",
+          "country": "United States",
+          "facility": "Florida Cancer Specialists - North",
+          "geoPoint": {
+            "lat": 27.77086,
+            "lon": -82.67927
+          },
+          "state": "Florida",
+          "zip": "33705"
+        },
+        {
+          "city": "Tallahassee",
+          "country": "United States",
+          "facility": "Florida Cancer Specialists - Panhandle",
+          "geoPoint": {
+            "lat": 30.43826,
+            "lon": -84.28073
+          },
+          "state": "Florida",
+          "zip": "32308"
+        },
+        {
+          "city": "West Palm Beach",
+          "country": "United States",
+          "facility": "Florida Cancer Specialists - East",
+          "geoPoint": {
+            "lat": 26.71534,
+            "lon": -80.05337
+          },
+          "state": "Florida",
+          "zip": "33401"
+        },
+        {
+          "city": "Joliet",
+          "country": "United States",
+          "facility": "Duly Health and Care",
+          "geoPoint": {
+            "lat": 41.52519,
+            "lon": -88.0834
+          },
+          "state": "Illinois",
+          "zip": "60435"
+        },
+        {
+          "city": "Louisville",
+          "country": "United States",
+          "facility": "Norton Cancer Institue, Downtown",
+          "geoPoint": {
+            "lat": 38.25424,
+            "lon": -85.75941
+          },
+          "state": "Kentucky",
+          "zip": "40202"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Dana-Farber Cancer Institute",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02215"
+        },
+        {
+          "city": "Grand Island",
+          "country": "United States",
+          "facility": "Oncology Hematology West, PC (Grand Island)",
+          "geoPoint": {
+            "lat": 40.92501,
+            "lon": -98.34201
+          },
+          "state": "Nebraska",
+          "zip": "68803"
+        },
+        {
+          "city": "Omaha",
+          "country": "United States",
+          "facility": "Oncology Hematology West, PC dba Nebraska Cancer Specialists",
+          "geoPoint": {
+            "lat": 41.25626,
+            "lon": -95.94043
+          },
+          "state": "Nebraska",
+          "zip": "68130"
+        },
+        {
+          "city": "Pinehurst",
+          "country": "United States",
+          "facility": "FirstHealth Outpatient Cancer Center",
+          "geoPoint": {
+            "lat": 35.19543,
+            "lon": -79.46948
+          },
+          "state": "North Carolina",
+          "zip": "28374"
+        },
+        {
+          "city": "Salt Lake City",
+          "country": "United States",
+          "facility": "Utah Cancer Specialists",
+          "geoPoint": {
+            "lat": 40.76078,
+            "lon": -111.89105
+          },
+          "state": "Utah",
+          "zip": "84106"
+        },
+        {
+          "city": "Tacoma",
+          "country": "United States",
+          "facility": "MultiCare Regional Cancer Center - Tacoma",
+          "geoPoint": {
+            "lat": 47.25288,
+            "lon": -122.44429
+          },
+          "state": "Washington",
+          "zip": "98405"
+        },
+        {
+          "city": "Milwaukee",
+          "country": "United States",
+          "facility": "Froedtert Hospital/Medical College of Wisconsin",
+          "geoPoint": {
+            "lat": 43.0389,
+            "lon": -87.90647
+          },
+          "state": "Wisconsin",
+          "zip": "53226"
+        },
+        {
+          "city": "Camperdown",
+          "country": "Australia",
+          "facility": "The Chris Obrien Lifehouse",
+          "geoPoint": {
+            "lat": -33.88965,
+            "lon": 151.17642
+          },
+          "state": "New South Wales",
+          "zip": "2050"
+        },
+        {
+          "city": "Ballarat Central",
+          "country": "Australia",
+          "facility": "BRICC - Ballarat Health Services",
+          "geoPoint": {
+            "lat": -37.56206,
+            "lon": 143.85082
+          },
+          "state": "Victoria",
+          "zip": "3350"
+        },
+        {
+          "city": "Box Hill",
+          "country": "Australia",
+          "facility": "Box Hill Hospital Eastern Health Clinical School",
+          "geoPoint": {
+            "lat": -37.81887,
+            "lon": 145.12545
+          },
+          "state": "Victoria",
+          "zip": "3128"
+        },
+        {
+          "city": "Frenchs Forest",
+          "country": "Australia",
+          "facility": "Northern Beaches Hospital",
+          "geoPoint": {
+            "lat": -33.74821,
+            "lon": 151.22322
+          },
+          "zip": "NSW 2086"
+        },
+        {
+          "city": "Gosford",
+          "country": "Australia",
+          "facility": "Gosford Hospital GH - Central Coast Cancer Centre",
+          "geoPoint": {
+            "lat": -33.4244,
+            "lon": 151.34399
+          },
+          "zip": "2250"
+        },
+        {
+          "city": "Heidelberg",
+          "country": "Australia",
+          "facility": "Austin Hospital- Medical Oncology Unit",
+          "geoPoint": {
+            "lat": -37.75,
+            "lon": 145.06667
+          },
+          "zip": "VIC 3084"
+        },
+        {
+          "city": "Murdoch",
+          "country": "Australia",
+          "facility": "St John of God Murdoch Hospital",
+          "geoPoint": {
+            "lat": -32.06987,
+            "lon": 115.83757
+          },
+          "zip": "WA 6150"
+        },
+        {
+          "city": "Wollongong",
+          "country": "Australia",
+          "facility": "Cancer Care Wollongong",
+          "geoPoint": {
+            "lat": -34.424,
+            "lon": 150.89345
+          },
+          "zip": "NSW 2500"
+        },
+        {
+          "city": "Salzburg",
+          "country": "Austria",
+          "facility": "University Hospital Salzburg",
+          "geoPoint": {
+            "lat": 47.79941,
+            "lon": 13.04399
+          },
+          "zip": "A-5020"
+        },
+        {
+          "city": "Vienna",
+          "country": "Austria",
+          "facility": "Medizinische Universitaet Wien",
+          "geoPoint": {
+            "lat": 48.20849,
+            "lon": 16.37208
+          },
+          "zip": "A-1090"
+        },
+        {
+          "city": "Edegem",
+          "country": "Belgium",
+          "facility": "Antwerp University Hospital",
+          "geoPoint": {
+            "lat": 51.15662,
+            "lon": 4.44504
+          },
+          "state": "Antwerp",
+          "zip": "2650"
+        },
+        {
+          "city": "Brasschaat",
+          "country": "Belgium",
+          "facility": "Algemeen Ziekenhuis AZ Klina - Borstkliniek",
+          "geoPoint": {
+            "lat": 51.2912,
+            "lon": 4.49182
+          },
+          "zip": "2930"
+        },
+        {
+          "city": "Charleroi",
+          "country": "Belgium",
+          "facility": "Grand Hopital de Charleroi GHdC - Hopital Saint Joseph",
+          "geoPoint": {
+            "lat": 50.41136,
+            "lon": 4.44448
+          },
+          "zip": "6000"
+        },
+        {
+          "city": "Liège",
+          "country": "Belgium",
+          "facility": "Centre Hospitalier Chretien CHC - MontLegia",
+          "geoPoint": {
+            "lat": 50.63373,
+            "lon": 5.56749
+          },
+          "zip": "4000"
+        },
+        {
+          "city": "Liège",
+          "country": "Belgium",
+          "facility": "CHR de la Citadelle",
+          "geoPoint": {
+            "lat": 50.63373,
+            "lon": 5.56749
+          },
+          "zip": "4000"
+        },
+        {
+          "city": "Liège",
+          "country": "Belgium",
+          "facility": "CHU Liege",
+          "geoPoint": {
+            "lat": 50.63373,
+            "lon": 5.56749
+          },
+          "zip": "4000"
+        },
+        {
+          "city": "Mechelen",
+          "country": "Belgium",
+          "facility": "Az Sint Maarten Mechelen",
+          "geoPoint": {
+            "lat": 51.02574,
+            "lon": 4.47762
+          },
+          "zip": "2800"
+        },
+        {
+          "city": "Mons",
+          "country": "Belgium",
+          "facility": "Centre Hospitalier Universitaire (CHU) Ambroise Pare",
+          "geoPoint": {
+            "lat": 50.45413,
+            "lon": 3.95229
+          },
+          "zip": "7000"
+        },
+        {
+          "city": "Curitiba",
+          "country": "Brazil",
+          "facility": "Oncocentro-Centro de Oncologia do Parana",
+          "geoPoint": {
+            "lat": -25.42778,
+            "lon": -49.27306
+          },
+          "state": "Paraná",
+          "zip": "82305-100"
+        },
+        {
+          "city": "Santa Cecília",
+          "country": "Brazil",
+          "facility": "UPCO - Hospital de Clinicas de Porto Alegre",
+          "geoPoint": {
+            "lat": -26.96083,
+            "lon": -50.42694
+          },
+          "state": "Porto Alegre",
+          "zip": "RS 90035-903"
+        },
+        {
+          "city": "Ondina",
+          "country": "Brazil",
+          "facility": "Nucleo de Oncologia da Bahia - NOB",
+          "geoPoint": {
+            "lat": -15.61667,
+            "lon": -39.7
+          },
+          "state": "Salvador",
+          "zip": "BA 40170-110"
+        },
+        {
+          "city": "Barretos",
+          "country": "Brazil",
+          "facility": "Fundacao Pio XII - Hospital de Cancer de Barretos - Hospital de Amor",
+          "geoPoint": {
+            "lat": -20.55722,
+            "lon": -48.56778
+          },
+          "zip": "SP 14784-400"
+        },
+        {
+          "city": "Ijuí",
+          "country": "Brazil",
+          "facility": "ONCOSITE - Centro de Pesquisa Clinica em Oncologia Ltda",
+          "geoPoint": {
+            "lat": -28.38778,
+            "lon": -53.91472
+          },
+          "zip": "98700-00"
+        },
+        {
+          "city": "Porto Alegre",
+          "country": "Brazil",
+          "facility": "Irmandade daSanta Casa de Misericordia de Porto Alegre",
+          "geoPoint": {
+            "lat": -30.03283,
+            "lon": -51.23019
+          },
+          "zip": "90050-170"
+        },
+        {
+          "city": "Porto Alegre",
+          "country": "Brazil",
+          "facility": "Hospital Sao Lucas da PUCRS",
+          "geoPoint": {
+            "lat": -30.03283,
+            "lon": -51.23019
+          },
+          "zip": "90610-000"
+        },
+        {
+          "city": "Rio de Janeiro",
+          "country": "Brazil",
+          "facility": "Instituto Nacional de Cancer - Ministrio da Sade",
+          "geoPoint": {
+            "lat": -22.90642,
+            "lon": -43.18223
+          },
+          "zip": "20231-050"
+        },
+        {
+          "city": "Panagyurishte",
+          "country": "Bulgaria",
+          "facility": "Multiprofile Hospital for Active Treatment - Uni Hospital OOD Department of Medical Oncology",
+          "geoPoint": {
+            "lat": 42.49518,
+            "lon": 24.19021
+          },
+          "zip": "4500"
+        },
+        {
+          "city": "Plovdiv",
+          "country": "Bulgaria",
+          "facility": "Complex Oncology Center - Plovdiv EOOD, First Department of Medical Oncology and Oncological Diseases in Gastroenterology",
+          "geoPoint": {
+            "lat": 42.15387,
+            "lon": 24.75001
+          },
+          "zip": "4000"
+        },
+        {
+          "city": "Sofia",
+          "country": "Bulgaria",
+          "facility": "Specialized hospital for active treatment of oncological diseases",
+          "geoPoint": {
+            "lat": 42.69751,
+            "lon": 23.32415
+          },
+          "zip": "1303"
+        },
+        {
+          "city": "Sofia",
+          "country": "Bulgaria",
+          "facility": "Multiprofile Hospital for Active Treatment Serdika EOOD Second Department of Medical Oncology",
+          "geoPoint": {
+            "lat": 42.69751,
+            "lon": 23.32415
+          },
+          "zip": "1632"
+        },
+        {
+          "city": "Hamilton",
+          "country": "Canada",
+          "facility": "Hamilton Health Sciences -Juravinski Cancer Centre",
+          "geoPoint": {
+            "lat": 43.25011,
+            "lon": -79.84963
+          },
+          "state": "Ontario",
+          "zip": "L8V 5C2"
+        },
+        {
+          "city": "Newmarket",
+          "country": "Canada",
+          "facility": "Southlake Regional Health Centre",
+          "geoPoint": {
+            "lat": 44.05011,
+            "lon": -79.46631
+          },
+          "state": "Ontario",
+          "zip": "L3Y 2P9"
+        },
+        {
+          "city": "Laval",
+          "country": "Canada",
+          "facility": "Hôpital de la Cité-de-la- Santé",
+          "geoPoint": {
+            "lat": 45.56995,
+            "lon": -73.692
+          },
+          "state": "Quebec",
+          "zip": "H7M 3L9"
+        },
+        {
+          "city": "Longueuil",
+          "country": "Canada",
+          "facility": "CISSS de la Montérégie-Centre - Hôpital Charles LeMoyne",
+          "geoPoint": {
+            "lat": 45.5152,
+            "lon": -73.46818
+          },
+          "state": "Quebec",
+          "zip": "J4V 2H1"
+        },
+        {
+          "city": "Montreal",
+          "country": "Canada",
+          "facility": "McGill University Health Centre (MUHC)",
+          "geoPoint": {
+            "lat": 45.50884,
+            "lon": -73.58781
+          },
+          "zip": "H4A 3J1"
+        },
+        {
+          "city": "Toronto",
+          "country": "Canada",
+          "facility": "University Health Network - Princess Margaret Hospital",
+          "geoPoint": {
+            "lat": 43.65333,
+            "lon": -79.38389
+          },
+          "zip": "ON M5G 2C1"
+        },
+        {
+          "city": "Temuco",
+          "country": "Chile",
+          "facility": "James Lind Centro de Investigación del Cáncer",
+          "geoPoint": {
+            "lat": -38.73628,
+            "lon": -72.59738
+          },
+          "state": "Araucania",
+          "zip": "4780000"
+        },
+        {
+          "city": "Valdivia",
+          "country": "Chile",
+          "facility": "Clinical Research Chile SpA",
+          "geoPoint": {
+            "lat": -39.81422,
+            "lon": -73.24589
+          },
+          "state": "Los Ríos Region",
+          "zip": "5090000"
+        },
+        {
+          "city": "Santiago",
+          "country": "Chile",
+          "facility": "Centro de Estudios Clínicos SAGA",
+          "geoPoint": {
+            "lat": -33.45694,
+            "lon": -70.64827
+          }
+        },
+        {
+          "city": "Santiago",
+          "country": "Chile",
+          "facility": "Clinica Alemana de Santiago",
+          "geoPoint": {
+            "lat": -33.45694,
+            "lon": -70.64827
+          }
+        },
+        {
+          "city": "Santiago",
+          "country": "Chile",
+          "facility": "Clínica Santa María",
+          "geoPoint": {
+            "lat": -33.45694,
+            "lon": -70.64827
+          }
+        },
+        {
+          "city": "Santiago",
+          "country": "Chile",
+          "facility": "Fundación Arturo López Pérez",
+          "geoPoint": {
+            "lat": -33.45694,
+            "lon": -70.64827
+          }
+        },
+        {
+          "city": "Santiago",
+          "country": "Chile",
+          "facility": "Hospital Clinico Universidad de Chile",
+          "geoPoint": {
+            "lat": -33.45694,
+            "lon": -70.64827
+          }
+        },
+        {
+          "city": "Aalborg",
+          "country": "Denmark",
+          "facility": "Aalborg University Hospital",
+          "geoPoint": {
+            "lat": 57.048,
+            "lon": 9.9187
+          },
+          "zip": "9000"
+        },
+        {
+          "city": "Næstved",
+          "country": "Denmark",
+          "facility": "Sjællands Universitetshospital",
+          "geoPoint": {
+            "lat": 55.22992,
+            "lon": 11.76092
+          },
+          "zip": "4700"
+        },
+        {
+          "city": "Sønderborg",
+          "country": "Denmark",
+          "facility": "Sønderborg Sygehus",
+          "geoPoint": {
+            "lat": 54.90896,
+            "lon": 9.78917
+          },
+          "zip": "6400"
+        },
+        {
+          "city": "Vejle",
+          "country": "Denmark",
+          "facility": "Vejle Hospital",
+          "geoPoint": {
+            "lat": 55.70927,
+            "lon": 9.5357
+          },
+          "zip": "7100"
+        },
+        {
+          "city": "Besançon",
+          "country": "France",
+          "facility": "Hopital Jean Minjoz",
+          "geoPoint": {
+            "lat": 47.24878,
+            "lon": 6.01815
+          },
+          "zip": "25030"
+        },
+        {
+          "city": "Boulogne-Billancourt",
+          "country": "France",
+          "facility": "AssAP-HP - Hopital Ambroise-Pare",
+          "geoPoint": {
+            "lat": 48.83545,
+            "lon": 2.24128
+          },
+          "zip": "92100"
+        },
+        {
+          "city": "Brest",
+          "country": "France",
+          "facility": "Hopital Morvan CHU de Brest",
+          "geoPoint": {
+            "lat": 48.39029,
+            "lon": -4.48628
+          },
+          "zip": "29200"
+        },
+        {
+          "city": "Caen",
+          "country": "France",
+          "facility": "Centre François Baclesse",
+          "geoPoint": {
+            "lat": 49.18585,
+            "lon": -0.35912
+          },
+          "zip": "14000"
+        },
+        {
+          "city": "Caen",
+          "country": "France",
+          "facility": "CHU de Caen - Hopital Cote de Nacre",
+          "geoPoint": {
+            "lat": 49.18585,
+            "lon": -0.35912
+          },
+          "zip": "14033"
+        },
+        {
+          "city": "Créteil",
+          "country": "France",
+          "facility": "Centre Hospitalier Intercommunal de Creteil (CHIC)",
+          "geoPoint": {
+            "lat": 48.79266,
+            "lon": 2.46569
+          },
+          "zip": "94000"
+        },
+        {
+          "city": "Limoges",
+          "country": "France",
+          "facility": "Centre Hospitalier Universitaire CHU De Limoges",
+          "geoPoint": {
+            "lat": 45.83362,
+            "lon": 1.24759
+          },
+          "zip": "87000"
+        },
+        {
+          "city": "Nantes",
+          "country": "France",
+          "facility": "CHU de Nantes",
+          "geoPoint": {
+            "lat": 47.21725,
+            "lon": -1.55336
+          },
+          "zip": "Cedex 01 44093"
+        },
+        {
+          "city": "Paris",
+          "country": "France",
+          "facility": "Bichat-Claude Bernard Hospital",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          },
+          "zip": "75018"
+        },
+        {
+          "city": "Reims",
+          "country": "France",
+          "facility": "CHU Reims - Hpital Maison Blanche",
+          "geoPoint": {
+            "lat": 49.26526,
+            "lon": 4.02853
+          },
+          "zip": "51092"
+        },
+        {
+          "city": "Strasbourg",
+          "country": "France",
+          "facility": "Hopital Civil / Nouvel Hopital Civil",
+          "geoPoint": {
+            "lat": 48.58392,
+            "lon": 7.74553
+          },
+          "zip": "67091"
+        },
+        {
+          "city": "Suresnes",
+          "country": "France",
+          "facility": "Hospital Foch",
+          "geoPoint": {
+            "lat": 48.87143,
+            "lon": 2.22929
+          },
+          "zip": "92150"
+        },
+        {
+          "city": "Villejuif",
+          "country": "France",
+          "facility": "Gustave Roussy",
+          "geoPoint": {
+            "lat": 48.7939,
+            "lon": 2.35992
+          },
+          "zip": "94805"
+        },
+        {
+          "city": "Batumi",
+          "country": "Georgia",
+          "facility": "High Technology Hospital Medcenter",
+          "geoPoint": {
+            "lat": 41.64077,
+            "lon": 41.6306
+          },
+          "zip": "6000"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "Todua Clinic",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "zip": "112"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "New Hospitals",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "zip": "114"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "Institute Of Clinical Oncology",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "zip": "156"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "JSC Evex Hospitals \"Caraps Medline\"",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "zip": "179"
+        },
+        {
+          "city": "Tbilisi",
+          "country": "Georgia",
+          "facility": "LTD Cancer Research Centre",
+          "geoPoint": {
+            "lat": 41.69143,
+            "lon": 44.83412
+          },
+          "zip": "186"
+        },
+        {
+          "city": "Großhansdorf",
+          "country": "Germany",
+          "facility": "LungenClinic Grosshansdorf",
+          "geoPoint": {
+            "lat": 53.66528,
+            "lon": 10.28552
+          },
+          "state": "Schleswig-Holstein",
+          "zip": "22927"
+        },
+        {
+          "city": "Bad Berka",
+          "country": "Germany",
+          "facility": "Zentralklinik Bad Berka GmbH",
+          "geoPoint": {
+            "lat": 50.89982,
+            "lon": 11.28245
+          },
+          "zip": "99437"
+        },
+        {
+          "city": "Berlin",
+          "country": "Germany",
+          "facility": "Evangelische Lungenklinik Berlin",
+          "geoPoint": {
+            "lat": 52.52437,
+            "lon": 13.41053
+          },
+          "zip": "13125"
+        },
+        {
+          "city": "Berlin",
+          "country": "Germany",
+          "facility": "Charite - Universitaetsmedizin Berlin",
+          "geoPoint": {
+            "lat": 52.52437,
+            "lon": 13.41053
+          },
+          "zip": "13353"
+        },
+        {
+          "city": "Bremen",
+          "country": "Germany",
+          "facility": "Klinikum Bremen Ost",
+          "geoPoint": {
+            "lat": 53.07582,
+            "lon": 8.80717
+          },
+          "zip": "28325"
+        },
+        {
+          "city": "Duisburg",
+          "country": "Germany",
+          "facility": "Helios St. Johannes Klinikum",
+          "geoPoint": {
+            "lat": 51.43247,
+            "lon": 6.76516
+          },
+          "zip": "74166"
+        },
+        {
+          "city": "Esslingen am Neckar",
+          "country": "Germany",
+          "facility": "Klinikum Esslingen GmbH",
+          "geoPoint": {
+            "lat": 48.73961,
+            "lon": 9.30473
+          },
+          "zip": "73730"
+        },
+        {
+          "city": "Freiburg im Breisgau",
+          "country": "Germany",
+          "facility": "Universittsklinikum Freiburg",
+          "geoPoint": {
+            "lat": 47.9959,
+            "lon": 7.85222
+          },
+          "zip": "79106"
+        },
+        {
+          "city": "Gauting",
+          "country": "Germany",
+          "facility": "Asklepios Fachklinik München-Gauting",
+          "geoPoint": {
+            "lat": 48.06919,
+            "lon": 11.37703
+          },
+          "zip": "82131"
+        },
+        {
+          "city": "Halle",
+          "country": "Germany",
+          "facility": "Krankenhaus Martha-Maria Halle gGmbH",
+          "geoPoint": {
+            "lat": 51.48158,
+            "lon": 11.97947
+          },
+          "zip": "06120"
+        },
+        {
+          "city": "Halle",
+          "country": "Germany",
+          "facility": "Universitaetsklinikum Halle Saale",
+          "geoPoint": {
+            "lat": 51.48158,
+            "lon": 11.97947
+          },
+          "zip": "06120"
+        },
+        {
+          "city": "Heidelberg",
+          "country": "Germany",
+          "facility": "Thoraxclinic Heidelberg GmbH",
+          "geoPoint": {
+            "lat": 49.40768,
+            "lon": 8.69079
+          },
+          "zip": "69126"
+        },
+        {
+          "city": "Karlsruhe",
+          "country": "Germany",
+          "facility": "Vincentius-Diakonissen-Kliniken gAG Karlsruhe",
+          "geoPoint": {
+            "lat": 49.00937,
+            "lon": 8.40444
+          },
+          "zip": "76137"
+        },
+        {
+          "city": "Kassel",
+          "country": "Germany",
+          "facility": "Klinikum Kassel - Medizinische Klinik IV",
+          "geoPoint": {
+            "lat": 51.31667,
+            "lon": 9.5
+          },
+          "zip": "34125"
+        },
+        {
+          "city": "Löwenstein",
+          "country": "Germany",
+          "facility": "Klinik Loewenstein gGmbH",
+          "geoPoint": {
+            "lat": 49.09558,
+            "lon": 9.38
+          },
+          "zip": "74245"
+        },
+        {
+          "city": "Mannheim",
+          "country": "Germany",
+          "facility": "Universitaetsmedizin Mannheim",
+          "geoPoint": {
+            "lat": 49.4891,
+            "lon": 8.46694
+          },
+          "zip": "68167"
+        },
+        {
+          "city": "München",
+          "country": "Germany",
+          "facility": "Staedtisches Klinikum München - Bogenhausen",
+          "geoPoint": {
+            "lat": 51.60698,
+            "lon": 13.31243
+          },
+          "zip": "81925"
+        },
+        {
+          "city": "Offenbach",
+          "country": "Germany",
+          "facility": "Sana Klinikum Offenbach",
+          "geoPoint": {
+            "lat": 50.10061,
+            "lon": 8.76647
+          },
+          "zip": "63069"
+        },
+        {
+          "city": "Debrecen",
+          "country": "Hungary",
+          "facility": "Debreceni Egyetem - Klinikai Kozpont",
+          "geoPoint": {
+            "lat": 47.53167,
+            "lon": 21.62444
+          },
+          "zip": "4032"
+        },
+        {
+          "city": "Farkasgyepű",
+          "country": "Hungary",
+          "facility": "Veszprem Megyei Tudogyogyintezet Farkasgyepu",
+          "geoPoint": {
+            "lat": 47.2,
+            "lon": 17.63333
+          },
+          "zip": "8582"
+        },
+        {
+          "city": "Kecskemét",
+          "country": "Hungary",
+          "facility": "Bacs-Kiskun County Hospital",
+          "geoPoint": {
+            "lat": 46.90618,
+            "lon": 19.69128
+          },
+          "zip": "6000"
+        },
+        {
+          "city": "Székesfehérvár",
+          "country": "Hungary",
+          "facility": "Fejér Megyei Szent György Egyetemi Oktató Kórház",
+          "geoPoint": {
+            "lat": 47.18995,
+            "lon": 18.41034
+          },
+          "zip": "8000"
+        },
+        {
+          "city": "Szolnok",
+          "country": "Hungary",
+          "facility": "Hetenyi G Korhaz, Onkologiai Kozpont",
+          "geoPoint": {
+            "lat": 47.18066,
+            "lon": 20.19835
+          },
+          "zip": "5004"
+        },
+        {
+          "city": "Törökbálint",
+          "country": "Hungary",
+          "facility": "Pulmonology Hospital Torokbalint",
+          "geoPoint": {
+            "lat": 47.42931,
+            "lon": 18.91356
+          },
+          "zip": "2045"
+        },
+        {
+          "city": "Haifa",
+          "country": "Israel",
+          "facility": "Rambam Health Care Campu",
+          "geoPoint": {
+            "lat": 32.81303,
+            "lon": 34.99928
+          },
+          "zip": "3109601"
+        },
+        {
+          "city": "Jerusalem",
+          "country": "Israel",
+          "facility": "Shaare Zedek Medical Center",
+          "geoPoint": {
+            "lat": 31.76904,
+            "lon": 35.21633
+          },
+          "zip": "9103102"
+        },
+        {
+          "city": "Petah Tikva",
+          "country": "Israel",
+          "facility": "Rabin Medical Center",
+          "geoPoint": {
+            "lat": 32.0888,
+            "lon": 34.88666
+          },
+          "zip": "49100"
+        },
+        {
+          "city": "Ramat Gan",
+          "country": "Israel",
+          "facility": "The Chaim Sheba Medical Center",
+          "geoPoint": {
+            "lat": 32.08227,
+            "lon": 34.81065
+          }
+        },
+        {
+          "city": "Tel Aviv",
+          "country": "Israel",
+          "facility": "Tel Aviv Sourasky Medical Center",
+          "geoPoint": {
+            "lat": 32.08088,
+            "lon": 34.78057
+          },
+          "zip": "6423906"
+        },
+        {
+          "city": "Alessandria",
+          "country": "Italy",
+          "facility": "A.O. SS. Antonio e Biagio e Cesare Arrigo di Alessandria",
+          "geoPoint": {
+            "lat": 44.90924,
+            "lon": 8.61007
+          },
+          "zip": "15121"
+        },
+        {
+          "city": "Ancona",
+          "country": "Italy",
+          "facility": "Azienda Ospedaliero Universitaria delle Marche",
+          "geoPoint": {
+            "lat": 43.60717,
+            "lon": 13.5103
+          },
+          "zip": "60126"
+        },
+        {
+          "city": "Aviano",
+          "country": "Italy",
+          "facility": "IRCCS Centro di Riferimento Oncologico",
+          "geoPoint": {
+            "lat": 46.07056,
+            "lon": 12.59472
+          },
+          "zip": "33081"
+        },
+        {
+          "city": "Bologna",
+          "country": "Italy",
+          "facility": "IRCCS Azienda Ospedaliero-Universitaria di Bologna Policlinico S. Orsola Malpighi Oncologia medica",
+          "geoPoint": {
+            "lat": 44.49381,
+            "lon": 11.33875
+          },
+          "zip": "40138"
+        },
+        {
+          "city": "Catania",
+          "country": "Italy",
+          "facility": "Azienda Ospedaliera Univ. Policlinico G Rodolico San Marco",
+          "geoPoint": {
+            "lat": 37.49223,
+            "lon": 15.07041
+          },
+          "zip": "95125"
+        },
+        {
+          "city": "Cuneo",
+          "country": "Italy",
+          "facility": "A.O. Santa Croce e Carle, Ospedale Carle",
+          "geoPoint": {
+            "lat": 44.39071,
+            "lon": 7.54828
+          },
+          "zip": "12100"
+        },
+        {
+          "city": "Florence",
+          "country": "Italy",
+          "facility": "AOU Careggi",
+          "geoPoint": {
+            "lat": 43.77925,
+            "lon": 11.24626
+          },
+          "zip": "50134"
+        },
+        {
+          "city": "Genova",
+          "country": "Italy",
+          "facility": "ASL 3 Genovese Oncologia Medica Villa Scassi",
+          "geoPoint": {
+            "lat": 45.21604,
+            "lon": 11.87211
+          },
+          "zip": "16149"
+        },
+        {
+          "city": "Milan",
+          "country": "Italy",
+          "facility": "IRCCS Istituto Clinico Humanitas - Cancer Center",
+          "geoPoint": {
+            "lat": 45.46427,
+            "lon": 9.18951
+          },
+          "zip": "20089"
+        },
+        {
+          "city": "Naples",
+          "country": "Italy",
+          "facility": "Universita degli Studi della Campania Luigi Vanvitelli",
+          "geoPoint": {
+            "lat": 40.85216,
+            "lon": 14.26811
+          },
+          "zip": "80138"
+        },
+        {
+          "city": "Novara",
+          "country": "Italy",
+          "facility": "Ospedale Maggiore di Novara",
+          "geoPoint": {
+            "lat": 45.44694,
+            "lon": 8.62118
+          },
+          "zip": "28100"
+        },
+        {
+          "city": "Orbassano",
+          "country": "Italy",
+          "facility": "Azienda Ospedaliero-Universitaria San Luigi Gonzaga",
+          "geoPoint": {
+            "lat": 45.00547,
+            "lon": 7.53813
+          },
+          "zip": "10043"
+        },
+        {
+          "city": "Padova",
+          "country": "Italy",
+          "facility": "Oncologia Medica II Istituto Oncologico Veneto IRCCS",
+          "geoPoint": {
+            "lat": 45.50094,
+            "lon": 9.23458
+          },
+          "zip": "35128"
+        },
+        {
+          "city": "Piacenza",
+          "country": "Italy",
+          "facility": "Azienda USL di Piacenza",
+          "geoPoint": {
+            "lat": 45.05242,
+            "lon": 9.69342
+          },
+          "zip": "29121"
+        },
+        {
+          "city": "Rionero in Vulture",
+          "country": "Italy",
+          "facility": "Irccs-Crob",
+          "geoPoint": {
+            "lat": 40.92328,
+            "lon": 15.6711
+          },
+          "zip": "85028"
+        },
+        {
+          "city": "Roma",
+          "country": "Italy",
+          "facility": "Fondazione Policlinico Universitario Campus Bio-Medico",
+          "geoPoint": {
+            "lat": 44.99364,
+            "lon": 11.10642
+          },
+          "zip": "00128"
+        },
+        {
+          "city": "Roma",
+          "country": "Italy",
+          "facility": "IFO Regina Elena",
+          "geoPoint": {
+            "lat": 44.99364,
+            "lon": 11.10642
+          },
+          "zip": "00128"
+        },
+        {
+          "city": "Siena",
+          "country": "Italy",
+          "facility": "Azienda Ospedaliera Univ. Senese Policlinico Le Scotte",
+          "geoPoint": {
+            "lat": 43.31822,
+            "lon": 11.33064
+          },
+          "zip": "53100"
+        },
+        {
+          "city": "Sondrio",
+          "country": "Italy",
+          "facility": "ASST Valtellina e Alto Lario Ospedale di Sondrio",
+          "geoPoint": {
+            "lat": 46.16852,
+            "lon": 9.87134
+          },
+          "zip": "23100"
+        },
+        {
+          "city": "Varese",
+          "country": "Italy",
+          "facility": "ASST Sette Laghi",
+          "geoPoint": {
+            "lat": 45.82058,
+            "lon": 8.82511
+          },
+          "zip": "21100"
+        },
+        {
+          "city": "Hirosaki",
+          "country": "Japan",
+          "facility": "Hirosaki University Hospital",
+          "geoPoint": {
+            "lat": 40.59306,
+            "lon": 140.4725
+          },
+          "state": "Aomori",
+          "zip": "036-8563"
+        },
+        {
+          "city": "Fukuoka",
+          "country": "Japan",
+          "facility": "Kyushu University Hospital",
+          "geoPoint": {
+            "lat": 33.6,
+            "lon": 130.41667
+          },
+          "state": "Fukuoka",
+          "zip": "812-8582"
+        },
+        {
+          "city": "Kobe",
+          "country": "Japan",
+          "facility": "Kobe City Medical Center General Hospital",
+          "geoPoint": {
+            "lat": 34.6913,
+            "lon": 135.183
+          },
+          "state": "Hyōgo",
+          "zip": "650-0047"
+        },
+        {
+          "city": "Kanazawa",
+          "country": "Japan",
+          "facility": "Kanazawa University Hospital",
+          "geoPoint": {
+            "lat": 36.6,
+            "lon": 136.61667
+          },
+          "state": "Ishikawa-ken",
+          "zip": "920-8641"
+        },
+        {
+          "city": "Sendai",
+          "country": "Japan",
+          "facility": "Sendai Kousei Hospital",
+          "geoPoint": {
+            "lat": 38.26667,
+            "lon": 140.86667
+          },
+          "state": "Miyagi",
+          "zip": "980-0873"
+        },
+        {
+          "city": "Kurashiki",
+          "country": "Japan",
+          "facility": "Ohara HealthCare Foundation Kurashiki Central Hospital",
+          "geoPoint": {
+            "lat": 34.58333,
+            "lon": 133.76667
+          },
+          "state": "Okayama-ken",
+          "zip": "710-8602"
+        },
+        {
+          "city": "Habikino",
+          "country": "Japan",
+          "facility": "Osaka Habikino Medical Center",
+          "geoPoint": {
+            "lat": 34.55276,
+            "lon": 135.59097
+          },
+          "state": "Osaka"
+        },
+        {
+          "city": "Hirakata-shi",
+          "country": "Japan",
+          "facility": "Kansai Medical University Hospital",
+          "state": "Osaka",
+          "zip": "573-1191"
+        },
+        {
+          "city": "Izumi",
+          "country": "Japan",
+          "facility": "Izumi City General Hospital",
+          "geoPoint": {
+            "lat": 34.48333,
+            "lon": 135.43333
+          },
+          "state": "Osaka",
+          "zip": "594-0073"
+        },
+        {
+          "city": "Izumi",
+          "country": "Japan",
+          "facility": "Kanagawa Cancer Center",
+          "geoPoint": {
+            "lat": 34.48333,
+            "lon": 135.43333
+          },
+          "state": "Osaka",
+          "zip": "594-0073"
+        },
+        {
+          "city": "Kishiwada",
+          "country": "Japan",
+          "facility": "Kishiwada City Hospital",
+          "geoPoint": {
+            "lat": 34.46667,
+            "lon": 135.36667
+          },
+          "state": "Osaka",
+          "zip": "596-8501"
+        },
+        {
+          "city": "Bunkyō-Ku",
+          "country": "Japan",
+          "facility": "Tokyo Metropolitan Cancer and Infectious Diseases Center Komagome Hospital",
+          "state": "Tokyo"
+        },
+        {
+          "city": "Koto-Ku",
+          "country": "Japan",
+          "facility": "The Cancer Institute Hospital Of JFCR",
+          "state": "Tokyo",
+          "zip": "135-8550"
+        },
+        {
+          "city": "Shinjuku-Ku",
+          "country": "Japan",
+          "facility": "Center Hospital of the National Center for Global Health and Medicine",
+          "state": "Tokyo",
+          "zip": "162-8655"
+        },
+        {
+          "city": "Bialystok",
+          "country": "Poland",
+          "facility": "II Klinika Chorob Pluc i Gruzlicy",
+          "geoPoint": {
+            "lat": 53.13333,
+            "lon": 23.16433
+          },
+          "zip": "15-569"
+        },
+        {
+          "city": "Gdynia",
+          "country": "Poland",
+          "facility": "Szpitale Pomorskie Sp. z o.o., Oddzial Onkologii K",
+          "geoPoint": {
+            "lat": 54.51889,
+            "lon": 18.53188
+          },
+          "zip": "81-519"
+        },
+        {
+          "city": "Lodz",
+          "country": "Poland",
+          "facility": "Wojewódzkie Wielospecjalistyczne Centrum Onkologii",
+          "geoPoint": {
+            "lat": 51.77058,
+            "lon": 19.47395
+          },
+          "zip": "93-513"
+        },
+        {
+          "city": "Lublin",
+          "country": "Poland",
+          "facility": "Specjalistyczna Praktyka Lekarska Slawomir Mandziuka",
+          "geoPoint": {
+            "lat": 51.25058,
+            "lon": 22.57009
+          },
+          "zip": "20-093"
+        },
+        {
+          "city": "Prabuty",
+          "country": "Poland",
+          "facility": "Szpital Specjalistyczny w Prabutach Sp. z o.o",
+          "geoPoint": {
+            "lat": 53.755,
+            "lon": 19.20547
+          },
+          "zip": "82-550"
+        },
+        {
+          "city": "Rzeszów",
+          "country": "Poland",
+          "facility": "Mrukmed. Lekarz Beata Madej-Mruk i Partner. Sp.p",
+          "geoPoint": {
+            "lat": 50.04132,
+            "lon": 21.99901
+          },
+          "zip": "35-021"
+        },
+        {
+          "city": "Tomaszów Mazowiecki",
+          "country": "Poland",
+          "facility": "Specjalistyczny Szpital Onkologiczny NU-MED sp. Z",
+          "geoPoint": {
+            "lat": 51.53131,
+            "lon": 20.00855
+          },
+          "zip": "97-200"
+        },
+        {
+          "city": "Baia Mare",
+          "country": "Romania",
+          "facility": "Sc Oncopremium Team Srl",
+          "geoPoint": {
+            "lat": 47.65729,
+            "lon": 23.56808
+          },
+          "zip": "020945"
+        },
+        {
+          "city": "Cluj-Napoca",
+          "country": "Romania",
+          "facility": "Medisprof srl",
+          "geoPoint": {
+            "lat": 46.76667,
+            "lon": 23.6
+          },
+          "zip": "400641"
+        },
+        {
+          "city": "Craiova",
+          "country": "Romania",
+          "facility": "Oncolab SRL",
+          "geoPoint": {
+            "lat": 44.31667,
+            "lon": 23.8
+          },
+          "zip": "200385"
+        },
+        {
+          "city": "Craiova",
+          "country": "Romania",
+          "facility": "Centrul de Oncologie Sfantu Nectarie",
+          "geoPoint": {
+            "lat": 44.31667,
+            "lon": 23.8
+          },
+          "zip": "200746"
+        },
+        {
+          "city": "Ovidiu",
+          "country": "Romania",
+          "facility": "Ovidius Clinical Hospital",
+          "geoPoint": {
+            "lat": 44.258,
+            "lon": 28.56083
+          },
+          "zip": "9005900"
+        },
+        {
+          "city": "Timișoara",
+          "country": "Romania",
+          "facility": "Oncocenter Oncologie clinica S.R.L",
+          "geoPoint": {
+            "lat": 45.75372,
+            "lon": 21.22571
+          },
+          "zip": "300166"
+        },
+        {
+          "city": "Cheongju-si",
+          "country": "South Korea",
+          "facility": "Chungbuk National University Hospital",
+          "geoPoint": {
+            "lat": 36.63722,
+            "lon": 127.48972
+          },
+          "zip": "28644"
+        },
+        {
+          "city": "Gyeonggi-do",
+          "country": "South Korea",
+          "facility": "CHA Bundang Medical Center, CHA University",
+          "geoPoint": {
+            "lat": 37.58944,
+            "lon": 126.76917
+          },
+          "zip": "13496"
+        },
+        {
+          "city": "Gyeonggi-do",
+          "country": "South Korea",
+          "facility": "The Catholic University of Korea, St.Vincents Hospital",
+          "geoPoint": {
+            "lat": 37.58944,
+            "lon": 126.76917
+          },
+          "zip": "16247"
+        },
+        {
+          "city": "Incheon",
+          "country": "South Korea",
+          "facility": "Gachon University Gil Medical Center",
+          "geoPoint": {
+            "lat": 37.45646,
+            "lon": 126.70515
+          },
+          "zip": "21565"
+        },
+        {
+          "city": "Incheon",
+          "country": "South Korea",
+          "facility": "Inha University Hospital",
+          "geoPoint": {
+            "lat": 37.45646,
+            "lon": 126.70515
+          },
+          "zip": "22332"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Kangbuk Samsung Hospital",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "03181"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Asan Medical Center",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "05505"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "The Catholic University of Korea, Seoul St. Mary's Hospital",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "06591"
+        },
+        {
+          "city": "Seoul",
+          "country": "South Korea",
+          "facility": "Seoul Metropolitan Government-Seoul National University Boramae Medical Center",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          },
+          "zip": "07061"
+        },
+        {
+          "city": "Badalona",
+          "country": "Spain",
+          "facility": "Institut Català d Oncologia (ICO) - Hospital Germans Trias i Pujol",
+          "geoPoint": {
+            "lat": 41.45004,
+            "lon": 2.24741
+          },
+          "state": "Barcelona",
+          "zip": "08916"
+        },
+        {
+          "city": "L'Hospitalet de Llobregat",
+          "country": "Spain",
+          "facility": "Institut Catala d'Oncologia (ICO) - Hospital Duran i Reynals",
+          "geoPoint": {
+            "lat": 41.35967,
+            "lon": 2.10028
+          },
+          "state": "Barcelona",
+          "zip": "08908"
+        },
+        {
+          "city": "Santander",
+          "country": "Spain",
+          "facility": "Hospital Universitario Marqués de Valdecilla",
+          "geoPoint": {
+            "lat": 43.46589,
+            "lon": -3.80493
+          },
+          "state": "Cantabria",
+          "zip": "39008"
+        },
+        {
+          "city": "Las Palmas de Gran Canaria",
+          "country": "Spain",
+          "facility": "Complejo Hospitalario Materno-Insular de Gran Canaria",
+          "geoPoint": {
+            "lat": 28.10178,
+            "lon": -15.41573
+          },
+          "state": "Gran Canaria",
+          "zip": "35016"
+        },
+        {
+          "city": "Pamplona",
+          "country": "Spain",
+          "facility": "Clínica Universidad de Navarra",
+          "geoPoint": {
+            "lat": 42.81687,
+            "lon": -1.64323
+          },
+          "state": "Navarre",
+          "zip": "31008"
+        },
+        {
+          "city": "Vigo",
+          "country": "Spain",
+          "facility": "Complexo Hospitalario Universitario De Vigo (CHUVI) - Hospital Xeral",
+          "geoPoint": {
+            "lat": 42.23282,
+            "lon": -8.72264
+          },
+          "state": "Pontevedra",
+          "zip": "36312"
+        },
+        {
+          "city": "A Coruña",
+          "country": "Spain",
+          "facility": "Hospital Teresa Herrera C.H.U.A.",
+          "geoPoint": {
+            "lat": 43.37135,
+            "lon": -8.396
+          },
+          "zip": "15009"
+        },
+        {
+          "city": "Barcelona",
+          "country": "Spain",
+          "facility": "Hospital Universitari Vall d'Hebron",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          },
+          "zip": "08035"
+        },
+        {
+          "city": "Córdoba",
+          "country": "Spain",
+          "facility": "Hospital Universitario Reina Sofía",
+          "geoPoint": {
+            "lat": 37.89155,
+            "lon": -4.77275
+          },
+          "zip": "14004"
+        },
+        {
+          "city": "Lugo",
+          "country": "Spain",
+          "facility": "Hospital Universitario Lucus Augusti",
+          "geoPoint": {
+            "lat": 43.00992,
+            "lon": -7.55602
+          },
+          "zip": "27003"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario La Paz",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28006"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital General Universitario Gregorio Marañón",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28007"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Clínica Universidad de Navarra",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28027"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "MD Anderson Cancer Center",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28033"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario Ramón y Cajal",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28034"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Clínico San Carlos",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28040"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario Fundación Jimenez Díaz",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28040"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario 12 de Octubre",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28041"
+        },
+        {
+          "city": "Madrid",
+          "country": "Spain",
+          "facility": "Hospital Universitario HM Sanchinarro",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          },
+          "zip": "28050"
+        },
+        {
+          "city": "Málaga",
+          "country": "Spain",
+          "facility": "Hospital Regional Universitario Málaga Hospital Civil",
+          "geoPoint": {
+            "lat": 36.72016,
+            "lon": -4.42034
+          },
+          "zip": "29010"
+        },
+        {
+          "city": "Seville",
+          "country": "Spain",
+          "facility": "Hospital Universitario Virgen del Rocío",
+          "geoPoint": {
+            "lat": 37.38283,
+            "lon": -5.97317
+          },
+          "zip": "41013"
+        },
+        {
+          "city": "Valencia",
+          "country": "Spain",
+          "facility": "Hospital Universitari i Politècnic La Fe",
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          },
+          "zip": "46026"
+        },
+        {
+          "city": "Valladolid",
+          "country": "Spain",
+          "facility": "Hospital Clínico Universitario de Valladolid",
+          "geoPoint": {
+            "lat": 41.65541,
+            "lon": -4.72353
+          },
+          "zip": "47003"
+        },
+        {
+          "city": "Zaragoza",
+          "country": "Spain",
+          "facility": "Hospital Clínico Universitario Lozano Bleza",
+          "geoPoint": {
+            "lat": 41.65606,
+            "lon": -0.87734
+          },
+          "zip": "50009"
+        },
+        {
+          "city": "Basel",
+          "country": "Switzerland",
+          "facility": "University Hospital Basel",
+          "geoPoint": {
+            "lat": 47.55839,
+            "lon": 7.57327
+          },
+          "zip": "4031"
+        },
+        {
+          "city": "Bellinzona",
+          "country": "Switzerland",
+          "facility": "Istituto Oncologico della Svizzera Italiana",
+          "geoPoint": {
+            "lat": 46.19278,
+            "lon": 9.01703
+          },
+          "zip": "6500"
+        },
+        {
+          "city": "Frauenfeld",
+          "country": "Switzerland",
+          "facility": "Spital Thurgau - Kantonspital Frauenfeld",
+          "geoPoint": {
+            "lat": 47.55776,
+            "lon": 8.89893
+          },
+          "zip": "8501"
+        },
+        {
+          "city": "Lausanne",
+          "country": "Switzerland",
+          "facility": "Centre Hospitalier Universitaire Vaudois",
+          "geoPoint": {
+            "lat": 46.516,
+            "lon": 6.63282
+          },
+          "zip": "1011"
+        },
+        {
+          "city": "Liestal",
+          "country": "Switzerland",
+          "facility": "Kantonsspital Baselland",
+          "geoPoint": {
+            "lat": 47.48455,
+            "lon": 7.73446
+          },
+          "zip": "4410"
+        },
+        {
+          "city": "Münsterlingen",
+          "country": "Switzerland",
+          "facility": "Spital Thurgau - Kantonsspital Muensterlingen",
+          "geoPoint": {
+            "lat": 47.63197,
+            "lon": 9.23271
+          },
+          "zip": "8596"
+        },
+        {
+          "city": "Villars-sur-Glâne",
+          "country": "Switzerland",
+          "facility": "HFR Freiburg Kantonsspital",
+          "geoPoint": {
+            "lat": 46.79054,
+            "lon": 7.11717
+          },
+          "zip": "1752"
+        },
+        {
+          "city": "Dalin",
+          "country": "Taiwan",
+          "facility": "Buddhist Dalin Tzu Chi Hospital",
+          "geoPoint": {
+            "lat": 22.59516,
+            "lon": 120.30341
+          },
+          "state": "Chiayi",
+          "zip": "622401"
+        },
+        {
+          "city": "Chang-hua",
+          "country": "Taiwan",
+          "facility": "Changhua Christian Hospital",
+          "geoPoint": {
+            "lat": 24.07327,
+            "lon": 120.56276
+          },
+          "zip": "500"
+        },
+        {
+          "city": "Kaohsiung City",
+          "country": "Taiwan",
+          "facility": "Kaohsiung Chang Gung Memorial Hospital",
+          "geoPoint": {
+            "lat": 22.61626,
+            "lon": 120.31333
+          },
+          "zip": "83301"
+        },
+        {
+          "city": "Taipei",
+          "country": "Taiwan",
+          "facility": "National Taiwan University Cancer Center",
+          "geoPoint": {
+            "lat": 25.05306,
+            "lon": 121.52639
+          },
+          "zip": "106"
+        },
+        {
+          "city": "Taoyuan",
+          "country": "Taiwan",
+          "facility": "Linkou Chang Gung Memorial Hospital",
+          "geoPoint": {
+            "lat": 24.99368,
+            "lon": 121.29696
+          },
+          "zip": "333"
+        },
+        {
+          "city": "Seyhan",
+          "country": "Turkey (Türkiye)",
+          "facility": "Medicalpark Seyhan Hospital",
+          "geoPoint": {
+            "lat": 36.98747,
+            "lon": 35.30592
+          },
+          "state": "Adana",
+          "zip": "01140"
+        },
+        {
+          "city": "Çankaya",
+          "country": "Turkey (Türkiye)",
+          "facility": "Liv Hospital Ankara",
+          "geoPoint": {
+            "lat": 39.9179,
+            "lon": 32.86268
+          },
+          "state": "Ankara",
+          "zip": "06680"
+        },
+        {
+          "city": "Bağcılar",
+          "country": "Turkey (Türkiye)",
+          "facility": "Bagcilar Medipol Mega University Hospital",
+          "geoPoint": {
+            "lat": 41.03903,
+            "lon": 28.85671
+          },
+          "state": "Istanbul",
+          "zip": "34214"
+        },
+        {
+          "city": "Kadıköy",
+          "country": "Turkey (Türkiye)",
+          "facility": "Goztepe Prof. Dr. Suleyman Yalcin City Hospital",
+          "geoPoint": {
+            "lat": 41.13658,
+            "lon": 28.36417
+          },
+          "state": "Istanbul",
+          "zip": "34722"
+        },
+        {
+          "city": "İzmit",
+          "country": "Turkey (Türkiye)",
+          "facility": "Kocaeli University Hospital",
+          "geoPoint": {
+            "lat": 40.76499,
+            "lon": 29.92928
+          },
+          "state": "Kocaeli",
+          "zip": "41380"
+        },
+        {
+          "city": "Belfast",
+          "country": "United Kingdom",
+          "facility": "Belfast Health and Social Care Trust",
+          "geoPoint": {
+            "lat": 54.59682,
+            "lon": -5.92541
+          },
+          "zip": "BT9 7AB"
+        },
+        {
+          "city": "Harlow",
+          "country": "United Kingdom",
+          "facility": "The Princess Alexandra Hospital",
+          "geoPoint": {
+            "lat": 51.77655,
+            "lon": 0.11158
+          },
+          "zip": "CM20 1QX"
+        },
+        {
+          "city": "London",
+          "country": "United Kingdom",
+          "facility": "Guys and St Thomas NHS Foundation Trust",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          },
+          "zip": "SE1 9RT"
+        },
+        {
+          "city": "Manchester",
+          "country": "United Kingdom",
+          "facility": "The Christie NHS Foundation Trust",
+          "geoPoint": {
+            "lat": 53.48095,
+            "lon": -2.23743
+          },
+          "zip": "M20 4BX"
+        },
+        {
+          "city": "Metropolitan Borough of Wirral",
+          "country": "United Kingdom",
+          "facility": "Clatterbridge Hospital",
+          "geoPoint": {
+            "lat": 53.37616,
+            "lon": -3.10501
+          },
+          "zip": "CH63 4JY"
+        },
+        {
+          "city": "Nottingham",
+          "country": "United Kingdom",
+          "facility": "Nottingham University Hospitals NHS Trust",
+          "geoPoint": {
+            "lat": 52.9536,
+            "lon": -1.15047
+          },
+          "zip": "NG5 1PB"
+        },
+        {
+          "city": "Wolverhampton",
+          "country": "United Kingdom",
+          "facility": "The Royal Wolverhampton NHS Trust",
+          "geoPoint": {
+            "lat": 52.58547,
+            "lon": -2.12296
+          },
+          "zip": "WV10 0QP"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Multicenter, open-label, randomized, controlled phase III clinical trial to evaluate and compare the activity and safety of two experimental arms consisting of lurbinectedin as single agent (Group A) or the combination of lurbinectedin with irinotecan (Group B) versus Investigator's Choice (topotecan or irinotecan) as control arm (Group C), in Small-cell Lung Cancer (SCLC) patients who failed one prior platinum-containing line.",
+      "detailedDescription": "Approximately 705 Adult SCLC patients with Eastern Cooperative Oncology Group (ECOG) performance status (PS) ≤ 2 who have failed one prior platinum-containing line with CTFI ≥ 30 days and controlled asymptomatic and pretreated Central Nervous System metastases will be enrolled and assigned to each treatment arm.\n\nCentral randomization will be implemented; patients will be assigned to each treatment arm at a 1:1:1 ratio.\n\nAn Independent Data Monitoring Committee (IDMC) will oversee the conduct of the study. The IDMC should have access to unblinded efficacy and safety data throughout the trial to enable timely and informed judgments about risks and benefits."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Multicenter, open-label, randomized, controlled",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 705,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Voluntary written informed consent of the patient obtained before any study-specific procedure\n2. Age≥18 years\n3. Histologically or cytologically confirmed diagnosis of SCLC.\n4. One prior line of platinum-containing chemotherapy with/without anti-PD-1 or anti-PD-L1 (Note: at least 70% of patients included in the study have to be pretreated with anti-PD-1 or anti-PD-L1)\n5. Chemotherapy-free interval (CTFI, time from the last dose of first-line platinum-containing chemotherapy to the occurrence of progressive disease) ≥ 30 days (independent of the immunotherapy maintenance, if applicable)\n6. Patients with history of Central Nervous System (CNS) metastases can participate provided they are pretreated and radiologically stable (i.e., without evidence of progression) for at least 4 weeks by repeated imaging (note: repeated imaging should be performed during study screening), asymptomatic, and without requirement of steroid treatment for at least 7 days before the first dose of study treatment\n7. Eastern Cooperative Oncology Group (ECOG) PS ≤ 2\n8. Adequate hematological, renal, metabolic and hepatic function:\n\n   1. Hemoglobin ≥ 9.0 g/dL \\[patients may have received prior red blood cell (RBC) transfusion, if clinically indicated\\]; absolute neutrophil count (ANC) ≥ 2.0 x 10\\^9/L, and platelet count ≥ 100 x 10\\^9/L.\n   2. Alanine aminotransferase (ALT) and aspartate aminotransferase (AST) ≤ 3.0 x upper limit of normal (ULN).\n   3. Total bilirubin ≤ 1.5 x ULN or direct bilirubin ≤ ULN.\n   4. Albumin ≥ 3.0 g/dL.\n   5. Calculated creatinine clearance (CrCL) ≥ 30 mL/min (using Cockcroft and Gault's formula).\n9. At least three weeks since last prior antineoplastic treatment and recovery to grade ≤ 1 from any adverse event (AE) related to previous anticancer treatment (excluding sensory neuropathy, immune-related hypothyroidism, anemia, asthenia and alopecia, all grade ≤ 2) according to the National Cancer InstituteCommon Terminology Criteria for Adverse Events (NCICTCAE) v.5.\n10. Prior radiotherapy (RT): At least two weeks since completion of prophylactic cranial irradiation (PCI), and to any other site not previously specified.\n11. Evidence of non-childbearing status for women of childbearing potential (WOCBP). WOCBP must agree to use a highly effective contraceptive measure up to seven months after treatment discontinuation. Fertile male patients with WOCBP partners should use condoms during treatment and for four months following the last investigational medicinal product (IMP) dose.\n\nExclusion Criteria:\n\n1. Platinum-naïve patients or patients pretreated with more than one prior chemotherapy regimen (including patients re-challenged with same initial regimen).\n2. Prior treatment with lurbinectedin, trabectedin, PM14, or topoisomerase I inhibitors (irinotecan, topotecan, etc.).\n3. Active or untreated CNS metastases and/or carcinomatous meningitis.\n4. Patients with limited-stage disease who are candidates for local or regional therapy, including PCI, thoracic RT or both, must have been offered that option and completed treatment or refused it prior to randomization.\n5. Concomitant diseases/conditions:\n\n   1. History or presence of unstable angina, myocardial infarction, congestive heart failure, or clinically significant valvular heart disease within last year.\n   2. Symptomatic arrhythmia or any uncontrolled arrhythmia requiring ongoing treatment.\n   3. Ongoing chronic alcohol consumption or cirrhosis with Child-Pugh score B or C.\n   4. Known Gilbert's disease.\n   5. Active uncontrolled infection. Serious non-healing wound, ulcer or bone fracture. Presence of external drainages.\n   6. Ongoing, treatment-requiring, non-neoplastic chronic liver disease of any origin. For Hepatitis B, this includes positive tests for both Hepatitis B surface antigen (HBsAg) and quantitative Hepatitis B polymerase chain reaction (PCR). For Hepatitis C, this includes positive tests for both Hepatitis C antibody and quantitative Hepatitis C PCR. Subjects taking hepatitis related antiviral therapy within six months prior to the first dose of study drugs will also be excluded.\n   7. Intermittent or continuous oxygen requirement within two weeks prior to randomization. Patients with confirmed or suspected diagnosis of diffuse interstitial lung disease or pulmonary fibrosis.\n   8. Patients with a second invasive malignancy treated with chemotherapy and/or RT. Patients with a previous malignancy that was completely resected with curative intention three or more years prior to randomization, except treated in situ carcinoma of the cervix, basal or squamous cell skin carcinoma, and in situ transitional cell bladder carcinoma and who has been continuously in remission since then will be permitted.\n   9. Limitation of the patient's ability to comply with the treatment or to follow the protocol.\n   10. Documented or suspected invasive fungal infections requiring systemic treatment within 12 weeks of randomization.\n   11. Known human immunodeficiency virus (HIV) infection.\n   12. Any past or present chronic inflammatory colon and/or liver disease, past intestinal obstruction, pseudo or subocclusion or paralysis.\n   13. Evident symptomatic pleural or cardiac effusion rapidly increasing and/or necessitating prompt local treatment within seven days.\n   14. Any other major illness that, in the Investigator's judgment, will substantially increase the risk associated with the patient's participation in this study (e.g.; COVID-19 disease).\n6. RT in more than 35% of the bone marrow.\n7. History of previous bone marrow and/or stem cell transplantation and allogenic transplant.\n8. Patient has received a live or live-attenuated vaccine within 30 days before the first dose of study intervention. Administration of inactivated vaccines is allowed.\n9. Impending need for RT (e.g., painful bone metastasis and/or risk of spinal cord compression).\n10. History of allergy or hypersensitivity to any of the study drugs or any of their excipients.\n11. Women who are pregnant or breast feeding and fertile patients (men and women) who are not able to use a highly effective method of contraception",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Clinical Trial of Lurbinectedin as Single-agent or in Combination With Irinotecan Versus Topotecan or Irinotecan in Patients With Relapsed Small-cell Lung Cancer (LAGOON)",
+      "nctId": "NCT05153239",
+      "officialTitle": "A Randomized, Multicenter, Open-label, Phase III Study of Lurbinectedin Single-Agent or Lurbinectedin in Combination With Irinotecan Versus Investigator's Choice (Topotecan or Irinotecan) in Relapsed Small Cell Lung Cancer Patients (LAGOON Trial)",
+      "orgStudyIdInfo": {
+        "id": "PM1183-C-008-21"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "PharmaMar"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Overall survival (OS) will be calculated from the date of randomization to the date of death or last contact (in this case, survival will be censored on that date).",
+          "measure": "Overall survival",
+          "timeFrame": "From the date of randomization to the date of death or last contact, up to 39 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Progression-free survival (PFS) will be calculated from the date of randomization to the date of documented progression per RECIST v.1.1 (Progressive disease is declared when there is an increase in sum of target disease ≥ 20%) or death (regardless of the cause of death). If the patient receives further antitumor therapy, withdraws from the study, or is lost to follow-up before progressive disease (PD), PFS will be censored at the date of last evaluable tumor assessment before the date of subsequent antitumor therapy.",
+          "measure": "Progression-free survival by IRC (Independent Review Committee)",
+          "timeFrame": "From the date of randomization to the date of progressive disease, death or last tumor assessment or further anticancer treatment, up to 39 months"
+        },
+        {
+          "description": "Progression-free survival (PFS) will be calculated from the date of randomization to the date of documented progression per RECIST v.1.1 (Progressive disease is declared when there is an increase in sum of target disease ≥ 20%) or death (regardless of the cause of death). If the patient receives further antitumor therapy, withdraws from the study, or is lost to follow-up before progressive disease (PD), PFS will be censored at the date of last evaluable tumor assessment before the date of subsequent antitumor therapy.",
+          "measure": "Progression-free survival by IA (Investigator Assessment)",
+          "timeFrame": "From the date of randomization to the date of progressive disease, death or last tumor assessment or further anticancer treatment, up to 39 months"
+        },
+        {
+          "description": "Overall response rate (ORR) will be the percentage of patients with complete or partial response as the best response obtained in any evaluation according to RECIST v.1.1. Progressive disease is declared when there is an increase in sum of target disease ≥ 20%, stable disease when the change is \\> -30% and ≤ 20%, partial response when there is a decrease in sum of target disease ≥ 30%, and complete response when all lesions have disappeared or all lesions have disappeared and all nodal disease is \\< 10 mm each.",
+          "measure": "Overall response rate by IRC",
+          "timeFrame": "From the date of randomization to the date of death or last contact, up to 39 months"
+        },
+        {
+          "description": "Overall response rate (ORR) will be the percentage of patients with complete or partial response as the best response obtained in any evaluation according to RECIST v.1.1. Progressive disease is declared when there is an increase in sum of target disease ≥ 20%, stable disease when the change is \\> -30% and ≤ 20%, partial response when there is a decrease in sum of target disease ≥ 30%, and complete response when all lesions have disappeared or all lesions have disappeared and all nodal disease is \\< 10 mm each.",
+          "measure": "Overall response rate by IA",
+          "timeFrame": "From the date of randomization to the date of death or last contact, up to 39 months"
+        },
+        {
+          "description": "Overall survival rate at 12 months is defined as the percentage of people who are still alive at 12 months after randomization.",
+          "measure": "Overall survival rate at 12 months",
+          "timeFrame": "At 12 months"
+        },
+        {
+          "description": "Overall survival rate at 24 months is defined as the percentage of people who are still alive at 24 months after randomization.",
+          "measure": "Overall survival rate at 24 months",
+          "timeFrame": "At 24 months"
+        },
+        {
+          "description": "Progression-free survival rate at 6 months is defined as the percentage of people who remain free from progression at 6 months after randomization",
+          "measure": "Progression-free survival rate at 6 months by IRC",
+          "timeFrame": "At 6 months"
+        },
+        {
+          "description": "Progression-free survival rate at 6 months is defined as the percentage of people who remain free from progression at 6 months after randomization",
+          "measure": "Progression-free survival rate at 6 months by IA",
+          "timeFrame": "At 6 months"
+        },
+        {
+          "description": "Progression-free survival rate at 12 months is defined as the percentage of people who remain free from progression at 12 months after randomization",
+          "measure": "Progression-free survival rate at 12 months by IRC",
+          "timeFrame": "At 12 months"
+        },
+        {
+          "description": "Progression-free survival rate at 12 months is defined as the percentage of people who remain free from progression at 12 months after randomization",
+          "measure": "Progression-free survival rate at 12 months by IA",
+          "timeFrame": "At 12 months"
+        },
+        {
+          "description": "Duration of response (DoR) will be calculated from the date of first documentation of response per RECIST v.1.1 (complete or partial response, whichever occurs first) to the date of documented PD or death. Progressive disease is declared when there is an increase in sum of target disease ≥ 20%, stable disease when the change is \\> -30% and ≤ 20%, partial response when there is a decrease in sum of target disease ≥ 30%, and complete response when all lesions have disappeared or all lesions have disappeared and all nodal disease is \\< 10 mm each.",
+          "measure": "Duration of response by IRC",
+          "timeFrame": "From the date of first documentation of complete or partial response to the date of documented progression disease, death or last contact, up to 39 months"
+        },
+        {
+          "description": "Duration of response (DoR) will be calculated from the date of first documentation of response per RECIST v.1.1 (complete or partial response, whichever occurs first) to the date of documented PD or death. Progressive disease is declared when there is an increase in sum of target disease ≥ 20%, stable disease when the change is \\> -30% and ≤ 20%, partial response when there is a decrease in sum of target disease ≥ 30%, and complete response when all lesions have disappeared or all lesions have disappeared and all nodal disease is \\< 10 mm each.",
+          "measure": "Duration of response by IA",
+          "timeFrame": "From the date of first documentation of complete or partial response to the date of documented progression disease, death or last contact, up to 39 months"
+        },
+        {
+          "description": "To measure the quality of life of patients, the Lung Cancer Symptom Scale (LCSS) questionnaire will be analyzed.",
+          "measure": "Patient-reported outcomes",
+          "timeFrame": "At baseline and every six weeks (± one week) until end of treatment, up to 39 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Falcon A, Ponce S, Cote GM, Gil A, Lin JJ, Bockorny B, Martinez J, Kahatt C, Martinez S, Zubiaur P, Siguero M, Cullell-Young M, Jimenez J, Zugazagoitia J, Paz-Ares L. Phase I results on the efficacy, safety and pharmacokinetics of lurbinectedin and irinotecan in advanced solid tumors. Invest New Drugs. 2025 Aug;43(4):955-967. doi: 10.1007/s10637-025-01583-y. Epub 2025 Sep 18.",
+          "pmid": "40963055",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "PharmaMar"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2026-04-10",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-12-03",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-26",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2026-04-10",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2022-07-22",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-11",
+      "studyFirstPostDateStruct": {
+        "date": "2021-12-10",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-11-29",
+      "studyFirstSubmitQcDate": "2021-11-29"
+    }
+  }
+}

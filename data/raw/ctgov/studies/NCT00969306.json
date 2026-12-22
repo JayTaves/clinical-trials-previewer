@@ -1,0 +1,267 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D000634",
+          "term": "Aminoquinolines"
+        },
+        {
+          "id": "D011804",
+          "term": "Quinolines"
+        },
+        {
+          "id": "D006574",
+          "term": "Heterocyclic Compounds, 2-Ring"
+        },
+        {
+          "id": "D000072471",
+          "term": "Heterocyclic Compounds, Fused-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002738",
+          "term": "Chloroquine"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients receive Chloroquine",
+          "interventionNames": [
+            "Drug: Chloroquine, A-CQ 100"
+          ],
+          "label": "Chloroquine",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Chloroquine"
+          ],
+          "description": "Administration:\n\n* Orally\n* Timing: Once daily\n* Tablets of 100 mg\n* During or after meals\n* In case of missed dose: intake of the missed dose is still possible up until 12 hours before the next dose.\n* Patients should always note date and time of intake on the chloroquine monitoring form.",
+          "name": "Chloroquine, A-CQ 100",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Amsterdam",
+          "country": "Netherlands",
+          "facility": "NKI/AvL",
+          "geoPoint": {
+            "lat": 52.37403,
+            "lon": 4.88969
+          }
+        },
+        {
+          "city": "Amsterdam",
+          "country": "Netherlands",
+          "facility": "VU Medical Center",
+          "geoPoint": {
+            "lat": 52.37403,
+            "lon": 4.88969
+          }
+        },
+        {
+          "city": "Maastricht",
+          "country": "Netherlands",
+          "facility": "Maastricht Radiation Oncology",
+          "geoPoint": {
+            "lat": 50.84833,
+            "lon": 5.68889
+          }
+        },
+        {
+          "city": "Maastricht",
+          "country": "Netherlands",
+          "facility": "Maastricht University Medical Center",
+          "geoPoint": {
+            "lat": 50.84833,
+            "lon": 5.68889
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Chloroquine might very well be able to increase overall survival in small cell lung cancer by sensitizing cells resistant to chemotherapy and radiotherapy.",
+      "detailedDescription": "Tumor hypoxia is a well-known factor negatively influencing outcome in many solid tumors, including small cell lung cancer. Hypoxic cells are more radio-resistant, more chemo-resistant and more prone to develop distant metastases than normoxic cells.\n\nOne of the mechanisms responsible for survival of these therapy-resistant hypoxic cells is (macro-)autophagy: a phenomenon in which cells provide themselves with energy (ATP) by digesting their own cell-organelles. Chloroquine is a potent blocker of autophagy and has been demonstrated in a lab setting to dramatically enhance tumor response to radiotherapy, chemotherapy and even anti-hormonal therapy.\n\nThus, chloroquine might very well be able to increase overall survival in small cell lung cancer by sensitizing cells resistant to chemotherapy and radiotherapy."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 5,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE1"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically confirmed ''extensive disease'' (Stage T0-4 N0-3 M1) small cell lung cancer\n* At least one measurable disease site, defined as lesion of ≥ 1 cm unidimensionally on CT-scan.\n* WHO performance status 0-2\n* Absolute neutrophil count at least 1800/µl and platelets at least 100000/µl and hemoglobin at least 6.2 mmol/l.\n* Calculated creatinine clearance at least 60 ml/min\n* Adequate hepatic function: Total bilirubin ≤ 1.5 x upper limit of normal (ULN) for the institution; ALT, AST, and alkaline phosphatase ≤ 2.5 x ULN for the institution (in case of liver metastases ≤ 5 x ULN for the institution)\n* No previous platinum chemotherapy or topo-isomerase-inhibitors for SCLC.\n* Life expectancy more than 6 months\n* Willing and able to comply with the study prescriptions\n* 18 years or older\n* Not pregnant or breast feeding and willing to take adequate contraceptive measures during the study\n* Ability to give and having given written informed consent before patient registration\n* No mixed pathology, e.g. non-small cell plus small cell cancer\n* No recent (\\< 3 months) severe cardiac disease (NYHA class \\>1) (congestive heart failure, infarction)\n* No history of cardiac arrythmia (multifocal premature ventricular contractions, uncontrolled atrial fibrillation, bigeminy, trigeminy, ventricular tachycardia) which is symptomatic and requiring treatment (CTC AE 4.0), or asymptomatic sustained ventricular tachycardia. Asymptomatic atrial fibrillation controlled on medication is allowed.\n* No cardiac conduction disturbances or medication potentially causing them:\n* QTc interval prolongation with other medications that required discontinuation of the treatment\n* Congenital long QT-syndrome or unexplained sudden death of first degree relative under 40 years of age\n* QTc interval \\> 480 msec (note: when this is the case on screening ECG, the ECG may be repeated twice. If the average QT-interval of these 3 measurements remains below 480 msec, patient is eligible)\n* Patients on medication potentially prolongating the QT-interval are excluded if the QT-interval is \\> 460 msec (Appendix, table 2).\n* Medication that might cause QT-prolongation or Torsades de pointes tachycardia is not allowed (Appendix, Table 1). Drugs with a risk of prolongating the QT-interval that cannot be discontinued are allowed, however, under close monitoring by the treating physician (Appendix, table 2).\n* No uncontrolled infectious disease\n* No other active malignancy\n* No major surgery (excluding diagnostic procedures like e.g., mediastinoscopy) in previous 4 weeks\n* No treatment with investigational drugs in 4 weeks prior to or during this study\n* No chronic systemic immune therapy\n* No known G6PD deficiency\n\nExclusion Criteria:\n\n* The opposite of the above",
+      "healthyVolunteers": false,
+      "maximumAge": "100 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "Chloroquine IV",
+      "briefTitle": "Chloroquine as an Anti-Autophagy Drug in Stage IV Small Cell Lung Cancer (SCLC) Patients",
+      "nctId": "NCT00969306",
+      "officialTitle": "Chloroquine as an Anti-autophagy Drug in Stage IV Small Cell Lung Cancer (SCLC) Patients: A Phase 1 Trial",
+      "orgStudyIdInfo": {
+        "id": "Chloroquine IV"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Maastricht Radiation Oncology"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "To determine the toxicity of adding chloroquine in escalating doses in SCLC patients: to standard dose cisplatin-etoposide in extensive disease SCLC; to standard dose concurrent radiotherapy and cisplatin-etoposide in limited disease SCLC",
+          "timeFrame": "6 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Tumor response (according to RECIST)",
+          "timeFrame": "6 years"
+        },
+        {
+          "measure": "Overall survival",
+          "timeFrame": "6 years"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "OTHER",
+          "name": "Maastricht University Medical Center"
+        },
+        {
+          "class": "NIH",
+          "name": "National Cancer Institute (NCI)"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Maastricht Radiation Oncology"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2016-06",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2019-02-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2019-02-12",
+      "overallStatus": "TERMINATED",
+      "primaryCompletionDateStruct": {
+        "date": "2016-06",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2013-09",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2019-02",
+      "studyFirstPostDateStruct": {
+        "date": "2009-09-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2009-08-31",
+      "studyFirstSubmitQcDate": "2009-08-31",
+      "whyStopped": "Poor accrual"
+    }
+  }
+}

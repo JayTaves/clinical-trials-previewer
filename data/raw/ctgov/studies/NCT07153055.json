@@ -1,0 +1,248 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C568606",
+          "term": "PM 01183"
+        },
+        {
+          "id": "C000596361",
+          "term": "osimertinib"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "3.2 mg/m2 or 2.6 mg/m2 dose of lurbinectedin with 80 mg or 40 mg daily dose of osimertinib. This will occur day 1 of each 21 day cycle.",
+          "interventionNames": [
+            "Drug: Lurbinectedin",
+            "Drug: Osimertinib"
+          ],
+          "label": "Phase I Does De-Escalation",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "3.2 mg/m2 or 2.6 mg/m2 dose of lurbinectedin with 80 mg or 40 mg daily dose of osimertinib. This will occur day 1 of each 21 day cycle.",
+          "interventionNames": [
+            "Drug: Lurbinectedin",
+            "Drug: Osimertinib"
+          ],
+          "label": "Phase II Dose Expansion",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Phase I Does De-Escalation",
+            "Phase II Dose Expansion"
+          ],
+          "description": "Two lurbinectedin does of 3.2 mg/m2 or 2.6 mg/m2. The initial starting dose is 3.2 mg/m2. Patients will receive lurbinectedin, until disease progression or unacceptable toxicity, once every 21 days.",
+          "name": "Lurbinectedin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Phase I Does De-Escalation",
+            "Phase II Dose Expansion"
+          ],
+          "description": "Two osimertinib does of 80 mg or 40 mg orally once daily, as assigned by the dose de-escalation cohort for each 21 day cycle.",
+          "name": "Osimertinib",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer ( SCLC )",
+        "Transformed Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "EGFR mutations"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Indianapolis",
+          "country": "United States",
+          "facility": "Indiana University Melvin and Bren Simon Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 39.76838,
+            "lon": -86.15804
+          },
+          "state": "Indiana",
+          "status": "RECRUITING",
+          "zip": "46202"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This open-label, Phase I/II trial is studying the safety and effectiveness of an experimental drug combination, lurbinectedin with osimertinib, against a rare type of cancer known as transformed small cell lung cancer (SCLC).",
+      "detailedDescription": "This is an open label prospective multicenter Phase Ib/II trial utilizing a Bayesian Optimal Interval (BOIN) dose-finding design to identify the maximum tolerated dose (MTD) based on DLTs of lurbinectedin and osimertinib. DLT period is 21 days beginning on C1D1. Once the MTD has been identified, 10 subjects total will be enrolled in a Phase II expansion. This number includes the 3 initial subjects in the corresponding MTD group. Subjects will receive a combination of lurbinectedin every 21 days and osimertinib daily, until progression or unacceptable toxicities."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SEQUENTIAL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 16,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria\n\n1. ≥ 18 years old at the time of informed consent.\n2. Ability to provide written informed consent and HIPAA authorization.\n3. Must have a histologically or cytologically confirmed transformation to small cell lung carcinoma/cancer.\n4. Must have an initial diagnosis of EGFR altered (EGFR-mutated) non-small cell lung cancer and received EGFR targeted therapy (TKI) osimertinib, and does not demonstrate evidence of acquired molecular underpinnings (i.e., presence of a MET amplification \\>6 copies or EGFR C797S) resulting in progression on osimertinib, aside from histologic transformation to small cell lung cancer. Interruptions of osimertinib prior to enrollment on study is permitted.\n\n   Note: Tissue specimens from archival tissue are encouraged but not required for enrollment.\n5. Patients who have received platinum (cisplatin or carboplatin)/etoposide after histologic transformation are permitted on study. Receipt of last cycle of therapy should be at least 3 weeks prior to initiation of treatment on study. Last exposure to immunotherapy such as anti-PD-L1 should be at least four weeks from treatment to initiation of treatment on study. Patients who decline to receive platinum/etoposide after SCLC transformation, for personal preferences or considered medical ineligible for this regimen, may be considered for this study, subject to investigator discretion.\n6. Must have measurable disease per RECIST (version 1.1).\n7. ECOG performance status ≤ 2.\n8. Adequate laboratory functions on baseline testing within 21 days of enrollment, as defined as:\n\n   a. Hematologic parameters: i. Absolute neutrophil count (ANC) ≥ 1.5x109/L ii. Platelet count (Plt) ≥ 100x109/L b. Hepatic parameters: i. Total bilirubin ≤ 1.5x upper limit of normal (ULN); for patients with suspected/documented Gilbert's syndrome, total bilirubin ≤ 3x ULN.\n\n   ii. AST ≤ 3x ULN. iii. ALT ≤ 3x ULN. c. Renal parameters: i. Creatinine clearance (CrCl) or estimated glomerular filtration rate (eGFR, calculated per institutional standards) should be \\> 30 mL/min.\n9. Women of childbearing potential must have a negative pregnancy test within 21 days of protocol registration. Women are considered to have childbearing potential (regardless of sexual orientation, having undergone a tubal ligation, or remaining celibate by choice) unless they meet one of the following criteria:\n\n   i. Has achieved menarche at some point; or ii. Has not undergone a hysterectomy or bilateral oophorectomy; or iii. Has not been naturally postmenopausal for at least 12 consecutive months (i.e., has had menses at any time in the preceding 12 consecutive months).\n10. Women of childbearing potential and men with any partners of child-bearing potential must agree to use 2 forms of effective contraception throughout the study and for 6 months after the last study treatment.\n\n    Note: Acceptable methods of birth control include abstinence, partner with previous vasectomy, placement of an intrauterine device (IUD), condom with spermicidal foam/gel/film/cream/suppository, diaphragm or cervical vault cap, or hormonal birth control (pills or injections).\n11. Male subjects must agree to refrain from donating sperm during the study and for 6 months after the last study treatment. Female subjects must agree to refrain from donating eggs during the study and for 6 months after the last study treatment.\n\nExclusion Criteria\n\n1. Patients who have tumors harboring EGFR exon 20 insertion alterations, EGFR C797S, or known mechanisms of resistance to osimertinib (i.e., MET amplification) aside from histologic transformation to SCLC.\n2. Patients who are pregnant (treatment can cause fetal harm) and/or breastfeeding.\n3. Symptomatic or unstable brain metastases, requiring \\> 2 mg dexamethasone orally daily, or received palliative radiation to the CNS within 2 weeks of enrollment.\n4. Patients with known history of interstitial lung disease (ILD) or pneumonitis (\\> grade 1) or ILD/pneumonitis (\\> grade 1) related to antineoplastic drug treatment.\n5. Prior history of documented Stephen Johnson Syndrome (SJS), toxic epidermal necrolysis (TEN), erythema multiforme major (EMM), or aplastic anemia on osimertinib.\n6. History of congenital long QTc syndrome or mean resting QTc \\>500 msec at screening with two replicated EKGs at baseline screening for the study.\n7. History of ongoing unstable or uncontrolled cardiac conditions, including documented cardiomyopathy or symptomatic congestive heart failure (defined as New York Heart Association (NYHA) class III or IV).\n8. Prior history of documented severe allergic or anaphylactic reaction to osimertinib.\n9. Prior history of documented aplastic anemia with osimertinib.\n10. Prior history of documented allergic or anaphylactic reactions to inactive ingredients of lurbinectedin, including sucrose, lactic acid, and sodium hydroxide.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "LOTS",
+      "briefTitle": "Lurbinectedin With Osimertinib in Transformed Small Cell Lung Cancer",
+      "nctId": "NCT07153055",
+      "officialTitle": "Phase I/II Trial of Lurbinectedin With Osimertinib in Transformed Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "CTO-IUSCCC-0891"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Indiana University"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "The number of incidences of grade 3 or dose-limiting toxicities of the combination of lurbinectedin with osimertinib assessed using NCI CTCAE v5.0 criteria.",
+          "measure": "Grade 3 or dose-limiting toxicities",
+          "timeFrame": "Within 30 days after your last dose of study treatment."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The average length of time of progression-free survival (PFS) of the combination of lurbinectedin with osimertinib.",
+          "measure": "Progression-free survival",
+          "timeFrame": "Within 30 days after your last dose of study treatment."
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "Jazz Pharmaceuticals"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Indiana University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Indiana University",
+        "type": "SPONSOR_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2029-10",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-15",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-13",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2029-04",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2027-01",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2026-10",
+      "studyFirstPostDateStruct": {
+        "date": "2025-09-03",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-08-26",
+      "studyFirstSubmitQcDate": "2025-08-26"
+    }
+  }
+}

@@ -1,0 +1,582 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "C452423",
+          "term": "vandetanib"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Subjects will receive cisplatin 60 mg/m2 IV day 1 plus etoposide 120 mg/m2 IV days 1, 2, and 3 every 21 days for a total of 4 cycles plus ZD6474 matched placebo oral daily to be continued for the duration of the study. Prophylactic antiemetics will be given at the discretion of the treating investigator.",
+          "interventionNames": [
+            "Drug: Cisplatin",
+            "Drug: Etoposide",
+            "Drug: Placebo"
+          ],
+          "label": "Arm A: ZD6474 Matched Placebo",
+          "type": "PLACEBO_COMPARATOR"
+        },
+        {
+          "description": "Subjects will receive cisplatin 60 mg/m2 IV day 1 plus etoposide 120 mg/m2 IV days 1, 2, and 3 every 21 days for a total of 4 cycles plus ZD6474 100mg oral daily to be continued for the duration of the study. Prophylactic antiemetics will be given at the discretion of the treating investigator.",
+          "interventionNames": [
+            "Drug: Cisplatin",
+            "Drug: Etoposide",
+            "Drug: ZD6474"
+          ],
+          "label": "Arm B: ZD6474",
+          "type": "ACTIVE_COMPARATOR"
+        },
+        {
+          "description": "Subjects will receive cisplatin 60 mg/m2 IV day 1 plus etoposide 120 mg/m2 IV days 1, 2, and 3 every 21 days for a total of 4 cycles plus ZD6474 100mg oral daily to be continued for the duration of the study. Prophylactic antiemetics will be given at the discretion of the treating investigator. The safety lead-in will be conducted to determine the safety of the combination of ZD6474 and cisplation + etopiside. If this combination is found to be unsafe, no patients will be randomized in the Phase II portion of the trial. If the combination is deemed safe according to the protocol, participants from the safety lead-in cohort will not be included in the efficacy analysis.",
+          "interventionNames": [
+            "Drug: Cisplatin",
+            "Drug: Etoposide",
+            "Drug: ZD6474"
+          ],
+          "label": "Safety Lead-In",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm A: ZD6474 Matched Placebo",
+            "Arm B: ZD6474",
+            "Safety Lead-In"
+          ],
+          "description": "Cisplatin 60 mg/m2 IV day 1 every 21 days for a total of 4 cycles",
+          "name": "Cisplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A: ZD6474 Matched Placebo",
+            "Arm B: ZD6474",
+            "Safety Lead-In"
+          ],
+          "description": "Etoposide 120 mg/m2 IV days 1, 2, and 3 every 21 days for a total of 4 cycles",
+          "name": "Etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A: ZD6474 Matched Placebo"
+          ],
+          "description": "Matched placebo oral daily",
+          "name": "Placebo",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm B: ZD6474",
+            "Safety Lead-In"
+          ],
+          "description": "ZD6474 100mg oral daily to be continued for the duration of the study.",
+          "name": "ZD6474",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Extensive Stage",
+        "Untreated"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Newark",
+          "country": "United States",
+          "facility": "Helen F. Graham Cancer Center",
+          "geoPoint": {
+            "lat": 39.68372,
+            "lon": -75.74966
+          },
+          "state": "Delaware",
+          "zip": "19713"
+        },
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "Northwestern University Feinberg School of Medicine",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "zip": "60611"
+        },
+        {
+          "city": "Galesburg",
+          "country": "United States",
+          "facility": "Medical & Surgical Specialists, LLC",
+          "geoPoint": {
+            "lat": 40.94782,
+            "lon": -90.37124
+          },
+          "state": "Illinois",
+          "zip": "61401"
+        },
+        {
+          "city": "Bloomington",
+          "country": "United States",
+          "facility": "Cancer Care Center of Southern Indiana",
+          "geoPoint": {
+            "lat": 39.16533,
+            "lon": -86.52639
+          },
+          "state": "Indiana",
+          "zip": "47403"
+        },
+        {
+          "city": "Evansville",
+          "country": "United States",
+          "facility": "Oncology Hematology Associates of SW Indiana",
+          "geoPoint": {
+            "lat": 37.97476,
+            "lon": -87.55585
+          },
+          "state": "Indiana",
+          "zip": "47714"
+        },
+        {
+          "city": "Fort Wayne",
+          "country": "United States",
+          "facility": "Fort Wayne Oncology & Hematology, Inc",
+          "geoPoint": {
+            "lat": 41.1306,
+            "lon": -85.12886
+          },
+          "state": "Indiana",
+          "zip": "46815"
+        },
+        {
+          "city": "Indianapolis",
+          "country": "United States",
+          "facility": "IN Onc/Hem Associates",
+          "geoPoint": {
+            "lat": 39.76838,
+            "lon": -86.15804
+          },
+          "state": "Indiana",
+          "zip": "46202"
+        },
+        {
+          "city": "Indianapolis",
+          "country": "United States",
+          "facility": "Indiana University Simon Cancer Center",
+          "geoPoint": {
+            "lat": 39.76838,
+            "lon": -86.15804
+          },
+          "state": "Indiana",
+          "zip": "46202"
+        },
+        {
+          "city": "Indianapolis",
+          "country": "United States",
+          "facility": "St. Vincent Hospital & Health Centers",
+          "geoPoint": {
+            "lat": 39.76838,
+            "lon": -86.15804
+          },
+          "state": "Indiana",
+          "zip": "46206"
+        },
+        {
+          "city": "Lafayette",
+          "country": "United States",
+          "facility": "IU Health Arnett Cancer Center",
+          "geoPoint": {
+            "lat": 40.4167,
+            "lon": -86.87529
+          },
+          "state": "Indiana",
+          "zip": "47904"
+        },
+        {
+          "city": "Lafayette",
+          "country": "United States",
+          "facility": "Horizon Oncology Researcg",
+          "geoPoint": {
+            "lat": 40.4167,
+            "lon": -86.87529
+          },
+          "state": "Indiana",
+          "zip": "47905"
+        },
+        {
+          "city": "Muncie",
+          "country": "United States",
+          "facility": "IU Health at Ball Memorial Hospital",
+          "geoPoint": {
+            "lat": 40.19338,
+            "lon": -85.38636
+          },
+          "state": "Indiana",
+          "zip": "47303"
+        },
+        {
+          "city": "Munster",
+          "country": "United States",
+          "facility": "Monroe Medical Associates",
+          "geoPoint": {
+            "lat": 41.56448,
+            "lon": -87.51254
+          },
+          "state": "Indiana",
+          "zip": "46321"
+        },
+        {
+          "city": "South Bend",
+          "country": "United States",
+          "facility": "Northern Indiana Cancer Research Consortium",
+          "geoPoint": {
+            "lat": 41.68338,
+            "lon": -86.25001
+          },
+          "state": "Indiana",
+          "zip": "46601"
+        },
+        {
+          "city": "Terre Haute",
+          "country": "United States",
+          "facility": "Providence Medical Group",
+          "geoPoint": {
+            "lat": 39.4667,
+            "lon": -87.41391
+          },
+          "state": "Indiana",
+          "zip": "47802"
+        },
+        {
+          "city": "Omaha",
+          "country": "United States",
+          "facility": "Methodist Cancer Center",
+          "geoPoint": {
+            "lat": 41.25626,
+            "lon": -95.94043
+          },
+          "state": "Nebraska",
+          "zip": "68114"
+        },
+        {
+          "city": "Mount Holly",
+          "country": "United States",
+          "facility": "Hematology Oncology Associates S.J., P.A.",
+          "geoPoint": {
+            "lat": 39.99289,
+            "lon": -74.78766
+          },
+          "state": "New Jersey",
+          "zip": "08060"
+        },
+        {
+          "city": "Portland",
+          "country": "United States",
+          "facility": "Providence Portland Medical Center",
+          "geoPoint": {
+            "lat": 45.52345,
+            "lon": -122.67621
+          },
+          "state": "Oregon",
+          "zip": "97213"
+        },
+        {
+          "city": "Philadelphia",
+          "country": "United States",
+          "facility": "Pennsylvania Oncology-Hematology Associates",
+          "geoPoint": {
+            "lat": 39.95238,
+            "lon": -75.16362
+          },
+          "state": "Pennsylvania",
+          "zip": "19106"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "At this point in the treatment of extensive stage SCLC, we have reached a plateau in survival with conventional chemotherapy and newer regimens are greatly needed. It has been noted that patients with increased VEGF levels have a poorer prognosis. Anti-angiogenic agents hold significant promise in the treatment of patients with extensive stage SCLC. ZD6474, a new inhibitor of the VEGFR-2, has shown favorable action in NSCLC.",
+      "detailedDescription": "OUTLINE: This is a multi-center study.\n\nArm A:\n\nCisplatin 60mg/m2 Day 1 + Etoposide 120mg/m2 Day 1,2,3 + Placebo oral daily given continuously for the duration of the study\n\nArm B:\n\nCisplatin 60mg/m2 Day 1 + Etoposide 120mg/m2 Day 1,2,3 + ZD6474 100mg oral daily given continuously for the duration of the study\n\nFor both arms, PE and toxicity evaluation prior to each cycle and disease assessment by imaging every 2 cycles. Patients with non-PD and acceptable toxicity will continue protocol therapy; patients with progressive disease or excessive toxicity will be taken off treatment. Cycles will be repeated every 21 days up to a total of 4 cycles.\n\nECOG Performance Status of 0 or 1\n\nLife Expectancy: Not specified\n\nHematopoietic:\n\n* Platelets \\> 100K/mm3\n* Absolute neutrophil count (ANC) \\> 1.5K/mm3\n\nHepatic:\n\n* Bilirubin \\< 1.5 x ULN\n* Aspartate aminotransferase (AST) \\< 2.5 x ULN or \\< 5 x ULN if judged by the investigator to be related to liver metastases\n* Alkaline phosphatase \\< 2.5 x ULN or \\< 5 x ULN if judged by the investigator to be related to liver metastases\n\nRenal:\n\n* Serum creatinine \\< 1.5 x ULN or Calculated creatinine clearance of \\> 45 cc/min using the Cockcroft-Gault formula\n\nCardiovascular:\n\n* No clinically significant cardiac event such as myocardial infarction; New York Heart Association (NYHA) classification of heart disease \\>2 (see SPM) within 3 months prior to registration for protocol therapy\n* No presence of cardiac disease that, in the opinion of the Investigator, increases the risk of ventricular arrhythmia.\n* No history of arrhythmia (multifocal premature ventricular contractions (PVCs), bigeminy, trigeminy, ventricular tachycardia, or uncontrolled atrial fibrillation) which is symptomatic or requires treatment (CTCAE grade 3) or asymptomatic sustained ventricular tachycardia. Atrial fibrillation, controlled on medication is permitted."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 74,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histological or cytological proof of chemotherapy-naïve, extensive, small cell lung cancer.\n* Measurable disease according to RECIST and obtained by imaging within 28 days prior to being registered for protocol therapy.\n* Written informed consent and HIPAA authorization for release of personal health information.\n* Age 18 years or older at the time of consent.\n* Potassium ≥4.0 mmol/L and \\<5.5mmol/L (supplementation is allowed).\n* Calcium within normal range (supplementation is allowed).\n* Magnesium within normal range (supplementation is allowed).\n\nExclusion Criteria:\n\n* No prior EGFR inhibitor or antiangiogenic agent allowed.\n* No prior hormonal therapy.\n* No symptomatic brain metastasis.\n* No clinically significant infections as judged by the treating investigator.\n* No evidence of severe or uncontrolled other systemic disease or any concurrent condition which in the Investigator's opinion makes it undesirable for the subject to participate in the trial or which would jeopardize compliance with the protocol.\n* No previous history of QTc prolongation as a result of medication that required discontinuation of that medication.\n* No congenital long QT syndrome or known 1st degree relative with unexplained sudden death under 40 years of age.\n* No presence of left bundle branch block (LBBB.)\n* No QTc with Bazett's correction that is unmeasurable, or ≥480 msec on screening ECG obtained within 7 days prior to registration for protocol therapy. If a subject has QTc ≥480 msec on screening ECG, the screen ECG may be repeated twice (at least 24 hours apart). The average QTc from the three screening ECGs must be \\<480 msec in order for the subject to be eligible for the study.\n* No concomitant (within 14 days prior to registration for and during protocol therapy) medication associated with Torsades de Pointes or cause QTc prolongation, is allowed. Medications that prolong QT, but are not strictly associated with Torsades, are allowed if medically necessary and will require increased ECG and electrolyte monitoring.\n* No uncontrolled hypertension (systolic blood pressure greater than 160 mm Hg or diastolic blood pressure greater than 100 mm Hg).\n* No currently active diarrhea that may affect the ability to absorb ZD6474.\n* No prior malignancy is allowed except for adequately treated basal cell or squamous cell skin cancer, in situ cervical cancer, Gleason \\< grade 7 prostate cancers, or other cancer for which the subject has been disease-free for at least 5 years.\n* Major surgery must be completed greater than 28 days prior to registration for protocol therapy and healed surgical incision is required.\n* No concomitant (within 14 days prior to registration for and during protocol therapy) medications that are potent inducers (rifampicin, rifabutin, phenytoin, carbamazepine, phenobarbital and St. John's Wort) of CYP3A4 function.\n* Females of childbearing potential and males must be willing to use an effective method of contraception (hormonal or barrier method of birth control; abstinence) from the time consent is signed until 8 weeks after treatment discontinuation.\n* Females of childbearing potential must have a negative pregnancy test within 7 days prior to being registered for protocol therapy.\n* Females must not be breastfeeding.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Cisplatin + Etoposide +/- Concurrent ZD6474 in Previously Untreated Extensive Stage Small Cell Lung Cancer",
+      "nctId": "NCT00613626",
+      "officialTitle": "A Randomized Double Blind Phase II Trial of Cisplatin Plus Etoposide With/Without Concurrent ZD6474 in Patients With Previously Untreated Extensive Stage Small Cell Lung Cancer: Hoosier Oncology Group LUN06-113",
+      "orgStudyIdInfo": {
+        "id": "LUN06-113"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Hoosier Cancer Research Network"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Kaplan-Meier analysis comparing arm A to arm B. Median time to progression and log-rank test. Safety lead-in participants are not included in this analysis per protocol.",
+          "measure": "Time to Disease Progression - Median Time to Progression and Log-Rank Test",
+          "timeFrame": "24 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Percentage of participants who experienced grade 3/4 hematologic and non-hematologic toxicities. Participants from Arm A were compared to subjects from Arm B + Safety Lead-In.",
+          "measure": "Percentage of Participants With Grade 3/4 Hematologic and Non-Hematologic Toxicities",
+          "timeFrame": "6 weeks (2 Cycles)"
+        },
+        {
+          "description": "Response assessments completed per Response Evaluation Criteria In Solid Tumors Criteria (RECIST Therasse et al., 2000). Complete Response (CR) is defined as: Disappearance of all target lesions. Partial Response (PR) is defined as: \\>=30% decrease in the sum of the longest diameter of target lesions.",
+          "measure": "Measure the Response Rate (CR + PR) in Each Arm",
+          "timeFrame": "24 months"
+        },
+        {
+          "description": "Response assessments completed per Response Evaluation Criteria In Solid Tumors Criteria (RECIST Therasse et al., 2000). Complete Response (CR) is defined as: Disappearance of all target lesions. Partial Response (PR) is defined as: \\>=30% decrease in the sum of the longest diameter of target lesions. Stable Disease (SD) is defined as: neither a partial response or progressive disease ( \\>=20% increase in the sum of the longest diameter of the target lesions).",
+          "measure": "Measure Disease Control Rate (CR + PR+ SD) in Each Arm",
+          "timeFrame": "24 months"
+        },
+        {
+          "measure": "Measure Overall Survival for Each Arm",
+          "timeFrame": "24 months"
+        },
+        {
+          "measure": "Assess VEGF Polymorphisms and Correlate Subject Response",
+          "timeFrame": "24 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Rachel E. Sanborn, Jyoti D. Patel, Gregory A. Masters, Nagesh Jayaram, Anthony W. Stephens, Michael J. Guarino, Jamal Ghazi Misleh, Corinne E. Williams, Jingwei Wu, Nasser H. Hanna. A randomized double-blind phase II trial of platinum (P) plus etoposide (E) with or without concurrent ZD6474 (Z) in patients (pts) with previously untreated extensive-stage (ES) small cell lung cancer (SCLC): Hoosier Oncology Group LUN06-113. J Clin Oncol 32:5s, 2014 (suppl; abstr 7506)",
+          "type": "RESULT"
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "Hoosier Oncology Group Home Page",
+          "url": "http://www.hoosieroncologygroup.org"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "AstraZeneca"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Hoosier Cancer Research Network"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2015-08",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2020-02-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-02-07",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2015-08",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2015-11-18",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2015-08-31",
+      "resultsFirstSubmitQcDate": "2015-10-19",
+      "startDateStruct": {
+        "date": "2008-01"
+      },
+      "statusVerifiedDate": "2020-02",
+      "studyFirstPostDateStruct": {
+        "date": "2008-02-13",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2008-01-31",
+      "studyFirstSubmitQcDate": "2008-01-31"
+    }
+  }
+}

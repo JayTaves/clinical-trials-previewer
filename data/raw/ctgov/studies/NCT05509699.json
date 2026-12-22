@@ -1,0 +1,276 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D045504",
+          "term": "Molecular Mechanisms of Pharmacological Action"
+        },
+        {
+          "id": "D020228",
+          "term": "Pharmacologic Actions"
+        },
+        {
+          "id": "D020164",
+          "term": "Chemical Actions and Uses"
+        },
+        {
+          "id": "D000074322",
+          "term": "Antineoplastic Agents, Immunological"
+        },
+        {
+          "id": "D000970",
+          "term": "Antineoplastic Agents"
+        },
+        {
+          "id": "D045506",
+          "term": "Therapeutic Uses"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000717729",
+          "term": "surufatinib"
+        },
+        {
+          "id": "D000082082",
+          "term": "Immune Checkpoint Inhibitors"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Surufatinib 250 mg orally once plus anti-PD-1/L1, Q3W or Q4W, the same immune checkpoint inhibitor from patients' first-line therapy.",
+          "interventionNames": [
+            "Drug: Surufatinib",
+            "Drug: Anti-PD-1/L1"
+          ],
+          "label": "Surufatinib in combination with anti-PD-1/L1 therapy",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Anti-PD-1/L1 therapy, Q3W or Q4W, the same immune checkpoint inhibitor from patients' first-line therapy",
+          "interventionNames": [
+            "Drug: Anti-PD-1/L1"
+          ],
+          "label": "Anti-PD-1/L1 monotherapy",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Surufatinib in combination with anti-PD-1/L1 therapy"
+          ],
+          "description": "The recommended dosage is 250 mg orally once daily (QD) within 1 hour after breakfast for continuous administration.",
+          "name": "Surufatinib",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Anti-PD-1/L1 monotherapy",
+            "Surufatinib in combination with anti-PD-1/L1 therapy"
+          ],
+          "description": "Anti-PD-1/L1 therapy, Q3W or Q4W, the same immune checkpoint inhibitor from patients' first-line therapy.",
+          "name": "Anti-PD-1/L1",
+          "otherNames": [
+            "Immune checkpoint inhibitor"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Extensive-Stage Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Beijing",
+          "country": "China",
+          "facility": "Chinese PLA General Hospital",
+          "geoPoint": {
+            "lat": 39.9075,
+            "lon": 116.39723
+          }
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This is an open-label, multi-center Phase II study designed to evaluate the efficacy and safety of Surufatinib plus anti-PD-1/L1 as maintenance therapy after first-line standard of care in patients with ES-SCLC.",
+      "detailedDescription": "This study consists of two parts, i.e., a single-arm Phase IIa study and a randomized, controlled Phase IIb study. All the enrolled patients will be patients with ES-SCLC who did not have PD (determined as per the RECIST v1.1) after prior platinum-based chemotherapy in combination with an anti-PD-1/L1. Approximately 20 patients are planned to be enrolled in the single-arm Phase IIa study to preliminarily observe the efficacy and safety. Approximately 40 patients are planned to be enrolled in the randomized and controlled Phase IIb study with 20 patients per group."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "The study consists of two parts, i.e., a single-arm Phase IIa study and a randomized (1:1), controlled Phase IIb study.\n\nPhase IIa:\n\nIt is planned that 20 patients will be enrolled to receive treatment with Surufatinib plus anti-PD-1/L1, the same immune checkpoint inhibitor from patients' first-line therapy .\n\nPhase IIb:\n\nIt is planned that 40 patients will be enrolled to receive the following treatments:\n\nGroup A: Patients will receive treatment with Surufatinib plus anti-PD-1/L1, the same immune checkpoint inhibitor from patients' first-line therapy.\n\nGroup B: Patients will receive treatment with anti-PD-1/L1, the same immune checkpoint inhibitor from patients' first-line therapy.",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 21,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Patients who sufficiently understand this study and is willing to sign the ICF;\n2. Aged from 18 to 75 years (inclusive);\n3. Patients with histologically or cytologically confirmed ES-SCLC ;\n4. Patients who did not have PD (assessed as per the RECIST v1.1) after prior first-line platinum-based chemotherapy plus an anti-PD-1/L1;\n5. Patients with measurable lesions as defined in the RECIST v1.1 ;\n6. Life expectancy ≥ 12 weeks;\n7. Eastern Cooperative Oncology Group (ECOG) Performance Status score of 0 to 1;\n8. Adequate organ function:\n9. Females of childbearing potential must have a negative serum pregnancy test within 7 days prior to the first dose. Male or female patients of childbearing potential should be willing to use effective contraceptive methods during the study and within 90 days after last dose of the study drug.\n\nExclusion Criteria:\n\n1. Previous use of anti-vascular endothelial growth factor (VEGF) drugs/anti-vascular endothelial growth factor receptor (VEGFR) agents;\n2. Use of systematic anti-tumor therapies other than first-line platinum-based chemotherapy in combination with anti-PD-1/L1 within 4 weeks prior to the first dose;\n3. Presence of central nervous system (CNS) metastasis and/or cancerous meningitis (metastases to meninges);\n4. Toxicities associated with previous anti-tumor treatment that has not been resolved to CTCAE Grade ≤ 1, except for alopecia and CTCAE Grade ≤ 2 peripheral neurotoxicity;\n5. Uncontrollable malignant hydrothorax, ascites or pericardial effusion;\n6. Patients with active autoimmune disorder or immunodeficiency or history of autoimmune disorder or immunodeficiency;\n7. Patients with evidence or history of obvious bleeding tendency within 2 months prior to the first dose;\n8. Clinically significant cardiovascular disorders;\n9. Severe infection within 4 weeks prior to the start of study treatment, including but not limited to hospitalization for infection, bacteraemia or severe pneumonia;\n10. Patients who are unable to take oral medications, or with previous surgical history or severe gastrointestinal;\n11. Pregnant (with a positive pregnancy test) or lactating women within 5 years before screening.\n12. Patients with a history of malignant tumors excluding small cell lung cancer (SCLC) within 5 years before screening.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Surufatinib Plus Anti-PD-1/L1 as Maintenance Therapy in Extensive-Stage Small Cell Lung Cancer",
+      "nctId": "NCT05509699",
+      "officialTitle": "An Open-Label, Multi-Center Phase II Study of Surufatinib Plus Anti-PD-1/L1 as Maintenance Therapy in Patients With Extensive-Stage Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "2022-012-00CH1"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Hutchmed"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Progression-free survival(PFS) assessed by the investigator as per the Response Evaluation Criteria in Solid Tumors v1.1 (RECIST v1.1)",
+          "measure": "Progression-free survival",
+          "timeFrame": "About 18 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Overall survival (OS)",
+          "measure": "Overall survival",
+          "timeFrame": "About 18 months"
+        },
+        {
+          "description": "Objective response rate (ORR) assessed per RECIST v1.1",
+          "measure": "Objective response rate",
+          "timeFrame": "About 18 months"
+        },
+        {
+          "description": "Disease control rate (DCR) assessed per RECIST v1.1",
+          "measure": "Disease control rate",
+          "timeFrame": "About 18 months"
+        },
+        {
+          "description": "Duration of response (DoR) assessed per RECIST v1.1",
+          "measure": "Duration of response",
+          "timeFrame": "About 18 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "isUsExport": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Hutchison Medipharma Limited"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2024-07-31",
+        "type": "ACTUAL"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-08-29",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-08-22",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2024-07-31",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2022-09-27",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2025-08",
+      "studyFirstPostDateStruct": {
+        "date": "2022-08-22",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-08-16",
+      "studyFirstSubmitQcDate": "2022-08-18"
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Chest CT confirmed the presence of a pulmonary space-occupying lesion, which ultimately led to a lung biopsy or surgical intervention. Pathology indicated a malignant lung tumor.",
+          "interventionNames": [
+            "Diagnostic Test: Serum Raman spectroscopy intelligent diagnostic system"
+          ],
+          "label": "Chest CT confirmed the presence of a pulmonary space-occupying lesion, which ultimately led to a lun"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Chest CT confirmed the presence of a pulmonary space-occupying lesion, which ultimately led to a lun"
+          ],
+          "description": "1\\. Screening interested participants should sign the appropriate informed consent (ICF) prior to completion any study procedures. 2. The investigator will review symptoms, risk factors, and other non-invasive inclusion and exclusion criteria. 3. The following is the general sequence of events during the 3 months evaluation period. 4. Completion of baseline procedures Participants were assessed for 3 months and completed all safety monitoring.",
+          "name": "Serum Raman spectroscopy intelligent diagnostic system",
+          "type": "DIAGNOSTIC_TEST"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer, Non-Small Cell",
+        "Lung Cancer Small Cell Lung Cancer (SCLC)"
+      ],
+      "keywords": [
+        "SERS",
+        "Raman",
+        "NSCLC",
+        "SCLC",
+        "diagnostic model"
+      ]
+    },
+    "contactsLocationsModule": {},
+    "descriptionModule": {
+      "briefSummary": "Lung cancer can be divided into two major categories: small cell lung cancer (SCLC) and non-small cell lung cancer (NSCLC), with NSCLC accounting for about 85% and SCLC about 15%. The prognoses of different types of lung cancer vary significantly. Early identification of different pathological types of lung cancer is crucial to the patient's prognosis.\n\nRaman Spectrum (RS), as a non-invasive and highly specific molecular detection technique, can obtain information at the molecular level, thereby sensitively detecting changes in biomolecules related to tumor metabolism such as proteins, nucleic acids, lipids, and sugars. Surface-enhanced Raman spectroscopy (SERS), developed based on this technology, is one of the feasible methods for high-sensitivity biomolecular analysis.\n\nIn preliminary study, the investigators collected serum Raman spectral data from a cohort of 233 patients with malignant lung tumors and built a Raman intelligent diagnostic system for SCLC and NSCLC based on a machine learning model, achieving an accuracy rate of 80%. To obtain the highest level of clinical evidence and truly achieve clinical translation, this prospective, multicenter clinical study aims to validate the use of this intelligent diagnostic system for the early diagnosis of SCLC.",
+      "detailedDescription": "1. Screening interested participants should sign the appropriate informed consent (ICF) prior to completion any study procedures.\n2. The investigator will review symptoms, risk factors, and other non-invasive inclusion and exclusion criteria.\n3. Completion of baseline procedures, participants were assessed for 30 days and completed all safety monitoring.\n4. After completing the baseline assessment and confirming enrollment, participants will be given 2ml of fasting venous blood."
+    },
+    "designModule": {
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 223,
+        "type": "ESTIMATED"
+      },
+      "patientRegistry": true,
+      "studyType": "OBSERVATIONAL",
+      "targetDuration": "1 Year"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Participants with Lung cancer meeting the criteria of TNM (Ninth Edition);\n2. Participants are willing to participate in this study and follow the research plan;\n3. Participants or legally authorized representatives can give written informed consent approved by the Ethics Review Committee that manages the website;.\n\nExclusion Criteria:\n\n1. Participants with concomitant other malignant tumors;\n2. Participants with missing baseline clinical data;\n3. Participants with severe underlying pulmonary diseases (such as bronchiectasis, bronchial asthma, or COPD), or those with a history of occupational or environmental exposure to dust, mines, or asbestos;\n4. Participants who are uncooperative or refuse to participate in the clinical trial later on.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Chest CT confirmed the presence of a pulmonary space-occupying lesion, which ultimately led to a lung biopsy or surgical intervention. Pathology indicated a malignant lung tumor."
+    },
+    "identificationModule": {
+      "briefTitle": "SERS-Based Serum Molecular Spectral Screening for Lung Cancer Type",
+      "nctId": "NCT06775002",
+      "officialTitle": "SERS-Based Serum Molecular Spectral Screening for Non-Small Cell Lung Cancer vs. Small Cell Lung Cancer: A Multicenter, Open-Label, Double-Blind, Independent Data Analysis Clinical Trial",
+      "orgStudyIdInfo": {
+        "id": "2024-042"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Fuzhou General Hospital"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "The final pathology results of the lung lesion biopsy or post-surgery",
+          "measure": "pathology",
+          "timeFrame": "through study completion, an average of 1 year"
+        },
+        {
+          "description": "Determine whether the enrolled lung cancer patients are small cell lung cancer or non-small cell lung cancer through the RAMAN intelligent diagnostic system",
+          "measure": "Diagnostic accuracy",
+          "timeFrame": "through study completion, an average of 1 year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The time to perform RAMAN testing and obtain diagnostic results after obtaining serum",
+          "measure": "Time to RAMAN diagnosis",
+          "timeFrame": "up to 30 days"
+        },
+        {
+          "description": "AEs and SAEs through Day 30",
+          "measure": "Safety assessment Results",
+          "timeFrame": "up to 30 days"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Fuzhou General Hospital"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2026-11-20",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2025-03-31",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-03-26",
+      "overallStatus": "NOT_YET_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2026-11-20",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-04-05",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2025-03",
+      "studyFirstPostDateStruct": {
+        "date": "2025-01-14",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2025-01-07",
+      "studyFirstSubmitQcDate": "2025-01-09"
+    }
+  }
+}

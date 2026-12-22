@@ -1,0 +1,322 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D001549",
+          "term": "Benzamides"
+        },
+        {
+          "id": "D000577",
+          "term": "Amides"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D001565",
+          "term": "Benzoates"
+        },
+        {
+          "id": "D000146",
+          "term": "Acids, Carbocyclic"
+        },
+        {
+          "id": "D002264",
+          "term": "Carboxylic Acids"
+        },
+        {
+          "id": "D001555",
+          "term": "Benzene Derivatives"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D010879",
+          "term": "Piperazines"
+        },
+        {
+          "id": "D006573",
+          "term": "Heterocyclic Compounds, 1-Ring"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D011743",
+          "term": "Pyrimidines"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000068877",
+          "term": "Imatinib Mesylate"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Patients receive oral imatinib mesylate twice daily for 28 days. Courses continue in the absence of disease progression or unacceptable toxicity.",
+          "interventionNames": [
+            "Drug: imatinib mesylate",
+            "Other: laboratory biomarker analysis"
+          ],
+          "label": "Treatment (imatinib mesylate)",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Treatment (imatinib mesylate)"
+          ],
+          "description": "Given orally",
+          "name": "imatinib mesylate",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Treatment (imatinib mesylate)"
+          ],
+          "description": "Correlative studies",
+          "name": "laboratory biomarker analysis",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Recurrent Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Rochester",
+          "country": "United States",
+          "facility": "North Central Cancer Treatment Group",
+          "geoPoint": {
+            "lat": 44.02163,
+            "lon": -92.4699
+          },
+          "state": "Minnesota",
+          "zip": "55905"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "Phase II trial to study the effectiveness of imatinib mesylate in treating patients who have recurrent small cell lung cancer. Imatinib mesylate may stop the growth of cancer cells by blocking the enzymes necessary for cancer cell growth.",
+      "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. Determine the response rate, time to progression, and overall survival of patients with recurrent small cell lung cancer treated with imatinib mesylate.\n\nII. Correlate the presence of c-Kit mutations in tumor tissue with treatment response in patients treated with this drug.\n\nIII. Correlate individual patient variation in clinical (toxicity and/or activity), pharmacologic (pharmacokinetic/pharmacodynamic parameters), and/or biologic (correlative laboratory study results) responses to this drug with genetic differences in proteins involved in drug response (transport, metabolism, and/or mechanism of action).\n\nOUTLINE: This is a multicenter study. Patients are stratified according to length of prior therapy (less than 3 months vs at least 3 months).\n\nPatients receive oral imatinib mesylate twice daily for 28 days. Courses continue in the absence of disease progression or unacceptable toxicity.\n\n\\*Patients are followed every 3 months until disease progression and then every 6 months for up to 3 years after registration.\n\nNOTE: \\*Patients who develop CNS metastasis as the only site of disease progression receive therapeutic whole-brain radiotherapy and then resume study therapy.\n\nPROJECTED ACCRUAL: A total of 41 patients for stratum I will be accrued within 21 months and 50 patients for stratum II will be accrued within 25 months for this study."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 91,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically confirmed small cell lung cancer (SCLC)\n\n  * No mixed histology\n* Must have received only 1 prior treatment regimen (e.g., cyclophosphamide, doxorubicin, and vincristine alternating with etoposide and cisplatin allowed)\n* c-Kit positive by immunohistochemistry (at least 1+)\n* At least 1 unidimensionally measurable lesion\n\n  * Longest diameter at least 20 mm\n* No uncontrolled CNS metastasis\n\n  * Treated CNS metastasis allowed\n* Performance status - ECOG 0-2\n* Absolute neutrophil count at least 1,500/mm\\^3\n* Platelet count at least 100,000/mm\\^3\n* Hemoglobin at least 9 g/dL\n* Total bilirubin no greater than 1.5 times upper limit of normal (ULN)\n* Direct bilirubin no greater than ULN\n* Creatinine no greater than 1.5 times ULN\n* No unstable angina pectoris\n* No uncontrolled congestive heart failure within the past 3 months unless ejection fraction is greater than 40%\n* No myocardial infarction within the past 3 months\n* No uncontrolled infection\n* No other malignancy within the past 3 years except skin cancer or localized prostate cancer\n* Not pregnant or nursing\n* Negative pregnancy test\n* Fertile patients must use effective contraception during and for at least 3 months after study participation\n* See Disease Characteristics\n* More than 3 weeks since prior chemotherapy\n* More than 2 weeks since prior radiotherapy\n* No concurrent radiotherapy(including palliative therapy for bone pain)\n\n  * Concurrent whole-brain radiotherapy for CNS progression allowed\n* More than 3 weeks since prior major surgery\n* No prior imatinib mesylate",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Imatinib Mesylate in Treating Patients With Recurrent Small Cell Lung Cancer",
+      "nctId": "NCT00052949",
+      "officialTitle": "Phase II Trial of STI571 in Patients With Relapsed Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "NCI-2012-01801"
+      },
+      "organization": {
+        "class": "NIH",
+        "fullName": "National Cancer Institute (NCI)"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "CTRP (Clinical Trial Reporting Program)",
+          "id": "NCI-2012-01801",
+          "type": "REGISTRY"
+        },
+        {
+          "id": "CDR0000269156"
+        },
+        {
+          "id": "NCCTG-N0124"
+        },
+        {
+          "id": "CALGB-30201"
+        },
+        {
+          "domain": "North Central Cancer Treatment Group",
+          "id": "N0124",
+          "type": "OTHER"
+        },
+        {
+          "domain": "CTEP",
+          "id": "N0124",
+          "type": "OTHER"
+        },
+        {
+          "id": "U10CA025224",
+          "link": "https://reporter.nih.gov/quickSearch/U10CA025224",
+          "type": "NIH"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Ninety-five percent confidence intervals for the true success proportion will be calculated according to the approach of Duffy and Santner.",
+          "measure": "The proportion of patients progression-free",
+          "timeFrame": "16 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Estimated using the method of Kaplan-Meier.",
+          "measure": "Survival time",
+          "timeFrame": "From registration to death due to any cause, assessed up to 3 years"
+        },
+        {
+          "description": "Estimated using the method of Kaplan-Meier.",
+          "measure": "Time to disease progression",
+          "timeFrame": "From randomization to documentation of disease progression, assessed up to 3 years"
+        },
+        {
+          "measure": "Duration of response (complete response [CR] or partial response [PR])",
+          "timeFrame": "The date from which the patient's objective status if first noted to be either a CR or PR to the date progression is documented, assessed up to 3 years"
+        },
+        {
+          "measure": "Time to treatment failure",
+          "timeFrame": "From the date of registration to the date at which the patient is removed from treatment due to progression, toxicity, refusal, or death, assessed up to 3 years"
+        },
+        {
+          "description": "The maximum grade for each type of toxicity will be recorded for each patient, and frequency tables will be reviewed to determine toxicity patterns.",
+          "measure": "Toxicity defined as adverse events that are classified as either possibly, probably, or definitely related to study treatment, per the National Cancer Institute (NCI) Common Toxicity Criteria (CTC) version 2.0",
+          "timeFrame": "Up to 3 years"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "NETWORK",
+          "name": "Cancer and Leukemia Group B"
+        }
+      ],
+      "leadSponsor": {
+        "class": "NIH",
+        "name": "National Cancer Institute (NCI)"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2013-10-08",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2013-10-07",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2007-10",
+        "type": "ACTUAL"
+      },
+      "startDateStruct": {
+        "date": "2003-05"
+      },
+      "statusVerifiedDate": "2013-10",
+      "studyFirstPostDateStruct": {
+        "date": "2003-01-27",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2003-01-24",
+      "studyFirstSubmitQcDate": "2003-01-26"
+    }
+  }
+}

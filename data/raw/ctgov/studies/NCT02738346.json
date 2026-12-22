@@ -1,0 +1,396 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D002166",
+          "term": "Camptothecin"
+        },
+        {
+          "id": "D000470",
+          "term": "Alkaloids"
+        },
+        {
+          "id": "D006571",
+          "term": "Heterocyclic Compounds"
+        },
+        {
+          "id": "D007090",
+          "term": "Image Interpretation, Computer-Assisted"
+        },
+        {
+          "id": "D003952",
+          "term": "Diagnostic Imaging"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D011856",
+          "term": "Radiographic Image Enhancement"
+        },
+        {
+          "id": "D007089",
+          "term": "Image Enhancement"
+        },
+        {
+          "id": "D010781",
+          "term": "Photography"
+        },
+        {
+          "id": "D011859",
+          "term": "Radiography"
+        },
+        {
+          "id": "D014056",
+          "term": "Tomography, X-Ray"
+        },
+        {
+          "id": "D014054",
+          "term": "Tomography"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D019772",
+          "term": "Topotecan"
+        },
+        {
+          "id": "D014057",
+          "term": "Tomography, X-Ray Computed"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Intravenous administration of Carboplatin Auc 5 at Day 1 and Intravenous administration of 100 mg / m² / of Etoposide J Day 1 to Day 3 The CT scans evaluations will be conducted during chemotherapy every 6 weeks",
+          "interventionNames": [
+            "Drug: Carboplatin",
+            "Drug: Etoposide",
+            "Device: CT scans"
+          ],
+          "label": "Arm A : Carboplatin-Etoposide",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Per os administration of 2.3 mg / m² of Topotecan Day 1 to Day 5 The CT scans evaluations will be conducted during chemotherapy every 6 weeks",
+          "interventionNames": [
+            "Drug: Topotecan",
+            "Device: CT scans"
+          ],
+          "label": "Arm B : Topotecan",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Arm A : Carboplatin-Etoposide"
+          ],
+          "description": "Intravenous administration of Carboplatin AUC 5 at Day 1, Every 3 weeks, maximum 6 cycles",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A : Carboplatin-Etoposide"
+          ],
+          "description": "Intravenous administration of 100mg/m²/day of Etoposide, Day 1 to Day 3 Every 3 weeks, maximum 6 cycles",
+          "name": "Etoposide",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm B : Topotecan"
+          ],
+          "description": "Per os administration of 2.3 mg / m2 of Topotecan, Day 1 to Day 5 Every 3 weeks, maximum 6 cycles",
+          "name": "Topotecan",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Arm A : Carboplatin-Etoposide",
+            "Arm B : Topotecan"
+          ],
+          "description": "The CT scan evaluations will be conducted during chemotherapy every 6 weeks",
+          "name": "CT scans",
+          "type": "DEVICE"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Small Cell Lung Cancer",
+        "Topotecan",
+        "Etoposide"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Angers",
+          "country": "France",
+          "facility": "Angers University Hospital",
+          "geoPoint": {
+            "lat": 47.47156,
+            "lon": -0.55202
+          },
+          "status": "RECRUITING",
+          "zip": "49933"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study was to determine prospectively in all patients with SCLC in second line therapy that progression-free survival with the expected reintroduction of platinum / etoposide is greater progression-free survival in the standard arm (topotecan ) in patients who have relapsed at least three months after initial chemotherapy with platinum-etoposide",
+      "detailedDescription": "Topotecan is currently the only drug approved in Europe and the United States for the treatment of second line of SCLC when the recovery first line of treatment is considered inappropriate. This raises the problem of knowing when the recovery first line of treatment should be considered appropriate. Secondly, the effectiveness of response to chemotherapy can be predicted based on the response to initial chemotherapy and the time interval after stopping first line treatment. A complete response after initial treatment and a long disease-free interval are predictors of better response to a second-line treatment. There are two groups: the said patients 'sensitive', which correspond to the first-line chemotherapy and who have relapsed at least 90 days after the first-line treatment and a group of so-called patients \"Refractory\" refers patients who progress in 90 days or patients who have not responded or progressed during first-line treatment. Median survival is very different depending on whether patients with so-called \"sensitive\" or \"refractory\".\n\nWhen relapse occurs six months after the end of the first line chemotherapy, the usual practice is to reintroduce the first-line treatment. This is based on old studies where the number of patients included was low. If the interval of time after the first line of treatment is ≥ three months, two second-line treatment strategies are possible resumption of initial chemotherapy or topotecan. The combination of cisplatin with etoposide have shown high response rate, whatever the time of relapse. There are, however, no randomized study in the literature comparing topotecan to the reintroduction of a platinum salt associated etoposide.\n\nThis study is Randomized, multicenter, controlled, open-label, second line, 2 arms.\n\nArm A : Carboplatin Auc 5 J1 Etoposide 100 mg / m² / J J1 to J3 IV Arm B : topotecan 2.3 mg / m²J1 to J5 po\n\n1 line by Etoposide Cisplatin or carboplatin etoposide Time interval between the first-line chemotherapy and relapse ≥ 90 days (the date is set at J1 of the last cycle) J-28: TDM thoracoabdominal, brain CT or MRI brain, J 7: Biology, quality of life questionnaire (Lung Cancer Symptom Scale). Assessment of tumor response every 6 weeks during chemotherapy post-chemotherapy followed 2nd line: TDM every 8 weeks until progression or death.\n\nThe duration of the participation of each patient included in the trial will be from inclusion through 12 months.\n\nThe planned total duration of the trial will be 5 years including 4 years of patient inclusion"
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 164,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Lung Cancer Small cell histologically confirmed.\n* SCLC stage IV according to the TNM classification in 2009\n* Relapse localized SCLC treated with chemoradiotherapy if they are outside the radiation field.\n* Patients who have had an objective response to first-line chemotherapy with cisplatin and etoposide or carboplatin and etoposide and have a time interval \\> or = 90 days between relapse and first-line chemotherapy (the date is set J1 of the last cycle)\n* At least one-dimensionally measurable disease (RECIST)\n* Age \\> or = 18 years\n* Weight loss \\<10% during the last 3 months\n* Performance status (PS) \\< or = 2\n* Creatinine clearance\\> 45 ml / min.\n* Neutrophils \\>1,5X10 9 / L and platelets \\> 100X109 / L.\n* Bilirubin \\< 1,5 X normal.\n* Transaminases, alkaline phosphatase \\< 2,5 X normal except in cases of hepatic metastases (5 X normal).\n* Informed Consent signed\n* Patients with asymptomatic brain metastases may be included\n* Prophylactic brain irradiation based on the habits of each center defined in advance\n\nExclusion Criteria:\n\n* Lung cancer non-small cell or mixed form (small cell / non-small cell) or absence of histological evidence\n* SCLC stage I or stage II or stage III.\n* Patients who have not had an objective response to first-line chemotherapy with cisplatin and etoposide or carboplatin and etoposide or that have a time interval \\< 90 days between relapse and first-line chemotherapy (the date is defined in J1 of the last cycle)\n* Serum Na \\< 125 mmol / L\n* Hypercalcemia despite corrective treatment\n* Brain metastases or symptomatic meningeal\n* A history of malignancy within the last 5 years with the exception of basal cell carcinoma of the skin or carcinoma in situ of the cervix.\n* Other concomitant serious medical conditions: congestive heart failure, unstable angina, significant arrhythmia or previous myocardial in the previous six months trial\n* Severe or uncontrolled systemic diseases, the investigator found incompatible with the proposed protocol\n* Neurological and psychiatric disorders prohibiting comprehension test\n* Severe infectious disease during or fever \\> 38 ° C\n* Peripheral neuropathy \\> or = grade 2\n* Any geographical or psychological condition does not allow a proper understanding and compliance with the protocol.\n* Private Patient freedom following a judicial or administrative decision\n* Pregnant woman, parturient or nursing; Women of childbearing potential and men with a woman of childbearing age must have adequate contraception for the duration of the study and up to 6 months after treatment ends.\n* Patient in an exclusion period for another Biomedical study",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "CBPC",
+      "briefTitle": "SCLC on the 2nd Line With Relapsed After Response to Chemotherapy GFPC 01-2013",
+      "nctId": "NCT02738346",
+      "officialTitle": "Randomized Study Comparing Two Strategies Carboplatin and Etoposide Topotecan in Patients With SCLC on the Second Row With Relapsed at Least Three Months After Initial Response to Chemotherapy With Platinum-etoposide 6 Cycles",
+      "orgStudyIdInfo": {
+        "id": "CHU-P 2012-08"
+      },
+      "organization": {
+        "class": "OTHER_GOV",
+        "fullName": "University Hospital, Angers"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "GFPC",
+          "id": "GFPC 01-2013",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Determine the benefit in terms of progression-free survival of a therapeutic strategy by second-line carboplatin etoposide versus topotecan in patients who relapsed at least three months after the initial chemotherapy with platinum-etoposide.",
+          "measure": "Benefit in terms of progression-free survival of a therapeutic strategy",
+          "timeFrame": "18 weeks"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Objective response rate assessed by RECIST",
+          "timeFrame": "18 weeks"
+        },
+        {
+          "measure": "Overall survival",
+          "timeFrame": "18 weeks"
+        },
+        {
+          "measure": "Name and number of with treatment-related adverse events as assessed by CTCAE v4.0\".",
+          "timeFrame": "18 weeks"
+        },
+        {
+          "description": "the method of assessment : questionnaire",
+          "measure": "The quality of life",
+          "timeFrame": "18 weeks"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "citation": "Baize N, Monnet I, Greillier L, Geier M, Lena H, Janicot H, Vergnenegre A, Crequit J, Lamy R, Auliac JB, Letreut J, Le Caer H, Gervais R, Dansin E, Madroszyk A, Renault PA, Le Garff G, Falchero L, Berard H, Schott R, Saulnier P, Chouaid C; Groupe Francais de Pneumo-Cancerologie 01-13 investigators. Carboplatin plus etoposide versus topotecan as second-line treatment for patients with sensitive relapsed small-cell lung cancer: an open-label, multicentre, randomised, phase 3 trial. Lancet Oncol. 2020 Sep;21(9):1224-1233. doi: 10.1016/S1470-2045(20)30461-7.",
+          "pmid": "32888454",
+          "type": "DERIVED"
+        }
+      ]
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER_GOV",
+        "name": "University Hospital, Angers"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2017-07",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2016-04-25",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2016-04-22",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2017-07",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2013-07"
+      },
+      "statusVerifiedDate": "2016-04",
+      "studyFirstPostDateStruct": {
+        "date": "2016-04-14",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2016-04-04",
+      "studyFirstSubmitQcDate": "2016-04-13"
+    }
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Previously collected tissue samples are analyzed via RNA sequencing and DNA methylation at baseline. Patients also undergo collection of tissue samples for analysis at relapse.",
+          "interventionNames": [
+            "Other: cytology specimen collection procedure",
+            "Other: laboratory biomarker analysis"
+          ],
+          "label": "Ancillary-Correlative (molecular profile)"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Ancillary-Correlative (molecular profile)"
+          ],
+          "description": "Correlative studies",
+          "name": "cytology specimen collection procedure",
+          "otherNames": [
+            "cytologic sampling"
+          ],
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "Ancillary-Correlative (molecular profile)"
+          ],
+          "description": "Correlative studies",
+          "name": "laboratory biomarker analysis",
+          "type": "OTHER"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "Los Angeles County-USC Medical Center",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90033"
+        },
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "USC Norris Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90033"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This pilot research trial studies molecular signatures of the return of cancer after a period of improvement (relapse) in tissue samples from patients with small cell lung cancer who are receiving or planning to receive cisplatin and etoposide. Studying samples of tissue from patients with small cell lung cancer in the laboratory may help doctors learn more about the changes that occur in deoxyribonucleic acid (DNA) and identify biomarkers related to cancer relapse.",
+      "detailedDescription": "PRIMARY OBJECTIVES:\n\nI. To collect and analyze small cell lung cancer (SCLC) tumor DNA and ribonucleic acid (RNA) from 3 human patients before and after relapse to identify the molecular signatures of relapse.\n\nOUTLINE:\n\nPreviously collected tissue samples are analyzed via RNA sequencing and DNA methylation at baseline. Patients also undergo collection of tissue samples for analysis at relapse."
+    },
+    "designModule": {
+      "bioSpec": {
+        "description": "Tissue",
+        "retention": "SAMPLES_WITH_DNA"
+      },
+      "designInfo": {
+        "observationalModel": "CASE_ONLY",
+        "timePerspective": "CROSS_SECTIONAL"
+      },
+      "enrollmentInfo": {
+        "count": 0,
+        "type": "ACTUAL"
+      },
+      "studyType": "OBSERVATIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Any patient seen at Norris or County with histologically confirmed SCLC, with tissue in the Norris Cancer Center Tumor Repository\n* Patients must be undergoing or about to start first line treatment with cisplatin and etoposide\n* Patients may not have a second malignancy",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Subjects seen at USC Norris Comprehensive Cancer Center and at LAC USC Medical Center with histologically confirmed small cell lung cancer will be recruited for this trial."
+    },
+    "identificationModule": {
+      "briefTitle": "Molecular Signatures of Relapse in Tissue Samples From Patients With Small Cell Lung Cancer Who Are Receiving Cisplatin and Etoposide",
+      "nctId": "NCT02250404",
+      "officialTitle": "Pilot Study of the Identification of the Molecular Signatures of Relapse in Small Cell Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "2O-13-1"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "University of Southern California"
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "CTRP (Clinical Trial Reporting Program)",
+          "id": "NCI-2014-01910",
+          "type": "REGISTRY"
+        },
+        {
+          "id": "HS-14-00382"
+        },
+        {
+          "domain": "USC Norris Comprehensive Cancer Center",
+          "id": "2O-13-1",
+          "type": "OTHER"
+        },
+        {
+          "id": "UL1TR000130",
+          "link": "https://reporter.nih.gov/quickSearch/UL1TR000130",
+          "type": "NIH"
+        },
+        {
+          "id": "P30CA014089",
+          "link": "https://reporter.nih.gov/quickSearch/P30CA014089",
+          "type": "NIH"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Profiles of pre- and post-relapse tumor tissue will be compared. Data will be compared with mouse data and overlaps determined.",
+          "measure": "Change in tumor tissue molecular profiles",
+          "timeFrame": "Baseline to up to 1 year"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": false
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "NIH",
+          "name": "National Cancer Institute (NCI)"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "University of Southern California"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2019-08-22",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2018-05-25",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2018-05-23",
+      "overallStatus": "WITHDRAWN",
+      "primaryCompletionDateStruct": {
+        "date": "2018-08-22",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2014-08-22",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2018-05",
+      "studyFirstPostDateStruct": {
+        "date": "2014-09-26",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2014-09-23",
+      "studyFirstSubmitQcDate": "2014-09-23",
+      "whyStopped": "PI left institution"
+    }
+  }
+}

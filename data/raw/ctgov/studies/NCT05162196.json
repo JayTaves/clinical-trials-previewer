@@ -1,0 +1,261 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000656314",
+          "term": "toripalimab"
+        },
+        {
+          "id": "C545685",
+          "term": "niraparib"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Induction therapy (cyc1: D1-D28): Niraparib 200mg QD + SBRT 8Gy✖️3 QD, D4-D6 + Toripalimab 240mg iv drip D7\n\nMaintenance (cyc2+): Niraparib 200mg QD, D1-D21 + Toripalimab 240mg iv drip D1, until disease progression or intolerable toxicity",
+          "interventionNames": [
+            "Radiation: SBRT",
+            "Drug: Toripalimab",
+            "Drug: Niraparib"
+          ],
+          "label": "SBRT combined with Niraparib and Toripalimab",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "SBRT combined with Niraparib and Toripalimab"
+          ],
+          "description": "24Gy/3F",
+          "name": "SBRT",
+          "type": "RADIATION"
+        },
+        {
+          "armGroupLabels": [
+            "SBRT combined with Niraparib and Toripalimab"
+          ],
+          "description": "Toripalimab 240mg, ivgtt, d1, q3w.",
+          "name": "Toripalimab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "SBRT combined with Niraparib and Toripalimab"
+          ],
+          "description": "200mg qd",
+          "name": "Niraparib",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Recurrent Small Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Radiotherapy",
+        "Toripalimab",
+        "Niraparib"
+      ]
+    },
+    "contactsLocationsModule": {},
+    "descriptionModule": {
+      "briefSummary": "This is a prospective, multicenter, open-label study to observe the efficacy and safety of combination with radiotherapy, niraparib and toripalimab in patients With recurrent small cell lung cancer(SCLC)."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 57,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Histologically or cytologically confirmed small cell lung cancer.\n2. Age ≥ 18 years.\n3. Previously received 1-2 lines of treatment (including 1 systemic platinum-containing treatment), and responded to the first platinum-containing treatment (response is defined as CR, PR or SD).\n4. At least 1 measurable target lesion based on RECIST 1.1.\n5. Allow previous anti-PD-L1 antibody treatment, enrolled patients ≤ 30% of the total enrolled number.\n6. Life expectancy ≥ 12 weeks.\n7. Eastern Cooperative Oncology Group (ECOG) Performance Status score 0-2.\n8. Adequate hematologic function, hepatic function and renal function\n9. Female who are not postmenopausal (≥ 12 months of non-therapy-induced amenorrhea) or surgically sterile must be willing to use an adequate method of contraception.\n10. Male subjects of childbearing potential must agree to use an adequate method of contraception (failure rate \\< 1% per year) - Contraception, starting with the first dose of study therapy through 6 months after the last dose of study therapy.\n11. . Toxic side effect to any previous chemotherapy has returned to ≤ CTCAE Grade 1 or baseline, or except sensory neuropathy or hair loss with stable symptoms ≤ CTCAE Grade 2.\n\nExclusion Criteria:\n\n1. People who are known to be allergic to Niraparib or to active or inactive ingredients of drugs with similar chemical structure to Niraparib.\n2. People who are known to be allergic to Toripalimab or to active or inactive ingredients of drugs with similar chemical structure to Toripalimab.\n3. Symptomatic and uncontrolled cerebral or leptomeningeal metastasis. No imaging scan is required to confirm no brain metastases; subjects with spinal cord compression may be considered for inclusion if they have received targeted treatment and evidence of clinical stability of the disease for at least 28 days (patients with controlled CNS metastases must have received treatment such as radiotherapy or chemotherapy at least one month before entering the study; subjects should not develop new symptoms related to central nervous system lesions or symptoms indicating disease progression, and subjects either take stable doses of hormones or do not need to take hormones).\n4. Chemotherapy or major surgery was performed within 3 weeks prior to the study or any surgical effect that has not been recovered after surgery.\n5. Radiotherapy for target lesions within 4 weeks of initiating study drugs, or palliative radiotherapy for \\>20% bone marrow within 1 week prior to enrollment.\n6. Patients with high risk of massive hemoptysis (such as uncured bronchiectasis, pulmonary tuberculosis).\n7. Malignancies other than small cell lung cancer within 5 years prior to enrollment (except for radically treated cervical cancer in situ, basal cell carcinoma and superficial bladder tumor).\n8. Patients with previously or currently diagnosed myelodysplastic syndrome (MDS) or acute myeloid leukemia (AML).\n9. Severe or uncontrolled conditions or diseases, including but not limited to:\n\n   * Uncontrollable nausea and vomiting, inability to swallow study drugs, or any gastrointestinal disease that could affect drug absorption or metabolism.\n   * Active virus infections such as human immunodeficiency virus (HIV) (positive HIV antibody), hepatitis B virus (HBV; positive HBsAg-positive status and HBV-DNA ≥10\\^3 copy number/mL or ≥500 IU/mL), and hepatitis C virus (HCV; positive anti-HCV antibody and/or positive HCV RNA in combination with clinical judgment).\n   * Uncontrolled major seizure disorder, unstable spinal cord compression, superior vena cava syndrome, or mental disease impairing the participant's ability to give informed consent.\n   * Known diagnosis of immunodeficiency (except for splenectomy) or other conditions that might predispose participants to a high risk of toxicity, as judged by the investigator.\n10. Need to use any type of corticosteroids for systemic treatment within 14 days of study medication (\\>10mg/day prednisone) or other immunosuppressive drugs; in the absence of active autoimmune diseases, inhaled or topical steroids and Adrenal replacement dose (≤10mg/day prednisone); Allow patients to use topical, intraocular, intra-articular, intranasal and inhaled corticosteroids (small systemic absorption); allow physiological alternative doses of systemic corticosteroids (≤10mg/day prednisone); for prevention (such as contrast agents) Allergy) or short-term corticosteroid therapy for non-autoimmune diseases (such as delayed hypersensitivity caused by contact allergens) is allowed.\n11. History of bleeding tendency and thrombosis:\n\n    * Any bleeding events with CTCAE level 2 occurred within 3 months before screening, or with CTCAE level 3 and above within 6 months before screening\n    * A history of gastrointestinal hemorrhage or a clear tendency of gastrointestinal hemorrhage within 6 months before screening. For example: esophageal varices with bleeding risk, local active ulcer lesions, or fecal occult blood + + or above\n    * With active bleeding or coagulation abnormalities, bleeding tendency, or receiving thrombolytic or anticoagulation therapy\n    * Subjects need anticoagulant therapy with warfarin or heparin\n    * Subjects will require long-term antiplatelet therapy (e.g., aspirin, clopidogrel)\n    * Thrombotic or embolic event within the past 6 months, e.g., cerebrovascular accident (including transient ischemic attack), and pulmonary embolism.\n12. Serious cardiovascular history:\n\n    * NYHA (New York Heart Association) grade 3 and 4 congestive heart failure\n    * Unstable angina or newly diagnosed angina or myocardial infarction within 12 months before screening\n    * Arrhythmias requiring therapeutic intervention (subjects taking β-blockers or digoxin may be enrolled)\n    * ≥ CTCAE Grade 2 valvular heart disease\n    * Poorly controlled hypertension (SBP \\> 150 mmHg or DBP \\> 100 mmHg).\n13. Other laboratory abnormalities:\n\n    * Hyponatremia (sodium \\<130 mmol/L); baseline serum potassium \\<3.5 mmol/L (potassium supplements can be used to restore serum potassium to above level before entering the study).\n    * Abnormal thyroid function which cannot be maintained within the normal range with drugs.\n14. Any previous or current disease, treatment or laboratory abnormality that may interfere with the results of the study, affect the subject's participation in the whole process of the research, or the researcher believes that the subject is not suitable for participating in this research; the subjects should not receive platelet or red cell transfusion within 4 weeks prior to the start of treatment with the study drug.\n15. Subjects who are pregnant or breast-feeding or expect to become pregnant during the study treatment period.\n16. Corrected QT interval (QTc)\\>450 milliseconds; if the subject has a prolonged QTc interval, but the investigator evaluates that the cause of the prolongation is a cardiac pacemaker (without other cardiac abnormalities), it is necessary to discuss with the investigator to determine whether the subject is suitable for inclusion in the study.\n17. Previous treatment with any PARP inhibitors.\n18. Previous treatment with any anti-PD-1 inhibitors.\n19. Subjects are participating in other clinical studies or it is less than 1 month from the end of the previous clinical study.",
+      "healthyVolunteers": false,
+      "maximumAge": "75 Years",
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "The Efficacy and Safety of Radiotherapy Plus Niraparib and Toripalimab in Patients With Recurrent Small Cell Lung Cancer",
+      "nctId": "NCT05162196",
+      "officialTitle": "Radiotherapy Combined With Niraparib and Toripalimab in Patients With Recurrent Small Cell Lung Cancer (CREATE): A Open-label, Single-arm, Phase II Study",
+      "orgStudyIdInfo": {
+        "id": "CREATE"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Wuhan University"
+      }
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "Objective response rate (ORR) evaluated by investigators and BIRC based on RECIST1.1",
+          "measure": "ORR (Objective response rate)",
+          "timeFrame": "Approximately 2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "Duration of response (DOR) evaluated by investigators and BIRC based on RECIST1.1",
+          "measure": "DOR (Duration of Response)",
+          "timeFrame": "Approximately 2 years"
+        },
+        {
+          "description": "Disease control rate (DCR) evaluated by investigators and BIRC based on RECIST1.1",
+          "measure": "DCR (Disease of Response)",
+          "timeFrame": "Approximately 2 years"
+        },
+        {
+          "description": "Progression free survival (PFS) evaluated by investigators according to the response evaluation criteria in solid tumors (RECIST 1.1)",
+          "measure": "PFS (Progression Free Survival)",
+          "timeFrame": "Approximately 2 years"
+        },
+        {
+          "description": "PFS rates at 6-month（inestigators and BICR） and at 1-year",
+          "measure": "PFS (Progression Free Survival) Rate",
+          "timeFrame": "Approximately 1year"
+        },
+        {
+          "description": "Overall suvival (OS)",
+          "measure": "Overall suvival (OS)",
+          "timeFrame": "Approximately 2 years"
+        },
+        {
+          "description": "OS rates at 1 years",
+          "measure": "OS (Overall Survival) rate",
+          "timeFrame": "Approximately 1 years"
+        },
+        {
+          "measure": "Intrathoracic and extrathoracic recurrence rate",
+          "timeFrame": "Approximately 2 years"
+        },
+        {
+          "description": "An AE is any untoward medical occurrence in a patient or clinical investigation participant administered an investigational product. Safety and tolerance evaluated by incidence, severity and outcomes of AEs (according to NCI-CTCAE 5.0)",
+          "measure": "The incidence of adverse events (AEs) as a measure of safety",
+          "timeFrame": "Approximately 2 years"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Wuhan University"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Wuhan University",
+        "type": "PRINCIPAL_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2024-12",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastKnownStatus": "NOT_YET_RECRUITING",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-05-02",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-04-28",
+      "overallStatus": "UNKNOWN",
+      "primaryCompletionDateStruct": {
+        "date": "2024-06",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2022-06",
+        "type": "ESTIMATED"
+      },
+      "statusVerifiedDate": "2022-04",
+      "studyFirstPostDateStruct": {
+        "date": "2021-12-17",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2021-12-04",
+      "studyFirstSubmitQcDate": "2021-12-04"
+    }
+  }
+}

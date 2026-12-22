@@ -1,0 +1,443 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000613593",
+          "term": "durvalumab"
+        },
+        {
+          "id": "C000709515",
+          "term": "monalizumab"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "On Day 1 of every Cycle for the first 4 Cycles (Cycle = 21 Days):\n\nDurvalumab 1500mg IV, Monalizumab 1500mg IV, Either Carboplatin AUC 5-6 OR Cisplatin 75-80mg/m\\^2\n\nOn Days 1-3 of every Cycle for the first 4 Cycles:\n\nEtoposide 80-100mg/m\\^2\n\nOn Day 1 of Cycles 5+ (Cycle = 28 Days):\n\nDurvalumab 1500mg IV Monalizumab 1500mg IV",
+          "interventionNames": [
+            "Drug: Durvalumab",
+            "Drug: Monalizumab",
+            "Drug: Carboplatin or Cisplatin",
+            "Drug: Etoposide"
+          ],
+          "label": "Extensive Stage Cohort",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "On Day 1 of every Cycle: Durvalumab 1500mg IV, Monalizumab 1500mg IV will be administered, for up to 26 Cycles (Cycle = 28 days).",
+          "interventionNames": [
+            "Drug: Durvalumab",
+            "Drug: Monalizumab"
+          ],
+          "label": "Limited Stage Cohort",
+          "type": "EXPERIMENTAL"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Extensive Stage Cohort",
+            "Limited Stage Cohort"
+          ],
+          "description": "1500mg IV on Day 1 of every Cycle",
+          "name": "Durvalumab",
+          "otherNames": [
+            "Imfinzi"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Extensive Stage Cohort",
+            "Limited Stage Cohort"
+          ],
+          "description": "1500mg IV on Day 1 of every Cycle",
+          "name": "Monalizumab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Extensive Stage Cohort"
+          ],
+          "description": "On Day 1 of Cycles 1-4 by IV:\n\nCarboplatin: AUC 5-6 OR Cisplatin: 75-80mg/m\\^2",
+          "name": "Carboplatin or Cisplatin",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Extensive Stage Cohort"
+          ],
+          "description": "80-100mg/m\\^2 IV on Days 1-3 of Cycles 1-4",
+          "name": "Etoposide",
+          "otherNames": [
+            "VP-16"
+          ],
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Small Cell Lung Cancer",
+        "SCLC",
+        "Extensive Stage Small Cell Lung Cancer",
+        "Limited Stage Small-Cell Lung Cancer"
+      ],
+      "keywords": [
+        "Small cell lung cancer",
+        "First-line therapy",
+        "Chemoimmunotherapy",
+        "Immunotherapy",
+        "Monalizumab"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Washington D.C.",
+          "country": "United States",
+          "facility": "Georgetown University",
+          "geoPoint": {
+            "lat": 38.89511,
+            "lon": -77.03637
+          },
+          "state": "District of Columbia",
+          "status": "RECRUITING",
+          "zip": "20057"
+        },
+        {
+          "city": "Indianapolis",
+          "country": "United States",
+          "facility": "Indiana University Melvin and Bren Simon Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 39.76838,
+            "lon": -86.15804
+          },
+          "state": "Indiana",
+          "status": "RECRUITING",
+          "zip": "46202"
+        },
+        {
+          "city": "Iowa City",
+          "country": "United States",
+          "facility": "University of Iowa Hospitals and Clinics",
+          "geoPoint": {
+            "lat": 41.66113,
+            "lon": -91.53017
+          },
+          "state": "Iowa",
+          "status": "RECRUITING",
+          "zip": "52242"
+        },
+        {
+          "city": "Detroit",
+          "country": "United States",
+          "facility": "Karmanos Cancer Center (Wayne State University)",
+          "geoPoint": {
+            "lat": 42.33143,
+            "lon": -83.04575
+          },
+          "state": "Michigan",
+          "status": "RECRUITING",
+          "zip": "48201"
+        },
+        {
+          "city": "Columbus",
+          "country": "United States",
+          "facility": "Ohio State University Comprehensive Cancer Center",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          },
+          "state": "Ohio",
+          "status": "RECRUITING",
+          "zip": "43210"
+        },
+        {
+          "city": "Charlottesville",
+          "country": "United States",
+          "facility": "University of Virginia Health System",
+          "geoPoint": {
+            "lat": 38.02931,
+            "lon": -78.47668
+          },
+          "state": "Virginia",
+          "status": "RECRUITING",
+          "zip": "22908"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "This study has 2 cohorts: MOZART-ES cohort (for extensive-stage SCLC) and MOZART-LS cohort (for limited-stage SCLC).\n\nMOZART-ES cohort: Study treatment will consist of a platinum drug (carboplatin or cisplatin per investigator's choice) plus etoposide plus durvalumab plus monalizumab every 3 weeks for 4 cycles. After 4 cycles, subjects will continue maintenance treatment with durvalumab plus monalizumab every 4 weeks until disease progression, unacceptable toxicity, decision to stop study treatment, or withdrawal of consent. Patients who have received one prior cycle of treatment before enrolling on the study will receive a total of 4 cycles with monalizumab, durvalumab, and chemotherapy. There will be a safety lead-in phase, including 6 to 12 patients, to confirm the safety of the proposed dose of monalizumab to use in combination with chemotherapy and durvalumab.\n\nMOZART-LS cohort: Study treatment will consist of durvalumab and monalizumab following standard of care chemo-radiation consisting of a platinum drug (carboplatin or cisplatin per investigator's choice) plus etoposide for 3-4 cycles and standard dose radiation. Radiation therapy should have started before completion of cycle 2 of chemotherapy. NOTE: Subjects who have non-progressive disease and meet the eligibility criteria can start study treatment up to 56 days from completion of chemo-radiation. Durvalumab and monalizumab will be administered every 4 weeks for up to 2 years (26 cycles), disease progression, unacceptable toxicity, decision to stop study treatment, or withdrawal consent, whichever occurs first."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "NONE"
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 84,
+        "type": "ESTIMATED"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "General Inclusion Criteria:\n\n1. Written informed consent and HIPAA authorization for release of personal health information prior to registration. Note: HIPAA authorization may be included in the informed consent or obtained separately.\n2. Age ≥ 18 years at the time of consent.\n3. Demonstrate adequate organ function. All screening labs to be obtained within 28 days prior to registration.\n\n   * Absolute Neutrophil Count (ANC) \\> 1500mm\\^3\n   * Hemoglobin ≥ 9 g/dL\n   * Platelet Count (PLT) ≥ 100,000 per mm3\n   * Calculated creatinine clearance ≥ 40 mL/min\n   * Bilirubin ≤ 1.5 × upper limit of normal (ULN); subjects with confirmed Gilbert's syndrome (persistent or recurrent hyperbilirubinemia that is predominantly unconjugated in the absence of hemolysis or hepatic pathology), may be allowed with sponsor-investigator approval.\n   * Apsartate aminotransferase (AST) ≤ 2.5 x institutional upper limit of normal unless liver metastases are present, in which case it must be ≤5x ULN\n   * Alanine aminotransferase (ALT) ≤ 2.5 x institutional upper limit of normal unless liver metastases are present, in which case it must be ≤5x ULN\n4. Females of childbearing potential must have a negative serum pregnancy test at screening.\n5. Females of childbearing potential and male subjects must be willing to abstain from heterosexual intercourse or to use an effective method(s) of contraception.\n6. Life expectancy of ≥ 12 weeks.\n7. Patients with evidence of chronic hepatitis B virus (HBV) infection, the HBV viral load must be undetectable on suppressive therapy, if indicated. Patients with a history of hepatitis C virus (HCV) infection must have been treated and cured. For patients with HCV infection who are currently on treatment, the HCV viral load must be undetectable through PCR to be eligible for this trial. Testing is not required for screening unless mandated by local authorities. Local guidelines for testing should be followed.\n\nExtensive Stage Specific Inclusion Criteria:\n\n1. Histologically or cytologically confirmed diagnosis of small cell lung cancer:\n\n   \\- Extensive disease (American Joint Committee on Cancer Stage (8th edition) IV SCLC \\[T any, N any, M1 a/b\\]), OR T3-4 disease due to multiple lung nodules that are too extensive or have tumor/nodal volume that is too large to be encompassed in a tolerable radiation plan.\n2. No prior systemic therapy for small-cell lung cancer, with the following exceptions: Up to one cycle of platinum doublet chemotherapy with or without durvalumab is allowed up to 4 weeks prior to registration on this study. Patients with irreversible toxicity not reasonably expected to be exacerbated by treatment with durvalumab and monalizumab may be included only after consultation with the sponsor-investigator. Patients should not have received Trilaciclib.\n3. Measurable disease according to RECIST v1.1.\n4. Subjects with treated brain metastasis or untreated asymptomatic brain metastasis that is clinically stable per investigator discretion and not requiring systemic steroids for ≥ 7 days. NOTE: Prophylactic cranial radiation (PCI) is allowed per investigator's discretion.\n5. ECOG Performance Status of 0-2.\n\nLimited Stage Specific Inclusion Criteria:\n\n1. Histologically or cytologically confirmed diagnosis of small cell lung cancer:\n\n   \\- Limited-stage disease (American Joint Committee on Cancer Stage (8th edition) I-III SCLC \\[T any, N any, M0\\])\n2. Has received platinum (cis- or carboplatin) and etoposide chemotherapy (4 cycles preferred; 3 cycles allowed if disease control is achieved and no additional benefit is expected with an additional cycle of chemotherapy in the opinion of the investigator) administered concurrently with radiation (60-66Gy daily or 45Gy BID). Radiation should have started no later than end of cycle 2 of chemotherapy.\n3. Non-progressive disease following completion of chemo-radiation.\n4. No evidence of brain metastasis. NOTE: PCI is allowed per investigator's discretion.\n5. Ability to start study treatment within 56 days of completing chemo-radiation, counting from whichever ends later\n6. ECOG Performance Status of 0-1.\n\nExclusion Criteria:\n\n1. Body weight ≤ 40 kg.\n2. Active infection requiring intravenous antibiotic therapy.\n3. Known allergy or hypersensitivity to any of the study drugs or any of the study drug excipients.\n4. Major surgical procedure (as defined by the investigator) within 28 days prior to the first dose of study treatment. NOTE: Local surgery of isolated lesions for palliative intent is acceptable.\n5. History of active primary immunodeficiency.\n6. Known to have tested positive for human immunodeficiency virus (HIV) (positive HIV 1/2 antibodies) or active tuberculosis infection (clinical evaluation that may include clinical history, physical examination and radiographic findings, or tuberculosis testing in line with local practice).\n7. Presence of neurologic paraneoplastic syndrome.\n8. Active or prior documented autoimmune or inflammatory disorders (including inflammatory bowel disease \\[e.g., ulcerative colitis or Crohn's disease\\], systemic lupus erythematosus, sarcoidosis, Wegener syndrome \\[granulomatosis with polyangiitis\\], rheumatoid arthritis, hypophysitis, uveitis, etc). The following are exceptions to this criterion:\n\n   * Patients with vitiligo or alopecia\n   * Patients with hypothyroidism (e.g., following Hashimoto syndrome) stable on hormone replacement\n   * Any chronic skin condition that does not require systemic therapy\n   * Patients without active disease in the last 2 years may be included but only after consultation with the study physician\n   * Patients with celiac disease controlled by diet alone\n9. Receipt of live attenuated vaccine within 30 days prior to the first dose of study treatment. NOTE: Subjects, if enrolled, should not receive live vaccine whilst receiving study treatment and up to 30 days after the last dose of study treatment.\n10. Uncontrolled intercurrent illness, including but not limited to, ongoing or active infection, symptomatic congestive heart failure, uncontrolled hypertension, unstable angina pectoris, cardiac arrhythmia, interstitial lung disease, serious chronic gastrointestinal conditions associated with diarrhea, or psychiatric illness/social situations that would limit compliance with study requirement, substantially increase risk of incurring AEs or compromise the ability of the patient to give written informed consent.\n11. Pregnant or breastfeeding (NOTE: breast milk cannot be stored for future use while the mother is being treated on study).\n12. Patients with a prior or concurrent malignancy whose natural history or treatment has the potential to interfere with the safety or efficacy assessment of the investigational regimen, per investigator discretion.\n13. History of leptomeningeal carcinomatosis.\n14. History of allogeneic organ transplantation.\n15. Treatment with any investigational drug within 28 days prior to registration or concurrent enrolment in another clinical study, unless observational in nature.\n16. Current or prior use of immunosuppressive medication within 7 days before the first dose of monalizumab and durvalumab (applicable to 'on study' durvalumab for MOZART-ES cohort who may have received prior one dose of durvalumab). The following are exceptions to this criterion:\n\n    * Intranasal, inhaled, topical steroids, or local steroid injections (e.g., intra articular injection)\n    * Systemic corticosteroids at physiologic doses not to exceed 10 mg/day of prednisone or its equivalent\n    * Steroids as premedication for hypersensitivity reactions (e.g., CT scan premedication), and for prevention of chemotherapy induced nausea/vomiting per institutional standards.\n17. Specific for MOZART-ES cohort: Patients who have received prior one dose of durvalumab along with chemotherapy:\n\n    * Must not have experienced a toxicity that led to permanent discontinuation of prior immunotherapy.\n    * Must not have experienced a ≥Grade 3 immune related AE or an immune related neurologic or ocular AE of any grade while receiving prior immunotherapy. NOTE: Patients with endocrine AE of ≤ Grade 2 are permitted to enroll if they are stably maintained on appropriate replacement therapy and are asymptomatic.\n    * Must not have required the use of additional immunosuppression other than corticosteroids for the management of an AE and not currently require maintenance doses of \\> 10 mg prednisone or equivalent per day.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "MOZART",
+      "briefTitle": "MOnaliZumab in Combination With durvAlumab (MEDI4736) for tRreatmenT of Small Cell Lung Cancer",
+      "nctId": "NCT05903092",
+      "officialTitle": "A Phase II Trial of MOnaliZumab in Combination With durvAlumab (MEDI4736) for tReatmenT of Small Cell Lung Cancer (MOZART)",
+      "orgStudyIdInfo": {
+        "id": "HCRN LUN21-530"
+      },
+      "organization": {
+        "class": "OTHER",
+        "fullName": "Hoosier Cancer Research Network"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "PFS is defined as the time from Day 1 of treatment until the criteria for disease progression is met as defined by RECIST 1.1 or death as a result of any cause.",
+          "measure": "1 year Progression Free Survival (PFS)",
+          "timeFrame": "1 year"
+        },
+        {
+          "description": "Safety and tolerability for the extensive stage cohort will be assessed by the grading of adverse events based on Common Toxicity Criteria for Adverse Events (CTCAE) v5.",
+          "measure": "Safety and Tolerability",
+          "timeFrame": "24 Months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "The objective response rate for the extensive stage cohort is the proportion of all subjects with confirmed PR or CR according to RECIST 1.1, from the start of treatment until disease progression/recurrence (taking as reference for progressive disease the smallest measurements recorded since the start of treatment)",
+          "measure": "Objective Response Rate (ORR)",
+          "timeFrame": "24 Months"
+        },
+        {
+          "description": "Safety and tolerability for the limited stage cohort will be assessed by the grading of adverse events based on Common Toxicity Criteria for Adverse Events (CTCAE) v5.",
+          "measure": "Safety and Tolerability",
+          "timeFrame": "24 Months"
+        },
+        {
+          "description": "OS is defined as the time from Day 1 of treatment until death as a result of any cause.",
+          "measure": "1 Year Overall Survival (OS)",
+          "timeFrame": "24 Months"
+        },
+        {
+          "description": "iPFS is defined as the time from Day 1 of treatment until the criteria for intracranial disease progression is met as defined by RECIST 1.1 or administration of brain radiation or death as a result of any cause, whichever comes first.",
+          "measure": "Intracranial PFS (iPFS)",
+          "timeFrame": "24 Months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": true,
+      "isUsExport": true,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "INDUSTRY",
+          "name": "AstraZeneca"
+        },
+        {
+          "class": "OTHER",
+          "name": "Barbara Ann Karmanos Cancer Institute"
+        }
+      ],
+      "leadSponsor": {
+        "class": "OTHER",
+        "name": "Hoosier Cancer Research Network"
+      },
+      "responsibleParty": {
+        "investigatorAffiliation": "Hoosier Cancer Research Network",
+        "type": "SPONSOR_INVESTIGATOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2030-10-31",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-12-07",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-12-01",
+      "overallStatus": "RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2029-10-31",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2023-09-26",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-12",
+      "studyFirstPostDateStruct": {
+        "date": "2023-06-15",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2023-06-05",
+      "studyFirstSubmitQcDate": "2023-06-05"
+    }
+  }
+}

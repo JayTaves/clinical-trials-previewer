@@ -1,0 +1,1210 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        },
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        },
+        {
+          "id": "D002289",
+          "term": "Carcinoma, Non-Small-Cell Lung"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D061067",
+          "term": "Antibodies, Monoclonal, Humanized"
+        },
+        {
+          "id": "D000911",
+          "term": "Antibodies, Monoclonal"
+        },
+        {
+          "id": "D000906",
+          "term": "Antibodies"
+        },
+        {
+          "id": "D007136",
+          "term": "Immunoglobulins"
+        },
+        {
+          "id": "D007162",
+          "term": "Immunoproteins"
+        },
+        {
+          "id": "D001798",
+          "term": "Blood Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D012712",
+          "term": "Serum Globulins"
+        },
+        {
+          "id": "D005916",
+          "term": "Globulins"
+        },
+        {
+          "id": "D043823",
+          "term": "Taxoids"
+        },
+        {
+          "id": "D043822",
+          "term": "Cyclodecanes"
+        },
+        {
+          "id": "D003516",
+          "term": "Cycloparaffins"
+        },
+        {
+          "id": "D006840",
+          "term": "Hydrocarbons, Alicyclic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D004224",
+          "term": "Diterpenes"
+        },
+        {
+          "id": "D013729",
+          "term": "Terpenes"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D000074324",
+          "term": "Ipilimumab"
+        },
+        {
+          "id": "D017239",
+          "term": "Paclitaxel"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": true,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "interventionNames": [
+            "Drug: Ipilimumab",
+            "Drug: Placebo",
+            "Drug: Paclitaxel",
+            "Drug: Carboplatin"
+          ],
+          "label": "Ipilimumab/ placebo + paclitaxel + carboplatin (concurrent)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: Ipilimumab",
+            "Drug: Placebo",
+            "Drug: Paclitaxel",
+            "Drug: Carboplatin"
+          ],
+          "label": "Ipilimumab/ placebo + paclitaxel + carboplatin (sequential)",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "interventionNames": [
+            "Drug: Placebo",
+            "Drug: Paclitaxel",
+            "Drug: Carboplatin"
+          ],
+          "label": "Ipilimumab placebo + paclitaxel + carboplatin",
+          "type": "ACTIVE_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Ipilimumab/ placebo + paclitaxel + carboplatin (concurrent)",
+            "Ipilimumab/ placebo + paclitaxel + carboplatin (sequential)"
+          ],
+          "description": "Ipilimumab, 10 mg/kg, administered as a single-dose, intravenously (IV), over 90 minutes depending on randomization every 3 weeks (up to 6 doses). Participants could receive additional maintenance ipilimumab at a dose of 10 mg/kg every 12 weeks starting 24 weeks after the first ipilimumab dose.",
+          "name": "Ipilimumab",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Ipilimumab placebo + paclitaxel + carboplatin",
+            "Ipilimumab/ placebo + paclitaxel + carboplatin (concurrent)",
+            "Ipilimumab/ placebo + paclitaxel + carboplatin (sequential)"
+          ],
+          "description": "Matched placebo for ipilimumab administered as a single dose IV over 90 minutes every 3 weeks (up to 6 doses) as part of induction. Participants could also receive additional maintenance placebo administered IV over 90 minutes every 12 weeks starting 24 weeks after the first placebo dose.",
+          "name": "Placebo",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Ipilimumab placebo + paclitaxel + carboplatin",
+            "Ipilimumab/ placebo + paclitaxel + carboplatin (concurrent)",
+            "Ipilimumab/ placebo + paclitaxel + carboplatin (sequential)"
+          ],
+          "description": "175 mg/m\\^2, administered as a single IV dose over 3 hours every 3 weeks (up to 6 doses). Dose modifications (reductions as well as delays) done as per product label.",
+          "name": "Paclitaxel",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Ipilimumab placebo + paclitaxel + carboplatin",
+            "Ipilimumab/ placebo + paclitaxel + carboplatin (concurrent)",
+            "Ipilimumab/ placebo + paclitaxel + carboplatin (sequential)"
+          ],
+          "description": "Area under the concentration curve (AUC)=6, administered as a single IV dose over 30 minutes every 3 weeks (up to 6 doses) as per randomization. Dose modifications (reductions as well as delays) done as per product label.",
+          "name": "Carboplatin",
+          "type": "DRUG"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Lung Cancer",
+        "Small Cell Lung Cancer",
+        "Carcinoma, Non-Small-Cell Lung"
+      ],
+      "keywords": [
+        "Non Small Cell Lung Cancer (NSCLC)",
+        "Small Cell Lung Cancer (SCLC)"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Birmingham",
+          "country": "United States",
+          "facility": "Birmingham Hematology & Oncology Assoc. Llc",
+          "geoPoint": {
+            "lat": 33.52066,
+            "lon": -86.80249
+          },
+          "state": "Alabama",
+          "zip": "35235"
+        },
+        {
+          "city": "Scottsdale",
+          "country": "United States",
+          "facility": "Mayo Clinic",
+          "geoPoint": {
+            "lat": 33.50921,
+            "lon": -111.89903
+          },
+          "state": "Arizona",
+          "zip": "85259"
+        },
+        {
+          "city": "Tucson",
+          "country": "United States",
+          "facility": "Acrc/Arizona Clinical Research Center, Inc.",
+          "geoPoint": {
+            "lat": 32.22174,
+            "lon": -110.92648
+          },
+          "state": "Arizona",
+          "zip": "85715"
+        },
+        {
+          "city": "Corona",
+          "country": "United States",
+          "facility": "Compassionate Cancer Care Medical Group",
+          "geoPoint": {
+            "lat": 33.87529,
+            "lon": -117.56644
+          },
+          "state": "California",
+          "zip": "92879"
+        },
+        {
+          "city": "Fountain Valley",
+          "country": "United States",
+          "facility": "Compassionate Cancer Care Medical Group, Inc.",
+          "geoPoint": {
+            "lat": 33.70918,
+            "lon": -117.95367
+          },
+          "state": "California",
+          "zip": "92708"
+        },
+        {
+          "city": "Los Angeles",
+          "country": "United States",
+          "facility": "The Angeles Clinic & Research Institute, Inc",
+          "geoPoint": {
+            "lat": 34.05223,
+            "lon": -118.24368
+          },
+          "state": "California",
+          "zip": "90025"
+        },
+        {
+          "city": "Montebello",
+          "country": "United States",
+          "facility": "Oncology Care Medical Associates",
+          "geoPoint": {
+            "lat": 34.00946,
+            "lon": -118.10535
+          },
+          "state": "California",
+          "zip": "90640"
+        },
+        {
+          "city": "Riverside",
+          "country": "United States",
+          "facility": "Compassionate Cancer Care Medical Group",
+          "geoPoint": {
+            "lat": 33.95335,
+            "lon": -117.39616
+          },
+          "state": "California",
+          "zip": "92501"
+        },
+        {
+          "city": "San Diego",
+          "country": "United States",
+          "facility": "Sharp Clinical Oncology Research",
+          "geoPoint": {
+            "lat": 32.71571,
+            "lon": -117.16472
+          },
+          "state": "California",
+          "zip": "92123"
+        },
+        {
+          "city": "Orlando",
+          "country": "United States",
+          "facility": "M D Anderson Cancer Center- Orlando",
+          "geoPoint": {
+            "lat": 28.53834,
+            "lon": -81.37924
+          },
+          "state": "Florida",
+          "zip": "32806"
+        },
+        {
+          "city": "Atlanta",
+          "country": "United States",
+          "facility": "Georgia Cancer Specialists",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          },
+          "state": "Georgia",
+          "zip": "30341"
+        },
+        {
+          "city": "Chicago",
+          "country": "United States",
+          "facility": "University Of Chicago Medical Center",
+          "geoPoint": {
+            "lat": 41.85003,
+            "lon": -87.65005
+          },
+          "state": "Illinois",
+          "zip": "60637"
+        },
+        {
+          "city": "Park Ridge",
+          "country": "United States",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 42.01114,
+            "lon": -87.84062
+          },
+          "state": "Illinois",
+          "zip": "60068"
+        },
+        {
+          "city": "Hazard",
+          "country": "United States",
+          "facility": "Kentucky Cancer Clinic",
+          "geoPoint": {
+            "lat": 37.24954,
+            "lon": -83.19323
+          },
+          "state": "Kentucky",
+          "zip": "41701"
+        },
+        {
+          "city": "Hagerstown",
+          "country": "United States",
+          "facility": "The John R. Marsh Cancer Center",
+          "geoPoint": {
+            "lat": 39.64176,
+            "lon": -77.71999
+          },
+          "state": "Maryland",
+          "zip": "21740"
+        },
+        {
+          "city": "Boston",
+          "country": "United States",
+          "facility": "Massachusetts General Hospital",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          },
+          "state": "Massachusetts",
+          "zip": "02114"
+        },
+        {
+          "city": "Minneapolis",
+          "country": "United States",
+          "facility": "The Cancer Center",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          },
+          "state": "Minnesota",
+          "zip": "55455"
+        },
+        {
+          "city": "Las Vegas",
+          "country": "United States",
+          "facility": "Nevada Cancer Institute",
+          "geoPoint": {
+            "lat": 36.17497,
+            "lon": -115.13722
+          },
+          "state": "Nevada",
+          "zip": "89135"
+        },
+        {
+          "city": "Lebanon",
+          "country": "United States",
+          "facility": "Dartmouth-Hitchcock Medical Center",
+          "geoPoint": {
+            "lat": 43.64229,
+            "lon": -72.25176
+          },
+          "state": "New Hampshire",
+          "zip": "03756"
+        },
+        {
+          "city": "New York",
+          "country": "United States",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          },
+          "state": "New York",
+          "zip": "10017"
+        },
+        {
+          "city": "Concord",
+          "country": "United States",
+          "facility": "Cmc-Northeast/ Northeast Oncology Associates",
+          "geoPoint": {
+            "lat": 35.40888,
+            "lon": -80.58158
+          },
+          "state": "North Carolina",
+          "zip": "28025"
+        },
+        {
+          "city": "Canton",
+          "country": "United States",
+          "facility": "Gabrail Cancer Center",
+          "geoPoint": {
+            "lat": 40.79895,
+            "lon": -81.37845
+          },
+          "state": "Ohio",
+          "zip": "44718"
+        },
+        {
+          "city": "Columbus",
+          "country": "United States",
+          "facility": "Hematology Oncology Consultants, Inc",
+          "geoPoint": {
+            "lat": 39.96118,
+            "lon": -82.99879
+          },
+          "state": "Ohio",
+          "zip": "43235"
+        },
+        {
+          "city": "Langhorne",
+          "country": "United States",
+          "facility": "St. Mary Medical Center",
+          "geoPoint": {
+            "lat": 40.17455,
+            "lon": -74.92267
+          },
+          "state": "Pennsylvania",
+          "zip": "19047"
+        },
+        {
+          "city": "Sayre",
+          "country": "United States",
+          "facility": "Guthrie Clinical Research",
+          "geoPoint": {
+            "lat": 41.97896,
+            "lon": -76.5155
+          },
+          "state": "Pennsylvania",
+          "zip": "18840"
+        },
+        {
+          "city": "Sumter",
+          "country": "United States",
+          "facility": "Santee Hematology/Oncology",
+          "geoPoint": {
+            "lat": 33.92044,
+            "lon": -80.34147
+          },
+          "state": "South Carolina",
+          "zip": "29150"
+        },
+        {
+          "city": "Lubbock",
+          "country": "United States",
+          "facility": "Southwest Cancer Treatment And Research Center",
+          "geoPoint": {
+            "lat": 33.57786,
+            "lon": -101.85517
+          },
+          "state": "Texas",
+          "zip": "79415"
+        },
+        {
+          "city": "Belfort",
+          "country": "France",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 47.64218,
+            "lon": 6.85385
+          },
+          "zip": "90016"
+        },
+        {
+          "city": "Caen",
+          "country": "France",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 49.18585,
+            "lon": -0.35912
+          },
+          "zip": "14076"
+        },
+        {
+          "city": "Marseille",
+          "country": "France",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          },
+          "zip": "13274"
+        },
+        {
+          "city": "Rennes",
+          "country": "France",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 48.11109,
+            "lon": -1.67431
+          },
+          "zip": "35033"
+        },
+        {
+          "city": "Bochum",
+          "country": "Germany",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 51.48165,
+            "lon": 7.21648
+          },
+          "zip": "44791"
+        },
+        {
+          "city": "Cologne",
+          "country": "Germany",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 50.93333,
+            "lon": 6.95
+          },
+          "zip": "51109"
+        },
+        {
+          "city": "Coswig",
+          "country": "Germany",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 51.13204,
+            "lon": 13.58312
+          },
+          "zip": "01640"
+        },
+        {
+          "city": "Ebensfeld",
+          "country": "Germany",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 50.0664,
+            "lon": 10.95835
+          },
+          "zip": "96250"
+        },
+        {
+          "city": "Großhansdorf",
+          "country": "Germany",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 53.66528,
+            "lon": 10.28552
+          },
+          "zip": "22927"
+        },
+        {
+          "city": "Halle",
+          "country": "Germany",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 51.48158,
+            "lon": 11.97947
+          },
+          "zip": "06120"
+        },
+        {
+          "city": "Hamburg",
+          "country": "Germany",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 53.55073,
+            "lon": 9.99302
+          },
+          "zip": "21075"
+        },
+        {
+          "city": "Leipzig",
+          "country": "Germany",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 51.33962,
+            "lon": 12.37129
+          },
+          "zip": "04103"
+        },
+        {
+          "city": "Mainz",
+          "country": "Germany",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 49.98185,
+            "lon": 8.28008
+          },
+          "zip": "55131"
+        },
+        {
+          "city": "München",
+          "country": "Germany",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 51.60698,
+            "lon": 13.31243
+          },
+          "zip": "81675"
+        },
+        {
+          "city": "Hyderabad",
+          "country": "India",
+          "facility": "Local Institution",
+          "state": "Andhra Pradesh",
+          "zip": "500082"
+        },
+        {
+          "city": "Navrangpura, Ahmedabad",
+          "country": "India",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 23.02579,
+            "lon": 72.58727
+          },
+          "state": "Gujarat",
+          "zip": "380009"
+        },
+        {
+          "city": "Manipal",
+          "country": "India",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 13.35,
+            "lon": 74.78333
+          },
+          "state": "Karnataka",
+          "zip": "576104"
+        },
+        {
+          "city": "Trivandrum",
+          "country": "India",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 8.4855,
+            "lon": 76.94924
+          },
+          "state": "Kerala",
+          "zip": "695011"
+        },
+        {
+          "city": "Vellore",
+          "country": "India",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 12.9184,
+            "lon": 79.13255
+          },
+          "zip": "632004"
+        },
+        {
+          "city": "Genova",
+          "country": "Italy",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 45.21604,
+            "lon": 11.87211
+          },
+          "zip": "16132"
+        },
+        {
+          "city": "Siena",
+          "country": "Italy",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 43.31822,
+            "lon": 11.33064
+          },
+          "zip": "53100"
+        },
+        {
+          "city": "Torino",
+          "country": "Italy",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 44.88856,
+            "lon": 11.99138
+          },
+          "zip": "10143"
+        },
+        {
+          "city": "Gdansk",
+          "country": "Poland",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 54.35227,
+            "lon": 18.64912
+          },
+          "zip": "80-952"
+        },
+        {
+          "city": "Krakow",
+          "country": "Poland",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 50.06143,
+            "lon": 19.93658
+          },
+          "zip": "31-826"
+        },
+        {
+          "city": "Olsztyn",
+          "country": "Poland",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 53.78376,
+            "lon": 20.49272
+          },
+          "zip": "10-513"
+        },
+        {
+          "city": "Szczecin",
+          "country": "Poland",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 53.42894,
+            "lon": 14.55302
+          },
+          "zip": "70-891"
+        },
+        {
+          "city": "Arkhangelsk",
+          "country": "Russia",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 64.5461,
+            "lon": 40.55183
+          },
+          "zip": "163045"
+        },
+        {
+          "city": "Chelyabinsk",
+          "country": "Russia",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 55.1611,
+            "lon": 61.42877
+          },
+          "zip": "454087"
+        },
+        {
+          "city": "Ivanovo",
+          "country": "Russia",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 56.99988,
+            "lon": 40.97257
+          },
+          "zip": "153013"
+        },
+        {
+          "city": "Moscow",
+          "country": "Russia",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 55.75204,
+            "lon": 37.61781
+          },
+          "zip": "105077"
+        },
+        {
+          "city": "Moscow",
+          "country": "Russia",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 55.75204,
+            "lon": 37.61781
+          },
+          "zip": "115478"
+        },
+        {
+          "city": "Moscow",
+          "country": "Russia",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 55.75204,
+            "lon": 37.61781
+          },
+          "zip": "125284"
+        },
+        {
+          "city": "Pyatigorsk",
+          "country": "Russia",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 44.05,
+            "lon": 43.05036
+          },
+          "zip": "357502"
+        },
+        {
+          "city": "Saint Petersburg",
+          "country": "Russia",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          },
+          "zip": "190005"
+        },
+        {
+          "city": "Saint Petersburg",
+          "country": "Russia",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          },
+          "zip": "194044"
+        },
+        {
+          "city": "Saint Petersburg",
+          "country": "Russia",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          },
+          "zip": "194291"
+        },
+        {
+          "city": "Saint Petersburg",
+          "country": "Russia",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          },
+          "zip": "197022"
+        },
+        {
+          "city": "Saint Petersburg",
+          "country": "Russia",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          },
+          "zip": "198255"
+        },
+        {
+          "city": "Sochi",
+          "country": "Russia",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 43.59699,
+            "lon": 39.72477
+          },
+          "zip": "354057"
+        },
+        {
+          "city": "Dnipropetrovsk",
+          "country": "Ukraine",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 48.46664,
+            "lon": 35.04066
+          },
+          "zip": "49102"
+        },
+        {
+          "city": "Donetsk",
+          "country": "Ukraine",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 48.023,
+            "lon": 37.80224
+          },
+          "zip": "83092"
+        },
+        {
+          "city": "Kharkiv",
+          "country": "Ukraine",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 49.98177,
+            "lon": 36.25475
+          },
+          "zip": "46023"
+        },
+        {
+          "city": "Lviv",
+          "country": "Ukraine",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 49.83826,
+            "lon": 24.02324
+          },
+          "zip": "79031"
+        },
+        {
+          "city": "Ternopil",
+          "country": "Ukraine",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 49.55404,
+            "lon": 25.59067
+          },
+          "zip": "46023"
+        },
+        {
+          "city": "Uzhhorod",
+          "country": "Ukraine",
+          "facility": "Local Institution",
+          "geoPoint": {
+            "lat": 48.6242,
+            "lon": 22.2947
+          },
+          "zip": "88014"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of the study is to determine whether ipilimumab given with paclitaxel/carboplatin has clinical benefit when compared with paclitaxel/carboplatin alone in patients with previously untreated lung cancer."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        },
+        "primaryPurpose": "TREATMENT"
+      },
+      "enrollmentInfo": {
+        "count": 334,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE2"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically or cytologically confirmed lung cancer (Stage IIIb/IV nonsmall-cell lung cancer or extensive stage small-cell lung cancer \\[SCLC\\])\n* Measurable tumor lesion (as long as it is not located in a previously irradiated area) as defined by modified World Health Organization criteria\n* Eastern Cooperative Oncology Group performance status of ≤1 at study entry\n* Accessible for treatment and follow-up\n\nExclusion Criteria:\n\n* Brain metastases\n* Malignant pleural effusion\n* Autoimmune disease\n* Motor neuropathy of autoimmune origin\n* SCLC-related paraneoplastic syndromes\n* Any concurrent malignancy other than nonmelanoma skin cancer; carcinoma in situ of the cervix or breast; or prostate cancer treated with systemic therapy (participants with a previous malignancy but without evidence of disease for 5 years were allowed to enter the study)\n* Prior systemic therapy for lung cancer. Prior radiation therapy or locoregional surgeries performed later than at least 3 weeks prior to randomization date were allowed.\n\n  * Grade 2 peripheral neuropathy (motor or sensory)\n* Known HIV or hepatitis B or C infection\n* Chronic use of immunosuppressants and/or systemic corticosteroids (used in the management of cancer or noncancer-related illnesses). However, use of corticosteroids was allowed if used as premedication for paclitaxel infusion or for treating immune-related adverse events or adrenal insufficiencies.\n* Inadequate hematologic function defined by an absolute neutrophil count \\<1,500/mm\\^3, a platelet count \\<100,000/mm\\^3, or hemoglobin level \\<9 g/dL.\n* Inadequate hepatic function defined by a total bilirubin level \\>2.0 times the upper limit of normal (ULN), or ≥2.5 times the ULN if liver metastases are present, aspartate aminotransferase and alanine aminotransferase levels ≥2.5 times the ULN or ≥5 times the ULN if liver metastases are present.\n* Inadequate renal function defined by a serum creatinine level ≥2.5 times the ULN\n* Inadequate creatinine clearance defined as less than 50 mL/min.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "briefTitle": "Phase II Study for Previously Untreated Subjects With Non Small Cell Lung Cancer (NSCLC) or Small Cell Lung Cancer (SCLC)",
+      "nctId": "NCT00527735",
+      "officialTitle": "A Randomized, Double Blind, Parallel, Three Arm Trial Evaluating the Efficacy and Safety of Ipilimumab (BMS-734016) in Combination With Paclitaxel/Carboplatin Compared to Paclitaxel/Carboplatin Alone in Previously Untreated Subjects With Lung Cancer",
+      "orgStudyIdInfo": {
+        "id": "CA184-041"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "[name removed]"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "irPFS is defined as the time between the randomization date and date of immune-related Progressive Disease (irPD) (at least 25% increase percentage change in total tumor burden, including new lesions) or death, whichever occurs first. For patients with no recorded postbaseline tumor assessments, irPFS is censored at randomization. Participant who die without reported irPD are considered to have progressed on the date of death. For those who remain alive and have no irPD, irPFS is censored on the date of last evaluable tumor assessment. Independent review committee performed tumor assessment.",
+          "measure": "Immune-related Progression-free Survival (irPFS) in Participants With Nonsmall-cell Lung Cancer (NSCLC) Per Immune-related Response Criteria (irRC)",
+          "timeFrame": "Tumor assessed at screening, every 6 weeks on treatment to Week 24, and every 12 weeks on maintenance until immune-related Progressive Disease (irPD) or death (of censored, maximum reached: 16.5 months)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "description": "By mWHO criteria, PFS is defined as the time between the randomization date and the date of progression or death, whichever occurs first. For participants with no recorded postbaseline tumor assessment, PFS was censored at the day of randomization. A participant who died without reported prior progression was considered to have progressed on the date of death. For those who remain alive and have not progressed, PFS was censored on the date of last evaluable tumor assessment. Independent review committee performed tumor assessment.",
+          "measure": "Progression-free Survival (PFS) in Participants With NSCLC Per Modified World Health Organization (mWHO) Criteria",
+          "timeFrame": "Randomization date to date of progression or death (of censored, maximum reached: 13.6 months)"
+        },
+        {
+          "description": "Overall Survival is defined as the time from the date of randomization until the date of death. For participants who have not died, Overall Survival was censored at the recorded last date of contact; participants with a missing recorded last date of contact were censored at the last date the participant was known to be alive.",
+          "measure": "Overall Survival in Participants With NSCLC",
+          "timeFrame": "Randomization date to date of death (of censored, maximum reached: 26.5 months)"
+        },
+        {
+          "description": "mWHO criteria define BORR as the number of patients with best overall response of Complete Response (CR) or Partial Response (PR), divided by the total number of participants in the data set (multiplied by 100 for percentage). CR=Complete disappearance of all index lesions; PR=decrease from baseline of \\>=50% in the sum of products of the 2 largest perpendicular diameters of all index lesions. Independent review committee performed tumor assessment.",
+          "measure": "Best Overall Response Rate (BORR) Per mWHO Criteria in Participants With NSCLC and SCLC",
+          "timeFrame": "Tumor assessment at screening, every 6 weeks on treatment to Week 24, and every 12 weeks on maintenance"
+        },
+        {
+          "description": "irBORR=number of participants with irBORR of immune-related Complete Response (irCR) or immune-related Partial Response (irPR), divided by total participants in the data set. irCR=Complete disappearance of all index lesions. irPR=Decrease, relative to baseline, of 50% or greater in the sum of the products of the 2 largest perpendicular diameters of all index and of all new measurable lesions. Independent review committee performed the tumor assessments.",
+          "measure": "Immune-related Best Overall Response Rate (irBORR) Per irRC in Participants With NSCLC and Small-cell Lung Cancer (SCLC)",
+          "timeFrame": "Tumor assessment at screening, every 6 weeks on treatment to Week 24, and every 12 weeks on maintenance"
+        },
+        {
+          "description": "irDCR is defined as the proportion of participants whose immune-related best overall response is irPR, irCR, or immune-related Stable Disease (irSD) in the analysis data set. irSD=Does not meet criteria for irCR or irPR, in the absence of progressive disease. By mWHO criteria, DCR is defined as the proportion of participants whose best overall response is PR, CR, or SD in the analysis data set. SD=A decrease or tumor stabilization of 1 or more nonindex lesions. Independent review committee assessed response.",
+          "measure": "Immune-related Disease Control Rate (irDCR) Per irRC and Disease Control Rate (DCR) Per mWHO Criteria in Participants With NSCLC and SCLC",
+          "timeFrame": "Tumor assessment at screening, every 6 weeks on treatment to Week 24, and every 12 weeks on maintenance until irPD, progressive disease, or death (maximum reached: 22 months)"
+        },
+        {
+          "description": "irDoR is defined as the time between the date of response of confirmed irCR or irPR and the date of irPD or death, whichever occurs first. For those participants who remain alive and did progress following response, irDoR was censored on the date of last evaluable tumor assessment. By mWHO criteria, DoR is defined as the time between the date of response of confirmed CR or PR and the date of PD or death, whichever occurs first. For those who remain alive and did not progress following response, DoR was censored on the date of last evaluable tumor assessment.",
+          "measure": "Immune-related Duration of Response (irDoR) Per irRC and DoR Per mWHO Criteria in Participants With NSCLC and SCLC",
+          "timeFrame": "Date of irCR or irPR to date of irPD or death (maximum reached: 14.2 months)"
+        },
+        {
+          "description": "AE=any new unfavorable symptom, sign, or disease or worsening of a preexisting condition that may not have a causal relationship with treatment. SAE=a medical event that at any dose results in death, persistent or significant disability/incapacity, or drug dependency/abuse; is life-threatening, an important medical event, or a congenital anomaly/birth defect; or requires or prolongs hospitalization. Drug-related=possibly, probably, or certainly related to and of unknown relationship to study drug. Grade (Gr) 1=Mild, Gr 2=Moderate, Gr 3=Severe, Gr 4=Life-threatening or disabling, Gr 5=Death.",
+          "measure": "Number of Participants With NSCLC Who Have Death as Outcome, Serious Adverse Events (SAEs), Drug-related SAEs, Adverse Events (AEs), AEs Leading to Discontinuation, and Drug-related AEs by Worst Common Terminology Criteria (CTC) Grade",
+          "timeFrame": "Weeks 4, 7, 10, 16, 19, and 24; at end of treatment; and at follow-up (70 days from last dose)"
+        },
+        {
+          "description": "CTC, Version 3 used to assess parameters. LLN=lower limit of normal. CTC criteria: ANC=absolute neutrophil count. White blood cells Grade (Gr) 1:\\<LLN to 3.0\\*10\\^9/L, Gr 2:\\<3.0 to 2.0\\*10\\^9/L, Gr 3:\\<2.0 to 1.0\\*10\\^9/L, Gr 4:\\<1.0\\*10\\^9/L. ANC Gr 1:\\<LLN to 1.5\\*10\\^9/L, Gr 2:\\<1.5 to 1.0\\*10\\^9/L, Gr 3:\\<1.0 to 0.5\\*10\\^9/L, Gr 4:\\<0.5\\*10\\^9/L. Platelet count Gr 1:LLN to 75.0\\*10\\^9/L, Gr 2:\\<75.0 to 50.0\\*10\\^9/L, Gr 3:\\<50.0 to 25.0\\*10\\^9/L, Gr 4:\\<25.0 to 10\\^9/L. Hemoglobin Gr 1:\\<LLN to 10.0 g/dL, Gr 2:\\<10.0 to 8.0 g/dL, Gr 3:\\<8.0 to 6.5 g/dL, Gr 4:\\<6.5 g/dL.",
+          "measure": "Percentage of Participants With NSCLC Who Have Abnormalities in On-study Hematology Laboratory Test Results by Worst CTC Grade",
+          "timeFrame": "At screening; predose Day 1; and Weeks 4, 7, 10, 13, 16, 19, and 24; and every 12 weeks on maintenance until disease progression, study closure, or withdrawal of consent"
+        },
+        {
+          "description": "IRC performed TA.",
+          "measure": "irPFS in Participants With SCLC Per irRC",
+          "timeFrame": "Randomization date to date of irPD or death (maximum reached: 22 months)"
+        },
+        {
+          "description": "ULN=Upper limit of normal among all laboratory ranges. ALT=alanine transaminase; AST=aspartate aminotransferase; ALK=alkaline phosphatase. CTC grade criteria: ALT Grade 1:\\>ULN to 2.5\\*ULN; Grade 2: \\>2.5 to 5.0\\*ULN; Grade 3: \\>5.0 to 20.0\\*ULN; Grade 4: \\>20.0\\*ULN. AST Grade 1: \\>ULN to 2.5\\*ULN; Grade 2: \\>2.5 to 5.0\\*ULN; Grade 3: \\>5.0 to 20.0\\*ULN; Grade 4: \\>20.0\\*ULN. Total bilirubin Grade 1: \\>ULN to 1.5\\*ULN; Grade 2: \\>1.5 to 3.0\\*ULN; Grade 3: \\>3.0 to 10.0\\*ULN; Grade 4: \\>10.0\\*ULN. ALK (U/L) G1:\\>ULN to 2.5\\*ULN, G2:\\>2.5 to 5.0\\*ULN, G3:\\>5.0 to 20.0\\*ULN, G4:\\>20.0\\*ULN.",
+          "measure": "Number of Participants With NSCLC Who Have Abnormalities in On-Study Liver Function Test Results By Worst CTC Grade",
+          "timeFrame": "At screening; predose Day 1; Weeks 4, 7, 10, 13, 16, 19, and 24; and every 12 weeks on maintenance until disease progression, study closure, or withdrawal of consent"
+        },
+        {
+          "description": "Vital signs measurements consisted of systolic and diastolic blood pressure, heart rate, temperature, and respiratory rate. Physical examinations assessed weight, height, performance status, and body surface area.",
+          "measure": "Number of Participants With NSCLC Who Had Abnormalities in Vital Sign Measurements and Physical Examination Findings",
+          "timeFrame": "At screening; Day 1; Weeks 4, 7, 10, 13, 16, and 24; and every 12 weeks on maintenance until disease progression, study closure, or withdrawal of consent"
+        },
+        {
+          "description": "ULN=upper limit of normal. Lipase (U/L) Gr 1: 1.1 to 1.39\\*ULN; Gr 2: \\>1.5 to 2.0\\*ULN; Gr 3: 2.5 to 5; Gr 4: 5\\*ULN. Amylase (U/L) Gr 1: \\>ULN to 1.5\\*ULN; Grade 2 \\>1.5 to 2.0\\*ULN, Grade 3 \\>2.0 to 5.0\\*ULN, Grade 4 \\>5.0\\*ULN. Creatine (mg/dL) Grade 1: \\>ULN to 1.5\\*ULN, Gr 2: 1.5 to 3.0\\*ULN, Gr 3: \\>3.0 to 6.0\\*ULN, Gr 4: \\>6.0\\*ULN.",
+          "measure": "Percentage of Participants With NSCLC Who Have Abnormalities in Pancreatic Enzyme Clinical Laboratory Test Results by Worst CTC Grade",
+          "timeFrame": "At screening; predose Day 1; Weeks 4, 7, 10, 13, 16, 19, and 24; and at end of treatment"
+        },
+        {
+          "description": "An electrochemilumiluminescent immunoassay was used to detect HAHA antibodies to ipilimumab in human serum. Baseline, either negative or positive, is the maximum of all measurements closest and prior to the first ipilimumab dose. Positive status postbaseline=participants with an increase in HAHA measurement from baseline.",
+          "measure": "Number of Participants With NSCLC Who Have Positive Human Antihuman Antibody (HAHA) Status Postbaseline",
+          "timeFrame": "Day 1; Weeks 4, 7, 10, 13, 16, 19, and 24; and at end of treatment"
+        },
+        {
+          "description": "AE=any new unfavorable symptom, sign, or disease or worsening of a preexisting condition that may not have a causal relationship with treatment. SAE=a medical event that at any dose results in death, persistent or significant disability/incapacity, or drug dependency/abuse; is life-threatening, an important medical event, or a congenital anomaly/birth defect; or requires or prolongs hospitalization. Drug-related=possibly, probably, or certainly related to and of unknown relationship to study drug. Grade (Gr) 1=Mild, Gr 2=Moderate, Gr 3=Severe, Gr 4=Life-threatening or disabling, Gr 5=Death.",
+          "measure": "Number of Participants With SCLC With Death as Outcome, Serious Adverse Events (SAEs), Drug-related SAEs, Adverse Events (AEs), AEs Leading to Discontinuation, Drug-related AEs by Worst CTC Grade",
+          "timeFrame": "Weeks 4, 7, 10, 16, 19, and 24; at end of treatment; and at follow-up (70 days from last dose)"
+        },
+        {
+          "description": "CTC, Version 3 used to assess parameters. LLN=lower limit of normal. CTC criteria: ANC=absolute neutrophil count. White blood cells Gr 1:\\<LLN to 3.0\\*10\\^9/L, Gr 2:\\<3.0 to 2.0\\*10\\^9/L, Gr 3:\\<2.0 to 1.0\\*10\\^9/L, Gr 4:\\<1.0\\*10\\^9/L. ANC Gr 1:\\<LLN to 1.5\\*10\\^9/L, Gr 2:\\<1.5 to 1.0\\*10\\^9/L, Gr 3:\\<1.0 to 0.5\\*10\\^9/L, Gr 4:\\<0.5\\*10\\^9/L. Platelet count Gr 1:LLN to 75.0\\*10\\^9/L, Gr 2:\\<75.0 to 50.0\\*10\\^9/L, Gr 3:\\<50.0 to 25.0\\*10\\^9/L, Gr 4:\\<25.0 to 10\\^9/L. Hemoglobin Gr 1:\\<LLN to 10.0 g/dL, Gr 2:\\<10.0 to 8.0 g/dL, Gr 3:\\<8.0 to 6.5 g/dL, Gr 4:\\<6.5 g/dL.",
+          "measure": "Number of Participants With SCLC Who Have Abnormalities in On-study Hematology Laboratory Test Results by Worst CTC Grade",
+          "timeFrame": "At screening, predose Day 1, and Weeks 4, 7, 10, 13, 16, 19, 24, and at end of treatment"
+        },
+        {
+          "description": "ALT=alanine aminotransferase; AST=aspartate aminotransferase; ALK=alkaline phosphatase. ULN=Upper limit of normal among all laboratory ranges. CTC grade criteria: ALT Grade 1:\\>ULN to 2.5\\*ULN; Grade 2: \\>2.5 to 5.0\\*ULN; Grade 3: \\>5.0 to 20.0\\*ULN; Grade 4: \\>20.0\\*ULN. AST Grade 1: \\>ULN to 2.5\\*ULN; Grade 2: \\>2.5 to 5.0\\*ULN; Grade 3: \\>5.0 to 20.0\\*ULN; Grade 4: \\>20.0\\*ULN. Total bilirubin Grade 1: \\>ULN to 1.5\\*ULN; Grade 2: \\>1.5 to 3.0\\*ULN; Grade 3: \\>3.0 to 10.0\\*ULN; Grade 4: \\>10.0\\*ULN. ALK (U/L) G1:\\>ULN to 2.5\\*ULN, G2:\\>2.5 to 5.0\\*ULN, G3:\\>5.0 to 20.0\\*ULN, G4:\\>20.0\\*ULN.",
+          "measure": "Number of Participants With SCLC Who Have Abnormalities in Liver Function Test Results by Worst CTC Grade",
+          "timeFrame": "At screening; predose Day 1; Weeks 4, 7, 10, 13, 16, 19, and 24; and at end of treatment"
+        },
+        {
+          "description": "ULN=upper limit of normal. Lipase (U/L) Grade (Gr) 1: 1.1 to 1.39\\*ULN; Gr 2: \\>1.5 to 2.0\\*ULN; Gr 3: 2.5 to 5; Gr 4: 5\\*ULN. Amylase (U/L) Gr 1: \\>ULN to 1.5\\*ULN; Gr 2 \\>1.5 to 2.0\\*ULN, Gr 3 \\>2.0 to 5.0\\*ULN, Gr 4 \\>5.0\\*ULN. Creatine (mg/dL) Gr 1: \\>ULN to 1.5\\*ULN, Gr 2: 1.5 to 3.0\\*ULN, Gr 3: \\>3.0 to 6.0\\*ULN, Gr 4: \\>6.0\\*ULN.",
+          "measure": "Percentage of Participants With SCLC Who Have Abnormalities in Pancreatic Enzyme and Other Clinical Laboratory Test Results by Worst CTC Grade",
+          "timeFrame": "At screening, predose Day 1, and Weeks 4, 7, 10, 13, 16, 19, 24, and at end of treatment"
+        },
+        {
+          "description": "By mWHO criteria, PFS is defined as the time between the randomization date and the date of progression or death, whichever occurs first. For participants with no recorded postbaseline tumor assessment, PFS was censored at the day of randomization. A participant who died without reported prior progression was considered to have progressed on the date of death. For those who remain alive and have not progressed, PFS was censored on the date of last evaluable tumor assessment.",
+          "measure": "Progression-free Survival (PFS) in Participants With SCLC Per mWHO Criteria",
+          "timeFrame": "Randomization date to date of progression or death (of censored, maximum reached: 22 months)"
+        },
+        {
+          "description": "Vital signs measurements consisted of systolic and diastolic blood pressure, heart rate, temperature, and respiratory rate. Physical examinations assessed weight, height, performance status, and body surface area.",
+          "measure": "Number of Participants With SCLC Who Had Abnormalities in Vital Sign Measurements and Physical Examination Findings",
+          "timeFrame": "Predose Day 1; Weeks 4, 7, 10, 13, 16, and 24; and every 12 weeks on maintenance until end of treatment"
+        },
+        {
+          "description": "An electrochemilumiluminescent immunoassay was used to detect HAHA antibodies to ipilimumab in human serum. Baseline, either negative or positive, is the maximum of all measurements closest and prior to the first ipilimumab dose. Positive status postbaseline=participants with an increase in HAHA measurement from baseline.",
+          "measure": "Number of Participants With SCLC Who Have Positive HAHA Status Postbaseline",
+          "timeFrame": "Day 1; Weeks 4, 7, 10, 13, 16, 19, and 24; and at end of treatment"
+        },
+        {
+          "description": "Overall Survival is defined as the time from the date of randomization until the date of death. For participants who have not died, Overall Survival was censored at the recorded last date of contact; participants with a missing recorded last date of contact were censored at the last date the participant was known to be alive.",
+          "measure": "Overall Survival in Participants With SCLC",
+          "timeFrame": "Randomization date to date of death (of censored, maximum reached: 22 months)"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "[name removed]"
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2011-12",
+        "type": "ACTUAL"
+      },
+      "dispFirstPostDateStruct": {
+        "date": "2011-05-18",
+        "type": "ESTIMATED"
+      },
+      "dispFirstSubmitDate": "2011-01-29",
+      "dispFirstSubmitQcDate": "2011-01-29",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2018-07-18",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2018-06-18",
+      "overallStatus": "COMPLETED",
+      "primaryCompletionDateStruct": {
+        "date": "2009-10",
+        "type": "ACTUAL"
+      },
+      "resultsFirstPostDateStruct": {
+        "date": "2012-07-16",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2012-02-23",
+      "resultsFirstSubmitQcDate": "2012-06-11",
+      "startDateStruct": {
+        "date": "2008-02"
+      },
+      "statusVerifiedDate": "2018-06",
+      "studyFirstPostDateStruct": {
+        "date": "2007-09-11",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2007-09-07",
+      "studyFirstSubmitQcDate": "2007-09-10"
+    }
+  }
+}

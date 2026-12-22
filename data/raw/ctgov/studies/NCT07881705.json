@@ -1,0 +1,429 @@
+{
+  "derivedSection": {
+    "conditionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D002283",
+          "term": "Carcinoma, Bronchogenic"
+        },
+        {
+          "id": "D001984",
+          "term": "Bronchial Neoplasms"
+        },
+        {
+          "id": "D008175",
+          "term": "Lung Neoplasms"
+        },
+        {
+          "id": "D012142",
+          "term": "Respiratory Tract Neoplasms"
+        },
+        {
+          "id": "D013899",
+          "term": "Thoracic Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D008171",
+          "term": "Lung Diseases"
+        },
+        {
+          "id": "D012140",
+          "term": "Respiratory Tract Diseases"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "D055752",
+          "term": "Small Cell Lung Carcinoma"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "ancestors": [
+        {
+          "id": "D011034",
+          "term": "Podophyllotoxin"
+        },
+        {
+          "id": "D013764",
+          "term": "Tetrahydronaphthalenes"
+        },
+        {
+          "id": "D009281",
+          "term": "Naphthalenes"
+        },
+        {
+          "id": "D011084",
+          "term": "Polycyclic Aromatic Hydrocarbons"
+        },
+        {
+          "id": "D006841",
+          "term": "Hydrocarbons, Aromatic"
+        },
+        {
+          "id": "D006844",
+          "term": "Hydrocarbons, Cyclic"
+        },
+        {
+          "id": "D006838",
+          "term": "Hydrocarbons"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D011083",
+          "term": "Polycyclic Compounds"
+        },
+        {
+          "id": "D005960",
+          "term": "Glucosides"
+        },
+        {
+          "id": "D006027",
+          "term": "Glycosides"
+        },
+        {
+          "id": "D002241",
+          "term": "Carbohydrates"
+        },
+        {
+          "id": "D056831",
+          "term": "Coordination Complexes"
+        },
+        {
+          "id": "D017606",
+          "term": "Chlorine Compounds"
+        },
+        {
+          "id": "D007287",
+          "term": "Inorganic Chemicals"
+        },
+        {
+          "id": "D017672",
+          "term": "Nitrogen Compounds"
+        },
+        {
+          "id": "D017671",
+          "term": "Platinum Compounds"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ],
+      "meshes": [
+        {
+          "id": "C000708352",
+          "term": "trilaciclib"
+        },
+        {
+          "id": "D005047",
+          "term": "Etoposide"
+        },
+        {
+          "id": "D016190",
+          "term": "Carboplatin"
+        },
+        {
+          "id": "D002945",
+          "term": "Cisplatin"
+        },
+        {
+          "id": "D011878",
+          "term": "Radiotherapy"
+        }
+      ]
+    },
+    "miscInfoModule": {
+      "versionHolder": "2026-12-21"
+    }
+  },
+  "hasResults": false,
+  "protocolSection": {
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "description": "Drug: Trilaciclib at 240mg/m\\^2 on Day 1, Day 2, Day 3 of each cycle before chemotherapy, for 4 cycles (21 days as 1 cycle).\n\nEtoposide Injection: 100 mg/m\\^2, Day 1, Day 2, Day 3 of each cycle, for 4 cycles (21 days as 1 cycle).\n\nCarboplatin or Cisplatin Injection: on Day 1 of each cycle, for 4 cycles (21 days as 1 cycle); use Calvert formula to calculate Carboplatin dosage (AUC=5 mg/mL/min,750 mg at most）; Cisplatin dosage is 75 mg/m\\^2.\n\nInitiate QD (once daily) or BID (twice a day) radiotherapy during Cycle 2 of radiotherapy.",
+          "interventionNames": [
+            "Drug: Trilaciclib",
+            "Drug: Etoposide Injection",
+            "Drug: Carboplatin or Cisplatin Injection",
+            "Radiation: Radiotherapy"
+          ],
+          "label": "Trilaciclib + concurrent chemo-radiotherapy",
+          "type": "EXPERIMENTAL"
+        },
+        {
+          "description": "Drug: Trilaciclib placebo on Day 1, Day 2, Day 3 of each cycle before chemotherapy, for 4 cycles (21 days as 1 cycle).\n\nEtoposide Injection: 100 mg/m\\^2, Day 1, Day 2, Day 3 of each cycle, for 4 cycles (21 days as 1 cycle).\n\nCarboplatin or Cisplatin Injection: on Day 1 of each cycle, for 4 cycles (21 days as 1 cycle); use Calvert formula to calculate Carboplatin dosage (AUC=5 mg/mL/min,750 mg at most）; Cisplatin dosage is 75 mg/m\\^2.\n\nInitiate QD (once daily) or BID (twice a day) radiotherapy during Cycle 2 of radiotherapy.",
+          "interventionNames": [
+            "Other: Trilaciclib Placebo",
+            "Drug: Etoposide Injection",
+            "Drug: Carboplatin or Cisplatin Injection",
+            "Radiation: Radiotherapy"
+          ],
+          "label": "Placebo+ concurrent chemo-radiotherapy",
+          "type": "PLACEBO_COMPARATOR"
+        }
+      ],
+      "interventions": [
+        {
+          "armGroupLabels": [
+            "Trilaciclib + concurrent chemo-radiotherapy"
+          ],
+          "description": "Trilaciclib at 240mg/m\\^2;",
+          "name": "Trilaciclib",
+          "otherNames": [
+            "Cosela"
+          ],
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo+ concurrent chemo-radiotherapy"
+          ],
+          "description": "250 mL of 5% dextrose in water or normal saline (0.9% sodium chloride solution)",
+          "name": "Trilaciclib Placebo",
+          "type": "OTHER"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo+ concurrent chemo-radiotherapy",
+            "Trilaciclib + concurrent chemo-radiotherapy"
+          ],
+          "description": "Etoposide Injection at dose level of 100 mg/m\\^2",
+          "name": "Etoposide Injection",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo+ concurrent chemo-radiotherapy",
+            "Trilaciclib + concurrent chemo-radiotherapy"
+          ],
+          "description": "Use Calvert formula to calculate Carboplatin dosage (AUC=5 mg/mL/min,750 mg at most）; Cisplatin at a dose level of 75 mg/m\\^2.",
+          "name": "Carboplatin or Cisplatin Injection",
+          "type": "DRUG"
+        },
+        {
+          "armGroupLabels": [
+            "Placebo+ concurrent chemo-radiotherapy",
+            "Trilaciclib + concurrent chemo-radiotherapy"
+          ],
+          "description": "30-33 days of totally 60-66 Gy for QD radiation, or 15 days of totally 45 Gy for BID radiation.",
+          "name": "Radiotherapy",
+          "type": "RADIATION"
+        }
+      ]
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Myelosuppression"
+      ],
+      "keywords": [
+        "LS-SCLC",
+        "small cell lung cancer",
+        "Myelosuppression",
+        "Trilaciclib"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "city": "Jinan",
+          "country": "China",
+          "facility": "Shandong Cancer Hospital Affiliated to Shandong First Medical University",
+          "geoPoint": {
+            "lat": 36.66833,
+            "lon": 116.99722
+          },
+          "state": "Shandong"
+        }
+      ]
+    },
+    "descriptionModule": {
+      "briefSummary": "The primary goal of this study is to evaluate the myelo-protective effect and safety of Trilaciclib in participants with limited stage small cell lung cancer (LS-SCLC) who are receiving concurrent chemo-radiotherapy.\n\nResearchers will compare Trilaciclib with placebo (a look-alike substance that contains no drug) to see if Trilaciclib works better in protecting the participant's marrow function while receiving concurrent chemo-radiotherapy.",
+      "detailedDescription": "The study will enroll approximately 106 participants with LS-CLC. The participants will be randomly assigned in a 1:1 ratio to two groups. One group will receive treatment with Trilaciclib + concurrent chemo-radiotherapy. The other group will receive placebo + concurrent chemo-radiotherapy.\n\nParticipants will receive the investigational drug until completion of 4 cycles of Trilaciclib +chemotherapy and concurrent radiotherapy, occurrence of radiographic disease progression, intolerable toxicity, investigator-assessed lack of clinical benefit, voluntary withdrawal from study treatment by the participant or their legally authorized representative, pregnancy, lost to follow-up, death, or study termination, whichever occurs first.\n\nThe study process includes screening period, treatment period, end-of-treatment visit, safety follow-up visit, and end-of-study visit."
+    },
+    "designModule": {
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        },
+        "primaryPurpose": "PREVENTION"
+      },
+      "enrollmentInfo": {
+        "count": 106,
+        "type": "ACTUAL"
+      },
+      "phases": [
+        "PHASE3"
+      ],
+      "studyType": "INTERVENTIONAL"
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* 1\\. Histologically and/or cytologically confirmed small cell lung cancer (SCLC) with clinical staging confirming limited-stage disease and no evidence of distant metastasis；\n* 2\\. Fit for concurrent chemo-radiotherapy；\n* 3\\. Adverse reactions related to prior anti-tumor surgery have fully recovered；\n* 4\\. Has at least one measurable lesion per RECIST 1.1 that has not been previously irradiated；\n* 5\\. Eastern Cooperative Oncology Group （ECOG）performance status of 0 or 1;\n* 6\\. Has adequate organ and bone marrow function, without receipt of hematopoietic growth factors, blood transfusions, or platelet transfusions within 14 days prior to the first dose of study drug；\n\nExclusion Criteria:\n\n* 1\\. Extensive-stage small cell lung cancer\n* 2\\. mixed-type small cell lung cancer, and transformed small cell lung cancer；\n* 3\\. Has received prior anti-tumor therapy for small cell lung cancer, including radiotherapy, chemotherapy, or immunotherapy；\n* 4\\. Has known allergy to any study drug or its components, or has any contraindication to any study drug.\n* 5\\. Has any active infections requiring for intravenous treatment within 14 days prior to the first dose of study treatment；\n* 6\\. Has received any live vaccine within 28 days prior to the first dose of study drug.\n* 7\\. Has received any major surgeries within 28 days prior to the first dose of study treatment or expects to receive major surgeries during the study;\n* 8\\. History of another active malignancy within the past 5 years, except for localized cancers that have been cured and are considered by the investigator to be at low risk of recurrence, including basal or squamous cell skin cancer, superficial bladder cancer, or carcinoma in situ of the prostate, cervix, or breast.\n* 9\\. With a history of active tuberculosis infection within 1 year; trial participants with a history of active tuberculosis may be eligible for enrollment if, in the investigator's judgment, there has been no evidence of active tuberculosis for more than 1 year prior to the first dose.\n* 10\\. Active or chronic hepatitis B or hepatitis C infection;\n* 11\\. Known human immunodeficiency virus (HIV) infection or acquired immunodeficiency syndrome (AIDS).\n* 12\\. With clinically significant cardiovascular disease within 6 months prior to the first dose\n* 13\\. History of interstitial lung disease/non-infectious pneumonitis requiring steroid treatment, or current interstitial lung disease/non-infectious pneumonitis requiring steroid treatment;\n* 14\\. Prior allogeneic or autologous hematopoietic stem cell transplantation or history of graft-versus-host disease;\n* 15\\. Pregnant or breastfeeding female trial participants, or female trial participants of childbearing potential. Female participants of childbearing potential may be enrolled if they have a negative blood pregnancy test within 7 days prior to the first dose and agree to use effective contraception from the time of signing the informed consent form until 6 months after the last dose of study medication or the last radiotherapy, whichever is longer.\n* 16\\. Any other conditions that, in the investigator's opinion, make the participant unsuitable for enrollment.",
+      "healthyVolunteers": false,
+      "minimumAge": "18 Years",
+      "sex": "ALL",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "identificationModule": {
+      "acronym": "TRACER",
+      "briefTitle": "A Phase III, Randomized, Double-blind, Multi-center Trial Comparing Efficacy and Safety of Trilaciclib Versus Placebo in Participants With Limited-stage Small Cell Lung Cancer",
+      "nctId": "NCT07881705",
+      "officialTitle": "The Randomized, Double-blind, Multi-center Phase III Clinical Trial of Trilaciclib Versus Placebo in Participants With Limited-stage Small Cell Lung Cancer Receiving Concurrent Chemo-radiotherapy",
+      "orgStudyIdInfo": {
+        "id": "SIM0358-303"
+      },
+      "organization": {
+        "class": "INDUSTRY",
+        "fullName": "Jiangsu Simcere Pharmaceutical Co., Ltd."
+      },
+      "secondaryIdInfos": [
+        {
+          "domain": "Center for drug Evaluation, NMPA",
+          "id": "CTR20262087",
+          "type": "REGISTRY"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "description": "The time duration of absolute neutrophil count (ANC) decrease meeting Grade 4 per NCI CTCAE 5.0 (i.e., ANC \\< 0.5 × 10⁹/L).",
+          "measure": "The duration of severe neutropenia (DSN) in cycle 1",
+          "timeFrame": "During the first cycle (each cycle is 21 days)"
+        },
+        {
+          "description": "The incidence of absolute neutrophil count (ANC) decrease meeting Grade 4 per NCI CTCAE 5.0 (i.e., ANC \\< 0.5 × 10⁹/L).",
+          "measure": "The incidence of severe neutropenia (SN)",
+          "timeFrame": "From the time of first dosing until 30 days after the end of study treatment, up to about 3.5 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Granulocyte colony-stimulating factor (G-CSF) utilization rate",
+          "timeFrame": "From the time of first dosing until 30 days after the end of study treatment, up to about 3.5 months"
+        },
+        {
+          "measure": "Incidence of febrile neutropenia",
+          "timeFrame": "From the time of first dosing until 30 days after the end of study treatment, up to about 3.5 months"
+        },
+        {
+          "measure": "The lowest absolute neutrophil count in each cycle",
+          "timeFrame": "From the time of first dosing until 30 days after the end of study treatment, up to about 3.5 months]"
+        },
+        {
+          "measure": "Incidence of grade ≥3 hemoglobin decrease",
+          "timeFrame": "From the time of first dosing until 30 days after the end of study treatment, up to about 3.5 month"
+        },
+        {
+          "measure": "Incidence of red blood cell transfusions (from Week 5 onward)",
+          "timeFrame": "From Week 5 until 30 days after the end of study treatment, up to about 3 months"
+        },
+        {
+          "measure": "Erythropoiesis-stimulating agent (ESA) utilization rate",
+          "timeFrame": "From the time of first dosing until 30 days after the end of study treatment, up to about 3.5 months"
+        },
+        {
+          "measure": "Incidence of grade ≥3 platelet count decrease",
+          "timeFrame": "From the time of first dosing until 30 days after the end of study treatment, up to about 3.5 months"
+        },
+        {
+          "measure": "Incidence of platelet transfusions",
+          "timeFrame": "From the time of first dosing until 30 days after the end of study treatment, up to about 3.5 months."
+        },
+        {
+          "measure": "Rate of thrombopoiesis-stimulating agent use.",
+          "timeFrame": "From the time of first dosing until 30 days after the end of study treatment, up to about 3.5 months"
+        },
+        {
+          "measure": "Incidence of grade 3 and 4 hematologic toxicities",
+          "timeFrame": "From the time of first dosing until 30 days after the end of study treatment, up to about 3.5 months"
+        },
+        {
+          "measure": "Changes over time in absolute neutrophil count, platelet count, absolute lymphocyte count, and hemoglobin",
+          "timeFrame": "From the time of first dosing until 30 days after the end of study treatment, up to about 3.5 months"
+        },
+        {
+          "description": "The proportion of patients who experience any of the following: hematologic adverse event that leads to hospitalization or prolongation of hospitalization, dose adjustment of chemotherapy, febrile neutropenia, prolongation of severe neutropenia(SN) (more than 5 days),or red blood cell (RBC) transfusions administered at or after Week 5.",
+          "measure": "Composite endpoint: Incidence of important hematologic adverse events.",
+          "timeFrame": "From the time of first dosing until 30 days after the end of study treatment, up to about 3.5 months"
+        }
+      ]
+    },
+    "oversightModule": {
+      "isFdaRegulatedDevice": false,
+      "isFdaRegulatedDrug": false,
+      "oversightHasDmc": true
+    },
+    "sponsorCollaboratorsModule": {
+      "collaborators": [
+        {
+          "class": "UNKNOWN",
+          "name": "Simcere Zaiming Pharmaceutical Co., Ltd ."
+        }
+      ],
+      "leadSponsor": {
+        "class": "INDUSTRY",
+        "name": "Jiangsu Simcere Pharmaceutical Co., Ltd."
+      },
+      "responsibleParty": {
+        "type": "SPONSOR"
+      }
+    },
+    "statusModule": {
+      "completionDateStruct": {
+        "date": "2027-09-30",
+        "type": "ESTIMATED"
+      },
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-19",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-12",
+      "overallStatus": "ACTIVE_NOT_RECRUITING",
+      "primaryCompletionDateStruct": {
+        "date": "2027-07-15",
+        "type": "ESTIMATED"
+      },
+      "startDateStruct": {
+        "date": "2026-06-17",
+        "type": "ACTUAL"
+      },
+      "statusVerifiedDate": "2026-10",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-19",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2026-10-12",
+      "studyFirstSubmitQcDate": "2026-10-12"
+    }
+  }
+}
