@@ -28,7 +28,7 @@ describe("PhaseTrack", () => {
 
   it("fills both squares for Phase 1/2", () => {
     const { container } = render(<PhaseTrack phase={rawFixture("NCT06590857").phase} />);
-    expect(screen.getByRole("img", { name: "Phase 1/2 of 4" })).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: "Phase 1/2" })).toBeInTheDocument();
     expect(filled(container)).toEqual(["PHASE1", "PHASE2"]);
     expect(container.querySelectorAll("rect.phase-square")).toHaveLength(5);
   });
@@ -43,7 +43,7 @@ describe("PhaseTrack", () => {
     const { container } = render(<PhaseTrack phase={rawFixture("NCT06590857").phase} />);
     expect(container.querySelector("figcaption")).toBeNull();
     expect(container.querySelector("svg")!.getAttribute("viewBox")!.split(" ")[3]).toBe("40"); // no room left for a caption
-    expect(screen.getByRole("img", { name: "Phase 1/2 of 4" })).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: "Phase 1/2" })).toBeInTheDocument();
   });
 
   it('shows "Not phased" with no squares for NA', () => {
