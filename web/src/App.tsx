@@ -2,6 +2,7 @@ import { useEffect, useState, type FormEvent } from "react";
 import { Link, NavLink, Route, Routes, useNavigate } from "react-router-dom";
 import { Footer } from "./components/Footer";
 import { loadAggregates } from "./data/load";
+import { ConditionTreePage } from "./pages/ConditionTreePage";
 import { DataProcessing } from "./pages/DataProcessing";
 import { IndexPage } from "./pages/IndexPage";
 import { StudyPage } from "./pages/StudyPage";
@@ -51,6 +52,7 @@ export default function App() {
           <NavLink to="/" end>
             Studies
           </NavLink>
+          <NavLink to="/condition-tree">Condition tree</NavLink>
           <NavLink to="/data-processing">Data processing</NavLink>
         </nav>
         <Lookup />
@@ -59,6 +61,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<IndexPage />} />
           <Route path="/study/:nct" element={<StudyPage />} />
+          <Route path="/condition-tree" element={<ConditionTreePage />} />
           <Route path="/data-processing" element={<DataProcessing />} />
           <Route path="*" element={<NotFound />} />
         </Routes>

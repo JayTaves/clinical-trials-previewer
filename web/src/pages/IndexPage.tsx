@@ -166,6 +166,7 @@ export function IndexPage() {
         This site includes {index.studies.length - otherCount} of them, picked to cover every phase and status
         {otherCount > 0 && <>, plus {otherCount} studies of other cancers that test a treatment also studied in small cell lung cancer</>}.{" "}
         {enrichedCount} have an AI-written plain-language summary and structured eligibility.
+        {" "}<Link to="/condition-tree">See where small cell lung cancer fits among all registered trials</Link>.
       </p>
 
       <form className="filters" role="search" onSubmit={(e) => e.preventDefault()}>

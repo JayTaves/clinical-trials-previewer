@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useSearchParams } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { DERIVED_FIELDS } from "../data/derivedFields";
 import { loadAggregates, loadTaxonomy } from "../data/load";
 import type { Aggregates, Taxonomy } from "../data/types";
@@ -35,6 +35,11 @@ export function DataProcessing() {
         other cancers that test a treatment also studied in small cell lung cancer. Those are labelled “Not small cell
         lung cancer” and left out of the overview counts. Any other study ID is fetched live from ClinicalTrials.gov
         when you open it.
+      </p>
+      <p>
+        The <Link to="/condition-tree">condition tree</Link> counts every trial in the registry, not only this set. It
+        places each trial by the MeSH conditions ClinicalTrials.gov tagged it with, using the National Library of
+        Medicine's MeSH tree.
       </p>
 
       <h2>Privacy</h2>

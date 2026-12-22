@@ -63,7 +63,8 @@ def test_index_row_carries_whether_the_study_is_in_the_universe():
 
 def test_run_build_writes_files_that_agree_with_each_other(tmp_path):
     from pipeline.build import run_build
-    from pipeline.models import Aggregates, ConceptsFile, IndexFile, ProcessedStudy, TermsFile
+    from pipeline.conditions import FILE_NAME, count_tree, write_tree
+    from pipeline.models import Aggregates, ConceptsFile, ConditionTree, IndexFile, ProcessedStudy, TermsFile
 
     fixtures = Path(__file__).resolve().parents[1] / "fixtures" / "raw"
     raw = tmp_path / "raw"
@@ -78,6 +79,7 @@ def test_run_build_writes_files_that_agree_with_each_other(tmp_path):
     ids = [r["protocolSection"]["identificationModule"]["nctId"] for r in records]
     (raw / "manifest.json").write_text(json.dumps({"cached_ids": ids, "dataTimestamp": "2026-12-18"}))
     (raw / "universe.json").write_text(json.dumps({"studies": records}))
+    write_tree(count_tree([["D1"]], [("C04", "D1", "Neoplasms")], "2026-12-18"), raw / FILE_NAME)
     cache = tmp_path / "cache"
     (cache / "summary").mkdir(parents=True)
     failed = {**PROV, "validation_status": "failed"}
@@ -90,6 +92,7 @@ def test_run_build_writes_files_that_agree_with_each_other(tmp_path):
     terms = TermsFile.model_validate_json((out / "terms.json").read_text())
     Aggregates.model_validate_json((out / "aggregates.json").read_text())
     ConceptsFile.model_validate_json((out / "concepts.json").read_text())
+    assert ConditionTree.model_validate_json((out / FILE_NAME).read_text()).total == 1
     assert stats == {"studies": len(ids), "enriched": 1, "universe": len(ids)}
     rows = {r.nct_id: r for r in index.studies}
     assert rows[ids[0]].summary == "Shown." and rows[ids[1]].summary is None  # failed results aren't shown

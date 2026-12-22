@@ -7,6 +7,7 @@ Outputs (in ``data/processed/``, copied to ``web/public/data/``):
   taxonomy.json       the tag list
   concepts.json       the eligibility concept list, with how many studies link to each
   terms.json          every topic and drug key, with its label and study count
+  condition_tree.json every registered trial, counted at each level of the MeSH condition tree
   schema/             the JSON Schema of all of these, for the web app's types (not copied to the site)
 """
 
@@ -20,6 +21,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from pipeline.concepts import ConceptList
+from pipeline.conditions import FILE_NAME as CONDITION_TREE, load_tree
 from pipeline.criteria import split_criteria
 from pipeline.display import Vocab, from_v2, link_all, merge_duplicates
 from pipeline.drugs import norm
@@ -206,6 +208,7 @@ def run_build(raw: Path = RAW, cache: Path = CACHE, out: Path = OUT, web: Path |
     (out / "concepts.json").write_text(concepts_file.model_dump_json() + "\n")
     terms_file = TermsFile(terms=sorted(summaries.values(), key=lambda t: t.key))
     (out / "terms.json").write_text(terms_file.model_dump_json() + "\n")
+    (out / CONDITION_TREE).write_text(load_tree(raw).model_dump_json() + "\n")
     export_schemas(out / "schema")
 
     if web is not None:

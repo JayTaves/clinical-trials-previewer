@@ -440,6 +440,23 @@ class Aggregates(Model):
     enrollment_buckets: list[EnrollmentBucket]
 
 
+class ConditionNode(Model):
+    tree: str = Field(description="MeSH tree number: one place in the tree. A condition can have several.")
+    id: str = Field(description="MeSH descriptor id, the same at each of a condition's places.")
+    label: str
+    trials: int = derived("Distinct trials tagged with this condition or anything beneath it here.")
+    direct: int = derived("Those of them tagged with nothing narrower here.")
+
+
+class ConditionTree(Model):
+    data_timestamp: str | None
+    mesh_edition: int
+    total: int = derived("Every trial in the registry.")
+    untagged: int = derived("Trials with no MeSH condition.")
+    outside: int = derived("Trials whose conditions are all outside the disease and mental disorder branches.")
+    nodes: list[ConditionNode]
+
+
 def export_schemas(directory: Path) -> None:
     """One JSON Schema holding every model of the files the website reads (types are generated from it)."""
     from pydantic.json_schema import models_json_schema
@@ -447,7 +464,7 @@ def export_schemas(directory: Path) -> None:
     from pipeline.tags import Taxonomy  # imports this module, so import late
 
     directory.mkdir(parents=True, exist_ok=True)
-    models = [Study, ProcessedStudy, IndexFile, Aggregates, Taxonomy, ConceptsFile, TermsFile]
+    models = [Study, ProcessedStudy, IndexFile, Aggregates, Taxonomy, ConceptsFile, TermsFile, ConditionTree]
     # Serialization mode marks fields with defaults as required, which they are in the written files.
     _, combined = models_json_schema([(m, "serialization") for m in models], title="SiteData")
     for definition in combined["$defs"].values():  # property titles would become one TS alias per field

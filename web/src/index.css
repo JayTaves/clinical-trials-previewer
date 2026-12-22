@@ -299,3 +299,34 @@ details.crit-group[open] > summary { border-bottom: 1px solid var(--line); }
 .criterion-star[aria-expanded="true"] { opacity: 1; color: var(--ai); }
 .criterion-source { margin: 0.2rem 0 0.1rem 1.35rem; padding-left: 0.5rem; border-left: 2px solid var(--line); font-size: 0.8rem; color: var(--muted); }
 .criterion-source q { display: block; font-style: italic; }
+
+/* Condition tree: broad groups on the left, narrower to the right; small cell lung cancer's routes in red */
+:root { --tree-focus: #2e6f8e; --tree-odd: #c8dbe4; --tree-even: #dbe8ee; --tree-route: #c8281e; --tree-route-text: #b3261c; }
+@media (prefers-color-scheme: dark) {
+  :root { --tree-focus: #35718d; --tree-odd: #2f4450; --tree-even: #263741; --tree-route: #c4382d; --tree-route-text: #ff9a90; }
+}
+.tree-help { max-width: 46rem; }
+.tree-controls { margin: 0.75rem 0; }
+.tree-controls-row { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.tree-controls-row input { flex: 1 1 14rem; width: auto; min-width: 0; }
+.tree-controls button:disabled { color: var(--muted); border-color: var(--line); cursor: default; opacity: 0.6; }
+.tree-found { list-style: none; margin: 0 0 0.75rem; padding: 0.5rem 0.75rem; display: grid; gap: 0.35rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.tree-path { list-style: none; margin: 0.5rem 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.15rem 0.4rem; }
+.tree-path li + li::before { content: "›"; margin-right: 0.4rem; color: var(--muted); }
+.tree-chart { overflow: hidden; }
+.tree-chart svg { display: block; }
+.tree-block rect { cursor: pointer; }
+.tree-block rect:hover { filter: brightness(0.93); }
+.tree-block text { pointer-events: none; font-size: 13px; fill: var(--text); white-space: pre; }
+.tree-block.focus rect { fill: var(--tree-focus); }
+.tree-block.odd rect { fill: var(--tree-odd); }
+.tree-block.even rect { fill: var(--tree-even); }
+.tree-block.route rect { fill: var(--tree-route); }
+.tree-block.focus text, .tree-block.route text { fill: #fff; }
+.tree-tip { position: fixed; z-index: 20; max-width: 17rem; padding: 0.5rem 0.7rem; border-radius: 6px; background: var(--text); color: var(--bg); pointer-events: none; }
+.tree-table { width: 100%; border-collapse: collapse; font-size: 0.875rem; margin-bottom: 0.75rem; }
+.tree-table th, .tree-table td { padding: 0.35rem 0.5rem; border-bottom: 1px solid var(--line); text-align: right; font-variant-numeric: tabular-nums; }
+.tree-table th:first-child { text-align: left; font-weight: 400; }
+.tree-table thead th, .tree-table thead th:first-child { color: var(--muted); font-weight: 600; }
+.tree-table .link-button { text-align: left; font-size: inherit; }
+.tree-table .route, .tree-table .route .link-button { color: var(--tree-route-text); font-weight: 600; }
