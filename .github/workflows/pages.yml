@@ -5,6 +5,7 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  pull_request:  # tested, not deployed
   workflow_dispatch:
 
 permissions:
@@ -13,8 +14,8 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
-  cancel-in-progress: true
+  group: pages-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}  # never cut a deploy short
 
 jobs:
   build:
@@ -37,13 +38,16 @@ jobs:
         run: |
           npm ci
           npm run gen:types && git diff --exit-code src/data/types.ts
+          npm run lint
           npm test
           npm run build
-      - uses: actions/upload-pages-artifact@v3
+      - if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: web/dist
 
   deploy:
+    if: github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
     environment:

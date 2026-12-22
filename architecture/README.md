@@ -53,7 +53,7 @@ flowchart LR
 | | Today (PoC) | Production |
 |---|---|---|
 | Scope | Small-cell lung cancer: 1,217 studies | All of ClinicalTrials.gov: 617,096 studies on 2026-12-21, 479,617 of them first posted in 2013 or later |
-| Full records / AI-enriched | 250 / 25 | All / all in scope (see open questions) |
+| Full records / AI-enriched | 291 / 71 | All / all in scope (see open questions) |
 | Updates | Fetched by hand | ~1,000 records change per weekday, ~200 of them new |
 | Freshness | When someone runs `fetch` | Within one working day |
 
@@ -89,7 +89,7 @@ s3://cte-site/data/current.json                         pointer to the live vers
 | Storage | S3 for raw, cache and site | Records are documents read whole. Versioning and lifecycle rules handle history. | A database in v1, because no query needs one yet. Postgres comes in v2. |
 | Orchestration | Step Functions + EventBridge Scheduler | Retries, Map with a concurrency cap, failure branches and a history for each run. | MWAA (too heavy for one workflow); cron on EC2 (a server to look after). |
 | Steps | Lambda, one container image with the `pipeline` package | Short jobs, idle most of the day. | Fargate, which we'd use if a step outgrows Lambda's 15 minutes. |
-| Build | CodeBuild | The same commands CI runs today. Runs for hours if needed. | Lambda (time and memory limits at 616k studies). |
+| Build | CodeBuild | The same commands CI runs today. Runs for hours if needed. | Lambda (time and memory limits at 617k studies). |
 | LLM | Amazon Bedrock (Claude) | IAM auth with no key, AWS billing, and batch inference. | The direct Anthropic API, which needs a stored key. |
 | Browsing at scale | Static index shards per condition group (v1); OpenSearch (v2) | One group the size of SCLC is ~0.8 MB of index (estimated at ~650 bytes a row). | OpenSearch from day one: a cluster to run before anyone needs registry-wide free-text search. |
 
@@ -203,14 +203,14 @@ Still to do: run anything non-urgent in batch (half price), measure each task's 
 - Fetch becomes incremental, uses paged search instead of one request per study, and gains the weekly removal check.
 - `llm.py` already takes an injected client; swap in the Bedrock client.
 - The summary and tagging inputs include status and enrollment, so a status change re-runs them today. Move those fields out of the model input.
-- `related()` scans every study for each term. That works for 250 studies; 616k needs an inverted index (or OpenSearch).
+- `related()` compares sponsors and eligibility across every pair of studies. That works for 291 studies; 617k needs an inverted index (or OpenSearch).
 - One `index.json` becomes index and lookup shards, and `web/src/data/load.ts` reads `current.json` first.
 - Build writes a new version prefix instead of replacing `data/processed/`. The review report moves from a local folder to S3.
 
 ## 13. Open questions
 
 - Does Bedrock offer the structured-output and server-side fallback features `llm.py` uses, for our models? If not, we'd use tool use with a JSON schema; we validate locally either way.
-- Enrich all 616k, or start with recruiting and not-yet-recruiting studies? The backfill costs tens of thousands of dollars.
+- Enrich all 617k, or start with recruiting and not-yet-recruiting studies? The backfill costs tens of thousands of dollars.
 - When a record's text changes, show the old AI fields with a "record changed" note, or hide them until they're re-run?
 - Is ClinicalTrials.gov's bulk download a better first backfill source than paging the API?
 - Is a report plus PRs enough for review at this volume, or do we need a review app?

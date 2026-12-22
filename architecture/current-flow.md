@@ -36,11 +36,11 @@ flowchart LR
 
 ## Steps
 
-1. **Fetch** (`python -m pipeline fetch`, about 3 minutes). Selects SCLC studies by MeSH condition term (`AREA[ConditionMeshTerm]"Small Cell Lung Carcinoma"`), writes the 1,217-study universe with a few fields each, and downloads 250 full records in a sample stratified by phase and status. Contacts are stripped before anything is written (`pipeline/privacy.py`). The run manifest records the API's `apiVersion` and `dataTimestamp`.
-2. **Enrich** (`python -m pipeline enrich`). Runs summary, judge, eligibility and tagging on the 25 studies in `pipeline/config/enrich_sample.txt` through the Claude API. Results go to `data/llm-cache/<task>/<NCT>.json` with an input hash and provenance, so a re-run only calls the model for changed inputs. `--dry-run` prints a cost estimate, and `--max-cost` stops scheduling new work above a spend limit.
+1. **Fetch** (`python -m pipeline fetch`, about 7 minutes at the API's rate limit). Selects SCLC studies by MeSH condition term (`AREA[ConditionMeshTerm]"Small Cell Lung Carcinoma"`), writes the 1,217-study universe with a few fields each, and downloads 250 full records in a sample stratified by phase and status, plus 41 added by hand (`data/raw/ctgov/added.json`). Everything is downloaded before anything is written, so a failed fetch leaves the previous data as it was. Contacts, and the names of people they list, are stripped before anything is written (`pipeline/privacy.py`). The run manifest records the API's `apiVersion` and `dataTimestamp`.
+2. **Enrich** (`python -m pipeline enrich`). Runs summary, judge, eligibility and tagging on the studies in `pipeline/config/enrich_sample.txt` through the Claude API. Of the 71 enriched today, 29 went through the API; 42 were enriched in a Claude Code session during development, and their provenance says so. Results go to `data/llm-cache/<task>/<NCT>.json` with an input hash and provenance, so a re-run only calls the model for changed inputs. `--dry-run` prints a cost estimate, and `--max-cost` stops scheduling new work above a spend limit.
 3. **Review** (`python -m pipeline review`). Writes a Markdown report on statuses, cost, flags, fit issues and proposed tags. A person acts on it by editing `pipeline/config/` (taxonomy, concept list, units) and committing the change.
-4. **Drug codes.** `pipeline/drugs.py` resolves drug names against RxNorm (NLM RxNav) and the NCI Thesaurus (EVS). The results are committed in `pipeline/config/drug_codes.json`, so the build needs no network.
-5. **Build** (`python -m pipeline build`). Reads only committed files and writes `index.json`, `aggregates.json`, `taxonomy.json`, `concepts.json`, one file per study and JSON Schemas into `data/processed/`, then copies them to `web/public/data/`. Only results that passed or were flagged are included.
+4. **Drug codes** (`python -m pipeline drugs`). Resolves the sample's drug names against RxNorm (NLM RxNav) and the NCI Thesaurus (EVS). The results are committed in `pipeline/config/drug_codes.json`, so the build needs no network.
+5. **Build** (`python -m pipeline build`). Reads only committed files and writes `index.json`, `aggregates.json`, `taxonomy.json`, `concepts.json`, `terms.json` and one file per study into `data/processed/`, then copies them to `web/public/data/`. It also writes the JSON Schema the site's TypeScript types are generated from. Only results that passed or were flagged are included.
 6. **Publish.** A push to `main` runs `.github/workflows/pages.yml`: `pytest`, `build`, a check that the generated TypeScript types match the committed ones, `npm test` against the built data, and `vite build`. The output deploys to GitHub Pages. No step in CI calls ClinicalTrials.gov or Claude.
 
 ## Stand-ins
@@ -70,7 +70,7 @@ flowchart LR
 
 ## What doesn't scale yet
 
-- Data lives in git: about 7 MB raw and 0.8 MB of LLM cache for 250 records. That's fine for review, but not for 616k records.
-- A single `index.json` (about 160 KB for 250 rows) and `related()`, which compares each study with every other, both assume a small dataset.
+- Data lives in git: about 8.5 MB raw and 3.3 MB of LLM cache for 291 records. That's fine for review, but not for 617k records.
+- A single `index.json` (about 390 KB for 291 rows) and `related()`, which still compares sponsors and eligibility across every pair of studies, both assume a small dataset.
 - `build` deletes and rewrites `data/processed/`. There is no version history or rollback beyond `git revert`.
 - Nothing runs on a schedule, so the data is as fresh as the last manual `fetch`.

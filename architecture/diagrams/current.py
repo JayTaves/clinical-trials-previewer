@@ -57,13 +57,14 @@ def build(show: bool = False) -> None:
             pages = Github("GitHub Pages\n[S3 site bucket + CloudFront]")
 
         laptop >> Edge(label="runs by hand", color=LOCAL) >> fetch
-        fetch >> Edge(label="SCLC universe +\n250 records", color=LOCAL) >> ctgov
+        # "<<" keeps the layout of fetch -> API but draws the arrow into fetch: the data comes from the API.
+        fetch << Edge(label="SCLC universe +\n291 records", color=LOCAL) << ctgov
         fetch >> Edge(label="contacts stripped", color=LOCAL) >> raw
         laptop >> Edge(color=LOCAL) >> enrich
         raw >> Edge(label="read", color=LLM, style="dashed") >> enrich
-        enrich >> Edge(label="25 studies,\nuncached tasks", color=LLM) >> claude
+        enrich >> Edge(label="sample studies,\nuncached tasks", color=LLM) >> claude
         enrich >> Edge(label="results by input hash", color=LLM) >> cache
-        laptop >> Edge(label="drug codes", color=LLM, style="dashed") >> vocab
+        laptop >> Edge(label="pipeline drugs", color=LLM, style="dashed") >> vocab
         vocab >> Edge(label="drug_codes.json", color=LLM, style="dashed") >> config
         cache >> Edge(color=LLM, style="dashed") >> review
         review >> Edge(label="report -> edit YAML\nin a PR", color=LLM) >> config
