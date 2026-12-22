@@ -8,6 +8,7 @@ is kept with empty codes and listed for review.
 
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import urllib.parse
@@ -87,3 +88,28 @@ def update_drug_codes(names: list[str], path: Path = DRUG_CODES_PATH, get: Get =
             cache[name] = resolve(name, get)
     path.write_text(json.dumps({k: v.model_dump() for k, v in sorted(cache.items())}, indent=1) + "\n")
     return [k for k, v in cache.items() if not (v.rxcui or v.ncit)]
+
+
+def drug_names(studies) -> list[str]:
+    """Every specific drug the studies give, under each of its names (as the site matches them)."""
+    from pipeline.aggregate import DRUG_TYPES, is_specific_drug  # aggregate imports this module
+
+    return sorted({norm(n) for s in studies for i in s.interventions
+                   if i.type in DRUG_TYPES and is_specific_drug(i.name) for n in [i.name, *i.other_names]})
+
+
+def configure(parser: argparse.ArgumentParser) -> None:
+    parser.add_argument("--raw", type=Path, default=Path("data/raw/ctgov"))
+
+
+def run(args: argparse.Namespace) -> int:
+    """Look up the cached studies' drugs not yet in drug_codes.json (free NLM and NCI APIs), then save it."""
+    from pipeline.fetch import cached_ids
+    from pipeline.normalize import normalize
+
+    studies = [normalize(json.loads((args.raw / "studies" / f"{n}.json").read_text())) for n in cached_ids(args.raw)]
+    names = drug_names(studies)
+    before = len(load_drug_codes())
+    unresolved = update_drug_codes(names)
+    print(f"{len(names)} drug names; {len(load_drug_codes()) - before} looked up; {len(unresolved)} resolve nowhere")
+    return 0

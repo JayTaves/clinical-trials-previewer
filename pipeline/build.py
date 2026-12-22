@@ -207,7 +207,7 @@ def run_build(raw: Path = RAW, cache: Path = CACHE, out: Path = OUT, web: Path |
     if web is not None:
         if web.exists():
             shutil.rmtree(web)
-        shutil.copytree(out, web)
+        shutil.copytree(out, web, ignore=shutil.ignore_patterns("schema"))  # for type generation, not the site
     return {"studies": len(studies), "enriched": aggregates.enriched_count, "universe": len(light)}
 
 

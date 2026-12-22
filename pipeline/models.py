@@ -440,19 +440,15 @@ class Aggregates(Model):
 
 
 def export_schemas(directory: Path) -> None:
-    """One JSON Schema per file the website reads."""
+    """One JSON Schema holding every model of the files the website reads (types are generated from it)."""
     from pydantic.json_schema import models_json_schema
 
     from pipeline.tags import Taxonomy  # imports this module, so import late
 
     directory.mkdir(parents=True, exist_ok=True)
-    models = {"study": Study, "processed-study": ProcessedStudy, "index": IndexFile, "aggregates": Aggregates,
-              "taxonomy": Taxonomy, "concepts": ConceptsFile, "terms": TermsFile}
-    for name, model in models.items():
-        (directory / f"{name}.schema.json").write_text(json.dumps(model.model_json_schema(), indent=2, sort_keys=True) + "\n")
-    # One schema holding every model, for generating the website's TypeScript types.
+    models = [Study, ProcessedStudy, IndexFile, Aggregates, Taxonomy, ConceptsFile, TermsFile]
     # Serialization mode marks fields with defaults as required, which they are in the written files.
-    _, combined = models_json_schema([(m, "serialization") for m in models.values()], title="SiteData")
+    _, combined = models_json_schema([(m, "serialization") for m in models], title="SiteData")
     for definition in combined["$defs"].values():  # property titles would become one TS alias per field
         for prop in definition.get("properties", {}).values():
             prop.pop("title", None)

@@ -8,7 +8,7 @@ from pathlib import Path
 from pydantic import Field
 
 from pipeline.llm import LlmRunner, TaskResult
-from pipeline.models import FitIssue, Model, Study, ValidationStatus
+from pipeline.models import FitIssue, Model, Study
 
 PROMPTS = Path(__file__).parent / "prompts"
 SUMMARY_VERSION = "summary_v1"

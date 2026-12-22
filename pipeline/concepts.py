@@ -31,7 +31,6 @@ class Concept(Model):
     types: list[ConceptType] = Field(min_length=1, description="Criterion types it is used under, most typical first.")
     definition: str
     synonyms: list[str] = Field(default_factory=list)
-    mesh_id: str | None = None
     codes: dict[str, str] = Field(
         default_factory=dict, description="Verified ids in standard vocabularies, e.g. {'atc': 'L01FF', 'ncit': 'C...'}."
     )

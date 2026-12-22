@@ -39,7 +39,7 @@ class LinkOut(Model):
 class Link(Model):
     text: str
     ids: list[str]
-    source: Literal["exact", "drug_class", "model", "proposal", "unlinked"]
+    source: Literal["exact", "drug_class", "model", "proposal"]
 
 
 def link_exact(

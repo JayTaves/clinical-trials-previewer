@@ -68,3 +68,15 @@ def test_resolve_approved_and_investigational_drugs(tmp_path):
     path = tmp_path / "codes.json"
     assert update_drug_codes(["durvalumab", "marimastat"], path, get) == []
     assert json.loads(path.read_text())["marimastat"]["ncit"] == "C1652"
+
+
+def test_drug_names_are_every_specific_drug_and_its_other_names():
+    from pipeline.drugs import drug_names
+    from tests.pipeline.test_aggregate import _study
+    s = _study(drugs=[("DRUG", "AMG 757", ("Tarlatamab",)), ("DRUG", "Placebo", ()), ("RADIATION", "PCI", ())])
+    assert drug_names([s]) == ["amg 757", "tarlatamab"]
+
+
+def test_the_drugs_command_is_registered():
+    from pipeline.__main__ import COMMANDS
+    assert COMMANDS["drugs"][1] == "pipeline.drugs"
