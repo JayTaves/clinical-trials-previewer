@@ -213,8 +213,7 @@ describe("IndexPage", () => {
     renderIndex("?concept=brain_metastases");
     const n = index.studies.filter((r: { concepts: string[] }) => r.concepts.includes("brain_metastases")).length;
     expect(await screen.findByText(`Showing ${n} of ${index.studies.length}`)).toBeInTheDocument();
-    expect(await screen.findByRole("button", { name: /Brain metastases/ })).toHaveAttribute("aria-pressed", "true");
-    await userEvent.click(screen.getByRole("button", { name: /Brain metastases/ }));
+    await userEvent.click(await screen.findByRole("button", { name: /^Brain metastases.*remove filter/ }));
     expect(screen.getByText(`Showing ${index.studies.length} of ${index.studies.length}`)).toBeInTheDocument();
   });
 
@@ -224,7 +223,7 @@ describe("IndexPage", () => {
     const n = index.studies.filter((r: { terms: string[] }) => r.terms.includes(carbo.key)).length;
     expect(n).toBe(carbo.study_count);
     expect(await screen.findByText(`Showing ${n} of ${index.studies.length}`)).toBeInTheDocument();
-    expect(await screen.findByRole("button", { name: /^carboplatin/i })).toHaveAttribute("aria-pressed", "true");
+    expect(await screen.findByRole("button", { name: /^carboplatin · Drug.*remove filter/i })).toBeInTheDocument();
   });
 
   it("filters by sponsor and shows the sponsor's name", async () => {
@@ -232,7 +231,7 @@ describe("IndexPage", () => {
     const n = index.studies.filter((r: { sponsor_key: string | null }) => r.sponsor_key === "swog cancer research network").length;
     expect(n).toBeGreaterThan(0);
     expect(await screen.findByText(`Showing ${n} of ${index.studies.length}`)).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: /SWOG Cancer Research Network/ })).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getByRole("button", { name: /^SWOG Cancer Research Network · Sponsor.*remove filter/ })).toBeInTheDocument();
   });
 
   it("shows an unknown sponsor key as-is with the empty state", async () => {
@@ -265,6 +264,32 @@ describe("IndexPage", () => {
     expect(await screen.findByText("No studies match these filters.")).toBeInTheDocument();
     await userEvent.click(screen.getByRole("button", { name: "Reset filters" }));
     expect(screen.getByText(`Showing ${index.studies.length} of ${index.studies.length}`)).toBeInTheDocument();
+  });
+
+  it("counts each status and cancer set under the other active filters", async () => {
+    renderIndex("?ai=1&status=Recruiting");
+    await screen.findByText(/^Showing/);
+    const enriched = index.studies.filter((r: { enriched: boolean }) => r.enriched);
+    const recruiting = enriched.filter((r: { status_group: string }) => r.status_group === "Recruiting");
+    const completed = enriched.filter((r: { status_group: string }) => r.status_group === "Completed").length;
+    expect(within(screen.getByRole("button", { name: /^Completed/ })).getByText(String(completed))).toBeInTheDocument();
+    const sclc = recruiting.filter((r: { in_universe: boolean }) => r.in_universe).length;
+    expect(within(screen.getByRole("button", { name: /^Small cell lung cancer/ })).getByText(String(sclc))).toBeInTheDocument();
+  });
+
+  it("filter chips that remove a filter are plain buttons, not toggles", async () => {
+    renderIndex("?concept=brain_metastases");
+    const chip = await screen.findByRole("button", { name: /Brain metastases.*remove filter/ });
+    expect(chip).not.toHaveAttribute("aria-pressed");
+  });
+
+  it("loads topics and drugs only when a filter or the search needs them", async () => {
+    renderIndex();
+    await screen.findByText(/^Showing/);
+    const asked = () => vi.mocked(fetch).mock.calls.some(([url]) => String(url).endsWith("terms.json"));
+    expect(asked()).toBe(false);
+    await userEvent.type(screen.getByRole("combobox", { name: /Search/ }), "c");
+    expect(asked()).toBe(true);
   });
 
   it("has no axe violations", async () => {
