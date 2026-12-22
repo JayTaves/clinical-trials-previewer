@@ -44,6 +44,11 @@ export const DERIVED_FIELDS: DerivedField[] = [
     field: "concepts.json: study_count",
     how: "How many AI-enriched studies have at least one criterion linked to the concept.",
   },
+  { key: "ConditionNode.direct", field: "Condition tree: trials with no narrower group", how: "Trials counted at a place in the condition tree that aren't tagged with anything beneath it there." },
+  { key: "ConditionNode.trials", field: "Condition tree: trials", how: "Distinct trials tagged with a condition or anything beneath it in the MeSH tree. A trial can count in several groups." },
+  { key: "ConditionTree.outside", field: "Condition tree: trials outside it", how: "Trials whose MeSH conditions are all outside the disease and mental disorder branches." },
+  { key: "ConditionTree.total", field: "Condition tree: all trials", how: "Every trial in the registry on the data date." },
+  { key: "ConditionTree.untagged", field: "Condition tree: untagged trials", how: "Trials ClinicalTrials.gov gave no MeSH condition." },
   {
     key: "DisplayCriterion.cohorts",
     field: "enrichment.eligibility.criteria[].cohorts",

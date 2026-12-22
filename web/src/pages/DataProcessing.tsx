@@ -34,6 +34,11 @@ export function DataProcessing() {
         lung cancer” and left out of the overview counts. Any other study ID is fetched live from ClinicalTrials.gov
         when you open it.
       </p>
+      <p>
+        The <Link to="/condition-tree">condition tree</Link> counts every trial in the registry, not only this set. It
+        places each trial by the MeSH conditions ClinicalTrials.gov tagged it with, using the National Library of
+        Medicine's MeSH tree.
+      </p>
 
       <h2>Privacy</h2>
       <p>

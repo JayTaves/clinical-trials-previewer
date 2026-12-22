@@ -1,4 +1,4 @@
-import type { Aggregates, ConceptsFile, ConceptSummary, IndexFile, ProcessedStudy, Taxonomy, TermsFile } from "./types";
+import type { Aggregates, ConceptsFile, ConceptSummary, ConditionTree, IndexFile, ProcessedStudy, Taxonomy, TermsFile } from "./types";
 
 export type ConceptMap = Map<string, ConceptSummary>;
 
@@ -46,6 +46,7 @@ export const loadTaxonomy = () => required<Taxonomy>("taxonomy.json");
 /** The eligibility concepts by id. */
 export const loadConceptMap = async (): Promise<ConceptMap> =>
   new Map((await required<ConceptsFile>("concepts.json")).concepts.map((c) => [c.id, c]));
+export const loadConditionTree = () => required<ConditionTree>("condition_tree.json");
 export const loadTerms = () => required<TermsFile>("terms.json");
 
 /** The processed record for a cached study, or null when the study isn't cached. */

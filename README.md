@@ -67,6 +67,7 @@ uv run pytest
 
 ```bash
 uv run python -m pipeline fetch              # cache any new study in the set from ClinicalTrials.gov
+uv run python -m pipeline conditions         # recount every registered trial for the condition tree (about 15 minutes)
 uv run python -m pipeline enrich --dry-run   # cost estimate; makes no calls
 uv run python -m pipeline enrich             # Claude API: summaries, eligibility, tags for the sample
 uv run python -m pipeline review             # Markdown report of flags, fit issues and proposed tags

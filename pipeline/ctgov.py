@@ -78,13 +78,14 @@ class CtgovClient:
                 self._sleep(max(retry_after, self._backoff ** attempt))
         raise CtgovError(f"giving up after {self._retries} attempts: {url}") from last_error
 
-    def search(self, filter_advanced: str, fields: Iterable[str], page_size: int = 1000) -> Iterator[dict]:
-        """Yield every study matching an Essie ``filter.advanced`` expression, following page tokens."""
+    def search(self, filter_advanced: str | None, fields: Iterable[str], page_size: int = 1000) -> Iterator[dict]:
+        """Yield every study matching an Essie ``filter.advanced`` expression (all, if None), following page tokens."""
         params = {
-            "filter.advanced": filter_advanced,
             "fields": ",".join(fields),
             "pageSize": str(page_size),
         }
+        if filter_advanced is not None:
+            params["filter.advanced"] = filter_advanced
         while True:
             page = self._get_json("/studies", params)
             yield from page.get("studies", [])

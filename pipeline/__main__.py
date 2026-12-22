@@ -9,6 +9,7 @@ import sys
 # command -> (help text, module implementing it). A command module provides ``configure(parser)`` and ``run(args) -> int``.
 COMMANDS: dict[str, tuple[str, str]] = {
     "fetch": ("Fetch the SCLC universe and cached study records from ClinicalTrials.gov", "pipeline.fetch"),
+    "conditions": ("Count every registered trial in the MeSH condition tree", "pipeline.conditions"),
     "enrich": ("Run LLM enrichment (summary, eligibility, tags) on the sample", "pipeline.enrich"),
     "build": ("Write data/processed/ files and copy them into the web app", "pipeline.build"),
     "review": ("Write a review report for the latest enrichment run", "pipeline.review"),

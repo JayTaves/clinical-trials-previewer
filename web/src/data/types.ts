@@ -207,6 +207,50 @@ export interface ConceptsFile {
 }
 /**
  * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "ConditionNode".
+ */
+export interface ConditionNode {
+  /**
+   * Those of them tagged with nothing narrower here.
+   */
+  direct: number;
+  /**
+   * MeSH descriptor id, the same at each of a condition's places.
+   */
+  id: string;
+  label: string;
+  /**
+   * MeSH tree number: one place in the tree. A condition can have several.
+   */
+  tree: string;
+  /**
+   * Distinct trials tagged with this condition or anything beneath it here.
+   */
+  trials: number;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
+ * via the `definition` "ConditionTree".
+ */
+export interface ConditionTree {
+  data_timestamp: string | null;
+  mesh_edition: number;
+  nodes: ConditionNode[];
+  /**
+   * Trials whose conditions are all outside the disease and mental disorder branches.
+   */
+  outside: number;
+  /**
+   * Every trial in the registry.
+   */
+  total: number;
+  /**
+   * Trials with no MeSH condition.
+   */
+  untagged: number;
+}
+/**
+ * This interface was referenced by `SiteData`'s JSON-Schema
  * via the `definition` "Design".
  */
 export interface Design {
