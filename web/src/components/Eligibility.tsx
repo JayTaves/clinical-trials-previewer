@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import type { AiEligibility, Study } from "../data/types";
 import { humanize, plural } from "../lib/format";
 import { AiLabel } from "./AiLabel";
@@ -39,12 +39,9 @@ function Group({ id, label, children, open, onToggle, count }: {
 
 export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligibility | null | undefined; concepts?: ConceptMap }) {
   const text = study.eligibility.criteria_text;
+  const grouped = useMemo(() => (ai ? groupCriteria(ai.criteria, study) : null), [ai, study]);
   const [wording, setWording] = useState<Set<string>>(new Set());
-  const [open, setOpen] = useState<Set<string>>(() => {
-    if (!ai) return new Set();
-    const g = groupCriteria(ai.criteria, study);
-    return initiallyOpen(SECTIONS.map((sec) => ({ effect: sec.effect, groups: g[sec.effect] })), rowCount(g.logistics));
-  });
+  const [open, setOpen] = useState<Set<string>>(() => (grouped ? initiallyOpen(grouped) : new Set()));
   const headline = (
     <dl className="kv">
       <dt>Ages</dt>
@@ -55,7 +52,7 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
       <dd>{study.eligibility.healthy_volunteers === null ? "Not stated" : study.eligibility.healthy_volunteers ? "Accepted" : "Not accepted"}</dd>
     </dl>
   );
-  if (!ai) {
+  if (!ai || !grouped) {
     return (
       <div className="eligibility">
         {headline}
@@ -71,7 +68,6 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
     );
   }
 
-  const grouped = groupCriteria(ai.criteria, study);
   const ids = [
     ...SECTIONS.flatMap((s) => grouped[s.effect].map((g) => `${s.effect}-${g.key}`)),
     ...(grouped.logistics.length ? ["logistics"] : []),

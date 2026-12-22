@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { crit, rawFixture } from "../../test/fixtures";
 import type { DisplayCriterion, Study } from "../../data/types";
-import { groupCriteria, initiallyOpen } from "./group";
+import { groupCriteria, initiallyOpen, type Grouped } from "./group";
 
 const study = (eligibility: Partial<Study["eligibility"]>): Study => {
   const s = rawFixture("NCT06590857");
@@ -60,24 +60,25 @@ describe("groupCriteria", () => {
 describe("initiallyOpen", () => {
   const g = (key: string, criteria: DisplayCriterion[]) => ({ key, label: key, criteria });
   const n = (k: number) => Array.from({ length: k }, () => crit({}));
+  const grouped = (over: Partial<Grouped>): Grouped => ({ required: [], excluded: [], logistics: [], ...over });
 
   it("opens one-row groups and the only group in a section", () => {
-    const open = initiallyOpen([
-      { effect: "required", groups: [g("condition", n(1)), g("comorbidity", n(3))] },
-      { effect: "excluded", groups: [g("lab", n(5))] },
-    ], 0);
+    const open = initiallyOpen(grouped({
+      required: [g("condition", n(1)), g("comorbidity", n(3))],
+      excluded: [g("lab", n(5))],
+    }));
     expect([...open].sort()).toEqual(["excluded-lab", "required-condition"]);
   });
 
   it("counts an either/or group as one row", () => {
-    const open = initiallyOpen([
-      { effect: "required", groups: [g("performance_status", [crit({ any_of_group: 1 }), crit({ any_of_group: 1 })]), g("other", n(2))] },
-    ], 0);
+    const open = initiallyOpen(grouped({
+      required: [g("performance_status", [crit({ any_of_group: 1 }), crit({ any_of_group: 1 })]), g("other", n(2))],
+    }));
     expect([...open]).toEqual(["required-performance_status"]);
   });
 
   it("opens logistics only when it has one row", () => {
-    expect(initiallyOpen([], 1).has("logistics")).toBe(true);
-    expect(initiallyOpen([], 3).has("logistics")).toBe(false);
+    expect(initiallyOpen(grouped({ logistics: n(1) })).has("logistics")).toBe(true);
+    expect(initiallyOpen(grouped({ logistics: n(3) })).has("logistics")).toBe(false);
   });
 });
