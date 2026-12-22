@@ -6,6 +6,9 @@ import { axe } from "vitest-axe";
 import { processed, rawFixture, readJson } from "../test/fixtures";
 import { DataProcessing } from "./DataProcessing";
 import { IndexPage } from "./IndexPage";
+import { matchesOverview, readOverviewFilters } from "../data/overview";
+
+const fmt = (n: number) => n.toLocaleString("en-US");
 import { StudyView } from "./StudyPage";
 
 describe("StudyView", () => {
@@ -116,23 +119,62 @@ describe("IndexPage", () => {
   });
   afterEach(() => vi.unstubAllGlobals());
 
+  const sclcOnly = (search: string) => index.studies.filter((r: never) => matchesOverview(r, readOverviewFilters(new URLSearchParams(search))));
+
+  it("filters by stage and line from the URL and says small cell lung cancer only", async () => {
+    renderIndex("?stage=not_stated&line=not_stated");
+    expect(await screen.findByText(/Small cell lung cancer only/)).toBeInTheDocument();
+    const n = sclcOnly("stage=not_stated&line=not_stated").length;
+    expect(screen.getByText(`Showing ${fmt(n)} of ${fmt(index.studies.length)}`)).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /Stage not stated · Stage/ })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /Line not stated · Line of treatment/ })).toBeInTheDocument();
+  });
+
+  it("shows 100 at a time and goes back to the first 100 when a filter changes", async () => {
+    renderIndex();
+    const total = index.studies.length;
+    await screen.findByText(`Showing ${fmt(total)} of ${fmt(total)}`);
+    const items = () => screen.getAllByRole("listitem").filter((li) => li.classList.contains("study-row")).length;
+    expect(items()).toBe(Math.min(100, total));
+    await userEvent.click(screen.getByRole("button", { name: /^Show \d+ more$/ }));
+    expect(items()).toBe(Math.min(200, total));
+    await userEvent.click(screen.getByRole("button", { name: /^Completed \d+$/ }));
+    const completed = index.studies.filter((r: { status_group: string }) => r.status_group === "Completed").length;
+    expect(items()).toBe(Math.min(100, completed));
+    expect(screen.getByText(`Showing ${fmt(completed)} of ${fmt(total)}`)).toBeInTheDocument();
+  });
+
+  it("an old topic filter plus a stage filter keeps only small cell lung cancer studies", async () => {
+    const other = index.studies.find((r: { in_universe: boolean; terms: string[] }) => !r.in_universe && r.terms.length);
+    const key = other.terms.find((k: string) => index.studies.some((r: { in_universe: boolean; terms: string[] }) => r.in_universe && r.terms.includes(k)));
+    renderIndex(`?term=${encodeURIComponent(key)}&stage=not_stated`);
+    const n = sclcOnly("stage=not_stated").filter((r: { terms: string[] }) => r.terms.includes(key)).length;
+    expect(await screen.findByText(`Showing ${fmt(n)} of ${fmt(index.studies.length)}`)).toBeInTheDocument();
+    expect(screen.queryByText("Not small cell lung cancer")).not.toBeInTheDocument();
+  });
+
+  it("links to the Overview page from the lead", async () => {
+    renderIndex();
+    expect(await screen.findByRole("link", { name: /See how these trials split up/ })).toHaveAttribute("href", "/overview");
+  });
+
   it("phase squares toggle, combine, and stay in the URL", async () => {
     renderIndex();
     const total = index.studies.length;
-    expect(await screen.findByText(`Showing ${total} of ${total}`)).toBeInTheDocument();
+    expect(await screen.findByText(`Showing ${fmt(total)} of ${fmt(total)}`)).toBeInTheDocument();
     const inPhase = (codes: string[]) => index.studies.filter((r: { phases: string[] }) => r.phases.some((p) => codes.includes(p))).length;
     const loc = () => screen.getByTestId("location").textContent;
     await userEvent.click(screen.getByRole("button", { name: /^Phase 1,/ }));
     expect(loc()).toBe("?phase=1");
-    expect(screen.getByText(`Showing ${inPhase(["PHASE1"])} of ${total}`)).toBeInTheDocument();
+    expect(screen.getByText(`Showing ${fmt(inPhase(["PHASE1"]))} of ${fmt(total)}`)).toBeInTheDocument();
     await userEvent.click(screen.getByRole("button", { name: /^Phase 3,/ }));
     expect(loc()).toBe("?phase=1&phase=3");
-    expect(screen.getByText(`Showing ${inPhase(["PHASE1", "PHASE3"])} of ${total}`)).toBeInTheDocument();
+    expect(screen.getByText(`Showing ${fmt(inPhase(["PHASE1", "PHASE3"]))} of ${fmt(total)}`)).toBeInTheDocument();
     await userEvent.click(screen.getByRole("button", { name: /^Phase 1,/ }));
     expect(loc()).toBe("?phase=3");
     await userEvent.click(screen.getByRole("button", { name: /^Any phase,/ }));
     expect(loc()).toBe("");
-    expect(screen.getByText(`Showing ${total} of ${total}`)).toBeInTheDocument();
+    expect(screen.getByText(`Showing ${fmt(total)} of ${fmt(total)}`)).toBeInTheDocument();
   });
 
   it("typing ecog suggests the concept and its limits", async () => {
@@ -153,7 +195,7 @@ describe("IndexPage", () => {
     const n = index.studies.filter((r: { limits: { concept_id: string; operator: string; value: number; unit: string | null }[] }) =>
       r.limits.some((l) => `${l.concept_id}~${l.operator}~${l.value}~${l.unit ?? ""}` === key)).length;
     expect(n).toBeGreaterThan(0);
-    expect(screen.getByText(`Showing ${n} of ${index.studies.length}`)).toBeInTheDocument();
+    expect(screen.getByText(`Showing ${fmt(n)} of ${fmt(index.studies.length)}`)).toBeInTheDocument();
     expect(new URLSearchParams(screen.getByTestId("location").textContent!).get("limit")).toBe(key);
     expect(box).toHaveValue("");
     expect(screen.getByRole("button", { name: /Performance status ≤ 1 points.*Eligibility limit/ })).toBeInTheDocument();
@@ -188,7 +230,7 @@ describe("IndexPage", () => {
     renderIndex("?set=other");
     const other = index.studies.filter((r: { in_universe: boolean }) => !r.in_universe).length;
     expect(other).toBeGreaterThan(0);
-    expect(await screen.findByText(`Showing ${other} of ${index.studies.length}`)).toBeInTheDocument();
+    expect(await screen.findByText(`Showing ${fmt(other)} of ${fmt(index.studies.length)}`)).toBeInTheDocument();
     expect(screen.getByRole("button", { name: /^Other cancers/ })).toHaveAttribute("aria-pressed", "true");
     expect(screen.getAllByText("Not small cell lung cancer")).toHaveLength(other);
   });
@@ -196,16 +238,16 @@ describe("IndexPage", () => {
   it("restores filters from the URL", async () => {
     renderIndex("?status=Stopped+early&ai=1");
     const n = index.studies.filter((r: { status_group: string; enriched: boolean }) => r.status_group === "Stopped early" && r.enriched).length;
-    expect(await screen.findByText(`Showing ${n} of ${index.studies.length}`)).toBeInTheDocument();
+    expect(await screen.findByText(`Showing ${fmt(n)} of ${fmt(index.studies.length)}`)).toBeInTheDocument();
     expect(screen.getByRole("button", { name: /^Stopped early/ })).toHaveAttribute("aria-pressed", "true");
   });
 
   it("filters by an eligibility concept from the URL and labels it", async () => {
     renderIndex("?concept=brain_metastases");
     const n = index.studies.filter((r: { concepts: string[] }) => r.concepts.includes("brain_metastases")).length;
-    expect(await screen.findByText(`Showing ${n} of ${index.studies.length}`)).toBeInTheDocument();
+    expect(await screen.findByText(`Showing ${fmt(n)} of ${fmt(index.studies.length)}`)).toBeInTheDocument();
     await userEvent.click(await screen.findByRole("button", { name: /^Brain metastases.*remove filter/ }));
-    expect(screen.getByText(`Showing ${index.studies.length} of ${index.studies.length}`)).toBeInTheDocument();
+    expect(screen.getByText(`Showing ${fmt(index.studies.length)} of ${fmt(index.studies.length)}`)).toBeInTheDocument();
   });
 
   it("filters by a drug term from the URL and labels it", async () => {
@@ -213,7 +255,7 @@ describe("IndexPage", () => {
     renderIndex(`?term=${encodeURIComponent(carbo.key)}`);
     const n = index.studies.filter((r: { terms: string[] }) => r.terms.includes(carbo.key)).length;
     expect(n).toBe(carbo.study_count);
-    expect(await screen.findByText(`Showing ${n} of ${index.studies.length}`)).toBeInTheDocument();
+    expect(await screen.findByText(`Showing ${fmt(n)} of ${fmt(index.studies.length)}`)).toBeInTheDocument();
     expect(await screen.findByRole("button", { name: /^carboplatin · Drug.*remove filter/i })).toBeInTheDocument();
   });
 
@@ -221,7 +263,7 @@ describe("IndexPage", () => {
     renderIndex("?sponsor=swog+cancer+research+network");
     const n = index.studies.filter((r: { sponsor_key: string | null }) => r.sponsor_key === "swog cancer research network").length;
     expect(n).toBeGreaterThan(0);
-    expect(await screen.findByText(`Showing ${n} of ${index.studies.length}`)).toBeInTheDocument();
+    expect(await screen.findByText(`Showing ${fmt(n)} of ${fmt(index.studies.length)}`)).toBeInTheDocument();
     expect(screen.getByRole("button", { name: /^SWOG Cancer Research Network · Sponsor.*remove filter/ })).toBeInTheDocument();
   });
 
@@ -254,7 +296,7 @@ describe("IndexPage", () => {
     renderIndex("?q=zzzznotathing");
     expect(await screen.findByText("No studies match these filters.")).toBeInTheDocument();
     await userEvent.click(screen.getByRole("button", { name: "Reset filters" }));
-    expect(screen.getByText(`Showing ${index.studies.length} of ${index.studies.length}`)).toBeInTheDocument();
+    expect(screen.getByText(`Showing ${fmt(index.studies.length)} of ${fmt(index.studies.length)}`)).toBeInTheDocument();
   });
 
   it("counts each status and cancer set under the other active filters", async () => {

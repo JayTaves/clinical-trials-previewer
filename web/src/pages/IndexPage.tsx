@@ -6,6 +6,7 @@ import { PhaseFilter } from "../components/PhaseFilter";
 import { SearchBox } from "../components/SearchBox";
 import { PHASE_CHOICES, phaseMatches } from "../data/phases";
 import { buildVocabulary, limitKey, type Suggestion } from "../data/search";
+import { CLASS_LABELS, LINE_LABELS, STAGE_LABELS, hasOverviewFilters, matchesOverview, readOverviewFilters, type DrugClass, type Line, type Stage } from "../data/overview";
 import { loadAggregates, loadConceptMap, loadIndex, loadTerms, type ConceptMap } from "../data/load";
 import type { Aggregates, IndexFile, IndexRow, TermSummary } from "../data/types";
 
@@ -22,8 +23,12 @@ function readFilters(params: URLSearchParams) {
     termKeys: params.getAll("term"),
     limitKeys: params.getAll("limit"),
     sponsor: params.get("sponsor"),
+    overview: readOverviewFilters(params),
   };
 }
+
+/** The list shows this many matches at a time. */
+export const PAGE_SIZE = 100;
 
 /** Free text: every typed word appears in the study's ID, title, summary, sponsor, or its topic, drug and requirement names (with synonyms such as ECOG). */
 function matches(row: IndexRow, q: string, termLabels: Map<string, string>, concepts: ConceptMap): boolean {
@@ -109,6 +114,7 @@ export function IndexPage() {
         && f.conceptIds.every((c) => r.concepts.includes(c))
         && f.termKeys.every((t) => r.terms.includes(t))
         && f.limitKeys.every((k) => r.limits.some((l) => limitKey(l) === k))
+        && matchesOverview(r, f.overview)
         && matches(r, f.q, termLabels, concepts));
     const unphased = keep("phase");
     return {
@@ -131,6 +137,10 @@ export function IndexPage() {
       for (const v of values.includes(value) ? values.filter((x) => x !== value) : [...values, value]) p.append(key, v);
     });
   const reset = () => setParams(new URLSearchParams(), { replace: true });
+  // Paging starts again from the first page whenever the filters change.
+  const [pageState, setPageState] = useState({ key: "", shown: PAGE_SIZE });
+  const shown = pageState.key === params.toString() ? pageState.shown : PAGE_SIZE;
+  const showMore = () => setPageState({ key: params.toString(), shown: shown + PAGE_SIZE });
   // A picked suggestion becomes a filter and clears the text; sponsor takes one value, the rest add up.
   const pickSuggestion = (s: Suggestion) =>
     update((p) => {
@@ -157,15 +167,22 @@ export function IndexPage() {
     ...termKeys.map((k) => ({ key: "term", value: k, label: termLabels.get(k) ?? k, kind: k.startsWith("drug:") ? "Drug" : "Topic" })),
     ...limitKeys.map((k) => ({ key: "limit", value: k, label: vocab.find((s) => s.param === "limit" && s.value === k)?.label ?? k, kind: "Eligibility limit" })),
     ...(sponsor ? [{ key: "sponsor", value: sponsor, label: index.studies.find((r) => r.sponsor_key === sponsor)?.sponsor ?? sponsor, kind: "Sponsor" }] : []),
+    ...filters.overview.stages.map((v) => ({ key: "stage", value: v, label: STAGE_LABELS[v as Stage], kind: "Stage" })),
+    ...filters.overview.lines.map((v) => ({ key: "line", value: v, label: LINE_LABELS[v as Line], kind: "Line of treatment" })),
+    ...filters.overview.classes.map((v) => ({ key: "class", value: v, label: CLASS_LABELS[v as DrugClass], kind: "Drug class" })),
+    ...filters.overview.years.map((v) => ({ key: "year", value: String(v), label: String(v), kind: "Start year" })),
+    ...(filters.overview.wider ? [{ key: "wider", value: "1", label: "Including trials open to either stage or more than one line", kind: "Scope" }] : []),
   ];
+  const sclcOnly = hasOverviewFilters(filters.overview);
   return (
     <div>
       <h1>Small cell lung cancer trials</h1>
       <p className="lead">
         ClinicalTrials.gov lists {aggregates.universe_count.toLocaleString("en-US")} studies of small cell lung cancer.
-        This site includes {index.studies.length - otherCount} of them, picked to cover every phase and status
+        This site includes {index.studies.length - otherCount === aggregates.universe_count ? "all of them" : `${(index.studies.length - otherCount).toLocaleString("en-US")} of them`}
         {otherCount > 0 && <>, plus {otherCount} studies of other cancers that test a treatment also studied in small cell lung cancer</>}.{" "}
-        {enrichedCount} have an AI-written plain-language summary and structured eligibility.
+        {enrichedCount} have an AI-written plain-language summary and structured eligibility.{" "}
+        <Link to="/overview">See how these trials split up →</Link>
       </p>
 
       <form className="filters" role="search" onSubmit={(e) => e.preventDefault()}>
@@ -191,9 +208,14 @@ export function IndexPage() {
           <fieldset className="filter">
             <legend>Filtered by</legend>
             <ul className="chips">
+              {sclcOnly && (
+                <li>
+                  <span className="chip chip-note">Small cell lung cancer only</span>
+                </li>
+              )}
               {chips.map((c) => (
                 <li key={`${c.key}-${c.value}`}>
-                  <button type="button" className="chip chip-remove" onClick={() => toggle(c.key, c.value)}>
+                  <button type="button" className="chip chip-remove" onClick={() => (c.key === "wider" ? update((p) => p.delete("wider")) : toggle(c.key, c.value))}>
                     {c.label} <span className="chip-kind">· {c.kind}</span> <span aria-hidden="true">×</span>
                     <span className="visually-hidden"> (remove filter)</span>
                   </button>
@@ -205,7 +227,7 @@ export function IndexPage() {
       </form>
 
       <p className="count" aria-live="polite">
-        Showing {rows.length} of {index.studies.length}
+        Showing {rows.length.toLocaleString("en-US")} of {index.studies.length.toLocaleString("en-US")}
       </p>
       {rows.length === 0 ? (
         <div className="empty">
@@ -215,8 +237,9 @@ export function IndexPage() {
           </button>
         </div>
       ) : (
+        <>
         <ul className="study-list">
-          {rows.map((r) => (
+          {rows.slice(0, shown).map((r) => (
             <li key={r.nct_id} className="study-row">
               <Link to={`/study/${r.nct_id}`} className="study-row-title">
                 {r.title}
@@ -237,6 +260,15 @@ export function IndexPage() {
             </li>
           ))}
         </ul>
+        {rows.length > shown && (
+          <p className="pager">
+            Listing the first {shown.toLocaleString("en-US")} of {rows.length.toLocaleString("en-US")}.{" "}
+            <button type="button" onClick={showMore}>
+              Show {Math.min(PAGE_SIZE, rows.length - shown)} more
+            </button>
+          </p>
+        )}
+        </>
       )}
     </div>
   );
