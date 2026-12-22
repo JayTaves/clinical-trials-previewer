@@ -8,7 +8,7 @@ I created an LLM tagging and summarization pipeline that will enrich current cli
 
 ### Scope of data
 
-I picked Small-Cell Lung Cancer as a subset to focus on for this project. Out of 617,096 clinical trials in total there were 1,217 in the SCLC subset. Of those I processed 25 through my representative LLM pipeline. Based on the cost to process this subset I anticipate that processing the full set of data would cost [about $81,000 on demand, or about $41,000 with batch pricing](architecture/README.md#10-cost-estimate-per-month-rough) and processing only recent data (479,617 studies first posted in 2013 or later) would be [about $63,000 on demand, or about $32,000 with batch pricing](architecture/README.md#10-cost-estimate-per-month-rough). Daily processing based on current volume would cost [about $48 a weekday](architecture/README.md#10-cost-estimate-per-month-rough), and at most about $130 if every updated study's text changed.
+I picked Small-Cell Lung Cancer as a subset to focus on for this project. Out of 617,096 clinical trials in total there were 1,218 in the SCLC subset. The site holds all of them. Every one has its stage and line of treatment read by AI, and 71 went through my full LLM pipeline: summary, structured eligibility and tags. Based on the cost to process the first 25 of those I anticipate that processing the full set of data would cost [about $81,000 on demand, or about $41,000 with batch pricing](architecture/README.md#10-cost-estimate-per-month-rough) and processing only recent data (479,617 studies first posted in 2013 or later) would be [about $63,000 on demand, or about $32,000 with batch pricing](architecture/README.md#10-cost-estimate-per-month-rough). Daily processing based on current volume would cost [about $48 a weekday](architecture/README.md#10-cost-estimate-per-month-rough), and at most about $130 if every updated study's text changed.
 
 I'm sure there are many good test subsets, but SCLC seemed to have rich data and importantly had enough medical and scientific jargon that I as a reviewer benefitted from the tags and the summaries so I could get a sense of how helpful they were. 
 
@@ -31,6 +31,14 @@ I'm sure there are many good test subsets, but SCLC seemed to have rich data and
 ![Proposed AWS production architecture: scheduled ingest, Bedrock enrichment, review, build and publish to S3 behind CloudFront](architecture/production.png)
 
 ### Design Choices
+
+- **Static files, no server.** A Python pipeline turns registry records into JSON, and the browser downloads only what a page shows: a 1.5 MB index for the list and the charts, and one file per study. Nothing is computed when a page loads, and nothing needs securing or scaling. [How the data is organized](architecture/data-model.md) walks through every file.
+- **Three layers, built in one direction.** Raw records, AI results and the site files are separate folders. The first two are committed, so a build never calls ClinicalTrials.gov or Claude, CI is free, and every data change is a reviewable diff.
+- **AI output is cached by its input.** Each result is keyed by a hash of the prompt, input, model and schema, so re-runs only pay for what changed. Each result also records which model and prompt wrote it and whether it passed its checks. Failed output never reaches the site.
+- **AI quotes its evidence, and code checks the quote.** Tags, stage and line of treatment each come with a quote from the record, and the pipeline rejects any quote that isn't really there. Summaries get a second model's faithfulness check.
+- **Standard vocabularies over free text.** Conditions use the registry's MeSH terms, drugs are keyed to RxNorm and NCI Thesaurus codes, and eligibility criteria must use a closed list of units and a shared list of concepts. That's what lets "ECOG ≤ 1" in one trial match "performance status 0–1" in another.
+- **Gaps are shown, not hidden.** Missing phases, sizes and start years, unstated stages and studies that aren't about treatment all get their own labeled bucket, and every chart number links to exactly the studies it counts.
+- **Rules where rules work.** Drug classes come from drug codes and drug-name stems, not AI, and search runs in the browser with synonym matching.
 
 ### Technical Setup instructions
 
@@ -69,7 +77,7 @@ uv run pytest
 uv run python -m pipeline fetch              # cache any new study in the set from ClinicalTrials.gov
 uv run python -m pipeline conditions         # recount every registered trial for the condition tree (about 15 minutes)
 uv run python -m pipeline enrich --dry-run   # cost estimate; makes no calls
-uv run python -m pipeline enrich             # Claude API: summaries, eligibility, tags for the sample
+uv run python -m pipeline enrich             # Claude API: summaries, eligibility, tags for pipeline/config/enrich_sample.txt
 uv run python -m pipeline review             # Markdown report of flags, fit issues and proposed tags
 ```
 

@@ -50,8 +50,8 @@ flowchart LR
 
 | | Today (PoC) | Production |
 |---|---|---|
-| Scope | Small-cell lung cancer: 1,217 studies | All of ClinicalTrials.gov: 617,096 studies on 2026-12-21, 479,617 of them first posted in 2013 or later |
-| Full records / AI-enriched | 291 / 71 | All / all in scope (see open questions) |
+| Scope | Small-cell lung cancer: 1,218 studies | All of ClinicalTrials.gov: 617,096 studies on 2026-12-21, 479,617 of them first posted in 2013 or later |
+| Full records / AI-enriched | 1,239 (all 1,218, plus 21 of other cancers) / 71 fully, all 1,218 for stage and line | All / all in scope (see open questions) |
 | Updates | Fetched by hand | ~1,000 records change per weekday, ~200 of them new |
 | Freshness | When someone runs `fetch` | Within one working day |
 
@@ -201,9 +201,11 @@ Still to do: run anything non-urgent in batch (half price), measure each task's 
 - Fetch becomes incremental, uses paged search instead of one request per study, and gains the weekly removal check.
 - `llm.py` already takes an injected client; swap in the Bedrock client.
 - The summary and tagging inputs include status and enrollment, so a status change re-runs them today. Move those fields out of the model input.
-- `related()` compares sponsors and eligibility across every pair of studies. That works for 291 studies; 617k needs an inverted index (or OpenSearch).
+- `related()` compares sponsors and eligibility across every pair of studies. That works for 1,239 studies (the whole build takes about 4 seconds); 617k needs an inverted index (or OpenSearch).
 - One `index.json` becomes index and lookup shards, and `web/src/data/load.ts` reads `current.json` first.
 - Build writes a new version prefix instead of replacing `data/processed/`. The review report moves from a local folder to S3.
+
+How the files are laid out today, and why: [How the data is organized](data-model.md).
 
 ## 13. Open questions
 
