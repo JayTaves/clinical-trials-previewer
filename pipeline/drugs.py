@@ -39,17 +39,21 @@ def norm(text: str) -> str:
 
 
 def drug_key(name: str, other_names: list[str], codes: dict[str, DrugCodes]) -> str:
-    """A stable key for one drug: RxNorm id, else NCI Thesaurus code, else the normalized name.
+    """A stable key for one drug: its NCI Thesaurus code, else its RxNorm id, else the normalized name.
 
-    The intervention's name is tried first, then each of its other names, so "AMG 757" (other name tarlatamab)
-    gets tarlatamab's key.
+    The NCI code comes first because NCI files a drug's generic, brand and code names under one concept
+    (pembrolizumab, Keytruda and MK-3475 are all C106432), while RxNorm gives each brand its own id. All the
+    intervention's names are tried, so "AMG 757" with other name tarlatamab gets tarlatamab's key, and an
+    RxNorm id that another name pairs with an NCI code takes that code.
     """
-    for n in [name, *other_names]:
-        c = codes.get(norm(n))
-        if c and c.rxcui:
-            return f"drug:rxcui:{c.rxcui}"
-        if c and c.ncit:
+    found = [c for n in [name, *other_names] if (c := codes.get(norm(n)))]
+    for c in found:
+        if c.ncit:
             return f"drug:ncit:{c.ncit}"
+    paired = {c.rxcui: c.ncit for c in codes.values() if c.rxcui and c.ncit}
+    for c in found:
+        if c.rxcui:
+            return f"drug:ncit:{paired[c.rxcui]}" if c.rxcui in paired else f"drug:rxcui:{c.rxcui}"
     return f"drug:name:{norm(name)}"
 
 

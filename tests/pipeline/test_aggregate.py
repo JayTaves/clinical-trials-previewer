@@ -115,10 +115,27 @@ CODES = {
 }
 
 
-def test_drug_key_prefers_rxcui_then_ncit_then_name():
-    assert drug_key("Carboplatin", [], CODES) == "drug:rxcui:40048"
-    assert drug_key("Tarlatamab", [], CODES) == "drug:ncit:C142888"
-    assert drug_key("Placebo  Tablet", [], CODES) == "drug:name:placebo tablet"
+def test_drug_key_is_the_nci_code_then_rxnorm_then_the_name():
+    # NCI puts a drug's generic, brand and code names under one concept; RxNorm gives brands their own ids.
+    codes = {
+        "pembrolizumab": DrugCodes(name="pembrolizumab", rxcui="1547545", ncit="C106432"),
+        "keytruda": DrugCodes(name="keytruda", rxcui="1547550", ncit="C106432"),
+        "mk-3475": DrugCodes(name="mk-3475", ncit="C106432"),
+        "leucovorin": DrugCodes(name="leucovorin", rxcui="6313", ncit="C607"),
+        "folinic acid": DrugCodes(name="folinic acid", rxcui="6313"),
+        "orphan": DrugCodes(name="orphan", rxcui="99"),
+    }
+    assert drug_key("Keytruda", [], codes) == drug_key("pembrolizumab", [], codes) == drug_key("MK-3475", [], codes) \
+        == "drug:ncit:C106432"
+    assert drug_key("Folinic acid", [], codes) == "drug:ncit:C607"  # its RxNorm id is paired with an NCI code elsewhere
+    assert drug_key("Orphan", [], codes) == "drug:rxcui:99"
+    assert drug_key("Placebo  Tablet", [], codes) == "drug:name:placebo tablet"
+
+
+def test_a_code_name_with_only_an_nci_code_matches_its_generic():
+    codes = {"tarlatamab": DrugCodes(name="tarlatamab", rxcui="2682954", ncit="C175858"),
+             "amg 757": DrugCodes(name="amg 757", ncit="C175858")}
+    assert drug_key("AMG 757", [], codes) == drug_key("Tarlatamab", [], codes)
 
 
 def test_drug_key_uses_other_names():
@@ -153,7 +170,7 @@ def test_a_keyword_that_joins_a_mesh_term_links_both_ways_and_plain_keywords_lin
 def test_drug_terms_only_for_drugs_and_biologicals():
     s = _study(drugs=[("DRUG", "Carboplatin", ()), ("BIOLOGICAL", "AMG 757", ("tarlatamab",)), ("RADIATION", "PCI", ())])
     drugs = [t for t in study_terms(s, [], {}, CODES, {}) if t.kind == "drug"]
-    assert [(t.key, t.intervention) for t in drugs] == [("drug:rxcui:40048", "Carboplatin"), ("drug:ncit:C142888", "AMG 757")]
+    assert [(t.key, t.intervention) for t in drugs] == [("drug:ncit:C1282", "Carboplatin"), ("drug:ncit:C142888", "AMG 757")]
 
 
 def test_other_count_excludes_self():
@@ -173,12 +190,12 @@ def test_placebo_and_generic_treatments_are_not_drug_terms():
                       ("DRUG", "Standard of care", ()), ("DRUG", "Best Supportive Care", ()), ("DRUG", "Carboplatin", ()),
                       ("DRUG", "Standard of Care Chemotherapy", ()), ("DRUG", "standard of care endocrine therapy", ())])
     drugs = [t.key for t in study_terms(s, [], {}, CODES, {}) if t.kind == "drug"]
-    assert drugs == ["drug:rxcui:40048"]
+    assert drugs == ["drug:ncit:C1282"]
 
 
 def test_terms_file_counts_studies():
     studies = [_study("A", drugs=[("DRUG", "Carboplatin", ())]), _study("B", drugs=[("DRUG", "Carboplatin", ())]), _study("C")]
-    assert Corpus.build(studies, {}, {}, drugs=CODES).sharing["drug:rxcui:40048"] == {"A", "B"}
+    assert Corpus.build(studies, {}, {}, drugs=CODES).sharing["drug:ncit:C1282"] == {"A", "B"}
 
 
 def test_index_row_phases():
