@@ -12,6 +12,7 @@ How the Clinical Trial Explorer would run on AWS for the whole ClinicalTrials.go
 | **Backend responsibilities** | Five steps (fetch, enrich, build, validate, publish), each with one job and a list of what it never does. People change prompts and vocabularies only through pull requests. | [Backend responsibilities](#6-backend-responsibilities) |
 | **Permissions** | One IAM role per step, scoped to named buckets and prefixes. Only publish can change what readers see; the build can't. Bedrock is reached with IAM, so there's no API key to store. | [Permissions](#7-permissions) |
 | **Failure handling** | Retries with backoff, a dead-letter queue for studies that keep failing, and idempotent writes so a re-run resumes. A dataset that fails validation is never published, and rollback is re-pointing to an earlier version. | [Failure handling](#8-failure-handling) |
+| **Environments and releases** | All infrastructure in one AWS CDK app, with staging and production in separate accounts. Code changes go through CodePipeline with a manual approval; data changes go through the weekday workflow. Each has its own rollback. | [Environments and releases](#10-environments-and-releases) |
 
 ![Production architecture on AWS](production.png)
 
