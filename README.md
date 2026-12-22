@@ -12,6 +12,16 @@ I picked Small-Cell Lung Cancer as a subset to focus on for this project. Out of
 
 I'm sure there are many good test subsets, but SCLC seemed to have rich data and importantly had enough medical and scientific jargon that I as a reviewer benefitted from the tags and the summaries so I could get a sense of how helpful they were. 
 
+### Screenshots
+
+![Study page: AI summary, drug links, topics with AI and rule-based tags, and study size against the registry](screenshots/1-study-page.png)
+
+![Eligibility: criteria structured by Claude, merged duplicates, standard units and shared requirement names](screenshots/2-eligibility.png)
+
+![Study search: suggestions built in the browser, synonym matching and search by numeric limit](screenshots/3-search.png)
+
+![Related studies sorted into earlier and further along, with a reason for each link, and links to other registries](screenshots/4-related-studies.png)
+
 ### Current Architecture
 
 ![Current proof-of-concept flow: a local Python pipeline writes data files that GitHub Actions builds into the static site on GitHub Pages](architecture/current.png)
@@ -57,6 +67,7 @@ uv run pytest
 
 ```bash
 uv run python -m pipeline fetch              # re-download from ClinicalTrials.gov (about 3 minutes)
+uv run python -m pipeline conditions         # recount every registered trial for the condition tree (about 15 minutes)
 uv run python -m pipeline enrich --dry-run   # cost estimate; makes no calls
 uv run python -m pipeline enrich             # Claude API: summaries, eligibility, tags for the sample
 uv run python -m pipeline review             # Markdown report of flags, fit issues and proposed tags
