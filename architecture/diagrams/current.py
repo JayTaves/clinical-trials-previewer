@@ -11,7 +11,7 @@ Renders architecture/current.png. Needs Graphviz (`dot`) on PATH:
 
 from pathlib import Path
 
-from diagrams import Cluster, Diagram, Edge
+from diagrams import Cluster, Diagram, Edge, Node
 from diagrams.onprem.ci import GithubActions
 from diagrams.onprem.client import User
 from diagrams.onprem.network import Internet
@@ -22,14 +22,30 @@ from diagrams.programming.language import Python
 OUT = Path(__file__).resolve().parents[1] / "current"
 
 # Same sizes and spacing as production.py, so the layouts line up.
-GRAPH = {"fontsize": "26", "pad": "0.4", "nodesep": "0.7", "ranksep": "1.1", "labelloc": "t"}
-NODE = {"fontsize": "15"}
-EDGE = {"fontsize": "13"}
+GRAPH = {"fontsize": "48", "fontcolor": "#000000", "pad": "0.4", "nodesep": "1.0", "ranksep": "1.8", "labelloc": "t"}
+NODE = {"fontsize": "30", "fontcolor": "#000000", "imagepos": "tc"}
+EDGE = {"fontsize": "27", "fontcolor": "#000000"}
+
+# The library's own defaults are small gray text with little room under each icon; override them so the
+# diagram stays legible when shown at page width.
+Edge._default_edge_attrs = {"fontcolor": "#000000", "fontname": "Sans-Serif", "fontsize": EDGE["fontsize"]}
+Node._height = 2.3
+_node_init = Node.__init__
+
+
+def _roomy_init(self, label="", *args, **kwargs):
+    _node_init(self, label, *args, **kwargs)
+    if "height" in self._attrs:  # icons only: 0.5in per label line instead of 0.4in
+        self._attrs["height"] = str(self._height + 0.5 * label.count("\n"))
+        self._attrs["fontsize"] = NODE["fontsize"]
+
+
+Node.__init__ = _roomy_init
 
 # Where each box runs.
-LAPTOP = {"fontsize": "16", "bgcolor": "#FFF4D6", "pencolor": "#D9A400", "penwidth": "2"}
-GITHUB = {"fontsize": "16", "bgcolor": "#ECECEC", "pencolor": "#6E6E6E", "penwidth": "2"}
-OUTSIDE = {"fontsize": "16", "bgcolor": "#FFFFFF", "pencolor": "#9467BD", "penwidth": "2", "style": "dashed"}
+LAPTOP = {"fontsize": "32", "fontcolor": "#000000", "bgcolor": "#FFF4D6", "pencolor": "#D9A400", "penwidth": "2"}
+GITHUB = {"fontsize": "32", "fontcolor": "#000000", "bgcolor": "#ECECEC", "pencolor": "#6E6E6E", "penwidth": "2"}
+OUTSIDE = {"fontsize": "32", "fontcolor": "#000000", "bgcolor": "#FFFFFF", "pencolor": "#9467BD", "penwidth": "2", "style": "dashed"}
 
 # Edge colours by flow, as in production.py.
 INGEST, ENRICH, PUBLISH, SERVE, OPS, REVIEW = "#1f77b4", "#9467bd", "#2ca02c", "#ff7f0e", "#7f7f7f", "#d62728"
@@ -58,7 +74,7 @@ def build(show: bool = False) -> None:
         with Cluster("Orchestration · by hand", graph_attr=LAPTOP):
             schedule = User("Developer\nwhen needed")
             flow = Python("pipeline CLI\nruns steps 1-2")
-            dlq = Document("failed results\nkept in cache,\nleft out of build")
+            dlq = Document("failed results\nkept in cache,\nleft out\nof build")
 
         with Cluster("1 Ingest · laptop", graph_attr=LAPTOP):
             fetch = Python("pipeline fetch\nstrip contacts")
@@ -68,18 +84,18 @@ def build(show: bool = False) -> None:
             enrich = Python("pipeline enrich\n+ validate")
             with Cluster("Claude (Anthropic, not Bedrock)", graph_attr=OUTSIDE):
                 bedrock = Internet("Claude API\nsmall runs")
-                batch = Internet("Claude Code session\nbulk runs, no API")
-            cache = MultipleDocuments("data/llm-cache\nby input hash, in git")
+                batch = Internet("Claude Code session\nbulk runs,\nno API")
+            cache = MultipleDocuments("data/llm-cache\nby input hash\nin git")
 
         with Cluster("Review (people) · laptop, then a GitHub PR", graph_attr=LAPTOP):
             review = Document("pipeline review\nMarkdown report")
             reviewer = User("Reviewer")
-            repo = Github("GitHub repo\ncode + config + data")
+            repo = Github("GitHub repo\ncode, config,\ndata")
             pipeline = GithubActions("GitHub Actions\npages.yml")
 
         with Cluster("3-5 Build, check, publish · GitHub Actions", graph_attr=GITHUB):
             build_ds = Python("3 pipeline build\nbuild dataset")
-            gate = GithubActions("4 pytest, type check,\nnpm test")
+            gate = GithubActions("4 pytest,\ntype check,\nnpm test")
             publish = GithubActions("5 deploy\nPages artifact")
 
         with Cluster("Serve · GitHub Pages", graph_attr=GITHUB):

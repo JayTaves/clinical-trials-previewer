@@ -7,7 +7,7 @@ Renders architecture/production.png. Needs Graphviz (`dot`) on PATH:
 
 from pathlib import Path
 
-from diagrams import Cluster, Diagram, Edge
+from diagrams import Cluster, Diagram, Edge, Node
 from diagrams.aws.compute import Lambda
 from diagrams.aws.devtools import Codebuild, Codepipeline
 from diagrams.aws.general import User
@@ -21,10 +21,26 @@ from diagrams.onprem.vcs import Git
 
 OUT = Path(__file__).resolve().parents[1] / "production"
 
-GRAPH = {"fontsize": "26", "pad": "0.4", "nodesep": "0.7", "ranksep": "1.1", "labelloc": "t"}
-NODE = {"fontsize": "15"}
-EDGE = {"fontsize": "13"}
-CLUSTER = {"fontsize": "16"}
+GRAPH = {"fontsize": "48", "fontcolor": "#000000", "pad": "0.4", "nodesep": "1.0", "ranksep": "1.8", "labelloc": "t"}
+NODE = {"fontsize": "30", "fontcolor": "#000000", "imagepos": "tc"}
+EDGE = {"fontsize": "27", "fontcolor": "#000000"}
+
+# The library's own defaults are small gray text with little room under each icon; override them so the
+# diagram stays legible when shown at page width.
+Edge._default_edge_attrs = {"fontcolor": "#000000", "fontname": "Sans-Serif", "fontsize": EDGE["fontsize"]}
+Node._height = 2.3
+_node_init = Node.__init__
+
+
+def _roomy_init(self, label="", *args, **kwargs):
+    _node_init(self, label, *args, **kwargs)
+    if "height" in self._attrs:  # icons only: 0.5in per label line instead of 0.4in
+        self._attrs["height"] = str(self._height + 0.5 * label.count("\n"))
+        self._attrs["fontsize"] = NODE["fontsize"]
+
+
+Node.__init__ = _roomy_init
+CLUSTER = {"fontsize": "32", "fontcolor": "#000000"}
 
 # Edge colours by flow, so the main paths can be followed by eye.
 INGEST, ENRICH, PUBLISH, SERVE, OPS, REVIEW = "#1f77b4", "#9467bd", "#2ca02c", "#ff7f0e", "#7f7f7f", "#d62728"
@@ -50,9 +66,9 @@ def build(show: bool = False) -> None:
         # Logging, alarms, audit and cost alerts (CloudWatch, SNS, CloudTrail, AWS Budgets) apply to every service,
         # so the plan describes them in text rather than drawing them here.
         with Cluster("Orchestration", graph_attr=CLUSTER):
-            schedule = EventbridgeScheduler("EventBridge Scheduler\nweekdays")
+            schedule = EventbridgeScheduler("EventBridge\nScheduler\nweekdays")
             flow = StepFunctions("Step Functions\nruns steps 1-5")
-            dlq = SQS("SQS DLQ\nstudies that keep failing")
+            dlq = SQS("SQS DLQ\nstudies that\nkeep failing")
 
         with Cluster("1 Ingest", graph_attr=CLUSTER):
             fetch = Lambda("fetch\nstrip contacts")
@@ -68,7 +84,7 @@ def build(show: bool = False) -> None:
         with Cluster("Review (people)", graph_attr=CLUSTER):
             review = S3("review reports")
             reviewer = User("Reviewer")
-            repo = Git("Git repo (GitHub today)\ncode + config")
+            repo = Git("Git repo\n(GitHub today)\ncode + config")
             pipeline = Codepipeline("CodePipeline")
 
         with Cluster("3-5 Build, check, publish", graph_attr=CLUSTER):
