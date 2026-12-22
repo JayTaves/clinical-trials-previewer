@@ -2,7 +2,8 @@
 __pycache__/
 *.pyc
 .pytest_cache/
-node_modules/
+# No trailing slash: also matches a symlinked node_modules.
+node_modules
 web/dist/
 .env
 .DS_Store
