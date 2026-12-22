@@ -103,6 +103,8 @@ def judge_flags(out: JudgeOut) -> list[str]:
 
 
 def study_input(study: Study) -> str:
+    """The record the summary and its judge read. It leaves out the sponsor: privacy cleaning can change the
+    sponsor's name without the study changing, and the input is part of the cache key."""
     def join(items: list[str]) -> str:
         return "; ".join(items) if items else "(none listed)"
 
@@ -131,7 +133,6 @@ def study_input(study: Study) -> str:
         f"Condition MeSH terms: {join([m.term for m in study.condition_mesh])}",
         f"Interventions: {join([f'{i.type.lower()}: {i.name}' for i in study.interventions])}",
         f"Arms: {join([a.label for a in study.arms])}",
-        f"Sponsor: {study.lead_sponsor.name if study.lead_sponsor else '(not stated)'}",
         "",
         "Brief summary:",
         study.brief_summary or "(none)",

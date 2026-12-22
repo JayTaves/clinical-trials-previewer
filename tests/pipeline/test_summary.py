@@ -100,3 +100,11 @@ def test_a_failed_summary_is_not_judged():
     with tempfile.TemporaryDirectory() as d:
         summary, judge = run_summary(LlmRunner(fake, cache_dir=d), _study("NCT06590857"))
     assert summary.status == "failed" and judge is None and len(fake.calls) == 3
+
+
+def test_the_sponsor_is_not_part_of_the_summary_input():
+    # A sponsor's name is cleaned or corrected (privacy) without the study changing; that must not re-bill its summary.
+    study = _study("NCT07853703")
+    renamed = study.model_copy(update={"lead_sponsor": study.lead_sponsor.model_copy(update={"name": "Another Name"})})
+    assert study.lead_sponsor.name not in study_input(study)
+    assert study_input(renamed) == study_input(study)
