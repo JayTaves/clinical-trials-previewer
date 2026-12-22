@@ -84,3 +84,29 @@ def test_order_and_labels():
 def test_unresolved_drug_names_counts_studies():
     counts = unresolved_drug_names([study_with(("DRUG", "XYZ-123")), study_with(("DRUG", "XYZ-123"), ("DRUG", "Cisplatin"))], CODES)
     assert counts == {"xyz-123": 2}
+
+
+@pytest.mark.parametrize("name, cls", [
+    ("Anlotinib Hydrochloride", "other_targeted"),   # kinase inhibitor stem, salt word stripped
+    ("Trilaciclib", "other_targeted"),
+    ("Bortezomib", "other_targeted"),
+    ("Venetoclax", "other_targeted"),
+    ("Bevacizumab", "other_targeted"),               # an antibody outside the checkpoint stems
+    ("Ifinatamab deruxtecan (I-DXd)", "other_targeted"),  # an ADC, not the "-tecan" chemotherapy
+    ("Serplulimab", "checkpoint"),
+    ("Camrelizumab", "checkpoint"),
+    ("Adebrelimab Injection", "checkpoint"),
+    ("Pemetrexed", "other_chemo"),
+    ("Amrubicin", "other_chemo"),
+    ("nab-Paclitaxel", "other_chemo"),
+    ("Gemcitabine Hydrochloride", "other_chemo"),
+    ("Belotecan", "other_chemo"),
+    ("Lurbinectedin", "other_chemo"),
+    ("EP", "platinum"),                              # etoposide-platinum, the regimen's usual short name
+])
+def test_drug_naming_stems_classify_drugs_without_codes(name, cls):
+    assert drug_classes(study_with(("DRUG", name)), {}, TAX) == [cls]
+
+
+def test_supportive_drugs_stay_other():
+    assert drug_classes(study_with(("DRUG", "Dexamethasone"), ("BIOLOGICAL", "Filgrastim")), {}, TAX) == ["other_drug"]

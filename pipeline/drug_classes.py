@@ -2,7 +2,8 @@
 
 A study's classes say what kinds of treatment it tests: platinum chemotherapy, a checkpoint inhibitor, a
 DLL3-targeted drug, radiation... A study can be in several. Each drug name is classed by the first rule that
-fits: the tag list's drug lists, then ATC codes (from RxNorm), then keywords in the name. The registry's
+fits: the tag list's drug lists, then ATC codes (from RxNorm), then keywords in the name, then the
+stems drug names are built from ("-tinib", "-limab", "-tecan"). The registry's
 intervention MeSH terms and their ancestors add classes for investigational drugs that have no ATC code.
 """
 
@@ -43,6 +44,28 @@ KEYWORD_CLASSES: list[tuple[str, DrugClass]] = [
     ("platin", "platinum"), ("etoposide", "other_chemo"), ("topotecan", "other_chemo"),
     ("irinotecan", "other_chemo"), ("chemotherapy", "other_chemo"),
 ]
+# International nonproprietary name stems, for investigational drugs with no ATC code. Checked in order:
+# antibody-drug conjugates before the "-tecan" chemotherapy stem their payload names share, and the checkpoint
+# antibody stems before other antibodies.
+STEM_CLASSES: list[tuple[re.Pattern[str], DrugClass]] = [(re.compile(p), c) for p, c in [
+    (r"(deruxtecan|govitecan|vedotin|tesirine|mertansine|emtansine)\b", "other_targeted"),
+    (r"(limab|lizumab|lumab|limumab)\b", "checkpoint"),
+    (r"mab\b", "other_targeted"),
+    (r"(tinib|ciclib|parib|lisib|rafenib|zomib|toclax|sertib)\b", "other_targeted"),
+    (r"(taxel|rubicin|tecan|trexed|citabine|ectedin|temozolomide|vincristine|vinorelbine|phosphamide|fosfamide|"
+     r"mitomycin|bendamustine|methotrexate|fluorouracil)\b", "other_chemo"),
+]]
+# Short names for platinum doublets: etoposide with cisplatin or carboplatin, irinotecan with cisplatin.
+REGIMEN_ABBREVIATIONS = {"ep", "pe", "ec", "ce", "ip"}
+_FORM_WORDS = re.compile(r"\b(hydrochloride|mesylate|maleate|citrate|tartrate|sodium|for injection|injection|"
+                         r"tablets?|capsules?)\b|\([^)]*\)")
+
+
+def _bare(name: str) -> str:
+    """ "Anlotinib Hydrochloride Capsules (AL3818)" -> "anlotinib": salt, dosage-form and bracketed words removed."""
+    return re.sub(r"\s+", " ", _FORM_WORDS.sub(" ", name)).strip()
+
+
 MESH_CLASSES: dict[str, DrugClass] = {
     "platinum compounds": "platinum", "cisplatin": "platinum", "carboplatin": "platinum",
     "immune checkpoint inhibitors": "checkpoint",
@@ -63,8 +86,9 @@ def _tag_lists(taxonomy: Taxonomy) -> list[tuple[set[str], DrugClass]]:
 def _class_of(part: str, codes: dict[str, DrugCodes], lists: list[tuple[set[str], DrugClass]]) -> DrugClass | None:
     """The class of one drug name, or None when nothing but "other_drug" fits."""
     n = norm(part)
+    bare = _bare(n)
     for names, cls in lists:
-        if n in names:
+        if n in names or bare in names:
             return cls
     for code in (codes[n].atc if n in codes else []):
         for prefix, cls in ATC_CLASSES:
@@ -72,6 +96,11 @@ def _class_of(part: str, codes: dict[str, DrugCodes], lists: list[tuple[set[str]
                 return cls
     for word, cls in KEYWORD_CLASSES:
         if word in n:
+            return cls
+    if bare in REGIMEN_ABBREVIATIONS:
+        return "platinum"
+    for pattern, cls in STEM_CLASSES:
+        if pattern.search(bare):
             return cls
     return None
 
