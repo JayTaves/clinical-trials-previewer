@@ -285,4 +285,11 @@ details.crit-group[open] > summary { border-bottom: 1px solid var(--line); }
 .criteria-list .concept-pill::before { content: "→ "; }
 .criteria-list .concept-pill:hover { border-color: var(--accent); }
 .criteria-list .criterion-rule { display: inline-block; margin-right: 0.4rem; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
-.criterion-source { display: block; margin-top: 0.15rem; font-size: 0.8rem; color: var(--muted); }
+.criteria-list .criterion-line { display: flex; align-items: baseline; gap: 0.45rem; }
+.criteria-list .criterion-body { flex: 1; min-width: 0; }
+.criteria-list .criterion-others { flex: none; font-size: 0.75rem; color: var(--muted); white-space: nowrap; }
+.criterion-star { flex: none; align-self: flex-start; display: inline-flex; margin-top: 0.1rem; padding: 0.15rem; border: 0; border-radius: 4px; background: none; color: var(--muted); opacity: 0.55; cursor: pointer; }
+.criterion-star:hover, .criterion-star:focus-visible { opacity: 1; color: var(--ai); }
+.criterion-star[aria-expanded="true"] { opacity: 1; color: var(--ai); }
+.criterion-source { margin: 0.2rem 0 0.1rem 1.35rem; padding-left: 0.5rem; border-left: 2px solid var(--line); font-size: 0.8rem; color: var(--muted); }
+.criterion-source q { display: block; font-style: italic; }

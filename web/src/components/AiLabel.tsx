@@ -1,7 +1,7 @@
 import { useId } from "react";
 import { Link } from "react-router-dom";
 
-const Sparkle = () => (
+export const Sparkle = () => (
   <svg aria-hidden="true" viewBox="0 0 16 16" width="12" height="12" className="sparkle">
     <path d="M8 0C8.7 4.4 11.6 7.3 16 8C11.6 8.7 8.7 11.6 8 16C7.3 11.6 4.4 8.7 0 8C4.4 7.3 7.3 4.4 8 0Z" />
   </svg>

@@ -108,7 +108,8 @@ export function Eligibility({ study, ai, concepts }: { study: Study; ai: AiEligi
             Each criterion was pulled out of the registry text by {ai.provenance.model}, and code checks it against the
             line it came from. Criteria are grouped by what they do ("Who can join" or "Who can't join") and by topic.
             Age and sex appear once, above, when the registry states them. A requirement's name, or the arrow link after
-            it, opens the other studies with the same requirement, however each study words it.
+            it, opens the other studies with the same requirement, however each study words it; the count on the right says
+            how many there are. The star at the start of a line shows the registry wording it was read from.
           </p>
           {ai.cohort_count > 1 && <p>This study's criteria are listed per cohort; rules shared by every cohort are shown once.</p>}
         </HelpTip>

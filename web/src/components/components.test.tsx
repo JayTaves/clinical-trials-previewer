@@ -246,7 +246,19 @@ describe("Eligibility", () => {
     expect(screen.getByRole("link", { name: /^Untreated brain metastases\s*·\s*21 studies$/ })).toHaveAttribute("href", "/?concept=brain_metastases");
     expect(screen.getByRole("link", { name: /^ECOG performance status\s*·\s*60 studies$/ })).toHaveAttribute("href", "/?concept=performance_status");
     expect(screen.getAllByRole("link")).toHaveLength(2);
-    expect(rowsOf(container).map(visible)).toContain("ECOG performance status ≤ 1 points");
+    expect(rowsOf(container).map(visible)).toContain("ECOG performance status ≤ 1 points 59 other studies");
+  });
+
+  it("says how many other studies share a requirement, and nothing when none do", () => {
+    const concepts = new Map([
+      ["brain_metastases", { id: "brain_metastases", label: "Brain metastases", definition: "d", types: ["comorbidity"], study_count: 21, synonyms: [] }],
+      ["hepatitis_b", { id: "hepatitis_b", label: "Hepatitis B", definition: "d", types: ["comorbidity"], study_count: 1, synonyms: [] }],
+    ]);
+    const { container } = renderE(<Eligibility study={study} concepts={concepts} ai={aiOf([
+      crit({ concept_ids: ["brain_metastases"] }),
+      crit({ lines: [1], concept: "hepatitis B", concept_ids: ["hepatitis_b"] }),
+    ])} />);
+    expect(rowsOf(container).map(visible).sort()).toEqual(["Brain metastases 20 other studies", "Hepatitis B"]);
   });
 
   it("keeps a separate link when the requirement names something narrower", () => {
@@ -264,15 +276,22 @@ describe("Eligibility", () => {
     expect(rowsOf(container).map(visible)).toEqual(["Any one of: ECOG 0-1 or Karnofsky ≥ 70"]);
   });
 
-  it("each row's title is its registry wording in quotes", () => {
+  it("a row's AI star opens that row's registry wording, and only that row's", async () => {
     const { container } = renderE(<Eligibility study={study} ai={aiOf([
       crit({ source_text: "Known brain metastases" }),
-      crit({ type: "performance_status", concept: "ECOG", source_text: "ECOG 0-1", any_of_group: 4 }),
-      crit({ type: "performance_status", concept: "Karnofsky", source_text: "KPS >= 70", any_of_group: 4 }),
+      crit({ lines: [1], type: "performance_status", concept: "ECOG", source_text: "ECOG 0-1", any_of_group: 4 }),
+      crit({ lines: [2], type: "performance_status", concept: "Karnofsky", source_text: "KPS >= 70", any_of_group: 4 }),
     ])} />);
-    const titles = rowsOf(container).map((li) => li.getAttribute("title"));
-    expect(titles).toContain("“Known brain metastases”");
-    expect(titles).toContain("“ECOG 0-1” / “KPS >= 70”");
+    const row = rowsOf(container).find((li) => li.textContent!.includes("Any one of"))!;
+    const star = within(row).getByRole("button", { name: "Registry wording" });
+    expect(star).toHaveAttribute("aria-expanded", "false");
+    await userEvent.click(star);
+    expect(star).toHaveAttribute("aria-expanded", "true");
+    expect(screen.getByText("ECOG 0-1")).toBeInTheDocument();
+    expect(screen.getByText("KPS >= 70")).toBeInTheDocument();
+    expect(screen.queryByText("Known brain metastases")).not.toBeInTheDocument();
+    await userEvent.click(star);
+    expect(screen.queryByText("ECOG 0-1")).not.toBeInTheDocument();
   });
 
   it("one toggle shows the registry wording in every section, logistics included", async () => {
@@ -287,6 +306,7 @@ describe("Eligibility", () => {
     await userEvent.click(toggle);
     expect(toggle).toHaveAttribute("aria-pressed", "true");
     for (const q of quotes) expect(screen.getByText(q)).toBeInTheDocument();
+    for (const star of screen.getAllByRole("button", { name: "Registry wording" })) expect(star).toHaveAttribute("aria-expanded", "true");
   });
 
   it("says so, with no Expand all, when no criteria are left to show", () => {
