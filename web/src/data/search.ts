@@ -1,4 +1,4 @@
-import { PHASE_CHOICES, phaseMatches } from "../components/PhaseFilter";
+import { PHASE_CHOICES, phaseMatches } from "./phases";
 import type { ConceptSummary, IndexLimit, IndexRow, TermSummary } from "./types";
 
 /** A structured filter the search box can suggest; picking it sets `param=value` on the study list's URL. */
@@ -24,7 +24,6 @@ export const KIND_LABEL: Record<Suggestion["kind"], string> = {
 
 const OPS: Record<string, string> = { ">=": "≥", "<=": "≤", ">": ">", "<": "<", "=": "=" };
 const TYPED_OPS: Record<string, string> = { "≤": "<=", "=<": "<=", "≥": ">=", "=>": ">=" };
-const PHASE_LABEL: Record<string, string> = { early1: "Early Phase 1", none: "No phase" };
 
 /** `concept~operator~value~unit`: limits that differ only in unit (mg/dL vs × ULN) stay apart. */
 export const limitKey = (l: IndexLimit) => `${l.concept_id}~${l.operator}~${l.value}~${l.unit ?? ""}`;
@@ -60,8 +59,8 @@ export function buildVocabulary(rows: IndexRow[], concepts: Map<string, ConceptS
   const sponsors = new Map<string, string>();
   for (const r of rows) if (r.sponsor_key && r.sponsor && !sponsors.has(r.sponsor_key)) sponsors.set(r.sponsor_key, r.sponsor);
   for (const [key, name] of sponsors) add({ kind: "sponsor", label: name, param: "sponsor", value: key, count: count((r) => r.sponsor_key === key) });
-  for (const c of PHASE_CHOICES.filter((c) => c !== "any"))
-    add({ kind: "phase", label: PHASE_LABEL[c] ?? `Phase ${c}`, param: "phase", value: c, count: count((r) => phaseMatches(r, c)) });
+  for (const { choice, name } of PHASE_CHOICES.filter((c) => c.choice !== "any"))
+    add({ kind: "phase", label: name, param: "phase", value: choice, count: count((r) => phaseMatches(r, choice)) });
   for (const g of new Set(rows.map((r) => r.status_group)))
     add({ kind: "status", label: g, param: "status", value: g, count: count((r) => r.status_group === g) });
   return out;

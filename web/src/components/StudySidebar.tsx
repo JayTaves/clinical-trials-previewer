@@ -1,10 +1,11 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { listUrl, sponsorKey } from "../data/keys";
+import { PHASES } from "../data/phases";
 import type { EnrollmentBucket, ProcessedStudy } from "../data/types";
 import { humanize, plural } from "../lib/format";
 import { HelpTip } from "./HelpTip";
-import { PHASE_STEPS, PhaseTrack } from "./PhaseTrack";
+import { PhaseTrack } from "./PhaseTrack";
 import { SizeBuckets } from "./SizeBuckets";
 import { StatusTimeline } from "./StatusTimeline";
 
@@ -33,9 +34,9 @@ export function StudySidebar({ processed, buckets, today }: { processed: Process
         title="Phase"
         help={
           <>
-            {PHASE_STEPS.map((s) => (
-              <p key={s.key}>
-                <strong>{s.key === "EARLY_PHASE1" ? "Early Phase 1" : `Phase ${s.short}`}:</strong> {s.help}
+            {PHASES.map((s) => (
+              <p key={s.code}>
+                <strong>{s.name}:</strong> {s.help}
               </p>
             ))}
             <p>Device, radiation, behavioral and observational studies usually have no phase.</p>

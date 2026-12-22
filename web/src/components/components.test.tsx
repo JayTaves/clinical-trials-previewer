@@ -15,8 +15,8 @@ import { StatusTimeline } from "./StatusTimeline";
 import { InterventionList } from "./InterventionList";
 import { TopicsTable } from "./TopicsTable";
 import { RelatedColumns } from "./RelatedColumns";
-import type { DisplayCriterion, IndexRow, PhaseInfo, Term } from "../data/types";
-import { PHASE_CHOICES, PhaseFilter, phaseMatches } from "./PhaseFilter";
+import type { DisplayCriterion, PhaseInfo, Term } from "../data/types";
+import { PhaseFilter } from "./PhaseFilter";
 import { SearchBox } from "./SearchBox";
 import type { Suggestion } from "../data/search";
 import { useState } from "react";
@@ -509,24 +509,15 @@ describe("RelatedColumns", () => {
 });
 
 describe("PhaseFilter", () => {
-  const row = (phases: string[], phase_label: string) => ({ phases, phase_label }) as unknown as IndexRow;
   const counts = { any: 291, early1: 2, "1": 60, "2": 105, "3": 40, "4": 3, none: 80 };
-
-  it("matches combined phases under each, and unphased studies under none", () => {
-    const p12 = row(["PHASE1", "PHASE2"], "Phase 1/2");
-    expect(phaseMatches(p12, "1") && phaseMatches(p12, "2")).toBe(true);
-    expect(phaseMatches(p12, "3")).toBe(false);
-    for (const label of ["Observational", "Expanded access", "Not phased"]) expect(phaseMatches(row([], label), "none")).toBe(true);
-    expect(phaseMatches(row(["EARLY_PHASE1"], "Early Phase 1"), "early1")).toBe(true);
-    expect([p12, row([], "Observational")].every((r) => phaseMatches(r, "any"))).toBe(true);
-  });
 
   it("is a group of 7 toggle squares with counts in their names", () => {
     render(<PhaseFilter counts={counts} selected={["1", "3"]} onToggle={() => undefined} onClear={() => undefined} />);
     expect(screen.getByRole("group", { name: "Phase" })).toBeInTheDocument();
     const buttons = screen.getAllByRole("button");
     expect(buttons).toHaveLength(7);
-    expect(PHASE_CHOICES).toEqual(["any", "early1", "1", "2", "3", "4", "none"]);
+    expect(buttons.map((b) => b.getAttribute("aria-label")!.split(",")[0]))
+      .toEqual(["Any phase", "Early Phase 1", "Phase 1", "Phase 2", "Phase 3", "Phase 4", "No phase"]);
     expect(buttons.filter((b) => b.getAttribute("aria-pressed") === "true").map((b) => b.getAttribute("aria-label")))
       .toEqual(["Phase 1, 60 studies", "Phase 3, 40 studies"]);
   });

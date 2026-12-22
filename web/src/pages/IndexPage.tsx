@@ -2,8 +2,9 @@ import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { AiLabel } from "../components/AiLabel";
 import { FilterChips, type FilterOption } from "../components/FilterChips";
-import { PHASE_CHOICES, PhaseFilter, phaseMatches } from "../components/PhaseFilter";
+import { PhaseFilter } from "../components/PhaseFilter";
 import { SearchBox } from "../components/SearchBox";
+import { PHASE_CHOICES, phaseMatches } from "../data/phases";
 import { buildVocabulary, limitKey, type Suggestion } from "../data/search";
 import { loadAggregates, loadConcepts, loadIndex, loadTerms } from "../data/load";
 import type { Aggregates, ConceptSummary, IndexFile, IndexRow, TermSummary } from "../data/types";
@@ -48,7 +49,7 @@ export function IndexPage() {
   }, []);
 
   // Unknown values (such as round 1's "Phase 3") are ignored, so old links show every phase.
-  const phases = params.getAll("phase").filter((v) => v !== "any" && (PHASE_CHOICES as readonly string[]).includes(v));
+  const phases = params.getAll("phase").filter((v) => v !== "any" && PHASE_CHOICES.some((c) => c.choice === v));
   const statuses = params.getAll("status");
   const aiOnly = params.get("ai") === "1";
   const q = params.get("q") ?? "";
@@ -77,7 +78,7 @@ export function IndexPage() {
     [unphased, phases.join("|")], // eslint-disable-line react-hooks/exhaustive-deps
   );
   const phaseCounts = useMemo(
-    () => Object.fromEntries(PHASE_CHOICES.map((c) => [c, unphased.filter((r) => phaseMatches(r, c)).length])),
+    () => Object.fromEntries(PHASE_CHOICES.map(({ choice }) => [choice, unphased.filter((r) => phaseMatches(r, choice)).length])),
     [unphased],
   );
 
