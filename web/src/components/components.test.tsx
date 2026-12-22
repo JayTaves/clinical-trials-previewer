@@ -509,6 +509,21 @@ describe("InterventionList", () => {
     expect(screen.getByText("PCI")).toBeInTheDocument();
     expect(screen.getAllByRole("link")).toHaveLength(1);
   });
+
+  it("lists an intervention the registry repeats without a key clash", () => {
+    const error = vi.spyOn(console, "error").mockImplementation(() => undefined);
+    const twice = [{ type: "DRUG", name: "Placebo", other_names: [] }, { type: "DRUG", name: "Placebo", other_names: [] }];
+    withRouter(<InterventionList interventions={twice} terms={[]} />);
+    expect(screen.getAllByRole("listitem")).toHaveLength(2);
+    expect(error).not.toHaveBeenCalled();
+    error.mockRestore();
+  });
+
+  it("says when there are none", () => {
+    withRouter(<InterventionList interventions={[]} terms={[]} />);
+    expect(screen.getByText("No interventions listed.")).toBeInTheDocument();
+    expect(screen.queryByRole("list")).toBeNull();
+  });
 });
 
 describe("RelatedColumns", () => {
