@@ -4,8 +4,8 @@ from pathlib import Path
 import pytest
 
 from pipeline.aggregate import (
-    label_aliases, study_terms, term_study_counts,
-    direction, enrollment_buckets, eligibility_similarity, histograms, light_universe, progress_key, related, term_keys,
+    Corpus, label_aliases, study_terms,
+    direction, enrollment_buckets, eligibility_similarity, histograms, light_universe, progress_key, related,
 )
 from pipeline.build import index_row
 from pipeline.drugs import DrugCodes, drug_key
@@ -57,7 +57,7 @@ def test_same_phase_and_status_falls_back_to_enrollment():
 
 def test_term_keys_skip_the_universal_condition():
     s = _study(mesh=("Small Cell Lung Carcinoma", "Lung Neoplasms"), imesh=("Etoposide",))
-    keys = term_keys(s, ["checkpoint_inhibitor"])
+    keys = [t.key for t in study_terms(s, ["checkpoint_inhibitor"], {}, {}, {})]
     assert "mesh:D1" in keys and "tag:checkpoint_inhibitor" in keys
     assert "mesh:D0" not in keys  # every study has it, so it links nothing useful
     assert "mesh:I0" not in keys  # intervention MeSH terms gave way to drug keys
@@ -66,7 +66,7 @@ def test_term_keys_skip_the_universal_condition():
 def test_related_by_sponsor_and_term_excludes_self_and_caps():
     me = _study("ME", sponsor="Acme Oncology", drugs=[("DRUG", "Etoposide", ())])
     others = [_study(f"O{i}", sponsor="ACME oncology ", drugs=[("DRUG", "etoposide", ())]) for i in range(15)]
-    links = related(me, [me, *others], tags={}, criteria={}, top_n=10)
+    links = related(me, Corpus.build([me, *others], tags={}, criteria={}), top_n=10)
     assert all(l.nct_id != "ME" for l in links)
     assert len([l for l in links if l.relation == "same_sponsor"]) == 10
     term_links = [l for l in links if l.relation == "shared_term"]
@@ -81,9 +81,9 @@ def test_criteria_similarity_only_for_enriched():
     b = [crit(0, "inclusion", "performance_status", "ecog")]
     assert eligibility_similarity(a, b) == pytest.approx(0.5)
     me, other = _study("ME"), _study("O1")
-    links = related(me, [me, other], tags={}, criteria={"ME": a, "O1": b}, top_n=10)
+    links = related(me, Corpus.build([me, other], tags={}, criteria={"ME": a, "O1": b}), top_n=10)
     assert any(l.relation == "similar_eligibility" for l in links)
-    links_unenriched = related(me, [me, other], tags={}, criteria={"ME": a}, top_n=10)
+    links_unenriched = related(me, Corpus.build([me, other], tags={}, criteria={"ME": a}), top_n=10)
     assert not any(l.relation == "similar_eligibility" for l in links_unenriched)
 
 
@@ -138,7 +138,16 @@ def test_keyword_matching_another_studys_mesh_term_uses_its_key():
     a = _study("A", mesh=["Brain Neoplasms"])
     b = _study("B", keywords=["Brain neoplasms"])
     aliases = label_aliases([a, b], {})
-    assert term_keys(b, [], {}, CODES, aliases) == term_keys(a, [], {}, CODES, aliases)
+    assert [t.key for t in study_terms(b, [], {}, CODES, aliases)] == [t.key for t in study_terms(a, [], {}, CODES, aliases)]
+
+
+def test_a_keyword_that_joins_a_mesh_term_links_both_ways_and_plain_keywords_link_neither():
+    a = _study("A", mesh=["Brain Neoplasms"], keywords=["immunotherapy"])
+    b = _study("B", keywords=["Brain neoplasms", "Immunotherapy"])
+    corpus = Corpus.build([a, b], {}, {}, drugs=CODES, aliases=label_aliases([a, b], {}))
+    for me, other in ((a, "B"), (b, "A")):
+        terms = {l.term for l in related(me, corpus) if l.relation == "shared_term" and l.nct_id == other}
+        assert "mesh:D0" in terms and "kw:immunotherapy" not in terms
 
 
 def test_drug_terms_only_for_drugs_and_biologicals():
@@ -149,9 +158,8 @@ def test_drug_terms_only_for_drugs_and_biologicals():
 
 def test_other_count_excludes_self():
     studies = [_study(n, mesh=["Brain Neoplasms"]) for n in ("A", "B", "C")]
-    counts = term_study_counts(studies, {}, {}, CODES, label_aliases(studies, {}))
-    terms = study_terms(studies[0], [], {}, CODES, label_aliases(studies, {}), counts)
-    assert terms[0].other_count == 2
+    corpus = Corpus.build(studies, {}, {}, drugs=CODES, aliases=label_aliases(studies, {}))
+    assert corpus.terms["A"][0].other_count == 2
 
 
 def test_index_row_has_terms_and_sponsor_key():
@@ -162,16 +170,15 @@ def test_index_row_has_terms_and_sponsor_key():
 
 def test_placebo_and_generic_treatments_are_not_drug_terms():
     s = _study(drugs=[("DRUG", "Placebo", ()), ("DRUG", "Matching placebo", ()), ("DRUG", "Chemotherapy", ()),
-                      ("DRUG", "Standard of care", ()), ("DRUG", "Best Supportive Care", ()), ("DRUG", "Carboplatin", ())])
+                      ("DRUG", "Standard of care", ()), ("DRUG", "Best Supportive Care", ()), ("DRUG", "Carboplatin", ()),
+                      ("DRUG", "Standard of Care Chemotherapy", ()), ("DRUG", "standard of care endocrine therapy", ())])
     drugs = [t.key for t in study_terms(s, [], {}, CODES, {}) if t.kind == "drug"]
     assert drugs == ["drug:rxcui:40048"]
 
 
 def test_terms_file_counts_studies():
-    from pipeline.aggregate import term_study_counts
     studies = [_study("A", drugs=[("DRUG", "Carboplatin", ())]), _study("B", drugs=[("DRUG", "Carboplatin", ())]), _study("C")]
-    counts = term_study_counts(studies, {}, {}, CODES, label_aliases(studies, {}))
-    assert counts["drug:rxcui:40048"] == {"A", "B"}
+    assert Corpus.build(studies, {}, {}, drugs=CODES).sharing["drug:rxcui:40048"] == {"A", "B"}
 
 
 def test_index_row_phases():

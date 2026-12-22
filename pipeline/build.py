@@ -22,8 +22,7 @@ from pipeline.display import from_v2, link_all, merge_duplicates
 from pipeline.drugs import load_drug_codes
 from pipeline.fetch import cached_ids
 from pipeline.aggregate import (
-    bucket_for, enrollment_buckets, histograms, label_aliases, light_universe, related, sponsor_key, study_terms,
-    term_study_counts,
+    Corpus, bucket_for, enrollment_buckets, histograms, label_aliases, lead_sponsor_key, light_universe, related,
 )
 from pipeline.models import (
     Aggregates, AiEligibility, AiSummary, AiTag, AiTags, ConceptsFile, ConceptSummary, CriterionV2, DisplayCriterion,
@@ -133,7 +132,7 @@ def index_row(study: Study, enrichment: Enrichment | None, bucket: str | None, t
         enrollment_bucket=bucket,
         start=study.dates.start.value if study.dates.start else None,
         sponsor=study.lead_sponsor.name if study.lead_sponsor else None,
-        sponsor_key=sponsor_key(study.lead_sponsor.name if study.lead_sponsor else None),
+        sponsor_key=lead_sponsor_key(study),
         terms=terms or [],
         conditions=study.conditions,
         tags=[t.id for t in enrichment.tags.tags] if enrichment and enrichment.tags else [],
@@ -177,26 +176,24 @@ def run_build(raw: Path = RAW, cache: Path = CACHE, out: Path = OUT, web: Path |
     (out / "studies").mkdir(parents=True)
     tag_labels = {t.id: t.label for t in taxonomy.tags}
     drugs = _vocab()[2]
-    aliases = label_aliases(studies, tag_labels)
-    counts = term_study_counts(studies, tags, tag_labels, drugs, aliases)
-    sponsors = collections.Counter(sponsor_key(s.lead_sponsor.name if s.lead_sponsor else None) for s in studies)
+    corpus = Corpus.build(studies, tags, criteria, tag_labels, drugs, label_aliases(studies, tag_labels))
+    sponsors = collections.Counter(lead_sponsor_key(s) for s in studies)
     rows = []
     summaries: dict[str, TermSummary] = {}
     for s in studies:
         e = enrichments[s.nct_id]
         bucket = bucket_for(s.enrollment.count, buckets)
-        terms = _with_evidence(study_terms(s, tags.get(s.nct_id, []), tag_labels, drugs, aliases, counts), e)
-        skey = sponsor_key(s.lead_sponsor.name if s.lead_sponsor else None)
+        terms = _with_evidence(corpus.terms[s.nct_id], e)
+        skey = lead_sponsor_key(s)
         processed = ProcessedStudy(
-            study=s, enrichment=e, terms=terms,
-            related=related(s, studies, tags, criteria, tag_labels=tag_labels, drugs=drugs, aliases=aliases),
+            study=s, enrichment=e, terms=terms, related=related(s, corpus),
             enrollment_bucket=bucket, sponsor_study_count=sponsors[skey] if skey else 0,
             in_universe=s.nct_id in universe_ids,
         )
         (out / "studies" / f"{s.nct_id}.json").write_text(processed.model_dump_json(indent=1) + "\n")
         rows.append(index_row(s, e, bucket, [t.key for t in terms], in_universe=s.nct_id in universe_ids))
         for t in terms:
-            summaries.setdefault(t.key, TermSummary(key=t.key, label=t.label, kind=t.kind, study_count=len(counts[t.key])))
+            summaries.setdefault(t.key, TermSummary(key=t.key, label=t.label, kind=t.kind, study_count=len(corpus.sharing[t.key])))
 
     index = IndexFile(generated_at=now, data_timestamp=manifest.get("dataTimestamp"),
                       taxonomy_version=taxonomy.version, studies=rows)
