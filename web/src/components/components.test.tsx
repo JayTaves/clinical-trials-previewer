@@ -543,9 +543,9 @@ describe("PhaseFilter", () => {
 
 describe("SearchBox", () => {
   const vocab: Suggestion[] = [
-    { kind: "concept", label: "Performance status", param: "concept", value: "performance_status", count: 24, aliases: ["performance status", "ecog"] },
+    { kind: "concept", label: "Performance status", param: "concept", value: "performance_status", count: 24, words: ["performance", "status", "ecog"] },
     { kind: "limit", label: "Performance status ≤ 1 points", param: "limit", value: "performance_status~<=~1~points", count: 30,
-      aliases: ["performance status ≤ 1 points", "performance status", "ecog"] },
+      words: ["performance", "status", "1", "points", "ecog"], limit: { operator: "<=", value: 1, names: ["performance status", "ecog"] } },
   ];
   function Harness({ onPick }: { onPick: (s: Suggestion) => void }) {
     const [q, setQ] = useState("");
