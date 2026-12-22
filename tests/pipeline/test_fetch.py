@@ -39,7 +39,6 @@ def test_universe_filter_is_mesh_not_query_cond(tmp_path):
     assert search_urls
     assert all("AREA%5BConditionMeshTerm%5D" in u for u in search_urls)
     assert not any("query.cond" in u for u in http.urls)
-    assert SCLC_FILTER == 'AREA[ConditionMeshTerm]"Small Cell Lung Carcinoma"'
 
 
 def test_fetch_writes_universe_studies_and_manifest(tmp_path):

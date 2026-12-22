@@ -1,8 +1,9 @@
-"""Pydantic models for normalized studies. They are the schema source of truth.
+"""Pydantic models: normalized studies, LLM task outputs, and the files the site reads. The schema source of truth.
 
-``export_schema`` writes the JSON Schema that the web app's TypeScript types are
-generated from. Fields we compute (rather than copy from the registry) carry
-``x-derived: true`` so the Data processing page can list them.
+``export_schemas`` writes the JSON Schema that the web app's TypeScript types are generated from. Fields we
+compute (rather than copy from the registry) carry ``x-derived: true`` so the Data processing page can list them.
+``Study`` mirrors the registry record a little more fully than the site shows (e.g. results flag, posting dates),
+so the data files stay useful beyond today's pages.
 """
 
 from __future__ import annotations
@@ -153,11 +154,6 @@ class Study(Model):
     has_results: bool = False
 
 
-def export_schema(path: Path) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(Study.model_json_schema(), indent=2, sort_keys=True) + "\n")
-
-
 # --- LLM enrichment --------------------------------------------------------
 
 ValidationStatus = Literal["passed", "flagged", "failed", "refused"]
@@ -236,6 +232,8 @@ class CriterionV3(Model):
     drugs: list[str] = Field(default_factory=list, description="Specific drugs named, by generic name.")
 
 
+# v2 came first and quoted each line; v3 points at the line instead. The build fills the quote in, so both are shown
+# as a CriterionV2. (Class names and descriptions are part of the paid tasks' cache keys: renaming re-bills.)
 class CriterionV2(CriterionV3):
     source_text: str = Field(description="Exact words from the line, copied character for character.")
 
@@ -322,10 +320,13 @@ class Enrichment(Model):
     tags: AiTags | None = None
 
 
+TermKind = Literal["condition", "tag", "keyword", "drug"]
+
+
 class Term(Model):
     key: str = Field(description='"mesh:<MeSH id>", "tag:<tag id>", "kw:<keyword>", or "drug:rxcui:<id>" / "drug:ncit:<code>" / "drug:name:<name>"')
     label: str
-    kind: Literal["condition", "tag", "keyword", "drug"]
+    kind: TermKind
     sources: list[Literal["mesh", "tag", "keyword", "treatment"]] = Field(default_factory=list, description="Where the topic comes from; several when a keyword or tag matched a MeSH term.")
     evidence: str | None = Field(None, description="For AI tags: the quote the tag rests on; for treatment-implied tags: the treatment.")
     intervention: str | None = Field(None, description="For drugs: the intervention name as the registry lists it.")
@@ -417,7 +418,7 @@ class YearCount(Model):
 class TermSummary(Model):
     key: str
     label: str
-    kind: Literal["condition", "tag", "keyword", "drug"]
+    kind: TermKind
     study_count: int = derived("Cached studies with this key.")
 
 

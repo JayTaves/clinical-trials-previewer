@@ -67,8 +67,12 @@ def clean_text(s: str) -> str:
 
     Comparators such as ≥ and ≤ are unaffected by NFKC. Newlines are kept.
     """
-    s = unicodedata.normalize("NFKC", s).replace("\r\n", "\n").replace("\r", "\n")
-    return "\n".join(re.sub(r"[ \t]+", " ", line).strip() for line in s.split("\n"))
+    return "\n".join(re.sub(r"[ \t]+", " ", line).strip() for line in _unify(s).split("\n"))
+
+
+def _unify(s: str) -> str:
+    """NFKC, and every line ending as a plain newline."""
+    return unicodedata.normalize("NFKC", s).replace("\r\n", "\n").replace("\r", "\n")
 
 
 def squash(s: str) -> str:
@@ -86,8 +90,7 @@ def split_criteria(text: str | None) -> list[CriterionLine]:
     # Stack of (indent, index) for bullets, to find each nested bullet's parent.
     stack: list[tuple[int, int]] = []
 
-    raw_lines = unicodedata.normalize("NFKC", text).replace("\r\n", "\n").replace("\r", "\n").split("\n")
-    for raw in raw_lines:
+    for raw in _unify(text).split("\n"):
         if not raw.strip():
             continue
         marker = _MARKER.match(raw)
@@ -96,7 +99,7 @@ def split_criteria(text: str | None) -> list[CriterionLine]:
             section, keep, cohort = header
             stack.clear()
             if keep:
-                lines.append(CriterionLine(section=section, index=len(lines), text=clean_text(keep), cohort=cohort))
+                lines.append(CriterionLine(section=section, index=len(lines), text=keep, cohort=cohort))  # already cleaned
             continue
 
         indent = len(marker.group(1).expandtabs(4)) if marker else 0

@@ -55,7 +55,7 @@ def test_month_precision_date_kept():
 def test_age_parsing(raw, years):
     age = parse_age(raw)
     assert age.raw == raw
-    assert age.years == pytest.approx(years) if years is not None else age.years is None
+    assert age.years == (pytest.approx(years) if years is not None else None)
 
 
 # --- whole records ---------------------------------------------------------

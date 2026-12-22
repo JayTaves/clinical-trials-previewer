@@ -39,8 +39,8 @@ class CtgovClient:
         self,
         http_get: Callable[[str], bytes] = urllib_get,
         sleep: Callable[[float], None] = time.sleep,
-        retries: int = 3,
-        min_interval: float = 1.0,
+        retries: int = 5,
+        min_interval: float = 1.3,  # ClinicalTrials.gov asks for about 50 requests a minute at most
         backoff: float = 2.0,
     ) -> None:
         self._http_get = http_get
@@ -93,8 +93,8 @@ class CtgovClient:
                 return
             params = {**params, "pageToken": token}
 
-    def study(self, nct_id: str, fields: Iterable[str] = ("protocolSection", "derivedSection", "hasResults")) -> dict:
-        return self._get_json(f"/studies/{nct_id}", {"fields": ",".join(fields)})
+    def study(self, nct: str, fields: Iterable[str] = ("protocolSection", "derivedSection", "hasResults")) -> dict:
+        return self._get_json(f"/studies/{nct}", {"fields": ",".join(fields)})
 
     def version(self) -> dict:
         return self._get_json("/version", {})

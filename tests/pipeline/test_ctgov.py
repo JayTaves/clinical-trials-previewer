@@ -57,11 +57,11 @@ def test_search_follows_page_tokens():
 
 
 def test_retries_then_raises_on_5xx():
-    http = FakeHttp([_http_error(503)] * 3)
+    http = FakeHttp([_http_error(503)] * 5)
     client = CtgovClient(http_get=http, sleep=lambda s: None)
     with pytest.raises(CtgovError):
         client.version()
-    assert len(http.urls) == 3
+    assert len(http.urls) == 5
 
 
 def test_retry_recovers_after_429():
@@ -128,3 +128,11 @@ def test_a_429_waits_as_long_as_the_server_asks():
     client = CtgovClient(http_get=FakeHttp([busy, b"{}"]), sleep=waits.append, min_interval=0)
     client.version()
     assert 7.0 in waits
+
+
+def test_requests_are_spaced_to_stay_under_the_rate_limit():
+    waits = []
+    client = CtgovClient(http_get=FakeHttp([b"{}", b"{}"]), sleep=waits.append)
+    client.version(); client.version()
+    assert waits and waits[-1] > 1.2  # the registry allows about 50 requests a minute
+

@@ -69,8 +69,8 @@ def test_none_or_empty_gives_empty_list():
 
 
 def test_no_text_lost():
-    for nct in ("NCT07853703", "NCT06421636", "NCT06590857", "NCT01941563", "NCT00993538"):
-        text = _criteria(nct)
+    for nct in sorted(f.stem for f in FIXTURES.glob("NCT*.json")):
+        text = _criteria(nct) or ""
         kept = [w for l in split_criteria(text) for w in l.text.split()]
         assert kept == _content_words(text), nct
 
